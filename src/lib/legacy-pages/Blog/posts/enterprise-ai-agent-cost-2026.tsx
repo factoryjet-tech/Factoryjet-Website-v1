@@ -23,7 +23,7 @@ const SRC = {
   sparkout: 'https://www.sparkouttech.com/development-cost-of-ai-agent/',
   agentforce: 'https://www.salesforce.com/agentforce/pricing/',
   copilotStudio: 'https://www.microsoft.com/en-us/copilot/pricing/copilot-studio',
-  copilotAudit: 'https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-logging-copilot-studio',
+  copilotAudit: 'https://learn.microsoft.com/en-us/purview/audit-copilot',
   copilotApprovals: 'https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-advanced-approvals',
   agentcore: 'https://aws.amazon.com/bedrock/agentcore/pricing/',
   bedrockConfirm: 'https://docs.aws.amazon.com/bedrock/latest/userguide/agents-userconfirmation.html',
@@ -111,7 +111,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'What is the difference between Gemini Enterprise Agent Platform and Vertex AI?',
-    a: 'Google launched Gemini Enterprise Agent Platform on 22 April 2026 and calls it the evolution of Vertex AI. Google says all Vertex AI services and roadmap will now be delivered through the Agent Platform rather than as a standalone service. So Vertex AI Agent Builder questions now point to the Agent Platform, which adds governance, identity and gateway features for agents.',
+    a: 'Google launched Gemini Enterprise Agent Platform on 23 April 2026 and calls it the evolution of Vertex AI. Google says all Vertex AI services and roadmap will now be delivered through the Agent Platform rather than as a standalone service. So Vertex AI Agent Builder questions now point to the Agent Platform, which adds governance, identity and gateway features for agents.',
   },
   {
     q: 'How much does Vertex AI Agent Builder cost now?',
@@ -180,7 +180,7 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 18, 2026',
-  dateModified: 'Oct 18, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '20 min read',
   imageUrl: `${IMG}/hero.webp`,
   imageAlt:
@@ -192,10 +192,10 @@ export const post: BlogPost = {
   },
   keyTakeaways: [
     'Quokka Labs puts a production enterprise AI agent at $50,000 to $125,000 for one workflow and $125,000 to $300,000 across CRM, ERP and data systems, with regulated or multi-agent platforms reaching $1 million or more (dev.to, 15 October 2026).',
-    'Layer3 Labs prices AI discovery at $2,000 to $5,000, a production workflow at $5,000 to $25,000 and a full enterprise AI system at $50,000 to $200,000 or more (guide updated 9 September 2026).',
+    'Layer3 Labs prices AI discovery at $2,000 to $5,000, a production workflow at $5,000 to $25,000 and a full enterprise AI system at $50,000 to $200,000 or more (guide updated 15 November 2026).',
     'ProductCrafters puts AI agent development cost at $5,000 to $180,000 or more, with domain-specific agents for regulated fields at $100,000 to $200,000 (page modified 20 May 2026).',
     'Enterprise controls are priced as scope: Sparkout Tech adds 15 to 20% for human-in-the-loop work, and Acceldata puts governance and compliance work at $15,000 to $50,000 and each system integration at $5,000 to $20,000.',
-    'Google launched Gemini Enterprise Agent Platform on 22 April 2026 as the evolution of Vertex AI; its Agent Runtime lists at $0.085 per vCPU-hour (Google pricing page, read 18 October 2026).',
+    'Google launched Gemini Enterprise Agent Platform on 23 April 2026 as the evolution of Vertex AI; its Agent Runtime lists at $0.085 per vCPU-hour (Google pricing page, read 18 October 2026).',
     'ServiceNow publishes no list price for its AI agents; its page offers a demo and a sales contact.',
     'No figure on this page is a FactoryJet price. FactoryJet quotes a fixed price in writing after a short scoping call.',
   ],
@@ -217,7 +217,7 @@ export const post: BlogPost = {
         <p className="text-sm text-[#1F2937] leading-relaxed mb-0">
           <strong>We build custom AI agents, so weigh this page with that in mind.</strong> Every range below is another
           firm&apos;s published estimate, named and linked, and every platform price is the vendor&apos;s own list price,
-          read on 18 October 2026. No figure here is a FactoryJet price.
+          read on 18 October 2026 and re-checked on 29 November 2026. No figure here is a FactoryJet price.
         </p>
       </div>
 
@@ -301,7 +301,7 @@ export const post: BlogPost = {
           [<a key="p" href={SRC.productcrafters} {...ext}>ProductCrafters</a>, '$5,000 to $180,000 or more', 'By agent type: simple rule-based $20,000 to $35,000; with memory $40,000 to $70,000; autonomous $80,000 to $120,000; domain-specific $100,000 to $200,000', 'Modified 20 May 2026'],
           [<a key="a" href={SRC.acceldata} {...ext}>Acceldata</a>, '$15,000 to $1,000,000 or more', 'Four tiers from Starter to Global Rollout, plus per-integration and compliance add-ons', '12 February 2026'],
           [<a key="s" href={SRC.sparkout} {...ext}>Sparkout Tech</a>, '$5,000 to $300,000', 'By agent type and industry, with add-ons: human-in-the-loop plus 15 to 20%, compliance layer plus $25,000 to $75,000', 'Read 18 October 2026'],
-          [<a key="l" href={SRC.layer3} {...ext}>Layer3 Labs</a>, '$2,000 to $200,000 or more', 'By stage: discovery, single workflow, multi-workflow platform, enterprise system', 'Updated 9 September 2026'],
+          [<a key="l" href={SRC.layer3} {...ext}>Layer3 Labs</a>, '$2,000 to $200,000 or more', 'By stage: discovery, single workflow, multi-workflow platform, enterprise system', 'Updated 15 November 2026'],
         ]}
       />
       <p>
@@ -463,7 +463,7 @@ export const post: BlogPost = {
       <p>
         Most enterprises already pay for a platform with an agent builder inside it. If the job lives inside that
         platform, switching on its agents is usually the shorter project. These are the list prices on each
-        vendor&apos;s own page, read on 18 October 2026. They are prices for using each platform, shown so you can
+        vendor&apos;s own page, read on 18 October 2026 and re-checked on 29 November 2026. They are prices for using each platform, shown so you can
         compare units. Do not add them up into an estimate for a custom agent; your design decides which lines apply.
       </p>
       <Table
@@ -489,7 +489,7 @@ export const post: BlogPost = {
           ],
           [
             <a key="gp" href={SRC.googlePricing} {...ext}>Google Gemini Enterprise Agent Platform</a>,
-            'The evolution of Vertex AI, launched 22 April 2026',
+            'The evolution of Vertex AI, launched 23 April 2026',
             'Agent Runtime $0.085 per vCPU-hour and $0.009 per GiB-hour, free tier each month',
             <span key="gpl"><a href={SRC.googleGovern} {...ext}>Govern suite</a> with Agent Audit, Agent Identity and Agent Gateway</span>,
           ],
@@ -519,7 +519,7 @@ export const post: BlogPost = {
       <h3 id="gemini-vs-vertex">Gemini Enterprise Agent Platform vs Vertex AI</h3>
       <p>
         If you searched for Vertex AI Agent Builder cost, the name has moved. Google&apos;s{' '}
-        <a href={SRC.googleLaunch} {...ext}>launch post of 22 April 2026</a> calls Gemini Enterprise Agent Platform
+        <a href={SRC.googleLaunch} {...ext}>launch post of 23 April 2026</a> calls Gemini Enterprise Agent Platform
         &quot;the evolution of Vertex AI&quot; and says all Vertex AI services and roadmap evolutions will be delivered
         through the Agent Platform rather than as a standalone service. Its pricing page bills Agent Runtime on compute
         and memory hours, with models and other services on their own lines.
@@ -768,17 +768,17 @@ export const post: BlogPost = {
       </div>
 
       <h2 id="sources">Sources</h2>
-      <p className="text-sm text-gray-600">Every page below was opened and read on 18 October 2026.</p>
+      <p className="text-sm text-gray-600">Every page below was opened and read on 18 October 2026. Re-checked on 29 November 2026, except the ServiceNow and OAIC pages, which blocked our reader that day.</p>
       <ul className="list-disc pl-6 space-y-1 text-sm mb-8">
         <li><a href={SRC.quokka} {...ext}>Quokka Labs on dev.to, How Much Does It Cost to Build an Enterprise AI Agent in 2026?</a> (posted 15 October 2026)</li>
-        <li><a href={SRC.layer3} {...ext}>Layer3 Labs, AI Consulting Rates and Pricing in 2026</a> (updated 9 September 2026)</li>
+        <li><a href={SRC.layer3} {...ext}>Layer3 Labs, AI Consulting Rates and Pricing in 2026</a> (updated 15 November 2026)</li>
         <li><a href={SRC.productcrafters} {...ext}>ProductCrafters, AI Agent Development Cost</a> (modified 20 May 2026)</li>
         <li><a href={SRC.acceldata} {...ext}>Acceldata, Enterprise Agentic AI Implementation Price: Cost Analysis</a> (12 February 2026)</li>
         <li><a href={SRC.sparkout} {...ext}>Sparkout Tech, AI Agent Development Cost in 2026</a></li>
         <li><a href={SRC.agentforce} {...ext}>Salesforce, Agentforce pricing</a></li>
-        <li><a href={SRC.copilotStudio} {...ext}>Microsoft, Copilot Studio pricing</a>; <a href={SRC.copilotAudit} {...ext}>Copilot Studio audit logs in Purview</a>; <a href={SRC.copilotApprovals} {...ext}>multistage and AI approvals</a></li>
+        <li><a href={SRC.copilotStudio} {...ext}>Microsoft, Copilot Studio pricing</a>; <a href={SRC.copilotAudit} {...ext}>Microsoft Purview, audit logs for Copilot and AI apps</a>; <a href={SRC.copilotApprovals} {...ext}>multistage and AI approvals</a></li>
         <li><a href={SRC.agentcore} {...ext}>AWS, Amazon Bedrock AgentCore pricing</a>; <a href={SRC.bedrockConfirm} {...ext}>user confirmation before an action</a>; <a href={SRC.bedrockTrail} {...ext}>CloudTrail logging for Bedrock</a></li>
-        <li><a href={SRC.googleLaunch} {...ext}>Google Cloud, Introducing Gemini Enterprise Agent Platform</a> (22 April 2026); <a href={SRC.googlePricing} {...ext}>Agent Platform pricing</a>; <a href={SRC.googleGovern} {...ext}>Govern overview</a></li>
+        <li><a href={SRC.googleLaunch} {...ext}>Google Cloud, Introducing Gemini Enterprise Agent Platform</a> (23 April 2026); <a href={SRC.googlePricing} {...ext}>Agent Platform pricing</a>; <a href={SRC.googleGovern} {...ext}>Govern overview</a></li>
         <li><a href={SRC.servicenow} {...ext}>ServiceNow, AI Agents</a></li>
         <li><a href={SRC.nistRmf} {...ext}>NIST, AI Risk Management Framework</a>; <a href={SRC.nist600} {...ext}>NIST-AI-600-1 Generative AI Profile</a> (26 July 2024)</li>
         <li><a href={SRC.ico} {...ext}>ICO, accountability and governance implications of AI</a></li>

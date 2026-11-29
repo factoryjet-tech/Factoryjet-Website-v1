@@ -10,7 +10,8 @@ const META_DESCRIPTION =
   'Compare 14 Shopify Plus agencies for US brands in 2026: consumer brands, replatforming and B2B wholesale. Shopify tier, base, systems and published prices.';
 
 // Every fact about every firm below was read on that firm's own website and on
-// its Shopify Partner Directory profile on 11 October 2026 (URL in `source`,
+// its Shopify Partner Directory profile on 11 October 2026 and re-checked on
+// 29 November 2026 (URL in `source`,
 // `hqSource` where the location came from another page, `directory` for the
 // Shopify profile). Nothing here is paid placement. FactoryJet wrote this list
 // and lists itself first. After it the order is NOT a ranking; firms are grouped
@@ -98,7 +99,7 @@ const FIRMS: Firm[] = [
     type: 'Store builds, migrations and conversion work for growing DTC brands',
     clients: 'DTC brands doing $1M to $5M; its portfolio names Judith Leiber and Erica Wilson',
     tools: 'Shopify and Shopify Plus; migrations from Magento, WooCommerce, BigCommerce and Salesforce',
-    what: 'Blackbelt Commerce describes itself as a family-run New York agency and says clients get direct access to its co-founders, Victoria and Cesar, from day one. It builds, migrates and grows Shopify and Shopify Plus stores for DTC brands doing $1M to $5M. It says it ships stores in 4 to 8 weeks and that every migration includes a plan to keep search rankings and one-to-one redirect mapping. It also sells SEO for AI search, paid ads and ongoing support. Its Shopify directory profile shows a 5.0 rating from 178 reviews.',
+    what: 'Blackbelt Commerce describes itself as a family-run New York agency and says clients get direct access to its co-founders, Victoria and Cesar, from day one. It builds, migrates and grows Shopify and Shopify Plus stores for DTC brands doing $1M to $5M. It says it ships stores in 4 to 8 weeks and that every migration includes a plan to keep search rankings and one-to-one redirect mapping. It also sells SEO for AI search, paid ads and ongoing support. Its site shows 178 reviews from Shopify merchants.',
     bestFor: 'Founder-led DTC brands that want to deal directly with the two people who run the agency.',
     ask: 'What the 4 to 8 week timeline covers, and how it changes if your migration includes subscriptions or years of order history.',
   },
@@ -114,7 +115,7 @@ const FIRMS: Firm[] = [
     type: 'Design-led Shopify builds, migrations, wholesale and point of sale',
     clients: 'DTC and retail-first brands in beauty, wellness, food and beverage, packaged goods and specialty retail',
     tools: 'Shopify and Shopify Plus, point of sale, Klaviyo',
-    what: 'Solo Media Group calls itself a senior design and development studio for commerce brands. It says it has worked with 500+ Shopify merchants and is strongest with brands that sell across direct-to-consumer, retail, wholesale and point of sale. One team handles strategy, design, engineering and testing, and its site says you work with the same team throughout. Its Shopify directory profile shows a 5.0 rating from 38 reviews.',
+    what: 'Solo Media Group calls itself a senior design and development studio for commerce brands. It says it has worked with 500+ Shopify merchants and is strongest with brands that sell across direct-to-consumer, retail, wholesale and point of sale. One team handles strategy, design, engineering and testing, and its site says you work with the same team throughout. Its Shopify directory profile gives an estimated team size of 51 to 200 people and says it has been a partner since 2018.',
     bestFor: 'Brands that sell online, in shops and wholesale and want one studio for design and build.',
     ask: 'Which named people would be on your project, and for a client whose online store, shops and wholesale all run on Shopify.',
   },
@@ -156,7 +157,7 @@ const FIRMS: Firm[] = [
     directory: 'https://www.shopify.com/partners/directory/partner/command-c',
     tier: 'Premier',
     group: 'Mid-market and enterprise replatforming',
-    based: 'New York and North Carolina, per its site. Its Shopify directory profile gives Carrboro, North Carolina. Women-owned, since 2004',
+    based: 'North Carolina, per its site. Its Shopify directory profile gives Carrboro, North Carolina. Women-owned, since 2004',
     type: 'Enterprise migrations and long-term development partnerships',
     clients: 'Eight-figure DTC brands; its site describes brands doing $10M to $75M in revenue',
     tools: 'Shopify Plus, BigCommerce and Magento; ERP, third-party warehouse and fulfillment integrations',
@@ -175,7 +176,7 @@ const FIRMS: Firm[] = [
     type: 'Enterprise replatforms, systems integration and headless builds',
     clients: 'Omnichannel brands doing $50M to $2B in revenue',
     tools: 'Shopify Plus; ERP, order management and CRM integrations; composable, headless architecture',
-    what: 'Anatta says it works with omnichannel brands doing $50M to $2B in revenue. It specializes in complex replatforms, systems integration and retention engineering, and says storefront theming is outside its focus. It says it has moved $3.14B+ in GMV, meaning total sales value, to Shopify since 2008. Its delivery runs on what it calls agentic delivery: AI agents plan, build and test, and its architects approve every step that has a business consequence. It publishes prices for two short diagnostics (see the price section below).',
+    what: 'Anatta says it works with omnichannel brands doing $50M to $2B in revenue. It specializes in complex replatforms, systems integration and retention engineering, and says storefront theming is outside its focus. It says it has migrated $4B+ in GMV, meaning total sales value, to Shopify since 2008. Its delivery runs on what it calls agentic delivery: AI agents plan, build and test, and its architects approve every step that has a business consequence. It publishes prices for two short diagnostics (see the price section below).',
     bestFor: 'Large omnichannel brands that want a written answer on whether to migrate before they commit.',
     ask: 'Which parts of your build its AI agents would carry out, and which named architect approves each step.',
   },
@@ -189,9 +190,9 @@ const FIRMS: Firm[] = [
     based: 'Chicago, Illinois (8770 West Bryn Mawr Ave)',
     type: 'B2B-focused Shopify builds for manufacturers, distributors and wholesalers',
     clients: 'Manufacturers, distributors and wholesalers; it names Kooks Headers, ULE Group and Canon Medical Systems',
-    tools: 'Shopify B2B and Shopify Plus; its directory profile names NetSuite, Dynamics, Acumatica, Epicor, Infor and Sage',
-    erp: 'NetSuite, Dynamics, Acumatica, Epicor, Infor, Sage',
-    what: 'Uncap says it plans, builds and runs B2B commerce for manufacturers, distributors and wholesalers: company pricing, net terms, quoting, quick reordering and the ERP connection. Denis Dyli founded it in 2013 and still leads solutions work. It reports 380+ storefronts launched and a team of 22, and it has its own apps for quotes, parts diagrams and vehicle fitment. Most projects start with a fixed-price plan called Uncap Blueprint (see the price section below). It says a full B2B replatform with ERP integration typically runs 14 to 18 weeks.',
+    tools: 'Shopify B2B and Shopify Plus; its site names Epicor, Infor, Microsoft Dynamics, NetSuite, Sage, SAP and Acumatica',
+    erp: 'Epicor, Infor, Microsoft Dynamics, NetSuite, Sage, SAP, Acumatica',
+    what: 'Uncap says it plans, builds and runs B2B commerce for manufacturers, distributors and wholesalers: company pricing, net terms, quoting, quick reordering and the ERP connection. Denis Dyli founded it in 2013 and still leads solutions work. It reports 380+ storefronts launched and a team of 22, and it has five apps of its own, including ones for quotes, parts diagrams and vehicle fitment. Most projects start with a fixed-price plan called Uncap Blueprint, and it now publishes a typical build range (see the price section below). It says a migration from another platform typically takes 10 to 16 weeks.',
     bestFor: 'Manufacturers and distributors whose main online problem is B2B ordering tied to an ERP.',
     ask: 'Whether you need Shopify Plus at all. Its own page says Plus is not always the answer for B2B.',
   },
@@ -206,8 +207,8 @@ const FIRMS: Firm[] = [
     based: 'Red Hook, New York (headquarters), with offices in the UK, Helsinki and Tirana',
     type: 'B2B and DTC in one Shopify store, migrations and ERP integration',
     clients: 'Mid-market and enterprise brands; its client stories include Regal Cinemas and Sarris Candies',
-    tools: 'Shopify Plus, Hydrogen, NetSuite; its site lists 170+ integrations and 44 platforms it migrates from',
-    erp: 'NetSuite, Microsoft Dynamics 365, Acumatica, QuickBooks and Xero, among 170+ listed integrations',
+    tools: 'Shopify Plus, Hydrogen; its site lists NetSuite, SAP, Microsoft Dynamics 365, Acumatica, QuickBooks, Xero, ShipBob and ShipStation integrations',
+    erp: 'NetSuite, SAP, Microsoft Dynamics 365, Acumatica, QuickBooks and Xero',
     what: 'Shero Commerce was founded in 2010 by Beth and Gentian Shero. It says it helps mid-market and enterprise brands migrate to, optimize and scale on Shopify, and its site is organized around hard cases: B2B and DTC in one store, ERP, order and warehouse system integrations, and multi-brand or international operations. It reports 65+ team members, 500+ projects delivered and 98% client retention, and offers a B2B readiness audit.',
     bestFor: 'Brands that sell wholesale and retail from one store and have an ERP that must stay in sync.',
     ask: 'How it would model your price lists and customer accounts in Shopify before any build starts.',
@@ -241,7 +242,7 @@ const FIRMS: Firm[] = [
     clients: 'Enterprise and challenger brands in fashion, technology, health and beauty, industrial and manufacturing',
     tools: 'Shopify Plus; its own Unified Commerce Suite; Magento to Shopify Plus migrations',
     erp: 'Lists ERP work as a service; no ERP is named on the pages we read',
-    what: 'BlueSwitch says it has more than 25 years in ecommerce and over a decade on Shopify, with a 100% in-house team. It specializes in complex builds and replatforming for B2B and D2C brands. It has built a Unified Commerce Suite, a set of B2B add-ons for checkout, onboarding, ordering and inventory, so a wholesale build does not start from scratch. Its Shopify directory profile shows a 4.9 rating from 54 reviews.',
+    what: 'BlueSwitch says it has more than 25 years in ecommerce and over a decade on Shopify, with a 100% in-house team. It specializes in complex builds and replatforming for B2B and D2C brands. It has built a Unified Commerce Suite, a set of B2B add-ons for checkout, onboarding, ordering and inventory, so a wholesale build does not start from scratch.',
     bestFor: 'B2B brands that want ready-made wholesale modules on top of Shopify.',
     ask: 'Which Unified Commerce Suite modules your build would use, and what happens to them if you change agency.',
   },
@@ -252,7 +253,7 @@ const FIRMS: Firm[] = [
     directory: 'https://www.shopify.com/partners/directory/partner/ecommerce-partners4',
     tier: 'Select',
     group: 'B2B and wholesale',
-    based: 'Tenafly, New Jersey',
+    based: 'Tenafly, New Jersey, per its site. Its Shopify directory profile gives Englewood as its primary location',
     type: 'Shopify Plus development, B2B portals and replatforming for mid-sized brands',
     clients: 'Manufacturers, distributors and brands selling wholesale alongside retail, typically $3M or more a year',
     tools: 'Shopify Plus and BigCommerce; ERP integrations including AS400; its own B2B app on the Shopify App Store',
@@ -309,21 +310,23 @@ const TIERS: { tier: string; newRevenue: string; existingRevenue: string; mercha
 
 // Counted in the Shopify Partner Directory on 11 Oct 2026 with the location
 // filter set to United States (the result line reads "Showing 1 - 16 of N partners").
+// By 29 Nov 2026 Shopify had redesigned the directory and these filter links
+// redirect to the directory home, so the sources point there and the counts stay dated.
 const DIRECTORY_COUNTS: { tier: string; count: string; source: string }[] = [
-  { tier: 'Platinum', count: '55', source: 'https://www.shopify.com/partners/directory/services?partnerTiers=tier_platinum&locationCodes=loc-us' },
-  { tier: 'Premier', count: '49', source: 'https://www.shopify.com/partners/directory/services?partnerTiers=tier_premier&locationCodes=loc-us' },
-  { tier: 'Plus', count: '304', source: 'https://www.shopify.com/partners/directory/services?partnerTiers=tier_plus&locationCodes=loc-us' },
-  { tier: 'Select', count: '443', source: 'https://www.shopify.com/partners/directory/services?partnerTiers=tier_select&locationCodes=loc-us' },
-  { tier: 'All partners listed for the United States', count: '1,310', source: 'https://www.shopify.com/partners/directory/services?locationCodes=loc-us' },
+  { tier: 'Platinum', count: '55', source: DIRECTORY_URL },
+  { tier: 'Premier', count: '49', source: DIRECTORY_URL },
+  { tier: 'Plus', count: '304', source: DIRECTORY_URL },
+  { tier: 'Select', count: '443', source: DIRECTORY_URL },
+  { tier: 'All partners listed for the United States', count: '1,310', source: DIRECTORY_URL },
 ];
 
-// Published prices, copied from each firm's own page on 11 Oct 2026.
+// Published prices, copied from each firm's own page on 11 Oct 2026 and re-checked 29 Nov 2026.
 // These are the firms' own figures, not FactoryJet prices. Build and project
 // figures only: rates for ongoing work are deliberately left out.
 const PRICES: { firm: string; figure: string; source: string }[] = [
   {
     firm: 'Uncap',
-    figure: 'Uncap Blueprint, a fixed-price $7,500 plan covering architecture, an ERP integration roadmap and a replatforming risk assessment. The build that follows is fixed scope',
+    figure: 'Uncap Blueprint, a fixed-price $7,500 plan delivered in four weeks and credited toward the build. The build that follows, Uncap Commerce, is fixed scope and typically $25,000 to $150,000, quoted after a scoping call',
     source: 'https://www.uncap.com/shopify-agency',
   },
   {
@@ -348,7 +351,8 @@ const PRICES: { firm: string; figure: string; source: string }[] = [
   },
 ];
 
-// Shopify Help Center, "Shopify Plus plan". Opened on 11 Oct 2026.
+// Shopify Help Center, "Shopify Plus plan". Opened on 11 Oct 2026, re-checked 29 Nov 2026.
+const B2B_PLANS_URL = 'https://help.shopify.com/en/manual/b2b/getting-started/plan-features';
 const PLUS_HELP_URL = 'https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/shopify-plus-plan';
 const SHOPIFY_PRICING_URL = 'https://www.shopify.com/pricing';
 const PLUS_FACTS: { item: string; detail: string }[] = [
@@ -370,7 +374,7 @@ const tierCount = (t: string): number => FIRMS.filter((f) => f.group !== 'Us' &&
 const FAQS: FAQItem[] = [
   {
     q: 'What are the best Shopify Plus agencies in the US?',
-    a: 'It depends on what you sell. For a store connected to an ERP, QuickBooks and AI agents, FactoryJet. For consumer brands, look at Barrel, Avex, Blackbelt Commerce and Solo Media Group. For a mid-market or enterprise move to Shopify Plus, Domaine, Netalico, Command C and Anatta. For B2B and wholesale, Uncap, Shero Commerce, SDG, BlueSwitch and ECommerce Partners. We read every firm on its own site and in the Shopify partner directory on 11 October 2026.',
+    a: 'It depends on what you sell. For a store connected to an ERP, QuickBooks and AI agents, FactoryJet. For consumer brands, look at Barrel, Avex, Blackbelt Commerce and Solo Media Group. For a mid-market or enterprise move to Shopify Plus, Domaine, Netalico, Command C and Anatta. For B2B and wholesale, Uncap, Shero Commerce, SDG, BlueSwitch and ECommerce Partners. We read every firm on its own site and in the Shopify partner directory on 11 October 2026 and re-checked them on 29 November 2026.',
   },
   {
     q: 'Which agency can build a B2B wholesale portal on Shopify Plus?',
@@ -394,7 +398,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'How much does it cost to hire a Shopify expert?',
-    a: 'It depends on the job. CartCoders, a Shopify agency, puts a full custom store build at $8,000 to $35,000 and a Shopify Plus store at $40,000 to $120,000 or more in its 2026 cost guide. On this list, ECommerce Partners says its Plus builds typically run $40,000 to $300,000+ depending on complexity, Uncap publishes a fixed $7,500 for its planning step and Anatta $2,500 for a five-day migration audit. FactoryJet quotes a fixed price in writing after a short scoping call.',
+    a: 'It depends on the job. CartCoders, a Shopify agency, puts a full custom store build at $8,000 to $35,000 and a Shopify Plus store at $40,000 to $120,000 or more in its 2026 cost guide. On this list, ECommerce Partners says its Plus builds typically run $40,000 to $300,000+ depending on complexity, Uncap publishes a fixed $7,500 for its planning step and says its builds typically run $25,000 to $150,000, and Anatta publishes $2,500 for a five-day migration audit. FactoryJet quotes a fixed price in writing after a short scoping call.',
   },
   {
     q: 'How much does Shopify Plus cost?',
@@ -402,7 +406,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'What does Shopify Plus include?',
-    a: 'The Shopify help page lists 9 expansion stores, unlimited staff accounts, Shopify Functions for custom logic, checkout customization, up to 25 headless storefronts built with Hydrogen, the first 20 POS Pro locations and up to 100 themes. For B2B it adds unlimited catalogs, catalogs assigned directly to companies and locations, deposits, partial payments and payment requests per fulfillment. We read the page on 11 October 2026.',
+    a: 'The Shopify help page lists 9 expansion stores, unlimited staff accounts, Shopify Functions for custom logic, checkout customization, up to 25 headless storefronts built with Hydrogen, the first 20 POS Pro locations and up to 100 themes. For B2B it adds unlimited catalogs, catalogs assigned directly to companies and locations, deposits, partial payments and payment requests per fulfillment. We read the page on 11 October 2026 and again on 29 November 2026.',
   },
   {
     q: 'Is Shopify Plus worth it?',
@@ -410,11 +414,11 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'What is a Shopify Plus Partner?',
-    a: 'It was the name of the Shopify program for agencies that served Plus merchants. The Shopify help page says that program ended in December 2024. Today every agency sits in one Shopify Partner Program with five tiers: Registered, Select, Plus, Premier and Platinum. So a Plus partner now means a firm on the third tier of five. A Shopify Plus agency is any firm that builds stores on the Shopify Plus plan.',
+    a: 'It was the name of an older Shopify program for agencies that served Plus merchants. Today every agency sits in one Shopify Partner Program. Until 31 December 2026 it has five tiers: Registered, Select, Plus, Premier and Platinum, so a Plus partner means a firm on the third tier of five. The Shopify help page says Select, Plus and Premier retire on 1 January 2027. A Shopify Plus agency is any firm that builds stores on the Shopify Plus plan.',
   },
   {
     q: 'What are the Shopify partner tiers?',
-    a: 'The Shopify Q4 2026 tiering guide lists five: Registered, Select, Plus, Premier and Platinum. Registered is the starting point. The other four are earned through commercial impact, measured as revenue from merchants a partner refers or supports plus the number of new merchants it brings. Platinum needs at least $5,000,000 in new referral and co-sell revenue or $25,000,000 in existing merchant revenue, and at least six new Plus or Enterprise merchants. Tiers update every quarter.',
+    a: 'The Shopify Q4 2026 tiering guide lists five: Registered, Select, Plus, Premier and Platinum. Registered is the starting point. The other four are earned through commercial impact, measured as revenue from merchants a partner refers or supports plus the number of new merchants it brings. Platinum needs at least $5,000,000 in new referral and co-sell revenue or $25,000,000 in existing merchant revenue, and at least six new Plus or Enterprise merchants. From 1 January 2027 the Shopify help page lists new tiers, Silver, Gold, Platinum and Diamond, based on the sales of the shops a partner launched, and they update daily.',
   },
   {
     q: 'Is a Shopify Platinum partner always the best choice?',
@@ -422,7 +426,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'How do I check the partner tier of a Shopify agency?',
-    a: 'Search for the agency in the Shopify partner directory at shopify.com/partners/directory. The profiles we read show the tier, primary location, services and client reviews. Shopify updates tiers on the first day of January, April, July and October, so a badge on an agency site can be out of date. Each of the other 13 profiles on this page links to the directory listing we read on 11 October 2026.',
+    a: 'Search for the agency in the Shopify partner directory at shopify.com/partners/directory. The profiles we read on 29 November 2026 show the tier, primary location, estimated team size, year the firm became a partner, services and featured clients. Tiers change, and the new 2027 tiers update daily, so a badge on an agency site can be out of date. Each of the other 13 profiles on this page links to the directory listing we read.',
   },
   {
     q: 'How many Shopify Platinum partners are there in the US?',
@@ -430,19 +434,19 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'Do I need Shopify Plus for B2B wholesale?',
-    a: 'Not always. The Shopify help page says Shopify B2B is available on all plans, and the Shopify pricing page shows up to 3 catalogs on the plans below Plus. Plus adds unlimited catalogs, catalogs assigned directly to companies and locations, deposits, partial payments and payment requests per fulfillment. A few price lists and standard payment terms can run on a lower plan. Many customer-specific price lists, or deposits on orders, point to Plus.',
+    a: 'Not always. The Shopify B2B help page says B2B runs on the Basic, Grow, Advanced and Plus plans, with up to 3 active catalog assignments below Plus. Plus adds unlimited catalogs, catalogs assigned directly to companies and locations, deposits, partial payments and payment requests per fulfillment. A few price lists and standard payment terms can run on a lower plan. Many customer-specific price lists, or deposits on orders, point to Plus.',
   },
   {
     q: 'How long does a Shopify Plus build or migration take?',
-    a: 'Timelines that firms publish, read on 11 October 2026: Blackbelt Commerce says it ships Shopify and Shopify Plus stores in 4 to 8 weeks. Uncap says a packaged B2B build launches in about 90 days and a full B2B replatform with ERP integration runs 14 to 18 weeks. FactoryJet says a focused Plus build usually runs 5 to 8 weeks and a full replatform or headless build 8 to 14 weeks. More systems and messier data add time.',
+    a: 'Timelines that firms publish, read on 11 October 2026: Blackbelt Commerce says it ships Shopify and Shopify Plus stores in 4 to 8 weeks. Uncap says a standard mid-market build launches in about 90 days and a migration from another platform typically takes 10 to 16 weeks. FactoryJet says a focused Plus build usually runs 5 to 8 weeks and a full replatform or headless build 8 to 14 weeks. More systems and messier data add time.',
   },
   {
     q: 'Which Shopify Plus agency is best for a Magento or BigCommerce migration?',
-    a: 'Several firms here name those moves. Netalico replatforms brands from BigCommerce and Magento with full URL mapping and SEO audits before and after. Domaine says it has run 150+ migrations to Shopify, including from Salesforce Commerce Cloud and Adobe Commerce. Shero Commerce lists 44 platforms it migrates from. Command C writes a technical roadmap before any migration. FactoryJet migrates from Adobe Commerce, BigCommerce, WooCommerce and Salesforce Commerce Cloud.',
+    a: 'Several firms here name those moves. Netalico replatforms brands from BigCommerce and Magento with full URL mapping and SEO audits before and after. Domaine says it has run 150+ migrations to Shopify, including from Salesforce Commerce Cloud and Adobe Commerce. Shero Commerce has migration pages for moves from Magento, BigCommerce and other platforms. Command C writes a technical roadmap before any migration. FactoryJet migrates from Adobe Commerce, BigCommerce, WooCommerce and Salesforce Commerce Cloud.',
   },
   {
     q: 'Which Shopify Plus agency connects the store to an ERP like NetSuite?',
-    a: 'Look for named systems. Uncap names NetSuite, Dynamics, Acumatica, Epicor, Infor and Sage. SDG names NetSuite, Acumatica and Microsoft Dynamics 365. Shero Commerce lists NetSuite among 170+ integrations. Anatta connects ERP, order management and CRM systems for large brands. FactoryJet connects Shopify to NetSuite, Odoo, SAP Business One, ERPNext and QuickBooks. Ask each firm which records sync, in which direction and how often.',
+    a: 'Look for named systems. Uncap names Epicor, Infor, Microsoft Dynamics, NetSuite, Sage, SAP and Acumatica. SDG names NetSuite, Acumatica and Microsoft Dynamics 365. Shero Commerce lists NetSuite, SAP, Microsoft Dynamics 365 and Acumatica. Anatta connects ERP, order management and CRM systems for large brands. FactoryJet connects Shopify to NetSuite, Odoo, SAP Business One, ERPNext and QuickBooks. Ask each firm which records sync, in which direction and how often.',
   },
   {
     q: 'Which Shopify Plus agency integrates Shopify with QuickBooks?',
@@ -458,7 +462,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'Which Shopify Plus agencies publish their prices?',
-    a: 'Few do. On the pages we read on 11 October 2026, Uncap publishes a fixed $7,500 for its Blueprint planning step, Anatta publishes $2,500 for a five-day migration audit and $5,000 for a redesign diagnostic, and ECommerce Partners says its Plus builds typically run from $40,000 to $300,000+ by complexity. Command C and Blackbelt Commerce show budget bands on their enquiry forms. FactoryJet quotes a fixed price in writing after a short scoping call.',
+    a: 'Few do. On the pages we re-checked on 29 November 2026, Uncap publishes a fixed $7,500 for its Blueprint planning step and a typical build range of $25,000 to $150,000, Anatta publishes $2,500 for a five-day migration audit and $5,000 for a redesign diagnostic, and ECommerce Partners says its Plus builds typically run from $40,000 to $300,000+ by complexity. Command C and Blackbelt Commerce show budget bands on their enquiry forms. FactoryJet quotes a fixed price in writing after a short scoping call.',
   },
   {
     q: 'Can a Shopify Plus agency add AI agents to my store?',
@@ -466,11 +470,11 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'Who is the best Shopify developer?',
-    a: 'For a single developer, start in the Shopify partner directory, which lists freelancers as well as agencies and shows client reviews on each profile. For a Shopify Plus project, ask which team has built your kind of store. A manufacturer or distributor should talk to a B2B firm such as Uncap or Shero Commerce. A consumer brand should talk to a design-led firm such as Barrel or Avex.',
+    a: 'For a single developer, start in the Shopify partner directory, which lists freelancers as well as agencies and shows the tier, estimated team size and featured clients on each profile. For a Shopify Plus project, ask which team has built your kind of store. A manufacturer or distributor should talk to a B2B firm such as Uncap or Shero Commerce. A consumer brand should talk to a design-led firm such as Barrel or Avex.',
   },
   {
     q: 'What famous brands use Shopify Plus agencies?',
-    a: 'Agencies on this list name these clients on their own sites: Oatly and Big Green Egg (Netalico), Mattel, Glossier and Everlane (SDG), McCormick and Cabot Creamery (Barrel), AriZona Beverages, FILA and Equinox (Avex), Canon Medical Systems (Uncap) and Regal Cinemas (Shero Commerce). Each name is the agency claim as we read it on 11 October 2026. Ask what the agency did for the brand and when.',
+    a: 'Agencies on this list name these clients on their own sites: Oatly and Big Green Egg (Netalico), Mattel, Glossier and Everlane (SDG), McCormick and Cabot Creamery (Barrel), AriZona Beverages, FILA and Equinox (Avex), Canon Medical Systems (Uncap) and Regal Cinemas (Shero Commerce). Each name is the agency claim as we read it on 29 November 2026. Ask what the agency did for the brand and when.',
   },
   {
     q: 'What is the difference between a Shopify agency and a Shopify Plus agency?',
@@ -497,7 +501,7 @@ export const post: BlogPost = {
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Oct 11, 2026',
-  dateModified: 'Nov 18, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '25 min read',
   imageUrl: `${IMG}/hero.webp`,
   imageAlt:
@@ -508,11 +512,11 @@ export const post: BlogPost = {
   },
   keyTakeaways: [
     'No single Shopify Plus agency is best for every US brand. Match the firm to what you sell: consumer goods, a mid-market replatform, or B2B wholesale tied to an ERP.',
-    'Every fact about every firm was read on its own website and its Shopify partner directory profile on 11 October 2026. Nobody paid to be listed. FactoryJet wrote this list and lists itself first; the order of the others is not a ranking.',
-    'Shopify ended the Plus Partner program in December 2024. Today there are five partner tiers, and the Shopify tiering guide says only commercial activity is evaluated in 2026. A tier tells you about scale and leaves fit for you to check.',
+    'Every fact about every firm was read on its own website and its Shopify partner directory profile on 11 October 2026 and re-checked on 29 November 2026. Nobody paid to be listed. FactoryJet wrote this list and lists itself first; the order of the others is not a ranking.',
+    'Shopify replaced its old Plus Partner program with one Partner Program. It has five tiers in 2026, and the Shopify tiering guide says only commercial activity is evaluated this year. From 1 January 2027 the tiers become Registered, Silver, Gold, Platinum and Diamond. A tier tells you about scale and leaves fit for you to check.',
     'On 11 October 2026 the Shopify directory showed 55 Platinum, 49 Premier, 304 Plus and 443 Select partners with the United States filter on.',
-    'Three of the 13 other firms publish prices: Uncap ($7,500 planning step), Anatta ($2,500 migration audit) and ECommerce Partners (Plus builds from $40,000 to $300,000+ by complexity).',
-    'You do not always need Shopify Plus for wholesale. The Shopify help page says B2B is available on all plans, and Plus adds unlimited catalogs, deposits and partial payments.',
+    'Three of the 13 other firms publish prices: Uncap ($7,500 planning step, builds typically $25,000 to $150,000), Anatta ($2,500 migration audit) and ECommerce Partners (Plus builds from $40,000 to $300,000+ by complexity).',
+    'You do not always need Shopify Plus for wholesale. The Shopify B2B help page says B2B runs on the Basic, Grow, Advanced and Plus plans, and Plus adds unlimited catalogs, deposits and partial payments.',
   ],
   faqs: FAQS,
   content: (
@@ -530,7 +534,7 @@ export const post: BlogPost = {
               description: META_DESCRIPTION,
               inLanguage: 'en-US',
               datePublished: '2026-10-11',
-              dateModified: '2026-11-18',
+              dateModified: '2026-11-29',
               isPartOf: { '@type': 'WebSite', '@id': 'https://factoryjet.com/#website', url: 'https://factoryjet.com' },
               publisher: { '@id': 'https://factoryjet.com/#organization' },
               about: { '@type': 'Thing', name: 'Shopify Plus agencies for brands in the United States' },
@@ -559,10 +563,13 @@ export const post: BlogPost = {
       <div id="answer-first" className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-6 not-prose">
         <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">The short answer</p>
         <p className="text-gray-800 leading-relaxed mb-3">
+          The best Shopify Plus agencies for US brands are FactoryJet, Uncap, Domaine, Barrel and Shero Commerce. FactoryJet, a registered Shopify Partner, builds the Plus store, its QuickBooks or ERP connection and AI agents for order work as one fixed-price project. Uncap suits B2B, Domaine large migrations, Barrel packaged goods and Shero Commerce wholesale with retail.
+        </p>
+        <p className="text-gray-800 leading-relaxed mb-3">
           No single Shopify Plus agency is best for every US brand. Match the firm to what you sell. For a store tied to an ERP, QuickBooks and AI agents, FactoryJet. For consumer brands, Barrel, Avex, Blackbelt Commerce or Solo Media Group. For mid-market replatforms, Domaine, Netalico, Command C or Anatta. For B2B wholesale, Uncap, Shero Commerce, SDG, BlueSwitch or ECommerce Partners.
         </p>
         <p className="text-gray-800 leading-relaxed mb-3">
-          We read all 14 firms on their own websites on 11 October 2026, and the other 13 in Shopify&rsquo;s partner directory as well: where each is based, what it builds, which systems it names, its partner tier and any price it publishes. Nobody paid to be listed. FactoryJet wrote this list and lists itself first. The order of the other 13 is not a ranking.
+          We read all 14 firms on their own websites on 11 October 2026, and the other 13 in Shopify&rsquo;s partner directory as well, then re-checked every firm on 29 November 2026: where each is based, what it builds, which systems it names, its partner tier and any price it publishes. Nobody paid to be listed. FactoryJet wrote this list and lists itself first. The order of the other 13 is not a ranking.
         </p>
         <p className="text-gray-800 leading-relaxed">
           If you are short on time, <a href="/contact" className={link}>send us what you sell and the systems you run</a> and the founder will tell you which kind of firm fits your project.
@@ -619,7 +626,7 @@ export const post: BlogPost = {
         <li><strong>Start with what buyers ask.</strong> The three questions are in buyers&rsquo; own words. &ldquo;Shopify Plus agencies&rdquo; alone gets 590 US Google searches a month (DataForSEO, October 2026). Google showed an AI answer for it and for six related searches when we checked on 11 October.</li>
         <li><strong>Read the lists assistants cite.</strong> We read ten of the most cited lists to see who gets named and what is missing. We did not copy them.</li>
         <li><strong>Keep only US agencies.</strong> Every other firm shows a US base on its own site or in its Shopify directory profile.</li>
-        <li><strong>Read two sources for each firm.</strong> The firm&rsquo;s own pages say what it builds and who it suits. Shopify&rsquo;s partner directory gives its tier, primary location and review count. We opened both on 11 October 2026.</li>
+        <li><strong>Read two sources for each firm.</strong> The firm&rsquo;s own pages say what it builds and who it suits. Shopify&rsquo;s partner directory gives its tier, primary location and estimated team size. We opened both on 11 October 2026 and again on 29 November 2026.</li>
         <li><strong>Report claims as claims.</strong> Project counts, client names and revenue figures are each firm&rsquo;s own, and we say so.</li>
         <li><strong>No scores we cannot prove.</strong> We have not hired these firms, so there are no star ratings of our own. We tell you who each one suits and one question worth asking it.</li>
         <li><strong>Prices only from the firm.</strong> Where a firm publishes a project price on its own site, we quote it and link the page. We never guess another company&rsquo;s price.</li>
@@ -627,7 +634,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">What a Shopify partner tier tells you</h2>
       <p className="mb-4">
-        Many agency sites still say &ldquo;Shopify Plus Partner&rdquo;. <a href={PARTNER_HELP_URL} className={link} rel="noopener" target="_blank">Shopify&rsquo;s help page</a> says the Plus Partner program ended in December 2024 and the Shopify Experts name in December 2023. Today there is one Shopify Partner Program with five tiers: Registered, Select, Plus, Premier and Platinum. Plus is the third of the five.
+        Many agency sites still say &ldquo;Shopify Plus Partner&rdquo;. That name comes from an older Shopify program. Today there is one Shopify Partner Program, and in 2026 it has five tiers: Registered, Select, Plus, Premier and Platinum. Plus is the third of the five. <a href={PARTNER_HELP_URL} className={link} rel="noopener" target="_blank">Shopify&rsquo;s help page</a>, read on 29 November 2026, says the Select, Plus and Premier tiers retire on 1 January 2027. From then the tiers are Registered, Silver, Gold, Platinum and Diamond, set by the sales of the shops a partner launched or transferred and the number of those shops, and they update daily.
       </p>
       <p className="mb-4">
         Shopify&rsquo;s <a href={TIER_GUIDE_URL} className={link} rel="noopener" target="_blank">Q4 2026 tiering guide</a> sets out how a partner moves up. Registered is the starting point. Every other tier is earned through commercial impact, which Shopify measures in three ways.
@@ -661,7 +668,7 @@ export const post: BlogPost = {
         In plain words, a tier shows how much Shopify business a partner brings in and keeps. That is a fair sign of scale. It does not show whether a firm has built a store like yours or connected the systems you run, so check the tier first and the work second.
       </p>
       <p className="mb-4">
-        On 11 October 2026 we counted the firms at each tier in <a href={DIRECTORY_URL} className={link} rel="noopener" target="_blank">Shopify&rsquo;s partner directory</a>, with the location filter set to the United States.
+        On 11 October 2026 we counted the firms at each tier in <a href={DIRECTORY_URL} className={link} rel="noopener" target="_blank">Shopify&rsquo;s partner directory</a>, with the location filter set to the United States. Shopify has since redesigned the directory, and on 29 November 2026 those filtered views no longer opened, so these counts are the October snapshot.
       </p>
       <div className="overflow-x-auto mb-4 not-prose">
         <table className="w-full border-collapse text-sm">
@@ -686,7 +693,7 @@ export const post: BlogPost = {
         </table>
       </div>
       <p className="mb-6">
-        Worldwide, the directory showed 141 Platinum partners on the same day. Of the 13 other firms on this page, it listed {tierCount('Platinum')} as Platinum, {tierCount('Premier')} as Premier, {tierCount('Plus')} as Plus and {tierCount('Select')} as Select. FactoryJet is a registered Shopify Partner. Each profile below gives the tier and links to the listing we read.
+        Worldwide, the directory showed 141 Platinum partners on the same day. On 29 November 2026, of the 13 other firms on this page, it listed {tierCount('Platinum')} as Platinum, {tierCount('Premier')} as Premier, {tierCount('Plus')} as Plus and {tierCount('Select')} as Select. FactoryJet is a registered Shopify Partner. Each profile below gives the tier and links to the listing we read.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">The best Shopify Plus agencies for US brands, profiled</h2>
@@ -791,7 +798,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">What these agencies publish about price</h2>
       <p className="mb-4">
-        Most firms on this list quote after a call. On the pages we read on 11 October 2026, three of the 13 other firms publish project figures and two more show budget bands on their enquiry forms. We copied them exactly. They are each firm&rsquo;s own figures. They are not FactoryJet prices or a market survey. Check the source before you rely on them, because firms change prices.
+        Most firms on this list quote after a call. On the pages we re-checked on 29 November 2026, three of the 13 other firms publish project figures and two more show budget bands on their enquiry forms. We copied them exactly. They are each firm&rsquo;s own figures. They are not FactoryJet prices or a market survey. Check the source before you rely on them, because firms change prices.
       </p>
       <div className="overflow-x-auto mb-4 not-prose">
         <table className="w-full border-collapse text-sm">
@@ -799,7 +806,7 @@ export const post: BlogPost = {
             <tr className="bg-gray-800 text-white">
               <th className="p-3 text-left border border-gray-700">Firm</th>
               <th className="p-3 text-left border border-gray-700">Published figure (USD)</th>
-              <th className="p-3 text-left border border-gray-700">Source (opened 11 Oct 2026)</th>
+              <th className="p-3 text-left border border-gray-700">Source (re-checked 29 Nov 2026)</th>
             </tr>
           </thead>
           <tbody>
@@ -816,7 +823,7 @@ export const post: BlogPost = {
         </table>
       </div>
       <p className="mb-4">
-        <strong>How to read this.</strong> Uncap and Anatta price a plan or an audit, and quote the build afterwards. ECommerce Partners gives ranges by complexity. Netalico and Solo Media Group publish rates for ongoing work on their sites; this page compares build projects, so those are left out. The other six firms show no project price on the pages we read.
+        <strong>How to read this.</strong> Uncap and Anatta price a plan or an audit, and quote the build afterwards; Uncap also gives a typical build range. ECommerce Partners gives ranges by complexity. Netalico and Solo Media Group publish rates for ongoing work on their sites; this page compares build projects, so those are left out. The other six firms show no project price on the pages we read.
       </p>
       <p className="mb-4">
         For a wider view, CartCoders, a Shopify agency, puts a typical Shopify Plus store build at $40,000 to $120,000 or more in its <a href={CARTCODERS_URL} className={link} rel="noopener" target="_blank">2026 cost guide</a>, and a full custom store on a standard plan at $8,000 to $35,000. The platform fee is separate. <a href={PLUS_HELP_URL} className={link} rel="noopener" target="_blank">Shopify&rsquo;s help page</a> lists Plus at $2,300 a month on a three-year term or $2,500 a month on a one-year term for standard setups.
@@ -831,10 +838,10 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Which agency can build a B2B wholesale portal on Shopify Plus?</h2>
       <p className="mb-4">
-        That is how one buyer put it. A wholesale portal is a private part of your store where business customers log in, see their own prices, order on payment terms and reorder quickly. Before you pick an agency, check whether you need Plus for it. Shopify&rsquo;s own pages draw the line like this, as we read them on 11 October 2026:
+        That is how one buyer put it. A wholesale portal is a private part of your store where business customers log in, see their own prices, order on payment terms and reorder quickly. Before you pick an agency, check whether you need Plus for it. Shopify&rsquo;s own pages draw the line like this, as we read them on 29 November 2026:
       </p>
       <ul className="list-disc pl-6 mb-4 space-y-2">
-        <li><strong>On every plan.</strong> <a href={PLUS_HELP_URL} className={link} rel="noopener" target="_blank">Shopify&rsquo;s help page</a> says Shopify B2B is available on all plans. The <a href={SHOPIFY_PRICING_URL} className={link} rel="noopener" target="_blank">pricing page</a> shows up to 3 catalogs on the plans below Plus. A catalog is a price list you assign to a group of buyers.</li>
+        <li><strong>On Basic, Grow and Advanced.</strong> <a href={B2B_PLANS_URL} className={link} rel="noopener" target="_blank">Shopify&rsquo;s B2B help page</a> says B2B runs on the Basic, Grow, Advanced and Plus plans, and that most B2B features, including companies, catalogs and net payment terms, work on all of them. The <a href={SHOPIFY_PRICING_URL} className={link} rel="noopener" target="_blank">pricing page</a> shows up to 3 catalogs on the plans below Plus. A catalog is a price list you assign to a group of buyers.</li>
         <li><strong>Added on Plus.</strong> Unlimited catalogs, catalogs assigned directly to companies and locations, deposits, partial payments and payment requests per fulfillment.</li>
         <li><strong>Also on Plus.</strong> 9 expansion stores, plus checkout customization with separate flows for B2B and consumer buyers in the same store.</li>
       </ul>
@@ -867,7 +874,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">What Shopify Plus includes, according to Shopify</h2>
       <p className="mb-4">
-        An agency builds on the plan. It helps to know what the plan itself gives you. These rows come from <a href={PLUS_HELP_URL} className={link} rel="noopener" target="_blank">Shopify&rsquo;s help page for the Plus plan</a>, read on 11 October 2026. Shopify notes that pricing can change.
+        An agency builds on the plan. It helps to know what the plan itself gives you. These rows come from <a href={PLUS_HELP_URL} className={link} rel="noopener" target="_blank">Shopify&rsquo;s help page for the Plus plan</a>, read on 11 October 2026 and re-checked on 29 November 2026. Shopify notes that pricing can change.
       </p>
       <div className="overflow-x-auto mb-4 not-prose">
         <table className="w-full border-collapse text-sm">
@@ -908,7 +915,7 @@ export const post: BlogPost = {
         </details>
         <details className="rounded-xl border border-gray-200 p-4">
           <summary className="font-semibold cursor-pointer">4. Check the tier yourself</summary>
-          <p className="mt-3 text-gray-700">Search for each firm in <a href={DIRECTORY_URL} className={link} rel="noopener" target="_blank">Shopify&rsquo;s partner directory</a>. The profile shows the tier, the primary location and client reviews. Tiers update every quarter, so the directory is more current than a badge on an agency site.</p>
+          <p className="mt-3 text-gray-700">Search for each firm in <a href={DIRECTORY_URL} className={link} rel="noopener" target="_blank">Shopify&rsquo;s partner directory</a>. The profile shows the tier, the primary location, an estimated team size and featured clients. Tiers change, and from 1 January 2027 they update daily, so the directory is more current than a badge on an agency site.</p>
         </details>
         <details className="rounded-xl border border-gray-200 p-4">
           <summary className="font-semibold cursor-pointer">5. Ask for a finished project like yours</summary>

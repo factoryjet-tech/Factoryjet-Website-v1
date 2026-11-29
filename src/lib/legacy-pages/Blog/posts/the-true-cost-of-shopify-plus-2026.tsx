@@ -9,7 +9,7 @@ import type { BlogPost } from '../data.types';
  * No FactoryJet prices appear on purpose.
  */
 
-const SRC_PLUS_PRICING = 'https://www.shopify.com/plus/pricing';
+const SRC_UPGRADE_GUIDE = 'https://www.shopify.com/enterprise/blog/upgrade-to-shopify-plus';
 const SRC_US_PRICING = 'https://www.shopify.com/pricing';
 const SRC_PLUS_PLAN = 'https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/shopify-plus-plan';
 const SRC_POS_PRICING = 'https://www.shopify.com/pos/pricing';
@@ -33,7 +33,7 @@ export const post: BlogPost = {
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'August 30, 2026',
-  dateModified: 'Oct 29, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '16 min read',
   imageUrl: '/blog-images/the-true-cost-of-shopify-plus-2026-hero.webp',
   meta: {
@@ -46,14 +46,14 @@ export const post: BlogPost = {
     'Shopify does not publish the variable fee rate or the revenue level where it starts, and its help center says B2B and direct-to-consumer orders carry different variable rates. Agency estimates disagree, so get your rate in writing.',
     "Card fees usually cost far more than the plan. Shopify's US pricing page lists online card rates of 2.25% + 30 cents on Plus and 2.5% + 30 cents on Advanced, and a 0.2% Shopify fee on Plus when you use a third-party payment provider.",
     'On card fees alone, Plus pays for itself against Advanced at about $760,000 a month in online standard card sales. Below that, choose Plus for the features you need, not for fee savings.',
-    'The main store and 9 expansion stores are included in the Plus fee. Each additional store costs $300 a month or a revenue share, and the first 20 POS Pro locations are included.',
+    'The main store and 9 expansion stores are included in the Plus fee, and the first 20 POS Pro locations are included. No Shopify page we read on 29 November 2026 prints a price for stores beyond the 9.',
     'B2B features are included at no extra cost on the Basic, Grow, Advanced and Plus plans. Plus adds unlimited catalogs, catalogs assigned directly to companies, deposits, partial payments and payment requests per fulfillment.',
     'US stores that accept other currencies through Shopify Payments pay a 1.5% currency conversion fee, and international cards add 1% to the online card rate.',
   ],
   faqs: [
     {
       q: 'How much does Shopify Plus cost per month in 2026?',
-      a: "In the US, Shopify Plus costs $2,300 a month on a 3-year term or $2,500 a month on a 1-year term, according to Shopify's Plus pricing page and help center. Those list prices cover standard setups and integrations. Shopify says more complex, higher-volume businesses switch to a variable platform fee based on revenue and business model, and its sales team quotes that fee.",
+      a: "In the US, Shopify Plus costs $2,300 a month on a 3-year term or $2,500 a month on a 1-year term, according to Shopify's help center and pricing page (checked 29 November 2026). Those list prices cover standard setups and integrations. Shopify says more complex, higher-volume businesses switch to a variable platform fee based on revenue and business model, and its sales team quotes that fee.",
     },
     {
       q: 'When does the Shopify Plus variable platform fee apply?',
@@ -61,7 +61,7 @@ export const post: BlogPost = {
     },
     {
       q: 'What are the credit card processing rates on Shopify Plus?',
-      a: "Shopify's US pricing page lists Shopify Payments rates on Plus of 2.25% + 30 cents for online standard cards, 2.95% + 30 cents for online premium cards and 2.3% + 10 cents in person, with 1% added for international cards. The Plus pricing page adds that card rates vary by country, so ask Shopify's sales team for the rates in each market you sell in before you sign.",
+      a: "Shopify's US pricing page lists Shopify Payments rates on Plus of 2.25% + 30 cents for online standard cards, 2.95% + 30 cents for online premium cards and 2.3% + 10 cents in person, with 1% added for international cards. Shopify's upgrade guide adds that these rates vary by country, so ask Shopify's sales team for the rates in each market you sell in before you sign.",
     },
     {
       q: 'What is the fee for using a third-party payment gateway on Shopify Plus?',
@@ -69,11 +69,11 @@ export const post: BlogPost = {
     },
     {
       q: 'How many expansion stores are included with Shopify Plus?',
-      a: "Shopify Plus includes your main store and 9 expansion stores in the monthly platform fee. Shopify's Plus pricing page says each additional store costs $300 a month or a revenue share across all stores, and each contract covers one brand, so a company with several brands needs a separate Plus contract for each. Each live expansion store also needs its own theme license.",
+      a: "Shopify Plus includes your main store and 9 expansion stores in the monthly platform fee, for international markets, separate physical locations and related purposes. Each live expansion store needs its own theme license. Shopify's former Plus pricing page listed a price for extra stores, but it now redirects to the main pricing page, and no Shopify page we read on 29 November 2026 prints one. Ask Shopify sales for the price of any store beyond the 9 and whether a second brand fits under one contract.",
     },
     {
       q: 'At what revenue does upgrading from Advanced to Shopify Plus pay for itself?',
-      a: 'On card fees alone, later than many brands expect. Plus on a 3-year term costs $1,901 a month more than Advanced billed monthly, and its online standard card rate is 0.25 points lower, so the savings cover the gap at about $760,000 a month in online card sales. With a third-party gateway, the 0.4-point fee gap lowers that to about $475,000 a month. Below those levels, buy Plus for its features.',
+      a: 'On card fees alone, later than many brands expect. Plus on a 3-year term costs $1,901 a month more than Advanced billed monthly ($399), and its online standard card rate is 0.25 points lower, so the savings cover the gap at about $760,000 a month in online card sales. With a third-party gateway, the 0.4-point fee gap lowers that to about $475,000 a month. Below those levels, buy Plus for its features.',
     },
     {
       q: 'Are B2B wholesale features included in Shopify Plus pricing?',
@@ -81,7 +81,7 @@ export const post: BlogPost = {
     },
     {
       q: 'What does a Shopify Plus build or migration cost?',
-      a: "Shopify does not charge to migrate, and its Plus pricing page tells you to budget for a Shopify Plus Partner if you need custom development. Published 2026 agency guides give a wide range: LitExtension lists $20,000 to $150,000+ for moving Magento 2 or Adobe Commerce to Plus, and Presta lists $80,000 to $150,000+ for enterprise Plus migrations. Scope, integrations and design decide where you land.",
+      a: "Shopify's help center tells you to factor in the cost of Shopify Plus Partners if you need custom development. Published 2026 agency guides give a wide range: LitExtension lists $20,000 to $200,000+ for specialized agencies or Shopify Plus experts, and Presta lists $80,000 to $150,000+ for enterprise Plus migrations. Scope, integrations and design decide where you land.",
     },
     {
       q: 'Is Shopify Plus cheaper than Adobe Commerce or Salesforce Commerce Cloud?',
@@ -89,7 +89,7 @@ export const post: BlogPost = {
     },
     {
       q: 'What hidden costs should enterprise brands budget for on Shopify Plus?',
-      a: 'For most brands the plan fee is not the biggest line. Budget for card processing, a variable platform fee if Shopify applies one, app subscriptions, theme purchases, custom development by a partner, ERP or middleware subscriptions, a tax engine if you need one, additional expansion stores at $300 a month each, and currency conversion fees if you sell in other currencies. Ask each vendor for pricing at your order volume.',
+      a: 'For most brands the plan fee is not the biggest line. Budget for card processing, a variable platform fee if Shopify applies one, app subscriptions, theme purchases, custom development by a partner, ERP or middleware subscriptions, a tax engine if you need one, any stores beyond the 9 included expansion stores, and currency conversion fees if you sell in other currencies. Ask each vendor for pricing at your order volume.',
     },
     {
       q: 'How much does Shopify charge for currency conversion?',
@@ -101,7 +101,7 @@ export const post: BlogPost = {
     },
     {
       q: 'Does Shopify publish a maximum variable platform fee?',
-      a: "No. Shopify's Plus pricing page and help center describe the variable platform fee without a published rate, threshold or cap. Some agencies publish estimates, such as Elogic's 2026 cost index, which cites a $40,000 monthly cap, but Shopify does not confirm those figures. If a cap matters to your budget, ask Shopify to put the rate and any cap in your contract.",
+      a: "No. Shopify's help center and its upgrade guide describe the variable platform fee without a published rate, threshold or cap. Some agencies publish estimates, such as Elogic's 2026 cost index, which cites a $40,000 monthly cap, but Shopify does not confirm those figures. If a cap matters to your budget, ask Shopify to put the rate and any cap in your contract.",
     },
     {
       q: 'How does Shopify Plus pricing work for B2B-only wholesale businesses?',
@@ -117,7 +117,7 @@ export const post: BlogPost = {
     },
     {
       q: 'Are there extra fees for Shopify checkout extensibility?',
-      a: "Shopify's Plus pricing page lists no other platform charges beyond the plan fee, and names custom development, theme purchases and third-party apps as the costs to budget. Checkout UI extensions on the information, shipping and payment steps are available only on Plus. Apps you install for checkout features can carry their own subscription fees, and custom extensions cost development time.",
+      a: "Shopify's help center names custom development by Shopify Plus Partners, one-time theme purchases and third-party apps as the other potential costs. Checkout UI extensions on the information, shipping and payment steps are available only on Plus. Apps you install for checkout features can carry their own subscription fees, and custom extensions cost development time.",
     },
     {
       q: 'How do Shopify POS Pro fees work on Shopify Plus?',
@@ -144,11 +144,11 @@ export const post: BlogPost = {
     <>
 
       <p className="text-lg leading-relaxed mb-6 text-gray-800">
-        When finance leaders evaluate Shopify Plus in 2026, the first number they see is the plan fee: <strong>$2,300 a month on a 3-year term or $2,500 a month on a 1-year term</strong> in the US (<a href={SRC_PLUS_PRICING} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>Shopify Plus pricing</a>). Treating that as the full cost is the most common budgeting mistake. A brand with $10 million a year in online sales on standard cards pays about $225,000 a year in Shopify Payments card fees at the Plus rate of 2.25%, plus 30 cents per order, on top of $27,600 to $30,000 in plan fees.
+        When finance leaders evaluate Shopify Plus in 2026, the first number they see is the plan fee: <strong>$2,300 a month on a 3-year term or $2,500 a month on a 1-year term</strong> in the US (<a href={SRC_PLUS_PLAN} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>Shopify Help Center</a>, checked November 29, 2026). Treating that as the full cost is the most common budgeting mistake. A brand with $10 million a year in online sales on standard cards pays about $225,000 a year in Shopify Payments card fees at the Plus rate of 2.25%, plus 30 cents per order, on top of $27,600 to $30,000 in plan fees.
       </p>
 
       <p className="text-base leading-relaxed mb-6 text-gray-700">
-        This guide breaks down every published line item on Shopify Plus in 2026, using Shopify&apos;s own pricing pages and help center, checked on September 17, 2026. Where Shopify publishes nothing, we say so. If you are leaving Magento, published cost ranges and timelines for the one-time migration project are in our <a href="/replatforming/magento-to-shopify#migration-cost" className="text-[#B23E13] underline">Magento to Shopify Plus migration cost and timeline guide</a>.
+        This guide breaks down every published line item on Shopify Plus in 2026, using Shopify&apos;s own pricing pages and help center, checked on September 17, 2026 and again on November 29, 2026. Where Shopify publishes nothing, we say so. If you are leaving Magento, published cost ranges and timelines for the one-time migration project are in our <a href="/replatforming/magento-to-shopify#migration-cost" className="text-[#B23E13] underline">Magento to Shopify Plus migration cost and timeline guide</a>.
       </p>
 
       <div className="not-prose my-8 rounded-2xl border border-[#E5DFD7] bg-[#FAFAF7] p-5 md:p-6">
@@ -238,7 +238,7 @@ export const post: BlogPost = {
         2. The Variable Platform Fee: What Shopify Publishes
       </h2>
       <p className="mb-4 text-gray-700 leading-relaxed">
-        Shopify says more complex, higher-volume businesses switch to a variable platform fee based on their revenue and business model, and its help center says B2B and direct-to-consumer orders have different variable rates. Shopify does not publish the rate, the revenue level where the fee starts, or a cap (<a href={SRC_PLUS_PRICING} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>Shopify Plus pricing</a>).
+        Shopify says more complex, higher-volume businesses switch to a variable platform fee based on their revenue and business model, and its help center says B2B and direct-to-consumer orders have different variable rates. Shopify does not publish the rate, the revenue level where the fee starts, or a cap (<a href={SRC_PLUS_PLAN} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>Shopify Help Center</a>; <a href={SRC_UPGRADE_GUIDE} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>Shopify upgrade guide</a>).
       </p>
       <p className="mb-4 text-gray-700 leading-relaxed">
         Agencies publish estimates, and they disagree. <a href={SRC_ELOGIC} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>Elogic&apos;s 2026 Replatforming Cost Index</a> says Plus fees shift to a GMV-based fee above about $800,000 a month, capped at $40,000 a month. <a href={SRC_ASK_PHILL} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>Ask Phill</a> describes the fee as 0.35% of GMV or $2,300 a month, whichever is greater. Shopify confirms neither figure.
@@ -254,7 +254,7 @@ export const post: BlogPost = {
         3. Card Processing &amp; Transaction Fees by Plan
       </h2>
       <p className="mb-4 text-gray-700 leading-relaxed">
-        Payment processing is usually a far bigger cost than the plan fee. Shopify&apos;s US pricing page lists these Shopify Payments rates and third-party transaction fees (<a href={SRC_US_PRICING} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>Shopify pricing</a>, checked September 17, 2026). The Plus pricing page notes that card rates vary by country.
+        Payment processing is usually a far bigger cost than the plan fee. Shopify&apos;s US pricing page lists these Shopify Payments rates and third-party transaction fees (<a href={SRC_US_PRICING} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>Shopify pricing</a>, checked November 29, 2026). Card rates did not change between our September and November checks, but the yearly prices of Grow and Advanced went up. Shopify&apos;s <a href={SRC_UPGRADE_GUIDE} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>upgrade guide</a> notes that card rates vary by country.
       </p>
 
       <div className="overflow-x-auto mb-4">
@@ -277,14 +277,14 @@ export const post: BlogPost = {
               <td className="border p-3 text-gray-700">2%</td>
             </tr>
             <tr className="bg-gray-50">
-              <td className="border p-3 font-semibold text-gray-900">Grow ($105/mo, or $79/mo paid yearly)</td>
+              <td className="border p-3 font-semibold text-gray-900">Grow ($105/mo, or $89/mo paid yearly)</td>
               <td className="border p-3 text-gray-700">2.7% + 30¢</td>
               <td className="border p-3 text-gray-700">3.3% + 30¢</td>
               <td className="border p-3 text-gray-700">2.5% + 10¢</td>
               <td className="border p-3 text-gray-700">1%</td>
             </tr>
             <tr className="bg-white">
-              <td className="border p-3 font-semibold text-gray-900">Advanced ($399/mo, or $299/mo paid yearly)</td>
+              <td className="border p-3 font-semibold text-gray-900">Advanced ($399/mo, or $359/mo paid yearly)</td>
               <td className="border p-3 text-gray-700">2.5% + 30¢</td>
               <td className="border p-3 text-gray-700">3.1% + 30¢</td>
               <td className="border p-3 text-gray-700">2.4% + 10¢</td>
@@ -324,27 +324,27 @@ export const post: BlogPost = {
           <tbody>
             <tr className="bg-white">
               <td className="border p-3 font-semibold text-gray-900">$1M (about 11,765 orders)</td>
-              <td className="border p-3">$32,117</td>
+              <td className="border p-3">$32,838</td>
               <td className="border p-3">$53,629</td>
-              <td className="border p-3">Plus costs $21,512 more</td>
+              <td className="border p-3">Plus costs $20,791 more</td>
             </tr>
             <tr className="bg-gray-50">
               <td className="border p-3 font-semibold text-gray-900">$5M (about 58,824 orders)</td>
-              <td className="border p-3">$146,235</td>
+              <td className="border p-3">$146,955</td>
               <td className="border p-3">$157,747</td>
-              <td className="border p-3">Plus costs $11,512 more</td>
+              <td className="border p-3">Plus costs $10,792 more</td>
             </tr>
             <tr className="bg-white">
               <td className="border p-3 font-semibold text-gray-900">$10M (about 117,647 orders)</td>
-              <td className="border p-3">$288,882</td>
+              <td className="border p-3">$289,602</td>
               <td className="border p-3">$287,894</td>
-              <td className="border p-3">Plus costs $988 less</td>
+              <td className="border p-3">Plus costs $1,708 less</td>
             </tr>
             <tr className="bg-gray-50">
               <td className="border p-3 font-semibold text-gray-900">$25M (about 294,118 orders)</td>
-              <td className="border p-3">$716,823</td>
+              <td className="border p-3">$717,543</td>
               <td className="border p-3">$678,335</td>
-              <td className="border p-3">Plus costs $38,488 less</td>
+              <td className="border p-3">Plus costs $39,208 less</td>
             </tr>
           </tbody>
         </table>
@@ -395,14 +395,14 @@ export const post: BlogPost = {
         6. Costs the Plan Fee Does Not Cover
       </h2>
       <p className="mb-4 text-gray-700 leading-relaxed">
-        Shopify&apos;s Plus pricing page names custom development by Shopify Plus Partners, one-time theme purchases and third-party apps as the costs to add (<a href={SRC_PLUS_PRICING} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>Shopify Plus pricing</a>). In practice, budget for these lines too:
+        Shopify&apos;s help center names custom development by Shopify Plus Partners, one-time theme purchases and third-party apps as other potential costs (<a href={SRC_PLUS_PLAN} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>Shopify Plus plan</a>). In practice, budget for these lines too:
       </p>
 
       <ul className="list-disc pl-6 mb-6 space-y-3 text-gray-700">
         <li><strong>Card processing:</strong> the largest line for most brands (see section 3).</li>
         <li><strong>Apps:</strong> email, reviews, search, subscriptions, support desk and tax tools each bill on their own pricing, often tied to order volume or contacts. Get quotes at your volume.</li>
         <li><strong>ERP and middleware:</strong> connector or integration platform subscriptions, plus the setup work.</li>
-        <li><strong>Extra stores:</strong> each store beyond the 9 included expansion stores costs $300 a month or a revenue share, and each live expansion store needs its own theme license.</li>
+        <li><strong>Extra stores:</strong> each live expansion store needs its own theme license, and Shopify sales quotes any store beyond the 9 included.</li>
         <li><strong>Retail:</strong> POS Pro is included for the first 20 locations on Plus. On lower plans, Shopify lists POS Pro at $89 a month per location (<a href={SRC_POS_PRICING} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>Shopify POS pricing</a>).</li>
         <li><strong>Currency conversion:</strong> 1.5% for US stores that accept other currencies through Shopify Payments (see section 9).</li>
         <li><strong>Migration or build:</strong> a one-time project cost, covered in our <a href="/replatforming/magento-to-shopify#migration-cost" className={LINK_CLASS}>Magento to Shopify Plus migration cost guide</a> and, for other platforms, in <a href="/blog/shopify-plus-migration-cost-2026" className={LINK_CLASS}>the cost of migrating to Shopify Plus</a>. To choose who does the work, see <a href="/blog/best-shopify-plus-agencies-usa-2026" className={LINK_CLASS}>which Shopify Plus agency fits your brand</a>.</li>
@@ -427,13 +427,13 @@ export const post: BlogPost = {
 
       <ol className="list-decimal pl-6 mb-6 space-y-3 text-gray-700">
         <li>
-          <strong>Fee gap:</strong> Plus on a 3-year term costs $2,300 a month. Advanced costs $399 a month billed monthly, a gap of $1,901, or $299 a month billed yearly, a gap of $2,001.
+          <strong>Fee gap:</strong> Plus on a 3-year term costs $2,300 a month. Advanced costs $399 a month billed monthly, a gap of $1,901, or $359 a month billed yearly, a gap of $1,941.
         </li>
         <li>
           <strong>Card rate gap:</strong> online standard cards cost 2.25% + 30¢ on Plus and 2.5% + 30¢ on Advanced, a difference of 0.25 percentage points.
         </li>
         <li>
-          <strong>Break-even:</strong> $1,901 divided by 0.25% is about $760,000 a month in online standard card sales, or about $9.1 million a year. Against Advanced billed yearly, it is about $800,000 a month.
+          <strong>Break-even:</strong> $1,901 divided by 0.25% is about $760,000 a month in online standard card sales, or about $9.1 million a year. Against Advanced billed yearly, it is about $776,000 a month.
         </li>
         <li>
           <strong>With a third-party gateway:</strong> the Shopify fee drops from 0.6% on Advanced to 0.2% on Plus, a 0.4-point gap, so break-even falls to about $475,000 a month.
@@ -510,7 +510,7 @@ export const post: BlogPost = {
         13. Shopify vs Shopify Plus: When the Upgrade Pays
       </h2>
       <p className="mb-4 text-gray-700 leading-relaxed">
-        The fee gap is large, so the upgrade has to earn its keep through features or card savings. This table compares the plans on the five things buyers ask about most. Feature rows come from the plan comparison on <a href={SRC_PLANS_COMPARE} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>Shopify&apos;s pricing page</a>, read on October 29, 2026. The US Plus fee comes from the <a href={SRC_PLUS_PLAN} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>Shopify Plus plan page in Shopify&apos;s help center</a>, read the same day. US prices for the lower plans are in section 3.
+        The fee gap is large, so the upgrade has to earn its keep through features or card savings. This table compares the plans on the five things buyers ask about most. Feature rows come from the plan comparison on <a href={SRC_PLANS_COMPARE} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>Shopify&apos;s pricing page</a>, read again on November 29, 2026. The US Plus fee comes from the <a href={SRC_PLUS_PLAN} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>Shopify Plus plan page in Shopify&apos;s help center</a>, read the same day. US prices for the lower plans are in section 3.
       </p>
 
       <div className="overflow-x-auto mb-4">
@@ -587,7 +587,7 @@ export const post: BlogPost = {
         <li><strong>Checkout has to change.</strong> Custom fields, payment rules by customer type or extra steps for B2B need the full checkout customization that only Plus has.</li>
         <li><strong>An ERP syncs all day.</strong> A NetSuite or Odoo connection that pushes stock and orders every few minutes can hit standard API limits; Plus lists up to 10x on select APIs.</li>
         <li><strong>The team outgrows 15 logins.</strong> Warehouse, support and wholesale staff each needing an account is a common trigger.</li>
-        <li><strong>A second market needs its own store.</strong> Plus includes up to 9 expansion stores for selling the same brand in other markets. A second brand needs its own Plus contract.</li>
+        <li><strong>A second market needs its own store.</strong> Plus includes up to 9 expansion stores for international markets and separate locations. Ask Shopify whether a second brand can share the contract.</li>
       </ul>
       <p className="mb-8 text-gray-700 leading-relaxed">
         If none of these apply and your card sales sit below the break-even, Advanced is the cheaper plan. If two or more apply, see how our <a href="/services/shopify-plus-agency" className={LINK_CLASS}>Shopify Plus agency</a> plans the move. UK brands can see how we run Plus projects there on our <a href="/uk/shopify-plus" className={LINK_CLASS}>UK Shopify Plus page</a>.

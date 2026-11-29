@@ -23,6 +23,7 @@
  */
 
 import { CLIENTS } from '@/data/clients';
+import { CLUTCH_PROFILE_URL, CLUTCH_RATING_LABEL } from '@/data/organization';
 import { ClientMark } from './ClientLogoStrip';
 
 export interface LogoBarProps {
@@ -55,6 +56,16 @@ export default function LogoBar({
             {tagline}
           </p>
         )}
+        <p className="mt-2 text-center font-fj-body text-fj-neutral-600" style={{ fontSize: '12px' }}>
+          <a
+            href={CLUTCH_PROFILE_URL}
+            target="_blank"
+            rel="noopener"
+            className="underline underline-offset-2 hover:text-[#B23E13]"
+          >
+            {CLUTCH_RATING_LABEL}
+          </a>
+        </p>
       </div>
 
       {/* Marquee track, overflow-hidden parent on section */}

@@ -47,7 +47,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'How much does an AI consultant charge per hour?',
-    a: 'Layer3 Labs, in a guide updated 9 September 2026, puts freelance AI consultants at $75 to $150 an hour, boutique agencies at $125 to $250 and enterprise firms at $250 to $500. Justin McKelvey, in a guide updated 8 October 2026, puts the same three groups at $150 to $400, $300 to $800 and $500 to $2,000. Layer3 Labs also posts its own rate, $175 to $225 an hour. Ask who will do the work before you compare two hourly rates.',
+    a: 'Layer3 Labs, in a guide updated 15 November 2026, puts freelance AI consultants at $75 to $150 an hour, boutique agencies at $125 to $250 and enterprise firms at $250 to $500. Justin McKelvey, in a guide updated 8 October 2026, puts the same three groups at $150 to $400, $300 to $800 and $500 to $2,000. Layer3 Labs also posts its own rate, $175 to $225 an hour. Ask who will do the work before you compare two hourly rates.',
   },
   {
     q: 'How much does it cost to hire an AI consultant?',
@@ -255,7 +255,7 @@ export const post: BlogPost = {
               <td className="p-3 border border-gray-200 font-semibold">Independent AI consultant, per hour</td>
               <td className="p-3 border border-gray-200">$75 to $150 (Layer3 Labs); $150 to $400 (McKelvey)</td>
               <td className="p-3 border border-gray-200">
-                <a href={SRC.layer3} target="_blank" rel="noopener noreferrer">Layer3 Labs</a>, updated 9 Sep 2026;{' '}
+                <a href={SRC.layer3} target="_blank" rel="noopener noreferrer">Layer3 Labs</a>, updated 15 Nov 2026;{' '}
                 <a href={SRC.mckelvey} target="_blank" rel="noopener noreferrer">Justin McKelvey</a>, updated 8 Oct 2026
               </td>
             </tr>
@@ -918,10 +918,10 @@ export const post: BlogPost = {
 
       <h2 id="sources">Sources</h2>
       <p className="text-sm text-gray-600">
-        All pages opened and read on 9 October 2026. Prices change, so check the source before you budget.
+        All pages opened and read on 9 October 2026. Re-checked on 29 November 2026, except Fiverr and the GSA rate tool, which our reader could not load that day. Prices change, so check the source before you budget.
       </p>
       <ul className="list-disc pl-6 space-y-1 text-sm mb-8">
-        <li><a href={SRC.layer3} target="_blank" rel="noopener noreferrer">Layer3 Labs, AI Consulting Rates and Pricing in 2026 (updated 9 September 2026)</a> and <a href={SRC.layer3Agency} target="_blank" rel="noopener noreferrer">AI Automation Agency Cost (updated 2 July 2026)</a></li>
+        <li><a href={SRC.layer3} target="_blank" rel="noopener noreferrer">Layer3 Labs, AI Consulting Rates and Pricing in 2026 (updated 15 November 2026)</a> and <a href={SRC.layer3Agency} target="_blank" rel="noopener noreferrer">AI Automation Agency Cost (updated 2 July 2026)</a></li>
         <li><a href={SRC.mckelvey} target="_blank" rel="noopener noreferrer">Justin McKelvey, AI Consultant and AI Consulting (updated 8 October 2026)</a> and <a href={SRC.mckelveyInstall} target="_blank" rel="noopener noreferrer">AI Integration Services (13 September 2026)</a></li>
         <li><a href={SRC.cumberland} target="_blank" rel="noopener noreferrer">Dan Cumberland Labs, AI consulting pricing (1 October 2026)</a></li>
         <li><a href={SRC.alice} target="_blank" rel="noopener noreferrer">Alice Labs, AI consulting pricing 2026 (13 September 2026)</a>, <a href={SRC.crunch} target="_blank" rel="noopener noreferrer">The Crunch, AI Consultant Cost in 2026</a>, <a href={SRC.doser} target="_blank" rel="noopener noreferrer">Ryan Doser, AI consultant cost (4 September 2026)</a>, <a href={SRC.bosio} target="_blank" rel="noopener noreferrer">Bosio Digital, AI consulting cost guide (21 May 2026)</a></li>

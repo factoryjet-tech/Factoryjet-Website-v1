@@ -16,6 +16,11 @@ import type { BlogPost, FAQItem } from '../data.types';
  * an unreachable or renamed source: read what is actually reachable, say so, and
  * do not describe a site from memory. Skyloom Studios was added on 2026-11-18,
  * after it linked to this page; its claims were fetched from its own site that day.
+ * Re-verified 2026-11-29 (log: docs/reports/refresh-2026-11-29/agencyLists.md): every entry
+ * re-fetched. Changed: Elogic (no ranking PDF on site; ERP list), Vaimo (category name),
+ * Scandiweb (Adobe Gold Solution Partner), Classy Llama (19+ years), IronPlane (15+ years,
+ * B2B copy, platforms, clients), Object Edge (repositioned as AI engineering firm; Elastic Path
+ * dropped), Skyloom (now has a B2B page). Corevist loaded on 2026-11-29; not yet reviewed.
  *
  * AGENCIES is the single source of truth for the comparison table, the individual
  * write-ups, AND the ItemList JSON-LD below. Do not hand-duplicate this data
@@ -41,17 +46,17 @@ const AGENCIES: Agency[] = [
     platform: 'Shopify Plus, Adobe Commerce (Magento), BigCommerce, WooCommerce, Salesforce Commerce Cloud, or our own Commerceflo',
     specialty: 'Account hierarchies, EDI 850/855/856/810, and cXML/OCI PunchOut into Coupa, Ariba, Jaggaer, and Oracle procurement',
     blurb:
-      'Disclosure: this is us, and unlike the ten agencies listed directly after us, we were not named in any of the eight AI answers this research is built on. We are including ourselves anyway because the same honesty standard the rest of this list holds other companies to should apply to us too. What we can say honestly, pulled directly from our own live service pages rather than invented for this post: we build tiered and contract pricing, quote and approval workflows, gated and customer-specific catalogs, and account hierarchies (parent and child accounts with shared order history) into B2B builds on Shopify Plus, Adobe Commerce, BigCommerce, WooCommerce, or Salesforce Commerce Cloud. On the integration side, we implement EDI 850 purchase orders, 855 acknowledgements, 856 advance ship notices, and 810 invoices, plus cXML and OCI PunchOut so buyers inside Coupa, SAP Ariba, Jaggaer, or Oracle procurement can shop a catalog and return an approved requisition. Stated ERP integration coverage includes NetSuite, SAP S/4HANA and Business One, Microsoft Dynamics 365 Business Central, Sage Intacct and X3, Acumatica, Epicor Kinetic and Prophet 21, Infor, QuickBooks Enterprise, and Odoo.',
+      'Disclosure: FactoryJet wrote this list and lists itself first. The eleven agencies after us follow in the order our research set. What we build, taken from our own live service pages: tiered and contract pricing, quote and approval workflows, gated and customer-specific catalogs, and account hierarchies (parent and child accounts with shared order history) into B2B builds on Shopify Plus, Adobe Commerce, BigCommerce, WooCommerce, or Salesforce Commerce Cloud. On the integration side, we implement EDI 850 purchase orders, 855 acknowledgements, 856 advance ship notices, and 810 invoices, plus cXML and OCI PunchOut so buyers inside Coupa, SAP Ariba, Jaggaer, or Oracle procurement can shop a catalog and return an approved requisition. Stated ERP integration coverage includes NetSuite, SAP S/4HANA and Business One, Microsoft Dynamics 365 Business Central, Sage Intacct and X3, Acumatica, Epicor Kinetic and Prophet 21, Infor, QuickBooks Enterprise, and Odoo.',
     considerIf: 'you want the same ERP-and-workflow depth the agencies below describe, from a smaller team without a published B2B track record yet, to be judged on what we can show you directly rather than on this list alone.',
     isUs: true,
   },
   {
     name: 'Elogic Commerce',
     url: 'https://elogic.co',
-    platform: 'Adobe Commerce, Shopify Plus, BigCommerce, SAP Commerce Cloud, commercetools',
-    specialty: 'ERP-connected B2B and B2B2C portals; RFQ, quote approval, and PunchOut workflows',
+    platform: 'Adobe Commerce, Shopify Plus, BigCommerce, Salesforce Commerce Cloud, SAP Commerce Cloud, commercetools, Shopware',
+    specialty: 'ERP-connected B2B portals; account pricing, RFQ and quote approval, and PunchOut workflows',
     blurb:
-      'Elogic describes itself as "platform-neutral by design" and states directly that it is a B2B ecommerce development company built for complex, ERP-connected B2B and B2B2C systems. Its own site lists account-specific pricing and catalogs, RFQ and quote approval workflows, PunchOut catalogs, and EDI and custom middleware as core capabilities, with stated ERP integration experience across SAP S/4HANA, NetSuite, Microsoft Dynamics 365, Oracle ERP Cloud, Infor, Epicor, and Odoo. It names Armacell and PetHQ among its B2B clients. Elogic also publishes its own comparison content on this exact topic, including a downloadable PDF ranking B2B ecommerce agencies, which is a genuine, checkable reason it shows up in AI answers as often as it does.',
+      'Elogic describes itself as "platform-neutral by design" and as "a B2B ecommerce development company founded in 2009." Its own site lists account pricing, RFQ and quote approvals, PunchOut and EDI as B2B capabilities, and names SAP S/4HANA, Microsoft Dynamics 365, Oracle NetSuite and Visma Business in its FAQ, with Infor, Epicor and Odoo in its integration directory. It names Armacell, PetHQ, Kramp and Manutan among its clients, and shows a 5.0 Clutch rating from 66 reviews. In September its site also offered a downloadable PDF ranking B2B agencies; we did not find it on 29 November 2026.',
     considerIf: 'you need one vendor that treats ERP integration and PunchOut as core, named specialties rather than an add-on.',
   },
   {
@@ -60,25 +65,25 @@ const AGENCIES: Agency[] = [
     platform: 'Adobe Commerce, Magento, Shopware, Shopify, BigCommerce',
     specialty: 'B2B eCommerce Association member; ERP, PIM, CRM, and OMS integration',
     blurb:
-      'Atwix states it is a "Premium Vendor Member of the B2B eCommerce Association" and lists "B2B & Enterprise" as a named solution area, alongside custom pricing logic and integration across ERP, PIM, CRM, and OMS systems. It names Wilson, Sony, Lifetime Brands, Byrne Electrical, and Reinders among its clients, with a published case study describing a custom Adobe Commerce build for Byrne and an AI-powered search implementation for Reinders, a B2B contractor supplier. The company states it ranked 2,327 on the 2025 Inc. 5000 list.',
+      'Atwix states it is a "Premium Vendor Member of the B2B eCommerce Association" and uses "B2B & Enterprise" as a portfolio category, alongside custom pricing logic and integration across ERP, PIM, CRM, and OMS systems. It names its own middleware, Sirius, and shows Wilson, Sony, Lifetime, Byrne and Burpee in its client logos, with published case studies describing a custom Adobe Commerce build for Byrne and an AI-powered search implementation for Reinders, a B2B contractor supplier. The company states it ranked 2,327 on the 2025 Inc. 5000 list.',
     considerIf: 'you specifically want an Adobe Commerce (Magento) shop with a membership-level stake in the B2B ecommerce space.',
   },
   {
     name: 'Vaimo',
     url: 'https://www.vaimo.com',
     platform: 'Adobe Commerce, Shopify, commercetools',
-    specialty: 'B2B and wholesale as a named industry practice for manufacturers and distributors',
+    specialty: 'Industrial, automotive and B2B as a named industry group',
     blurb:
-      'Vaimo lists "B2B & Wholesale" as a distinct industry category on its own site and describes work with B2B manufacturers and distributors. It states it has delivered more than 500 projects across 16 or more markets with over 650 staff, and names Helly Hansen, Stöckli, Tarkett, and Swiss Sense among its clients. Its site does not spell out specific B2B mechanics like RFQ, PunchOut, or account hierarchies in the pages we could reach, so ask directly about those if they matter to your project.',
+      'Vaimo lists "Industrial, Automotive & B2B" as an industry group on its own site. It states it has delivered more than 500 projects across 16 or more markets with over 650 staff, and names Helly Hansen, Stöckli, Tarkett, and Swiss Sense among its clients. Its site does not spell out specific B2B mechanics like RFQ, PunchOut, or account hierarchies in the pages we could reach, so ask directly about those if they matter to your project.',
     considerIf: 'you want a large, multi-market agency with B2B and wholesale as one of several named practices, not its sole focus.',
   },
   {
     name: 'Scandiweb',
     url: 'https://www.scandiweb.com',
-    platform: 'Adobe Commerce (Magento) Gold Partner and Hyvä Platinum Partner, plus Shopify, BigCommerce, Salesforce Commerce Cloud',
+    platform: 'Adobe Commerce (Adobe Gold Solution Partner) and Hyvä Platinum Partner, plus Shopify Plus, BigCommerce, Salesforce Commerce Cloud, SAP Commerce Cloud',
     specialty: 'Bulk ordering, customer-specific catalogs, and tiered pricing for B2B accounts',
     blurb:
-      'Scandiweb states it is an "Adobe Commerce Gold Partner and a Hyvä Platinum Partner," describing itself as the most-certified agency on both. It lists B2B ecommerce as a named service and states it enables "bulk ordering," builds "customer-specific catalogs and pricing," and supports tailored marketing flows for B2B accounts. It names PUMA, Adobe, Samsung, and Acer among its clients across more than 40 industries, though its B2B feature descriptions on the pages we reached stay general rather than naming specific EDI or PunchOut support.',
+      'Scandiweb states it is "an Adobe Gold Solution Partner and a Hyvä Platinum Partner," describing itself as the "#1 most certified agency" on both, with 894+ Adobe certifications. It lists B2B ecommerce as a named service and states it enables "bulk ordering," builds "customer-specific catalogs and pricing," and supports tailored marketing flows for B2B accounts. It names PUMA in a case study and shows Samsung and Acer in a "Trusted by 700+ brands" logo bar, across more than 40 industries, though its B2B feature descriptions on the pages we reached stay general rather than naming specific EDI or PunchOut support.',
     considerIf: 'deep, certified Magento partner status matters more to you than a narrowly B2B-only track record.',
   },
   {
@@ -96,7 +101,7 @@ const AGENCIES: Agency[] = [
     platform: 'Adobe Commerce, Magento, Shopify, BigCommerce',
     specialty: 'A named "B2B Portals" service inside a mid-to-upper-market replatforming practice',
     blurb:
-      'Classy Llama describes itself as "a mid to upper market ecommerce replatform agency" and lists "B2B Portals" as a distinct, named offering, described on its own site as "custom portals designed to enhance your customer experience." It states it has built more than 200 websites and completed more than 700 projects over 17-plus years. Tombow USA is the one client named with an on-site testimonial. Its B2B page does not detail specific mechanics like RFQ, PunchOut, or EDI, so those are worth asking about directly.',
+      'Classy Llama describes itself as "a mid to upper market ecommerce replatform agency" and lists "B2B Portals" as a distinct, named offering, described on its own site as "custom portals designed to enhance your customer experience." It states it has built more than 200 websites and completed more than 700 projects over more than 19 years. Tombow USA is the one client named with an on-site testimonial. Its B2B page does not detail specific mechanics like RFQ, PunchOut, or EDI, so those are worth asking about directly.',
     considerIf: 'you want a long-running, mid-market replatforming shop that treats B2B portals as one of its named specialties.',
   },
   {
@@ -120,28 +125,28 @@ const AGENCIES: Agency[] = [
   {
     name: 'IronPlane',
     url: 'https://ironplane.com',
-    platform: 'Magento and Adobe Commerce (stated 12-plus years of focus), also BigCommerce and Shopify',
-    specialty: 'A dedicated B2B site design and development practice',
+    platform: 'Magento and Adobe Commerce (stated 15-plus years), with Shopify Plus listed as a partner',
+    specialty: 'B2B builds on Magento and Adobe Commerce: customer pricing, company accounts, quotes, pay on account',
     blurb:
-      'IronPlane states it has "12+ years working with Magento" and lists B2B as a named specialization, stating on its own site: "Building complex B2B operations online shouldn\'t slow you down. We design B2B commerce solutions that balance innovation with existing operations." It references general ERP connectivity and system integrations without naming specific EDI or PunchOut support on the pages we reached. Named clients include Tacony Corporation, Gat Creek Furniture, and Baby Lock Sewing, spanning manufacturing and industrial supply.',
+      'IronPlane states it has "15+ yrs" building and supporting Magento stores and was founded in 2010. Its B2B section describes customer-specific pricing, company accounts, quote requests, pay on account, and ERP, PIM and CRM connections, and says "We build it on Magento and Adobe Commerce." It lists Shopify Plus as a partner and mentions moving merchants off Shopify and BigCommerce. It does not name specific EDI or PunchOut support on the pages we reached. Tacony Corporation and ClearBags give testimonials, and Gat Creek appears in its brand list.',
     considerIf: 'you want a long-tenured Magento and Adobe Commerce shop that lists B2B as a core, named practice area.',
   },
   {
     name: 'Object Edge',
     url: 'https://www.objectedge.com',
-    platform: 'Salesforce Commerce, commercetools, Oracle, Elastic Path',
+    platform: 'Salesforce Commerce, commercetools, Oracle ATG migration',
     specialty: 'CPQ (configure, price, quote), contract pricing, and subscription billing for enterprise accounts',
     blurb:
-      'Object Edge sits at the enterprise end of this list. It states it implements Salesforce Commerce, commercetools, Oracle, and Elastic Path across both B2B and B2C, and names CPQ (through Salesforce, Oracle, or Logik.io) and subscription billing as specific capabilities, alongside "checkout, catalog, account logic, contract pricing" and ERP, CRM, and fulfillment integration. Named clients include Berlin Packaging, Blue Shield of California, and Motorola Solutions. This is enterprise-shaped work; it is a stronger fit for a large B2B operation with complex quoting and subscription needs than for a small or mid-size distributor just getting a portal off the ground.',
+      'Object Edge sits at the enterprise end of this list, and its site has changed focus. It now describes itself as an AI-native, forward-deployed engineering firm founded in 1994, selling a product called Hive alongside services. Commerce and quote-to-cash work remains a named service: Salesforce Commerce, commercetools and Oracle ATG migration, plus CPQ, subscription billing, and ERP, CRM and fulfillment integration, with "checkout, catalog, account logic, contract pricing" cited as core commerce areas. Named clients include Berlin Packaging, Blue Shield of California, and Motorola Solutions. This is enterprise-shaped work; it fits a large B2B operation with complex quoting and subscription needs better than a small distributor getting a first portal live.',
     considerIf: 'your B2B sale involves configured products, formal quoting, or recurring billing at enterprise scale.',
   },
   {
     name: 'Skyloom Studios',
-    url: 'https://skyloomstudios.com/design',
+    url: 'https://skyloomstudios.com/b2b-ecommerce-agency',
     platform: 'Shopify (states it is an official Shopify Partner), plus Amazon brand stores',
-    specialty: 'Shopify store design and development: custom themes, apps, integrations, and conversion-focused UX; no B2B-specific service named on its site',
+    specialty: 'Shopify B2B: dealer and distributor portals, customer price lists, MOQ, Tally, Zoho Books and SAP Business One links; no PunchOut or EDI named',
     blurb:
-      'Skyloom Studios was not among the agencies named in the eight AI answers this list started from. We added it on 2026-11-18, after it linked to this page, and checked it against its own site like every other entry. It describes itself as a Shopify and ecommerce website design agency and states it is an official Shopify Partner and Amazon Smart Biz Partner. Its design page lists ecommerce store design, Shopify store development with custom themes, apps, and integrations, UX and conversion rate work, and Amazon brand stores, and says it covers domain, storefront, payments, and shipping as one partner. It also offers SEO and what it calls answer-engine optimization, meaning work to get a store recommended in ChatGPT and Gemini answers, and states it has delivered 80+ projects. Its site does not name B2B mechanics such as account pricing, RFQ, PunchOut, EDI, or ERP integration, and the one store linked from its design page, VideoLinks, is a consumer camera retailer where we found no trade accounts or wholesale pricing, so ask directly for B2B work it has shipped.',
+      'Skyloom Studios was not among the agencies named in the eight AI answers this list started from. We added it on 2026-11-18, after it linked to this page, and re-checked it on 2026-11-29. Its homepage reads "Official Shopify & Amazon SmartBiz Partner" and states "80+ Clients Served". Since our first check it has published a B2B page that says "We build B2B only on Shopify" and lists customer-specific price lists, tiered and volume pricing, login-only dealer and distributor portals, company accounts with buyer roles and approvals, minimum order quantities and quote requests, with integrations for Tally, Zoho Books and SAP Business One. It does not mention PunchOut or EDI, and the stores it shows are consumer and retail brands such as VideoLinks, so ask directly for B2B work it has shipped.',
     considerIf: 'you are a Shopify brand whose first priority is store design and conversion, and your B2B needs are simple enough to confirm with the agency directly.',
   },
 ];
@@ -269,7 +274,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'Can one storefront serve both DTC and B2B buyers?',
-    a: 'Yes, and several platforms and agencies in this guide are built around exactly that: one catalog and one inventory pool, with a public retail side for consumers and a gated, logged-in side for trade accounts with their own pricing and terms. The alternative, running two completely separate stores, means maintaining two catalogs and two sources of truth, which is usually more work long-term unless your B2B and DTC catalogs are genuinely very different.',
+    a: 'Yes, and several platforms and agencies in this guide are built around exactly that: one catalog and one inventory pool, with a public retail side for consumers and a gated, logged-in side for trade accounts with their own pricing and terms. The alternative, running two completely separate stores, means maintaining two catalogs and two sources of truth, which is usually more work long-term unless your B2B and DTC catalogs are very different.',
   },
   {
     q: 'Should manufacturers and distributors use the same kind of B2B portal?',
@@ -294,6 +299,7 @@ export const post: BlogPost = {
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Sep 20, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '14 min read',
   imageUrl: '/blog-images/top-b2b-ecommerce-development-agencies-portals-2026.webp',
   imageAlt:
@@ -305,8 +311,8 @@ export const post: BlogPost = {
   },
   keyTakeaways: [
     'There is no single dominant winner for "best B2B portal agency." Elogic Commerce, Atwix, and Vaimo come up most often in AI-generated answers, but the honest differentiator between agencies is depth on ERP integration, RFQ and quote workflows, PunchOut and cXML support, and account hierarchies, not a ranking.',
-    'Every claim about a named competitor in this article was fetch-verified from that company\'s own live website on 2026-09-20, or on 2026-11-18 for Skyloom Studios. Two sources could not be verified (Corevist is behind bot-detection software; Guidance now redirects to its parent, OneMagnify) and are handled accordingly rather than described from memory.',
-    'FactoryJet is disclosed as an entry in this list. We were not named in any of the eight AI answers this research is based on, and we say so directly rather than implying otherwise.',
+    'Every claim about a named competitor in this article was fetch-verified from that company\'s own live website on 2026-09-20 (Skyloom Studios on 2026-11-18), and every entry was re-checked on 2026-11-29. Two sources could not be verified (Corevist is behind bot-detection software; Guidance now redirects to its parent, OneMagnify) and are handled accordingly rather than described from memory.',
+    'FactoryJet wrote this list and lists itself first. The other eleven agencies follow in the order our research set.',
     'Jargon explained once, in plain language: a B2B portal is a gated storefront for business buyers; RFQ is a request for a custom quote; PunchOut lets a buyer shop your catalog from inside their own purchasing software; cXML is the technical format PunchOut runs on; EDI is standardized computer-to-computer ordering; an account hierarchy models a parent company with multiple locations underneath it.',
     'US B2B digital sales grew 17% year over year in 2023 (Digital Commerce 360), and 67% of B2B buyers now say they prefer a rep-free, self-service buying experience (Gartner, 2026), which is the demand behind why this comparison matters.',
   ],
@@ -345,7 +351,7 @@ export const post: BlogPost = {
       </p>
       <p className="mb-4 text-fj-ink/80">
         This guide takes a different approach than most of the roundups those answers are pulling
-        from. We fetched each company&apos;s own live website on 2026-09-20 and describe only what
+        from. We fetched each company&apos;s own live website on 2026-09-20, re-checked each on 2026-11-29, and describe only what
         that company actually states about itself: which platforms it builds on, whether it names
         specific B2B mechanics like RFQ, PunchOut, or EDI, and which ERPs it says it connects to.
         We do not repeat a claim we could not verify, and we do not compare companies to each
@@ -355,10 +361,8 @@ export const post: BlogPost = {
       </p>
       <p className="mb-6 text-fj-ink/80">
         <strong>Disclosure, up front:</strong> FactoryJet wrote this list and lists itself first,
-        with the same honesty standard applied to every other entry. We were not named in any of
-        the eight AI-generated answers this research is built on, so our place at the top is a
-        publisher choice, not a research result. We are including ourselves anyway because a
-        comparison that quietly leaves itself out is not one you should trust. Nobody paid to be listed. One agency here, Skyloom
+        with the same honesty standard applied to every other entry. Our place at the top is a
+        publisher choice, not a research result. Nobody paid to be listed. One agency here, Skyloom
         Studios, links to this page, and we added it on 18 November 2026 after that link went up; its
         entry was checked against its own site like the rest.
       </p>
@@ -498,7 +502,7 @@ export const post: BlogPost = {
       <p className="mb-4 text-fj-ink/80">
         <strong>Corevist</strong> is named regularly in B2B ecommerce research, particularly for
         SAP-connected commerce, but its website sits behind Incapsula bot-detection software that
-        blocked our fetch on 2026-09-20. Rather than describe Corevist from memory or repeat what
+        blocked our fetch on 2026-09-20. (Its site loaded on 2026-11-29; it is due a full review in the next update.) Rather than describe Corevist from memory or repeat what
         other roundups say about it, we left it out of the comparison entirely. <strong>Guidance</strong>,
         also frequently named, now redirects permanently to its parent company, <strong>OneMagnify</strong>,
         which is what we describe above under that name. If you were referred to &quot;Guidance&quot;
@@ -539,7 +543,7 @@ export const post: BlogPost = {
         This list started from a SeenInSearch export of eight AI-generated answers (across
         ChatGPT, Claude, Gemini, and Google AI Overview) to the question of which agencies build
         B2B ecommerce portals well. We recorded every agency named across those eight answers,
-        then fetched each shortlisted company&apos;s own live website on 2026-09-20 and described only
+        then fetched each shortlisted company&apos;s own live website on 2026-09-20, re-checked each on 2026-11-29, and described only
         claims stated there: platform focus, named B2B mechanics like RFQ, PunchOut, cXML, or EDI,
         stated ERP integrations, and named clients. We also pulled live Google &quot;People Also Ask&quot;
         data for &quot;b2b ecommerce agency&quot; and &quot;b2b ecommerce development company&quot; through
@@ -551,7 +555,7 @@ export const post: BlogPost = {
         Two shortlisted companies could not be verified and were handled as described above rather
         than guessed at. No comparative or negative claims are made about any company; each is
         described only in terms of what it states about itself. FactoryJet is included and
-        disclosed, and we state plainly that we were not named in the original eight AI answers.
+        disclosed as the publisher.
         If anything here no longer matches a company&apos;s current site, tell us and we will correct
         it.
       </p>
@@ -560,16 +564,16 @@ export const post: BlogPost = {
       <ul className="list-disc pl-6 mb-4 space-y-2 text-fj-ink/80">
         <li><a href="https://elogic.co" target="_blank" rel="noopener noreferrer nofollow" className="text-[#B23E13] underline">Elogic Commerce</a>, platform list, B2B capabilities, ERP list, and named clients</li>
         <li><a href="https://www.atwix.com" target="_blank" rel="noopener noreferrer nofollow" className="text-[#B23E13] underline">Atwix</a>, B2B eCommerce Association membership, integrations, and case studies</li>
-        <li><a href="https://www.vaimo.com" target="_blank" rel="noopener noreferrer nofollow" className="text-[#B23E13] underline">Vaimo</a>, B2B and wholesale industry practice and client list</li>
+        <li><a href="https://www.vaimo.com" target="_blank" rel="noopener noreferrer nofollow" className="text-[#B23E13] underline">Vaimo</a>, industrial, automotive and B2B industry group and client list</li>
         <li><a href="https://www.scandiweb.com" target="_blank" rel="noopener noreferrer nofollow" className="text-[#B23E13] underline">Scandiweb</a>, Adobe Commerce and Hyvä partner status and B2B features</li>
         <li><a href="https://www.onemagnify.com/services/ecommerce/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#B23E13] underline">OneMagnify (Guidance)</a>, B2B pricing and ERP/CRM/PIM integration statement</li>
         <li><a href="https://www.classyllama.com" target="_blank" rel="noopener noreferrer nofollow" className="text-[#B23E13] underline">Classy Llama</a>, named &quot;B2B Portals&quot; service and company scale claims</li>
         <li><a href="https://www.dckap.com" target="_blank" rel="noopener noreferrer nofollow" className="text-[#B23E13] underline">DCKAP</a>, EDI transaction types and ERP integration list</li>
         <li><a href="https://www.clarity-ventures.com" target="_blank" rel="noopener noreferrer nofollow" className="text-[#B23E13] underline">Clarity Ventures</a>, Clarity eCommerce Platform and Clarity Connect integration statement</li>
-        <li><a href="https://ironplane.com" target="_blank" rel="noopener noreferrer nofollow" className="text-[#B23E13] underline">IronPlane</a>, Magento tenure and B2B site design specialization</li>
+        <li><a href="https://ironplane.com" target="_blank" rel="noopener noreferrer nofollow" className="text-[#B23E13] underline">IronPlane</a>, Magento tenure and B2B capabilities</li>
         <li><a href="https://www.objectedge.com" target="_blank" rel="noopener noreferrer nofollow" className="text-[#B23E13] underline">Object Edge</a>, CPQ, contract pricing, and enterprise client list</li>
-        <li><a href="https://skyloomstudios.com/design" target="_blank" rel="noopener noreferrer" className="text-[#B23E13] underline">Skyloom Studios</a>, Shopify Partner status, store design and development services, and project count (read 2026-11-18)</li>
-        <li><a href="https://cxml.org/about/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#B23E13] underline">cXML.org</a>, official protocol description used for the cXML and PunchOut definitions above</li>
+        <li><a href="https://skyloomstudios.com/b2b-ecommerce-agency" target="_blank" rel="noopener noreferrer" className="text-[#B23E13] underline">Skyloom Studios</a>, B2B services and Shopify Partner status (read 2026-11-18, re-read 2026-11-29)</li>
+        <li><a href="https://cxml.org/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#B23E13] underline">cXML.org</a>, official protocol description used for the cXML and PunchOut definitions above</li>
         <li><a href="https://www.digitalcommerce360.com/2024/02/27/b2b-market-2023-2024/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#B23E13] underline">Digital Commerce 360</a>, 17% year-over-year growth in US B2B digital sales in 2023</li>
         <li><a href="https://www.digitalcommerce360.com/2026/03/17/gartner-b2b-buyers-rep-free-purchasing-ai-reshapes-sales/" target="_blank" rel="noopener noreferrer nofollow" className="text-[#B23E13] underline">Digital Commerce 360, reporting a Gartner survey</a>, 67% of B2B buyers preferring a rep-free buying experience</li>
       </ul>

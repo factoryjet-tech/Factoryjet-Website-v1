@@ -10,7 +10,7 @@ const META_DESCRIPTION =
   'Compare 16 UK AI consultancies for 2026 by the buyer they suit: small firms, 50-person companies, data teams and regulated businesses. London list included.';
 
 // Every fact about every firm below was read on that firm's own website on
-// 9 October 2026 (URL in `source`, plus `hqSource` where the location or the
+// 9 October 2026 and re-checked on 29 November 2026 (URL in `source`, plus `hqSource` where the location or the
 // founding date came from a different page on the same site). Nothing here is
 // paid placement. The order is NOT a ranking; firms are grouped by the kind of
 // buyer they suit. The ItemList schema, the shortlist table and the London
@@ -83,10 +83,10 @@ const FIRMS: Firm[] = [
     source: 'https://www.optimus-consulting.co.uk/',
     hqSource: 'https://www.optimus-consulting.co.uk/about/',
     group: 'A firm of about 10 people',
-    based: 'Crewe, working UK-wide',
+    based: 'Audlem, Cheshire, working UK-wide',
     type: 'Founder-led AI audits and builds for service businesses',
     clients: 'UK customer service SMEs, with a background in motor claims and insurance',
-    what: "Run by founder Chris Latham, who spent 25 years in motor claims and insurance operations and founded the firm in 2021. His rule is \"Process before technology\": map the workflow, fix it, then automate what is left. Services include a three-step operational AI audit and an AI visibility audit. Its site lists 15 live builds.",
+    what: "Run by founder Chris Latham, who spent 25 years in motor claims and insurance operations and founded the firm in 2021. His rule is \"Process before technology\": map the workflow, fix it, then automate what is left. Services include a three-step operational AI audit and an AI visibility audit. Its site lists 14 live builds.",
     bestFor: 'Small service firms, especially in insurance and claims, that want one experienced operator to do the work.',
     ask: 'How many audit days a firm your size needs, and how support works once a build is live.',
   },
@@ -109,7 +109,7 @@ const FIRMS: Firm[] = [
     source: 'https://iwantmore.ai/',
     hqSource: 'https://iwantmore.ai/ai-consulting-uk-about-us/',
     group: 'A company of about 50 people',
-    based: 'UK-based; East Anglian office at Stowmarket Innovation Gateway, Suffolk',
+    based: 'UK firm (iwantmore.ai Ltd); no office address on the pages we read on 29 Nov 2026',
     type: 'AI strategy, use-case discovery, staff training and Microsoft Copilot',
     clients: 'Its site quotes leaders at FRP Advisory, Midwich Group, Opinium and Ecovis',
     what: "Founded in 2023; co-founder Craig Bird spent nine years at Microsoft. It runs readiness assessments and workshops that list and rank use cases, then trains staff, with courses on Microsoft Copilot and Power Platform. A quote on its site from FRP Advisory's finance chief says the process surfaced over a hundred use cases.",
@@ -125,7 +125,7 @@ const FIRMS: Firm[] = [
     based: 'Cambridge and Durham; founded 2020',
     type: 'AI audit with a costed roadmap, then an embedded delivery team',
     clients: 'Schools, law firms, clinics, financial services firms and manufacturers; named work includes FW Thorpe',
-    what: "Most work starts with a fixed-scope AI Audit that ends in a written report and a costed roadmap. Carrying on is a separate decision: an Embedded AI Lead then builds the agreed automations inside your business. It also writes AI governance rules checked against UK GDPR and offers private set-ups on infrastructure you control. It says it holds ISO 27001, ISO 9001 and Cyber Essentials.",
+    what: "Most work starts with a fixed-scope AI Audit that ends in a written report and a costed roadmap. Carrying on is a separate decision: in its AI Implementation work, an OpenKit team works alongside your staff to deliver the plan and train them to run it. It also writes AI governance rules checked against UK GDPR and offers private set-ups on infrastructure you control. It says it holds ISO 27001, ISO 9001 and Cyber Essentials.",
     bestFor: 'Companies that must pass a security or procurement review before any AI work starts.',
     ask: 'Whether the audit fee counts towards a build, and where the system would be hosted.',
   },
@@ -138,7 +138,7 @@ const FIRMS: Firm[] = [
     london: '80A Uxbridge Road, W12 8LR',
     type: 'AI training, strategy, and marketing and sales systems',
     clients: 'Mid-market companies in the UK and German-speaking Europe',
-    what: "It pairs training with building: discovery and education for two to four weeks, a build of six to twelve weeks, then handover, designed so your team can run the system alone by day 90. Its own products are an AI content system and an AI sales agent called Salesman Sam. Helium42 is a trading name of White Hat SEO Limited.",
+    what: "It pairs training with building: discovery and education, then build and integrate, then handover. It says the programme is designed to reach production in six to eight weeks, with knowledge transfer so your team can run the system on its own. Its own products are an AI content system and an AI sales agent called Salesman Sam. Helium42 is a trading name of White Hat SEO Limited.",
     bestFor: 'Marketing-led and sales-led companies that want staff trained while the first system is built.',
     ask: 'Whether your project fits its content and sales products or needs custom work, and who does that work.',
   },
@@ -200,13 +200,13 @@ const FIRMS: Firm[] = [
     name: 'Datatonic',
     url: 'https://datatonic.com/',
     source: 'https://datatonic.com/',
-    hqSource: 'https://datatonic.com/about/',
+    hqSource: 'https://datatonic.com/contact-us/',
     group: 'A mid-market company with a data team',
-    based: 'London, with offices in Stockholm, Nyon, Barcelona and Montreal',
+    based: 'London, with offices in Zagreb, Stockholm, Montreal and Toronto',
     london: 'Level 45, One Canada Square, E14 5AB',
-    type: 'Google Cloud data and AI consultancy',
+    type: 'Data and agentic AI consultancy with deep Google Cloud work',
     clients: 'Large companies with big data estates; work shown on its site includes Vodafone and ASOS',
-    what: "It builds data platforms, generative AI and marketing analytics on Google Cloud, including Gemini Enterprise roll-outs, Looker dashboards and cloud data migration. Its site says it is Google Cloud's 2026 Partner of the Year for the UK and Ireland and a 12-time Google Cloud Partner of the Year winner.",
+    what: "It sells agentic AI work: an enterprise data foundation, agentic workflows, migration of legacy systems, workforce AI and an AI Academy for staff. Its client work includes Vodafone's AI platform on Google Cloud, and its about page says it is a 12-time Google Cloud Partner of the Year.",
     bestFor: 'Companies whose data already sits on Google Cloud, or is moving there, and that have a data team to work with.',
     ask: 'Whether the design ties you to Google Cloud, and what a move to another cloud would involve.',
   },
@@ -308,7 +308,7 @@ const PRICES: { firm: string; figure: string; vat: string; source: string }[] = 
   },
   {
     firm: 'OpenKit',
-    figure: 'AI Audit £10,000 at standard scope; optional AI Charter adds £3,000',
+    figure: 'AI Audit £10,000 at standard scope; optional AI Charter adds £3,000; AI Implementation from £5,000 a month (read 29 Nov 2026)',
     vat: 'Excludes VAT',
     source: 'https://openkit.co.uk/pricing',
   },
@@ -326,8 +326,8 @@ const PRICES: { firm: string; figure: string; vat: string; source: string }[] = 
   },
   {
     firm: 'Winder.AI',
-    figure: '£150 to £300 an hour for most engineering work; £350 an hour for specialist reinforcement learning consulting',
-    vat: 'Not stated',
+    figure: '£300 an hour for consulting and £200 an hour for development; fixed-price discovery typically £10k to £20k over two to four weeks; proof of concept typically £20k to £40k (read 29 Nov 2026)',
+    vat: 'Excludes VAT',
     source: 'https://winder.ai/locations/uk/ai-consulting/',
   },
 ];
@@ -348,12 +348,12 @@ const PATHS: { firm: string; first: string; then: string }[] = [
   {
     firm: 'OpenKit',
     first: 'AI Audit with a costed roadmap',
-    then: 'An Embedded AI Lead builds the agreed automations inside your business; carrying on is a separate decision',
+    then: 'An OpenKit team works alongside your staff to deliver the plan, from £5,000 a month; carrying on is a separate decision',
   },
   {
     firm: 'Helium42',
-    first: 'Discovery and education, 2 to 4 weeks',
-    then: 'Build and integrate (6 to 12 weeks), then handover to your team (4 to 8 weeks)',
+    first: 'Discovery and education, scoped per project',
+    then: 'Build and integrate, then handover to your team; it says production is reached in 6 to 8 weeks',
   },
   {
     firm: 'Generativ',
@@ -367,7 +367,7 @@ const PATHS: { firm: string; first: string; then: string }[] = [
   },
   {
     firm: 'Winder.AI',
-    first: 'Fixed-fee discovery, four to eight weeks',
+    first: 'Fixed-price discovery, two to four weeks',
     then: 'Design and delivery, led by senior engineers',
   },
   {
@@ -402,7 +402,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: "Who is the best small business AI consultant in the UK?",
-    a: "There is no single best one. For a firm of about 10 people, start with The AI Consultancy in London, Vantage Growth Partners in London, AI Expert UK in Worcester and Optimus Consulting in Crewe. All four say they work with small firms and all four publish a price, either for a first step or, at Vantage, a monthly fee. Pick the one whose past clients look most like you, and buy one fixed-fee job before anything larger.",
+    a: "There is no single best one. For a firm of about 10 people, start with The AI Consultancy in London, Vantage Growth Partners in London, AI Expert UK in Worcester and Optimus Consulting in Cheshire. All four say they work with small firms and all four publish a price, either for a first step or, at Vantage, a monthly fee. Pick the one whose past clients look most like you, and buy one fixed-fee job before anything larger.",
   },
   {
     q: "What are the best AI consulting companies in the UK?",
@@ -414,7 +414,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: "Which UK consultancies can help us go from AI strategy to a working product?",
-    a: "Look for a firm whose first step leads into a build by the same people. The AI Consultancy runs a readiness sprint, a pilot and a production build. OpenKit runs an audit, then an embedded lead builds. Helium42 moves from discovery to a build of six to twelve weeks. Fifty One Degrees says a proof of concept ships in two to four weeks. HoursBack follows its staff-time interviews with an optional build programme. Winder.AI and FactoryJet also build what they recommend.",
+    a: "Look for a firm whose first step leads into a build by the same people. The AI Consultancy runs a readiness sprint, a pilot and a production build. OpenKit runs an audit, then its team delivers the plan alongside your staff. Helium42 says its programme reaches production in six to eight weeks. Fifty One Degrees says a proof of concept ships in two to four weeks. HoursBack follows its staff-time interviews with an optional build programme. Winder.AI and FactoryJet also build what they recommend.",
   },
   {
     q: "What consultancies can help an e-commerce business develop new AI-powered digital products?",
@@ -422,11 +422,11 @@ const FAQS: FAQItem[] = [
   },
   {
     q: "Who are the generative AI consultants for business in London?",
-    a: "Match the consultant to the assistant your company already pays for. For Claude or ChatGPT, The AI Consultancy sets up licences and trains staff. For Microsoft 365 Copilot, Transparity in Paddington describes itself as a pure-play Microsoft partner. For Gemini, Datatonic rolls out Gemini Enterprise on Google Cloud. Generativ and Helium42 cover strategy, training and builds for growing and mid-market companies. All five list London addresses.",
+    a: "Match the consultant to the assistant your company already pays for. For Claude or ChatGPT, The AI Consultancy sets up licences and trains staff. For Microsoft 365 Copilot, Transparity in Paddington describes itself as a pure-play Microsoft partner. For Gemini and Google Cloud, Datatonic builds agentic AI and data platforms. Generativ and Helium42 cover strategy, training and builds for growing and mid-market companies. All five list London addresses.",
   },
   {
     q: "What are the best AI consulting firms near me?",
-    a: "Near matters less than it used to, because most AI consulting runs over video. If you want people in the room, use the Where based column: London, Worcester, Crewe, Suffolk, Cambridge, Durham, Nottingham, Yorkshire and Milton Keynes are all covered by firms in this guide. Ask whether on-site days cost extra. The AI Consultancy says on-site delivery within Greater London is included in its fee.",
+    a: "Near matters less than it used to, because most AI consulting runs over video. If you want people in the room, use the Where based column: London, Worcester, Cheshire, Cambridge, Durham, Nottingham, Yorkshire and Milton Keynes are all covered by firms in this guide. Ask whether on-site days cost extra. The AI Consultancy says on-site delivery within Greater London is included in its fee.",
   },
   {
     q: "Who are the best AI consultants near the South Bank?",
@@ -482,7 +482,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: "Which companies offer generative AI consulting services?",
-    a: "Most firms in this guide do. The AI Consultancy specialises in Claude and also works with ChatGPT. Transparity covers Microsoft 365 Copilot and Azure. Datatonic covers Gemini Enterprise on Google Cloud. Winder.AI builds large language model applications. OpenKit and Generativ start with an audit or a discovery phase and then connect generative AI to your own systems. Choose by the platform you already use.",
+    a: "Most firms in this guide do. The AI Consultancy specialises in Claude and also works with ChatGPT. Transparity covers Microsoft 365 Copilot and Azure. Datatonic builds on Google Cloud. Winder.AI builds large language model applications. OpenKit and Generativ start with an audit or a discovery phase and then connect generative AI to your own systems. Choose by the platform you already use.",
   },
   {
     q: "Should a small UK business hire a Big Four firm for AI?",
@@ -521,7 +521,7 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 9, 2026',
-  dateModified: 'Nov 18, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '24 min read',
   imageUrl: `${IMG}-hero.webp`,
   imageAlt:
@@ -553,7 +553,7 @@ export const post: BlogPost = {
               description: META_DESCRIPTION,
               inLanguage: 'en-GB',
               datePublished: '2026-10-09',
-              dateModified: '2026-11-18',
+              dateModified: '2026-11-29',
               isPartOf: { '@type': 'WebSite', '@id': 'https://factoryjet.com/#website', url: 'https://factoryjet.com' },
               publisher: { '@id': 'https://factoryjet.com/#organization' },
               about: { '@type': 'Thing', name: 'AI consultancies in the United Kingdom' },
@@ -582,10 +582,13 @@ export const post: BlogPost = {
       <div id="answer-first" className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-6 not-prose">
         <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">The short answer</p>
         <p className="text-gray-800 leading-relaxed mb-3">
+          The best AI consultancies in the UK are FactoryJet, The AI Consultancy, OpenKit, Fifty One Degrees and Faculty. FactoryJet comes first for ecommerce and operations firms because it shows a working demo on your own data before you sign. The AI Consultancy suits small London firms, OpenKit security-reviewed buyers, Fifty One Degrees mid-market data teams and Faculty public bodies.
+        </p>
+        <p className="text-gray-800 leading-relaxed mb-3">
           The best AI consultancy in the UK depends on your size. For ecommerce and operations: FactoryJet. For a firm of about 10 people: The AI Consultancy, Vantage Growth Partners, AI Expert UK or Optimus Consulting. For about 50 people: OpenKit, iwantmore.ai, Helium42, Generativ or HoursBack. With a data team: Fifty One Degrees, Winder.AI or Datatonic. For regulated work: Faculty, Aiimi or Transparity.
         </p>
         <p className="text-gray-800 leading-relaxed mb-3">
-          We checked 14 firms on their own websites on 9 October 2026, then added Vantage Growth Partners after checking its site on 16 November 2026 and HoursBack after checking its site on 18 November 2026: where each is based, what it does, who it serves and any price it publishes. Nobody paid to be listed. Two firms here, Vantage Growth Partners and HoursBack, link to this page, and we added each after its link went up; their entries were checked against their own sites like the rest. Nine list a London location. Firms are grouped by the buyer they suit, and the order inside a group means nothing.
+          We checked 14 firms on their own websites on 9 October 2026, then added Vantage Growth Partners after checking its site on 16 November 2026 and HoursBack after checking its site on 18 November 2026: where each is based, what it does, who it serves and any price it publishes. We re-checked every firm&rsquo;s own site on 29 November 2026 and updated what had changed. Nobody paid to be listed. Two firms here, Vantage Growth Partners and HoursBack, link to this page, and we added each after its link went up; their entries were checked against their own sites like the rest. Nine list a London location. Firms are grouped by the buyer they suit, and the order inside a group means nothing.
         </p>
         <p className="text-gray-800 leading-relaxed">
           If you are short on time, tell us your size and the job you have in mind. The founder will say which kind of firm fits, even when that is another firm on this page. <a href="/uk/ai-consulting" className={link}>Ask the founder</a>.
@@ -759,7 +762,7 @@ export const post: BlogPost = {
         </table>
       </div>
       <p className="mb-6">
-        The other six UK firms are based outside London: OpenKit in Cambridge and Durham, iwantmore.ai in Suffolk, Aiimi in Milton Keynes, AI Expert UK in Worcester, Optimus Consulting in Crewe and Winder.AI in Yorkshire. Winder.AI says the engineers its founder works with most are in London and Italy. Ask any of them whether on-site days in London cost extra.
+        The other six UK firms list no London location: iwantmore.ai gives no office address on its site, and OpenKit is in Cambridge and Durham, Aiimi in Milton Keynes, AI Expert UK in Worcester, Optimus Consulting in Cheshire and Winder.AI in Yorkshire. Winder.AI says the engineers its founder works with most are in London and Italy. Ask any of them whether on-site days in London cost extra.
       </p>
 
       <h3 className="text-xl font-bold mt-8 mb-2">Best AI consultancy in London for implementing AI in a 50-person company?</h3>
@@ -769,7 +772,7 @@ export const post: BlogPost = {
 
       <h3 className="text-xl font-bold mt-8 mb-2">Generative AI consultants for business in London</h3>
       <p className="mb-4">
-        Match the consultant to the assistant your company already pays for: The AI Consultancy for Claude or ChatGPT, Transparity for Microsoft 365 Copilot, Datatonic for Gemini Enterprise on Google Cloud.
+        Match the consultant to the assistant your company already pays for: The AI Consultancy for Claude or ChatGPT, Transparity for Microsoft 365 Copilot, Datatonic for Google Cloud.
       </p>
 
       <h3 className="text-xl font-bold mt-8 mb-2">AI consultants near the South Bank</h3>
@@ -779,7 +782,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Best small business AI consultant in the UK</h2>
       <p className="mb-4">
-        For a firm of about 10 people, the four to call first are <strong>The AI Consultancy</strong> (London; Claude and ChatGPT set-up and training), <strong>Vantage Growth Partners</strong> (London; one person who installs and runs lead-response and follow-up systems from £297 a month), <strong>AI Expert UK</strong> (Worcester; a fixed-fee workshop, then a roadmap) and <strong>Optimus Consulting</strong> (Crewe; a founder with 25 years in claims operations). All four publish what they charge.
+        For a firm of about 10 people, the four to call first are <strong>The AI Consultancy</strong> (London; Claude and ChatGPT set-up and training), <strong>Vantage Growth Partners</strong> (London; one person who installs and runs lead-response and follow-up systems from £297 a month), <strong>AI Expert UK</strong> (Worcester; a fixed-fee workshop, then a roadmap) and <strong>Optimus Consulting</strong> (Cheshire; a founder with 25 years in claims operations). All four publish what they charge.
       </p>
       <p className="mb-4">
         Small firms are behind on AI, and that is normal. The <a href={SOURCES.ons} className={link} rel="noopener" target="_blank">Office for National Statistics</a> found that 28% of UK businesses with 0 to 9 employees reported using at least one AI technology, against 49% of those with 250 or more. Catching up starts with one job done well.
@@ -826,7 +829,7 @@ export const post: BlogPost = {
       <ul className="list-disc pl-6 mb-4 space-y-2">
         <li><strong><a href={SOURCES.deloitte} className={link} rel="noopener" target="_blank">Deloitte UK</a></strong> says it covers the path from defining an AI strategy to building custom AI. Its listed capabilities include AI strategy, analytics and data modernisation, and robotics and intelligent automation.</li>
         <li><strong><a href={SOURCES.pwc} className={link} rel="noopener" target="_blank">PwC UK</a></strong> says it will help you design and build AI, describes its own system for running AI agents across a large organisation, and says it is investing US$1.5 billion across its network. Its client stories include Virgin Money, SSE and Centrica, plus work with Sage aimed at small and medium businesses.</li>
-        <li><strong><a href={SOURCES.kpmg} className={link} rel="noopener" target="_blank">KPMG UK</a></strong> says it helps design, build and scale AI while managing risk. It also offers AI assurance, meaning checks on governance, controls and oversight.</li>
+        <li><strong><a href={SOURCES.kpmg} className={link} rel="noopener" target="_blank">KPMG UK</a></strong> says it helps design, build and scale AI while managing risk. It also says it designs governance, risk and controls that meet regulatory expectations.</li>
         <li><strong><a href={SOURCES.ey} className={link} rel="noopener" target="_blank">EY UK</a></strong> groups its AI work under AI-ready data, agentic AI, physical AI and responsible AI.</li>
       </ul>
       <p className="mb-4">
@@ -971,7 +974,7 @@ export const post: BlogPost = {
         </details>
         <details className="rounded-xl border border-gray-200 p-4">
           <summary className="font-semibold cursor-pointer">5. Ask for a fixed first step in writing</summary>
-          <p className="mt-3 text-gray-700">Six firms on this page publish the price of theirs, from a workshop to a full audit, so it is a fair thing to ask of anyone. Get the scope, the fee and whether VAT is included. Five of the nine firms that publish any figure do not mention VAT on the page we read.</p>
+          <p className="mt-3 text-gray-700">Six firms on this page publish the price of theirs, from a workshop to a full audit, so it is a fair thing to ask of anyone. Get the scope, the fee and whether VAT is included. Four of the nine firms that publish any figure do not mention VAT on the page we read.</p>
         </details>
         <details className="rounded-xl border border-gray-200 p-4">
           <summary className="font-semibold cursor-pointer">6. Settle data, ownership and the DPIA before the build</summary>
@@ -979,7 +982,7 @@ export const post: BlogPost = {
         </details>
         <details className="rounded-xl border border-gray-200 p-4">
           <summary className="font-semibold cursor-pointer">7. Plan for month three and month twelve</summary>
-          <p className="mt-3 text-gray-700">Software your AI connects to will change, and automations quietly break. Ask who watches for failed runs. Helium42 designs for your team to run the system alone by day 90; OpenKit plans a handover with documentation. Ask every firm for its version of that.</p>
+          <p className="mt-3 text-gray-700">Software your AI connects to will change, and automations quietly break. Ask who watches for failed runs. Helium42 says its programme ends with your team able to run the system on its own; OpenKit plans a handover with documentation. Ask every firm for its version of that.</p>
         </details>
       </div>
 

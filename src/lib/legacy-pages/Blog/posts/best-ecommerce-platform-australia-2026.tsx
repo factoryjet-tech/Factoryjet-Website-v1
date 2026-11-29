@@ -18,7 +18,7 @@ import type { BlogPost, FAQItem } from '../data.types';
 
 const SRC = {
   shopify: 'https://www.shopify.com/au/pricing',
-  shopifyPlus: 'https://www.shopify.com/au/plus/pricing',
+  shopifyPlus: 'https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/shopify-plus-plan',
   shopifyGst:
     'https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/taxes/billing-taxes-australia-new-zealand',
   shopifyAuMethods: 'https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/australia/payment-methods',
@@ -27,12 +27,13 @@ const SRC = {
   woocommerce: 'https://woocommerce.com/pricing/',
   adobe: 'https://business.adobe.com/au/products/commerce.html',
   magentoOpen: 'https://business.adobe.com/au/products/commerce/magento/open-source.html',
-  auspost: 'https://auspost.com.au/business/ecommerce/ecommerce-report',
+  auspost: 'https://auspost.com.au/business/grow-your-business/2026-ecommerce-report',
   gst: 'https://business.gov.au/registrations/register-for-taxes/register-for-goods-and-services-tax-gst',
   accc: 'https://www.accc.gov.au/business/selling-products-and-services/selling-online',
 } as const;
 
 const CHECKED = 'checked 26 September 2026';
+const PRICES_CHECKED = 'checked 26 September 2026 and again on 29 November 2026';
 
 const faqs: FAQItem[] = [
   {
@@ -117,7 +118,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'What is Shopify Plus?',
-    a: 'Shopify Plus is Shopify’s plan for larger and more complex businesses. Its Australian pricing page lists it from $3,700 AUD a month on a 3-year term or $4,000 AUD a month on a 1-year term, with a variable platform fee for more complex businesses. It adds a fully customisable checkout, unlimited B2B catalogues, unlimited staff accounts and the lowest Shopify Payments card rates.',
+    a: 'Shopify Plus is Shopify’s plan for larger and more complex businesses. Its Australian pricing page lists it from $3,700 AUD a month, and Shopify’s help centre gives $3,700 AUD a month on a 3-year term or $4,000 AUD a month on a 1-year term, with a variable platform fee for more complex businesses. It adds a fully customisable checkout, unlimited B2B catalogues, unlimited staff accounts and the lowest Shopify Payments card rates.',
   },
   {
     q: 'What is the difference between Shopify and Shopify Plus?',
@@ -321,6 +322,7 @@ export const post: BlogPost = {
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Sep 26, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '20 min read',
   imageUrl: '/blog-images/best-ecommerce-platform-australia-2026-hero.webp',
   imageAlt:
@@ -336,7 +338,7 @@ export const post: BlogPost = {
     'Maropost Commerce Cloud (formerly Neto) is the Australian-built option, priced in AUD from $49 a month, and suits retailers with warehouses, stock locations and a trade channel.',
     'WooCommerce has no platform fee, but hosting (WooCommerce estimates US$25 to US$350 a month) and paid extensions make it a maintenance commitment, not a free option.',
     'On a $100 sale, Shopify Basic with Shopify Payments takes $2.00 on a standard Australian card. Using a third-party provider on Basic adds another 2%.',
-    'All prices are the platforms’ own published list prices, checked 26 September 2026. None is a FactoryJet price. Build costs are covered in our separate Australian cost guides.',
+    'All prices are the platforms’ own published list prices, checked 26 September 2026 and again on 29 November 2026. None is a FactoryJet price. Build costs are covered in our separate Australian cost guides.',
   ],
   faqs,
   content: (
@@ -354,7 +356,7 @@ export const post: BlogPost = {
           <strong>Adobe Commerce</strong> for complex enterprise catalogues.
         </p>
         <p className="text-xs text-gray-500 mt-3">
-          Prices are each platform’s own published list price, {CHECKED}. Sources are linked in the tables below.
+          Prices are each platform’s own published list price, {PRICES_CHECKED}. Sources are linked in the tables below.
           These are not FactoryJet prices.
         </p>
       </div>
@@ -453,7 +455,7 @@ export const post: BlogPost = {
       <div className="overflow-x-auto my-6 border border-gray-200 rounded-xl shadow-sm">
         <table className="min-w-full border-collapse bg-white text-sm">
           <caption className="text-left text-xs text-gray-500 p-3">
-            Official list prices per month, {CHECKED}. Platform fees only: payment processing, apps, themes and build
+            Official list prices per month, {PRICES_CHECKED}. Platform fees only: payment processing, apps, themes and build
             work are extra. Not FactoryJet prices.
           </caption>
           <thead className="bg-gray-900 text-white">
@@ -546,7 +548,7 @@ export const post: BlogPost = {
             <a href={SRC.bigcommerce} target="_blank" rel="noopener noreferrer nofollow" className="underline">BigCommerce AU</a>{' '}
             pricing pages and the{' '}
             <a href={SRC.woocommerce} target="_blank" rel="noopener noreferrer nofollow" className="underline">WooCommerce</a>{' '}
-            pricing page, {CHECKED}.
+            pricing page, {PRICES_CHECKED}.
           </caption>
           <thead className="bg-gray-900 text-white">
             <tr>
@@ -681,11 +683,12 @@ export const post: BlogPost = {
 
       <h3 className={h3Cls}>3. Shopify Plus: what it is and when it pays off</h3>
       <p className={pCls}>
-        Shopify Plus is Shopify’s plan for larger and more complex businesses. Its{' '}
-        <a href={SRC.shopifyPlus} {...extLinkProps}>Australian Plus pricing page</a> lists it from $3,700 AUD a month
-        on a 3-year term, or $4,000 AUD a month on a 1-year term, with a variable platform fee based on revenue for
-        more complex businesses. Your main store and 9 expansion stores are included; more stores cost $500 AUD a month
-        each.
+        Shopify Plus is Shopify’s plan for larger and more complex businesses. Shopify’s{' '}
+        <a href={SRC.shopifyPlus} {...extLinkProps}>help centre</a> lists it at $3,700 AUD a month on a 3-year term, or
+        $4,000 AUD a month on a 1-year term, with a variable platform fee based on revenue and business model for more
+        complex businesses. Your main store and 9 expansion stores are included. Shopify’s old Australian Plus pricing
+        page, which priced extra stores, now redirects to the main pricing page, so ask Shopify for the price of any
+        store beyond the 9.
       </p>
       <p className={pCls}>
         What Plus adds over the standard plans: a fully customisable checkout, unlimited B2B catalogues, unlimited
@@ -700,7 +703,8 @@ export const post: BlogPost = {
         <a href={SRC.bigcommerce} {...extLinkProps}>Australian pricing page</a> lists Core at US$39 a month (US$29
         billed yearly), Growth at US$105 (US$79 yearly), Scale at US$399 (US$299 yearly) and Performance from US$1,499 a
         month billed yearly. Prices are in US dollars and exclude GST. Plans are tied to sales: Core to US$30K and
-        Growth to US$100K in trailing twelve-month sales, with automatic upgrades.
+        Growth to US$100K in trailing twelve-month sales, with automatic upgrades. On 29 November 2026 the page also
+        offered new customers 50% off the first year of an annual Core, Growth or Scale plan bought by 31 December 2026.
       </p>
       <p className={pCls}>
         <strong>Strengths:</strong> no BigCommerce order fee with embedded payment providers (the list includes
@@ -733,7 +737,8 @@ export const post: BlogPost = {
         that run warehouses and wholesale. With the currency switch on its{' '}
         <a href={SRC.maropost} {...extLinkProps}>pricing page</a> set to AUD, plans list at $49 a month for Build
         (including $50K in monthly sales), $299 for Essentials (including $500K), $1,179 for Professional (including
-        $2M) and $2,989 for Enterprise (including $10M). Paying yearly takes 20% off every plan except Build.
+        $2M) and $2,989 for Enterprise (including $10M). Paying yearly takes 20% off every plan except Build. On 29
+        November 2026 the page also showed a 30% introductory discount on Essentials, Professional and Enterprise.
       </p>
       <p className={pCls}>
         <strong>Strengths:</strong> inventory, multiple stock locations and fulfilment are central, not add-ons, and
@@ -1085,9 +1090,9 @@ export const post: BlogPost = {
       </div>
 
       <p className="text-xs text-gray-500 mt-8 leading-relaxed">
-        Sources, {CHECKED}:{' '}
+        Sources, {CHECKED} (Shopify, BigCommerce, Maropost and WooCommerce prices and the Australia Post figures checked again on 29 November 2026):{' '}
         <a href={SRC.shopify} {...extLinkProps}>Shopify AU pricing</a>,{' '}
-        <a href={SRC.shopifyPlus} {...extLinkProps}>Shopify Plus AU pricing</a>,{' '}
+        <a href={SRC.shopifyPlus} {...extLinkProps}>Shopify Plus plan (help centre, AUD prices)</a>,{' '}
         <a href={SRC.shopifyGst} {...extLinkProps}>Shopify help: GST on billing in Australia</a>,{' '}
         <a href={SRC.shopifyAuMethods} {...extLinkProps}>Shopify Payments methods in Australia</a>,{' '}
         <a href={SRC.bigcommerce} {...extLinkProps}>BigCommerce AU pricing</a>,{' '}

@@ -44,6 +44,18 @@ export const ORG_SAME_AS: ReadonlyArray<string> = [
   'https://www.crunchbase.com/organization/factoryjet',
 ];
 
+/**
+ * Third-party rating shown next to our own figures (500+ businesses, 97% on
+ * time, 4.9 average). Bhavesh, 29 Nov 2026: keep those figures and add
+ * Clutch's own rating beside them. These are Clutch's numbers as read on the
+ * profile on CLUTCH_CHECKED; update all three together when the profile changes.
+ */
+export const CLUTCH_PROFILE_URL = 'https://clutch.co/profile/factoryjet-private';
+export const CLUTCH_RATING = '5.0';
+export const CLUTCH_REVIEW_COUNT = 4;
+export const CLUTCH_CHECKED = '2026-11-29';
+export const CLUTCH_RATING_LABEL = `Rated ${CLUTCH_RATING} on Clutch (${CLUTCH_REVIEW_COUNT} reviews)`;
+
 /** Full entity. Render ONLY in src/app/layout.tsx. */
 export const ORGANIZATION_SCHEMA = {
   '@context': 'https://schema.org',

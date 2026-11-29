@@ -6,7 +6,8 @@ const PAGE_URL = 'https://factoryjet.com/blog/best-ai-agent-development-companie
 const IMG = '/blog-images/best-ai-agent-development-companies-uk-2026';
 
 // Every fact about every firm below was read on that firm's own website on
-// 9 October 2026 (URL in `source`; the quote behind each claim is in the
+// 9 October 2026 and re-checked on 29 November 2026, except Tom&Co, whose
+// site returned 403 to our check (URL in `source`; the quote behind each claim is in the
 // research ledger kept outside the repo). Nothing here is paid placement.
 // The order is NOT a ranking. FactoryJet, the publisher, is listed first;
 // the other firms are grouped by the kind of buyer they suit. The table, the profiles, the regional table and the ItemList schema
@@ -51,8 +52,8 @@ const FIRMS: Firm[] = [
     type: 'B2B digital agency: AI agents, automation, websites and custom software',
     clients: 'Small B2B firms; its AI page shows a fabrication business, and it sells its own apps for trade suppliers and door contractors',
     platforms: 'Email, CRM, accounting and job management tools (no brands named on the page we read)',
-    what: 'Its AI page sells one job at a time: sort enquiries, prepare replies, route documents, chase quotes and update job records, with a person approving anything uncertain. It prints its prices: from £2,000 for one focused automation, with most businesses spending £5,000 to £15,000 across several workflows, all excluding VAT. It also sells its own AI receptionist.',
-    bestFor: 'A small office buried in admin that wants one workflow fixed at a price it can see before the first call.',
+    what: 'Its AI page sells one job at a time: sort enquiries, prepare replies, route documents, chase quotes and update job records, with a person approving anything uncertain. When we re-read the page on 29 November 2026 it no longer printed an agent price; its services page lists AI setup and staff training from £495 plus VAT. It also sells its own AI receptionist.',
+    bestFor: 'A small office buried in admin that wants one workflow fixed by a small team it deals with directly.',
     ask: 'Which of your systems it has connected before.',
   },
   {
@@ -65,7 +66,7 @@ const FIRMS: Firm[] = [
     type: 'AI consultancy that builds what it recommends: agents, software and startup MVPs',
     clients: 'UK small and mid-sized businesses',
     platforms: 'Custom builds; it runs two AI products of its own, GoRizzume and Onrolo',
-    what: 'A fixed-price AI audit (£2,500 to £6,000), then a build. Its home page lists a first agent from £4,000, custom software from £8,000 to £30,000 with the code owned by the client from day one. Its pricing page puts a startup MVP (a first working version of a product) at £8,000 to £15,000. It also offers AI training and adoption work.',
+    what: 'A fixed-price AI audit (£2,500 to £6,000), then a build. Its pricing page lists a first agent at £4,000 to £15,000 and custom software at £8,000 to £30,000, with the code owned by the client from day one, and puts a startup MVP (a first working version of a product) at £8,000 to £15,000. It also offers AI training and adoption work.',
     bestFor: 'Small firms and founders who want an audit and a first agent from the same London team, with prices in the open.',
     ask: 'What the £4,000 first agent includes.',
   },
@@ -117,7 +118,7 @@ const FIRMS: Firm[] = [
     source: 'https://pixelfield.co.uk/ai-development-services/ai-agents-development/',
     group: 'product',
     region: 'London',
-    based: 'City Road, London, with studios in Prague and Amsterdam; trading since 2013',
+    based: 'City Road, London (Old Street), with an office in Prague; trading since 2013',
     type: 'AI and product engineering studio',
     clients: 'CTOs and product leads who have proven an idea and need it running in production',
     platforms: 'Custom agents wired into client APIs; it runs its own agent, AgentWise, in production',
@@ -133,9 +134,9 @@ const FIRMS: Firm[] = [
     region: 'London',
     based: 'The Tea Building, Shoreditch, London; founded in London in 2010',
     type: 'Custom software and AI agent development',
-    clients: 'From startup MVPs to enterprise apps; its about page lists 120+ engineers, designers and project managers',
+    clients: 'From startup MVPs to enterprise apps; its home page says 500+ digital products since 2010',
     platforms: 'OpenAI, Anthropic Claude, Google Gemini, open models, LangChain and LlamaIndex',
-    what: 'Document agents, workflow agents that work across CRM and ERP, customer service agents and knowledge agents. It builds a free coded prototype in 5 to 10 working days before any paid work. Its page, dated 29 September 2026, prices a one-workflow agent from £20,000 and says adding AI to an existing application typically runs £20,000 to £80,000.',
+    what: 'Document agents, workflow agents that work across CRM and ERP, customer service agents and knowledge agents. It builds a free coded prototype in 5 to 10 working days before any paid work. Its page, updated 13 October 2026, prices a one-workflow agent from £20,000 and says adding AI to an existing application typically runs £20,000 to £80,000.',
     bestFor: 'Teams that want to see a working prototype on their own documents before they commit a budget.',
     ask: 'Who owns the prototype if you stop there.',
   },
@@ -163,7 +164,7 @@ const FIRMS: Firm[] = [
     type: 'AI audit, agent engineering, governance and private AI',
     clients: 'Organisations that want the first agent ranked and costed before they commit to building it',
     platforms: 'Agents inside your existing systems, deployed in a UK region or on your own infrastructure',
-    what: 'An AI Audit from £10,000 ranks your workflows and costs the first agent; building it is a separate decision. Agents work under your own access controls, log every run and stop for sign-off where a person has to judge. It is ISO 27001 and ISO 9001 certified and holds Cyber Essentials, and its page lists the cases where it will talk you out of an agent.',
+    what: 'An AI Audit at a standard £10,000 ranks your workflows and costs the first agent; building it is a separate decision. Agents work under your own access controls, log every run and stop for sign-off where a person has to judge. It is ISO 27001 and ISO 9001 certified and holds Cyber Essentials, and its page lists the cases where it will talk you out of an agent.',
     bestFor: 'Firms with sensitive data that want the rules settled before anything is built.',
     ask: 'Whether the audit fee counts towards a build, and where the agent would be hosted.',
   },
@@ -191,9 +192,9 @@ const FIRMS: Firm[] = [
     type: 'Custom-coded AI software and private, on-premise AI',
     clients: 'SMBs to enterprises; it names healthcare, dental and other regulated firms',
     platforms: 'Custom code, with on-premise deployment where data is sensitive',
-    what: 'AI software written as code, with private set-ups on your own machines for firms that cannot send data to a cloud service. It is ISO 27001:2022 and Cyber Essentials certified. It sells on a 12-month retainer. The client owns the code, and hosting and model costs are paid direct to the provider.',
-    bestFor: 'North East firms and regulated businesses that want AI kept on their own machines and can commit to a 12-month term.',
-    ask: 'What happens to the system if you leave after the term.',
+    what: 'AI software written as code, with private set-ups on your own machines for firms that cannot send data to a cloud service. It is ISO 27001:2022 and Cyber Essentials certified, says your data stays yours from day one, and offers North East clients discovery in person.',
+    bestFor: 'North East firms and regulated businesses that want AI kept on their own machines.',
+    ask: 'Who owns the code, and what the contract term and exit terms are.',
   },
   {
     name: 'Tom&Co',
@@ -250,7 +251,7 @@ const GROUPS: { key: Firm['group']; heading: string; intro: string }[] = [
   {
     key: 'first',
     heading: 'Which UK companies build custom AI agents for small and mid-size businesses?',
-    intro: 'These five suit a small firm buying its first agent or automation. Four of them print the price of the first step on their own site, so you can budget before a call.',
+    intro: 'These five suit a small firm buying its first agent or automation. Three of them print the price of the first step on their own site, so you can budget before a call.',
   },
   {
     key: 'product',
@@ -286,11 +287,10 @@ const REGIONS: { where: string; seen: string }[] = [
 // These are the firms' figures, not FactoryJet prices.
 const PRICES: { firm: string; figure: string; vat: string; source: string }[] = [
   { firm: 'Supersede AI', figure: '90-minute diagnostic with a follow-up report: £250', vat: 'Not stated', source: 'https://supersede.media/' },
-  { firm: 'Happy Webs', figure: 'Agent projects from £2,000 for one focused automation; most businesses £5,000 to £15,000', vat: 'Excludes VAT', source: 'https://happywebs.co.uk/services/ai-agents/' },
-  { firm: 'Augustova', figure: 'AI audit £2,500 to £6,000; first agent from £4,000; custom software £8,000 to £30,000', vat: 'Not stated', source: 'https://www.augustova.co.uk/' },
+  { firm: 'Augustova', figure: 'AI audit £2,500 to £6,000; first agent £4,000 to £15,000; custom software £8,000 to £30,000; startup MVP £8,000 to £15,000', vat: 'Not stated', source: 'https://www.augustova.co.uk/pricing' },
   { firm: 'Softomate Solutions', figure: 'Single-agent proof of concept from £6,500; multi-agent platform up to £45,000', vat: 'Excludes VAT', source: 'https://www.softomatesolutions.com/agentic-ai-development-london/' },
   { firm: 'Pixelfield', figure: 'Discovery from £5,000; production agent builds typically from around £30,000', vat: 'Not stated', source: 'https://pixelfield.co.uk/ai-development-services/ai-agents-development/' },
-  { firm: 'OpenKit', figure: 'AI Audit from £10,000; the build is scoped and priced after the audit', vat: 'Not stated', source: 'https://openkit.co.uk/ai-services/ai-agents' },
+  { firm: 'OpenKit', figure: 'AI Audit £10,000 at standard scope; AI Implementation from £5,000 a month', vat: 'Excludes VAT', source: 'https://openkit.co.uk/pricing' },
   { firm: 'Magora', figure: 'Free prototype, then a discovery sprint from £3,000; one-workflow agent from £20,000; adding AI to an existing application typically £20,000 to £80,000', vat: 'Not stated', source: 'https://magora-systems.com/ai-agent-development-uk/' },
 ];
 
@@ -321,7 +321,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: "Can you recommend an AI agent development company in Manchester?",
-    a: "Three Greater Manchester options we verified are Happy Webs in Ashton-under-Lyne, Supersede AI at Exchange Quay in Salford, and BCN at Manchester Green. Happy Webs publishes agent prices from £2,000 excluding VAT. Supersede AI starts with a £250 diagnostic. BCN builds agents in Microsoft Copilot Studio for larger organisations. When we put this question to AI assistants, the page cited most often was cited six times across 14 answers and belongs to an agency outside this guide, so expect different names each time you ask.",
+    a: "Three Greater Manchester options we verified are Happy Webs in Ashton-under-Lyne, Supersede AI at Exchange Quay in Salford, and BCN at Manchester Green. Happy Webs is a small team, run by Chris and Kay Leah, that shows a fabrication example on its AI page. Supersede AI starts with a £250 diagnostic. BCN builds agents in Microsoft Copilot Studio for larger organisations. When we put this question to AI assistants, the page cited most often was cited six times across 14 answers and belongs to an agency outside this guide, so expect different names each time you ask.",
   },
   {
     q: "Who are the best agentic AI providers in Cardiff?",
@@ -341,7 +341,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: "Is there an AI automation agency for small UK manufacturers?",
-    a: "Yes. Tom&Co lists manufacturing and distribution among its 15 sectors and puts a first build at two to four weeks. Happy Webs publishes prices and shows a fabrication firm on its AI page. New Icon in Bristol shows a system that predicts machine faults. Start with the paperwork around production, such as order entry or supplier invoice matching, which is where Tom&Co says its first builds usually begin.",
+    a: "Yes. Tom&Co lists manufacturing and distribution among its 15 sectors and puts a first build at two to four weeks. Happy Webs shows a fabrication firm on its AI page. New Icon in Bristol shows a system that predicts machine faults. Start with the paperwork around production, such as order entry or supplier invoice matching, which is where Tom&Co says its first builds usually begin.",
   },
   {
     q: "Who can integrate AI agents with our CRM and ERP in the UK?",
@@ -353,11 +353,11 @@ const FAQS: FAQItem[] = [
   },
   {
     q: "How much does it cost to build a custom AI agent in the UK?",
-    a: "Figures the firms publish themselves, read on 9 October 2026, start at £2,000 for one focused automation (Happy Webs) and £4,000 for a first agent (Augustova). Softomate prices a single-agent proof of concept from £6,500. Magora prices a one-workflow agent from £20,000, and Pixelfield says production builds typically start around £30,000. Most exclude VAT or do not say. Our UK AI cost guide explains what moves the price up or down.",
+    a: "Figures the firms publish themselves, re-checked on 29 November 2026, start at £4,000 for a first agent (Augustova). Softomate prices a single-agent proof of concept from £6,500. Magora prices a one-workflow agent from £20,000, and Pixelfield says production builds typically start around £30,000. Most exclude VAT or do not say. Our UK AI cost guide explains what moves the price up or down.",
   },
   {
     q: "Do UK AI agencies publish their prices?",
-    a: "Seven of the fourteen UK firms we profile publish at least one project price on their own site. They run from a £250 diagnostic (Supersede AI) and £2,000 for one automation (Happy Webs) to £20,000 to £80,000 for adding AI to an existing application (Magora). Ayoob AI sells on a 12-month retainer, and the other six quote after a call. The price table in this guide copies each project price with a link to its source and notes whether VAT is included.",
+    a: "Six of the fourteen UK firms we profile publish at least one project price on their own site, as of 29 November 2026. They run from a £250 diagnostic (Supersede AI) and £4,000 for a first agent (Augustova) to £20,000 to £80,000 for adding AI to an existing application (Magora). The other eight quote after a call. The price table in this guide copies each project price with a link to its source and notes whether VAT is included.",
   },
   {
     q: "What is an AI automation agency?",
@@ -393,7 +393,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: "Do I own the AI agent after it is built?",
-    a: "You should, and several firms say so on their sites. Ayoob AI writes that the code is yours outright. Augustova says you own the code from day one. Flowio describes its work as owned by you, not rented. FactoryJet clients own what we build. Put it in the contract: the code, the prompts, the automation accounts and the data. If the agent lives in the agency's account, you are renting it.",
+    a: "You should, and several firms say so on their sites. Augustova says you own the code from day one. Flowio describes its work as owned by you, not rented. FactoryJet clients own what we build. Put it in the contract: the code, the prompts, the automation accounts and the data. If the agent lives in the agency's account, you are renting it.",
   },
   {
     q: "Which UK AI agencies build AI receptionists and voice agents?",
@@ -422,6 +422,7 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 9, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '21 min read',
   imageUrl: `${IMG}-hero.webp`,
   imageAlt:
@@ -434,7 +435,7 @@ export const post: BlogPost = {
   keyTakeaways: [
     'There is no single best AI agent development company in the UK. Match the firm to your size, your systems and how sensitive your data is.',
     "Every fact below was read on each firm's own website on 9 October 2026. None of them paid to be here, and the order is not a ranking.",
-    'Seven of the fourteen UK firms publish a project price on their own site. First steps run from a £250 diagnostic to a £10,000 audit, and build figures from £2,000 for one automation to £20,000 to £80,000 for adding AI to an existing application.',
+    'Six of the fourteen UK firms publish a project price on their own site (re-checked 29 November 2026). First steps run from a £250 diagnostic to a £10,000 audit, and build figures from £4,000 for a first agent to £20,000 to £80,000 for adding AI to an existing application.',
     'The ONS says AI use among UK businesses with 10 or more employees rose from around 12% to around 35% since late 2023.',
     'FactoryJet is on this list. We work remotely with UK clients.',
   ],
@@ -455,7 +456,7 @@ export const post: BlogPost = {
                 'Compare 15 UK AI agent development companies and AI automation agencies: where each is based, who it suits, published prices and how to choose.',
               inLanguage: 'en-GB',
               datePublished: '2026-10-09',
-              dateModified: '2026-11-18',
+              dateModified: '2026-11-29',
               isPartOf: { '@type': 'WebSite', '@id': 'https://factoryjet.com/#website', url: 'https://factoryjet.com' },
               publisher: { '@id': 'https://factoryjet.com/#organization' },
               about: { '@type': 'Thing', name: 'AI agent development companies and AI automation agencies in the United Kingdom' },
@@ -484,10 +485,13 @@ export const post: BlogPost = {
       <div id="answer-first" className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-6 not-prose">
         <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">The short answer</p>
         <p className="text-gray-800 leading-relaxed mb-3">
-          There is no single best AI agent development company in the UK. For a small first agent with published prices, look at Happy Webs, Augustova and Softomate. For product teams, Pixelfield and Magora. For sensitive data, OpenKit and Ayoob AI. For orders and ERP, Tom&amp;Co. For Microsoft, BCN. For AI inside an online store, FactoryJet.
+          The best AI agent development companies in the UK are FactoryJet, Pixelfield, Magora, OpenKit and Flowio. FactoryJet comes first for ecommerce and operations firms because it shows working software on your own data before a contract. Pixelfield and Magora suit product teams, OpenKit suits sensitive data, and Flowio suits small firms that want workflows and voice agents.
         </p>
         <p className="text-gray-800 leading-relaxed mb-3">
-          We read every firm&rsquo;s own website on 9 October 2026: where it is based, what it builds, who it serves and any prices it publishes. Nobody paid to be listed and the order is not a ranking. FactoryJet wrote this guide and lists itself first.
+          There is no single best AI agent development company in the UK. For a small first agent, look at Happy Webs, Augustova and Softomate. For product teams, Pixelfield and Magora. For sensitive data, OpenKit and Ayoob AI. For orders and ERP, Tom&amp;Co. For Microsoft, BCN. For AI inside an online store, FactoryJet.
+        </p>
+        <p className="text-gray-800 leading-relaxed mb-3">
+          We read every firm&rsquo;s own website on 9 October 2026: where it is based, what it builds, who it serves and any prices it publishes. We re-checked every firm&rsquo;s site on 29 November 2026, except Tom&amp;Co, whose site blocked our check, and updated what had changed. Nobody paid to be listed and the order is not a ranking. FactoryJet wrote this guide and lists itself first.
         </p>
         <p className="text-gray-800 leading-relaxed">
           For a second opinion on your own shortlist, <a href="/contact" className="text-[#B23E13] underline font-semibold">talk to the founder</a>.
@@ -648,7 +652,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">How much does it cost to build a custom AI agent in the UK?</h2>
       <p className="mb-4">
-        Most firms quote after a call. Seven of the fourteen UK firms in this guide publish at least one project price on their own site. We copied them on 9 October 2026. These are each firm&rsquo;s own published figures. They are not FactoryJet prices and they are not a market survey. Check the source before you rely on one, because firms change their prices.
+        Most firms quote after a call. Six of the fourteen UK firms in this guide publish at least one project price on their own site. We copied them on 9 October 2026 and re-checked them on 29 November 2026. These are each firm&rsquo;s own published figures. They are not FactoryJet prices and they are not a market survey. Check the source before you rely on one, because firms change their prices.
       </p>
       <div className="overflow-x-auto mb-4 not-prose">
         <table className="w-full border-collapse text-sm">
@@ -657,7 +661,7 @@ export const post: BlogPost = {
               <th className="p-3 text-left border border-gray-700">Firm</th>
               <th className="p-3 text-left border border-gray-700">Published figure (GBP)</th>
               <th className="p-3 text-left border border-gray-700">VAT, as stated on the page</th>
-              <th className="p-3 text-left border border-gray-700">Source (read 9 Oct 2026)</th>
+              <th className="p-3 text-left border border-gray-700">Source (re-checked 29 Nov 2026)</th>
             </tr>
           </thead>
           <tbody>
@@ -675,7 +679,7 @@ export const post: BlogPost = {
         </table>
       </div>
       <p className="mb-4">
-        <strong>How to read this.</strong> The small figures buy a diagnostic, an audit or a single automation between two tools. The large ones buy custom software, several connected systems and support. Only two of the seven pages say their prices exclude VAT, so ask the other five. Two firms, Softomate and Ayoob AI, state that platform, hosting or model usage costs sit outside their fee.
+        <strong>How to read this.</strong> The small figures buy a diagnostic, an audit or a single automation between two tools. The large ones buy custom software, several connected systems and support. Only two of the six pages, Softomate and OpenKit, say their prices exclude VAT, so ask the other four. Softomate also states that licences, hosting and usage are confirmed separately from its fee.
       </p>
       <p className="mb-6">
         For sourced market ranges covering agents, chatbots, receptionists and consulting day rates, read our <a href="/blog/ai-cost-uk-2026" className="text-[#B23E13] underline">AI cost guide for the UK (2026)</a>. FactoryJet does not publish a rate card. We quote a fixed price in writing after a short scoping call.

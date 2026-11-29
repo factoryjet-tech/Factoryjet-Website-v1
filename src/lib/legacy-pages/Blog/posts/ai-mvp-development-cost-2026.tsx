@@ -178,7 +178,7 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 18, 2026',
-  dateModified: 'Oct 18, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '19 min read',
   imageUrl: `${IMG}/hero.webp`,
   imageAlt:
@@ -533,12 +533,12 @@ export const post: BlogPost = {
         For most AI MVPs in 2026 the answer is a hosted model from one of the big three, called through its API (the
         connection your code uses to send a request and get an answer back). Which one depends on your job, and the
         only reliable way to choose is to run your own 30 to 50 real examples through two of them and compare. Each
-        vendor publishes its own starting advice, read on 18 October 2026:
+        vendor publishes its own starting advice, re-checked on 29 November 2026:
       </p>
       <ul className="list-disc pl-6 space-y-2 mb-6">
         <li>
-          <strong>OpenAI.</strong> Its <a href={SRC.openaiModels} {...ext}>models page</a> says to start with GPT-6
-          Astra for complex reasoning and coding if you are unsure, GPT-6.1 Sol to balance quality and speed, and
+          <strong>OpenAI.</strong> Its <a href={SRC.openaiModels} {...ext}>models page</a> says to start with GPT-6.2
+          Astra for complex reasoning and coding if you are unsure, GPT-6.2 Sol to balance quality and cost, and
           GPT-6 Luna for high-volume work.
         </li>
         <li>
@@ -548,8 +548,8 @@ export const post: BlogPost = {
         </li>
         <li>
           <strong>Google (Gemini).</strong> Its <a href={SRC.geminiModels} {...ext}>models page</a> lists Gemini 4
-          Argon as the flagship reasoning model with a 1M context window, meaning it can read very long documents in
-          one go, and Gemini 3.8 Live for low-delay voice agents.
+          Carbon as its strongest reasoning model with a 1M-token context window, meaning it can read very long
+          documents in one go, and Gemini 3.8 Live as the default model for low-delay voice agents.
         </li>
         <li>
           <strong>Open models.</strong> Meta describes its <a href={SRC.meta} {...ext}>Muse Spark Open</a> as an
@@ -859,7 +859,7 @@ export const post: BlogPost = {
       </div>
 
       <h2 id="sources">Sources</h2>
-      <p className="text-sm text-gray-600">Every page below was opened and read on 18 October 2026.</p>
+      <p className="text-sm text-gray-600">Every page below was opened and read on 18 October 2026 and re-checked on 29 November 2026, except the OAIC page, which blocked our reader that day.</p>
       <ul className="list-disc pl-6 space-y-1 text-sm mb-8">
         <li><a href={SRC.groovy} {...ext}>Groovy Web, AI MVP Cost in 2026</a> (published 23 June 2026)</li>
         <li><a href={SRC.fitworks} {...ext}>Fitworks, How Much Does an AI MVP Cost in 2026?</a> (22 July 2026)</li>
@@ -868,7 +868,7 @@ export const post: BlogPost = {
         <li><a href={SRC.cogniq} {...ext}>Cogniq AI, AI MVP Development Cost in 2026</a> (29 September 2026)</li>
         <li><a href={SRC.upsilon} {...ext}>Upsilon, How to Build an AI MVP</a> (updated 8 September 2026)</li>
         <li><a href={SRC.clutch} {...ext}>Clutch, AI Pricing Guide 2026</a> (updated 21 September 2026)</li>
-        <li><a href={SRC.layer3} {...ext}>Layer3 Labs, AI consulting rates and pricing</a> (updated 9 September 2026)</li>
+        <li><a href={SRC.layer3} {...ext}>Layer3 Labs, AI consulting rates and pricing</a> (updated 15 November 2026)</li>
         <li><a href={SRC.bls} {...ext}>US Bureau of Labor Statistics, Software Developers</a> (May 2025 wage data)</li>
         <li><a href={SRC.ecb} {...ext}>European Central Bank, euro reference exchange rates</a> (16 October 2026)</li>
         <li><a href={SRC.ico} {...ext}>ICO, Guidance on AI and data protection</a></li>

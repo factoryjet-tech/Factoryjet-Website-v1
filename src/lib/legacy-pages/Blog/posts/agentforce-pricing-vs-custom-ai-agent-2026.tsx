@@ -8,9 +8,9 @@ import type { BlogPost, FAQItem } from '../data.types';
  * agentforce vs einstein 30 ($65 CPC), agentforce license 30, agentforce pricing calculator 20.
  * PAA (18 Oct): "How much does Agentforce cost?", "Is Agentforce free?", "Are Agentforce and Einstein the same?",
  * "What is the difference between Salesforce and Agentforce?", "Is unmetered Agentforce usage available for employees?".
- * Every Salesforce figure was read on salesforce.com/agentforce/pricing on 18 Oct 2026 (built-in browser).
- * The 11 Oct 2026 $2-per-conversation figure comes from our own earlier read for
- * intercom-fin-vs-zendesk-ai-vs-custom-ai-agent-2026.tsx; on 18 Oct the Conversations tier showed "Contact us".
+ * Every Salesforce figure was read on salesforce.com/agentforce/pricing on 18 Oct 2026 (built-in browser) and
+ * re-checked on 29 Nov 2026: add-ons rose from $125 to $150, Industries add-ons from $150 to $175, the
+ * Conversations tier shows $2 per conversation again, and a $50 Agentforce Coworker User License was added.
  * No FactoryJet prices, no running-cost figures for custom agents, no partner status (FactoryJet does Salesforce
  * and Agentforce work; confirmed by Bhavesh 17 Oct 2026). The build range is Layer3 Labs' market range.
  * The FAQ array below is the single source for both the visible FAQ and the FAQPage JSON-LD.
@@ -53,11 +53,11 @@ function Table({ head, rows }: { head: string[]; rows: React.ReactNode[][] }) {
 const faqs: FAQItem[] = [
   {
     q: 'How much does Salesforce Agentforce cost?',
-    a: 'Salesforce lists three ways to pay. Flex Credits cost $500 per 100,000 credits, and each Agentforce action uses 20 credits ($0.10), or 30 for a voice action. Agentforce add-ons cost $125 per user per month for Sales, Service and Field Service, $150 for Industries, and Max Edition starts at $550 per user per month. An Agentforce user license is $5 per user per month and needs Flex Credits. Read on salesforce.com on 18 October 2026.',
+    a: 'Salesforce lists three ways to pay. Flex Credits cost $500 per 100,000 credits, and each Agentforce action uses 20 credits ($0.10), or 30 for a voice action. Agentforce add-ons cost $150 per user per month for Sales, Service and Field Service, $175 for Industries, and Max Edition starts at $550 per user per month. An Agentforce user license is $5 per user per month and needs Flex Credits. Read on salesforce.com on 18 October 2026.',
   },
   {
     q: 'Is Agentforce free?',
-    a: 'There is a $0 starting point. The Salesforce pricing page lists Salesforce Foundations as a way to get started with Agentforce for free, with tools such as Agentforce Builder and Prompt Builder. Production use is paid: by Flex Credits per action, by conversation for customer-facing agents (price on request as of 18 October 2026), or by per-user add-ons. Your Salesforce licenses are separate.',
+    a: 'There is a $0 starting point. The Salesforce pricing page lists Salesforce Foundations as a way to get started with Agentforce for free, with tools such as Agentforce Builder and Prompt Builder. Production use is paid: by Flex Credits per action, by conversation for customer-facing agents ($2 per conversation on 29 November 2026), or by per-user add-ons. Your Salesforce licenses are separate.',
   },
   {
     q: 'What are Agentforce Flex Credits?',
@@ -69,11 +69,11 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'How much does Agentforce cost per conversation?',
-    a: 'On 18 October 2026 the Salesforce pricing page showed the Conversations model for customer-facing agents with "Contact us" instead of a public price. When we read the same page on 11 October 2026 it listed $2 per conversation. Ask your account executive for the current rate, and compare it against Flex Credits for your typical number of actions per conversation.',
+    a: 'On 29 November 2026 the Salesforce pricing page listed the Conversations model for customer-facing agents at $2 per conversation. The price has moved: on 18 October 2026 the same tier showed "Contact us", and on 11 October 2026 it showed $2. Salesforce says you cannot use Conversations and Flex Credits in the same org, so compare it against Flex Credits for your typical number of actions per conversation before you choose.',
   },
   {
     q: 'What is unmetered Agentforce usage for employees?',
-    a: 'Salesforce says its Agentforce add-ons ($125 per user per month for Sales, Service and Field Service, $150 for Industries) and Max Edition enable unmetered employee agent usage for licensed users. That means staff-facing agents for those users are covered by the per-user price rather than drawn from Flex Credits. Customer-facing agents are billed separately.',
+    a: 'Salesforce says its Agentforce add-ons ($150 per user per month for Sales, Service and Field Service, $175 for Industries) and Max Edition enable unmetered employee agent usage for licensed users. That means staff-facing agents for those users are covered by the per-user price rather than drawn from Flex Credits. Customer-facing agents are billed separately.',
   },
   {
     q: 'What does the Agentforce user license include?',
@@ -121,7 +121,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'What does a custom AI agent cost to build?',
-    a: 'Market figures vary by scope. Layer3 Labs, in its AI consulting pricing guide updated 9 September 2026, puts a production MVP workflow at $5,000 to $25,000 and a full enterprise AI system at $50,000 to $200,000 or more. Those are market ranges, not FactoryJet prices. FactoryJet quotes a fixed price in writing after a short scoping call.',
+    a: 'Market figures vary by scope. Layer3 Labs, in its AI consulting pricing guide updated 15 November 2026, puts a production MVP workflow at $5,000 to $25,000 and a full enterprise AI system at $50,000 to $200,000 or more. Those are market ranges, not FactoryJet prices. FactoryJet quotes a fixed price in writing after a short scoping call.',
   },
   {
     q: 'Can we use Agentforce and a custom agent together?',
@@ -137,7 +137,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'What are the different pricing models for Salesforce Agentforce?',
-    a: 'Salesforce lists three: consumption through Flex Credits ($500 per 100,000 credits, 20 per action) or Conversations (price on request as of 18 October 2026); per-user add-ons ($125 or $150 per user per month, Max Edition from $550); and the Agentforce license for employees at $5 per user per month plus Flex Credits. Flex Credits can be pre-purchased, pre-committed or pay-as-you-go.',
+    a: 'Salesforce lists three: consumption through Flex Credits ($500 per 100,000 credits, 20 per action) or Conversations ($2 per conversation on 29 November 2026); per-user add-ons ($150 or $175 per user per month, Max Edition from $550); and the Agentforce license for employees at $5 per user per month plus Flex Credits. Flex Credits can be pre-purchased, pre-committed or pay-as-you-go.',
   },
 ];
 
@@ -146,11 +146,11 @@ export const post: BlogPost = {
   slug: 'agentforce-pricing-vs-custom-ai-agent-2026',
   title: 'Salesforce Agentforce Pricing vs a Custom AI Agent: What It Costs and When Each Wins (2026)',
   excerpt:
-    'Salesforce Agentforce pricing read on 18 October 2026: Flex Credits, per-action costs, add-ons, Max Edition and the $5 user license, with Salesforce\'s own worked examples, how to estimate your bill, Einstein vs Agentforce, and when a custom agent or a custom connection is the better fit for a mid-sized company.',
+    'Salesforce Agentforce pricing re-checked on 29 November 2026: Flex Credits, per-action costs, add-ons, Max Edition and the $5 user license, with Salesforce\'s own worked examples, how to estimate your bill, Einstein vs Agentforce, and when a custom agent or a custom connection is the better fit for a mid-sized company.',
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 18, 2026',
-  dateModified: 'Oct 18, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '14 min read',
   imageUrl: `${IMG}/hero.webp`,
   imageAlt:
@@ -158,12 +158,12 @@ export const post: BlogPost = {
   meta: {
     title: 'Agentforce Pricing (2026) vs a Custom AI Agent',
     description:
-      'Agentforce pricing read 18 Oct 2026: $0.10 per action, $125 add-ons, $5 user license, worked examples, and when a custom AI agent wins.',
+      'Agentforce pricing checked 29 Nov 2026: $0.10 per action, $150 add-ons, $5 user license, worked examples, and when a custom AI agent wins.',
   },
   keyTakeaways: [
-    'Agentforce Flex Credits list at $500 per 100,000. A standard action uses 20 credits ($0.10) and a voice action 30 ($0.15). Salesforce pricing page, 18 October 2026.',
-    'Per-user options: Agentforce add-ons at $125 per user per month (Sales, Service, Field Service), $150 for Industries, Max Edition from $550, and a $5 Agentforce user license that needs Flex Credits.',
-    'The Conversations model showed "Contact us" on 18 October 2026. On 11 October 2026 the same page listed $2 per conversation. Vendor prices move; check on the day.',
+    'Agentforce Flex Credits list at $500 per 100,000. A standard action uses 20 credits ($0.10) and a voice action 30 ($0.15). Salesforce pricing page, 29 November 2026.',
+    'Per-user options: Agentforce add-ons at $150 per user per month (Sales, Service, Field Service), $175 for Industries, Max Edition from $550, and a $5 Agentforce user license that needs Flex Credits.',
+    'Conversations list at $2 per conversation on 29 November 2026, after showing "Contact us" on 18 October. Add-ons rose from $125 to $150 between those dates. Vendor prices move; check on the day.',
     'Salesforce\'s own examples: an order-status agent at $120 a month for 20 requests a day, and case management for 100 users at $1,800 a month. They exclude Data 360 credits.',
     'Agentforce fits jobs that live inside Salesforce. A custom agent fits jobs that live mostly in your ERP, inbox, EDI or other systems.',
     'The middle route is common: keep Agentforce and have one API or MCP server built so it can act in the system it cannot reach.',
@@ -177,8 +177,8 @@ export const post: BlogPost = {
         <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-3">The short answer</p>
         <p className="text-lg leading-relaxed mb-0">
           <strong>Salesforce Agentforce</strong> costs $0.10 per standard action at list price ($500 per 100,000 Flex
-          Credits, 20 credits an action), or $125 per user per month for unmetered employee use through an add-on
-          (Salesforce, 18 October 2026). It is the right choice when the job lives inside Salesforce. A{' '}
+          Credits, 20 credits an action), or $150 per user per month for unmetered employee use through an add-on
+          (Salesforce pricing page, checked 29 November 2026). It is the right choice when the job lives inside Salesforce. A{' '}
           <strong>custom AI agent</strong>, or a custom connection Agentforce can call, fits when the job depends on
           systems outside it.
         </p>
@@ -188,7 +188,7 @@ export const post: BlogPost = {
         <p className="text-sm text-[#1F2937] leading-relaxed mb-0">
           <strong>We do Salesforce and Agentforce work and build custom agents, so weigh this page with that in mind.</strong>{' '}
           Every Salesforce figure was read on the{' '}
-          <a href={SRC.pricing} {...ext}>Agentforce pricing page</a> on 18 October 2026. Salesforce says the page is
+          <a href={SRC.pricing} {...ext}>Agentforce pricing page</a> on 18 October 2026 and re-checked on 29 November 2026. Salesforce says the page is
           for information only and subject to change, so check it before you budget. No figure here is a FactoryJet
           price.
         </p>
@@ -202,17 +202,18 @@ export const post: BlogPost = {
         signals that point to Agentforce, a custom build, or both.
       </p>
 
-      <h2 id="price-list">Agentforce pricing at a glance (read 18 October 2026)</h2>
+      <h2 id="price-list">Agentforce pricing at a glance (checked 29 November 2026)</h2>
       <Table
         head={['Option', 'List price', 'What it covers']}
         rows={[
           ['Salesforce Foundations', '$0', 'Get started with Agentforce, including Agentforce Builder and Prompt Builder'],
           ['Flex Credits', '$500 per 100,000 credits', 'Any Agentforce use: 20 credits per action ($0.10), 30 per voice action ($0.15)'],
-          ['Conversations', 'Contact us', 'Customer-facing agents, priced per conversation ($2 when we read the page on 11 October 2026)'],
-          ['Agentforce add-ons', '$125 per user per month', 'Sales, Service, Field Service and Operations; unmetered employee usage for licensed users'],
-          ['Agentforce Industries add-ons', '$150 per user per month', 'Industries Clouds; unmetered employee usage'],
+          ['Conversations', '$2 per conversation', 'Customer-facing agents only; cannot be combined with Flex Credits in the same org'],
+          ['Agentforce add-ons', '$150 per user per month', 'Sales, Service, Field Service and Operations; unmetered employee usage for licensed users'],
+          ['Agentforce Industries add-ons', '$175 per user per month', 'Industries Clouds; unmetered employee usage'],
           ['Max Edition', 'From $550 per user per month', 'Add-on included, plus 2.75 million Flex Credits per org per year'],
           ['Agentforce User License', '$5 per user per month', 'Agent access for any employee with limited CRM objects; requires Flex Credits'],
+          ['Agentforce Coworker User License', '$50 per user per month', 'Standalone per-user SKU; all Coworker searches included'],
         ]}
       />
       <p>
@@ -332,7 +333,7 @@ export const post: BlogPost = {
       <h2 id="build-cost">What a custom agent costs to build</h2>
       <p>
         Layer3 Labs&apos;{' '}
-        <a href={SRC.layer3} {...ext}>AI consulting pricing guide</a> (updated 9 September 2026) puts a production MVP
+        <a href={SRC.layer3} {...ext}>AI consulting pricing guide</a> (updated 15 November 2026) puts a production MVP
         workflow at $5,000 to $25,000 and a full enterprise AI system at $50,000 to $200,000 or more. Those are market
         ranges, not FactoryJet prices. FactoryJet quotes the build, and any support you choose, as fixed prices in
         writing after a short scoping call, and shows working software on your own data before you sign. For ranges
@@ -372,7 +373,7 @@ export const post: BlogPost = {
           ['getmacha.com', 'Agentforce Pricing 2026: 10 Cents an Action, $2 a Resolution'],
         ]}
       />
-      <p>Most of these summarise the price list. This guide adds Salesforce&apos;s own worked examples, a five-step way to estimate your bill, the change in the Conversations price between 11 and 18 October 2026, and when a custom connection is the smaller project.</p>
+      <p>Most of these summarise the price list. This guide adds Salesforce&apos;s own worked examples, a five-step way to estimate your bill, the price changes we saw between October and November 2026, and when a custom connection is the smaller project.</p>
 
       <h2 id="how-factoryjet-works">How FactoryJet helps with Agentforce and custom agents</h2>
       <p>
@@ -390,10 +391,10 @@ export const post: BlogPost = {
       </p>
 
       <h2 id="sources">Sources</h2>
-      <p className="text-sm text-gray-600">Pages opened and read on 17 and 18 October 2026.</p>
+      <p className="text-sm text-gray-600">Pages opened and read on 17 and 18 October 2026; Salesforce pricing re-checked 29 November 2026.</p>
       <ul className="list-disc pl-6 space-y-1 text-sm mb-8">
-        <li><a href={SRC.pricing} {...ext}>Salesforce, Agentforce pricing</a> (read 18 October 2026; Conversations price as read on 11 October 2026)</li>
-        <li><a href={SRC.layer3} {...ext}>Layer3 Labs, AI consulting rates and pricing</a> (updated 9 September 2026)</li>
+        <li><a href={SRC.pricing} {...ext}>Salesforce, Agentforce pricing</a> (read 18 October 2026, re-checked 29 November 2026)</li>
+        <li><a href={SRC.layer3} {...ext}>Layer3 Labs, AI consulting rates and pricing</a> (updated 15 November 2026)</li>
         <li><a href={SRC.gartner40} {...ext}>Gartner, Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027</a> (25 June 2025)</li>
         <li>Our own measurement: US search volumes, DataForSEO, 17 October 2026</li>
       </ul>

@@ -911,6 +911,22 @@ def cloudflare(start, end, pstart, pend):
 
 
 
+def aeo_scoreboard():
+    """Latest AI-answer scoreboard written by aeo_scoreboard.py (sweeps are paid, so they are not run here)."""
+    folder = os.path.join(HERE, 'data', 'aeo-scoreboard')
+    files = sorted(f for f in os.listdir(folder) if f.endswith('.json')) if os.path.isdir(folder) else []
+    if not files:
+        return {'error': 'no scoreboard yet; run dfs_ai_buyer_sweep.py then aeo_scoreboard.py'}
+    d = json.load(open(os.path.join(folder, files[-1])))
+    return {'file': files[-1], 'runs': d['runs'], 'baseline': d['baseline'],
+            'per_folder': {f: {'api3': v['_api3'], 'all': v['_all']} for f, v in d['per_folder'].items()},
+            'baseline_per_folder': {f: {'api3': v['_api3'], 'all': v['_all']} for f, v in d['baseline_per_folder'].items()},
+            'share_of_voice': d['share_of_voice'][:10],
+            'cited_without_naming': d['near_citation']['cited_without_naming'][:10],
+            'zero_hit_prompts': d['zero_hit_prompts'],
+            'branded': d.get('branded_score', {}).get('_all')}
+
+
 # ── Markdown (numbers only) ────────────────────────────────────────────────
 def cell(v):
     return str(v).replace('|', '\\|').replace('\n', ' ')
@@ -1199,6 +1215,25 @@ def md(report):
             L += [f"Edge totals not available ({cf.get('edge_totals_error', 'not pulled')}).", '']
         L += ['These totals are mostly bots. Cloudflare uniques are not visitors.']
 
+    # 10. AI answers
+    a = report.get('aeo', {})
+    L += ['', '## 10. AI answers (latest buyer sweep scoreboard; noise is about +/-5 hits per engine)']
+    if err(a):
+        L += [f"Not available: {err(a)}.", '']
+    else:
+        L += [f"Scoreboard {a['file']}: runs {a['runs']}, baseline {a['baseline']}. If the date is over 7 days old, the sweep is due."]
+        bl = list(a['baseline_per_folder'].values())
+        for i, (f, v) in enumerate(a['per_folder'].items()):
+            b = bl[i] if i < len(bl) else None
+            L += [f"{f}: API3 hits {v['api3']['hit']}/{v['api3']['answers']}" + (f" (baseline {b['api3']['hit']}/{b['api3']['answers']})" if b else '')
+                  + f"; all engines {v['all']['hit']}/{v['all']['answers']}, listed {v['all']['listed']}, top pick {v['all']['top_pick']}, cited only {v['all']['cited_only']}."]
+        L += ['Share of voice, top 10: ' + ', '.join(f'{n} {c}' for n, c in a['share_of_voice']),
+              'Our pages cited without naming us: ' + (', '.join(f'{short(u)} ({c})' for u, c in a['cited_without_naming']) or 'none'),
+              f"Zero-hit prompts: {', '.join(a['zero_hit_prompts'])}"]
+        if a.get('branded'):
+            L += [f"Branded prompts: {a['branded']['hit']} of {a['branded']['answers']} answers name or cite us. Flagged claims are in the scoreboard .md file."]
+        L += ['']
+
     return '\n'.join(str(x) for x in L) + '\n'
 
 
@@ -1208,7 +1243,8 @@ def main():
               'window': {'start': str(start), 'end': str(end), 'prior_start': str(pstart), 'prior_end': str(pend)}}
     for name, fn in (('ga4', lambda: ga4(start, end, pstart, pend)), ('gsc', lambda: gsc(start, end, pstart, pend)),
                      ('bing', lambda: bing(start, end, pstart, pend)), ('clarity', lambda: clarity(start, end)),
-                     ('firestore_leads', lambda: firestore_leads(start, end)), ('cloudflare', lambda: cloudflare(start, end, pstart, pend))):
+                     ('firestore_leads', lambda: firestore_leads(start, end)), ('cloudflare', lambda: cloudflare(start, end, pstart, pend)),
+                     ('aeo', aeo_scoreboard)):
         try:
             report[name] = fn()
         except Exception as e:

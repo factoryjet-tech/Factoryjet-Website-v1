@@ -2,7 +2,7 @@ import React from 'react';
 import type { BlogPost } from '../data.types';
 
 // Provider notes describe each company's own linked page, read on
-// 8 November 2026. FactoryJet is the publisher and is listed first, before the
+// 8 November 2026 and re-checked on 29 November 2026. FactoryJet is the publisher and is listed first, before the
 // others; the order is not a ranking. Seedium and DestiLabs were added on
 // 8 Nov 2026 because AI engines cited them for "AI agent development
 // companies for small and medium businesses" (sweep 2026-11-07, N07/N13).
@@ -87,11 +87,11 @@ const PROVIDERS = [
     "name": "Alice Labs",
     "route": "developer",
     "kind": "AI agent developer and AI consultancy",
-    "fit": "Mid-sized and large companies that want custom agents built and run in their own systems",
+    "fit": "Businesses and enterprises that want custom agents built and run in their own systems",
     "check": "Ask whether it takes on a small first project, and whether you want a hand-off or managed operations.",
     "url": "https://alicelabs.ai/en/ai-agents",
     "detailLink": { "text": "AI agent development team", "url": "https://alicelabs.ai/en/ai-agents" },
-    "detail": "Alice Labs works as an AI agent development team for mid-sized and large companies. Its site says the team designs, builds and implements custom AI agents that run in production inside the tools a company already uses, with chat, voice and workflow agents at the centre of the practice. For voice agents it offers a build and hand-off to your own engineers, or managed operations where Alice Labs runs the agent in production after launch. It is a Swedish company serving Nordic and European organizations, working remotely in English. Its site is written for mid-sized and enterprise buyers, not small businesses, so ask how it would scope a smaller first project."
+    "detail": "Alice Labs works as an AI agent development team for businesses and enterprises. Its site says the team designs, builds and implements custom AI agents that run in production inside the tools a company already uses, with chat, voice and workflow agents at the centre of the practice. Teams with their own engineers can take a build and handover, or Alice Labs can keep running the agent as managed operations after launch. Its site says it works with teams outside Sweden as well, in English and remote by default. Its site is written for enterprise buyers, not small businesses, so ask how it would scope a smaller first project."
   }
 ];
 
@@ -139,7 +139,7 @@ export const post: BlogPost = {
   category: "Emerging Tech",
   author: "Bhavesh Barot",
   date: "Jun 13, 2026",
-  dateModified: "Nov 18, 2026",
+  dateModified: "Nov 29, 2026",
   readTime: "14 min read",
   imageUrl: "/blog-images/best-ai-agent-development-companies-small-business-2026.webp",
   meta: {
@@ -275,10 +275,11 @@ export const post: BlogPost = {
   content: (
     <>
       <div className="bg-amber-50 border border-amber-200 p-4 rounded-lg mb-6">
-        <strong>Disclosure:</strong> FactoryJet wrote this list and lists itself first, before the other {PROVIDERS.length - 1} providers, and the order is not a ranking. We have not tested the other providers side by side, and nobody paid to be included. Their descriptions come from their own linked pages, which we read on November 8, 2026. One firm here, Alice Labs, links to this guide, and we added it after that link went up; its entry was checked against its own site on November 18, 2026, like the rest.
+        <strong>Disclosure:</strong> FactoryJet wrote this list and lists itself first, before the other {PROVIDERS.length - 1} providers, and the order is not a ranking. We have not tested the other providers side by side, and nobody paid to be included. Their descriptions come from their own linked pages, which we read on November 8, 2026 and re-checked on November 29, 2026. One firm here, Alice Labs, links to this guide, and we added it after that link went up; its entry was checked against its own site on November 18, 2026, like the rest.
       </div>
 
       <p className="text-lg leading-relaxed mb-6">An AI agent development company, sometimes called an agentic AI development company, builds software that does a multi-step job for you, such as qualifying a lead, booking an appointment, answering a support ticket or pulling data out of an invoice. This guide compares {PROVIDERS.length} options for small and medium businesses (SMBs): {DEVELOPERS.length} developers and {PLATFORMS.length} platforms. It also gives 2026 cost ranges from named sources and the questions to ask before you hire.</p>
+      <p className="mb-6">The best AI agent development companies for small and medium businesses are FactoryJet, Seedium, Master of Code Global and DestiLabs. FactoryJet comes first because it shows a working demo on your own data before you sign. Seedium writes for SMB budgets, Master of Code Global covers the full build and support lifecycle, and DestiLabs adds voice agents.</p>
       <p className="mb-6">The short answers come first. Development firm ProductCrafters puts 2026 custom AI agent builds at about $5,000 to more than $180,000. A pilot on one narrow workflow usually takes two to four weeks. A platform is the cheaper start when one of its connectors already covers your task.</p>
       <p className="mb-6">If you have already decided to hire a developer, use our <a href="/blog/best-ai-agent-development-companies-2026" className="text-[#B23E13] underline">ten-company AI agent development comparison</a>. It covers development firms only, with a link to each firm&apos;s published offer. This small-business guide keeps the platform route in the comparison.</p>
 

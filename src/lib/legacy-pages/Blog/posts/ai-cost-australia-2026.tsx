@@ -15,6 +15,11 @@ import type { BlogPost, FAQItem } from '../data.types';
  * Question ownership with the sister guide hire-ai-developers-australia-cost-2026: this page owns
  * what a PROJECT costs (9 Oct sweep B162 AI consultant, B168 AI chatbot build; 18 Oct N24 AI
  * consultant hourly rate). The hire guide owns what PEOPLE cost (B161, B163 to B167, B169).
+ * 29 Nov 2026 freshness pass: every source re-read. Flowtivity, Web Video Digital, All Webbed Labs,
+ * Tidio, Intercom, Zapier, Claude and OAIC unchanged. Giday (new A$19 Essentials plan, new minute
+ * allowances, 50c overage on every plan), Vereo (overage now A$0.35 + GST), Frontly (Starter /
+ * Standard / Pro, A$1.50 overage, no Reach plans), Valory (now GST included) and Virtual Address
+ * (A$35 + A$3.40 a call) changed and are updated below.
  */
 
 const SRC = {
@@ -122,15 +127,15 @@ const faqs: FAQItem[] = [
   // Receptionists and voice
   {
     q: 'How much does an AI receptionist cost in Australia?',
-    a: 'Published Australian plans start at about A$49 a month and run to A$499 a month for managed plans, with enterprise tiers above that. Giday lists A$49 to A$399 a month GST included. Vereo lists A$79 plus GST a month for 100 minutes, plus a A$295 plus GST setup fee. Frontly starts at A$149 plus GST a month on annual billing. Always compare minutes included and overage rates.',
+    a: 'Published Australian plans start at A$19 a month and run to A$499 a month for managed plans, with enterprise tiers above that. Giday lists A$19 to A$299 a month GST included, where the A$19 plan has no minutes and charges 50 cents a minute. Vereo lists A$79 plus GST a month for 100 minutes, plus a A$295 plus GST setup fee. Frontly starts at A$149 plus GST a month for up to 100 minutes. Always compare minutes included and overage rates.',
   },
   {
     q: 'How much should an AI receptionist cost?',
-    a: 'For a small business with a few dozen calls a week, published Australian plans in September 2026 cluster between about A$49 and A$300 a month. Pay attention to what is included: minutes per month, per-minute overage (A$0.49 to A$0.50 plus GST on the plans we read), setup fees, and whether bookings go straight into your calendar. A cheap plan with heavy overage can cost more than a mid-tier plan.',
+    a: 'For a small business with a few dozen calls a week, published Australian plans in November 2026 cluster between about A$49 and A$300 a month. Pay attention to what is included: minutes per month, per-minute overage (from A$0.35 plus GST on Vereo to A$1.50 plus GST on Frontly, on the plans we read on 29 November 2026), setup fees, and whether bookings go straight into your calendar. A cheap plan with heavy overage can cost more than a mid-tier plan.',
   },
   {
     q: 'How much does it cost for a small business to hire an AI receptionist?',
-    a: 'You subscribe rather than hire. On published September 2026 prices, a small business can start from A$49 a month GST included (Giday Starter, 30 minutes) or A$79 plus GST a month (Vereo Starter, 100 minutes plus a A$295 plus GST setup). Over 12 months, the Vereo Starter plan with setup comes to A$1,243 plus GST before any extra minutes.',
+    a: 'You subscribe rather than hire. On prices we re-checked on 29 November 2026, a small business can start from A$49 a month GST included (Giday Starter, 60 minutes) or A$79 plus GST a month (Vereo Starter, 100 minutes plus a A$295 plus GST setup). Over 12 months, the Vereo Starter plan with setup comes to A$1,243 plus GST before any extra minutes.',
   },
   {
     q: 'Is there a free AI receptionist?',
@@ -138,19 +143,19 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'How much does a virtual receptionist cost?',
-    a: 'Human virtual receptionist services in Australia are usually priced per call. Virtual Address lists a plan from A$33 a month plus A$3.89 per call answered, 20 calls for A$80 a month and 50 calls for A$185 a month, all excluding GST. OfficeHQ lists call answering from A$25 a month excluding GST. AI receptionists are usually priced per minute or per plan instead.',
+    a: 'Human virtual receptionist services in Australia are usually priced per call. Virtual Address lists a plan from A$35 a month plus A$3.40 per call answered, 20 calls for A$85 a month and 50 calls for A$190 a month, all excluding GST. OfficeHQ lists call answering from A$25 a month excluding GST. AI receptionists are usually priced per minute or per plan instead.',
   },
   {
     q: 'How much does an AI call answering service cost?',
-    a: 'Australian AI call answering plans we read in September 2026 run from A$49 a month GST included for 30 minutes (Giday) to A$449 a month plus GST for 800 minutes on annual billing (Frontly Answer 800). Extra minutes cost A$1.65 to A$3.00 on Giday depending on plan, and about A$0.50 plus GST on Vereo and Frontly. Compare on cost per expected month, not headline price.',
+    a: 'Australian AI call answering plans we re-checked on 29 November 2026 run from A$19 a month GST included with every minute charged at 50 cents (Giday Essentials), or A$49 for 60 minutes (Giday Starter), to A$399 a month plus GST for 400 or more minutes (Frontly Pro). Extra minutes cost 50 cents on every Giday plan, A$0.35 plus GST on Vereo and A$1.50 plus GST on Frontly. Compare on cost per expected month, not headline price.',
   },
   {
     q: 'How much do AI voice agents cost?',
-    a: 'Packaged Australian voice agent services price by plan and by minute. They bundle the voice model with phone numbers, booking, transfers and support, and plans such as Vereo charge A$0.49 plus GST per extra minute. Custom voice agents are build projects.',
+    a: 'Packaged Australian voice agent services price by plan and by minute. They bundle the voice model with phone numbers, booking, transfers and support, and plans such as Vereo charge A$0.35 plus GST per extra minute. Custom voice agents are build projects.',
   },
   {
     q: 'How much does it cost to hire an AI call center agent?',
-    a: 'An AI call centre agent is bought as a service, not hired. Off-the-shelf plans price by included minutes: for example Frontly\'s outbound Reach plans start at A$249 a month plus GST, and inbound plans at A$149. A custom agent that works inside your CRM and follows your scripts is a build, which Flowtivity\'s March 2026 guide puts at A$10,000 to A$25,000 for customer service automation.',
+    a: 'An AI call centre agent is bought as a service, not hired. Off-the-shelf plans price by included minutes: for example Frontly includes outbound campaigns only from its Pro plan, at A$399 a month plus GST, and its inbound Starter plan is A$149 plus GST. A custom agent that works inside your CRM and follows your scripts is a build, which Flowtivity\'s March 2026 guide puts at A$10,000 to A$25,000 for customer service automation.',
   },
   // Automation and SEO
   {
@@ -188,7 +193,7 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Sep 26, 2026',
-  dateModified: 'Oct 31, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '18 min read',
   imageUrl: '/blog-images/ai-cost-australia-2026-hero.webp',
   imageAlt:
@@ -202,7 +207,7 @@ export const post: BlogPost = {
     'Australian AI consultants charge about A$150 to A$400 an hour or A$1,500 to A$3,000 a day, on Flowtivity\'s March 2026 figures.',
     'Custom AI agent builds range from about A$5,000 for a narrow single-task agent to A$150,000, and A$150,000 to A$300,000 or more for regulated builds. Web Video Digital puts most small and mid-size projects at A$30,000 to A$80,000.',
     'A custom AI chatbot costs A$10,000 to A$30,000 to build as a simple FAQ bot and A$30,000 to A$80,000 once it connects to your systems, on All Webbed Labs\' September 2026 figures.',
-    'AI receptionist plans from Australian providers start at A$49 a month GST included (Giday) and A$79 plus GST (Vereo), with managed plans up to A$499 a month.',
+    'AI receptionist plans from Australian providers start at A$19 a month GST included on pay-as-you-go minutes, or A$49 for 60 minutes (Giday), and A$79 plus GST (Vereo), with managed plans up to A$499 a month.',
     'Check the GST basis on every quote. Some Australian vendors list prices ex-GST, some include it, and many overseas tools bill in US dollars.',
     'These are market ranges from named sources, not FactoryJet prices. We quote fixed scope after a short discovery call.',
   ],
@@ -218,14 +223,14 @@ export const post: BlogPost = {
           An <strong>AI chatbot in Australia costs A$10,000 to A$30,000</strong> to build as a simple FAQ bot and{' '}
           <strong>A$30,000 to A$80,000</strong> once it connects to your systems (All Webbed Labs, September 2026), while
           chatbot software runs from a free plan up to tens of dollars a month. Custom AI agents run about A$5,000 to
-          A$150,000 or more, AI receptionists A$49 to A$499 a month, and running costs sit on top.
+          A$150,000 or more, AI receptionists A$19 to A$499 a month, and running costs sit on top.
         </p>
       </div>
 
       <div className="bg-[#FAF8F5] border-l-4 border-[#B23E13] p-5 rounded-r-lg mb-10">
         <p className="text-sm text-[#1F2937] leading-relaxed mb-0">
           <strong>These are market ranges, not our prices.</strong> Every price on this page comes from a named Australian
-          guide or a vendor&apos;s public pricing page that we opened and read on 26 September 2026 (the agent and chatbot build guides again on 21 October 2026), and each one is linked in
+          guide or a vendor&apos;s public pricing page that we opened and read on 26 September 2026 (the agent and chatbot build guides again on 21 October 2026, and every source again on 29 Nov 2026), and each one is linked in
           the sources list at the end. The worked examples are our own arithmetic on those published figures. Where a source quotes US dollars, we convert at US$1 = A$1.4224 (European
           Central Bank reference rate, 25 September 2026). GST in Australia is 10 percent: add it to any ex-GST figure
           before you compare.
@@ -293,8 +298,8 @@ export const post: BlogPost = {
             </tr>
             <tr className="bg-gray-50">
               <td className="p-3 border border-gray-200 font-semibold">AI receptionist subscription</td>
-              <td className="p-3 border border-gray-200">A$49 to A$399 a month (Giday); A$79 + GST (Vereo); A$149 to A$499 managed (Valory)</td>
-              <td className="p-3 border border-gray-200">Vendor pricing pages, September 2026</td>
+              <td className="p-3 border border-gray-200">A$19 to A$299 a month (Giday); A$79 + GST (Vereo); A$149 to A$499 managed (Valory)</td>
+              <td className="p-3 border border-gray-200">Vendor pricing pages, checked 29 Nov 2026</td>
               <td className="p-3 border border-gray-200">Mixed: see the receptionist table</td>
             </tr>
           </tbody>
@@ -669,7 +674,7 @@ export const post: BlogPost = {
       <p>
         An AI receptionist answers your phone, talks to the caller, books appointments into your calendar and passes urgent calls
         to a person. This is the most clearly priced part of the Australian AI market, because several local providers publish
-        their plans. Here is what we found on their pricing pages on 26 September 2026.
+        their plans. Here is what we found on their pricing pages, checked on 29 Nov 2026.
       </p>
       <div className="overflow-x-auto my-6">
         <table className="w-full border-collapse text-sm">
@@ -684,39 +689,39 @@ export const post: BlogPost = {
           </thead>
           <tbody>
             <tr className="bg-white">
-              <td className="p-3 border border-gray-200 font-semibold"><a href={SRC.giday} target="_blank" rel="noopener noreferrer">Giday</a> Starter to Flat Out</td>
-              <td className="p-3 border border-gray-200">A$49 / A$99 / A$199 / A$399</td>
-              <td className="p-3 border border-gray-200">30 / 60 / 120 / 300 minutes</td>
-              <td className="p-3 border border-gray-200">A$3.00 down to A$1.65 a minute by plan</td>
+              <td className="p-3 border border-gray-200 font-semibold"><a href={SRC.giday} target="_blank" rel="noopener noreferrer">Giday</a> Essentials to Flat Out</td>
+              <td className="p-3 border border-gray-200">A$19 / A$49 / A$99 / A$149 / A$299</td>
+              <td className="p-3 border border-gray-200">None (pay as you go) / 60 / 200 / 350 / 700 minutes</td>
+              <td className="p-3 border border-gray-200">50 cents a minute on every plan; no setup fee</td>
               <td className="p-3 border border-gray-200">Included</td>
             </tr>
             <tr className="bg-gray-50">
               <td className="p-3 border border-gray-200 font-semibold"><a href={SRC.vereo} target="_blank" rel="noopener noreferrer">Vereo</a> Starter</td>
               <td className="p-3 border border-gray-200">A$79</td>
               <td className="p-3 border border-gray-200">100 inbound minutes</td>
-              <td className="p-3 border border-gray-200">A$0.49 a minute; A$295 setup for most setups</td>
+              <td className="p-3 border border-gray-200">A$0.35 a minute; A$295 setup for most setups</td>
               <td className="p-3 border border-gray-200">Excluded</td>
             </tr>
             <tr className="bg-white">
-              <td className="p-3 border border-gray-200 font-semibold"><a href={SRC.frontly} target="_blank" rel="noopener noreferrer">Frontly</a> Answer 200 / 400 / 800</td>
-              <td className="p-3 border border-gray-200">A$149 / A$249 / A$449 (annual); A$179 / A$299 / A$539 (monthly)</td>
-              <td className="p-3 border border-gray-200">200 / 400 / 800 minutes</td>
-              <td className="p-3 border border-gray-200">A$0.50 a minute</td>
+              <td className="p-3 border border-gray-200 font-semibold"><a href={SRC.frontly} target="_blank" rel="noopener noreferrer">Frontly</a> Starter / Standard / Pro</td>
+              <td className="p-3 border border-gray-200">A$149 / A$199 / from A$399</td>
+              <td className="p-3 border border-gray-200">Up to 100 / up to 200 / from 400 minutes</td>
+              <td className="p-3 border border-gray-200">A$1.50 a minute; setup A$199 (A$99.50 on offer for Starter and Standard)</td>
               <td className="p-3 border border-gray-200">Excluded</td>
             </tr>
             <tr className="bg-gray-50">
               <td className="p-3 border border-gray-200 font-semibold"><a href={SRC.valory} target="_blank" rel="noopener noreferrer">Valory</a> managed plans</td>
               <td className="p-3 border border-gray-200">A$149 / A$299 / A$499; enterprise from A$1,299</td>
-              <td className="p-3 border border-gray-200">Core: 250 voice minutes and 150 SMS</td>
-              <td className="p-3 border border-gray-200">A$0.70 a minute on Core; setup from A$990</td>
-              <td className="p-3 border border-gray-200">Not stated</td>
+              <td className="p-3 border border-gray-200">Intro: 100 minutes; Core: 250 voice minutes and 150 SMS</td>
+              <td className="p-3 border border-gray-200">A$0.90 a minute on Intro, A$0.70 on Core; setup from A$990</td>
+              <td className="p-3 border border-gray-200">Included</td>
             </tr>
           </tbody>
         </table>
       </div>
       <p>
-        So the typical Australian market range for an off-the-shelf AI receptionist in September 2026 is{' '}
-        <strong>about A$49 to A$499 a month</strong>, plus setup fees from nothing to around A$1,000 and per-minute overage.
+        So the typical Australian market range for an off-the-shelf AI receptionist in November 2026 is{' '}
+        <strong>about A$19 to A$499 a month</strong>, plus setup fees from nothing to around A$1,000 and per-minute overage.
         Because some providers quote GST-inclusive and others ex-GST, add 10 percent to the ex-GST plans before comparing.
         To compare these providers on features as well as price, see our{' '}
         <a href="/blog/best-ai-receptionists-australia-2026">guide to the best AI receptionists in Australia</a>.
@@ -740,8 +745,8 @@ export const post: BlogPost = {
       <h3 id="virtual-receptionist">How this compares with a human virtual receptionist service</h3>
       <p>
         Human answering services in Australia are usually priced per call rather than per minute.{' '}
-        <a href={SRC.virtualAddress} target="_blank" rel="noopener noreferrer">Virtual Address</a> lists a plan from A$33 a
-        month plus A$3.89 per call, 20 calls for A$80 a month and 50 calls for A$185 a month, all excluding GST.{' '}
+        <a href={SRC.virtualAddress} target="_blank" rel="noopener noreferrer">Virtual Address</a> lists a plan from A$35 a
+        month plus A$3.40 per call, 20 calls for A$85 a month and 50 calls for A$190 a month, all excluding GST.{' '}
         <a href={SRC.officehq} target="_blank" rel="noopener noreferrer">OfficeHQ</a> lists call answering from A$25 a month
         excluding GST. For a business with a handful of calls a month, a per-call human service can be the cheaper answer. As
         call volume grows, per-minute AI plans usually cost less per call, and they book into your calendar mid-call.
@@ -789,7 +794,7 @@ export const post: BlogPost = {
             </tr>
             <tr className="bg-gray-50">
               <td className="p-3 border border-gray-200 font-semibold">Off-the-shelf AI receptionist (Giday Steady)</td>
-              <td className="p-3 border border-gray-200">12 x A$99, no setup fee listed, before extra minutes</td>
+              <td className="p-3 border border-gray-200">12 x A$99 for 200 minutes, no setup fee, before extra minutes</td>
               <td className="p-3 border border-gray-200 font-semibold">A$1,188 inc GST</td>
             </tr>
             <tr className="bg-white">
@@ -861,7 +866,7 @@ export const post: BlogPost = {
       <h2 id="gst-privacy">GST, US dollars and privacy: the Australian details that change the number</h2>
       <ul className="list-disc pl-6 space-y-3 mb-6">
         <li>
-          <strong>GST.</strong> Australian vendors are split. Giday quotes GST-inclusive; Vereo and Frontly quote ex-GST. The
+          <strong>GST.</strong> Australian vendors are split. Giday and Valory quote GST-inclusive; Vereo and Frontly quote ex-GST. The
           two consultant and agent-build guides we read do not say. Ask every supplier to state it in writing.
         </li>
         <li>
@@ -911,7 +916,7 @@ export const post: BlogPost = {
       </p>
 
       <h2 id="sources">Sources</h2>
-      <p className="text-sm text-gray-600">All pages opened and read on 26 September 2026. Flowtivity and Web Video Digital were read again on 21 October 2026, when All Webbed Labs was added. Prices change; check the source before you budget.</p>
+      <p className="text-sm text-gray-600">All pages opened and read on 26 September 2026. Flowtivity and Web Video Digital were read again on 21 October 2026, when All Webbed Labs was added. Every source was read again on 29 Nov 2026 and the receptionist prices updated. Prices change; check the source before you budget.</p>
       <ul className="list-disc pl-6 space-y-1 text-sm mb-8">
         <li><a href={SRC.flowtivity} target="_blank" rel="noopener noreferrer">Flowtivity, AI agent cost and pricing guide for Australia (March 2026)</a></li>
         <li><a href={SRC.wvd} target="_blank" rel="noopener noreferrer">Web Video Digital, Custom AI Agent Cost in Australia (August 2026)</a></li>

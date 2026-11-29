@@ -55,7 +55,6 @@ const SRC = {
   elfsightGuide: 'https://elfsight.com/blog/how-much-does-a-chatbot-cost/',
   crescendo: 'https://www.crescendo.ai/blog/how-much-do-chatbots-cost',
   bland: 'https://www.bland.ai/blog/how-much-does-a-chatbot-cost',
-  quickchatGuide: 'https://quickchat.ai/post/how-much-does-chatbot-cost',
 };
 
 const faqs: FAQItem[] = [
@@ -70,7 +69,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'How much does an AI chat bot cost?',
-    a: 'A ready-made AI chat bot usually starts under $50 a month: 12 of the 14 monthly price lists we read on 11 October 2026 do. Elfsight starts at $5 a month, Tidio at $24.17, Chatbase at $40 and Crisp at $45. AI agents billed by usage cost $0.99 per outcome at Intercom and $2.00 per automated resolution at Zendesk on pay-as-you-go. A custom build is a one-time project, which Clutch puts at about $10,000 for a proof of concept and up to $250,000 for an enterprise system.',
+    a: 'A ready-made AI chat bot usually starts under $50 a month: 12 of the 14 monthly price lists we read on 11 October 2026 do. Elfsight starts at $5 a month, Tidio at $33 (29 November 2026), Chatbase at $40 and Crisp at $45. AI agents billed by usage cost $0.99 per outcome at Intercom and $2.00 per automated resolution at Zendesk on pay-as-you-go. A custom build is a one-time project, which Clutch puts at about $10,000 for a proof of concept and up to $250,000 for an enterprise system.',
   },
   // Questions Google shows under chatbot cost searches (11 October 2026)
   {
@@ -112,7 +111,7 @@ const faqs: FAQItem[] = [
   // Searches this page covers
   {
     q: 'How much does an AI chatbot cost per month?',
-    a: 'For a ready-made product, the monthly plans we read on 11 October 2026 start at $5 to $200. Elfsight starts at $5, Tidio at $24.17, Chatbase at $40, Crisp at $45 and Botpress at $150. Helpdesks with an AI agent charge $19 to $132 per seat a month and bill AI usage on top. For a custom build there is no list price to quote. FactoryJet quotes the build, and any support you choose, as fixed prices in writing after a short scoping call, and can keep managing the servers, AI, APIs and maintenance so your team does not have to.',
+    a: 'For a ready-made product, the monthly plans we read on 11 October 2026 start at $5 to $200. Elfsight starts at $5, Tidio at $33 (29 November 2026), Chatbase at $40, Crisp at $45 and Botpress at $150. Helpdesks with an AI agent charge $19 to $132 per seat a month and bill AI usage on top. For a custom build there is no list price to quote. FactoryJet quotes the build, and any support you choose, as fixed prices in writing after a short scoping call, and can keep managing the servers, AI, APIs and maintenance so your team does not have to.',
   },
   {
     q: 'How much does chatbot development cost in the US?',
@@ -120,7 +119,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'How much does Intercom Fin cost?',
-    a: 'Fin costs $0.99 per outcome, on the Intercom and Fin pricing pages we read on 11 October 2026. An outcome is counted once per conversation, for example when a customer asks for no further help after the last answer. Used with another helpdesk, Fin has a minimum of 50 outcomes a month. Used with the Intercom helpdesk, you also pay per seat: Advanced is $85 and Expert $132 a month, paid annually. The Essential seat showed $29 on one reading and $19 on another that day, so check it yourself.',
+    a: 'Fin costs $0.99 per outcome, on the Intercom and Fin pricing pages we read on 11 October 2026. An outcome is counted once per conversation, for example when a customer asks for no further help after the last answer. Used with another helpdesk, Fin has a minimum of 50 outcomes a month. Used with the Intercom helpdesk, you also pay per seat: Advanced is $85 and Expert $132 a month, paid annually. Essential is $29 a seat, shown at $19 for new customers on 29 November 2026.',
   },
   {
     q: 'How much does a Zendesk AI agent cost?',
@@ -132,11 +131,11 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'How long does it take to build a custom chatbot?',
-    a: 'From a few weeks to several months, on published timelines. Codiant gives 2 to 6 weeks for a rule-based bot, 6 to 12 weeks for a first AI chatbot and 3 to 6 months for a custom chatbot that answers from business documents and systems. RaftLabs gives 3 to 5 weeks, 8 to 14 weeks and 16 to 28 weeks for its three tiers. Kumo says its first production version typically takes 2 to 3 months. A subscription product is faster to switch on: Intercom says Fin sets up in under an hour.',
+    a: 'From a few weeks to several months, on published timelines. Codiant gives 2 to 6 weeks for a rule-based bot, 6 to 12 weeks for a first AI chatbot and 3 to 6 months for a custom chatbot that answers from business documents and systems. RaftLabs gives 3 to 5 weeks, 10 to 16 weeks and 20 to 30 weeks for its three tiers (checked 29 November 2026). Kumo says its first production version typically takes 2 to 3 months. A subscription product is faster to switch on: Intercom says Fin sets up in under an hour.',
   },
   {
     q: 'Why do chatbot cost guides disagree so much?',
-    a: 'Partly because of who is writing. We read 14 guides on 11 October 2026. Nine firms that build chatbots start an AI chatbot at $10,000 to $35,000. Five other guides start it at $75,000, and four of those five sell a ready-made chatbot or voice product. The same four print an identical $5,000 to $30,000 band for a rule-based bot, and one names another as its source. Guides also assume different hourly rates, from $35 to $40 an hour at RaftLabs to $50 to $99 at Codiant.',
+    a: 'Partly because of who is writing. We read 14 guides on 11 October 2026 and re-checked them on 29 November 2026, when one no longer gave a build range. Nine firms that build chatbots start an AI chatbot at $10,000 to $35,000. Four other guides start it at $75,000, and three of those four sell a ready-made chatbot or voice product. The same three print an identical $5,000 to $30,000 band for a rule-based bot, and one names another as its source. Guides also assume different hourly rates, from $35 to $40 an hour at RaftLabs to $50 to $99 at Codiant.',
   },
   {
     q: 'What do US chatbot development companies charge per hour?',
@@ -181,7 +180,7 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 11, 2026',
-  dateModified: 'Oct 11, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '22 min read',
   imageUrl: '/images/blog/ai-chatbot-cost-2026/hero.webp',
   imageAlt:
@@ -192,11 +191,11 @@ export const post: BlogPost = {
       'AI chatbot cost in the US, 2026: list prices of 16 chatbot products read on 11 October, and custom build ranges from $10,000 to $250,000. All sourced.',
   },
   keyTakeaways: [
-    'A ready-made chatbot product starts at $5 to $200 a month on the 14 monthly price lists we read on 11 October 2026. Nine of the 14 start under $30, and six of the 16 products we priced are free or print a free plan.',
+    'A ready-made chatbot product starts at $5 to $200 a month on the 14 monthly price lists we read on 11 October 2026 and re-checked on 29 November 2026. Eight of the 14 start under $30, and six of the 16 products we priced are free or print a free plan.',
     'AI agents sold by usage cost $0.50 to $2.00 per resolution or conversation: Quickchat AI from $0.50, Gorgias $0.85 to $1.00, Intercom Fin and ChatBot.com $0.99, Zendesk pay-as-you-go and Salesforce Agentforce $2.',
     'Having a custom chatbot built starts around $10,000 for a proof of concept and reaches $250,000 for an enterprise build, on the rule of thumb Clutch printed on 11 October 2026.',
     'Across nine guides from firms that build chatbots, a rule-based bot costs $2,000 to $25,000 and an AI chatbot connected to your systems $10,000 to $150,000. Spaculus says most US businesses should budget $25,000 to $80,000.',
-    'Five other guides start an AI chatbot at $75,000. Four of those five sell a ready-made chatbot or voice product, so check who is quoting before you rely on a build range.',
+    'Four other guides start an AI chatbot at $75,000. Three of those four sell a ready-made chatbot or voice product, so check who is quoting before you rely on a build range.',
     'On the first page of the Clutch list of US chatbot firms, 35 of 58 set their minimum project at $10,000 or $25,000, and none listed a minimum under $5,000.',
     'These are vendor list prices and published market ranges, not FactoryJet prices. FactoryJet quotes the build, and any support you choose, as fixed prices in writing after a short scoping call.',
   ],
@@ -228,7 +227,7 @@ export const post: BlogPost = {
 
       <p>
         Two prices, one word. On 11 October 2026 the Elfsight price list showed an AI chatbot at $5 a month. On the same
-        day a published guide put a custom AI chatbot at $75,000 to more than $500,000. Neither is wrong. The first is a
+        day a published guide put a custom AI chatbot at $75,000 to $500,000. Neither is wrong. The first is a
         product you rent, and the second is software built for one company.
       </p>
       <p>
@@ -339,7 +338,7 @@ export const post: BlogPost = {
 
       <h2 id="chatbot-pricing">Chatbot pricing: what 16 named products charge</h2>
       <p>
-        Here is every US dollar price list we could read on 11 October 2026. The prices are the vendors&apos; own. The
+        Here is every US dollar price list we could read on 11 October 2026, re-checked on 29 November 2026 (Tidio changed its plans; the rest matched). The prices are the vendors&apos; own. The
         third column matters as much as the second, because it tells you what makes the bill grow.
       </p>
       <div className="overflow-x-auto my-6">
@@ -422,11 +421,11 @@ export const post: BlogPost = {
                 <a href={SRC.tidio} target="_blank" rel="noopener noreferrer">Tidio and Lyro AI Agent</a>
               </td>
               <td className="p-3 border border-gray-200">
-                Free plan. Starter $24.17 a month, Growth from $49.17, Plus from $300. Lyro AI Agent from $32.50 a month
-                for 50 AI conversations. Shown with annual billing.
+                Free plan (50 human conversations). Starter AI $33 a month for 50 AI and human conversations, Growth AI
+                from $63, Plus AI from $300 plus usage. Shown with annual billing. Checked 29 Nov 2026.
               </td>
               <td className="p-3 border border-gray-200">
-                Conversations your team replies to, and AI conversations as a separate allowance.
+                One allowance of AI and human conversations per plan.
               </td>
             </tr>
             <tr className="bg-gray-50">
@@ -519,8 +518,7 @@ export const post: BlogPost = {
           to $200, nine start under $30 and 12 start under $50.
         </li>
         <li>
-          <strong>The AI is often a second line.</strong> Intercom charges for seats and then for Fin outcomes. Tidio
-          sells Lyro conversations as their own allowance. Gorgias prices the helpdesk and the AI Agent separately. Add
+          <strong>The AI is often a second line.</strong> Intercom charges for seats and then for Fin outcomes. Gorgias prices the helpdesk and the AI Agent separately. Add
           both lines before you compare two vendors.
         </li>
         <li>
@@ -536,7 +534,7 @@ export const post: BlogPost = {
       </ul>
       <p>
         A note on Intercom. Its Essential seat showed $29 a month on one of our readings and $19 on the other, on the same
-        day. A <a href={SRC.kumo} target="_blank" rel="noopener noreferrer">guide from Kumo</a> recorded $29 on 29
+        day. On 29 November 2026 the page explained why: $29 is the list price and $19 is a 35% saving for new customers. A <a href={SRC.kumo} target="_blank" rel="noopener noreferrer">guide from Kumo</a> recorded $29 on 29
         September 2026. The $0.99 outcome price and the other two seat prices matched every time. Prices on these pages
         move, so read the page yourself on the day you budget.
       </p>
@@ -550,8 +548,8 @@ export const post: BlogPost = {
         <tr><th scope="row"><strong><a href={SRC.fin} target="_blank" rel="noopener noreferrer">Intercom Fin</a></strong></th><td> charges one
           outcome per conversation, even if Fin takes several actions. A resolution means the customer asks for no
           further help after Fin&apos;s last answer. A handoff Fin completes by following a procedure you set up also
-          counts. A conversation simply passed to your team does not. A sales qualification is priced separately at
-          $9.99.
+          counts. A conversation simply passed to your team does not. Fin Voice is $1.99 per voice outcome. (The separate
+          $9.99 sales qualification price we saw in October was no longer listed on 29 November 2026.)
         </td></tr>
         <tr><th scope="row"><strong>Zendesk</strong></th><td> says you pay only for requests the AI agent resolved without any escalation to a
           human agent.
@@ -559,8 +557,8 @@ export const post: BlogPost = {
         <tr><th scope="row"><strong>Freshdesk</strong></th><td> counts sessions. A session is one interaction between a customer and the AI Agent,
           and for email it is a 72-hour window from the customer&apos;s first email, however many replies the AI sends.
         </td></tr>
-        <tr><th scope="row"><strong>Tidio</strong></th><td> bills a conversation only once your team replies or starts it. Unanswered spam does not
-          count toward the limit.
+        <tr><th scope="row"><strong>Tidio</strong></th><td> sells one allowance of AI and human conversations per plan: 50 on Starter AI and 100 on Growth AI on its
+          29 November 2026 price page.
         </td></tr>
       </tbody></table>
 
@@ -735,11 +733,11 @@ export const post: BlogPost = {
             </tr>
             <tr className="bg-gray-50">
               <td className="p-3 border border-gray-200 font-semibold">
-                <a href={SRC.raftlabs} target="_blank" rel="noopener noreferrer">RaftLabs</a>, 14 Jun 2026
+                <a href={SRC.raftlabs} target="_blank" rel="noopener noreferrer">RaftLabs</a>, checked 29 Nov 2026
               </td>
               <td className="p-3 border border-gray-200">$4,500 to $12,000</td>
-              <td className="p-3 border border-gray-200">$24,000 to $60,000</td>
-              <td className="p-3 border border-gray-200">$72,000 to $210,000</td>
+              <td className="p-3 border border-gray-200">$15,000 to $30,000</td>
+              <td className="p-3 border border-gray-200">$45,000 to $80,000, phased</td>
             </tr>
             <tr className="bg-white">
               <td className="p-3 border border-gray-200 font-semibold">
@@ -796,10 +794,10 @@ export const post: BlogPost = {
         database, help desk, payment or booking system.
       </p>
 
-      <h3 id="two-camps">Why the guides disagree: 14 guides, two camps</h3>
+      <h3 id="two-camps">Why the guides disagree: 13 guides, two camps</h3>
       <p>
-        We read five more guides than the table shows, and they sit far from it. All nine firms in the table start an AI
-        chatbot between $10,000 and $35,000. The other five start the same tier at $75,000:
+        We read four more guides than the table shows, and they sit far from it. All nine firms in the table start an AI
+        chatbot between $10,000 and $35,000. The other four start the same tier at $75,000:
       </p>
       <table className={visualQa.profileFacts} tabIndex={0}><tbody>
         <tr><th scope="row"><a href={SRC.elfsightGuide} target="_blank" rel="noopener noreferrer">Elfsight</a>: </th><td>$75,000 to $150,000
@@ -807,17 +805,15 @@ export const post: BlogPost = {
         <tr><th scope="row"><a href={SRC.masterOfCode} target="_blank" rel="noopener noreferrer">Master of Code</a>: </th><td>$75,000 to $150,000 or
           more
         </td></tr>
-        <tr><th scope="row"><a href={SRC.quickchatGuide} target="_blank" rel="noopener noreferrer">Quickchat AI</a>: </th><td>$75,000 to $500,000
-        </td></tr>
-        <tr><th scope="row"><a href={SRC.crescendo} target="_blank" rel="noopener noreferrer">Crescendo</a>: </th><td>$75,000 to $500,000 or more
+        <tr><th scope="row"><a href={SRC.crescendo} target="_blank" rel="noopener noreferrer">Crescendo</a>: </th><td>$75,000 to $150,000
         </td></tr>
         <tr><th scope="row"><a href={SRC.bland} target="_blank" rel="noopener noreferrer">Bland</a>: </th><td>$75,000 to $500,000
         </td></tr>
       </tbody></table>
       <p>
-        Two facts about that second camp. Four of the five (all but Master of Code) sell a ready-made chatbot or voice
-        product, so a custom build is the alternative to what they sell. And the same four print an identical $5,000 to
-        $30,000 band for a rule-based bot, with Bland naming Crescendo as a source. Identical numbers on four sites
+        Two facts about that second camp. Three of the four (all but Master of Code) sell a ready-made chatbot or voice
+        product, so a custom build is the alternative to what they sell. And the same three print an identical $5,000 to
+        $30,000 band for a rule-based bot, with Bland naming Crescendo as a source. Identical numbers on three sites
         suggest one origin.
       </p>
       <p>
@@ -1122,7 +1118,7 @@ export const post: BlogPost = {
 
       <h2 id="sources">Sources</h2>
       <p className="text-sm text-gray-600">
-        All pages opened and read on 11 October 2026. Prices change, so check the source before you budget.
+        All pages opened and read on 11 October 2026. Re-checked on 29 November 2026; on Clutch we re-confirmed the cost rule of thumb and rate band but did not re-count the firms. Prices change, so check the source before you budget.
       </p>
       <ul className="list-disc pl-6 space-y-1 text-sm mb-8">
         <li>
@@ -1164,7 +1160,7 @@ export const post: BlogPost = {
           <a href={SRC.spaculus} target="_blank" rel="noopener noreferrer">Spaculus, AI Chatbot Development Cost in 2026 (10 August 2026)</a>
         </li>
         <li>
-          <a href={SRC.raftlabs} target="_blank" rel="noopener noreferrer">RaftLabs, AI Chatbot Development Services: 2026 Cost Guide (updated 14 June 2026)</a>
+          <a href={SRC.raftlabs} target="_blank" rel="noopener noreferrer">RaftLabs, AI Chatbot Development Services: Cost Breakdown for 2026 (read 14 June 2026, re-checked 29 November 2026)</a>
         </li>
         <li>
           <a href={SRC.kumo} target="_blank" rel="noopener noreferrer">Kumo, Chatbot Cost to Build in 2026 (updated 9 October 2026)</a>
@@ -1178,7 +1174,6 @@ export const post: BlogPost = {
         <li>
           <a href={SRC.masterOfCode} target="_blank" rel="noopener noreferrer">Master of Code, Chatbot Pricing (updated 30 September 2026)</a>,{' '}
           <a href={SRC.elfsightGuide} target="_blank" rel="noopener noreferrer">Elfsight, How Much Does a Chatbot Cost in 2026 (updated 20 August 2026)</a>,{' '}
-          <a href={SRC.quickchatGuide} target="_blank" rel="noopener noreferrer">Quickchat AI, How Much Does an AI Chatbot Cost (updated 14 July 2026)</a>,{' '}
           <a href={SRC.crescendo} target="_blank" rel="noopener noreferrer">Crescendo, How Much Do AI Chatbots Cost (10 April 2026)</a>,{' '}
           <a href={SRC.bland} target="_blank" rel="noopener noreferrer">Bland, How much does a chatbot cost (updated 21 May 2026)</a>
         </li>

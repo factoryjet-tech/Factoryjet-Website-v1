@@ -7,10 +7,12 @@ const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const IMG = `/images/blog/${SLUG}`;
 const TITLE = 'Best AI Agent Development Companies for Manufacturers (2026): 17 AI Manufacturing Companies Compared';
 const META_DESCRIPTION =
-  'The best AI agent development companies for manufacturers in 2026: 17 firms grouped by plant-floor AI, quote and order software or custom agents. Checked 8 Nov.';
+  'The best AI agent development companies for manufacturers in 2026: 17 firms grouped by plant-floor AI, quote and order software or custom agents. Checked 29 Nov.';
 
 // Every fact about every company below was read on that company's own website
-// on 8 November 2026 (URL in `source`, plus `moreSources` where other facts
+// on 8 November 2026 and re-checked on 29 November 2026 (ThirdEye Data's site
+// blocked automated checks on 29 Nov, so its entry stands as read on 8 Nov)
+// (URL in `source`, plus `moreSources` where other facts
 // came from further pages on the same site). Nothing here is paid
 // placement. The order is NOT a ranking. FactoryJet, the publisher, is listed
 // first; the rest are grouped by the kind of purchase a manufacturer or
@@ -138,9 +140,9 @@ const FIRMS: Firm[] = [
     group: 'Ready-made quote and order software',
     company: 'Corporate headquarters in Boston, Massachusetts, with a West Coast office in Encinitas, California',
     type: 'Quoting and estimating software for job shops',
-    clients: 'Job shops and contract manufacturers: CNC machining, sheet metal, Swiss screw machining and additive. It says 800+ manufacturers use it',
+    clients: 'Job shops and contract manufacturers: CNC machining, sheet metal, Swiss screw machining and additive. It says 850+ manufacturers use it',
     systems: 'ERP integrations including JobBOSS, E2 Shop, Epicor, Fulcrum, Genius ERP, Global Shop Solutions and Infor SyteLine',
-    what: 'Paperless Parts is quoting software built for job shops and contract manufacturers. It analyzes a part file, finds the features that drive cost, such as bends, holes and setup count, and applies costing and pricing logic set up for your shop. It says its customers send 45,000 quotes a week. It says it is ITAR registered and hosted on AWS US GovCloud, which matters for defense work. Pricing is in tiers and given on request. You subscribe to it and configure it for your shop.',
+    what: 'Paperless Parts is quoting software built for job shops and contract manufacturers. It analyzes a part file, finds the features that drive cost, such as bends, holes and setup count, and applies costing and pricing logic set up for your shop. It says its customers quote more than 45,000 items a week. It says it is ITAR registered and hosted on AWS US GovCloud, which matters for defense work. Pricing is in tiers and given on request. You subscribe to it and configure it for your shop.',
     bestFor: 'Job shops whose bottleneck is the time an estimator spends on each quote from a part file.',
     ask: 'How the integration with your ERP works in practice: which records move, in which direction, and how often.',
   },
@@ -154,7 +156,7 @@ const FIRMS: Firm[] = [
     type: 'Order automation software for purchase orders, quotes and invoices',
     clients: 'Manufacturers and distributors; it says more than 600 brands use it',
     systems: 'Native integrations with more than 40 ERPs',
-    what: 'Conexiom turns quotes, orders, acknowledgements and invoices that arrive as PDFs, spreadsheets or emails into data your ERP can accept. It captures the document, validates it against your ERP, corrects errors and passes it on. It says it processes more than 1.5 billion line items a year, that implementation averages 30 days and that your ERP needs no changes. Its site says it is SOC 2 Type II certified.',
+    what: 'Conexiom turns quotes, orders, acknowledgements and invoices that arrive as PDFs, spreadsheets or emails into data your ERP can accept. Its main product is now called Relay. It captures the document, validates it against your ERP, corrects errors and passes it on. It says it processes more than 1.5 billion line items a year, that implementation averages 30 days and that your ERP needs no changes. Its site says it is SOC 2 Type II certified.',
     bestFor: 'Manufacturers and distributors with a high volume of emailed purchase orders that staff key into an ERP.',
     ask: 'How it handles your messiest customer order formats, and what happens to a line it cannot match.',
   },
@@ -371,9 +373,9 @@ const JOBS: { job: string; systems: string; agent: string; who: string }[] = [
   },
 ];
 
-// Market reference for a custom build. Page published 24 Feb 2026; re-opened 8 Nov 2026, headline range still $5K to $180K+.
+// Market reference for a custom build. Page published 24 Feb 2026; re-opened 8 Nov and 29 Nov 2026, headline range still $5K to $180K+.
 const BUILD_COST_URL = 'https://productcrafters.io/blog/how-much-does-it-cost-to-build-an-ai-agent/';
-// NIST Manufacturing Extension Partnership and the CSIA integrator directory, both re-opened 8 Nov 2026.
+// NIST Manufacturing Extension Partnership and the CSIA integrator directory, both re-opened 8 Nov and 29 Nov 2026.
 const NIST_MEP_URL = 'https://www.nist.gov/mep';
 const CSIA_URL = 'https://controlsys.org/find-an-integrator/';
 
@@ -396,7 +398,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'What companies use AI for manufacturing?',
-    a: 'Vendor sites name some. MachineMetrics publishes case studies from Harvey Performance and Hamilton on machine monitoring. Siemens describes Electronics Factory Erlangen using its Industrial Copilot for maintenance troubleshooting. C3 AI names Dow, Holcim and Nucor on its manufacturing page. Proton.ai quotes distributors including Vallen, MSC and Benco Dental. Paperless Parts says more than 800 manufacturers use its quoting software, and Conexiom says more than 600 brands use its order automation. Every one of these is a claim from the vendor site, re-read on 8 November 2026.',
+    a: 'Vendor sites name some. MachineMetrics publishes case studies from Harvey Performance and Hamilton on machine monitoring. Siemens describes Electronics Factory Erlangen using its Industrial Copilot for maintenance troubleshooting. C3 AI names Dow, Holcim and Nucor on its manufacturing page. Proton.ai quotes distributors including Vallen, MSC and Benco Dental. Paperless Parts says more than 850 manufacturers use its quoting software, and Conexiom says more than 600 brands use its order automation. Every one of these is a claim from the vendor site, re-checked on 29 November 2026.',
   },
   {
     q: 'Which AI is best for the manufacturing industry?',
@@ -436,7 +438,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'How long does it take to build an AI agent for a manufacturer?',
-    a: 'Published timelines, re-read on 8 November 2026: Markovate says a scoped pilot usually runs within a few weeks. Intellectyx says a first solution could reach production in as little as 90 days, depending on data readiness. USM Business Systems quotes four to six months for implementation. Conexiom, a ready-made product, says implementation averages 30 days. At FactoryJet a pilot on one workflow usually takes two to four weeks and a production build six to twelve. ERP access is the biggest variable.',
+    a: 'Published timelines, re-checked on 29 November 2026: Markovate says a scoped pilot usually runs within a few weeks. Intellectyx says a first solution could reach production in as little as 90 days, depending on data readiness. USM Business Systems quotes four to six months for implementation. Conexiom, a ready-made product, says implementation averages 30 days. At FactoryJet a pilot on one workflow usually takes two to four weeks and a production build six to twelve. ERP access is the biggest variable.',
   },
   {
     q: 'Which ERP systems can AI agents work with?',
@@ -495,7 +497,7 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 11, 2026',
-  dateModified: 'Nov 18, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '22 min read',
   imageUrl: `${IMG}/hero.webp`,
   imageAlt:
@@ -506,7 +508,7 @@ export const post: BlogPost = {
   },
   keyTakeaways: [
     'Manufacturers buy two different things under the name AI agent: AI for machines and production data, and agents for office work such as RFQs, quotes and orders. Decide which one you need before you compare companies.',
-    'We re-read 17 companies on their own websites on 8 November 2026 and grouped them by the kind of purchase. FactoryJet wrote this list and lists itself first, nobody paid to be listed, and the order is not a ranking.',
+    'We re-read 17 companies on their own websites on 8 November 2026, re-checked 16 of them on 29 November 2026, and grouped them by the kind of purchase. FactoryJet wrote this list and lists itself first, nobody paid to be listed, and the order is not a ranking.',
     'Five sell plant-floor and industrial-data AI: Siemens, Rockwell Automation, Cognite, MachineMetrics and C3 AI. Three sell ready-made quote and order software: Paperless Parts, Conexiom and Proton.ai.',
     'Eight other firms build custom agents and name manufacturing: Intellectyx, USM Business Systems, Xcelacore, Phos AI Labs, Markovate, LeewayHertz, ThirdEye Data and Master of Code Global. FactoryJet builds them too and has its own group.',
     'All seven of the manufacturing lists we read that AI assistants cite rank their own publisher first, and none mentions EDI, punchout or order entry. Treat every list, including this one, as a starting point.',
@@ -527,7 +529,7 @@ export const post: BlogPost = {
               description: META_DESCRIPTION,
               inLanguage: 'en-US',
               datePublished: '2026-10-11',
-              dateModified: '2026-11-18',
+              dateModified: '2026-11-29',
               isPartOf: { '@type': 'WebSite', '@id': 'https://factoryjet.com/#website', url: 'https://factoryjet.com' },
               publisher: { '@id': 'https://factoryjet.com/#organization' },
               about: { '@type': 'Thing', name: 'Companies that build AI agents for manufacturers and distributors' },
@@ -556,13 +558,16 @@ export const post: BlogPost = {
       <div id="answer-first" className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-6 not-prose">
         <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">The short answer</p>
         <p className="text-gray-800 leading-relaxed mb-3">
+          The best AI agent development companies for manufacturers are FactoryJet, Siemens, Paperless Parts, Conexiom and Markovate. FactoryJet builds custom AI agents inside the ERP a manufacturer already runs, such as NetSuite, SAP or Odoo, starting with quoting and order entry. Siemens covers plant automation, Paperless Parts job-shop quoting, Conexiom emailed orders and Markovate drawing-based quotes.
+        </p>
+        <p className="text-gray-800 leading-relaxed mb-3">
           FactoryJet wrote this list and lists itself first, in its own group, and the order is not a ranking.
         </p>
         <p className="text-gray-800 leading-relaxed mb-3">
           The best AI agent development company for a manufacturer depends on where the work sits. For machines and production data: Siemens, Rockwell Automation, Cognite, MachineMetrics or C3 AI. For ready-made quote and order software: Paperless Parts, Conexiom or Proton.ai. For a custom agent built around your process: Intellectyx, USM Business Systems, Xcelacore, Phos AI Labs, Markovate, LeewayHertz, ThirdEye Data or Master of Code Global.
         </p>
         <p className="text-gray-800 leading-relaxed mb-3">
-          We re-read all 17 companies on their own websites on 8 November 2026: what each sells, which systems it names and who it says it serves. Nobody paid to be listed.
+          We re-read all 17 companies on their own websites on 8 November 2026 and re-checked them on 29 November 2026: what each sells, which systems it names and who it says it serves. ThirdEye Data&rsquo;s site blocked our check on 29 November, so its entry is as read on 8 November. Nobody paid to be listed.
         </p>
         <p className="text-gray-800 leading-relaxed">
           If you are short on time, <a href="/contact" className={link}>tell us the one quoting or order task your team repeats most</a> and we will tell you which kind of company fits.
@@ -688,7 +693,7 @@ export const post: BlogPost = {
         <li><strong>Start with what buyers ask.</strong> The three questions came from our own buyer-question research. &ldquo;AI manufacturing companies&rdquo; and six close phrasings get about 440 US Google searches a month between them (DataForSEO, October 2026). Google showed an AI Overview on all seven when we checked on 11 October.</li>
         <li><strong>Read the lists assistants cite.</strong> We read seven, from five publishers, to see who gets named and what is missing. We did not copy them. A company named in AI answers joined the list only after we read its own site.</li>
         <li><strong>Sort by the purchase.</strong> A company went into a group only when its own site describes that kind of product or service for manufacturers or distributors.</li>
-        <li><strong>Read the source, not the summary.</strong> Every description comes from the company&rsquo;s own pages, first opened on 11 October 2026 and re-opened on 8 November 2026, when we corrected what had changed. Numbers such as customer counts are the company&rsquo;s own claims, and we say so.</li>
+        <li><strong>Read the source, not the summary.</strong> Every description comes from the company&rsquo;s own pages, first opened on 11 October 2026 and re-opened on 8 and 29 November 2026, when we corrected what had changed. Numbers such as customer counts are the company&rsquo;s own claims, and we say so.</li>
         <li><strong>No scores we cannot prove.</strong> A star rating would need a work history with every company, so this list carries none. We say who each one suits and one question worth asking it.</li>
         <li><strong>Leave the global consultancies to their own list.</strong> Accenture and IBM each appear on three of the seven lists we read. They run company-wide programs, which is a different purchase. See our list of <a href="/blog/best-ai-consulting-firms-usa-2026" className={link}>AI consulting firms in the USA</a>.</li>
       </ol>

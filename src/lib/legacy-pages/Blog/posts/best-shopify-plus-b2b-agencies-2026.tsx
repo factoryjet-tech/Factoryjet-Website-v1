@@ -4,12 +4,15 @@ import type { BlogPost, FAQItem } from '../data.types';
 const SLUG = 'best-shopify-plus-b2b-agencies-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const READ_ON = '16 November 2026';
+// Every listed firm's facts, the cost sources and the Shopify help pages were re-checked on this date.
+const RECHECKED = '29 November 2026';
 const TITLE = 'Best Shopify Plus B2B Agencies for Distributors and Manufacturers (2026): 12 Compared';
 const META_DESCRIPTION =
-  'Compare 12 agencies that build Shopify Plus B2B wholesale stores: company accounts, customer price lists, net terms and ERP sync. Tiers, ERPs and prices checked 16 Nov 2026.';
+  'Compare 12 agencies that build Shopify Plus B2B wholesale stores: company accounts, customer price lists, net terms and ERP sync. Tiers, ERPs and prices re-checked 29 Nov 2026.';
 
 // Every fact about every firm below was read on that firm's own website and,
-// where one exists, its Shopify Partner Directory profile on 16 November 2026.
+// where one exists, its Shopify Partner Directory profile on 16 November 2026,
+// and re-checked on 29 November 2026.
 // `source` is the main page read, `hqSource` the page that gave the address,
 // `directory` the Shopify profile. Nobody paid to be listed and the order is
 // not a ranking. The table, the profiles and the ItemList schema all map from
@@ -217,7 +220,7 @@ const FIRMS: Firm[] = [
     based: 'Chicago, Illinois (311 S. Wacker Dr), with Mérida and Hyderabad listed',
     serves: 'Manufacturing, industrial supply, wholesale and distribution among its listed industries',
     b2bShown: '3DXTECH (WooCommerce to Shopify Plus with Acumatica, for B2B buyers who needed their own products, prices and terms)',
-    erps: 'Acumatica in its Shopify case studies; its menu also lists Dynamics, NetSuite and Sage',
+    erps: 'Acumatica in its Shopify case studies; its menu also lists Microsoft Business Central, NetSuite and Sage',
     price: 'None published. It says advanced integrations take 8 to 12+ weeks',
     what: 'Kensium is the firm on this list most tied to one ERP: every Shopify case study we read pairs Shopify with Acumatica. Its 3DXTECH case moved an additive manufacturer from WooCommerce to Shopify Plus and says B2B buyers needed customer-specific products and prices, payment terms, quote approvals and easy reorders. It also sells its own POS, warehouse software and connectors. Its about page says it was founded in 2006.',
     bestFor: 'Manufacturers and distributors that run Acumatica and want one firm that knows both systems.',
@@ -334,7 +337,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'How long does a Shopify B2B project take?',
-    a: 'Published timelines, read 16 November 2026: Netalico says 6 to 10 weeks to add wholesale to a Plus store and 12 to 20 weeks for a B2B store or replatform. Shero Commerce says most B2B projects take 8 to 16 weeks. ECommerce Partners says 12 to 16 weeks for standard B2B. Fyresite says 1 to 4 months. More price lists, more ERP data and custom checkout add time.',
+    a: 'Published timelines, re-checked 29 November 2026: Netalico says 6 to 10 weeks to add wholesale to a Plus store and 12 to 20 weeks for a B2B store or replatform. Shero Commerce says most B2B projects take 8 to 16 weeks. ECommerce Partners says 12 to 16 weeks for standard B2B. Fyresite says 1 to 4 months. More price lists, more ERP data and custom checkout add time.',
   },
   {
     q: 'Which Shopify B2B agency works with NetSuite?',
@@ -350,7 +353,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'Which Shopify B2B agencies publish prices?',
-    a: 'On 16 November 2026, Netalico published three B2B price bands, Uncap published a $7,500 planning step and a $25,000 to $150,000 build range, and ECommerce Partners published Plus build ranges by complexity. Fyresite shows budget options on its quote form. The other firms quote after a call. FactoryJet quotes a fixed price per phase in writing.',
+    a: 'On 29 November 2026, Netalico published three B2B price bands, Uncap published a $7,500 planning step and a $25,000 to $150,000 build range, and ECommerce Partners published Plus build ranges by complexity. Fyresite shows budget options on its quote form. The other firms quote after a call. FactoryJet quotes a fixed price per phase in writing.',
   },
   {
     q: 'What is a Shopify B2B wholesale portal?',
@@ -362,7 +365,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'What does a Shopify partner tier tell me about a B2B agency?',
-    a: 'Shopify\'s partner tiers (Registered, Select, Plus, Premier and Platinum) mostly reflect how much Shopify business a partner brings in. A tier shows scale. It does not show whether a firm has built a B2B store with your ERP. On this list, Uncap, SDG, Shero Commerce, BlueSwitch, Avex and Superco show Platinum in the directory, Netalico Premier and ECommerce Partners Select.',
+    a: 'Shopify\'s 2026 partner tiers (Registered, Select, Plus, Premier and Platinum) mostly reflect how much Shopify business a partner brings in. Shopify\'s help page says Select, Plus and Premier retire on 1 January 2027, when the tiers become Registered, Silver, Gold, Platinum and Diamond. A tier shows scale. It does not show whether a firm has built a B2B store with your ERP. On this list, Uncap, SDG, Shero Commerce, BlueSwitch, Avex and Superco show Platinum in the directory, Netalico Premier and ECommerce Partners Select.',
   },
   {
     q: 'How do I check an agency\'s Shopify partner tier?',
@@ -412,7 +415,7 @@ export const post: BlogPost = {
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Nov 16, 2026',
-  dateModified: 'Nov 18, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '22 min read',
   imageUrl: '/og-default.png',
   imageAlt: 'FactoryJet guide comparing Shopify Plus B2B agencies',
@@ -422,7 +425,7 @@ export const post: BlogPost = {
   },
   keyTakeaways: [
     'No single agency is best for every wholesaler. Match the firm to your size, your ERP and whether you also sell to consumers.',
-    'Every firm fact was read on that firm\'s own website and its Shopify directory profile on 16 November 2026. Nobody paid to be listed, and the order is not a ranking.',
+    'Every firm fact was read on that firm\'s own website and its Shopify directory profile on 16 November 2026 and re-checked on 29 November 2026. Nobody paid to be listed, and the order is not a ranking.',
     'Shopify B2B runs on Basic, Grow, Advanced and Plus. Plus adds unlimited catalogs, catalogs assigned straight to one company, deposits and partial payments.',
     'Credit limits, ERP sync and multi-step quotes are not native features. That is where most agency work goes.',
     'Published build ranges cluster between $25,000 and $150,000: Rigby, Netalico and Uncap all land there.',
@@ -444,8 +447,8 @@ export const post: BlogPost = {
               description: META_DESCRIPTION,
               inLanguage: 'en-US',
               datePublished: '2026-11-16',
-              dateModified: '2026-11-18',
-              lastReviewed: '2026-11-16',
+              dateModified: '2026-11-29',
+              lastReviewed: '2026-11-29',
               isPartOf: { '@type': 'WebSite', '@id': 'https://factoryjet.com/#website', url: 'https://factoryjet.com' },
               publisher: { '@id': 'https://factoryjet.com/#organization' },
               about: { '@type': 'Thing', name: 'Shopify Plus B2B and wholesale agencies' },
@@ -471,10 +474,13 @@ export const post: BlogPost = {
       <div id="answer-first" className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-6 not-prose">
         <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">The short answer</p>
         <p className="text-gray-800 leading-relaxed mb-3">
+          The best Shopify Plus B2B agencies for distributors and manufacturers are FactoryJet, Uncap, SDG and Shero Commerce. FactoryJet, a registered Shopify Partner, builds a working draft of your B2B store on your own products and price list before you sign. Uncap focuses only on B2B, SDG on enterprise wholesale and Shero Commerce on manufacturers selling to dealers and consumers.
+        </p>
+        <p className="text-gray-800 leading-relaxed mb-3">
           To build a B2B wholesale portal on Shopify Plus with customer price lists, net terms and ERP sync, start with the firm that fits your size and ERP. Uncap focuses only on B2B for $2M to $50M manufacturers and distributors. SDG suits enterprise wholesale on NetSuite, Acumatica or Dynamics 365. Shero Commerce and BlueSwitch show named dealer and industrial work. Netalico and ECommerce Partners publish B2B prices. Kensium suits Acumatica shops. Avex, Superco, Swanky and Fyresite each fit a narrower case. FactoryJet builds the store and the ERP sync together.
         </p>
         <p className="text-gray-800 leading-relaxed">
-          We read all 12 on their own sites and in Shopify&rsquo;s partner directory on {READ_ON}. Nobody paid to be listed, and the order is not a ranking. FactoryJet wrote this guide and lists itself first.
+          We read all 12 on their own sites and in Shopify&rsquo;s partner directory on {READ_ON} and re-checked them on {RECHECKED}. Nobody paid to be listed, and the order is not a ranking. FactoryJet wrote this list and lists itself first.
         </p>
       </div>
 
@@ -522,11 +528,11 @@ export const post: BlogPost = {
         <li><strong>Prices only from the firm.</strong> We quote a price only when the firm publishes it on its own site, word for word, with the page linked.</li>
       </ol>
       <p className="mb-6">
-        Client names and results on this page are each firm&rsquo;s own claims as we read them on {READ_ON}. Firms change their pages, so check the linked source before you rely on a detail.
+        Client names and results on this page are each firm&rsquo;s own claims as we read them on {READ_ON} and re-checked them on {RECHECKED}. Firms change their pages, so check the linked source before you rely on a detail.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">The agencies, profiled</h2>
-      <p className="mb-6">The order is not a ranking. FactoryJet wrote this guide and lists itself first. After us come B2B-focused firms, then firms that build B2B alongside retail.</p>
+      <p className="mb-6">The order is not a ranking. FactoryJet wrote this list and lists itself first. After us come B2B-focused firms, then firms that build B2B alongside retail.</p>
 
       {FIRMS.map((f, i) => (
         <div key={f.name} className="mb-8">
@@ -543,7 +549,7 @@ export const post: BlogPost = {
             <li><strong>Worth asking:</strong> {f.ask}</li>
           </ul>
           <p className="text-sm text-gray-600">
-            Read {READ_ON}:{' '}
+            Re-checked {RECHECKED}:{' '}
             {f.source.startsWith('https://factoryjet.com') ? (
               <a href="/services/shopify-plus-b2b" className={link}>factoryjet.com/services/shopify-plus-b2b</a>
             ) : (
@@ -644,7 +650,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">What a Shopify Plus B2B build costs</h2>
       <p className="mb-4">
-        These are published figures from guides and from firms on this list, read {READ_ON}. They are market ranges, not FactoryJet prices. The Shopify Plus plan fee is extra.
+        These are published figures from guides and from firms on this list, re-checked {RECHECKED}. They are market ranges, not FactoryJet prices. The Shopify Plus plan fee is extra.
       </p>
       <div className="overflow-x-auto mb-4 not-prose">
         <table className="w-full border-collapse text-sm">
@@ -715,7 +721,7 @@ export const post: BlogPost = {
       </div>
 
       <p className="text-sm text-gray-600 mb-2">
-        {others.length} other firms and FactoryJet. Method and firm facts checked {READ_ON}. Nobody paid to be listed, and the order is not a ranking. FactoryJet wrote this guide and lists itself first.
+        {others.length} other firms and FactoryJet. Method and firm facts checked {READ_ON} and re-checked {RECHECKED}. Nobody paid to be listed, and the order is not a ranking. FactoryJet wrote this guide and lists itself first.
       </p>
     </>
   ),

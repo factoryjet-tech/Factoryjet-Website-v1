@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import { CLUTCH_PROFILE_URL, CLUTCH_RATING_LABEL } from '@/data/organization';
 
 /**
  * TestimonialsSection — v2.3 multi-region.
@@ -453,6 +454,20 @@ export default function TestimonialsSection({
                   style={{ fontSize: '0.6875rem', lineHeight: 1.5, color: 'rgba(245,245,242,0.5)' }}
                 >
                   Source: FactoryJet delivery records across 523 client projects, 2014 to 2026.
+                </p>
+                <p
+                  className="pt-1.5 font-fj-body"
+                  style={{ fontSize: '0.6875rem', lineHeight: 1.5 }}
+                >
+                  <a
+                    href={CLUTCH_PROFILE_URL}
+                    target="_blank"
+                    rel="noopener"
+                    className="underline underline-offset-2"
+                    style={{ color: 'rgba(245,245,242,0.72)' }}
+                  >
+                    {CLUTCH_RATING_LABEL}
+                  </a>
                 </p>
               </div>
 

@@ -27,7 +27,6 @@ const SRC = {
   // market ranges for agency work
   layer3: 'https://www.layer3labs.io/roi/ai-automation-agency-cost',
   layer3Rates: 'https://www.layer3labs.io/guides/ai-consulting-rates-pricing',
-  aumiqx: 'https://aumiqx.com/services/ai-automation-agency/',
   codewave: 'https://codewave.com/feeds/blog/ai-automation-agency-pricing',
   vantaige: 'https://vantaige.io/blog/2026-ai-automation-rate-card-operators-charge',
   twocore: 'https://twocore.ai/blog/ai-automation-agency-cost',
@@ -97,11 +96,11 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'How much does AI automation cost for a small business?',
-    a: 'A first project is usually one workflow. Layer3 Labs puts that at $5,000 to $15,000 and two to four weeks for US agencies. Aumiqx, which collected the published prices of 48 agencies (updated 23 September 2026), found a median entry price of $1,000 per workflow across 21 agencies, with the middle half starting between $467 and $2,002. Those are “from” prices. Aumiqx itself says real quotes land higher once scope is known.',
+    a: 'A first project is usually one workflow. Layer3 Labs puts that at $5,000 to $15,000 and two to four weeks for US agencies. Smaller operators start lower: Vantaige’s 2026 rate card (updated 7 July 2026) reports $500 to $2,000 for a single simple workflow. Those builds usually connect fewer systems and carry less testing, so compare the written scope, not just the price.',
   },
   {
     q: 'What is the cheapest way to start with an AI automation agency?',
-    a: 'Pick one workflow that runs often and costs your team measurable time, and scope only that. Layer3 Labs suggests capping a first build at $5,000 to $15,000. Some agencies charge for a short discovery first: Aumiqx counted 8 that do, with a median of $1,283, and notes several deduct it from the build. Ask whether the discovery fee is credited before you pay it.',
+    a: 'Pick one workflow that runs often and costs your team measurable time, and scope only that. Layer3 Labs suggests capping a first build at $5,000 to $15,000. Some agencies charge for a short discovery first: Layer3 Labs puts discovery at $2,000 to $5,000, and Vantaige reports productized audits at $250 to $1,000. Ask whether the discovery fee is credited against the build before you pay it.',
   },
   {
     q: 'Is a fixed project or a monthly retainer better for AI automation?',
@@ -109,7 +108,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'How much does AI implementation cost for a business?',
-    a: 'Layer3 Labs’ consulting price guide (updated 9 September 2026) splits it into three steps: discovery at $2,000 to $5,000, a production workflow at $5,000 to $25,000, and a full enterprise AI system at $50,000 to $200,000 or more. Almost no business trains its own model. Implementation means building on an existing model such as GPT or Claude, connected to your own systems. ProductCrafters (modified 20 May 2026) puts custom AI agent development at $5,000 to more than $180,000.',
+    a: 'Layer3 Labs’ consulting price guide (updated 15 November 2026) splits it into three steps: discovery at $2,000 to $5,000, a production workflow at $5,000 to $25,000, and a full enterprise AI system at $50,000 to $200,000 or more. Almost no business trains its own model. Implementation means building on an existing model such as GPT or Claude, connected to your own systems. ProductCrafters (modified 20 May 2026) puts custom AI agent development at $5,000 to more than $180,000.',
   },
   {
     q: 'How long does an AI automation project take?',
@@ -121,11 +120,11 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'How much does AI cost for a business per month?',
-    a: 'WebFX’s 2026 survey found AI solutions cost $100 to $5,000 a month for 57% of the businesses it asked, and AI tools $50 to $10,000 a year for 69% (page modified 27 May 2026). Seat-based assistants sit at the low end: ChatGPT Business is $20 a user a month billed annually or $25 monthly, and Claude Team’s standard seat is the same, on prices read on 21 October 2026.',
+    a: 'WebFX’s 2026 survey found AI solutions cost $100 to $5,000 a month for 57% of the businesses it asked, and AI tools $50 to $10,000 a year for 69% (page modified 27 May 2026). Seat-based assistants sit at the low end: ChatGPT Business is $20 a user a month billed annually or $25 monthly, and Claude Team’s standard seat is the same, on prices re-checked on 29 November 2026.',
   },
   {
     q: 'How much does an AI subscription cost?',
-    a: 'On the vendor pages we read on 21 October 2026: Claude Pro is $17 a month billed annually or $20 monthly; ChatGPT Business and Claude Team standard seats are $20 a user a month billed annually or $25 monthly; Zapier Professional starts at $19.99 a month; Make’s paid plan starts at $9 a month billed annually; and n8n Cloud Starter is €20 a month billed annually. A subscription gives you the tool. Having an agency design and connect the workflow is a separate, one-time cost.',
+    a: 'On the vendor pages we re-checked on 29 November 2026: Claude Pro is $17 a month billed annually or $20 monthly; ChatGPT Business and Claude Team standard seats are $20 a user a month billed annually or $25 monthly; Zapier Professional starts at $19.99 a month; Make’s paid plan starts at $9 a month billed annually; and n8n Cloud Starter is €20 a month billed annually. A subscription gives you the tool. Having an agency design and connect the workflow is a separate, one-time cost.',
   },
   {
     q: 'Is it worth paying for AI automation services?',
@@ -133,11 +132,11 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'How much does it cost to hire an AI consultant?',
-    a: 'Layer3 Labs (updated 9 September 2026) puts freelance AI consultants at $75 to $150 an hour, boutique AI agencies at $125 to $250 and enterprise firms at $250 to $500. Advice and a written plan cost less than a build: the same guide prices a workflow discovery at $2,000 to $5,000. Our AI consultant cost guide has US day and project rates.',
+    a: 'Layer3 Labs (updated 15 November 2026) puts freelance AI consultants at $75 to $150 an hour, boutique AI agencies at $125 to $250 and enterprise firms at $250 to $500. Advice and a written plan cost less than a build: the same guide prices a workflow discovery at $2,000 to $5,000. Our AI consultant cost guide has US day and project rates.',
   },
   {
     q: 'What does an AI automation agency charge per hour?',
-    a: 'Layer3 Labs puts senior US-based agency talent at $100 to $300 an hour. Vantaige’s rate card (July 2026) reports $75 to $200 an hour for individual operators and $150 to $300 for senior specialists. Aumiqx found the midpoints of published hourly ranges run from $37 to $250, with a median of $74, among agencies that print prices. Layer3 warns against hourly-only billing on a build you could define up front.',
+    a: 'Layer3 Labs puts senior US-based agency talent at $100 to $300 an hour. Vantaige’s rate card (July 2026) reports $75 to $200 an hour for individual operators and $150 to $300 for senior specialists. Layer3 warns against hourly-only billing on a build you could define up front.',
   },
   {
     q: 'How much does an n8n, Zapier or Make automation cost?',
@@ -150,11 +149,11 @@ const faqs: FAQItem[] = [
   // By job
   {
     q: 'How much does AI customer support automation cost?',
-    a: 'A custom AI support assistant that connects to one to three of your systems costs $30,000 to $80,000 and takes 8 to 14 weeks to build, according to CMARIX (updated 2 September 2026). Rented options charge per conversation instead: Salesforce lists Agentforce at $2 per conversation on its pricing page, read 21 October 2026. A single deflection workflow (one that answers a common question so it never reaches a person) is cheaper, inside Layer3 Labs’ $5,000 to $25,000 band for one production workflow.',
+    a: 'A custom AI support assistant that connects to one to three of your systems costs $30,000 to $80,000 and takes 8 to 14 weeks to build, according to CMARIX (updated 2 September 2026). Rented options charge per conversation instead: Salesforce lists Agentforce at $2 per conversation on its pricing page, re-checked 29 November 2026. A single deflection workflow (one that answers a common question so it never reaches a person) is cheaper, inside Layer3 Labs’ $5,000 to $25,000 band for one production workflow.',
   },
   {
     q: 'How much does sales and CRM automation cost?',
-    a: 'Lead routing is one of Layer3 Labs’ single-workflow examples at $5,000 to $15,000. The CRM licence is separate. On 21 October 2026 HubSpot listed Sales Hub Professional from $90 to $100 a seat a month, depending on billing, plus a required one-time $1,500 onboarding fee, and Salesforce listed Sales Cloud from $25 a user a month (Starter Suite) up to $550 (Max). Ask whether your CRM’s built-in AI already covers the job before you pay for a build.',
+    a: 'Lead routing is one of Layer3 Labs’ single-workflow examples at $5,000 to $15,000. The CRM licence is separate. On 29 November 2026 HubSpot listed Sales Hub Professional from $90 to $100 a seat a month, depending on billing, plus a required one-time $1,500 onboarding fee, and Salesforce listed Sales Cloud from $25 a user a month (Starter Suite) up to $550 (Max). Ask whether your CRM’s built-in AI already covers the job before you pay for a build.',
   },
   {
     q: 'How much does accounts payable or back-office automation cost?',
@@ -201,7 +200,7 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 22, 2026',
-  dateModified: 'Oct 31, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '14 min read',
   hideExcerptOnPage: true,
   imageUrl: `${IMG}-hero.webp`,
@@ -215,7 +214,7 @@ export const post: BlogPost = {
   keyTakeaways: [
     'US AI automation agencies charge $5,000 to $75,000 a project and $3,000 to $20,000 a month on retainer, according to Layer3 Labs (updated 2 July 2026).',
     'One workflow costs $5,000 to $15,000, three to six connected workflows $15,000 to $50,000, and a whole function $50,000 to $150,000 or more (Layer3 Labs).',
-    'Agencies that print their prices start lower: Aumiqx collected prices from 48 agencies (23 September 2026), and among the 21 that print a per-workflow price, the median entry price was $1,000. Real quotes land higher once scope is known.',
+    'Smaller operators start lower: Vantaige’s 2026 rate card reports $500 to $2,000 for a single simple workflow. Scoped agency builds with integrations and testing land higher.',
     'Monthly agency spend runs $1,000 to $3,500 for small businesses, $4,000 to $12,000 for mid-market and $15,000 to $60,000 or more for enterprises, according to Codewave.',
     'The platform is the small line: on 21 October 2026 n8n Cloud started at €20 a month, Zapier at $19.99, Make at $9, and ChatGPT Business and Claude Team at $20 a seat billed annually.',
     'Quotes for the same workflow can differ by more than 400% between a freelancer and a large consultancy (Layer3 Labs). Data quality, integration count and custom logic explain most of it.',
@@ -240,7 +239,7 @@ export const post: BlogPost = {
         <p className="text-sm text-[#1F2937] leading-relaxed mb-2 max-w-none">
           <strong>These are market ranges and list prices, not our prices.</strong> FactoryJet is an AI automation
           agency, so weigh this page with that in mind. Every dollar figure is either a range from a named 2026 guide or
-          a vendor&apos;s own list price, and every page behind them was opened and read on 21 October 2026. Each source
+          a vendor&apos;s own list price, and every page behind them was opened and read on 21 October 2026 and re-checked on 29 November 2026. Each source
           is linked where it first appears and again at the end.
         </p>
         <p className="text-sm text-[#1F2937] leading-relaxed mb-0 max-w-none">
@@ -258,10 +257,10 @@ export const post: BlogPost = {
         itself; this page covers what it costs.
       </p>
       <p>
-        Two numbers for the same thing. Aumiqx, which collected the published prices of 48 automation agencies, found
-        the median agency starts a single workflow at $1,000. Layer3 Labs, describing what US agencies quote once the
-        scope is written down, puts the same single workflow at $5,000 to $15,000. Both can be true. The first is a
-        &quot;from&quot; price on a website. The second is a scoped quote with integrations, testing and handover in it.
+        Two numbers for the same thing. Vantaige&apos;s 2026 rate card reports individual operators charging $500 to
+        $2,000 for a single simple workflow. Layer3 Labs, describing what US agencies quote once the scope is written
+        down, puts a single workflow at $5,000 to $15,000. Both can be true. The first is a simple build by one
+        person. The second is a scoped quote with integrations, testing and handover in it.
       </p>
       <p>
         This guide is for US companies of 10 to 2,000 staff buying their first or second automation project. It covers
@@ -278,7 +277,7 @@ export const post: BlogPost = {
 
       <h2 id="at-a-glance">AI automation agency cost at a glance (US, 2026)</h2>
       <Table
-        head={['What you buy', 'Typical range', 'Source (read 21 Oct 2026)']}
+        head={['What you buy', 'Typical range', 'Source (re-checked 29 Nov 2026)']}
         rows={[
           ['One workflow, such as invoice intake or lead routing', '$5,000 to $15,000, two to four weeks', <a key="a" href={SRC.layer3} {...ext}>Layer3 Labs, agency cost guide</a>],
           ['Three to six connected workflows in one department', '$15,000 to $50,000, six to twelve weeks', <a key="b" href={SRC.layer3} {...ext}>Layer3 Labs</a>],
@@ -286,7 +285,7 @@ export const post: BlogPost = {
           ['Monthly retainer for ongoing build work', '$3,000 to $20,000 a month', <a key="d" href={SRC.layer3} {...ext}>Layer3 Labs</a>],
           ['Discovery before a build', '$2,000 to $5,000', <a key="e" href={SRC.layer3Rates} {...ext}>Layer3 Labs, consulting rates guide</a>],
           ['Senior US agency talent, by the hour', '$100 to $300 an hour', <a key="f" href={SRC.layer3} {...ext}>Layer3 Labs</a>],
-          ['Median “from” price, 21 agencies that publish prices', '$1,000 per workflow', <a key="g" href={SRC.aumiqx} {...ext}>Aumiqx survey of 48 agencies</a>],
+          ['Simple single workflow from an individual operator', '$500 to $2,000', <a key="g" href={SRC.vantaige} {...ext}>Vantaige 2026 rate card</a>],
         ]}
       />
 
@@ -357,7 +356,7 @@ export const post: BlogPost = {
         rows={[
           [
             'Small business (under 50 staff)',
-            '$5,000 to $15,000 for one workflow (Layer3 Labs); published “from” prices start near $1,000 (Aumiqx)',
+            '$5,000 to $15,000 for one workflow (Layer3 Labs); simple single workflows from individual operators $500 to $2,000 (Vantaige)',
             '$1,000 to $3,500 (Codewave)',
             'One or two tools with ready APIs, such as HubSpot, Shopify or QuickBooks',
           ],
@@ -378,7 +377,7 @@ export const post: BlogPost = {
       <p className="text-sm text-gray-600 mb-6">
         Sources: <a href={SRC.layer3} {...ext}>Layer3 Labs</a> (2 July 2026),{' '}
         <a href={SRC.codewave} {...ext}>Codewave</a> (modified 10 August 2026),{' '}
-        <a href={SRC.aumiqx} {...ext}>Aumiqx</a> (23 September 2026). The staff bands are ours; the sources use
+        <a href={SRC.vantaige} {...ext}>Vantaige</a> (7 July 2026). The staff bands are ours; the sources use
         &quot;small business&quot;, &quot;mid-market&quot; and &quot;enterprise&quot; without head counts.
       </p>
       <p>
@@ -415,7 +414,7 @@ export const post: BlogPost = {
         ask about most, with the closest published range for each.
       </p>
       <Table
-        head={['Job', 'Typical build range', 'Source', 'Platform list price it often sits on (21 Oct 2026)']}
+        head={['Job', 'Typical build range', 'Source', 'Platform list price it often sits on (29 Nov 2026)']}
         rows={[
           [
             'Customer support (answering, triage, order status)',
@@ -474,10 +473,10 @@ export const post: BlogPost = {
       <h2 id="platforms">What the platforms cost: n8n, Zapier, Make, ChatGPT, Claude, HubSpot, Salesforce and Shopify</h2>
       <p>
         Most of an automation quote is design and integration work. The platforms underneath are priced separately and
-        published openly. We read each price below on the vendor&apos;s own page on 21 October 2026.
+        published openly. We read each price below on the vendor&apos;s own page on 21 October 2026 and re-checked them on 29 November 2026. Make&apos;s paid prices did not load for our reader that day, so its row is the October reading.
       </p>
       <Table
-        head={['Platform', 'List price read on 21 Oct 2026', 'Notes']}
+        head={['Platform', 'List price (re-checked 29 Nov 2026)', 'Notes']}
         rows={[
           [<a key="p1" href={SRC.n8n} {...ext}>n8n</a>, 'Starter €20, Pro €50, Business €667 a month, billed annually; Enterprise on request', '2,500, 10,000 and 40,000 workflow executions. A self-hosted Community edition is published on GitHub'],
           [<a key="p2" href={SRC.zapier} {...ext}>Zapier</a>, 'Free $0; Professional from $19.99 a month; Team from $69 a month', 'Free includes 100 tasks a month. Zapier Agents and Chatbots are priced as separate add-ons'],
@@ -485,7 +484,7 @@ export const post: BlogPost = {
           [<a key="p4" href={SRC.chatgptBusiness} {...ext}>ChatGPT Business</a>, '$20 a user a month billed annually, $25 monthly (standard seat)', 'Premium seat $100 annually or $125 monthly. Read in OpenAI’s help centre; chatgpt.com showed local currency to us'],
           [<a key="p5" href={SRC.claude} {...ext}>Claude (Anthropic)</a>, 'Pro $17 a month billed annually or $20 monthly; Team $20 a seat billed annually or $25 monthly', 'Team premium seat $100 or $125. Enterprise $20 a seat a month plus usage, 20-seat minimum'],
           [<a key="p6" href={SRC.hubspot} {...ext}>HubSpot Sales Hub</a>, 'Free for up to 2 users; Professional from $90 to $100 a seat a month by billing option; Enterprise from $150', 'Required one-time onboarding: $1,500 Professional, $3,500 Enterprise. Extra HubSpot Credits $0.010 each'],
-          [<a key="p7" href={SRC.salesCloud} {...ext}>Salesforce Sales Cloud</a>, 'Starter Suite $25, Pro Suite $100 a user a month; Core $195, Advanced $395, Max $550 billed annually', <span key="p7n"><a href={SRC.agentforce} {...ext}>Agentforce</a>: $2 per conversation, Flex Credits (credits used up per AI action) $500 per 100,000, add-ons from $125 a user a month</span>],
+          [<a key="p7" href={SRC.salesCloud} {...ext}>Salesforce Sales Cloud</a>, 'Starter Suite $25, Pro Suite $100 a user a month; Core $195, Advanced $395, Max $550 billed annually', <span key="p7n"><a href={SRC.agentforce} {...ext}>Agentforce</a>: $2 per conversation, Flex Credits (credits used up per AI action) $500 per 100,000, add-ons from $150 a user a month (29 Nov 2026)</span>],
           [<a key="p8" href={SRC.shopify} {...ext}>Shopify</a>, 'Basic $29, Grow $79, Advanced $299 a month paid yearly; Plus $2,300 a month on a three-year term', 'From Shopify’s US cost guide; the pricing page showed local currency to us'],
         ]}
       />
@@ -672,11 +671,10 @@ export const post: BlogPost = {
       </p>
 
       <h2 id="sources">Sources</h2>
-      <p className="text-sm text-gray-600">Every page below was opened and read on 21 October 2026.</p>
+      <p className="text-sm text-gray-600">Every page below was opened and read on 21 October 2026 and re-checked on 29 November 2026, except Fiverr, Make and the OAIC page, which blocked our reader. One source was dropped on 29 November: Aumiqx no longer publishes its survey of agency prices, so its figures were replaced with Vantaige&apos;s.</p>
       <ul className="list-disc pl-6 space-y-1 text-sm mb-8">
         <li><a href={SRC.layer3} {...ext}>Layer3 Labs, AI Automation Agency Cost: What You Actually Pay in 2026</a> (updated 2 July 2026)</li>
-        <li><a href={SRC.layer3Rates} {...ext}>Layer3 Labs, AI Consulting Rates and Pricing in 2026</a> (updated 9 September 2026)</li>
-        <li><a href={SRC.aumiqx} {...ext}>Aumiqx, AI automation agency: prices from 48 agencies</a> (updated 23 September 2026; 177 price points)</li>
+        <li><a href={SRC.layer3Rates} {...ext}>Layer3 Labs, AI Consulting Rates and Pricing in 2026</a> (updated 15 November 2026)</li>
         <li><a href={SRC.codewave} {...ext}>Codewave, AI automation agency pricing</a> (modified 10 August 2026)</li>
         <li><a href={SRC.vantaige} {...ext}>Vantaige, The 2026 AI Automation Rate Card</a> (modified 7 July 2026)</li>
         <li><a href={SRC.twocore} {...ext}>TwoCore, How Much Does an AI Automation Agency Cost? Project vs Retainer vs In-House</a> (9 September 2026)</li>

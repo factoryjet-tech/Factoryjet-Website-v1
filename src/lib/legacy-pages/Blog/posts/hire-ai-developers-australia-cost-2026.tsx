@@ -20,6 +20,9 @@ import type { BlogPost, FAQItem } from '../data.types';
  * dedicated developers, B165 average software developer, B166 how to hire dedicated developers,
  * B167 freelance website developer, B169 where to hire AI chatbot developers. The AI cost guide
  * owns B162 (AI consultant), B168 (AI chatbot build) and 18 Oct N24 (consultant hourly rate).
+ * 29 Nov 2026 freshness pass: sources re-read. SEEK changed (now A$90,000 to A$100,000, refreshed
+ * 1 November 2026, URL moved to au.seek.com). ASD guidance URL moved to /publication/. Everything else
+ * re-read matched, except the Robert Walters PDF, which was not re-read (see auCost log).
  */
 
 const SRC = {
@@ -30,7 +33,7 @@ const SRC = {
   rsAiEng: 'https://www.resourced.com.au/articles/what-is-an-ai-engineer',
   rsCalc: 'https://www.resourced.com.au/tools/cost-to-hire',
   jsa: 'https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles/occupations-anzsco/2613-software-and-applications-programmers',
-  seek: 'https://www.seek.com.au/career-advice/role/software-developer/salary',
+  seek: 'https://au.seek.com/career-advice/role/software-developer/salary',
   clicksEng: 'https://clicks.com.au/job-salary/ai-engineer/',
   clicksDev: 'https://clicks.com.au/job-salary/ai-developer/',
   expert360: 'https://expert360.com/expert-titles/software-developers',
@@ -52,7 +55,7 @@ const SRC = {
   bgaContract: 'https://business.gov.au/people/contractors/prepare-a-contract',
   bgaEmployee: 'https://business.gov.au/people/contractors/employee-or-contractor',
   oaicApp8: 'https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-8-app-8-cross-border-disclosure-of-personal-information',
-  asd: 'https://www.cyber.gov.au/business-government/secure-design/artificial-intelligence/careful-adoption-of-agentic-ai-services',
+  asd: 'https://www.cyber.gov.au/publication/careful-adoption-of-agentic-ai-services',
   sprintlaw: 'https://sprintlaw.com.au/articles/how-do-recruitment-agencies-work-in-australia/',
   tzIst: 'https://www.timeanddate.com/time/zones/ist',
   tzAedt: 'https://www.timeanddate.com/time/zones/aedt',
@@ -74,7 +77,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'What is the average cost of hiring a software developer?',
-    a: 'There is no single average, because the sources count different things. Jobs and Skills Australia reports a median of A$2,537 a week for full-time software and applications programmers, about A$131,900 a year, from ABS data for May 2025. SEEK says advertised software developer salaries range from A$85,000 to A$105,000. Robert Walters puts senior full stack developers in NSW at A$150,000 to A$170,000. Super of 12 percent sits on top of most of these figures, and SEEK notes that some advertised salaries already include it.',
+    a: 'There is no single average, because the sources count different things. Jobs and Skills Australia reports a median of A$2,537 a week for full-time software and applications programmers, about A$131,900 a year, from ABS data for May 2025. SEEK says advertised software developer salaries average A$90,000 to A$100,000 (refreshed 1 November 2026). Robert Walters puts senior full stack developers in NSW at A$150,000 to A$170,000. Super of 12 percent sits on top of most of these figures, and SEEK notes that some advertised salaries already include it.',
   },
   {
     q: 'How can I hire agentic AI developers?',
@@ -98,7 +101,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'Can you recommend an AI development company in Melbourne?',
-    a: 'We can point you to firms that state a Melbourne base on their own sites: FlowWorks lists an address on St Kilda Road, and Aivy describes itself as Melbourne-based. We checked both on 9 October 2026. FactoryJet builds AI agents for Australian businesses and works remotely, so if you want someone in the room every week, choose a local firm. Our guide to AI agencies in Australia compares more of them.',
+    a: 'We can point you to firms that state a Melbourne base on their own sites: FlowWorks lists an address on St Kilda Road, and Aivy describes itself as Melbourne-based. We checked both on 29 Nov 2026. FactoryJet builds AI agents for Australian businesses and works remotely, so if you want someone in the room every week, choose a local firm. Our guide to AI agencies in Australia compares more of them.',
   },
   // Pay and rates
   {
@@ -196,7 +199,7 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 9, 2026',
-  dateModified: 'Oct 21, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '19 min read',
   imageUrl: '/blog-images/hire-ai-developers-australia-cost-2026-hero.webp',
   imageAlt:
@@ -235,7 +238,7 @@ export const post: BlogPost = {
       <div className="bg-[#FAF8F5] border-l-4 border-[#B23E13] p-5 rounded-r-lg mb-10">
         <p className="text-sm text-[#1F2937] leading-relaxed mb-0">
           <strong>These are market ranges, not our prices.</strong> Every figure on this page comes from a named salary
-          guide, recruiter, government page or vendor guide that we opened and read on 9 October 2026. Each one is linked
+          guide, recruiter, government page or vendor guide that we opened and read on 9 October 2026, and again on 29 Nov 2026. Each one is linked
           where it appears and again in the sources list at the end. The worked examples are our own arithmetic on those
           figures. Where a source quotes US dollars, we convert at US$1 = A$1.4402 (European Central Bank reference rate
           for 8 October 2026). GST is 10 percent, and for every range we say whether its source includes it.
@@ -308,8 +311,8 @@ export const post: BlogPost = {
             <tr className="bg-gray-50">
               <td className="p-3 border border-gray-200 font-semibold">Employee</td>
               <td className="p-3 border border-gray-200">Software developer, all levels</td>
-              <td className="p-3 border border-gray-200">Median A$2,537 a week, about A$131,900 a year; advertised A$85,000 to A$105,000</td>
-              <td className="p-3 border border-gray-200"><a href={SRC.jsa} target="_blank" rel="noopener noreferrer">Jobs and Skills Australia</a>; <a href={SRC.seek} target="_blank" rel="noopener noreferrer">SEEK</a>, refreshed 1 October 2026</td>
+              <td className="p-3 border border-gray-200">Median A$2,537 a week, about A$131,900 a year; advertised A$90,000 to A$100,000</td>
+              <td className="p-3 border border-gray-200"><a href={SRC.jsa} target="_blank" rel="noopener noreferrer">Jobs and Skills Australia</a>; <a href={SRC.seek} target="_blank" rel="noopener noreferrer">SEEK</a>, refreshed 1 November 2026</td>
               <td className="p-3 border border-gray-200">JSA: before tax. SEEK: some ads include super.</td>
             </tr>
             <tr className="bg-white">
@@ -408,7 +411,7 @@ export const post: BlogPost = {
             </tr>
             <tr className="bg-gray-50">
               <td className="p-3 border border-gray-200 font-semibold">Australian agency: senior AI developer</td>
-              <td className="p-3 border border-gray-200">A$180 to A$280 an hour (<a href={SRC.wvd} target="_blank" rel="noopener noreferrer">Web Video Digital</a>, re-read 21 October 2026)</td>
+              <td className="p-3 border border-gray-200">A$180 to A$280 an hour (<a href={SRC.wvd} target="_blank" rel="noopener noreferrer">Web Video Digital</a>, re-read 29 Nov 2026)</td>
               <td className="p-3 border border-gray-200">Already hourly</td>
               <td className="p-3 border border-gray-200 font-semibold">A$180 to A$280</td>
             </tr>
@@ -587,7 +590,7 @@ export const post: BlogPost = {
       </p>
       <p>
         <a href={SRC.seek} target="_blank" rel="noopener noreferrer">SEEK</a> reads lower. Its software developer page,
-        refreshed on 1 October 2026, says advertised salaries range from A$85,000 to A$105,000. The two measure different
+        refreshed on 1 November 2026, says the average advertised salary ranges from A$90,000 to A$100,000. The two measure different
         things: one counts everyone already in a job, the other counts roles being advertised, and SEEK notes that some
         ads include super and some do not. At the junior end, Robert Walters puts developers with up to three years of
         experience in NSW at A$80,000 to A$105,000.
@@ -1202,14 +1205,15 @@ export const post: BlogPost = {
 
       <h2 id="sources">Sources</h2>
       <p className="text-sm text-gray-600">
-        All pages opened and read on 9 October 2026. Salary guides and rate cards change; check the source before you
-        budget.
+        All pages opened and read on 9 October 2026 and re-checked on 29 Nov 2026, when the SEEK figures were updated.
+        The Robert Walters PDF was not re-read on 29 Nov 2026. Salary guides and rate cards change; check the source
+        before you budget.
       </p>
       <ul className="list-disc pl-6 space-y-1 text-sm mb-8">
         <li><a href={SRC.rw} target="_blank" rel="noopener noreferrer">Robert Walters, Salary Guide 2026: Australia and New Zealand (mid-year edition, PDF)</a>, technology pages for NSW, Victoria and Queensland</li>
         <li><a href={SRC.rsHire} target="_blank" rel="noopener noreferrer">Re:Sourced, How to Hire Agentic AI Engineers in Australia</a>, <a href={SRC.rsWhat} target="_blank" rel="noopener noreferrer">What Is an Agentic AI Engineer?</a>, <a href={SRC.rsAiEng} target="_blank" rel="noopener noreferrer">What Is an AI Engineer?</a> (September 2026), <a href={SRC.rsDay} target="_blank" rel="noopener noreferrer">Tech Contractor Day Rates in Australia</a> (July 2026) and its <a href={SRC.rsCalc} target="_blank" rel="noopener noreferrer">cost-to-hire method</a></li>
         <li><a href={SRC.jsa} target="_blank" rel="noopener noreferrer">Jobs and Skills Australia, Software and Applications Programmers (ANZSCO 2613)</a>, median earnings from the ABS Survey of Employee Earnings and Hours, May 2025</li>
-        <li><a href={SRC.seek} target="_blank" rel="noopener noreferrer">SEEK, Software Developer salary</a>, refreshed 1 October 2026</li>
+        <li><a href={SRC.seek} target="_blank" rel="noopener noreferrer">SEEK, Software Developer salary</a>, refreshed 1 November 2026</li>
         <li><a href={SRC.clicksEng} target="_blank" rel="noopener noreferrer">Clicks IT Recruitment, AI Engineer salary and rates</a> and <a href={SRC.clicksDev} target="_blank" rel="noopener noreferrer">AI Developer salary and rates</a></li>
         <li><a href={SRC.expert360} target="_blank" rel="noopener noreferrer">Expert360, software developers hiring guide</a></li>
         <li><a href={SRC.conduct} target="_blank" rel="noopener noreferrer">Conduct, How much does software development cost in Australia in 2026?</a> and <a href={SRC.wvd} target="_blank" rel="noopener noreferrer">Web Video Digital, Custom AI Agent Cost in Australia</a> (August 2026)</li>

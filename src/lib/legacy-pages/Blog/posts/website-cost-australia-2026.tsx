@@ -8,17 +8,18 @@ import type { BlogPost } from '../data.types';
  * on 2026-09-26 and attributed inline to its source with the month it was last updated. None of them is
  * a FactoryJet price, and this page must never carry a FactoryJet price list. If you change a figure,
  * re-open the source first. Sources (all AUD):
- *   - WP Creative, wpcreative.com.au/how-much-does-a-website-cost-in-australia/ (dateModified 2026-03-27).
- *     The live page blocks automated fetches; figures were read from the Wayback Machine copy of
- *     11 Apr 2026 (web.archive.org/web/20260411235333/...), which carries the same dateModified.
+ *   - WP Creative, wpcreative.com.au/how-much-does-a-website-cost-in-australia/ (dateModified 2026-11-26).
+ *     Re-read live on 2026-11-29: small business $3,000 to $10,000, ecommerce $10,000 to $50,000+,
+ *     domain $10 to $50/yr, shared hosting $20 to $50/mo, on-demand dev $150/hr ($125 on 12 months),
+ *     maintenance tiers replaced the old $100 to $2,000/mo range. Figures below updated to match.
  *   - 23 Digital, 23digital.com.au/how-much-does-a-website-design-cost/ (modified 2026-07-04)
  *   - Digital Nomads HQ, digitalnomadshq.com.au/blog/website-design-cost-in-australia/ (2026 edition)
  *   - WolfIQ, wolfiq.com.au/how-much-does-a-website-cost-in-australia (dateModified 2026-09-15)
  *   - Keen to Design, keentodesign.com.au/web-design-cost/ (dateModified 2026-04-12)
  *   - Airtasker, airtasker.com/au/costs/web-design/website-design-cost/ (published 2021-08-19, still live)
  *   - ServiceSeeking, serviceseeking.com.au/web-designer (indicative range shown Sept 2026)
- *   - VentraIP, ventraip.com.au/web-hosting/ and /domain-names/ (retail prices shown Sept 2026)
- *   - GST: business.gov.au (10% rate, $75,000 threshold), ato.gov.au registering-for-gst, ACCC displaying-prices
+ *   - VentraIP, ventraip.com.au/web-hosting/ and /domain-names/ (re-checked 2026-11-29: .com.au was $24.95/yr)
+ *   - GST: business.gov.au (10% rate, $75,000 threshold), ato.gov.au registering-for-gst, ACCC price-displays
  * None of the seven price guides states whether its figures include GST; the page says so.
  *
  * FAQ schema: /blog/[slug]/page.tsx builds FAQPage JSON-LD by mapping post.faqs, the same array
@@ -37,6 +38,7 @@ export const post: BlogPost = {
   category: 'Web Design & Strategy',
   author: 'Bhavesh Barot',
   date: 'Sep 26, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '17 min read',
   imageUrl: '/blog-images/website-cost-australia-2026-hero.webp',
   imageAlt:
@@ -69,11 +71,11 @@ export const post: BlogPost = {
     },
     {
       q: 'How much should a full website design cost?',
-      a: 'A full custom build with strategy, design, development, content and testing usually sits in the mid to upper bands. WP Creative (March 2026) breaks the work into planning ($500 to $2,000), UX and UI design ($1,000 to $5,000), development ($3,000 to $10,000 or more), content ($500 to $3,000), testing and launch ($500 to $1,500) and project management ($500 to $2,000). Add those up and you see why a full design quote rarely starts low.',
+      a: 'A full custom build with strategy, design, development, content and testing usually sits in the mid to upper bands. WP Creative (November 2026) breaks the work into planning ($500 to $2,000), UX and UI design ($1,000 to $5,000), development ($3,000 to $10,000 or more), content ($500 to $3,000), testing and launch ($500 to $1,500) and project management ($500 to $2,000). Add those up and you see why a full design quote rarely starts low.',
     },
     {
       q: 'How much should I pay for a website for my small business?',
-      a: 'Start from what the site has to do. If it needs to explain your services, show proof and collect enquiries, the brochure band applies: roughly $3,000 to $7,000 according to WolfIQ (September 2026) and $2,000 to $10,000 according to WP Creative (March 2026). If you need bookings, payments or integrations, budget higher. Then add yearly running costs for hosting, domain and updates, which many owners forget.',
+      a: 'Start from what the site has to do. If it needs to explain your services, show proof and collect enquiries, the brochure band applies: roughly $3,000 to $7,000 according to WolfIQ (September 2026) and $3,000 to $10,000 according to WP Creative (November 2026). If you need bookings, payments or integrations, budget higher. Then add yearly running costs for hosting, domain and updates, which many owners forget.',
     },
     {
       q: 'How much is it to create a website for a small business?',
@@ -81,7 +83,7 @@ export const post: BlogPost = {
     },
     {
       q: 'How much should I pay someone to build a website for me?',
-      a: 'Pay according to who they are and what they deliver. WP Creative (March 2026) puts freelance web designers at $1,000 to $10,000 and web design agencies at $10,000 to $50,000 or more. The gap is mostly about process, team size and support. Whoever you hire, get a written scope, a fixed price or a capped estimate, and a clear answer on who owns the site and the logins when the job is done.',
+      a: 'Pay according to who they are and what they deliver. WP Creative (November 2026) puts freelance web designers at $1,000 to $10,000 and web design agencies at $10,000 to $50,000 or more. The gap is mostly about process, team size and support. Whoever you hire, get a written scope, a fixed price or a capped estimate, and a clear answer on who owns the site and the logins when the job is done.',
     },
     {
       q: 'How much should I pay a web designer?',
@@ -89,7 +91,7 @@ export const post: BlogPost = {
     },
     {
       q: 'How much should a web designer charge per hour?',
-      a: 'Hourly rates in Australia vary widely. ServiceSeeking showed an indicative $25 to $45 per hour for web designers on its marketplace in September 2026. WP Creative (March 2026) quotes $80 to $150 per hour for on-demand help from an agency, and WolfIQ (September 2026) uses $100 to $200 per hour for professional strategy work. Low hourly rates often mean more hours, so ask for a total estimate as well.',
+      a: 'Hourly rates in Australia vary widely. ServiceSeeking showed an indicative $25 to $45 per hour for web designers on its marketplace in September 2026. WP Creative (November 2026) quotes $150 per hour for on-demand agency development, or $125 on a 12-month commitment, and WolfIQ (September 2026) uses $100 to $200 per hour for professional strategy work. Low hourly rates often mean more hours, so ask for a total estimate as well.',
     },
     {
       q: 'How much does it cost to design a website in Melbourne?',
@@ -109,19 +111,19 @@ export const post: BlogPost = {
     },
     {
       q: 'How much does it cost to hire a WordPress developer?',
-      a: 'For small jobs you usually pay by the hour. Published Australian rates run from about $25 to $45 per hour on ServiceSeeking (September 2026) up to $80 to $150 per hour for agency support at WP Creative (March 2026). For a full build, ask for a fixed quote instead. Check the developer has built sites like yours, that they will not lock you into their own hosting, and that you get admin access.',
+      a: 'For small jobs you usually pay by the hour. Published Australian rates run from about $25 to $45 per hour on ServiceSeeking (September 2026) up to $125 to $150 per hour for on-demand agency development at WP Creative (November 2026). For a full build, ask for a fixed quote instead. Check the developer has built sites like yours, that they will not lock you into their own hosting, and that you get admin access.',
     },
     {
       q: 'How much does it cost to design an e-commerce website?',
-      a: 'Online stores cost more because products, checkout, shipping and payments all need building and testing. WolfIQ (September 2026) puts ecommerce at $5,000 to $25,000. Keen to Design (April 2026) says $8,000 to $25,000 or more for a custom build, with platform fees on top every month. WP Creative (March 2026) lists $20,000 to $50,000 or more. Catalogue size, product options and integrations explain most of the gap.',
+      a: 'Online stores cost more because products, checkout, shipping and payments all need building and testing. WolfIQ (September 2026) puts ecommerce at $5,000 to $25,000. Keen to Design (April 2026) says $8,000 to $25,000 or more for a custom build, with platform fees on top every month. WP Creative (November 2026) lists $10,000 to $50,000 or more. Catalogue size, product options and integrations explain most of the gap.',
     },
     {
       q: 'Is there a monthly fee to have a website?',
-      a: 'Yes, almost always. At minimum you pay for hosting and a domain name. VentraIP, an Australian host, advertised business hosting from $11.00 a month at list price and a .com.au domain from $22.95 a year at list price in September 2026, with lower introductory offers. Builders such as Wix or Squarespace, and ecommerce platforms such as Shopify, charge a monthly plan. Care plans for updates and changes are extra.',
+      a: 'Yes, almost always. At minimum you pay for hosting and a domain name. VentraIP, an Australian host, advertised business hosting from $11.00 a month at list price and a .com.au domain from $24.95 a year at list price on 29 Nov 2026, with lower introductory offers. Builders such as Wix or Squarespace, and ecommerce platforms such as Shopify, charge a monthly plan. Care plans for updates and changes are extra.',
     },
     {
       q: 'How much should it cost to maintain a website?',
-      a: 'It depends on what is being maintained. WP Creative (March 2026) puts ongoing maintenance at $100 to $2,000 a month, a range that stretches from basic updates to active development. WolfIQ (September 2026) lists $50 to $200 a month for a brochure site and $250 to $500 a month for ecommerce. Ask what is included: updates, backups, security monitoring, uptime checks and a set amount of change time.',
+      a: 'It depends on what is being maintained. WP Creative (November 2026) puts ongoing maintenance at $0 to $100 a month if you do it yourself, $500 to $1,500 a month for an ad hoc freelancer, and from $1,250 a month for an entry agency retainer. WolfIQ (September 2026) lists $50 to $200 a month for a brochure site and $250 to $500 a month for ecommerce. Ask what is included: updates, backups, security monitoring, uptime checks and a set amount of change time.',
     },
     {
       q: 'How much does it cost to maintain a website in Australia?',
@@ -129,7 +131,7 @@ export const post: BlogPost = {
     },
     {
       q: 'How much does it cost to have someone manage my website?',
-      a: 'Managed care is usually sold as a monthly plan or billed hourly. The Australian guides we checked quote monthly plans from about $50 to $200 for simple sites (WolfIQ, September 2026) and on-demand help at $80 to $150 per hour (WP Creative, March 2026). A plan suits you if you want predictable costs and regular changes. Hourly suits a site that rarely changes.',
+      a: 'Managed care is usually sold as a monthly plan or billed hourly. The Australian guides we checked quote monthly plans from about $50 to $200 for simple sites (WolfIQ, September 2026) and on-demand development at $125 to $150 per hour (WP Creative, November 2026). A plan suits you if you want predictable costs and regular changes. Hourly suits a site that rarely changes.',
     },
     {
       q: 'What is the cheapest way to host a website?',
@@ -137,7 +139,7 @@ export const post: BlogPost = {
     },
     {
       q: 'What is the cheapest cost price to make a website?',
-      a: 'The cheapest route is a DIY builder on a free or entry plan, which costs little money but a lot of your time. Keen to Design (April 2026) lists DIY builder costs of $0 to $300, and WP Creative (March 2026) puts a DIY website at $500 to $1,500 a year once plans and add-ons are counted. The trade-off is design limits, weaker SEO control and doing every change yourself.',
+      a: 'The cheapest route is a DIY builder on a free or entry plan, which costs little money but a lot of your time. Keen to Design (April 2026) lists DIY builder costs of $0 to $300, and WP Creative (November 2026) puts a DIY website at $500 to $1,500 a year once plans and add-ons are counted. The trade-off is design limits, weaker SEO control and doing every change yourself.',
     },
     {
       q: 'How to set up a website for free in Australia?',
@@ -234,7 +236,7 @@ export const post: BlogPost = {
         <table className="min-w-full border-collapse border border-gray-300 text-sm">
           <caption className="caption-bottom text-left text-xs text-gray-500 pt-2">
             Typical Australian market ranges, AUD, as published by each source. GST treatment not stated by any source.
-            Checked 26 September 2026.
+            Checked 26 September 2026; WP Creative and VentraIP re-checked 29 Nov 2026.
           </caption>
           <thead className="bg-gray-100">
             <tr>
@@ -265,8 +267,8 @@ export const post: BlogPost = {
             </tr>
             <tr>
               <td className="border border-gray-300 p-3 font-semibold">Brochure or small business site</td>
-              <td className="border border-gray-300 p-3">$3,000 to $7,000 (WolfIQ); $2,000 to $10,000 (WP Creative)</td>
-              <td className="border border-gray-300 p-3">WolfIQ (Sep 2026); WP Creative (Mar 2026)</td>
+              <td className="border border-gray-300 p-3">$3,000 to $7,000 (WolfIQ); $3,000 to $10,000 (WP Creative)</td>
+              <td className="border border-gray-300 p-3">WolfIQ (Sep 2026); WP Creative (Nov 2026)</td>
               <td className="border border-gray-300 p-3">Local service businesses, tradies, clinics</td>
             </tr>
             <tr>
@@ -277,14 +279,14 @@ export const post: BlogPost = {
             </tr>
             <tr>
               <td className="border border-gray-300 p-3 font-semibold">Ecommerce store</td>
-              <td className="border border-gray-300 p-3">$5,000 to $25,000 (WolfIQ); $20,000 to $50,000+ (WP Creative)</td>
-              <td className="border border-gray-300 p-3">WolfIQ (Sep 2026); WP Creative (Mar 2026)</td>
+              <td className="border border-gray-300 p-3">$5,000 to $25,000 (WolfIQ); $10,000 to $50,000+ (WP Creative)</td>
+              <td className="border border-gray-300 p-3">WolfIQ (Sep 2026); WP Creative (Nov 2026)</td>
               <td className="border border-gray-300 p-3">Retailers, brands, wholesalers</td>
             </tr>
             <tr>
               <td className="border border-gray-300 p-3 font-semibold">Custom web application</td>
               <td className="border border-gray-300 p-3">$20,000 to $100,000+ (WolfIQ); $30,000 to $150,000+ (WP Creative)</td>
-              <td className="border border-gray-300 p-3">WolfIQ (Sep 2026); WP Creative (Mar 2026)</td>
+              <td className="border border-gray-300 p-3">WolfIQ (Sep 2026); WP Creative (Nov 2026)</td>
               <td className="border border-gray-300 p-3">Portals, booking platforms, SaaS</td>
             </tr>
           </tbody>
@@ -292,8 +294,8 @@ export const post: BlogPost = {
       </div>
 
       <p>
-        Notice how much the ecommerce ranges disagree. WolfIQ starts at $5,000 and WP Creative starts at $20,000. That is
-        not an error. One is counting a well-set-up store on a platform such as Shopify, the other is counting custom
+        Notice how much the ecommerce ranges disagree. WolfIQ tops out at $25,000, while WP Creative starts at $10,000 and
+        runs to $50,000 or more. That is not an error. One is counting a well-set-up store on a platform such as Shopify, the other is counting custom
         design and development with integrations. When a source gives you a range, ask what it assumes is included.
       </p>
 
@@ -301,7 +303,8 @@ export const post: BlogPost = {
       <p>
         Most cost articles quote one number without telling you where it came from or how old it is. Here is every
         source we used, what it covers, and a note on how to read it. We opened each page on 26 September 2026 and read
-        the figures directly from it.
+        the figures directly from it. On 29 Nov 2026 we re-read them: WP Creative had rewritten its guide, and its new
+        figures are below.
       </p>
 
       <div className="not-prose overflow-x-auto my-6">
@@ -335,8 +338,8 @@ export const post: BlogPost = {
             </tr>
             <tr>
               <td className="border border-gray-300 p-3"><a href="https://wpcreative.com.au/how-much-does-a-website-cost-in-australia/" className={linkCls} {...ext}>WP Creative</a></td>
-              <td className="border border-gray-300 p-3">Mar 2026</td>
-              <td className="border border-gray-300 p-3">Professional site $6,000 to $25,000+; brochure $2,000 to $10,000; ecommerce $20,000 to $50,000+</td>
+              <td className="border border-gray-300 p-3">Nov 2026</td>
+              <td className="border border-gray-300 p-3">Professional site $3,000 to $25,000; small business $3,000 to $10,000; ecommerce $10,000 to $50,000+</td>
               <td className="border border-gray-300 p-3">Also breaks a build into stages and lists hosting and maintenance costs</td>
             </tr>
             <tr>
@@ -391,13 +394,13 @@ export const post: BlogPost = {
             </tr>
             <tr>
               <td className="border border-gray-300 p-3 font-semibold">Freelancer</td>
-              <td className="border border-gray-300 p-3">$1,000 to $10,000 (WP Creative, Mar 2026)</td>
+              <td className="border border-gray-300 p-3">$1,000 to $10,000 (WP Creative, Nov 2026)</td>
               <td className="border border-gray-300 p-3">One skilled person, often good value</td>
               <td className="border border-gray-300 p-3">Availability, holidays, gaps in skills such as SEO</td>
             </tr>
             <tr>
               <td className="border border-gray-300 p-3 font-semibold">Web design agency</td>
-              <td className="border border-gray-300 p-3">$10,000 to $50,000+ (WP Creative, Mar 2026)</td>
+              <td className="border border-gray-300 p-3">$10,000 to $50,000+ (WP Creative, Nov 2026)</td>
               <td className="border border-gray-300 p-3">A team: strategy, design, build, testing, support</td>
               <td className="border border-gray-300 p-3">Higher price; quality varies between agencies</td>
             </tr>
@@ -407,7 +410,7 @@ export const post: BlogPost = {
 
       <p>
         Hourly rates show the same spread. ServiceSeeking listed an indicative $25 to $45 an hour for web designers in
-        September 2026. WP Creative quotes $80 to $150 an hour for on-demand agency help, and WolfIQ uses $100 to $200 an
+        September 2026. WP Creative quotes $150 an hour for on-demand agency development, or $125 on a 12-month commitment, and WolfIQ uses $100 to $200 an
         hour for professional strategy work. A low hourly rate is not the same as a low total. Always ask for the full
         estimate.
       </p>
@@ -436,7 +439,7 @@ export const post: BlogPost = {
       <ol>
         <li><strong>Custom design or a template.</strong> A template is quicker to set up. Custom design fits your brand and the way your customers decide, and takes more design time.</li>
         <li><strong>Number of unique page designs.</strong> Ten pages that share two layouts can cost less than five pages that each need their own design.</li>
-        <li><strong>Who writes the words.</strong> Copywriting is often left out of a low quote, then becomes your job or an extra invoice. WP Creative puts content creation at $500 to $3,000 (Mar 2026).</li>
+        <li><strong>Who writes the words.</strong> Copywriting is often left out of a low quote, then becomes your job or an extra invoice. WP Creative puts content creation at $500 to $3,000 (Nov 2026).</li>
         <li><strong>Photography and images.</strong> Your own photos, stock images or a shoot. Real photos of your team and work build trust faster than stock.</li>
         <li><strong>Features.</strong> Bookings, quote forms, online payments, memberships and customer logins each add build and testing time.</li>
         <li><strong>Integrations.</strong> Connecting your CRM, calendar, Xero or MYOB, or an email tool adds scope and makes the site far more useful.</li>
@@ -485,7 +488,7 @@ export const post: BlogPost = {
         payments, shipping rules, tax and emails. The published ranges are wide. WolfIQ (September 2026) says $5,000 to
         $25,000. Keen to Design (April 2026) says $8,000 to $25,000 or more, with platform fees on top every month.
         Digital Nomads HQ lists its own small WooCommerce or Shopify stores at $8,997 to $14,997 and large ones at
-        $19,997 to $39,997 or more. WP Creative (March 2026) puts ecommerce at $20,000 to $50,000 or more.
+        $19,997 to $39,997 or more. WP Creative (November 2026) puts ecommerce at $10,000 to $50,000 or more.
       </p>
       <p>
         What pushes a store to the top of those bands: a large catalogue, many product options, B2B trade pricing,
@@ -532,13 +535,13 @@ export const post: BlogPost = {
           <tbody>
             <tr>
               <td className="border border-gray-300 p-3">Domain name</td>
-              <td className="border border-gray-300 p-3">$20 to $50 a year; a .com.au listed at $22.95 a year (intro offer lower)</td>
-              <td className="border border-gray-300 p-3">WP Creative (Mar 2026); <a href="https://ventraip.com.au/domain-names/" className={linkCls} {...ext}>VentraIP</a> (Sep 2026)</td>
+              <td className="border border-gray-300 p-3">$10 to $50 a year; a .com.au listed at $24.95 a year (intro offer lower)</td>
+              <td className="border border-gray-300 p-3">WP Creative (Nov 2026); <a href="https://ventraip.com.au/domain-names/" className={linkCls} {...ext}>VentraIP</a> (29 Nov 2026)</td>
             </tr>
             <tr>
               <td className="border border-gray-300 p-3">Hosting</td>
-              <td className="border border-gray-300 p-3">$20 to $100 a month; entry business hosting listed at $11.00 a month (intro offer lower)</td>
-              <td className="border border-gray-300 p-3">WP Creative (Mar 2026); <a href="https://ventraip.com.au/web-hosting/" className={linkCls} {...ext}>VentraIP</a> (Sep 2026)</td>
+              <td className="border border-gray-300 p-3">$20 to $50 a month shared, $50 to $150 managed WordPress; entry business hosting listed at $11.00 a month (intro offer lower)</td>
+              <td className="border border-gray-300 p-3">WP Creative (Nov 2026); <a href="https://ventraip.com.au/web-hosting/" className={linkCls} {...ext}>VentraIP</a> (29 Nov 2026)</td>
             </tr>
             <tr>
               <td className="border border-gray-300 p-3">Brochure site, all-in monthly</td>
@@ -552,13 +555,13 @@ export const post: BlogPost = {
             </tr>
             <tr>
               <td className="border border-gray-300 p-3">Maintenance plan</td>
-              <td className="border border-gray-300 p-3">$100 to $2,000 a month</td>
-              <td className="border border-gray-300 p-3">WP Creative (Mar 2026)</td>
+              <td className="border border-gray-300 p-3">$500 to $1,500 a month for an ad hoc freelancer; agency retainers from $1,250 a month</td>
+              <td className="border border-gray-300 p-3">WP Creative (Nov 2026)</td>
             </tr>
             <tr>
               <td className="border border-gray-300 p-3">Tools, plugins and licences</td>
               <td className="border border-gray-300 p-3">$50 to $500 a year</td>
-              <td className="border border-gray-300 p-3">WP Creative (Mar 2026)</td>
+              <td className="border border-gray-300 p-3">WP Creative (Nov 2026)</td>
             </tr>
           </tbody>
         </table>
@@ -596,7 +599,7 @@ export const post: BlogPost = {
         </li>
         <li>
           <strong>Advertised consumer prices must show the total.</strong> The{' '}
-          <a href="https://www.accc.gov.au/business/pricing/displaying-prices" className={linkCls} {...ext}>ACCC</a> says
+          <a href="https://www.accc.gov.au/business/pricing/price-displays" className={linkCls} {...ext}>ACCC</a> says
           businesses must display the total price, including taxes and unavoidable fees, as a single figure. That is why
           a host’s public price page shows one number.
         </li>
@@ -616,7 +619,7 @@ export const post: BlogPost = {
       </p>
       <p>
         Most web projects now run on video calls and shared documents. What matters more than the postcode is whether the
-        team works in your time zone, answers quickly, and can meet in person when it genuinely helps. If you run a trade
+        team works in your time zone, answers quickly, and can meet in person when it helps. If you run a trade
         business, our page on <a href="/au/websites-for-tradies" className={linkCls}>websites for tradies</a> covers what
         a tradie site needs. For dental practices, see <a href="/au/dental-website-design" className={linkCls}>dental
         website design</a>.

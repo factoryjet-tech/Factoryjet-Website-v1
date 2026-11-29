@@ -22,6 +22,7 @@
  */
 
 import React, { useState, useEffect, useRef, useId } from 'react';
+import { CLUTCH_PROFILE_URL, CLUTCH_RATING_LABEL } from '@/data/organization';
 import {
   X,
   Send,
@@ -629,7 +630,11 @@ const ContactFormModal: React.FC = () => {
 
       {/* Trust line */}
       <p className="text-xs text-slate-500">
-        500+ businesses served · No spam · No obligation
+        500+ businesses served ·{' '}
+        <a href={CLUTCH_PROFILE_URL} target="_blank" rel="noopener" className="underline underline-offset-2">
+          {CLUTCH_RATING_LABEL}
+        </a>{' '}
+        · No spam · No obligation
       </p>
     </div>
   );

@@ -5,8 +5,10 @@ const SLUG = 'best-bigcommerce-b2b-agencies-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const TITLE = 'Best BigCommerce B2B Edition Agencies (2026): 11 Compared for Distributors and Manufacturers';
 const META_DESCRIPTION =
-  'Compare 11 agencies that build on BigCommerce B2B Edition for US distributors and manufacturers. Directory tier, named B2B work, ERPs and published prices, all checked 16 Nov 2026.';
+  'Compare 11 agencies that build on BigCommerce B2B Edition for US distributors and manufacturers. Directory tier, named B2B work, ERPs and published prices, re-checked 29 Nov 2026.';
 const READ_DATE = '16 Nov 2026';
+// Firm facts, directory tiers, the 76-firm filter count and BigCommerce prices re-checked on this date.
+const RECHECKED = '29 Nov 2026';
 
 // Every fact about every firm below was read on 16 November 2026, on the firm's
 // own website (`source`, plus `alsoRead` and `hqSource` where used) and on its
@@ -14,6 +16,7 @@ const READ_DATE = '16 Nov 2026';
 // the badge on that profile. Every firm except FactoryJet appears in the
 // directory's "B2B Specialized" certification filter (DIRECTORY_B2B_URL).
 // Nobody paid to be listed. FactoryJet wrote this list and lists itself first.
+// Re-checked 29 November 2026: every firm page, directory badge and price below.
 // After it, array order is not a ranking: firms are grouped by the kind of buyer they suit. The ItemList schema maps from this array, so the
 // list and the schema cannot drift apart.
 type Group = 'B2B-first firms' | 'BigCommerce specialists' | 'Large full-service firms' | 'Us';
@@ -95,8 +98,8 @@ const FIRMS: Firm[] = [
     based: 'Baltimore, Maryland (2 Village Square, Suite 220)',
     b2bWork: 'Its site describes B2B portals for manufacturers and distributors but does not name BigCommerce clients on the pages we read',
     erps: 'Epicor, Prophet 21, NetSuite, SAP, Microsoft Dynamics, Infor, Acumatica, Sage and AS400',
-    price: '$5,000 fixed for its two-week Blueprint Diagnostic. Later work is priced after the diagnostic',
-    what: 'Groovecommerce.com now redirects to The B2B eCommerce Agency, which says it is a Groove Commerce company. It works with manufacturers and distributors of roughly $50M to $500M in revenue. Every project starts with a two-week Blueprint Diagnostic at a fixed $5,000 that maps workflows, pricing rules and systems, then picks the platform. It says it will not recommend a platform until it understands how you sell, and that it pilots a new portal with a small group of customers before rolling it out.',
+    price: '$5,000 fixed for its two-week Diagnostic. Later work is priced after the diagnostic',
+    what: 'Groovecommerce.com now redirects to The B2B eCommerce Agency, which says it is a Groove Commerce company. It works with manufacturers and distributors of roughly $50M to $500M in revenue. Every project starts with a two-week Diagnostic at a fixed $5,000 that surveys your team, scores you across six categories and ends with a roadmap and a business case. A Discovery step then maps how you sell, your pricing and your systems and picks the platform. It says it will not recommend a platform until it understands how you sell, and that it pilots a new portal with a small group of customers before rolling it out.',
     bestFor: 'Larger distributors that have not yet picked a platform and want the choice made from their pricing rules and ERP.',
     ask: 'Which BigCommerce B2B Edition stores it has launched, and which ERP each one runs.',
   },
@@ -174,7 +177,7 @@ const FIRMS: Firm[] = [
     based: 'Des Plaines, Illinois. Its site lists more US offices and offices in Europe',
     b2bWork: 'An RDO Equipment Co. case study filed under Manufacturing & Distribution on its BigCommerce page',
     erps: 'Says it has worked with most major ERP, CRM and POS systems; none named on the BigCommerce page',
-    what: 'Americaneagle.com says it built its first website in 1995 and has been a BigCommerce partner for more than 10 years, for B2B and B2C brands. Its BigCommerce page says it has built and customized hundreds of APIs and connectors across platforms. Its site calls it an Elite Partner, while the BigCommerce directory badge showed Preferred when we checked on 16 November 2026. It is a large firm that also does hosting, support and digital marketing.',
+    what: 'Americaneagle.com says it built its first website in 1995 and has been a BigCommerce partner for more than 10 years, for B2B and B2C brands. Its BigCommerce page says it has built and customized hundreds of APIs and connectors across platforms. Its site calls it an Elite Partner, while the BigCommerce directory badge showed Preferred when we checked on 29 November 2026. It is a large firm that also does hosting, support and digital marketing.',
     bestFor: 'Enterprises that want design, build, hosting and marketing from one large vendor.',
     ask: 'Which named people from the BigCommerce team would run your project, and how many B2B Edition stores they have launched.',
   },
@@ -250,7 +253,7 @@ const COSTS: { scope: string; range: string; source: string; label: string }[] =
 const FAQS: FAQItem[] = [
   {
     q: 'What is the best agency for BigCommerce B2B Edition?',
-    a: 'The best one is the agency that has already built a B2B Edition store connected to an ERP like yours. On 16 November 2026, firms with named B2B Edition work on their own sites included Silk Commerce (Epicor), Anchor Group (NetSuite), Access Solutions (NetSuite), Jamersan, Codal and ioVista. The B2B eCommerce Agency names the most ERPs. FactoryJet builds B2B Edition stores with the ERP sync, search and punchout around them. Ask each firm to show you a live store close to your own.',
+    a: 'The best one is the agency that has already built a B2B Edition store connected to an ERP like yours. On 29 November 2026, firms with named B2B Edition work on their own sites included Silk Commerce (Epicor), Anchor Group (NetSuite), Access Solutions (NetSuite), Jamersan, Codal and ioVista. The B2B eCommerce Agency names the most ERPs. FactoryJet builds B2B Edition stores with the ERP sync, search and punchout around them. Ask each firm to show you a live store close to your own.',
   },
   {
     q: 'Which BigCommerce B2B Edition agency is best for a distributor with 20,000 SKUs?',
@@ -262,11 +265,11 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'What does B2B Specialized mean in the BigCommerce partner directory?',
-    a: 'It is a certification you can filter by in the BigCommerce partner directory, next to others such as BigDev Certified. On 16 November 2026 the filter showed 76 partners worldwide. All 10 other firms on this page appeared in it. It tells you the firm has met a BigCommerce B2B bar. It does not tell you whether the firm has connected your ERP.',
+    a: 'It is a certification you can filter by in the BigCommerce partner directory, next to others such as BigDev Certified. On 29 November 2026 the filter showed 76 partners worldwide. All 10 other firms on this page appeared in it. It tells you the firm has met a BigCommerce B2B bar. It does not tell you whether the firm has connected your ERP.',
   },
   {
     q: 'What are the BigCommerce partner tiers?',
-    a: 'The directory filter lists four: Elite, Preferred, Partner and Enrolled. On 16 November 2026 the profiles we read showed Elite for Silk Commerce, Anchor Group and Codal; Preferred for Americaneagle.com, The B2B eCommerce Agency (Groove Commerce), Jamersan and Classy Llama; Partner for IntuitSolutions; and no tier badge for Access Solutions and ioVista.',
+    a: 'The directory filter lists four: Elite, Preferred, Partner and Enrolled. On 29 November 2026 the profiles we read showed Elite for Silk Commerce, Anchor Group and Codal; Preferred for Americaneagle.com, The B2B eCommerce Agency (Groove Commerce), Jamersan and Classy Llama; Partner for IntuitSolutions; and no tier badge for Access Solutions and ioVista.',
   },
   {
     q: 'Is a BigCommerce Elite partner always the best choice?',
@@ -298,7 +301,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'Which BigCommerce B2B agencies publish their prices?',
-    a: 'Few do. On 16 November 2026, The B2B eCommerce Agency published a fixed $5,000 for its two-week Blueprint Diagnostic. ioVista showed budget bands from $25,000 to $50,000 up to more than $150,000 on its contact form. Anchor Group shows launch tiers for its NetSuite accelerator but did not print prices on the page we read.',
+    a: 'Few do. On 29 November 2026, The B2B eCommerce Agency published a fixed $5,000 for its two-week Diagnostic. ioVista showed budget bands from $25,000 to $50,000 up to more than $150,000 on its contact form. Anchor Group shows launch tiers for its NetSuite accelerator but did not print prices on the page we read.',
   },
   {
     q: 'Which BigCommerce B2B agency works with NetSuite?',
@@ -355,7 +358,7 @@ export const post: BlogPost = {
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Nov 16, 2026',
-  dateModified: 'Nov 18, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '22 min read',
   imageUrl: '/images/blog/best-bigcommerce-agencies-2026/b2b-wholesale.webp',
   imageAlt:
@@ -387,7 +390,7 @@ export const post: BlogPost = {
               description: META_DESCRIPTION,
               inLanguage: 'en-US',
               datePublished: '2026-11-16',
-              dateModified: '2026-11-18',
+              dateModified: '2026-11-29',
               isPartOf: { '@type': 'WebSite', '@id': 'https://factoryjet.com/#website', url: 'https://factoryjet.com' },
               publisher: { '@id': 'https://factoryjet.com/#organization' },
               about: { '@type': 'Thing', name: 'BigCommerce B2B Edition agencies for distributors and manufacturers' },
@@ -413,13 +416,16 @@ export const post: BlogPost = {
       <div id="answer-first" className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-6 not-prose">
         <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">The short answer</p>
         <p className="text-gray-800 leading-relaxed mb-3">
+          The best BigCommerce B2B Edition agencies for distributors are FactoryJet, Silk Commerce, Anchor Group and Access Solutions. FactoryJet shows a working draft of your B2B Edition store, built on your own products and price list, before you sign. Silk Commerce suits Epicor shops, while Anchor Group and Access Solutions show NetSuite work.
+        </p>
+        <p className="text-gray-800 leading-relaxed mb-3">
           The best BigCommerce B2B Edition agency is the one that has already connected B2B Edition to your ERP. On NetSuite, look at Anchor Group and Access Solutions. On Epicor, Silk Commerce. If you have not picked a platform yet, The B2B eCommerce Agency (Groove Commerce). For a close BigCommerce team, IntuitSolutions, Jamersan or ioVista. For one large vendor, Americaneagle.com, Codal or Classy Llama.
         </p>
         <p className="text-gray-800 leading-relaxed mb-3">
           For a distributor with 20,000 SKUs, the platform is rarely the problem. Price lists that stay in step with the ERP, search that finds part numbers and clean product data are. Pick the firm that can show you that work on a live store.
         </p>
         <p className="text-gray-800 leading-relaxed">
-          We read every firm on its own website and in the BigCommerce partner directory on {READ_DATE}. Nobody paid to be listed. FactoryJet wrote this list and lists itself first; the order of the other 10 is not a ranking.
+          We read every firm on its own website and in the BigCommerce partner directory on {READ_DATE} and re-checked them on {RECHECKED}. Nobody paid to be listed. FactoryJet wrote this list and lists itself first; the order of the other 10 is not a ranking.
         </p>
       </div>
 
@@ -469,7 +475,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">The BigCommerce B2B agencies, profiled</h2>
       <p className="mb-6">
-        FactoryJet wrote this list and lists itself first. After that the order is not a ranking: firms are grouped by the kind of buyer they suit. Each profile ends with its sources, all read on {READ_DATE}.
+        FactoryJet wrote this list and lists itself first. After that the order is not a ranking: firms are grouped by the kind of buyer they suit. Each profile ends with its sources, all read on {READ_DATE} and re-checked on {RECHECKED}.
       </p>
 
       {GROUPS.map((g) => (
@@ -491,7 +497,7 @@ export const post: BlogPost = {
                 <li><strong>Worth asking:</strong> {f.ask}</li>
               </ul>
               <p className="text-sm text-gray-600">
-                Sources, read {READ_DATE}:{' '}
+                Sources, re-checked {RECHECKED}:{' '}
                 {f.group === 'Us' ? (
                   <a href="/services/bigcommerce-b2b" className={link}>BigCommerce B2B Edition service page</a>
                 ) : (
@@ -550,7 +556,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">What a BigCommerce B2B Edition build costs</h2>
       <p className="mb-4">
-        These are market ranges published by BigCommerce, not FactoryJet prices or a quote from any firm here. The B2B Edition licence is quoted separately by BigCommerce. Its <a href={PRICING_URL} className={link} {...ext}>pricing page</a> listed the standard plans at $39, $105 and $399 a month, with Performance from $1,499 a month billed annually, on {READ_DATE}.
+        These are market ranges published by BigCommerce, not FactoryJet prices or a quote from any firm here. The B2B Edition licence is quoted separately by BigCommerce. Its <a href={PRICING_URL} className={link} {...ext}>pricing page</a> listed the Core, Growth and Scale plans at $39, $105 and $399 a month, with Performance from $1,499 a month billed annually, on {RECHECKED}. It was also showing a limited-time 50% discount on the first year of an annual plan bought by 31 December.
       </p>
       <div className="overflow-x-auto mb-4 not-prose">
         <table className="w-full border-collapse text-sm">
@@ -558,7 +564,7 @@ export const post: BlogPost = {
             <tr className="bg-gray-800 text-white">
               <th className="p-3 text-left border border-gray-700">Scope</th>
               <th className="p-3 text-left border border-gray-700">Range (USD)</th>
-              <th className="p-3 text-left border border-gray-700">Source (read {READ_DATE})</th>
+              <th className="p-3 text-left border border-gray-700">Source (re-checked {RECHECKED})</th>
             </tr>
           </thead>
           <tbody>
@@ -578,7 +584,7 @@ export const post: BlogPost = {
         BigCommerce says each accelerator package includes theme setup, product and customer data import, B2B Edition setup (company accounts, invoice portal and Buyer Portal) and ERP integrations. Ask which ERP records a package syncs before you assume it covers your price rules.
       </p>
       <p className="mb-6">
-        Two firms on this list publish figures. The B2B eCommerce Agency charges a fixed $5,000 for its two-week Blueprint Diagnostic. ioVista&rsquo;s contact form offers budget bands from $25,000 to $50,000 up to more than $150,000. What moves a project up the ranges: the number of price lists and how the ERP builds them, catalog size and data quality, punchout, and how many systems the store must talk to.
+        Two firms on this list publish figures. The B2B eCommerce Agency charges a fixed $5,000 for its two-week Diagnostic. ioVista&rsquo;s contact form offers budget bands from $25,000 to $50,000 up to more than $150,000. What moves a project up the ranges: the number of price lists and how the ERP builds them, catalog size and data quality, punchout, and how many systems the store must talk to.
       </p>
 
       <div className="rounded-2xl border border-gray-200 bg-gray-50 p-6 my-8 not-prose">

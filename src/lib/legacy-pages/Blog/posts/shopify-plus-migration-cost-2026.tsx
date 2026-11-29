@@ -18,8 +18,7 @@ import type { BlogPost, FAQItem } from '../data.types';
 
 const SRC = {
   plusPlan: 'https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/shopify-plus-plan',
-  plusPricing: 'https://www.shopify.com/plus/pricing',
-  plusUpgradePage: 'https://www.shopify.com/plus/upgrade',
+  plusPricing: 'https://www.shopify.com/pricing',
   upgradeThresholds: 'https://www.shopify.com/enterprise/blog/upgrade-to-shopify-plus',
   dataMigration: 'https://www.shopify.com/enterprise/blog/shopify-plus-data-migration-service',
   replatformGuide: 'https://www.shopify.com/enterprise/blog/ecommerce-replatforming-guide',
@@ -52,7 +51,7 @@ const faqs: FAQItem[] = [
   // The buyer questions, in the buyer's own words
   {
     q: 'How much does a Shopify Plus migration cost?',
-    a: 'It depends on the platform you are leaving. On the Elogic Commerce cost index, updated 3 September 2026, a move to Shopify Plus runs $15,000 to $40,000 from a mid-market WooCommerce store, $30,000 to $60,000 from BigCommerce with B2B, $50,000 to $250,000 from Magento 2 or Adobe Commerce and $200,000 to $500,000 or more from Salesforce Commerce Cloud. The Plus plan is a separate bill. Shopify lists $2,300 a month on a three-year term or $2,500 on a one-year term. These are published market ranges, not FactoryJet prices.',
+    a: 'It depends on the platform you are leaving. On the Elogic Commerce cost index, updated 3 November 2026, a move to Shopify Plus runs $15,000 to $40,000 from a mid-market WooCommerce store, $30,000 to $60,000 from BigCommerce with B2B, $50,000 to $250,000 from Magento 2 or Adobe Commerce and $200,000 to $500,000 or more from Salesforce Commerce Cloud. The Plus plan is a separate bill. Shopify lists $2,300 a month on a three-year term or $2,500 on a one-year term. These are published market ranges, not FactoryJet prices.',
   },
   {
     q: 'How long does a Magento to Shopify migration take?',
@@ -69,11 +68,11 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'Is Shopify Plus worth it?',
-    a: 'Shopify says Plus is worth it when lower fees, added profit and operating savings exceed the extra platform cost. It says there is no revenue threshold, and that brands typically upgrade at about $80,000 a month in online sales. The signs it lists include needing more than 15 staff accounts, more than three B2B catalogs, or checkout changes the Advanced plan does not allow. ShopExperts gives the same advice from the other side and says to upgrade for a feature you can name.',
+    a: 'Shopify says Plus is worth it when lower fees, added profit and operating savings exceed the extra platform cost, and that there is no revenue threshold and no minimum revenue to qualify. The signs it lists include needing more than 15 staff accounts, more than three B2B catalogs, or checkout changes the Advanced plan does not allow. ShopExperts gives the same advice from the other side and says to upgrade for a feature you can name.',
   },
   {
     q: "What's the difference between Shopify and Shopify Plus?",
-    a: 'Price and limits. Shopify says its Advanced plan costs $299 a month billed yearly and Plus starts at $2,300 a month on a three-year term. Plus adds nine expansion stores, unlimited staff accounts, unlimited B2B catalogs, checkout customization and custom apps built on Shopify Functions. Its online card rate starts at 2.25 percent plus 30 cents, against 2.5 percent plus 30 cents on Advanced. Plus stores can also hold 20 million URL redirects, where other plans stop at 100,000.',
+    a: 'Price and limits. The Shopify pricing page lists its Advanced plan at $359 a month billed yearly or $399 month to month, and Plus from $2,300 a month on a three-year term (both read on 29 November 2026). Plus adds nine expansion stores, unlimited staff accounts, unlimited B2B catalogs, checkout customization and custom apps built on Shopify Functions. Its online card rate starts at 2.25 percent plus 30 cents, against 2.5 percent plus 30 cents on Advanced. Plus stores can also hold 20 million URL redirects, where other plans stop at 100,000.',
   },
   {
     q: 'What is Shopify migration?',
@@ -102,15 +101,15 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'How much does a Magento to Shopify Plus migration cost?',
-    a: 'Elogic puts a simple Magento store under 1,000 SKUs at $25,000 to $50,000, a mid-market Magento 2 or Adobe Commerce store at $50,000 to $120,000, complex B2B with an ERP at $120,000 to $250,000 and a full custom headless rebuild at $250,000 to $600,000 or more. ShopExperts prints $30,000 to $60,000 for mid-complexity Magento and $60,000 to $150,000 or more for Adobe Commerce with full B2B. Our Magento to Shopify Plus migration page compares more published guides.',
+    a: 'Elogic puts a simple Magento store under 1,000 SKUs at $25,000 to $50,000, a mid-market Magento 2 or Adobe Commerce store at $50,000 to $120,000, complex B2B with an ERP at $120,000 to $250,000 and a full custom headless rebuild at $250,000 to $600,000 or more. Flux, which writes for brands with $5 million to $100 million in sales, gives $120,000 to $300,000 for Magento and Adobe Commerce. Our Magento to Shopify Plus migration page compares more published guides.',
   },
   {
     q: 'How much does a Salesforce Commerce Cloud to Shopify Plus migration cost?',
-    a: 'It sits at or near the top of every table that prices the four moves by platform. Elogic puts an enterprise move at $200,000 to $500,000 or more over 20 to 28 weeks. Flux gives $180,000 to $500,000 for brands with $5 million to $100 million in sales, and ShopExperts gives $80,000 to $200,000 or more. Tripster Developers says the storefront is usually the easy part and the integrations built inside the old platform are the work.',
+    a: 'It sits at or near the top of every table that prices the four moves by platform. Elogic puts an enterprise move at $200,000 to $500,000 or more over 20 to 28 weeks. Flux gives $180,000 to $500,000 for brands with $5 million to $100 million in sales. Tripster Developers says the storefront is usually the easy part and the integrations built inside the old platform are the work.',
   },
   {
     q: 'How much does a BigCommerce to Shopify Plus migration cost?',
-    a: 'Elogic puts a mid-market BigCommerce store with B2B and an ERP at $30,000 to $60,000 over 12 to 18 weeks. ShopExperts prints $20,000 to $60,000 for BigCommerce Enterprise to Plus, and calls BigCommerce the cleanest platform to move from because its data is structured and its URLs are simpler than Magento. Flux, which writes for brands with $5 million to $100 million in sales, gives $80,000 to $200,000.',
+    a: 'Elogic puts a mid-market BigCommerce store with B2B and an ERP at $30,000 to $60,000 over 12 to 18 weeks. ShopExperts calls BigCommerce the cleanest platform to move from because its data is structured and its URLs are simpler than Magento. Flux, which writes for brands with $5 million to $100 million in sales, gives $80,000 to $200,000.',
   },
   {
     q: 'How much does a WooCommerce to Shopify Plus migration cost?',
@@ -118,16 +117,16 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'How much does it cost to upgrade from Shopify to Shopify Plus?',
-    a: 'An upgrade moves no data, so it costs far less than a migration. ShopExperts puts most upgrades at $5,000 to $25,000 over 4 to 8 weeks, and Ecomzier at $5,000 to $15,000. Tripster Developers says the plan switch takes days and the build-out 2 to 6 weeks. Shopify notes that upgrading gives access to Plus features and does not set them up. The work is in checkout extensions, B2B catalogs, expansion stores and automation.',
+    a: 'An upgrade moves no data, so it costs far less than a migration. Ecomzier puts an upgrade at $5,000 to $15,000 (page updated 30 October 2026). On the ShopExperts marketplace, two fixed-price upgrade packages started at $1,200 and $1,499 as of October 2026, for 14 to 21 days of setup. Tripster Developers says the plan switch takes days and the build-out 2 to 6 weeks. Shopify notes that upgrading gives access to Plus features and does not set them up. The work is in checkout extensions, B2B catalogs, expansion stores and automation.',
   },
   // Timelines
   {
     q: 'How long does a Shopify Plus migration take?',
-    a: 'Shopify says Plus migrations average three to four months from kickoff to go-live, and that a full replatform usually takes three to six months. By platform, Elogic gives typical times of 12 to 16 weeks from WooCommerce, 12 to 20 weeks from BigCommerce, 16 to 24 weeks from Magento, 5 to 8 months from Adobe Commerce and 20 to 24 weeks from Salesforce Commerce Cloud. ShopExperts adds two to six weeks before kickoff for choosing a partner and signing.',
+    a: 'Shopify says Plus migrations average three to four months from kickoff to go-live, and that a full replatform usually takes three to six months. By platform, Elogic gives typical times of 12 to 16 weeks from WooCommerce, 12 to 20 weeks from BigCommerce, 16 to 24 weeks from Magento, 5 to 8 months from Adobe Commerce and 20 to 24 weeks from Salesforce Commerce Cloud. ShopExperts adds that the best migration partners are typically booked two to eight weeks ahead.',
   },
   {
     q: 'How long does a Shopify migration take?',
-    a: 'ShopExperts says most Shopify migrations take 6 to 12 weeks, with small clean catalogs at 4 to 6 weeks. Shopify says smaller stores can finish in 8 to 12 weeks and complex ones can take six months or more. Soda Web Media gives 2 to 4 weeks for small stores, 8 to 16 weeks for mid-market stores and 4 to 6 months for enterprise stores. ShopExperts adds that a promise of two weeks describes a data import, which is one part of a migration.',
+    a: 'ShopExperts says most Shopify migrations take 6 to 12 weeks, with small clean catalogs at 4 to 6 weeks. Shopify says Plus migrations average three to four months. Soda Web Media gives 2 to 4 weeks for small stores, 8 to 16 weeks for mid-market stores and 4 to 6 months for enterprise stores. ShopExperts adds that a promise of two weeks describes a data import, which is one part of a migration.',
   },
   // What moves the price
   {
@@ -144,12 +143,12 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'What is the Shopify Plus variable platform fee?',
-    a: 'It is a revenue-based fee that replaces the flat plan price for larger or more complex businesses. Shopify says it depends on revenue and business model and differs for B2B and direct-to-consumer sales, and it prints no rate. Guides do print rates, and they disagree. ShopExperts gives 0.4 percent of revenue, and Flux gives 0.35 percent on direct-to-consumer sales and 0.18 percent on B2B. We found neither on a Shopify page on 11 October 2026. Ask Shopify for your rate in writing.',
+    a: 'It is a revenue-based fee that replaces the flat plan price for larger or more complex businesses. Shopify says it depends on revenue and business model and differs for B2B and direct-to-consumer sales, and it prints no rate. Guides do print rates. Flux gives 0.35 percent on direct-to-consumer sales and 0.18 percent on B2B, with a $40,000 monthly cap. We found no rate and no cap on any Shopify page on 11 October 2026 or when we checked again on 29 November 2026. Ask Shopify for your rate in writing.',
   },
   // Buying well
   {
     q: 'Should a Shopify Plus migration be fixed price or time and materials?',
-    a: 'Shopify describes three models. A fixed bid is one price for a defined scope and suits clear requirements. Time and materials bills the hours worked and needs close watching. A phased contract prices each stage separately, with sign-off at each one, and Shopify says that is usually the best choice for enterprise projects. ShopExperts makes the same call for any Plus migration above $50,000. Whichever you choose, get the excluded items listed in writing.',
+    a: 'Shopify describes three models. A fixed bid is one price for a defined scope and suits clear requirements. Time and materials bills the hours worked and needs close watching. A phased contract prices each stage separately, with sign-off at each one, and Shopify says that is usually the best choice for enterprise projects. ShopExperts also says larger migrations should use phased contracts. Whichever you choose, get the excluded items listed in writing.',
   },
   {
     q: 'What does a migration quote usually leave out?',
@@ -187,7 +186,7 @@ export const post: BlogPost = {
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Oct 11, 2026',
-  dateModified: 'Oct 11, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '24 min read',
   imageUrl: '/images/blog/shopify-plus-migration-cost-2026/hero.webp',
   imageAlt:
@@ -198,7 +197,7 @@ export const post: BlogPost = {
       'Shopify Plus migration cost in 2026: $15,000 to $500,000+ by platform (Magento, Salesforce, BigCommerce, WooCommerce), 4 weeks to 14 months. All sourced.',
   },
   keyTakeaways: [
-    'A Shopify Plus migration runs from $15,000 to $40,000 for a mid-market WooCommerce store to $200,000 to $500,000 or more for enterprise Salesforce Commerce Cloud, on the Elogic Commerce index (updated 3 September 2026).',
+    'A Shopify Plus migration runs from $15,000 to $40,000 for a mid-market WooCommerce store to $200,000 to $500,000 or more for enterprise Salesforce Commerce Cloud, on the Elogic Commerce index (updated 3 November 2026).',
     'Magento and Adobe Commerce have the widest spread: $25,000 for a simple store to $600,000 or more for a full custom headless rebuild, inside one source.',
     'Shopify lists the Plus plan at $2,300 a month on a three-year term and $2,500 on a one-year term. That is $27,600 or $30,000 a year, on top of the project.',
     'Shopify says Plus migrations average three to four months. Published timelines by platform run from 4 weeks (a simple Magento store) to 14 months (Adobe Commerce, complex).',
@@ -217,7 +216,7 @@ export const post: BlogPost = {
         <p className="text-lg leading-relaxed text-[#1F2937] mb-0">
           A migration to Shopify Plus costs about <strong>$15,000 to $40,000</strong> from a mid-market WooCommerce
           store and <strong>$200,000 to $500,000 or more</strong> from an enterprise Salesforce Commerce Cloud store, on
-          the Elogic Commerce cost index (updated 3 September 2026). Shopify says Plus migrations average{' '}
+          the Elogic Commerce cost index (updated 3 November 2026). Shopify says Plus migrations average{' '}
           <strong>three to four months</strong>. The Plus plan itself is <strong>$2,300 or $2,500 a month</strong>.
         </p>
       </div>
@@ -225,7 +224,7 @@ export const post: BlogPost = {
       <div className="bg-[#FAF8F5] border-l-4 border-[#B23E13] p-5 rounded-r-lg mb-10">
         <p className="text-sm text-[#1F2937] leading-relaxed mb-0">
           <strong>These are market ranges, not our prices.</strong> Every dollar figure on this page comes from a named
-          agency, index or Shopify page that we opened and read on 11 October 2026. Each one is linked where it first
+          agency, index or Shopify page that we opened and read on 11 October 2026 and checked again on 29 November 2026. Each one is linked where it first
           appears and again in the sources list at the end. The worked examples are our own arithmetic on those figures.
           Most of the private sources sell migration work themselves, which is normal for this market and is why every
           range carries its source. We sell this work too, so FactoryJet prices are left off the page on purpose.
@@ -278,15 +277,15 @@ export const post: BlogPost = {
               <td className="p-3 border border-gray-200">$15,000 to $40,000</td>
               <td className="p-3 border border-gray-200">6 to 12 weeks</td>
               <td className="p-3 border border-gray-200">
-                <a href={SRC.elogic} target="_blank" rel="noopener noreferrer">Elogic Commerce index</a>, updated 3 Sep 2026
+                <a href={SRC.elogic} target="_blank" rel="noopener noreferrer">Elogic Commerce index</a>, updated 3 Nov 2026
               </td>
             </tr>
             <tr className="bg-gray-50">
               <td className="p-3 border border-gray-200 font-semibold">BigCommerce, mid-market with B2B and an ERP</td>
-              <td className="p-3 border border-gray-200">$30,000 to $60,000 (Elogic); $20,000 to $60,000 for BigCommerce Enterprise (ShopExperts)</td>
+              <td className="p-3 border border-gray-200">$30,000 to $60,000 (Elogic); $80,000 to $200,000 for larger brands (Flux)</td>
               <td className="p-3 border border-gray-200">12 to 18 weeks (Elogic)</td>
               <td className="p-3 border border-gray-200">
-                Elogic; <a href={SRC.shopexpertsPlus} target="_blank" rel="noopener noreferrer">ShopExperts</a>, updated 5 Oct 2026
+                Elogic; <a href={SRC.flux} target="_blank" rel="noopener noreferrer">Flux</a>, page updated 4 Oct 2026
               </td>
             </tr>
             <tr className="bg-white">
@@ -303,24 +302,24 @@ export const post: BlogPost = {
             </tr>
             <tr className="bg-white">
               <td className="p-3 border border-gray-200 font-semibold">Adobe Commerce with complex B2B and an ERP</td>
-              <td className="p-3 border border-gray-200">$120,000 to $250,000 (Elogic); $60,000 to $150,000 or more (ShopExperts)</td>
-              <td className="p-3 border border-gray-200">6 to 9 months (Elogic); 16 to 24 weeks (ShopExperts)</td>
-              <td className="p-3 border border-gray-200">Elogic; ShopExperts</td>
+              <td className="p-3 border border-gray-200">$120,000 to $250,000 (Elogic)</td>
+              <td className="p-3 border border-gray-200">6 to 9 months (Elogic); 16 to 24 weeks with B2B and several stores (ShopExperts)</td>
+              <td className="p-3 border border-gray-200">
+                Elogic; ShopExperts, <a href={SRC.shopexpertsTimeline} target="_blank" rel="noopener noreferrer">timeline page</a> updated 2 Nov 2026
+              </td>
             </tr>
             <tr className="bg-gray-50">
               <td className="p-3 border border-gray-200 font-semibold">Salesforce Commerce Cloud, enterprise</td>
-              <td className="p-3 border border-gray-200">$200,000 to $500,000 or more (Elogic); $80,000 to $200,000 or more (ShopExperts)</td>
+              <td className="p-3 border border-gray-200">$200,000 to $500,000 or more (Elogic); $180,000 to $500,000 (Flux)</td>
               <td className="p-3 border border-gray-200">20 to 28 weeks (Elogic); 16 to 30 weeks (ShopExperts)</td>
-              <td className="p-3 border border-gray-200">
-                Elogic; ShopExperts, <a href={SRC.shopexpertsTimeline} target="_blank" rel="noopener noreferrer">timeline page</a> updated 6 Oct 2026
-              </td>
+              <td className="p-3 border border-gray-200">Elogic; Flux; ShopExperts timeline page</td>
             </tr>
             <tr className="bg-white">
               <td className="p-3 border border-gray-200 font-semibold">A standard Shopify plan (an upgrade, no data moves)</td>
-              <td className="p-3 border border-gray-200">$5,000 to $25,000 (ShopExperts); $5,000 to $15,000 (Ecomzier)</td>
-              <td className="p-3 border border-gray-200">4 to 8 weeks (ShopExperts)</td>
+              <td className="p-3 border border-gray-200">$5,000 to $15,000 (Ecomzier)</td>
+              <td className="p-3 border border-gray-200">Days for the switch, then 2 to 6 weeks (Tripster Developers)</td>
               <td className="p-3 border border-gray-200">
-                ShopExperts; <a href={SRC.ecomzier} target="_blank" rel="noopener noreferrer">Ecomzier</a>, 3 Oct 2026
+                <a href={SRC.ecomzier} target="_blank" rel="noopener noreferrer">Ecomzier</a>, updated 30 Oct 2026; Tripster Developers
               </td>
             </tr>
             <tr className="bg-gray-50">
@@ -328,7 +327,7 @@ export const post: BlogPost = {
               <td className="p-3 border border-gray-200">$2,300 a month on a 3-year term; $2,500 a month on a 1-year term</td>
               <td className="p-3 border border-gray-200">Billed monthly for the term</td>
               <td className="p-3 border border-gray-200">
-                <a href={SRC.plusPlan} target="_blank" rel="noopener noreferrer">Shopify Help Center</a>, read 11 Oct 2026
+                <a href={SRC.plusPlan} target="_blank" rel="noopener noreferrer">Shopify Help Center</a>, checked 29 Nov 2026
               </td>
             </tr>
           </tbody>
@@ -337,8 +336,8 @@ export const post: BlogPost = {
       <p>
         Two readings. The platform you leave sets the starting point. On the Elogic figures, an enterprise Salesforce
         Commerce Cloud move starts at five times the top of a mid-market WooCommerce one ($200,000 against $40,000). And
-        the sources agree far better on the simpler moves. They sit within $10,000 of each other on BigCommerce and more
-        than $100,000 apart on Salesforce Commerce Cloud.
+        the size of store behind a source matters. Flux writes for brands with $5 million to $100 million in sales, so
+        its BigCommerce floor of $80,000 sits above the Elogic mid-market ceiling of $60,000.
       </p>
 
       <h2 id="three-jobs">Three different jobs are sold as a Shopify Plus migration</h2>
@@ -363,9 +362,9 @@ export const post: BlogPost = {
             <tr className="bg-white">
               <td className="p-3 border border-gray-200 font-semibold">Plan upgrade from a standard Shopify plan</td>
               <td className="p-3 border border-gray-200">Your store stays where it is. The work is setting up Plus features such as checkout extensions, B2B catalogs and expansion stores.</td>
-              <td className="p-3 border border-gray-200">$5,000 to $25,000 (ShopExperts); $5,000 to $15,000 (Ecomzier)</td>
+              <td className="p-3 border border-gray-200">$5,000 to $15,000 (Ecomzier)</td>
               <td className="p-3 border border-gray-200">
-                4 to 8 weeks (ShopExperts); days for the switch, then 2 to 6 weeks (<a href={SRC.tripster} target="_blank" rel="noopener noreferrer">Tripster Developers</a>, updated 30 Sep 2026)
+                Days for the switch, then 2 to 6 weeks (<a href={SRC.tripster} target="_blank" rel="noopener noreferrer">Tripster Developers</a>, updated 30 Sep 2026)
               </td>
             </tr>
             <tr className="bg-gray-50">
@@ -380,7 +379,7 @@ export const post: BlogPost = {
               <td className="p-3 border border-gray-200 font-semibold">Full replatform to Plus from another platform</td>
               <td className="p-3 border border-gray-200">Data, a new storefront, rebuilt integrations, redirects, testing and launch.</td>
               <td className="p-3 border border-gray-200">
-                $30,000 to $150,000 or more (ShopExperts and <a href={SRC.presta} target="_blank" rel="noopener noreferrer">Presta</a> print the same band); up to $600,000 or more for a custom headless rebuild (Elogic)
+                $30,000 to $150,000 or more (<a href={SRC.presta} target="_blank" rel="noopener noreferrer">Presta</a>); up to $600,000 or more for a custom headless rebuild (Elogic)
               </td>
               <td className="p-3 border border-gray-200">Usually 3 to 6 months (Shopify)</td>
             </tr>
@@ -413,7 +412,7 @@ export const post: BlogPost = {
             <tr className="bg-gray-800 text-white">
               <th className="p-3 text-left border border-gray-700">Moving from</th>
               <th className="p-3 text-left border border-gray-700">Elogic Commerce index</th>
-              <th className="p-3 text-left border border-gray-700">ShopExperts</th>
+              <th className="p-3 text-left border border-gray-700">Soda Web Media (to any Shopify plan)</th>
               <th className="p-3 text-left border border-gray-700">Flux (page updated 4 Oct 2026)</th>
             </tr>
           </thead>
@@ -421,41 +420,42 @@ export const post: BlogPost = {
             <tr className="bg-white">
               <td className="p-3 border border-gray-200 font-semibold">WooCommerce</td>
               <td className="p-3 border border-gray-200">$15,000 to $40,000, mid-market</td>
-              <td className="p-3 border border-gray-200">No Plus figure printed</td>
+              <td className="p-3 border border-gray-200">$5,000 to $30,000</td>
               <td className="p-3 border border-gray-200">$80,000 to $200,000</td>
             </tr>
             <tr className="bg-gray-50">
               <td className="p-3 border border-gray-200 font-semibold">BigCommerce</td>
               <td className="p-3 border border-gray-200">$30,000 to $60,000, mid-market with B2B and an ERP</td>
-              <td className="p-3 border border-gray-200">$20,000 to $60,000, BigCommerce Enterprise</td>
+              <td className="p-3 border border-gray-200">No figure printed; called generally smoother</td>
               <td className="p-3 border border-gray-200">$80,000 to $200,000</td>
             </tr>
             <tr className="bg-white">
               <td className="p-3 border border-gray-200 font-semibold">Magento, simpler stores</td>
               <td className="p-3 border border-gray-200">$25,000 to $50,000, Magento 1 or Open Source under 1,000 SKUs with no ERP</td>
-              <td className="p-3 border border-gray-200">$30,000 to $60,000, mid-complexity Magento</td>
+              <td className="p-3 border border-gray-200">Starts around $25,000</td>
               <td className="p-3 border border-gray-200">Priced with Adobe Commerce, next row</td>
             </tr>
             <tr className="bg-gray-50">
               <td className="p-3 border border-gray-200 font-semibold">Magento 2 or Adobe Commerce</td>
               <td className="p-3 border border-gray-200">$50,000 to $120,000 mid-market; $120,000 to $250,000 with complex B2B and an ERP; $250,000 to $600,000 or more for a full custom headless rebuild</td>
-              <td className="p-3 border border-gray-200">$60,000 to $150,000 or more, complex with full B2B</td>
+              <td className="p-3 border border-gray-200">Can pass $100,000 with custom ERP work</td>
               <td className="p-3 border border-gray-200">$120,000 to $300,000</td>
             </tr>
             <tr className="bg-white">
               <td className="p-3 border border-gray-200 font-semibold">Salesforce Commerce Cloud</td>
               <td className="p-3 border border-gray-200">$200,000 to $500,000 or more, enterprise</td>
-              <td className="p-3 border border-gray-200">$80,000 to $200,000 or more</td>
+              <td className="p-3 border border-gray-200">No figure printed</td>
               <td className="p-3 border border-gray-200">$180,000 to $500,000, grouped with SAP Commerce Cloud and Oracle Commerce</td>
             </tr>
           </tbody>
         </table>
       </div>
       <p>
-        Read across a row before you read down a column. On BigCommerce, Elogic and ShopExperts sit within $10,000 of
-        each other at the bottom and agree at the top. On Salesforce Commerce Cloud, the ShopExperts range ends where the
-        Elogic range begins, at $200,000. The Flux floor for WooCommerce, $80,000, is twice the Elogic ceiling of
-        $40,000, because the two describe stores of different size.
+        Read across a row before you read down a column. On Salesforce Commerce Cloud, Elogic and Flux sit within
+        $20,000 of each other at the bottom and agree at the top. The Flux floor for WooCommerce, $80,000, is twice the
+        Elogic ceiling of $40,000, because the two describe stores of different size. ShopExperts priced these moves
+        when we first read it in October; its Plus migration page, updated 12 October 2026, no longer prints ranges, so
+        its column is gone.
       </p>
 
       <h3 id="magento">Magento and Adobe Commerce to Shopify Plus</h3>
@@ -477,9 +477,9 @@ export const post: BlogPost = {
 
       <h3 id="salesforce-commerce-cloud">Salesforce Commerce Cloud to Shopify Plus</h3>
       <p>
-        The three sources that price this move put it at or near the top of their tables. Elogic gives $200,000 to $500,000 or more
+        The two sources that price this move put it at or near the top of their tables. Elogic gives $200,000 to $500,000 or more
         over 20 to 28 weeks for an enterprise store with SAP or Oracle and a custom checkout. Flux gives $180,000 to
-        $500,000. ShopExperts gives $80,000 to $200,000 or more, the highest starting figure on its list. LitExtension
+        $500,000. LitExtension
         gives it the highest complexity rating in its platform table, a step above its rating for Magento.
       </p>
       <p>
@@ -496,8 +496,8 @@ export const post: BlogPost = {
 
       <h3 id="bigcommerce">BigCommerce to Shopify Plus</h3>
       <p>
-        The sources agree most closely here. Elogic gives $30,000 to $60,000 over 12 to 18 weeks for a mid-market store
-        with B2B and an ERP, and ShopExperts gives $20,000 to $60,000 for BigCommerce Enterprise. ShopExperts calls
+        Elogic gives $30,000 to $60,000 over 12 to 18 weeks for a mid-market store with B2B and an ERP. Flux gives
+        $80,000 to $200,000 for larger brands. ShopExperts calls
         BigCommerce the cleanest platform to leave, because the data is structured, the URL patterns are simpler than
         Magento and fewer apps need rebuilding. Tripster Developers adds that product data maps well, while custom
         fields, option sets and price lists need planning. Our{' '}
@@ -558,9 +558,10 @@ export const post: BlogPost = {
         The plan price is the one number in this guide that comes from the seller of the product. Shopify prints it in
         US dollars in its <a href={SRC.plusPlan} target="_blank" rel="noopener noreferrer">Help Center</a> and repeats
         it in its <a href={SRC.upgradeThresholds} target="_blank" rel="noopener noreferrer">upgrade guide</a>, updated
-        23 September 2026. Prices can change, and Shopify points readers to its{' '}
-        <a href={SRC.plusPricing} target="_blank" rel="noopener noreferrer">Plus pricing page</a> for the latest
-        figures.
+        23 September 2026. The Help Center says pricing is subject to change. We checked both pages again on 29 November
+        2026, along with the{' '}
+        <a href={SRC.plusPricing} target="_blank" rel="noopener noreferrer">Shopify pricing page</a>, and the Plus
+        price had not changed. The old Plus pricing page now redirects to that pricing page.
       </p>
       <div className="overflow-x-auto my-6">
         <table className="w-full border-collapse text-sm">
@@ -604,8 +605,8 @@ export const post: BlogPost = {
             </tr>
             <tr className="bg-white">
               <td className="p-3 border border-gray-200 font-semibold">Advanced plan, for comparison</td>
-              <td className="p-3 border border-gray-200">$299 a month billed yearly; $399 month to month</td>
-              <td className="p-3 border border-gray-200">Upgrade guide, updated 23 Sep 2026</td>
+              <td className="p-3 border border-gray-200">$359 a month billed yearly; $399 month to month</td>
+              <td className="p-3 border border-gray-200">Shopify pricing page, read 29 Nov 2026 (the upgrade guide still prints $299 billed yearly)</td>
             </tr>
           </tbody>
         </table>
@@ -618,19 +619,19 @@ export const post: BlogPost = {
       <p>
         The variable fee is where published guides part ways with Shopify. Shopify says only that larger or more complex
         businesses may pay a fee based on revenue and business model, and that it differs for B2B and direct-to-consumer
-        sales. ShopExperts prints a rate of 0.4 percent of revenue.{' '}
-        <a href={SRC.fluxFee} target="_blank" rel="noopener noreferrer">Flux</a> prints 0.35 percent on
-        direct-to-consumer sales and 0.18 percent on B2B sales. Both give a cap of about $40,000 a month, and so does
-        Elogic. We found no rate and no cap on any Shopify page we read on 11 October 2026, so none of those figures is
-        in our tables. The upgrade guide tells buyers to send the Shopify sales team their revenue, payment setup and
+        sales. <a href={SRC.fluxFee} target="_blank" rel="noopener noreferrer">Flux</a> prints 0.35 percent on
+        direct-to-consumer sales and 0.18 percent on B2B sales, with a cap of $40,000 a month. Elogic gives the same
+        cap. We found no rate and no cap on any Shopify page we read on 11 October 2026 or 29 November 2026, so none of
+        those figures is in our tables. The upgrade guide tells buyers to send the Shopify sales team their revenue, payment setup and
         sales model, and says the quote sets the plan fee and payment rates.
       </p>
       <p>
         Shopify prints no price range for a migration project in any of the three Shopify migration guides we read. It
         does make one comparative claim, in its{' '}
-        <a href={SRC.replatformGuide} target="_blank" rel="noopener noreferrer">replatforming guide</a> of March 2026. In
-        a study it ran with a consulting firm it does not name, brands moving to Shopify budgeted implementation costs
-        23 percent lower on average than on competing platforms. Treat that as the figure a vendor gives about itself.
+        <a href={SRC.replatformGuide} target="_blank" rel="noopener noreferrer">replatforming guide</a>, updated 24
+        November 2026. In a 2025 EY study commissioned by Shopify, brands moving to Shopify completed implementation 20
+        percent faster on average than those moving to the other platforms studied. Treat that as a figure a vendor paid
+        for about itself.
       </p>
 
       <h3 id="first-year">A first-year budget: project plus plan</h3>
@@ -692,8 +693,8 @@ export const post: BlogPost = {
         Three to four months from kickoff to go-live is the average Shopify gives for Plus migrations in its{' '}
         <a href={SRC.dataMigration} target="_blank" rel="noopener noreferrer">migration service guide</a> of May 2026.
         The same guide says a full replatform usually takes three to six months, and that moving the data is a matter
-        of weeks inside that. The Shopify replatforming guide gives 8 to 12 weeks for smaller stores and six months or
-        more for complex ones.
+        of weeks inside that. The Shopify replatforming guide, updated 24 November 2026, gives examples rather than a
+        range: J.Lindeberg replatformed in 16 weeks and Metagenics launched in six months.
       </p>
       <div className="overflow-x-auto my-6">
         <table className="w-full border-collapse text-sm">
@@ -710,31 +711,31 @@ export const post: BlogPost = {
               <td className="p-3 border border-gray-200 font-semibold">WooCommerce</td>
               <td className="p-3 border border-gray-200">6 to 10 weeks; 12 to 16 weeks; 20 to 26 weeks</td>
               <td className="p-3 border border-gray-200">6 to 12 weeks, to any Shopify plan</td>
-              <td className="p-3 border border-gray-200">6 to 10 weeks with a customized theme</td>
+              <td className="p-3 border border-gray-200">3 to 5 weeks with a customized theme</td>
             </tr>
             <tr className="bg-gray-50">
               <td className="p-3 border border-gray-200 font-semibold">BigCommerce</td>
               <td className="p-3 border border-gray-200">8 to 12 weeks; 12 to 20 weeks; 20 to 30 weeks</td>
               <td className="p-3 border border-gray-200">4 to 8 weeks, to any Shopify plan</td>
-              <td className="p-3 border border-gray-200">6 to 10 weeks with a customized theme</td>
+              <td className="p-3 border border-gray-200">3 to 5 weeks with a customized theme</td>
             </tr>
             <tr className="bg-white">
               <td className="p-3 border border-gray-200 font-semibold">Magento</td>
               <td className="p-3 border border-gray-200">12 weeks; 16 to 24 weeks; 24 to 36 weeks</td>
-              <td className="p-3 border border-gray-200">12 to 16 weeks, Magento Open Source to Plus</td>
-              <td className="p-3 border border-gray-200">16 to 24 weeks with B2B, an ERP and several stores</td>
+              <td className="p-3 border border-gray-200">6 to 12 weeks, Magento Open Source to any Shopify plan</td>
+              <td className="p-3 border border-gray-200">5 to 6 weeks with B2B, an ERP and several stores</td>
             </tr>
             <tr className="bg-gray-50">
               <td className="p-3 border border-gray-200 font-semibold">Adobe Commerce</td>
               <td className="p-3 border border-gray-200">16 weeks; 5 to 8 months; 9 to 14 months</td>
-              <td className="p-3 border border-gray-200">16 to 24 weeks with B2B; 24 to 40 weeks with several stores and custom development</td>
-              <td className="p-3 border border-gray-200">16 to 24 weeks with B2B, an ERP and several stores</td>
+              <td className="p-3 border border-gray-200">12 to 16 weeks standard; 16 to 24 weeks with B2B and several stores; 24 to 40 weeks with a Hydrogen rebuild</td>
+              <td className="p-3 border border-gray-200">5 to 6 weeks with B2B, an ERP and several stores</td>
             </tr>
             <tr className="bg-white">
               <td className="p-3 border border-gray-200 font-semibold">Salesforce Commerce Cloud</td>
               <td className="p-3 border border-gray-200">No fast figure; 20 to 24 weeks; 24 to 36 weeks</td>
               <td className="p-3 border border-gray-200">16 to 30 weeks</td>
-              <td className="p-3 border border-gray-200">16 to 24 weeks with B2B, an ERP and several stores</td>
+              <td className="p-3 border border-gray-200">5 to 6 weeks with B2B, an ERP and several stores</td>
             </tr>
           </tbody>
         </table>
@@ -756,8 +757,8 @@ export const post: BlogPost = {
 
       <h3 id="calendar">The weeks a project plan leaves out</h3>
       <p>
-        Published timelines count from kickoff to launch. ShopExperts says to add two to six weeks at the front for
-        choosing a partner and signing a contract, and four weeks at the back for monitoring after launch. On its
+        Published timelines count from kickoff to launch. ShopExperts says the best migration partners are typically
+        booked two to eight weeks out, and to add four weeks at the back for monitoring after launch. On its
         numbers a six-week migration is a 10 to 12 week commitment end to end. Tripster Developers adds a calendar rule,
         which is to launch at least six weeks before your busiest selling period.
       </p>
@@ -778,8 +779,8 @@ export const post: BlogPost = {
           className="w-full h-auto rounded-xl border border-gray-200"
         />
         <figcaption className="text-xs text-gray-500 mt-2">
-          Plan the weeks before kickoff and after launch too. ShopExperts counts six to ten of them outside the project
-          itself.
+          Plan the weeks before kickoff and after launch too. ShopExperts adds four weeks of monitoring after launch, and
+          good partners are often booked weeks ahead.
         </figcaption>
       </figure>
 
@@ -908,7 +909,7 @@ export const post: BlogPost = {
             <tr className="bg-white">
               <td className="p-3 border border-gray-200 font-semibold">Phased</td>
               <td className="p-3 border border-gray-200">Each stage is priced and signed off on its own: discovery, migration, testing, launch</td>
-              <td className="p-3 border border-gray-200">Enterprise projects. Shopify says this is usually the best choice for them, and ShopExperts says the same above $50,000.</td>
+              <td className="p-3 border border-gray-200">Enterprise projects. Shopify says this is usually the best choice for them, and ShopExperts says larger migrations should use phased contracts.</td>
               <td className="p-3 border border-gray-200">Each phase should end with something you can check.</td>
             </tr>
           </tbody>
@@ -944,8 +945,8 @@ export const post: BlogPost = {
         </td></tr>
         <tr><th scope="row"><strong>The same bands repeat.</strong></th><td> Three guides print $50 to $500 for a migration tool. Three print
           $15,000 to $75,000 for a mid-size project: Soda Web Media,{' '}
-          <a href={SRC.aqsa} target="_blank" rel="noopener noreferrer">Aqsa Shahzad</a> and ForgeCRO. Two print $30,000
-          to $150,000 or more for a Plus migration. Matching numbers on separate sites are weaker evidence than they
+          <a href={SRC.aqsa} target="_blank" rel="noopener noreferrer">Aqsa Shahzad</a> and ForgeCRO. Two printed $30,000
+          to $150,000 or more for a Plus migration that day; on 29 November 2026 only Presta still did. Matching numbers on separate sites are weaker evidence than they
           look, because a reader cannot tell who measured and who repeated.
         </td></tr>
         <tr><th scope="row"><strong>Two guides say what their ranges rest on.</strong></th><td> Elogic cites more than 500 of its own projects and
@@ -953,8 +954,9 @@ export const post: BlogPost = {
           saying how many projects sit behind them.
         </td></tr>
         <tr><th scope="row"><strong>Three firms post their own prices.</strong></th><td> Tripster Developers lists Plus replatforming from Magento,
-          Salesforce or a custom platform from $15,000. Solo Media Group lists full replatforms from $20,000. Presta
-          lists enterprise Shopify Plus work from 25,000 euros. A posted price is stronger evidence than a market range,
+          Salesforce or a custom platform from $10,000 (it showed $15,000 on 11 October). Solo Media Group lists full
+          replatforms from $20,000. Presta lists a simple store from 5,000 euros and, on 29 November 2026, quotes
+          enterprise Shopify Plus work after an audit. A posted price is stronger evidence than a market range,
           because it is the number that firm will quote from.
         </td></tr>
         <tr><th scope="row"><strong>Three guides carry an old platform limit.</strong></th><td> They give 100 variants per product. The Shopify
@@ -991,25 +993,25 @@ export const post: BlogPost = {
 
       <h2 id="sources">Sources</h2>
       <p className="text-sm text-gray-600">
-        All pages opened and read on 11 October 2026. Prices change, so check the source before you budget.
+        All pages opened and read on 11 October 2026. The Shopify pricing pages and every cost source were checked again on 29 November 2026, and the dates below are the dates each page showed that day. Prices change, so check the source before you budget.
       </p>
       <ul className="list-disc pl-6 space-y-1 text-sm mb-8">
         <li>Shopify Help Center: <a href={SRC.plusPlan} target="_blank" rel="noopener noreferrer">Shopify Plus plan</a>, <a href={SRC.b2bPlans} target="_blank" rel="noopener noreferrer">B2B features by plan</a>, <a href={SRC.variants} target="_blank" rel="noopener noreferrer">adding variants</a>, <a href={SRC.redirects} target="_blank" rel="noopener noreferrer">URL redirects</a> and <a href={SRC.helpMigrate} target="_blank" rel="noopener noreferrer">Migrate to Shopify</a></li>
-        <li>Shopify: <a href={SRC.upgradeThresholds} target="_blank" rel="noopener noreferrer">When To Upgrade to Shopify Plus (updated 23 September 2026)</a>, <a href={SRC.plusPricing} target="_blank" rel="noopener noreferrer">Shopify Plus pricing</a> and <a href={SRC.plusUpgradePage} target="_blank" rel="noopener noreferrer">Shopify Plus upgrade page</a></li>
-        <li>Shopify: <a href={SRC.dataMigration} target="_blank" rel="noopener noreferrer">How to Choose a Shopify Plus Data Migration Service (2 May 2026)</a>, <a href={SRC.replatformGuide} target="_blank" rel="noopener noreferrer">Ecommerce Replatforming and Migration Guide (18 March 2026)</a> and <a href={SRC.magentoGuide} target="_blank" rel="noopener noreferrer">Magento to Shopify Migration guide (12 July 2026)</a></li>
+        <li>Shopify: <a href={SRC.upgradeThresholds} target="_blank" rel="noopener noreferrer">When To Upgrade to Shopify Plus (updated 23 September 2026)</a> and the <a href={SRC.plusPricing} target="_blank" rel="noopener noreferrer">Shopify pricing page</a> (US prices, read 29 November 2026)</li>
+        <li>Shopify: <a href={SRC.dataMigration} target="_blank" rel="noopener noreferrer">How to Choose a Shopify Plus Data Migration Service (2 May 2026)</a>, <a href={SRC.replatformGuide} target="_blank" rel="noopener noreferrer">Ecommerce Replatforming and Migration Guide (updated 24 November 2026)</a> and <a href={SRC.magentoGuide} target="_blank" rel="noopener noreferrer">Magento to Shopify Migration guide (12 July 2026)</a></li>
         <li>Shopify: <a href={SRC.sltwtr} target="_blank" rel="noopener noreferrer">How SLTWTR helped a multi-brand retailer move from Salesforce to Shopify in 12 weeks (14 July 2025)</a> and the <a href={SRC.storeMigrationApp} target="_blank" rel="noopener noreferrer">Store Migration app listing</a></li>
         <li><a href={SRC.adobeLifecycle} target="_blank" rel="noopener noreferrer">Adobe Commerce lifecycle policy (updated 18 September 2026)</a></li>
-        <li><a href={SRC.elogic} target="_blank" rel="noopener noreferrer">Elogic Commerce, The Replatforming Cost Index 2026 (updated 3 September 2026)</a>, published under a Creative Commons Attribution 4.0 license</li>
-        <li><a href={SRC.shopexpertsPlus} target="_blank" rel="noopener noreferrer">ShopExperts, Migrating to Shopify Plus (updated 5 October 2026)</a> and <a href={SRC.shopexpertsTimeline} target="_blank" rel="noopener noreferrer">How Long Does a Shopify Migration Take (updated 6 October 2026)</a></li>
+        <li><a href={SRC.elogic} target="_blank" rel="noopener noreferrer">Elogic Commerce, The Replatforming Cost Index 2026 (updated 3 November 2026)</a>, published under a Creative Commons Attribution 4.0 license</li>
+        <li><a href={SRC.shopexpertsPlus} target="_blank" rel="noopener noreferrer">ShopExperts, Migrating to Shopify Plus (updated 12 October 2026)</a> and <a href={SRC.shopexpertsTimeline} target="_blank" rel="noopener noreferrer">How Long Does a Shopify Migration Take (updated 2 November 2026)</a></li>
         <li><a href={SRC.flux} target="_blank" rel="noopener noreferrer">Flux, Shopify Plus Migration Cost (published 5 May 2026, page updated 4 October 2026)</a> and <a href={SRC.fluxFee} target="_blank" rel="noopener noreferrer">Shopify Plus pricing and the variable platform fee (updated 25 September 2026)</a></li>
         <li><a href={SRC.soda} target="_blank" rel="noopener noreferrer">Soda Web Media, How Much Does a Shopify Migration Cost (updated 30 April 2026)</a></li>
-        <li><a href={SRC.presta} target="_blank" rel="noopener noreferrer">Presta, Shopify Migration Cost 2026 (updated 22 September 2026)</a></li>
-        <li><a href={SRC.litextension} target="_blank" rel="noopener noreferrer">LitExtension, Shopify Plus Migration Cost (updated 18 September 2026)</a></li>
+        <li><a href={SRC.presta} target="_blank" rel="noopener noreferrer">Presta, Shopify Migration Cost 2026 (dated 21 September 2026)</a></li>
+        <li><a href={SRC.litextension} target="_blank" rel="noopener noreferrer">LitExtension, Shopify Plus Migration Cost (updated November 2026)</a></li>
         <li><a href={SRC.soloMedia} target="_blank" rel="noopener noreferrer">Solo Media Group, Shopify Migration Cost 2026 (updated 3 October 2026)</a></li>
         <li><a href={SRC.tripster} target="_blank" rel="noopener noreferrer">Tripster Developers, Shopify Plus Migration Guide (updated 30 September 2026)</a></li>
-        <li><a href={SRC.ecomzier} target="_blank" rel="noopener noreferrer">Ecomzier, How Much Does a Shopify Migration Cost in 2026 (3 October 2026)</a>, <a href={SRC.xpertshire} target="_blank" rel="noopener noreferrer">Xpertshire, Shopify Plus Migration Cost in 2026 (9 May 2026)</a>, <a href={SRC.forgecro} target="_blank" rel="noopener noreferrer">ForgeCRO, Shopify Plus Migration Cost guide (no date shown)</a> and <a href={SRC.aqsa} target="_blank" rel="noopener noreferrer">Aqsa Shahzad, Shopify Migration Cost in 2026 (updated 23 September 2026)</a></li>
+        <li><a href={SRC.ecomzier} target="_blank" rel="noopener noreferrer">Ecomzier, How Much Does a Shopify Migration Cost in 2026 (updated 30 October 2026)</a>, <a href={SRC.xpertshire} target="_blank" rel="noopener noreferrer">Xpertshire, Shopify Plus Migration Cost in 2026 (9 May 2026)</a>, <a href={SRC.forgecro} target="_blank" rel="noopener noreferrer">ForgeCRO, Shopify Plus Migration Cost guide (no date shown)</a> and <a href={SRC.aqsa} target="_blank" rel="noopener noreferrer">Aqsa Shahzad, Shopify Migration Cost in 2026 (updated 10 November 2026)</a></li>
         <li><a href={SRC.ecommercePartners} target="_blank" rel="noopener noreferrer">ECommerce Partners, Magento to Shopify Migration Services (updated 8 October 2026)</a></li>
-        <li>Our own measurement: 12 cost guides compared line by line, and 11 Google US searches, all on 11 October 2026</li>
+        <li>Our own measurement: 12 cost guides compared line by line, and 11 Google US searches, all on 11 October 2026; sources and Shopify prices checked again on 29 November 2026</li>
       </ul>
 
       <div className="bg-[#FAF8F5] border-2 border-[#E5DFD7] p-6 sm:p-8 rounded-xl my-10 shadow-sm">

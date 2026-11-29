@@ -1,4 +1,5 @@
 import ModalCTAButton from './ModalCTAButton';
+import { CLUTCH_PROFILE_URL, CLUTCH_RATING_LABEL } from '@/data/organization';
 
 /**
  * GetFreeQuoteCTA — compact India-market quote CTA section.
@@ -87,6 +88,14 @@ export default function GetFreeQuoteCTA({
               {chip}
             </span>
           ))}
+          <a
+            href={CLUTCH_PROFILE_URL}
+            target="_blank"
+            rel="noopener"
+            className="underline underline-offset-2 hover:text-[#B23E13]"
+          >
+            {CLUTCH_RATING_LABEL}
+          </a>
         </div>
 
       </div>

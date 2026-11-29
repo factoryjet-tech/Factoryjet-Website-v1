@@ -10,7 +10,7 @@ export const post: BlogPost = {
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Jun 7, 2026',
-  dateModified: 'Oct 29, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '11 min read',
   imageUrl: '/blog-images/shopify-development-cost-2026.webp',
   imageAlt:
@@ -31,7 +31,7 @@ export const post: BlogPost = {
   faqs: [
     {
       q: 'How much does a basic Shopify store cost in 2026?',
-      a: "A functional Shopify store using a free or low-cost theme, set up by yourself, costs $468 to $1,068 in the first year. That includes the Basic plan at $39/month, a domain, and basic apps. Source: Shopify's official cost guide, updated February 2026.",
+      a: "A functional Shopify store using a free or low-cost theme, set up by yourself, costs $468 to $1,068 in the first year in Shopify plan fees: $39 a month on Basic billed monthly, up to $89 a month on Grow billed yearly. Those are the US prices on Shopify's pricing page, checked 29 November 2026. A domain and any paid apps are extra.",
     },
     {
       q: 'What is the cheapest way to start a Shopify store?',
@@ -63,7 +63,7 @@ export const post: BlogPost = {
     },
     {
       q: 'How much is Shopify Plus per month?',
-      a: "Shopify Plus costs $2,300/month as listed on Shopify's website. Enterprise brands on annual contracts may negotiate different terms. The Plus plan includes features like custom checkout, B2B functionality, advanced automation, and dedicated account management.",
+      a: "Shopify lists Plus at $2,300 a month on a three-year term or $2,500 a month on a one-year term in the US (Shopify Help Center, checked 29 November 2026). Shopify says more complex, higher-volume businesses may pay a variable platform fee instead. The Plus plan includes full checkout customization, unlimited B2B catalogs, advanced automation and priority 24/7 support.",
     },
     {
       q: 'How much does a dedicated Shopify developer cost per month?',
@@ -119,7 +119,7 @@ export const post: BlogPost = {
     },
     {
       q: 'How much does Shopify take from a $100 sale?',
-      a: "On the Basic plan with Shopify Payments, a $100 online sale on a standard US card costs $3.20 in card fees (2.9% plus 30 cents, per Shopify's US pricing page checked September 17, 2026). On Advanced the rate is 2.5% plus 30 cents, so $2.80. If you use a third-party payment provider instead, Shopify adds its own fee of 2% on Basic, on top of that provider's charge.",
+      a: "On the Basic plan with Shopify Payments, a $100 online sale on a standard US card costs $3.20 in card fees (2.9% plus 30 cents, per Shopify's US pricing page checked November 29, 2026). On Advanced the rate is 2.5% plus 30 cents, so $2.80. If you use a third-party payment provider instead, Shopify adds its own fee of 2% on Basic, on top of that provider's charge.",
     },
     {
       q: 'Is Shopify Plus worth it?',
@@ -133,7 +133,7 @@ export const post: BlogPost = {
   content: (
     <>
       <p className="text-sm text-gray-500 mb-6">
-        By Bhavesh Barot | Published June 7, 2026 | Updated October 29, 2026 | 11 min read
+        By Bhavesh Barot | Published June 7, 2026 | Updated November 29, 2026 | 11 min read
       </p>
 
       <div className="bg-[#FFF3EE] border-l-4 border-[#F05A28] p-5 rounded-r-xl mb-8">
@@ -198,16 +198,16 @@ export const post: BlogPost = {
       </p>
       <p className="mb-3">
         <strong>A DIY store with a free theme costs $39 to $89 per month.</strong> That&apos;s
-        $468 to $1,068 in Year 1 all-in, according to{' '}
+        $468 to $1,068 in Year 1 in plan fees, from Basic billed monthly to Grow billed yearly, on{' '}
         <a
-          href="https://www.shopify.com/blog/ecommerce-website-cost"
+          href="https://www.shopify.com/pricing"
           target="_blank"
           rel="noopener noreferrer"
           className="text-[#B23E13] hover:underline"
         >
-          Shopify&apos;s own cost guide
-        </a>
-        .
+          Shopify&apos;s US pricing page
+        </a>{' '}
+        (checked November 29, 2026). A domain and paid apps are extra.
       </p>
       <p className="mb-3">
         <strong>
@@ -362,8 +362,8 @@ export const post: BlogPost = {
 
       <h3 className="text-xl font-bold mt-6 mb-3">1. Platform Fees (Ongoing)</h3>
       <p className="mb-4">
-        This is what you pay Shopify every month regardless of who builds your store. Current
-        pricing as of June 2026, verified on{' '}
+        This is what you pay Shopify every month regardless of who builds your store. US
+        prices checked on November 29, 2026 on{' '}
         <a
           href="https://www.shopify.com/pricing"
           target="_blank"
@@ -394,19 +394,19 @@ export const post: BlogPost = {
             <tr className="bg-gray-50">
               <td className="border p-3">Grow</td>
               <td className="border p-3">$105/month</td>
-              <td className="border p-3">$79/month</td>
+              <td className="border p-3">$89/month</td>
               <td className="border p-3">1%</td>
             </tr>
             <tr className="bg-white">
               <td className="border p-3">Advanced</td>
               <td className="border p-3">$399/month</td>
-              <td className="border p-3">$299/month</td>
+              <td className="border p-3">$359/month</td>
               <td className="border p-3">0.6%</td>
             </tr>
             <tr className="bg-gray-50">
               <td className="border p-3">Shopify Plus</td>
-              <td className="border p-3">$2,300/month</td>
-              <td className="border p-3">Lower on annual contract</td>
+              <td className="border p-3">Starts at $2,300/month</td>
+              <td className="border p-3">$2,300/month on a 3-year term; $2,500/month on a 1-year term</td>
               <td className="border p-3">0.2%</td>
             </tr>
           </tbody>
@@ -759,8 +759,8 @@ export const post: BlogPost = {
       </p>
       <p className="mb-8">
         <strong>Annual Shopify billing:</strong> Switching from monthly to annual saves $10/month on
-        Basic, $26/month on Grow, and $100/month on Advanced. Over 12 months that&apos;s $120 to
-        $1,200 back in your pocket.
+        Basic, $16/month on Grow, and $40/month on Advanced, at the US prices Shopify listed on
+        November 29, 2026. Over 12 months that&apos;s $120 to $480 back in your pocket.
       </p>
 
       <hr className="my-8 border-gray-200" />
@@ -843,7 +843,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         <strong>Speed optimization:</strong> $1,000 to $5,000 as a standalone engagement. Worth it:{' '}
         <a
-          href="https://web.dev/articles/vitals-business-impact"
+          href="https://web.dev/case-studies/vitals-business-impact"
           target="_blank"
           rel="noopener noreferrer"
           className="text-[#B23E13] hover:underline"

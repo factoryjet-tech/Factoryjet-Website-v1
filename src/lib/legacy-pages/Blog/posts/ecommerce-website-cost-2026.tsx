@@ -25,6 +25,7 @@ export const post: BlogPost = {
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Sep 17, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '17 min read',
   imageUrl: '/blog-images/custom-online-store-development-uk-2026-hero.webp',
   imageAlt: 'Laptop showing an online store, surrounded by shopping bags and gift boxes',
@@ -40,7 +41,7 @@ export const post: BlogPost = {
     'Your plan can change as you grow. BigCommerce moves you up a plan past $30,000 and then $100,000 in yearly sales, and Shopify adds up to 2% per sale when you use a payment provider other than Shopify Payments.',
     'In our experience, B2B and wholesale features, ERP connections and big migrations are what push a build into the higher price brackets, on every platform.',
     'Go headless only when a theme is blocking how you sell. Shopify hosts Hydrogen headless storefronts on Oxygen at no extra charge on paid plans, but its own developer docs warn about the added costs and complexity.',
-    'Ecommerce is still growing: online sales were 17.1% of US retail sales in the second quarter of 2026 and grew 12.2% year over year, according to the US Census Bureau.',
+    'Ecommerce is still growing: online sales were 17.9% of US retail sales in the third quarter of 2026 and grew 10.4% year over year, according to the US Census Bureau.',
   ],
   faqs: [
     {
@@ -105,7 +106,7 @@ export const post: BlogPost = {
     },
     {
       q: 'How much does BigCommerce cost?',
-      a: 'As of September 17, 2026, BigCommerce Core costs $39 a month ($29 billed yearly), Growth $105 ($79 yearly), Scale $399 ($299 yearly), and Performance starts at $1,499 a month billed yearly. Core covers up to $30,000 and Growth up to $100,000 in sales over the last 12 months. Scale covers $33,333 a month in sales and charges 0.9% on sales above that.',
+      a: 'As of November 29, 2026, BigCommerce Core costs $39 a month ($29 billed yearly), Growth $105 ($79 yearly), Scale $399 ($299 yearly), and Performance starts at $1,499 a month billed yearly. Until December 31, 2026, BigCommerce offers new customers 50% off the first year of an annual Core, Growth or Scale plan. Core covers up to $30,000 and Growth up to $100,000 in sales over the last 12 months. Scale covers $33,333 a month in sales and charges 0.9% on sales above that.',
     },
     {
       q: 'What are the downsides of BigCommerce?',
@@ -137,7 +138,7 @@ export const post: BlogPost = {
     },
     {
       q: 'Is ecommerce really worth it?',
-      a: 'For most product businesses, yes, because a growing share of buying happens online. The US Census Bureau estimates online sales were 17.1% of all US retail sales in the second quarter of 2026, up 12.2% from a year earlier, while total retail grew 6.7%. It is worth it for you if each order still makes money after product cost, card fees, shipping, returns and advertising.',
+      a: 'For most product businesses, yes, because a growing share of buying happens online. The US Census Bureau estimates online sales were 17.9% of all US retail sales in the third quarter of 2026, up 10.4% from a year earlier, while total retail grew 5.6%. It is worth it for you if each order still makes money after product cost, card fees, shipping, returns and advertising.',
     },
     {
       q: 'Is an online store profitable?',
@@ -167,7 +168,7 @@ export const post: BlogPost = {
   content: (
     <>
       <p className="text-sm text-gray-500 mb-6">
-        By Bhavesh Barot | Prices checked on September 17, 2026 | 17 min read
+        By Bhavesh Barot | Prices checked on November 29, 2026 | 17 min read
       </p>
 
       <div className="bg-[#FFF3EE] border-l-4 border-[#F05A28] p-5 rounded-r-xl mb-8">
@@ -196,7 +197,7 @@ export const post: BlogPost = {
       </p>
       <p className="mb-8">
         This guide prices each path line by line, using the platforms&apos; own published pricing
-        (checked September 17, 2026) and US government data. Every number links to where it came
+        (checked September 17, 2026 and again on November 29, 2026) and US government data. Every number links to where it came
         from, and anything that is our opinion is labeled as opinion. Here is the first one, from
         building websites for 500+ businesses: the monthly platform fee is almost never the line
         that hurts. Payment fees, apps and paid work after launch usually cost more.
@@ -339,7 +340,7 @@ export const post: BlogPost = {
         </table>
       </div>
       <p className="text-sm text-gray-500 mb-8">
-        Prices in US dollars, checked September 17, 2026. Sources:{' '}
+        Prices in US dollars, checked November 29, 2026. Sources:{' '}
         <a
           href="https://www.shopify.com/blog/ecommerce-website-cost"
           target="_blank"
@@ -419,7 +420,7 @@ export const post: BlogPost = {
         Platform Pricing Side by Side: Shopify, BigCommerce and WooCommerce
       </h2>
       <p className="mb-4">
-        If you are comparing platforms, these are the published prices as of September 17, 2026.
+        If you are comparing platforms, these are the published prices as of November 29, 2026.
         Plans change, so open the source links before you commit.
       </p>
       <div className="overflow-x-auto mb-4">
@@ -436,7 +437,7 @@ export const post: BlogPost = {
             <tr className="bg-white">
               <td className="border p-3 align-top font-semibold">Shopify</td>
               <td className="border p-3 align-top">
-                Basic $29, Grow $79, Advanced $299 a month, paid yearly. Plus $2,300 a month on a
+                Basic $29, Grow $89, Advanced $359 a month, paid yearly. Plus $2,300 a month on a
                 three-year term.
               </td>
               <td className="border p-3 align-top">Included in every plan</td>
@@ -773,8 +774,8 @@ export const post: BlogPost = {
         >
           US Census Bureau
         </a>{' '}
-        estimates online sales made up 17.1% of all US retail sales in the second quarter of 2026.
-        Online sales grew 12.2% from a year earlier, while total retail grew 6.7%.
+        estimates online sales made up 17.9% of all US retail sales in the third quarter of 2026.
+        Online sales grew 10.4% from a year earlier, while total retail grew 5.6%.
       </p>
       <p className="mb-8">
         Whether it is worth it for you comes down to one order. Take your average order and
@@ -898,7 +899,7 @@ export const post: BlogPost = {
       </div>
 
       <p className="text-sm text-gray-500">
-        Sources, all checked September 17, 2026:{' '}
+        Sources, all checked November 29, 2026:{' '}
         <a
           href="https://www.shopify.com/blog/ecommerce-website-cost"
           target="_blank"

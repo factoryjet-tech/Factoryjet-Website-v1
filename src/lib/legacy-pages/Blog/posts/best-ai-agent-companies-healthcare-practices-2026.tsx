@@ -10,7 +10,7 @@ const META_DESCRIPTION =
   'Compare 13 healthcare AI agent companies for US practices: front desk and phone agents, scribes and custom builders. EHRs, BAA terms and published prices.';
 
 // Every fact about every company below was read on that company's own website
-// on 23 October 2026 (URL in `source`, `hqSource` where the location came from
+// on 23 October 2026 and re-checked on 29 November 2026 (URL in `source`, `hqSource` where the location came from
 // another page). Compliance lines are each company's own words, never our
 // assessment. Nothing here is paid placement and the order is NOT a ranking.
 // FactoryJet, the publisher, is listed first; the rest are grouped by job.
@@ -56,9 +56,9 @@ const FIRMS: Firm[] = [
     group: 'Front desk and phone',
     based: 'San Francisco, California',
     type: 'Subscription software: an AI voice agent for patient access',
-    clients: 'Health centers, health systems and multi-specialty practices across 23+ specialties. It names John Muir Health, Golden Valley Health Centers, Women’s Health Arizona, Allied Digestive Health, U.S. Urology Partners and Michigan Orthopaedic Surgeons',
-    systems: 'athenahealth and NextGen Enterprise. It says it works with 15+ platforms but does not name the rest',
-    what: 'Assort calls its product an AI voice agent for healthcare. It says the agent answers patient calls around the clock for scheduling, triage and routing, intake, referrals, fax, refills, lab requests, payments and waitlists. It also lists outbound calls, two-way texting and a chat agent. It says the platform supports more than 15,000 providers.',
+    clients: 'Health centers, health systems and multi-specialty practices across 23+ specialties. It says it is trusted by thousands of providers and by Fortune 20 enterprises',
+    systems: 'athenahealth, which it calls its deepest integration. It says it works with 15+ platforms but does not name the rest on its home page',
+    what: 'Assort calls its product an AI voice agent for healthcare. It says the agent answers patient calls around the clock for scheduling, triage and routing, intake, referrals, fax, refills, lab requests, payments and waitlists. It also lists outbound calls, two-way texting and a chat agent. It says its AI is trained on more than 350 million interactions.',
     compliance: 'Its patient privacy policy says data handling is governed by its customer agreements, which often include a Business Associate Agreement. No SOC 2 claim on the pages we read.',
     bestFor: 'Specialty and multi-specialty practices that want an agent to answer every patient call.',
     ask: 'Which actions can the agent write straight into our EHR today, and which still become a task for staff?',
@@ -71,7 +71,7 @@ const FIRMS: Firm[] = [
     group: 'Front desk and phone',
     based: 'San Francisco, California, per the terms linked from its site',
     type: 'Subscription software: an AI receptionist for dental practices',
-    clients: 'Dental practices from one location to groups of 100+. It names Normandy Lake Dentistry, Unified Dental Care, Sunrise Oral Surgery, Snow Orthodontics, MB2 Dental and PepperPointe Partnerships',
+    clients: 'Dental practices from one location to groups of 100+. It names Normandy Lake Dentistry, Unified Dental Care, Sunrise Oral Surgery and Snow Orthodontics',
     systems: 'None named. It says it connects to cloud and on-premise practice management systems',
     what: 'Arini says its receptionist answers every call, books appointments, answers questions and passes calls to your team only when needed. It also offers outbound calls and texts to bring back lapsed patients, online booking for your website and a report on calls and bookings.',
     compliance: 'No HIPAA, BAA or SOC 2 claim in the text of the pages we read. Ask.',
@@ -101,7 +101,7 @@ const FIRMS: Firm[] = [
     based: 'New York, New York',
     type: 'Subscription software: a no-code automation and AI agent platform for healthcare',
     clients: 'Mental and behavioral health, dental, med spa, primary care, wellness and chiropractic practices. It names Autism Center of Illinois, Timber Creek Counseling and Institute of Contextual Health',
-    systems: 'athenahealth, eClinicalWorks, DrChrono, Elation, Healthie, AdvancedMD, Tebra, ModMed, Open Dental, Dentrix Ascend and IntakeQ. It says 400+ integrations across 30+ EHRs',
+    systems: 'athenahealth, eClinicalWorks, DrChrono, Elation, Healthie, AdvancedMD, Tebra and IntakeQ. It says 400+ integrations across 50+ EHRs',
     what: 'Keragon says you describe a task in plain English and it builds and runs it across your EHR and other tools. It offers workflows, AI agents and a connector for your own AI tools, with templates such as text reminders to cut no-shows.',
     compliance: 'It says it is HIPAA-compliant, SOC 2 Type II audited by Prescient Security, and includes a BAA on every paid plan.',
     bestFor: 'Smaller practices that want to set up their own automations without a developer.',
@@ -126,7 +126,7 @@ const FIRMS: Firm[] = [
     name: 'Kore.ai',
     url: 'https://kore.ai',
     source: 'https://kore.ai/industry/healthcare-provider',
-    hqSource: 'https://kore.ai/about-us/',
+    hqSource: 'https://www.kore.ai/about',
     group: 'Larger groups and health systems',
     based: 'US offices in San Mateo, California, New York and Orlando, Florida',
     type: 'Enterprise conversational AI platform with agents for healthcare providers',
@@ -268,7 +268,7 @@ const PRICES: { firm: string; figure: string; source: string }[] = [
 
 const HHS_BAA_URL = 'https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/index.html';
 const HHS_CLOUD_URL = 'https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html';
-const EPIC_PATIENTS_URL = 'https://www.epic.com/software/ai-patients/';
+const EPIC_PATIENTS_URL = 'https://www.epic.com/software/emmie/';
 
 const FAQS: FAQItem[] = [
   {
@@ -301,11 +301,11 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'Can an AI agent answer calls for a dental practice?',
-    a: 'Yes. Arini is built for dental practices and dental groups. It says it answers every call, books appointments and passes calls to staff only when needed. Keragon lists Open Dental and Dentrix Ascend among its connections. FactoryJet builds dental phone agents that connect to the practice management system, such as Dentrix, through its API. Ask any vendor to show bookings landing in your own practice management system.',
+    a: 'Yes. Arini is built for dental practices and dental groups. It says it answers every call, books appointments and passes calls to staff only when needed. FactoryJet builds dental phone agents that connect to the practice management system, such as Dentrix, through its API. Ask any vendor to show bookings landing in your own practice management system.',
   },
   {
     q: 'Which EHRs do healthcare AI agents connect to?',
-    a: 'It varies by company. Sully.ai names about 30, including Epic, Cerner, MEDITECH, athenahealth and NextGen. Keragon names athenahealth, eClinicalWorks and Open Dental. Notable names Epic, Oracle Health and MEDITECH Expanse. Assort names athenahealth and NextGen. Ask whether the connection reads only or also writes appointments and notes back.',
+    a: 'It varies by company. Sully.ai names about 30, including Epic, Cerner, MEDITECH, athenahealth and NextGen. Keragon names athenahealth, eClinicalWorks and Elation. Notable names Epic, Oracle Health and MEDITECH Expanse. Assort names athenahealth. Ask whether the connection reads only or also writes appointments and notes back.',
   },
   {
     q: 'How much does a healthcare AI agent cost?',
@@ -384,7 +384,7 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 23, 2026',
-  dateModified: 'Nov 18, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '21 min read',
   imageUrl: `${IMG}/hero.webp`,
   imageAlt:
@@ -416,7 +416,7 @@ export const post: BlogPost = {
               description: META_DESCRIPTION,
               inLanguage: 'en-US',
               datePublished: '2026-10-23',
-              dateModified: '2026-11-18',
+              dateModified: '2026-11-29',
               isPartOf: { '@type': 'WebSite', '@id': 'https://factoryjet.com/#website', url: 'https://factoryjet.com' },
               publisher: { '@id': 'https://factoryjet.com/#organization' },
               about: { '@type': 'Thing', name: 'Companies that build AI agents for healthcare practices in the United States' },
@@ -442,11 +442,14 @@ export const post: BlogPost = {
       <div id="answer-first" className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-6 not-prose">
         <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">The short answer</p>
         <p className="text-gray-800 leading-relaxed mb-3">
+          The best companies that build AI agents for healthcare practices are FactoryJet, Assort Health, Sully.ai, Keragon and Suki. FactoryJet comes first for practices that want a custom front desk phone agent, because it shows the agent working on your own schedule before you sign. Assort Health and Sully.ai answer patient calls, Keragon suits do-it-yourself automations and Suki drafts visit notes.
+        </p>
+        <p className="text-gray-800 leading-relaxed mb-3">
           Pick the job first. For phone and front desk agents you subscribe to, Assort Health, Arini (dental), Sully.ai or Keragon. For health systems, Notable or Kore.ai. For notes drafted from the visit, Suki or Abridge. To have an agent built around your own EHR, Light-it, ScienceSoft, Technology Rivers, EffectiveSoft or FactoryJet.
         </p>
       </div>
       <p className="text-gray-800 leading-relaxed mb-3">
-          We read all 13 companies on their own websites on 23 October 2026: where each is based, what its agent does, which EHRs it names, what it says about HIPAA and BAAs, and any price it publishes. Nobody paid to be listed. The order is not a ranking. FactoryJet wrote this list and lists itself first.
+          We read all 13 companies on their own websites on 23 October 2026: where each is based, what its agent does, which EHRs it names, what it says about HIPAA and BAAs, and any price it publishes. We re-checked each company&rsquo;s site on 29 November 2026 and updated what had changed. Nobody paid to be listed. The order is not a ranking. FactoryJet wrote this list and lists itself first.
         </p>
         <p className="text-gray-800 leading-relaxed">
           <a href="/contact" className={link}>Tell us your EHR and the calls you miss</a>, and the founder will tell you which kind of company fits.

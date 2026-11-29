@@ -8,7 +8,7 @@ import type { BlogPost, FAQItem } from '../data.types';
  * weakest page-one site 1 referring domain), ai agent cost 90 KD 13, how much does an ai agent cost 90 KD 1,
  * ai implementation cost 40, cost of ai agent 30, cost of an ai agent 10, how much does it cost to create an ai agent 10.
  * PAA and page one pulled 18 Oct 2026 (data/midmarket-agent-blog-2026-10-17/serp_paa_batch5.json).
- * Outside figures read on the publisher's own page on 18 Oct 2026: Layer3 Labs pricing guide (updated 9 Sep 2026),
+ * Outside figures read on the publisher's own page on 18 Oct 2026, re-checked 29 Nov 2026: Layer3 Labs pricing guide (updated 15 Nov 2026),
  * ProductCrafters cost breakdown (dated 24 Feb 2026), Intercom Fin pricing, Salesforce Agentforce pricing.
  * Market ranges and vendor list prices only: no FactoryJet prices, and no running, hosting, model or maintenance
  * figures for a custom agent. The faqs array below is the single source for the visible FAQ and FAQPage JSON-LD.
@@ -53,7 +53,7 @@ function Table({ head, rows }: { head: string[]; rows: React.ReactNode[][] }) {
 const faqs: FAQItem[] = [
   {
     q: 'How much does it cost to build an AI agent?',
-    a: 'Published market ranges put a custom AI agent build at roughly $5,000 to $25,000 for a production MVP on one workflow and $50,000 to $200,000 or more for an enterprise system, per Layer3 Labs (updated 9 September 2026). ProductCrafters puts most mid-sized company projects at $15,000 to $100,000. Where yours lands depends on how many systems the agent connects to and how clean the data is.',
+    a: 'Published market ranges put a custom AI agent build at roughly $5,000 to $25,000 for a production MVP on one workflow and $50,000 to $200,000 or more for an enterprise system, per Layer3 Labs (updated 15 November 2026). ProductCrafters puts most mid-sized company projects at $15,000 to $100,000. Where yours lands depends on how many systems the agent connects to and how clean the data is.',
   },
   {
     q: 'How much does an AI agent cost?',
@@ -77,7 +77,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'What does AI implementation cost for a business?',
-    a: 'AI implementation costs for a business run from a $2,000 to $5,000 discovery engagement up to $50,000 to $200,000 or more for a multi-system enterprise deployment, according to the Layer3 Labs pricing guide updated 9 September 2026. The same guide notes quotes for the same project can differ by more than 400% between a freelancer and a large consultancy, so compare scope line by line.',
+    a: 'AI implementation costs for a business run from a $2,000 to $5,000 discovery engagement up to $50,000 to $200,000 or more for a multi-system enterprise deployment, according to the Layer3 Labs pricing guide updated 15 November 2026. The same guide notes quotes for the same project can differ by more than 400% between a freelancer and a large consultancy, so compare scope line by line.',
   },
   {
     q: 'Is an AI agent free?',
@@ -158,7 +158,7 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Sep 19, 2026',
-  dateModified: 'Oct 31, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '16 min read',
   imageUrl: '/blog-images/what-is-an-ai-agent-cost-2026.webp',
   imageAlt:
@@ -169,7 +169,7 @@ export const post: BlogPost = {
       'AI agent cost in 2026 from published market ranges: $5,000 to $25,000 for a one-workflow MVP, $50,000 to $200,000+ for enterprise, plus rented agent prices.',
   },
   keyTakeaways: [
-    'Market ranges, not quotes: Layer3 Labs (updated 9 Sep 2026) puts a production MVP workflow at $5,000 to $25,000 and an enterprise AI system at $50,000 to $200,000+.',
+    'Market ranges, not quotes: Layer3 Labs (updated 15 Nov 2026) puts a production MVP workflow at $5,000 to $25,000 and an enterprise AI system at $50,000 to $200,000+.',
     'ProductCrafters puts AI agent implementation at $15,000 to $100,000 for most mid-sized companies, with integration the largest single phase.',
     'Renting is the other route: Intercom charges $0.99 per Fin outcome, and a standard Agentforce action is $0.10 at Salesforce list price.',
     'What moves a build up a tier: the number of systems it touches, messy data, approval and safety logic, and testing.',
@@ -184,8 +184,8 @@ export const post: BlogPost = {
         <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-3">The short answer</p>
         <p className="text-lg leading-relaxed mb-0">
           <strong>Building an AI agent costs roughly $5,000 to $25,000 for a production MVP on one workflow</strong> and
-          $50,000 to $200,000 or more for a multi-system enterprise agent, per the Layer3 Labs pricing guide updated 9
-          September 2026. Most of the money goes on connecting the agent to your systems and testing it. Renting an agent
+          $50,000 to $200,000 or more for a multi-system enterprise agent, per the Layer3 Labs pricing guide updated 15
+          November 2026. Most of the money goes on connecting the agent to your systems and testing it. Renting an agent
           instead bills per result, from $0.10 an action.
         </p>
       </div>
@@ -194,7 +194,7 @@ export const post: BlogPost = {
         <p className="text-sm text-[#1F2937] leading-relaxed mb-0">
           <strong>We design, build and support custom AI agents, so weigh this page with that in mind.</strong> The build
           ranges are other firms&apos; published market figures, not FactoryJet prices. Vendor prices and the market
-          ranges were read on the publishers&apos; own pages on 18 October 2026. Search figures are our own DataForSEO
+          ranges were read on the publishers&apos; own pages on 18 October 2026 and re-checked on 29 November 2026. Search figures are our own DataForSEO
           measurement for the US on 17 and 18 October 2026.
         </p>
       </div>
@@ -218,12 +218,12 @@ export const post: BlogPost = {
       <Table
         head={['Project type', 'Market range', 'What it covers', 'Source']}
         rows={[
-          ['Workflow discovery', '$2,000 to $5,000', 'Map the workflow, tool stack and compliance needs; a roadmap', 'Layer3 Labs, 9 Sep 2026'],
-          ['Single-workflow MVP', '$5,000 to $15,000', 'One automation with two or three system integrations', 'Layer3 Labs, 9 Sep 2026'],
-          ['Workflow on a legacy ERP via custom API', '$15,000 to $25,000', 'Same job, but the agent writes to an ERP or practice system', 'Layer3 Labs, 9 Sep 2026'],
-          ['Multi-workflow platform', '$25,000 to $75,000', 'Four to eight connected workflows plus staff training', 'Layer3 Labs, 9 Sep 2026'],
+          ['Workflow discovery', '$2,000 to $5,000', 'Map the workflow, tool stack and compliance needs; a roadmap', 'Layer3 Labs, 15 Nov 2026'],
+          ['Single-workflow MVP', '$5,000 to $15,000', 'One automation with two or three system integrations', 'Layer3 Labs, 15 Nov 2026'],
+          ['Workflow on a legacy ERP via custom API', '$15,000 to $25,000', 'Same job, but the agent writes to an ERP or practice system', 'Layer3 Labs, 15 Nov 2026'],
+          ['Multi-workflow platform', '$25,000 to $75,000', 'Four to eight connected workflows plus staff training', 'Layer3 Labs, 15 Nov 2026'],
           ['AI agents for a mid-sized company', '$15,000 to $100,000', 'Discovery, development, CRM or ERP integration, testing, deployment', 'ProductCrafters, 24 Feb 2026'],
-          ['Enterprise AI system', '$50,000 to $200,000+', 'Several systems, enterprise sign-on, governance, change management', 'Layer3 Labs, 9 Sep 2026'],
+          ['Enterprise AI system', '$50,000 to $200,000+', 'Several systems, enterprise sign-on, governance, change management', 'Layer3 Labs, 15 Nov 2026'],
         ]}
       />
       <p>
@@ -288,13 +288,14 @@ export const post: BlogPost = {
       <p>
         You do not have to build at all. Helpdesk and CRM vendors rent agents by the result, which turns the cost into a
         price per ticket you can hold up against a build quote. Both prices below were read on the vendors&apos; own
-        pricing pages on 18 October 2026.
+        pricing pages on 18 October 2026 and re-checked on 29 November 2026.
       </p>
       <ul className="list-disc pl-6 space-y-2 mb-6">
         <li>
-          <strong>Intercom Fin:</strong> <a href={SRC.fin} {...ext}>$0.99 per outcome</a>. An outcome is a resolution, a
-          procedure handoff, a disqualification or a self-serve routing; a qualification costs $9.99. Conversations passed
-          to your team without an outcome are not charged. Minimum commitments apply if you run Fin on another helpdesk.
+          <strong>Intercom Fin:</strong> <a href={SRC.fin} {...ext}>$0.99 per outcome</a>, or $1.99 for a voice outcome. An
+          outcome is counted when the customer confirms the issue is resolved, stops asking for help after Fin replies, or
+          Fin completes a workflow, including a handoff, and each conversation is charged once at most. Run on another
+          helpdesk, Fin has a $49 monthly minimum that includes 50 outcomes (Fin pricing page, 29 November 2026).
         </li>
         <li>
           <strong>Salesforce Agentforce:</strong> <a href={SRC.agentforce} {...ext}>Flex Credits cost $500 per 100,000</a>,
@@ -641,19 +642,19 @@ export const post: BlogPost = {
       <h2 id="sources">Sources</h2>
       <ul className="list-disc pl-6 space-y-2 mb-6 text-sm">
         <li>
-          <a href={SRC.layer3} {...ext}>Layer3 Labs, AI Consulting Rates and Pricing in 2026</a>, updated 9 September 2026,
-          read 18 October 2026: project ranges, the 400% quote spread and hourly rates.
+          <a href={SRC.layer3} {...ext}>Layer3 Labs, AI Consulting Rates and Pricing in 2026</a>, updated 15 November 2026,
+          read 18 October 2026 and re-checked 29 November 2026: project ranges, the 400% quote spread and hourly rates.
         </li>
         <li>
           <a href={SRC.productcrafters} {...ext}>ProductCrafters, AI Agent Development Cost: $5K to $180K+</a>, dated 24
-          February 2026, read 18 October 2026: build phases, per-integration range and the mid-sized company range.
+          February 2026, read 18 October 2026 and re-checked 29 November 2026: build phases, per-integration range and the mid-sized company range.
         </li>
         <li>
-          <a href={SRC.fin} {...ext}>Intercom, Fin AI Agent pricing</a>, read 18 October 2026: $0.99 per outcome, $9.99 per
-          qualification.
+          <a href={SRC.fin} {...ext}>Intercom, Fin AI Agent pricing</a>, read 18 October 2026 and re-checked 29 November 2026: $0.99 per outcome, $1.99 per voice outcome, $49 monthly
+          minimum on another helpdesk. The $9.99 qualification price listed in October was gone.
         </li>
         <li>
-          <a href={SRC.agentforce} {...ext}>Salesforce, Agentforce pricing</a>, read 18 October 2026: $500 per 100,000
+          <a href={SRC.agentforce} {...ext}>Salesforce, Agentforce pricing</a>, read 18 October 2026 and re-checked 29 November 2026: $500 per 100,000
           Flex Credits, 20 credits per standard action, 30 per voice action.
         </li>
         <li>

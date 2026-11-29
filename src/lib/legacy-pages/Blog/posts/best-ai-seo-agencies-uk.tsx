@@ -32,6 +32,13 @@ import type { BlogPost } from '../data.types';
 // pages, Blue Array's site returned a Cloudflare error, convert-digital.co.uk refused connections, and
 // Builtvisible says it "is now part of Brave Bison". HikeMyTraffic still lists a Noida address.
 //
+// Re-verified 29 November 2026 (refresh-2026-11-29, log in docs/reports/refresh-2026-11-29/agencyLists.md):
+// all ten agencies still live and still selling the service described. Varn's framework now lives at
+// /services/ai-search-innovation/ai-visibility-framework/ and the link points there. Charle's site names
+// London as its office and lists Manchester only as a contact, so the copy says that. Screaming Frog
+// returned HTTP 403 to our fetchers; its service page was confirmed through search results instead.
+// convert-digital.co.uk loads again but shows no AI search line; Blue Array still failed to connect.
+//
 // This page carries NO pricing figures or currency amounts by house rule.
 
 export const post: BlogPost = {
@@ -43,7 +50,7 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Jun 11, 2026',
-  dateModified: 'Oct 31, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '13 min read',
   imageUrl: '/blog-images/best-ai-seo-agencies-uk-2026.webp',
   meta: {
@@ -51,15 +58,15 @@ export const post: BlogPost = {
     // separate query families in the UK, not synonyms Google resolves for us.
     title: '10 Best AI SEO & GEO Agencies in the UK (2026)',
     description:
-      'The best AI SEO agencies, companies and consultancies in the UK, each re-verified on its own site on 21 October 2026 and compared on GEO, AEO and AI search.',
+      'The best AI SEO agencies, companies and consultancies in the UK, each re-verified on its own site on 29 November 2026 and compared on GEO, AEO and AI search.',
   },
   keyTakeaways: [
     'This is a UK-only shortlist. If you are hiring for a United States or India business, the agencies here are the wrong ones, and we link you to the right page in the first paragraph.',
-    'Our researched top 10: FactoryJet (disclosed self-inclusion), Screaming Frog, The SEO Works, Passion Digital, Impression, Rise at Seven, Varn, GA Agency, ClickSlice, and Charle. Every entry was re-verified on its own website on 21 October 2026.',
+    'Our researched top 10: FactoryJet (disclosed self-inclusion), Screaming Frog, The SEO Works, Passion Digital, Impression, Rise at Seven, Varn, GA Agency, ClickSlice, and Charle. Every entry was re-verified on its own website on 29 November 2026.',
     'ChatGPT recorded 1.8 billion UK visits in the first eight months of 2025, up from 368 million a year earlier (Ofcom, Online Nation 2025). About 30 percent of keyword searches now return an AI Overview.',
     'Two sets of labels get confused here. GEO, AEO, LLM SEO and AIO are overlapping names for one workflow, so if a supplier quotes generative engine optimisation on top of AI SEO you are paying twice. And AI SEO agency, company, firm, consultancy and provider are not different products either, they are different words for the same shortlist.',
     'Filter any UK shortlist on three things: per-engine reporting across ChatGPT, Perplexity, Claude and Gemini rather than Google alone, who actually executes the work, and the notice period.',
-    'Seven agencies that appear on other UK lists are missing from ours. On 21 October 2026 two sites would not load, one is no longer independent, one is not a UK business, and three have added AI search pages since our last review. We name all seven and give the status of each.',
+    'Seven agencies that appear on other UK lists are missing from ours. On 29 November 2026 one site would not load, one showed no AI search line, one is no longer independent, one is not a UK business, and three have added AI search pages since our August review. We name all seven and give the status of each.',
   ],
   faqs: [
     {
@@ -80,11 +87,11 @@ export const post: BlogPost = {
     },
     {
       q: 'Which is the best GEO agency in the UK?',
-      a: 'Impression and Passion Digital run the deepest dedicated generative engine optimisation practices we could verify on their own sites on 21 October 2026. Impression sells GEO as a named service and publishes a GEO case study for Tensar. Passion Digital splits AI search into five sub-services. FactoryJet covers GEO and AEO inside one programme.',
+      a: 'Impression and Passion Digital run the deepest dedicated generative engine optimisation practices we could verify on their own sites on 29 November 2026. Impression sells GEO as a named service and publishes a GEO case study for Tensar. Passion Digital splits AI search into five sub-services. FactoryJet covers GEO and AEO inside one programme.',
     },
     {
       q: 'Which is the best AEO agency in the UK?',
-      a: 'AEO and GEO overlap almost completely, so the best AEO agency in the UK is usually a GEO specialist under a different label. ClickSlice runs separate Answer Engine Optimisation and Generative Engine Optimisation pages, and The SEO Works lists AEO Services and GEO Services as distinct lines (both checked 21 October 2026).',
+      a: 'AEO and GEO overlap almost completely, so the best AEO agency in the UK is usually a GEO specialist under a different label. ClickSlice runs separate Answer Engine Optimisation and Generative Engine Optimisation pages, and The SEO Works lists AEO Services and GEO Services as distinct lines (both checked 29 November 2026).',
     },
     {
       q: 'Who is the best ChatGPT optimisation agency in the UK?',
@@ -161,7 +168,7 @@ export const post: BlogPost = {
 
       <p className="mb-4">
         <strong>This is a UK-only list.</strong> Every agency below serves UK businesses and was
-        re-checked on its own website on 21 October 2026. Hiring for a business in the United States?
+        re-checked on its own website on 29 November 2026. Hiring for a business in the United States?
         This is the wrong page. Start at our{' '}
         <a href="/services/ai-seo" className="text-orange-600 underline">
           US AI SEO services page
@@ -284,7 +291,7 @@ export const post: BlogPost = {
             <tr className="bg-gray-50">
               <td className="p-3 border">10</td>
               <td className="p-3 border font-semibold">Charle</td>
-              <td className="p-3 border">London and Manchester</td>
+              <td className="p-3 border">London (lists a Manchester contact)</td>
               <td className="p-3 border">Ecommerce AI SEO and Ecommerce GEO as named services, alongside Shopify Plus build and agentic commerce</td>
               <td className="p-3 border">Shopify and Shopify Plus brands</td>
             </tr>
@@ -444,7 +451,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         Varn sells a named{' '}
         <a
-          href="https://varn.co.uk/"
+          href="https://varn.co.uk/services/ai-search-innovation/ai-visibility-framework/"
           className="text-orange-600 underline"
           target="_blank"
           rel="noopener"
@@ -533,7 +540,7 @@ export const post: BlogPost = {
         the country the nearest one is not near at all.
       </p>
       <ul className="list-disc pl-6 mb-6 space-y-2">
-        <li><strong>Manchester:</strong> Rise at Seven, plus offices for The SEO Works, Impression and Charle. The densest cluster outside London.</li>
+        <li><strong>Manchester:</strong> Rise at Seven, plus offices for The SEO Works and Impression, and a Manchester contact for Charle. The densest cluster outside London.</li>
         <li><strong>Sheffield, Leeds and Birmingham:</strong> The SEO Works. No other agency here has a base in any of the three.</li>
         <li><strong>Nottingham:</strong> Impression&apos;s headquarters, and the only East Midlands entry.</li>
         <li><strong>Henley-on-Thames, Oxfordshire:</strong> Screaming Frog, the Thames Valley option for log-file work.</li>
@@ -641,21 +648,21 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-8 mb-4">Methodology, and what we excluded</h2>
       <p className="mb-4">
-        We first verified every agency on its own website on 6 August 2026, then re-read every claim
-        on the same sites on 21 October 2026: service pages, capabilities and office details. Nothing here comes from a directory, a review
-        aggregator or another listicle. FactoryJet&apos;s position is disclosed self-placement. No
+        We first verified every agency on its own website on 6 August 2026, re-read every claim
+        on the same sites on 21 October 2026, and again on 29 November 2026: service pages, capabilities and office details. Nothing here comes from a directory, a review
+        aggregator or another listicle. FactoryJet&apos;s position is disclosed self-placement. Screaming Frog&apos;s site blocked our fetch on 29 November 2026, so its entry was confirmed from its service page as indexed in search results. No
         agency paid to appear. Agencies on other UK lists but not on ours:
       </p>
       <ul className="list-disc pl-6 mb-6 space-y-2">
-        <li><strong>Blue Array</strong>: blocked automated checks on 6 August, and on 21 October 2026 its site returned a Cloudflare error page, so we still could not confirm any claim first hand.</li>
-        <li><strong>Convert Digital</strong>: convert-digital.co.uk refused connections on 21 October 2026.</li>
+        <li><strong>Blue Array</strong>: blocked automated checks on 6 August, returned a Cloudflare error page on 21 October, and would not connect at all on 29 November 2026, so we still could not confirm any claim first hand.</li>
+        <li><strong>Convert Digital</strong>: convert-digital.co.uk refused connections on 21 October 2026. On 29 November 2026 it loaded as a Sheffield digital marketing agency with no AI search or GEO service on its homepage.</li>
         <li><strong>Found</strong>, <strong>Distinctly</strong> and <strong>Reposition</strong>: none showed an AI search line we could verify in August. On 21 October 2026 all three publish one (Found at found.co.uk, Distinctly at its new distinctly.co address, Reposition for luxury brands). They are due a full review in the next update.</li>
         <li><strong>HikeMyTraffic</strong>: ranks for UK queries, but its site still lists a Noida, India address, so it fails the UK-only rule. It appears on our India list instead.</li>
         <li><strong>Builtvisible</strong>: its site says it is now part of Brave Bison, so it is no longer an independent agency.</li>
       </ul>
       <p className="mb-4">
         Sources: Ofcom Online Nation 2025 (pages 30 to 32); agency service pages fetched 6 August
-        2026 and re-read 21 October 2026. If we cannot open the source, the number does not go on the page. Related reading:{' '}
+        2026 and re-read 21 October and 29 November 2026. If we cannot open the source, the number does not go on the page. Related reading:{' '}
         <a href="/blog/is-geo-replacing-seo-2026" className="text-orange-600 underline">
           is GEO replacing SEO
         </a>

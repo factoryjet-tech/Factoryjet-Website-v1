@@ -10,6 +10,7 @@ export const post: BlogPost = {
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'September 20, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '20 min read',
   imageUrl: '/images/us/commerce/b2b-ecommerce-pallet-aisle.webp',
   imageAlt:
@@ -64,7 +65,7 @@ export const post: BlogPost = {
     },
     {
       q: 'How much does a B2B ecommerce platform cost?',
-      a: 'Published prices are rare. Shopify includes B2B in its plan prices and, according to its Plus pricing page, Shopify Plus starts at $2,300 a month on a 3-year term. BigCommerce B2B Edition, OroCommerce Enterprise, Adobe Commerce, Sana Commerce, SAP Commerce Cloud and commercetools are all priced on request. The license is only part of the cost. Add implementation, ERP integration, apps or extensions, payment fees, hosting where relevant and staff time over five years.',
+      a: 'Published prices are rare. Shopify includes B2B in its plan prices and, according to its help center, Shopify Plus starts at $2,300 a month on a 3-year term. BigCommerce lists its Performance plan from $1,499 a month billed yearly, but B2B Edition itself is custom priced. BigCommerce B2B Edition, OroCommerce Enterprise, Adobe Commerce, Sana Commerce, SAP Commerce Cloud and commercetools are all priced on request. The license is only part of the cost. Add implementation, ERP integration, apps or extensions, payment fees, hosting where relevant and staff time over five years.',
     },
     {
       q: 'Can Shopify be used for B2B?',
@@ -72,7 +73,7 @@ export const post: BlogPost = {
     },
     {
       q: 'How much does Shopify B2B cost?',
-      a: "Shopify does not charge extra for B2B. Shopify's help center says B2B features are included at no extra cost on the Basic, Grow, Advanced and Plus plans, and its Plus pricing page lists Shopify Plus from $2,300 a month on a 3-year term or $2,500 a month on a 1-year term. Complex, high-volume businesses can move to a variable platform fee, and Shopify says B2B and direct-to-consumer orders can carry different variable fee rates.",
+      a: "Shopify does not charge extra for B2B. Shopify's help center says B2B features are included at no extra cost on the Basic, Grow, Advanced and Plus plans, and its help center lists Shopify Plus from $2,300 a month on a 3-year term or $2,500 a month on a 1-year term (checked November 29, 2026). Complex, high-volume businesses can move to a variable platform fee, and Shopify says B2B and direct-to-consumer orders can carry different variable fee rates.",
     },
     {
       q: 'Is Shopify B2B worth it?',
@@ -557,7 +558,7 @@ export const post: BlogPost = {
               <td className="border p-3">
                 B2B included in plans;{' '}
                 <a
-                  href="https://www.shopify.com/plus/pricing"
+                  href="https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/shopify-plus-plan"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-[#B23E13] hover:underline"
@@ -833,14 +834,14 @@ export const post: BlogPost = {
         <strong>Typical fit:</strong> brands and manufacturers selling to consumers and trade from one
         catalog, with a lean team. <strong>Pricing model:</strong> B2B is included in plan prices.{' '}
         <a
-          href="https://www.shopify.com/plus/pricing"
+          href="https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/shopify-plus-plan"
           target="_blank"
           rel="noopener noreferrer"
           className="text-[#B23E13] hover:underline"
         >
           Shopify Plus pricing
         </a>{' '}
-        starts at $2,300 a month on a 3-year term or $2,500 a month on a 1-year term. High-volume
+        (Shopify Help Center, checked November 29, 2026) starts at $2,300 a month on a 3-year term or $2,500 a month on a 1-year term. High-volume
         businesses move to a variable platform fee, and Plus stores on a third-party payment gateway
         pay Shopify 0.20% per transaction. See our{' '}
         <a href="/blog/the-true-cost-of-shopify-plus-2026" className="text-[#B23E13] hover:underline">
@@ -902,8 +903,9 @@ export const post: BlogPost = {
       </ul>
       <p className="mb-8">
         <strong>Typical fit:</strong> mid-market distributors and manufacturers that want strong
-        buyer-portal features on a hosted platform. <strong>Pricing model:</strong> custom pricing
-        for both B2B Edition and the Performance plan. See our{' '}
+        buyer-portal features on a hosted platform. <strong>Pricing model:</strong> B2B Edition is
+        custom priced, and BigCommerce&apos;s pricing page lists the Performance plan as custom pricing
+        starting at $1,499 a month, billed yearly (checked November 29, 2026). See our{' '}
         <a href="/services/bigcommerce-b2b" className="text-[#B23E13] hover:underline">
           BigCommerce B2B Edition service page
         </a>
@@ -1097,7 +1099,8 @@ export const post: BlogPost = {
       </h2>
       <p className="mb-4">
         Most B2B platforms do not publish prices. Here is what each vendor published on September
-        17, 2026, and what to budget for on top.
+        17, 2026, with the Shopify, BigCommerce, Oro, Sana and commercetools pricing pages checked again
+        on November 29, 2026, and what to budget for on top.
       </p>
       <div className="overflow-x-auto mb-4">
         <table className="min-w-full border-collapse border border-gray-300 text-sm">
@@ -1122,7 +1125,7 @@ export const post: BlogPost = {
               <td className="border p-3">
                 B2B included in plans;{' '}
                 <a
-                  href="https://www.shopify.com/plus/pricing"
+                  href="https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/shopify-plus-plan"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-[#B23E13] hover:underline"
@@ -1135,7 +1138,7 @@ export const post: BlogPost = {
             </tr>
             <tr className="bg-white">
               <td className="border p-3">BigCommerce B2B Edition</td>
-              <td className="border p-3">Custom pricing, on the custom-priced Performance plan</td>
+              <td className="border p-3">B2B Edition custom priced; Performance plan from $1,499 a month billed yearly</td>
               <td className="border p-3">Punchout app, ERP middleware, headless front-end build</td>
             </tr>
             <tr className="bg-gray-50">
@@ -1170,7 +1173,7 @@ export const post: BlogPost = {
         the first build, ERP integration, hosting, upgrades and staff. Two costs are easy to miss:
         middleware subscriptions that bill every month, and payment fees such as{' '}
         <a
-          href="https://www.shopify.com/plus/pricing"
+          href="https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/shopify-plus-plan"
           target="_blank"
           rel="noopener noreferrer"
           className="text-[#B23E13] hover:underline"

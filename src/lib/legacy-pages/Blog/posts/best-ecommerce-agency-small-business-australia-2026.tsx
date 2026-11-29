@@ -48,6 +48,12 @@ import type { BlogPost } from '../data.types';
  *   WooCommerce, BigCommerce"; Alinga "Shopify Platinum Partner"; Moustache Republic "320 Pitt Street Sydney",
  *   "SINCE 2013", "Platforming (Shopify, Big Commerce)" (no Shopify Plus tier stated on its home page, so none is
  *   claimed for it below). Retitled 29 Oct 2026 away from "small business" (25 Oct audience rule); slug and id kept.
+ * 29 Nov 2026 re-check (refresh-2026-11-29, log docs/reports/refresh-2026-11-29/agencyLists.md): all seven
+ *   agencies live and still selling Shopify builds. The Hope Factory no longer says "one tier below Platinum"
+ *   (removed). Flux now says "Shopify Plus Agency" and "210+ stores since 2012", not "Shopify Plus Partner".
+ *   Keen to Design now gives running costs as "$1,500 to $3,000 per year" for a $5,000 site, replacing the
+ *   $500 to $3,000 maintenance row. Shopify AU prices, card rate, 2% gateway fee and Plus A$3,700 unchanged.
+ *   WolfIQ returned HTTP 403 on 29 Nov, so its two rows stay dated September 2026.
  * Shopify Plus build range: WP Creative (May 2026) A$30,000 to A$100,000+, as cited in shopify-cost-australia-2026.
  *
  * CASE FACTS: Belle Maison and GPSUK facts come from src/data/case-studies/index.ts (both built on Commerceflo).
@@ -67,16 +73,16 @@ export const post: BlogPost = {
   category: "E-Commerce Development",
   author: 'Bhavesh Barot',
   date: "Sep 26, 2026",
-  dateModified: "Oct 29, 2026",
+  dateModified: "Nov 29, 2026",
   readTime: '13 min read',
   imageUrl: "/blog-images/best-ecommerce-agency-small-business-australia-2026-hero.webp",
   meta: {
     title: "Best Ecommerce Agency in Australia (2026): 8 Compared",
-    description: "Eight ecommerce agencies in Australia, Shopify Plus partners in Melbourne and Sydney, and B2B and agentic commerce picks, checked on their own sites, Oct 2026.",
+    description: "Eight ecommerce agencies in Australia, Shopify Plus partners in Melbourne and Sydney, and B2B and agentic commerce picks, checked on their own sites, Nov 2026.",
   },
   keyTakeaways: [
     "Australian price guides put an ecommerce store build at roughly $5,000 to $25,000 (WolfIQ, 2026 guide) or $8,000 to $25,000+ (Keen to Design, April 2026). These are typical Australian market ranges, not FactoryJet prices.",
-    "Shopify's Australian plans cost A$56, A$149 or A$575 a month on monthly billing, and Shopify Payments takes 1.7% + 30c per domestic online card sale on Basic (shopify.com/au, checked September 2026).",
+    "Shopify's Australian plans cost A$56, A$149 or A$575 a month on monthly billing, and Shopify Payments takes 1.7% + 30c per domestic online card sale on Basic (shopify.com/au, checked 29 Nov 2026).",
     "Trade and retail in one store is now normal. If you sell wholesale too, ask each agency how they handle trade pricing, quotes and account-based ordering before you ask about design.",
     "Australian Consumer Law refund wording, GST on invoices, Afterpay or Zip, and Australia Post or Sendle rates should be in the first build, not added later.",
     "Seven agencies listed here have Australian offices. FactoryJet's senior engineers work remotely in Australian business hours and stay on after launch, and you own the code and accounts.",
@@ -91,7 +97,7 @@ export const post: BlogPost = {
     { q: "How long does it take to build a custom ecommerce website in Australia?", a: "For a custom-theme store on a platform like Shopify, plan on 3 to 5 weeks. Stores with subscriptions, B2B or a migration usually take 5 to 8 weeks, and headless or fully custom builds 8 to 14 weeks. Small sites of up to 5 pages can be delivered in 7 days. Content and product data being ready on time is the biggest factor in hitting any of these." },
     { q: "What payment gateways work best for Australian ecommerce sites in 2026?", a: "Shopify Payments, Stripe and PayPal cover most Australian stores, with Afterpay and Zip for buy now, pay later. For B2B, add invoicing with payment terms rather than forcing trade buyers through a retail checkout. Whatever you choose, check the fee per sale at your real order value, confirm payouts in AUD, and make sure GST lands correctly in Xero or MYOB." },
     { q: "Should Australian brands choose Shopify, WooCommerce, or custom Next.js for ecommerce?", a: "Shopify for most retailers: payments, Afterpay and hosting work out of the box, and the Australian Basic plan is A$56 a month. WooCommerce if you already run a content-heavy WordPress site and have someone to maintain it. Custom or headless builds for businesses with unusual workflows, heavy B2B needs or large catalogues, where the extra build cost buys control you will actually use." },
-    { q: "What ongoing maintenance do Australian ecommerce sites need after launch?", a: "Platform and app updates, payment and shipping checks, backups (for WooCommerce), uptime monitoring, speed checks as the catalogue grows, and a review of refund and privacy wording when rules change. Keen to Design puts annual website maintenance at $500 to $3,000 (April 2026), and stores often sit higher. We set support scope with each client after launch rather than selling fixed tiers." },
+    { q: "What ongoing maintenance do Australian ecommerce sites need after launch?", a: "Platform and app updates, payment and shipping checks, backups (for WooCommerce), uptime monitoring, speed checks as the catalogue grows, and a review of refund and privacy wording when rules change. Keen to Design says a site that costs $5,000 to build can cost $1,500 to $3,000 a year to run properly (updated April 2026, checked 29 Nov 2026), and stores often sit higher. We set support scope with each client after launch rather than selling fixed tiers." },
     { q: "Can Australian ecommerce sites sell internationally without a separate platform?", a: "Yes. Shopify Markets, WooCommerce extensions and custom builds can all show local currency, calculate international shipping and handle duties. Exports of goods are generally GST-free in Australia, but you still need the right settings and records. Check each destination's consumer and tax rules before you switch it on, and start with one or two countries rather than the whole world." },
     { q: "What is the biggest mistake Australian businesses make when choosing an ecommerce agency?", a: "Choosing on the portfolio's look instead of who will support the store after launch. Most problems show up months later: an app update breaks the cart, a payment method stops working, or rankings fall after a theme change. Ask who answers in that moment, how fast, and whether you own the code, domain and platform accounts. An agency that goes quiet after launch costs more than a higher quote." },
     { q: "Can AI build me an eCommerce website?", a: "AI can draft a store, but it cannot run one for you. Tools inside Shopify and other builders will produce a theme, product descriptions and images in minutes, which is fine for a test store. A store that sells at volume still needs a person to set up GST, refund wording under Australian Consumer Law, shipping rules, card fees and stock syncing. The sensible split: AI for drafts and product data, people for checkout, integrations and anything that touches money." },
@@ -103,10 +109,10 @@ export const post: BlogPost = {
     { q: "What are the disadvantages of Shopify?", a: "Three big ones: you rent the platform rather than own it, apps stack up fast, and you pay an extra transaction fee if you route payments through an outside gateway. A store running reviews, subscriptions, bundling, and upsell apps can easily spend more per month on apps than on the plan itself. Deep checkout and design customisation also hits a wall unless you are paying for Shopify Plus." },
     { q: "Is ecommerce still worth it in 2026?", a: "Yes, but not as a generic store. Australian online retail keeps growing, and the marketplaces keep taking the easy, price-driven end of it. What still works: a defined category, products people reorder, real margin, and content that gets picked up by both Google and AI assistants. What no longer works: a general store dropshipping the same items as 500 other sites at the same price." },
     { q: "Which Shopify agencies are the best in Australia?", a: "There is no single best one; it depends on your size and the job. Agencies that come up often in Australian searches and AI answers include The Hope Factory, Prosper Digital, Convert Digital, Alinga, Flux, Seventyfour Design and Moustache Republic, plus FactoryJet. Some lead on design, some on Shopify Plus, some on ERP integration and B2B. Ask each for live stores in your category and who will support the store after launch." },
-    { q: "What are the best Shopify Plus agencies in Australia?", a: "On their own websites on 21 October 2026, Convert Digital and Alinga described themselves as Shopify Platinum Partners, The Hope Factory as a Premier Partner, and Prosper Digital, Flux and Seventyfour Design as Shopify Plus Partners. Convert Digital also builds on commercetools, Alinga leads on B2B and migrations, and Flux on headless builds. Tiers change, so confirm each one in Shopify's Partner Directory and ask which Plus features they have shipped for a store like yours." },
-    { q: "How much does a Shopify Plus build cost in Australia?", a: "WP Creative (May 2026) puts a Shopify Plus build at roughly A$30,000 to A$100,000 or more, and Shopify lists Plus from A$3,700 a month on a three-year term (shopify.com/au, checked September 2026). These are Australian market figures, not FactoryJet prices. Within that range, a migration from Magento, the number of system connections and B2B features such as company accounts and trade price lists move the number more than design does." },
-    { q: "Who are the best Shopify Plus agencies in Melbourne?", a: "On their own sites on 29 October 2026: The Hope Factory (Shopify Premier Partner, team based in Melbourne), Convert Digital (Shopify Platinum Partner, Abbotsford office), Prosper Digital (certified Shopify Plus Partner, South Yarra studio), Seventyfour Design (Certified Shopify Plus Partner, lists ERP integrations and replatforming from Magento, WooCommerce and BigCommerce) and Flux (Shopify Plus Partner, team in Melbourne, Los Angeles and London). Confirm each tier in Shopify's Partner Directory and ask for two live Plus stores in your category." },
-    { q: "Where can I find an agency that builds ecommerce websites in Sydney?", a: "Three agencies had Sydney offices on their own sites when we checked on 29 October 2026: Convert Digital (Shopify Platinum Partner) and Prosper Digital (certified Shopify Plus Partner), both in Surry Hills, and Moustache Republic on Pitt Street, which builds on Shopify and BigCommerce. The Hope Factory, based in Melbourne, also runs a Sydney Shopify page. FactoryJet builds for Sydney brands remotely, in Sydney business hours. A store build needs nobody on site, so judge on live stores and support after launch." },
+    { q: "What are the best Shopify Plus agencies in Australia?", a: "On their own websites on 29 November 2026, Convert Digital and Alinga described themselves as Shopify Platinum Partners, The Hope Factory as a Premier Partner, Prosper Digital and Seventyfour Design as Shopify Plus Partners, and Flux as a Shopify Plus agency. Convert Digital also builds on commercetools, Alinga leads on B2B and migrations, and Flux on headless builds. Tiers change, so confirm each one in Shopify's Partner Directory and ask which Plus features they have shipped for a store like yours." },
+    { q: "How much does a Shopify Plus build cost in Australia?", a: "WP Creative (May 2026) puts a Shopify Plus build at roughly A$30,000 to A$100,000 or more, and Shopify lists Plus from A$3,700 a month on a three-year term (shopify.com/au, checked 29 Nov 2026). These are Australian market figures, not FactoryJet prices. Within that range, a migration from Magento, the number of system connections and B2B features such as company accounts and trade price lists move the number more than design does." },
+    { q: "Who are the best Shopify Plus agencies in Melbourne?", a: "On their own sites on 29 November 2026: The Hope Factory (Shopify Premier Partner, team based in Melbourne), Convert Digital (Shopify Platinum Partner, Abbotsford office), Prosper Digital (certified Shopify Plus Partner, South Yarra studio), Seventyfour Design (Certified Shopify Plus Partner, lists ERP integrations and replatforming from Magento, WooCommerce and BigCommerce) and Flux (describes itself as a Shopify Plus agency, team in Melbourne, Los Angeles and London). Confirm each tier in Shopify's Partner Directory and ask for two live Plus stores in your category." },
+    { q: "Where can I find an agency that builds ecommerce websites in Sydney?", a: "Three agencies had Sydney offices on their own sites when we checked on 29 November 2026: Convert Digital (Shopify Platinum Partner) and Prosper Digital (certified Shopify Plus Partner), both in Surry Hills, and Moustache Republic on Pitt Street, which builds on Shopify and BigCommerce. The Hope Factory, based in Melbourne, also runs a Sydney Shopify page. FactoryJet builds for Sydney brands remotely, in Sydney business hours. A store build needs nobody on site, so judge on live stores and support after launch." },
     { q: "What are the 7 major types of e-commerce?", a: "B2C, B2B, C2C, C2B, D2C, B2G, and C2G. Most Australian online sellers sit in B2C, D2C, or B2B, and a growing number run all three at once: public retail checkout, trade pricing for wholesale accounts, and their own brand sold direct. If that describes your business, pick a platform that handles trade accounts and quotes natively instead of stitching them together with plugins." },
   ],
   content: (
@@ -141,7 +147,7 @@ export const post: BlogPost = {
 
       <div className="overflow-x-auto mb-8">
         <table className="min-w-full border-collapse border border-gray-300">
-          <caption className="caption-bottom text-left text-xs text-gray-500 pt-2">Typical Australian market ranges, AUD, as published by each source. Checked 26 September 2026. Not FactoryJet prices.</caption>
+          <caption className="caption-bottom text-left text-xs text-gray-500 pt-2">Typical Australian market ranges, AUD, as published by each source. First checked 26 September 2026; Keen to Design and Shopify re-checked 29 November 2026 (WolfIQ blocked our fetch that day). Not FactoryJet prices.</caption>
           <thead className="bg-gray-800 text-white">
             <tr>
               <th className="p-3 border">Cost item</th>
@@ -167,18 +173,18 @@ export const post: BlogPost = {
             </tr>
             <tr>
               <td className="border p-3">Website maintenance</td>
-              <td className="border p-3">$500 to $3,000 a year</td>
-              <td className="border p-3"><a href="https://keentodesign.com.au/web-design-cost/" className={linkCls} {...ext}>Keen to Design</a> (Apr 2026)</td>
+              <td className="border p-3">$1,500 to $3,000 a year to run a $5,000 site</td>
+              <td className="border p-3"><a href="https://keentodesign.com.au/web-design-cost/" className={linkCls} {...ext}>Keen to Design</a> (Apr 2026, checked 29 Nov 2026)</td>
             </tr>
             <tr>
               <td className="border p-3">Shopify plan (monthly billing)</td>
               <td className="border p-3">A$56 Basic, A$149 Grow, A$575 Advanced</td>
-              <td className="border p-3"><a href="https://www.shopify.com/au/pricing" className={linkCls} {...ext}>shopify.com/au/pricing</a> (Sep 2026)</td>
+              <td className="border p-3"><a href="https://www.shopify.com/au/pricing" className={linkCls} {...ext}>shopify.com/au/pricing</a> (checked 29 Nov 2026)</td>
             </tr>
             <tr>
               <td className="border p-3">Shopify Payments, domestic online card (Basic)</td>
               <td className="border p-3">1.7% + 30c per sale</td>
-              <td className="border p-3"><a href="https://www.shopify.com/au/pricing" className={linkCls} {...ext}>shopify.com/au/pricing</a> (Sep 2026)</td>
+              <td className="border p-3"><a href="https://www.shopify.com/au/pricing" className={linkCls} {...ext}>shopify.com/au/pricing</a> (checked 29 Nov 2026)</td>
             </tr>
           </tbody>
         </table>
@@ -216,30 +222,30 @@ export const post: BlogPost = {
 
 
       <h2 className="text-2xl font-bold mt-8 mb-4">Best Shopify Plus Agencies in Australia</h2>
-      <p className="mb-4">Shopify is the platform most Australian direct-to-consumer brands end up on, so most searches for an ecommerce agency are in fact searches for a Shopify agency. Shopify Plus is the enterprise plan, and the agencies that work on it say so in their partner tier. We opened each agency's own website on 21 October 2026 and wrote down the tier and services it states about itself. Partner tiers are the agencies' own descriptions, so confirm them in Shopify's Partner Directory before you sign. One more thing to know when you compare lists: Flux publishes its own ranking of Australian Shopify Plus agencies and puts itself first. We include FactoryJet in ours and say so.</p>
+      <p className="mb-4">Shopify is the platform most Australian direct-to-consumer brands end up on, so most searches for an ecommerce agency are in fact searches for a Shopify agency. Shopify Plus is the enterprise plan, and the agencies that work on it say so in their partner tier. We opened each agency's own website on 21 October 2026, re-checked each on 29 November 2026, and wrote down the tier and services it states about itself. Partner tiers are the agencies' own descriptions, so confirm them in Shopify's Partner Directory before you sign. One more thing to know when you compare lists: Flux publishes its own ranking of Australian Shopify Plus agencies and puts itself first. We include FactoryJet in ours and say so.</p>
       <ul className="list-disc pl-6 mb-4 space-y-2">
         <li><strong><a href="https://www.convertdigital.com.au/" className={linkCls} {...ext}>Convert Digital</a></strong> (Melbourne, Sydney and Brisbane): Shopify and commercetools builds, systems integration, UX and conversion work. Describes itself as a Shopify Platinum Partner.</li>
         <li><strong><a href="https://www.alinga.com.au/" className={linkCls} {...ext}>Alinga</a></strong> (Gold Coast, Brisbane and Byron Bay): wholesale B2B, Shopify migrations and Klaviyo email. Describes itself as a Shopify Platinum and Klaviyo Platinum partner.</li>
-        <li><strong><a href="https://thehopefactory.com/" className={linkCls} {...ext}>The Hope Factory</a></strong> (Melbourne): design, Shopify Plus builds and growth work, an ecommerce agency since 2008 and a Shopify Partner since 2013. Describes itself as a Shopify Premier Partner, which it explains is one tier below Platinum.</li>
+        <li><strong><a href="https://thehopefactory.com/" className={linkCls} {...ext}>The Hope Factory</a></strong> (Melbourne): design, Shopify Plus builds and growth work, an ecommerce agency since 2008 and a Shopify Partner since 2013. Describes itself as a Shopify Premier Partner.</li>
         <li><strong><a href="https://prosperdigital.com.au/" className={linkCls} {...ext}>Prosper Digital</a></strong> (Melbourne and Sydney): Shopify Plus strategy, UX, development and optimisation since 2017. Describes itself as a certified Shopify Plus Partner.</li>
-        <li><strong><a href="https://flux.agency/" className={linkCls} {...ext}>Flux</a></strong> (Melbourne, with team in Los Angeles and London): Shopify Plus migrations and headless builds, with "210+ Shopify stores built since 2012" on its home page. Describes itself as a Shopify Plus Partner.</li>
+        <li><strong><a href="https://flux.agency/" className={linkCls} {...ext}>Flux</a></strong> (Melbourne, with team in Los Angeles and London): Shopify Plus migrations and headless builds, with "210+ stores since 2012" on its home page. Describes itself as a Shopify Plus agency.</li>
         <li><strong><a href="https://seventyfourdesign.com.au/" className={linkCls} {...ext}>Seventyfour Design</a></strong> (Melbourne): theme work, custom apps, migrations and ERP integrations. Describes itself as a Certified Shopify Plus Partner.</li>
       </ul>
       <p className="mb-4">Which one fits depends on the job more than the badge. A Platinum or Premier tier tells you the agency does a lot of Shopify work. It does not tell you whether it has built trade pricing, an ERP connection or a headless storefront like the one you need. Ask for two live Plus stores in your category, and ask who will be on your account after launch.</p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">Shopify Plus Agencies in Melbourne</h2>
-      <p className="mb-4">Five of the six Shopify Plus agencies above have a Melbourne office or team; only Alinga does not. We read each agency's own site again on 29 October 2026 and kept only what it says about itself. Partner tiers are self-described, so check them in Shopify's Partner Directory.</p>
+      <p className="mb-4">Five of the six Shopify Plus agencies above have a Melbourne office or team; only Alinga does not. We read each agency's own site again on 29 November 2026 and kept only what it says about itself. Partner tiers are self-described, so check them in Shopify's Partner Directory.</p>
       <ol className="list-decimal pl-6 mb-4 space-y-2">
-        <li><strong>The Hope Factory</strong>: Shopify Premier Partner, "one tier below Platinum" in its own words, with its team based in Melbourne and on Shopify since 2013. Suits brands that want design, build and growth work from one team.</li>
+        <li><strong>The Hope Factory</strong>: Shopify Premier Partner, with its team based in Melbourne and on Shopify since 2013. Suits brands that want design, build and growth work from one team.</li>
         <li><strong>Convert Digital</strong>: Shopify Platinum Partner with an office on Hoddle Street, Abbotsford. Builds on Shopify Plus and commercetools, and its site describes moving a client from Magento 1 to Shopify Plus. Suits brands that need systems integration.</li>
         <li><strong>Prosper Digital</strong>: certified Shopify Plus Partner with a studio on Wilson Street, South Yarra. Covers Plus strategy, UX, development and optimisation.</li>
         <li><strong>Seventyfour Design</strong>: Certified Shopify Plus Partner. Lists ERP integrations, custom app development and replatforming from Magento, WooCommerce and BigCommerce.</li>
-        <li><strong>Flux</strong>: Shopify Plus Partner with team in Melbourne, Los Angeles and London, and "210+ Shopify stores built since 2012". Suits brands selling into the US or UK, and headless builds.</li>
+        <li><strong>Flux</strong>: a self-described Shopify Plus agency with team in Melbourne, Los Angeles and London, and "210+ stores since 2012". Suits brands selling into the US or UK, and headless builds.</li>
       </ol>
       <p className="mb-4">For a Melbourne brand weighing a rebuild, our <a href="/au/melbourne" className={linkCls}>Melbourne page</a> covers Shopify and Shopify Plus builds, Magento and WooCommerce migrations, B2B ordering and Xero sync for Melbourne businesses.</p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">Shopify Plus Agencies in Sydney</h2>
-      <p className="mb-4">Fewer Shopify Plus agencies keep a Sydney office. Two agencies on this list, Convert Digital and Prosper Digital, run Sydney and Melbourne offices. Checked on each agency's own site on 29 October 2026.</p>
+      <p className="mb-4">Fewer Shopify Plus agencies keep a Sydney office. Two agencies on this list, Convert Digital and Prosper Digital, run Sydney and Melbourne offices. Checked on each agency's own site on 29 November 2026.</p>
       <ol className="list-decimal pl-6 mb-4 space-y-2">
         <li><strong>Convert Digital</strong>: Shopify Platinum Partner, Sydney office at 285A Crown Street, Surry Hills, alongside Melbourne and Brisbane.</li>
         <li><strong>Prosper Digital</strong>: certified Shopify Plus Partner, Sydney studio on Crown Street, Surry Hills, the same team as its South Yarra office.</li>
