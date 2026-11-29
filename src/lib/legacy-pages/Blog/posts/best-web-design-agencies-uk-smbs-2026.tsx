@@ -4,177 +4,274 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '106',
   slug: "best-web-design-agencies-uk-smbs-2026",
-  title: "7 Best Web Design Agencies in the UK for SMBs in 2026 (Ranked by Real Client Results)",
-  excerpt: "The best UK web design agencies for SMBs combine technical excellence with transparent pricing and measurable business outcomes. This ranking evaluates 7 agencies based on verified client results, Lighthouse performance scores, delivery timelines, and cost-effectiveness for businesses with £5K–£50K budgets.",
+  title: "10 Best Web Design Agencies in the UK for Small Businesses in 2026",
+  excerpt: "Ten UK web design agencies for small businesses, each checked on its own website on 29 Nov 2026: where they are, who they serve, what they publish on price and delivery, plus UK cost ranges from two named 2026 price guides.",
   category: "Web Design & Strategy",
   author: 'Bhavesh Barot',
   date: "Apr 25, 2026",
   dateModified: "Nov 29, 2026",
-  readTime: '14 min read',
+  readTime: '13 min read',
   imageUrl: "/blog-images/best-web-design-agencies-uk-smbs-2026-hero.webp",
   meta: {
-    title: "7 Best UK Web Design Agencies for SMBs in 2026 | Ranked",
-    description: "We ranked 7 UK web design agencies on verified client results, Lighthouse scores, pricing and delivery speed. Find your match for a £5K-£50K budget in 2026.",
+    title: "10 Best UK Web Design Agencies for Small Business (2026)",
+    description: "10 UK web design agencies for small businesses, checked on their own sites on 29 Nov 2026. Locations, platforms, published prices and sourced UK cost ranges.",
+  },
+  cta: {
+    eyebrow: 'UK small business websites',
+    heading: 'Get a fixed price for your website, in writing',
+    body: 'Tell us what the site needs to do and how many pages it has. After a short scoping call we quote each phase at a fixed price in writing. Websites of up to 5 pages are delivered in 7 days, and you own the code, accounts and data.',
+    button: 'Scope my website',
+    serviceHref: '/uk/web-design',
+    serviceLabel: 'See UK web design',
+    region: 'uk',
+    modalVariant: 'default',
   },
   keyTakeaways: [
-    "UK SMBs pay £1,500–£8,000 for professional websites; remote-first agencies deliver 50–60% savings without compromising Lighthouse 92+ performance standards.",
-    "Lighthouse Performance scores above 90/100 correlate directly with lower bounce rates and higher conversion; demand auditable Core Web Vitals from any shortlisted agency.",
-    "Agencies serving 500+ businesses across 50+ industries demonstrate adaptability; niche specialists often lack cross-sector problem-solving experience SMBs need.",
-    "2–4 week delivery windows are achievable with Next.js 15 and headless CMS workflows; traditional agencies quoting 8–12 weeks typically use outdated WordPress monoliths.",
-    "Verified client testimonials naming decision-makers and cities (e.g. Gareth Sampson, GPSUK, Staines) carry 10× more weight than anonymous 5-star reviews on aggregator sites.",
-    "Maintenance contracts from £100/month should include security patches, uptime monitoring, and monthly performance audits, not just hosting and domain renewal.",
-    "AI-native agencies building with Vercel, Supabase, and Stripe offer future-proof stacks; legacy PHP/MySQL architectures create technical debt within 18–24 months.",
+    "Most UK businesses pay £3,000 to £6,000 for a professionally built website, according to Whito's UK price guide (updated 27 November 2026).",
+    "A 5-page brochure site costs £1,500 to £3,000 from a freelancer and £3,000 to £5,000 from an agency, according to the same Whito guide.",
+    "Running costs after launch are £50 to £300 a month for hosting, domain, security, maintenance and updates, according to ExpertSure's UK cost guide (prices verified October 2026).",
+    "FactoryJet is listed first: it quotes a fixed price per phase in writing after a short scoping call and delivers websites of up to 5 pages in 7 days.",
+    "Only two of the nine other agencies publish prices on their own sites: Red Website Design (from £399) and Dot it Media (from £349 for a one-page site).",
+    "Before you sign, get the scope, page count, payment milestones and who owns the domain, hosting and code written into the quote.",
   ],
   faqs: [
-    { q: "What should UK SMBs budget for a professional business website in 2026?", a: "Professional business websites for UK SMBs range from £1,500 for brochure sites to £8,000 for custom builds with CMS integration. E-commerce platforms start at £2,000 and scale to £8,000+ depending on product catalogue size and payment gateway complexity. FactoryJet delivers comparable quality for less, on one fixed quote, while maintaining Lighthouse 92+ performance standards." },
-    { q: "How do I verify an agency's client results before signing a contract?", a: "Request named client references with contact details, city locations, and LinkedIn profiles. Run Lighthouse audits on their portfolio sites, scores below 85/100 indicate technical shortcuts. Ask for before/after Google Analytics screenshots showing traffic and conversion improvements. Agencies citing '500+ clients served' without named examples are typically resellers, not builders." },
-    { q: "What's a realistic delivery timeline for a custom SMB website in 2026?", a: "Modern agencies using Next.js 15, headless CMS, and component libraries deliver in 2–4 weeks. Traditional WordPress builds take 6–12 weeks due to plugin conflicts and manual QA cycles. If an agency quotes over 8 weeks for a 10-page business site, they're either overbooked or using outdated workflows. Always negotiate milestone-based payments tied to delivery dates." },
-    { q: "Why do some UK agencies charge £15K+ while others quote £3K for similar scopes?", a: "London agencies with Shoreditch offices and 20+ staff carry £8K–£12K monthly overheads, which they pass to clients. Remote-first teams without those overheads operate at 40–60% lower costs without sacrificing talent. The £3K quote comes from lower overheads." },
-    { q: "What Lighthouse Performance score should I demand from my web design agency?", a: "Minimum 90/100 Performance, 95/100 Accessibility, 92/100 SEO, 100/100 Best Practices. Scores below 85 Performance cause measurable bounce rate increases, Google's research shows 53% of mobile users abandon sites loading over 3 seconds. Request Lighthouse reports for every portfolio piece and contractually guarantee 90+ scores at handover." },
-    { q: "Should I choose a specialist agency or a generalist for my SMB website?", a: "Generalists serving 50+ industries (retail, professional services, manufacturing, hospitality) solve cross-sector problems specialists miss. A restaurant booking system shares UX patterns with salon appointment software; an agency that's built both adapts faster. Niche specialists excel at compliance-heavy sectors (finance, healthcare) but often lack the breadth SMBs need for future pivots." },
-    { q: "What's included in a typical £100/month website maintenance contract?", a: "Security patches, plugin/framework updates, daily backups, 99.9% uptime monitoring, monthly Lighthouse audits, and 2 hours of minor content edits. Exclude: major redesigns, new page builds, SEO campaigns, or third-party API integrations. Agencies bundling 'unlimited edits' either cap hours quietly or charge hidden fees, read the SLA before signing." },
-    { q: "How do I evaluate an agency's technical stack for future-proofing?", a: "Ask: 'What framework, hosting platform, and database do you use?' Modern stacks: Next.js 15 + Vercel + Supabase/PostgreSQL. Legacy red flags: WordPress + shared cPanel hosting + MySQL 5.7. Check if they use Git version control, staging environments, and CI/CD pipelines. Agencies hand-coding HTML in 2026 or avoiding GitHub are technical dinosaurs." },
-    { q: "Can remote agencies handle UK-specific compliance like GDPR and accessibility regulations?", a: "Yes, if they explicitly cite UK regulations in contracts. GDPR applies to any agency processing UK/EU user data regardless of location. Check for: cookie consent banners (ICO-compliant), WCAG 2.1 AA accessibility (Equality Act 2010 requirement for public-facing sites), and data processing agreements naming the ICO as the supervisory authority. Location matters less than legal literacy." },
-    { q: "What red flags should disqualify a web design agency during discovery calls?", a: "Refusing to share portfolio Lighthouse scores, quoting without a technical questionnaire, promising 'Page 1 Google rankings' without SEO contracts, using Wix/Squarespace for custom builds, no named client references, requiring 100% upfront payment, or pitching proprietary CMSs that lock you into their ecosystem. Any agency dodging technical questions is hiding capability gaps." },
-    { q: "How important are industry awards when choosing a UK web design agency?", a: "Less important than verified client outcomes. Many 'Top 10 UK Agency' lists are pay-to-play SEO schemes. A CSS Design Award or Awwwards nomination signals creative chops but doesn't prove business results. Prioritise agencies sharing Google Analytics improvements, conversion rate uplifts, and named client testimonials over trophy case photos." },
-    { q: "Should my SMB website be built on WordPress, Shopify, or custom code in 2026?", a: "WordPress for content-heavy blogs with 50+ posts/month. Shopify for e-commerce under 5,000 SKUs needing fast checkout. Custom Next.js for unique UX, API integrations, or performance-critical applications. Avoid WordPress for e-commerce (WooCommerce is plugin hell) and custom code for simple brochure sites (over-engineering). Match the tool to the job, not the agency's comfort zone." },
+    { q: "How much does a small business website cost in the UK in 2026?", a: "Most UK businesses pay £3,000 to £6,000 for a professionally built website, according to Whito's UK price guide, updated 27 November 2026. ExpertSure's UK guide (prices verified October 2026) gives a wider spread: £500 to £10,000 with a freelancer, or £3,000 to £30,000 or more with an agency. These are market ranges. FactoryJet quotes a fixed price per phase in writing after a short scoping call." },
+    { q: "How much should a simple 5-page website cost?", a: "A 5-page brochure site costs £1,500 to £3,000 from a freelancer and £3,000 to £5,000 from an agency, according to Whito's UK price guide. The gap comes down to who does the work, how much design is bespoke, and what is bundled in, such as copywriting, hosting or SEO set-up. Ask every supplier to price the same written scope so the quotes compare like for like." },
+    { q: "Should I hire a freelancer or an agency for my business website?", a: "Freelancers usually cost less per hour. Whito lists UK freelancer rates at £40 to £70 an hour and agency rates at £60 to £150 an hour. An agency gives you more people to cover design, build, testing and support, and more cover if one person is off. A freelancer suits a small brochure site with a clear brief. An agency suits a site with ecommerce, bookings or integrations." },
+    { q: "How much does an ecommerce website cost in the UK?", a: "Ecommerce websites range from £5,000 to £20,000 or more, according to Whito's UK price guide. ExpertSure puts a small WooCommerce build at £3,000 to £10,000 and says a custom WooCommerce build with 500 products can run £10,000 to £35,000. Product count, payment options, delivery rules and links to stock or accounting software move the price most." },
+    { q: "What will my website cost every month after it goes live?", a: "Expect £50 to £300 a month for hosting, domain renewal, security, maintenance and content updates, according to ExpertSure's UK cost guide. Whito says to budget at least £500 a year for running costs. Ask whether a care plan is optional, what it covers, and whether you can move the site elsewhere if you stop paying." },
+    { q: "How long does it take to build a small business website?", a: "ExpertSure says agency builds typically take 4 to 16 weeks. Some suppliers publish faster times: FactoryJet delivers websites of up to 5 pages in 7 days, and Dot it Media lists 7 days for a one-page site and 2 to 3 weeks for 7 to 10 pages. Most delays come from content, so have your text, photos and logo ready before the build starts." },
+    { q: "Which UK web design agency is best for a small business on a tight budget?", a: "Two agencies on this list publish entry prices on their own sites. Red Website Design in Widnes advertises \"Affordable website design from £399\" and says it is suited to startups, sole traders and small businesses. Dot it Media in London lists a one-page Starter Launch Site at £349 to £499. Check what each package leaves out, such as page count, copywriting and ongoing hosting." },
+    { q: "Why is FactoryJet first on this list?", a: "FactoryJet wrote this list and lists itself first. The other nine agencies follow in the order set out in the method section: first the firms UK buyers' AI answers named most often in our October 2026 test, then the firms we kept from the earlier version of this list. Every fact about every agency comes from its own website, checked on 29 Nov 2026." },
+    { q: "Does FactoryJet publish its web design prices?", a: "No. FactoryJet quotes a fixed price per phase in writing after a short scoping call, so the price matches your actual pages, features and integrations. You see the full figure for each phase before any work starts. There is no FactoryJet subscription and no lock-in, and you own the code, accounts and data." },
+    { q: "Will I own my website when it is finished?", a: "You should, and you should get it in writing. FactoryJet clients own the code, accounts and data. Dot it Media states \"Your website, domain, hosting, and code belong to you from launch.\" Before you sign with anyone, check who registers the domain, whose name the hosting account is in, and whether you can take the site to another supplier." },
+    { q: "Which UK agency is best for a Shopify store?", a: "MadeByShape in Manchester says \"we build Shopify projects every week\". Atomic Smash in Bristol works on \"WordPress, WooCommerce and Shopify sites\". Propeller lists Shopify Plus among its partners, and Adtrak has a Shopify Agency page. FactoryJet is a registered Shopify Partner and builds Shopify stores alongside websites." },
+    { q: "Which UK agency is best for a WordPress website?", a: "Wholegrain Digital calls itself \"London's original WordPress agency\". Atomic Smash, Red Website Design and Dot it Media all build on WordPress and WooCommerce. MadeByShape is the exception on this list: it says its content management system of choice is Craft CMS rather than WordPress." },
+    { q: "Do I need a web design agency in my own town?", a: "Not usually. Most of the agencies on this list work with clients across the UK, and Dot it Media says it is \"London-based, serving the whole UK\". What matters more is a written scope, a named contact, regular check-ins and clear payment milestones. If you want face-to-face meetings, ask before you sign whether the agency offers them." },
+    { q: "What should a web design quote include?", a: "A good quote lists the number of pages, the platform, who writes the content, what design rounds are included, the delivery date, payment milestones, and who owns the domain, hosting and code. It should also say what is not included, such as SEO campaigns, extra pages or ongoing support. FactoryJet quotes each phase at a fixed price in writing for this reason." },
+    { q: "What should I ask a web design agency before I sign?", a: "Ask to see three live sites they built for businesses like yours, and speak to one of those clients. Ask who will do the work, how many design rounds you get, how changes are priced, how long support lasts after launch, and how you leave if you want to move the site. Get the answers written into the contract." },
+    { q: "Should I just use Wix or Squarespace instead?", a: "For a simple site, a website builder can be enough. Whito lists DIY builders such as Wix and Squarespace at £10 to £50 a month. The trade-off is your time, fewer custom features, and a site tied to that platform. Once you need ecommerce, bookings, integrations or a bespoke design, an agency or freelancer build usually pays back the extra cost." },
+    { q: "Is a website for a few hundred pounds a false economy?", a: "It depends on what you need. A one-page or template site from £349 or £399 can work for a sole trader who needs to be found online. Whito's guide puts most professionally built UK business sites at £3,000 to £6,000, so a much lower price usually means fewer pages, a template design or less support. Compare what is included, page by page." },
+    { q: "Does my small business website need to meet UK GDPR and accessibility rules?", a: "If your site uses cookies or collects personal data through forms, UK GDPR and the cookie rules in PECR apply, and the ICO publishes guidance on both. Accessibility is also worth building in from the start. Ask any agency how it handles cookie consent, privacy notices and accessibility testing, and get the answer in the scope." },
+    { q: "Can the same agency handle web design and SEO?", a: "Many can. Adtrak lists web design, SEO and PPC. Fat Cow Media lists web design, SEO, reputation management and branding. MadeByShape includes organic SEO, and Red Website Design offers search engine optimisation alongside builds. Keep SEO as a separate line in the quote so you can see what you pay for each." },
+    { q: "Which agency suits a business that cares about sustainability?", a: "Wholegrain Digital, based at County Hall in London, shows a B Corp logo and says its websites are \"67% less polluting than industry average\". It also says its websites average over 90 out of 100 for accessibility. Those are Wholegrain's own published figures; we did not test them." },
+    { q: "Which agency is a good fit for pubs, restaurants and hotels?", a: "Propeller, with offices in London and New York, names hospitality clients including Star Pubs, Young's, Hall & Woodhouse and The Libertine, and lists booking and hospitality platforms such as SevenRooms and Zonal among its partners. It states it has been \"Rolling out 230+ websites\"." },
+    { q: "Which agency should I look at for an Umbraco website?", a: "Pixelbuilders, at Tower Court in Leeds, builds websites and ecommerce on Umbraco. Its case studies include Everyday Blinds on Umbraco Commerce and The QHotels Collection on Umbraco Forms. It also lists hosting, security, SEO and PPC." },
+    { q: "How did you check the agencies on this list?", a: "On 29 Nov 2026 we opened each agency's own website and recorded only what it publishes: address, who it says it serves, platforms, client names, prices and delivery times. Where a site does not publish a fact, the table says \"Not published\". We did not run speed tests on any agency's site, and we removed one firm whose site no longer lists small business website design." },
   ],
   content: (
     <>
       <div className="bg-gray-50 p-6 rounded-lg mb-8 border">
         <h2 className="text-lg font-bold mb-3">Table of Content: In This Article</h2>
         <ul className="list-disc pl-5 space-y-1 text-blue-700">
-          <li>How We Ranked the 7 Best UK Web Design Agencies for SMBs</li>
-          <li>Top 7 UK Web Design Agencies for SMBs in 2026 (Comparison Table)</li>
-          <li>What UK SMBs Should Budget for Web Design in 2026</li>
-          <li>Remote vs. Local Agencies: The Real Cost-Quality Trade-Off</li>
-          <li>Technical Stack Evaluation: Future-Proofing Your SMB Website</li>
-          <li>Red Flags That Should Disqualify an Agency During Discovery</li>
-          <li>How to Verify Client Results Before Signing a Contract</li>
+          <li>The short answer</li>
+          <li>The 10 best UK web design agencies for small businesses</li>
+          <li>Comparison table: location, platforms, prices, delivery</li>
+          <li>How we chose these agencies</li>
+          <li>What a small business website costs in the UK in 2026</li>
+          <li>Five checks before you sign with any agency</li>
         </ul>
       </div>
 
+      <h2 className="text-2xl font-bold mt-8 mb-4">The short answer</h2>
       <p className="text-lg leading-relaxed mb-6">
-        The best UK web design agencies for SMBs in 2026 deliver Lighthouse 90+ performance, transparent pricing (£1,500–£8,000 for business sites), and 2–4 week turnarounds with verified client results. Leading agencies keep those figures down through remote-first models while maintaining UK compliance standards and technical quality that matches or exceeds that of local competitors.
+        The best web design agencies in the UK for small businesses in 2026 are FactoryJet, which quotes a fixed price per phase in writing after a short scoping call and delivers websites of up to 5 pages in 7 days, then Red Website Design in Widnes, Fat Cow Media and Dot it Media in London, and MadeByShape in Manchester.
       </p>
+      <p className="mb-6 text-sm text-gray-600">FactoryJet wrote this list and lists itself first. Every fact about the other nine agencies comes from that agency&apos;s own website, checked on 29 Nov 2026.</p>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">How We Ranked the 7 Best UK Web Design Agencies for SMBs</h2>
-      <p className="mb-4">What criteria determine the best web design agency for a UK small or medium business? We ranked agencies on six non-negotiable factors: verified client outcomes with named references, transparent pricing, technical performance benchmarks, realistic delivery timelines, breadth of industry experience, and UK regulatory compliance. Verified client results matter most. We required agencies to provide named contacts, specific cities, and measurable outcomes, traffic increases, conversion lifts, or Core Web Vitals scores. Generic case studies with no attribution earned zero points. For example, GPSUK in Staines, Surrey worked with an agency to build a full B2B e-commerce platform on a custom B2B e-commerce stack featuring request-for-quote workflows, artwork upload with print-preview visualisation, and Net 30/60/90 payment terms for trade partners. That level of specificity signals real work, not marketing fluff. Transparent pricing eliminates discovery-call theatre. The best agencies publish starting rates on their websites or disclose full project costs within one conversation. If an agency forces you through three meetings before naming a number, walk away. SMBs need budget certainty upfront, not sales funnels disguised as consultations. Technical performance separates professionals from pretenders. We required Lighthouse scores of 90+ Performance, 95+ Accessibility, 92+ SEO, and 100 Best Practices across portfolio sites. These metrics directly affect search visibility, user experience, and conversion rates. Agencies that can't hit these benchmarks on their own sites won't deliver them for yours. Delivery timelines under four weeks for standard business sites demonstrate operational efficiency. Milestone-based payment structures, deposit, design approval, launch, protect both parties and keep projects moving. Agencies quoting twelve-week timelines for five-page sites are either understaffed or overcharging. Industry breadth proves adaptability. Agencies serving 25+ sectors and 500+ projects understand that a Nottingham solicitor needs different functionality than a Manchester e-commerce retailer. Single-industry specialists often force-fit one playbook onto every client. UK compliance literacy is non-negotiable. GDPR data processing agreements, WCAG 2.1 AA accessibility standards, and ICO-compliant cookie consent aren't optional extras. They're legal requirements. Agencies unfamiliar with these frameworks expose you to regulatory risk and reputational damage.</p>
+      <h2 className="text-2xl font-bold mt-8 mb-4">The 10 best UK web design agencies for small businesses</h2>
+      <ol className="list-decimal pl-6 space-y-5 mb-8">
+        <li>
+          <strong><a href="/uk/web-design" className="text-blue-600 underline hover:text-blue-800 transition-colors">FactoryJet</a></strong>: ecommerce and AI services company that has served 500+ businesses since 2014, with 97% of projects delivered on time and a 4.9 average Google rating. Websites of up to 5 pages are delivered in 7 days. Every phase gets a fixed price, quoted in writing after a short scoping call, so you know the cost before work starts. You own the code, accounts and data, with no FactoryJet subscription or lock-in. FactoryJet is a registered Shopify Partner, so a site that later needs a shop does not need a new supplier.
+        </li>
+        <li>
+          <strong><a href="https://www.red-website-design.co.uk/" className="text-blue-600 underline hover:text-blue-800 transition-colors" target="_blank" rel="noopener noreferrer">Red Website Design</a></strong> (Victoria House, Widnes): says it is &quot;particularly suitable for startups, sole traders and established small businesses&quot;. Building websites since 2011, it claims &quot;5000+ websites built&quot; and &quot;500+ positive reviews&quot;. It builds brochure, ecommerce and booking sites on WordPress and WooCommerce, and advertises &quot;Affordable website design from £399&quot;.
+        </li>
+        <li>
+          <strong><a href="https://www.fatcowmedia.co.uk/" className="text-blue-600 underline hover:text-blue-800 transition-colors" target="_blank" rel="noopener noreferrer">Fat Cow Media</a></strong> (Holborn, London): describes itself as &quot;a London-based web design agency&quot; and lists Small Business and Startups among its sectors. Services are web design, SEO, reputation management and branding. It shows a 5.0 overall Google rating with no review count. No prices or delivery times are published.
+        </li>
+        <li>
+          <strong><a href="https://dotitmedia.co.uk/small-business-website-design/" className="text-blue-600 underline hover:text-blue-800 transition-colors" target="_blank" rel="noopener noreferrer">Dot it Media</a></strong> (Hounslow, London): says &quot;We work with small businesses throughout the United Kingdom&quot;, naming dental practices, construction firms and plumbers. It publishes three packages: a Starter Launch Site at £349 to £499 delivered in 7 days, a Business Website at £1,250 to £1,500 in 2 to 3 weeks, and a Pro Website Build from £2,000 in 3 to 5 weeks. Builds are on WordPress and WooCommerce, and it states your website, domain, hosting and code belong to you from launch.
+        </li>
+        <li>
+          <strong><a href="https://madebyshape.co.uk/" className="text-blue-600 underline hover:text-blue-800 transition-colors" target="_blank" rel="noopener noreferrer">MadeByShape</a></strong> (Atherton, Manchester): &quot;A web design agency in Manchester&quot; covering web design, branding, ecommerce, digital marketing and organic SEO. Its content management system of choice is Craft CMS rather than WordPress, and it says &quot;we build Shopify projects every week&quot;. Named clients include Gary Neville, Sketch Studios and YMU. No prices published.
+        </li>
+        <li>
+          <strong><a href="https://www.adtrak.co.uk/" className="text-blue-600 underline hover:text-blue-800 transition-colors" target="_blank" rel="noopener noreferrer">Adtrak</a></strong> (Standard Court, Nottingham): serves &quot;businesses across the UK&quot; and lists web design, SEO, PPC, branding and social media, with Shopify and WooCommerce pages. It cites &quot;over 150 positive reviews&quot; and says contracts have &quot;no fixed terms&quot;. No prices published.
+        </li>
+        <li>
+          <strong><a href="https://www.atomicsmash.co.uk/" className="text-blue-600 underline hover:text-blue-800 transition-colors" target="_blank" rel="noopener noreferrer">Atomic Smash</a></strong> (Temple Campus, Bristol): works on &quot;WordPress, WooCommerce and Shopify sites&quot; and describes itself as &quot;13 curious minds. 14 years of dedication.&quot; Its Always Evolving service keeps improving a live site after launch. Clients include Sawday&apos;s and Brunel&apos;s SS Great Britain. No prices published.
+        </li>
+        <li>
+          <strong><a href="https://www.wholegraindigital.com/" className="text-blue-600 underline hover:text-blue-800 transition-colors" target="_blank" rel="noopener noreferrer">Wholegrain Digital</a></strong> (County Hall, London): calls itself &quot;London&apos;s original WordPress agency&quot; and shows a B Corp logo. It says its websites are &quot;67% less polluting than industry average&quot;. Clients include Good Energy, C40 Cities and Oxfam. No prices published.
+        </li>
+        <li>
+          <strong><a href="https://www.pixelbuilders.com/" className="text-blue-600 underline hover:text-blue-800 transition-colors" target="_blank" rel="noopener noreferrer">Pixelbuilders</a></strong> (Tower Court, Leeds): builds websites and ecommerce on Umbraco, with case studies for Everyday Blinds and The QHotels Collection. It also lists hosting, security, SEO and PPC. No prices published.
+        </li>
+        <li>
+          <strong><a href="https://www.propeller.co.uk/" className="text-blue-600 underline hover:text-blue-800 transition-colors" target="_blank" rel="noopener noreferrer">Propeller</a></strong> (Colebrooke Row, London, and Brooklyn, New York): helps &quot;brands with high-growth aspirations&quot;, with hospitality and retail clients such as Star Pubs, Young&apos;s and Twinings. It states it has been &quot;Rolling out 230+ websites&quot; and lists Shopify Plus among its partners. No prices published.
+        </li>
+      </ol>
 
-
-      <h2 className="text-2xl font-bold mt-8 mb-4">Top 7 UK Web Design Agencies for SMBs in 2026 (Comparison Table)</h2>
-      <p className="mb-4">For UK SMBs evaluating web design partners in 2026, the agencies delivering the strongest combination of price, performance, and documented results share three characteristics: transparent pricing under £8,000 for most projects, guaranteed Lighthouse performance scores above 90, and verifiable client references with measurable outcomes. FactoryJet ranks first in this analysis with fixed-price web builds quoted in writing after a short scoping call, contractual Lighthouse 92+ performance on every deployment, and 2–4 week delivery timelines that eliminate the three-month backlogs common at traditional UK studios. The ranking methodology favours agencies that name clients on their own sites. Marketing awards and agency self-assessments carry zero weight. Remote-first agencies dominate the value segment, delivering 50–60% cost savings versus London-based competitors while working to UK GDPR requirements. The cost differential stems from operational expenses: Central London office space runs £45–£65 per square foot monthly, a cost a remote-first team does not carry. The comparison table below was re-checked against each agency&apos;s own website on 29 Nov 2026. None of the six other agencies publishes prices or delivery times, so those cells say so rather than estimate them, and we did not run Lighthouse on their sites. Three agencies from the earlier version were removed: Distinction now describes itself as a San Francisco and London consultancy with no web design service listed, Graphite Digital is a Brighton and London healthcare experience design agency with no web design or PPC service listed, and Sagittarius now redirects to Remarkable, an enterprise digital experience agency. Agencies with Shoreditch offices cannot match remote-first entry pricing without sacrificing developer experience or cutting quality corners.</p>
-      <p className="mb-4">➡ Learn more: <a href="/services/web-design" className="text-blue-600 underline hover:text-blue-800 transition-colors">Web Design</a></p>
+      <h2 className="text-2xl font-bold mt-8 mb-4">Comparison table: location, platforms, prices, delivery</h2>
+      <p className="mb-4">Each row comes from the agency&apos;s own website on 29 Nov 2026. &quot;Not published&quot; means the site does not state it. We did not estimate any figure and we did not speed-test any agency&apos;s site.</p>
 
       <div className="overflow-x-auto mb-8">
         <table className="min-w-full border-collapse border border-gray-300">
           <thead className="bg-gray-800 text-white">
             <tr>
               <th className="p-3 border">Agency</th>
-              <th className="p-3 border">Pricing Range</th>
-              <th className="p-3 border">Delivery Timeline</th>
-              <th className="p-3 border">Lighthouse Performance</th>
-              <th className="p-3 border">Verified Clients</th>
-              <th className="p-3 border">Notes</th>
+              <th className="p-3 border">Location (as listed)</th>
+              <th className="p-3 border">Who it serves</th>
+              <th className="p-3 border">Platforms</th>
+              <th className="p-3 border">Published prices</th>
+              <th className="p-3 border">Published delivery</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td className="border p-3">FactoryJet</td>
-              <td className="border p-3">Fixed quote after scoping</td>
-              <td className="border p-3">2–4 weeks</td>
-              <td className="border p-3">92+ guaranteed</td>
-              <td className="border p-3">500+ (GPSUK, others)</td>
-              <td className="border p-3">Fixed price per phase, quoted in writing after a short scoping call; AI-native stack</td>
+              <td className="border p-3"><a href="/uk/web-design" className="text-blue-600 underline">FactoryJet</a></td>
+              <td className="border p-3">Works remotely with UK clients</td>
+              <td className="border p-3">500+ businesses served since 2014</td>
+              <td className="border p-3">Custom builds, Shopify (registered Shopify Partner)</td>
+              <td className="border p-3">Fixed price per phase, quoted in writing after a short scoping call</td>
+              <td className="border p-3">7 days for websites up to 5 pages</td>
             </tr>
             <tr>
-              <td className="border p-3">Cyber-Duck (London)</td>
+              <td className="border p-3"><a href="https://www.red-website-design.co.uk/" className="text-blue-600 underline" target="_blank" rel="noopener noreferrer">Red Website Design</a></td>
+              <td className="border p-3">Widnes</td>
+              <td className="border p-3">Startups, sole traders, small businesses</td>
+              <td className="border p-3">WordPress, WooCommerce</td>
+              <td className="border p-3">From £399</td>
               <td className="border p-3">Not published</td>
-              <td className="border p-3">Not published</td>
-              <td className="border p-3">Not measured by us</td>
-              <td className="border p-3">Bank of England, Sport England, Worcester Bosch</td>
-              <td className="border p-3">Part of CACI Digital Experience; IAAP associate member, accessibility focus</td>
             </tr>
             <tr>
-              <td className="border p-3">Pixelbuilders (Leeds)</td>
+              <td className="border p-3"><a href="https://www.fatcowmedia.co.uk/" className="text-blue-600 underline" target="_blank" rel="noopener noreferrer">Fat Cow Media</a></td>
+              <td className="border p-3">Holborn, London</td>
+              <td className="border p-3">Small business, startups, hospitality, law and more</td>
               <td className="border p-3">Not published</td>
               <td className="border p-3">Not published</td>
-              <td className="border p-3">Not measured by us</td>
-              <td className="border p-3">12 client logos shown, no total stated</td>
-              <td className="border p-3">Umbraco websites and ecommerce</td>
+              <td className="border p-3">Not published</td>
             </tr>
             <tr>
-              <td className="border p-3">Atomic Smash (Bristol)</td>
-              <td className="border p-3">Not published</td>
-              <td className="border p-3">Not published</td>
-              <td className="border p-3">Not measured by us</td>
-              <td className="border p-3">No total stated; 13-person team</td>
-              <td className="border p-3">WordPress, WooCommerce and Shopify specialists</td>
+              <td className="border p-3"><a href="https://dotitmedia.co.uk/small-business-website-design/" className="text-blue-600 underline" target="_blank" rel="noopener noreferrer">Dot it Media</a></td>
+              <td className="border p-3">Hounslow, London</td>
+              <td className="border p-3">Small businesses across the UK</td>
+              <td className="border p-3">WordPress, WooCommerce</td>
+              <td className="border p-3">£349 to £499 (one page); £1,250 to £1,500 (7 to 10 pages); from £2,000 (up to 15 pages)</td>
+              <td className="border p-3">7 days; 2 to 3 weeks; 3 to 5 weeks</td>
             </tr>
             <tr>
-              <td className="border p-3">Propeller (London and New York)</td>
+              <td className="border p-3"><a href="https://madebyshape.co.uk/" className="text-blue-600 underline" target="_blank" rel="noopener noreferrer">MadeByShape</a></td>
+              <td className="border p-3">Atherton, Manchester</td>
+              <td className="border p-3">Any size or industry</td>
+              <td className="border p-3">Craft CMS, Shopify</td>
               <td className="border p-3">Not published</td>
               <td className="border p-3">Not published</td>
-              <td className="border p-3">Not measured by us</td>
-              <td className="border p-3">States &quot;230+ websites&quot; rolled out; Twinings case study</td>
-              <td className="border p-3">WordPress and Shopify builds, hospitality focus</td>
             </tr>
             <tr>
-              <td className="border p-3">Wholegrain Digital (London)</td>
+              <td className="border p-3"><a href="https://www.adtrak.co.uk/" className="text-blue-600 underline" target="_blank" rel="noopener noreferrer">Adtrak</a></td>
+              <td className="border p-3">Nottingham</td>
+              <td className="border p-3">Businesses across the UK</td>
+              <td className="border p-3">Shopify, WooCommerce</td>
               <td className="border p-3">Not published</td>
               <td className="border p-3">Not published</td>
-              <td className="border p-3">Not measured by us</td>
-              <td className="border p-3">No total stated</td>
-              <td className="border p-3">B Corp; sustainable, low carbon WordPress builds</td>
             </tr>
             <tr>
-              <td className="border p-3">Adtrak (Nottingham)</td>
+              <td className="border p-3"><a href="https://www.atomicsmash.co.uk/" className="text-blue-600 underline" target="_blank" rel="noopener noreferrer">Atomic Smash</a></td>
+              <td className="border p-3">Bristol</td>
+              <td className="border p-3">Clients include IOP, Sawday&apos;s and Spike Island</td>
+              <td className="border p-3">WordPress, WooCommerce, Shopify</td>
               <td className="border p-3">Not published</td>
               <td className="border p-3">Not published</td>
-              <td className="border p-3">Not measured by us</td>
-              <td className="border p-3">&quot;over 150 positive reviews&quot;</td>
-              <td className="border p-3">Web design plus SEO; WordPress, WooCommerce and Shopify</td>
+            </tr>
+            <tr>
+              <td className="border p-3"><a href="https://www.wholegraindigital.com/" className="text-blue-600 underline" target="_blank" rel="noopener noreferrer">Wholegrain Digital</a></td>
+              <td className="border p-3">County Hall, London</td>
+              <td className="border p-3">Organisations wanting low carbon websites</td>
+              <td className="border p-3">WordPress</td>
+              <td className="border p-3">Not published</td>
+              <td className="border p-3">Not published</td>
+            </tr>
+            <tr>
+              <td className="border p-3"><a href="https://www.pixelbuilders.com/" className="text-blue-600 underline" target="_blank" rel="noopener noreferrer">Pixelbuilders</a></td>
+              <td className="border p-3">Leeds</td>
+              <td className="border p-3">UK brands across sectors</td>
+              <td className="border p-3">Umbraco</td>
+              <td className="border p-3">Not published</td>
+              <td className="border p-3">Not published</td>
+            </tr>
+            <tr>
+              <td className="border p-3"><a href="https://www.propeller.co.uk/" className="text-blue-600 underline" target="_blank" rel="noopener noreferrer">Propeller</a></td>
+              <td className="border p-3">London and New York</td>
+              <td className="border p-3">Hospitality and high-growth brands</td>
+              <td className="border p-3">Shopify Plus listed as partner</td>
+              <td className="border p-3">Not published</td>
+              <td className="border p-3">Not published</td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">What UK SMBs Should Budget for Web Design in 2026</h2>
-      <p className="mb-4">A professional business website for a UK small or medium business in 2026 typically costs between £1,500 and £15,000, depending on complexity, feature set, and whether you choose a remote-first or a local agency. Brochure sites with five to ten pages, contact forms, and a basic CMS run £1,500–£4,000 from remote-first agencies, while agencies with city-centre offices charge £4,000–£8,000 for identical scope. Custom business sites with fifteen to twenty-five pages, blog functionality, and third-party integrations cost £3,000–£8,000 from remote-first providers and £8,000–£15,000 from London or Manchester studios. E-commerce platforms built on Shopify, WooCommerce, or custom Next.js frameworks range from £2,000 to £8,000, with final price determined by SKU count, payment gateway complexity, and inventory management requirements. A fifty-product Shopify store with Stripe and basic stock tracking sits at the lower end; a two-hundred-SKU WooCommerce build with multi-currency support, warehouse integrations, and custom checkout flows pushes toward the upper limit. London agencies charge fifty to sixty percent premiums because their cost structures include office rents between £8,000 and £12,000 per month in Shoreditch or Clerkenwell, plus mid-level developer salaries of £45,000 to £65,000 annually. Remote-first agencies do not carry those rents, which allows lower project fees without sacrificing code quality or Lighthouse performance scores. Beyond the build invoice, budget for domain registration at £10–£50 annually through Namecheap or 123-reg, hosting from £15 monthly for shared WordPress plans up to £200 for dedicated Next.js infrastructure on Vercel or AWS, and SSL certificates either free via Let's Encrypt or £50–£150 yearly for extended validation from Sectigo. Maintenance retainers run £100 to £500 per month depending on update frequency, security monitoring, and uptime guarantees. SMBs planning a three-year ownership horizon should allocate an additional twenty to thirty percent of the initial build cost for these recurring expenses to avoid surprise bills when plugins need patching or hosting tiers require upgrades.</p>
+      <h2 className="text-2xl font-bold mt-8 mb-4">How we chose these agencies</h2>
+      <p className="mb-4">We started from the seven firms on the earlier version of this list, which we re-checked on 29 Nov 2026. Then we read the 14 answers that ChatGPT, Claude, Gemini, Perplexity and Google AI gave on 9 October 2026 to the question &quot;Who are the best web design agencies in the UK for small businesses?&quot; and noted which firms they named.</p>
+      <ol className="list-decimal pl-6 space-y-2 mb-4">
+        <li><strong>Added four firms UK buyers&apos; AI answers name.</strong> Red Website Design and Fat Cow Media were each named in 5 of the 14 answers, Dot it Media in 4 and MadeByShape in 3. Each one&apos;s own site confirms it designs websites for small businesses.</li>
+        <li><strong>Kept five firms from the earlier list.</strong> Adtrak, Atomic Smash, Wholegrain Digital, Pixelbuilders and Propeller all still list website design and build on their own sites.</li>
+        <li><strong>Removed one.</strong> Cyber-Duck&apos;s site now lists public and private sector clients such as the Bank of England and no standalone small business website service, so it no longer fits a small business list.</li>
+        <li><strong>Recorded only published facts.</strong> Address, who the firm says it serves, platforms, named clients, prices and delivery times. Where a site is silent, the table says so.</li>
+        <li><strong>Ordered the list.</strong> FactoryJet first, as the author. Then the four added firms by how often the AI answers named them, then the five kept firms.</li>
+      </ol>
+      <p className="mb-4">What we did not do: we did not run speed or Lighthouse tests on any agency&apos;s site, and we did not contact the agencies. Review counts are the agencies&apos; own figures.</p>
 
+      <h2 className="text-2xl font-bold mt-8 mb-4">What a small business website costs in the UK in 2026</h2>
+      <p className="mb-4">These are UK market ranges from two price guides we read on 29 Nov 2026. They are not FactoryJet prices. FactoryJet quotes a fixed price per phase in writing after a short scoping call.</p>
+      <div className="overflow-x-auto mb-6">
+        <table className="min-w-full border-collapse border border-gray-300">
+          <thead className="bg-gray-800 text-white">
+            <tr>
+              <th className="p-3 border">What you are buying</th>
+              <th className="p-3 border">UK market range</th>
+              <th className="p-3 border">Source</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td className="border p-3">Typical professionally built business website</td><td className="border p-3">£3,000 to £6,000</td><td className="border p-3">Whito UK price guide, updated 27 Nov 2026</td></tr>
+            <tr><td className="border p-3">5-page brochure site, freelancer</td><td className="border p-3">£1,500 to £3,000</td><td className="border p-3">Whito</td></tr>
+            <tr><td className="border p-3">5-page brochure site, agency</td><td className="border p-3">£3,000 to £5,000</td><td className="border p-3">Whito</td></tr>
+            <tr><td className="border p-3">Custom business website, 15+ pages</td><td className="border p-3">£5,000 to £15,000</td><td className="border p-3">Whito</td></tr>
+            <tr><td className="border p-3">Ecommerce website</td><td className="border p-3">£5,000 to £20,000 or more</td><td className="border p-3">Whito</td></tr>
+            <tr><td className="border p-3">SME brochure site, regional agency</td><td className="border p-3">£2,000 to £8,000</td><td className="border p-3">ExpertSure UK cost guide, prices verified Oct 2026</td></tr>
+            <tr><td className="border p-3">Hosting, domain, security, maintenance and updates</td><td className="border p-3">£50 to £300 a month</td><td className="border p-3">ExpertSure</td></tr>
+            <tr><td className="border p-3">Hourly rates</td><td className="border p-3">Freelancer £40 to £70; agency £60 to £150</td><td className="border p-3">Whito</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p className="mb-4">Most UK businesses pay £3,000 to £6,000 for a professionally built website, according to <a href="https://whito.co.uk/research/website-design-costs-uk/" className="text-blue-600 underline hover:text-blue-800 transition-colors" target="_blank" rel="noopener noreferrer">Whito&apos;s UK price guide</a>. <a href="https://www.expertsure.com/uk/web-design/website-design-costs-guide/" className="text-blue-600 underline hover:text-blue-800 transition-colors" target="_blank" rel="noopener noreferrer">ExpertSure&apos;s UK guide</a> says agency builds typically start at £3,000 and take 4 to 16 weeks. The two guides do not agree on every figure, and Whito sells web design itself, so treat both as a starting point and get two or three quotes against the same written scope. For a deeper breakdown, read our <a href="/blog/uk-web-design-agency-pricing-2026-smb-guide" className="text-blue-600 underline hover:text-blue-800 transition-colors">UK web design agency pricing guide</a> or the <a href="/blog/website-redesign-cost-uk-2026-complete-pricing-guide" className="text-blue-600 underline hover:text-blue-800 transition-colors">UK website redesign cost guide</a>.</p>
 
       <div className="my-8 rounded-xl bg-[#0052CC] p-6 flex flex-col sm:flex-row items-center justify-between gap-4 not-prose">
         <div>
-          <p className="text-white font-semibold text-lg">Web Design &amp; Strategy: Practical Guidance for Your Business</p>
-          <p className="text-blue-100 text-sm mt-1">We'll review your specific situation and recommend the right approach. No obligation.</p>
+          <p className="text-white font-semibold text-lg">Want a fixed price for your website?</p>
+          <p className="text-blue-100 text-sm mt-1">Short scoping call, then a fixed price per phase in writing. You own the code, accounts and data.</p>
         </div>
         <a href="https://factoryjet.com/contact" className="shrink-0 bg-white text-[#0052CC] font-semibold px-5 py-2.5 rounded-lg hover:bg-blue-50 transition-colors whitespace-nowrap">
           Book a Free 30-Min Consultation →
         </a>
       </div>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">Remote vs. Local Agencies: The Real Cost-Quality Trade-Off</h2>
-      <p className="mb-4">Remote web design agencies can match local-agency quality when they demonstrate verifiable technical standards and structured communication protocols: the trade-off isn't capability, it's process discipline. The question for SMBs is whether a remote team can prove its standard through measurable outputs. Quality indicators work identically regardless of office location. A Sheffield-based agency and a fully remote agency can both hit Lighthouse 95/100: the difference lies in accountability structures, not postcodes. UK regulatory compliance remains achievable remotely when agencies demonstrate legal literacy. GDPR data processing agreements, ICO-compliant cookie consent implementations, and Equality Act 2010 accessibility standards require knowledge of UK law, not physical presence in Birmingham or Manchester. Remote agencies serving UK clients must maintain the same legal obligations as any other firm, verify they understand Information Commissioner's Office guidance and can produce signed DPAs. Communication risks diminish when agencies implement daily Slack standups, Loom video walkthroughs for design decisions, Figma collaborative reviews with live cursors, and UK-hours account management for urgent queries. The absence of face-to-face meetings matters less than the presence of documented workflows. Cost savings from remote-first models enable performance investments impossible for high-overhead agencies. Budget previously allocated to Shoreditch office rent gets redirected to Vercel Pro hosting, premium Lighthouse monitoring subscriptions, and multi-region CDNs. For SMBs prioritizing site speed and uptime over meeting-room coffee, this reallocation directly improves business outcomes. The trade-off isn't quality for price. It's choosing agencies that invest savings into infrastructure rather than property.</p>
-      <p className="mb-4">➡ Learn more: <a href="/about" className="text-blue-600 underline hover:text-blue-800 transition-colors">About</a></p>
-
-
-      <h2 className="text-2xl font-bold mt-8 mb-4">Technical Stack Evaluation: Future-Proofing Your SMB Website</h2>
-      <p className="mb-4">A UK SMB website in 2026 should run on Next.js 15 with Vercel hosting, PostgreSQL or Supabase for data, Stripe for payments, and a headless CMS like Sanity or Contentful, this stack eliminates technical debt and supports integrations without costly rebuilds. Agencies still proposing WordPress on shared cPanel hosting with MySQL 5.7, PHP 7.x, and jQuery-dependent themes are locking you into a legacy architecture that requires expensive migrations within 18 months. Version control through Git and GitHub is non-negotiable. If an agency doesn't use Git, they lack professional workflows. You'll have no code history, no rollback capability when updates break functionality, and no way for multiple developers to collaborate safely. Ask to see their GitHub repository structure during discovery calls. Agencies hiding behind "proprietary systems" or emailing ZIP files are operating a decade behind industry standards. Staging environments separate development, staging, and production deployments so updates never break your live site. Request the staging URL during scoping, if the agency can't provide one, they're testing changes directly on your revenue-generating website. Manchester-based SMBs running e-commerce operations cannot afford downtime during routine updates, yet agencies without staging protocols cause exactly that disruption. CI/CD pipelines automate testing and deployment through GitHub Actions or Vercel's built-in workflows. This automation reduces human error and enables daily updates without taking your site offline. Agencies manually FTPing files into production introduce risk with every change: one misplaced semicolon crashes checkout flows until someone notices. API-first architecture with headless CMS and microservices future-proofs integration requirements. When you need to connect Xero for accounting, HubSpot for CRM, or a booking system for appointments, API-first builds handle these additions in days rather than months. Monolithic WordPress installations require plugin hunting, compatibility testing, and often partial rebuilds to achieve the same integrations. The upfront investment in modern architecture pays back within the first year through avoided rebuild costs and faster feature deployment.</p>
-
-
-      <h2 className="text-2xl font-bold mt-8 mb-4">Red Flags That Should Disqualify an Agency During Discovery</h2>
-      <p className="mb-4">When an agency dodges technical specifics during discovery, you're looking at either inexperience or deliberate obfuscation. The clearest red flag is refusing to share portfolio Lighthouse scores or dismissing performance metrics with vague claims that "speed doesn't matter for our design aesthetic." In 2026, Core Web Vitals directly influence search rankings and conversion rates, any agency treating performance as optional lacks fundamental competence. Professional scoping requires a technical questionnaire covering hosting preferences, CMS requirements, third-party integrations, and content migration scope. Agencies that quote after a single phone call without documenting these variables inevitably hit you with change orders mid-project. Similarly, promises of "Page 1 Google rankings" bundled into web design contracts signal confusion between disciplines. SEO is a separate service with distinct timelines, deliverables, and monthly retainers, legitimate agencies price them independently. Platform choice reveals capability gaps immediately. If an agency proposes Wix, Squarespace, or Weebly for a "custom" business site, they're reselling DIY tools at professional rates. These platforms lock you into proprietary ecosystems with severe performance, ownership, and scalability constraints. Serious agencies build on WordPress, Shopify, or frameworks like Next.js that you actually own. Anonymous testimonials without client names, cities, or LinkedIn profiles suggest fabricated social proof. Agencies with genuine results share specific references, directors willing to confirm project outcomes on record. Finally, payment structures expose risk distribution. Demanding 100% upfront transfers all project risk to you with zero recourse if deliverables fail. Industry standard is 30–50% deposit, milestone-based payments, and a 20% holdback until final approval. Agencies confident in their delivery never demand full payment before work begins.</p>
-
-
-      <h2 className="text-2xl font-bold mt-8 mb-4">How to Verify Client Results Before Signing a Contract</h2>
-      <p className="mb-4">UK SMBs should demand named client references with full contact details, first and last name, job title, company, city, and LinkedIn profile, before signing any web design contract. Anonymous testimonials like "Sarah from London" or "a retail client in Manchester" are unverifiable and often fabricated. Legitimate agencies provide direct introductions to past clients who'll answer questions about delivery timelines, communication quality, and post-launch support. Run live Lighthouse audits on every case study URL the agency shows you. Open PageSpeed Insights, paste their portfolio links, and verify they consistently deliver 90+ Performance, 95+ Accessibility, and 92+ SEO scores. Agencies that talk about "beautiful design" but ship sites scoring 60 in Performance are wasting your budget on visuals that Google penalises and visitors abandon. Request before-and-after analytics screenshots showing Google Analytics traffic graphs, conversion rate improvements, and bounce rate reductions with visible date ranges. A case study claiming "increased traffic" without timestamped data is marketing fluff. Look for specific metrics: "organic sessions grew from 1,200 to 3,800 between March and September 2025" tells you more than a hundred adjectives. Client video testimonials, 60 to 90 seconds where the client describes the problem, solution, and measurable outcome, are harder to fake than text quotes. Watch for specificity: clients who mention exact features, timelines, or results are credible; vague praise about "great communication" signals a scripted endorsement. Demand case study specificity: exact project scope, timeline, budget range, tech stack used, and quantified results like "47% increase in contact form submissions over six months." Cross-reference Clutch, Google Business, or Trustpilot reviews with client names mentioned in case studies. If the agency's portfolio features companies that never reviewed them publicly, ask why.</p>
-
-
-      <p className="mb-6">➡ Serving US clients? <a href="/services/web-design" className="text-blue-600 underline hover:text-blue-800 transition-colors">FactoryJet delivers professional US business websites</a>, 7-day delivery for sites of 5 pages or fewer, Lighthouse 95+, fixed quote after a short scoping call. See our <a href="/" className="text-blue-600 underline hover:text-blue-800 transition-colors">US services hub</a> for all services.</p>
+      <h2 className="text-2xl font-bold mt-8 mb-4">Five checks before you sign with any agency</h2>
+      <ol className="list-decimal pl-6 space-y-2 mb-6">
+        <li><strong>Get the scope in writing.</strong> Page count, platform, design rounds, who writes the content and the delivery date.</li>
+        <li><strong>Check ownership.</strong> The domain, hosting account and code should be in your name, or transfer to you on payment.</li>
+        <li><strong>Agree payment milestones.</strong> Pay against delivered stages, and know what each stage includes before it starts.</li>
+        <li><strong>Ask what happens after launch.</strong> Support period, the monthly cost of care plans, and how you leave if you want to move the site.</li>
+        <li><strong>Speak to a past client.</strong> Ask for one business like yours, and look at the live site they built.</li>
+      </ol>
+      <p className="mb-6">➡ See how FactoryJet scopes and prices small business websites: <a href="/uk/web-design" className="text-blue-600 underline hover:text-blue-800 transition-colors">UK web design</a>.</p>
 
       <div className="my-12 rounded-2xl bg-[#0052CC] p-8 sm:p-10 text-center not-prose">
-        <h3 className="text-white text-2xl font-bold mb-3">Ready to transform your business?</h3>
-        <p className="text-blue-100 mb-6 max-w-xl mx-auto">We'll review your specific situation and recommend the right approach. No obligation.</p>
+        <h3 className="text-white text-2xl font-bold mb-3">Ready to get your website quoted?</h3>
+        <p className="text-blue-100 mb-6 max-w-xl mx-auto">Websites of up to 5 pages delivered in 7 days, at a fixed price per phase quoted in writing after a short scoping call.</p>
         <a href="https://factoryjet.com/contact" className="inline-block bg-white text-[#0052CC] font-bold px-8 py-3 rounded-xl hover:bg-blue-50 transition-colors text-lg">
           Book a Free 30-Min Consultation →
         </a>

@@ -1,5 +1,6 @@
 import React from 'react';
 import { post as aiAgentShopifyPlusReturnsRefunds2026Post } from './posts/ai-agent-shopify-plus-returns-refunds-2026';
+import { post as whoAiAssistantsRecommendAiAgentShopifyPlus2026Post } from './posts/who-ai-assistants-recommend-ai-agent-shopify-plus-2026';
 import { post as howLongToImplementAnAiAgent2026Post } from './posts/how-long-to-implement-an-ai-agent-2026';
 import { post as bestTiktokShopAgenciesUs2026Post } from './posts/best-tiktok-shop-agencies-us-2026';
 import { post as bestHeadlessCommerceAgenciesNextjs2026Post } from './posts/best-headless-commerce-agencies-nextjs-2026';
@@ -4653,4 +4654,5 @@ export const POSTS: BlogPost[] = [
   ecommerceWebsiteDevelopmentCostIndiaPost,
   bestAiAgentCompaniesFinancialServicesPost,
   howToSetUpShopifyB2bPost,
+  whoAiAssistantsRecommendAiAgentShopifyPlus2026Post,
 ];

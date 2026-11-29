@@ -75,7 +75,7 @@ export const post: BlogPost = {
     },
     {
       q: 'How long does Shopify development take?',
-      a: 'Basic setup: 3 to 7 days. Standard custom build: 2 to 4 weeks. Advanced custom build: 4 to 8 weeks. Headless or enterprise: 3 to 6 months. FactoryJet delivers Shopify stores of up to 5 pages in 7 days.',
+      a: 'Basic setup: 3 to 7 days. Standard custom build: 2 to 4 weeks. Advanced custom build: 4 to 8 weeks. Headless or enterprise: 3 to 6 months. FactoryJet delivers a Shopify store of up to 5 pages on a proven theme in 7 days; a store on a custom theme takes 3 to 5 weeks.',
     },
     {
       q: "What's the difference between a Shopify theme and a custom build?",

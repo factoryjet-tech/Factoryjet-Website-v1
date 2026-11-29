@@ -46,7 +46,7 @@ const FIRMS: Firm[] = [
     b2bShown: 'Shopify B2B with company accounts, customer price lists, net terms and quantity rules, synced to an ERP',
     erps: 'NetSuite, Acumatica, Microsoft Dynamics, QuickBooks, Odoo',
     price: 'None published. Fixed price per phase, in writing, after a scoping call',
-    what: 'FactoryJet sets up Shopify B2B with company accounts, a price list for each customer, net 30 or net 60 terms and quantity rules such as minimums and case packs. It connects Shopify to NetSuite, Acumatica, Microsoft Dynamics, QuickBooks or Odoo, keeps credit limits and contract prices in the ERP and syncs them to Shopify, and adds Shopify Functions for cart minimums and payment methods shown only to approved companies. Before you sign, it builds a working draft of your store with your own products and one of your price lists. Each phase is priced on its own, and the code sits in your own repository.',
+    what: 'FactoryJet sets up Shopify B2B with company accounts, a price list for each customer, net 30 or net 60 terms and quantity rules such as minimums and case packs. It connects Shopify to NetSuite, SAP Business One, Odoo, ERPNext or QuickBooks, keeps credit limits and contract prices in the ERP and syncs them to Shopify, and adds Shopify Functions for cart minimums and payment methods shown only to approved companies. Before you sign, it builds a working draft of your store with your own products and one of your price lists. Each phase is priced on its own, and the code sits in your own repository.',
     bestFor: 'Wholesalers that want the store, the ERP sync and later AI agents from one team.',
     ask: 'To see the draft store with your own price list before you sign anything.',
   },
@@ -305,7 +305,7 @@ const short = (n: string) => n.replace(' (Spiegel Design Group)', '').replace(' 
 const FAQS: FAQItem[] = [
   {
     q: 'Which agency can build a B2B wholesale portal on Shopify Plus?',
-    a: 'Several can, and they suit different buyers. Uncap in Chicago focuses only on B2B for manufacturers and distributors doing about $2M to $50M. SDG in Los Angeles builds enterprise wholesale tied to NetSuite, Acumatica or Dynamics 365. Shero Commerce and BlueSwitch in New York show named dealer and industrial cases. Netalico publishes B2B price bands. FactoryJet builds B2B portals synced to NetSuite, Acumatica, Dynamics, QuickBooks or Odoo. We checked each on 16 November 2026.',
+    a: 'Several can, and they suit different buyers. Uncap in Chicago focuses only on B2B for manufacturers and distributors doing about $2M to $50M. SDG in Los Angeles builds enterprise wholesale tied to NetSuite, Acumatica or Dynamics 365. Shero Commerce and BlueSwitch in New York show named dealer and industrial cases. Netalico publishes B2B price bands. FactoryJet builds B2B portals synced to NetSuite, SAP Business One, Odoo, ERPNext or QuickBooks. We checked each on 16 November 2026.',
   },
   {
     q: 'Which agency can set up Shopify B2B with customer-specific price lists and net terms?',
@@ -345,7 +345,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'Which Shopify B2B agency works with Acumatica or Microsoft Dynamics?',
-    a: 'For Acumatica, Kensium pairs it with Shopify in every case study we read, and Uncap, SDG, Shero Commerce, Netalico and FactoryJet also name it. For Microsoft Dynamics, Uncap names Business Central and Dynamics 365 F&O clients, and SDG, Shero Commerce, ECommerce Partners and FactoryJet name Dynamics. Ask each firm for a live store on your exact ERP version.',
+    a: 'For Acumatica, Kensium pairs it with Shopify in every case study we read, and Uncap, SDG, Shero Commerce and Netalico also name it. For Microsoft Dynamics, Uncap names Business Central and Dynamics 365 F&O clients, and SDG, Shero Commerce and ECommerce Partners name Dynamics. Ask each firm for a live store on your exact ERP version.',
   },
   {
     q: 'Which agency connects Shopify B2B to Epicor, Infor, Sage or JD Edwards?',
@@ -393,7 +393,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'Does FactoryJet build Shopify Plus B2B stores?',
-    a: 'Yes. FactoryJet sets up Shopify B2B with company accounts, a price list for each customer, net 30 or net 60 terms and quantity rules, and syncs them with NetSuite, Acumatica, Microsoft Dynamics, QuickBooks or Odoo. It builds a working draft with your own products and one price list before you sign. It is a registered Shopify Partner and quotes a fixed price per phase.',
+    a: 'Yes. FactoryJet sets up Shopify B2B with company accounts, a price list for each customer, net 30 or net 60 terms and quantity rules, and syncs them with NetSuite, SAP Business One, Odoo, ERPNext or QuickBooks. It builds a working draft with your own products and one price list before you sign. It is a registered Shopify Partner and quotes a fixed price per phase.',
   },
   {
     q: 'Why is FactoryJet on its own list?',
@@ -704,7 +704,7 @@ export const post: BlogPost = {
       </p>
       <ul className="list-disc pl-6 mb-4 space-y-2">
         <li><strong>B2B setup.</strong> Company accounts, a price list per customer from your contracts, net 30 or net 60 terms, and quantity rules such as minimums and case packs.</li>
-        <li><strong>ERP sync in both directions.</strong> Orders go to NetSuite, Acumatica, Microsoft Dynamics, QuickBooks or Odoo. Prices, stock, credit limits and invoices come back to Shopify.</li>
+        <li><strong>ERP sync in both directions.</strong> Orders go to NetSuite, SAP Business One, Odoo, ERPNext or QuickBooks. Prices, stock, credit limits and invoices come back to Shopify.</li>
         <li><strong>Checkout rules.</strong> Shopify Functions for cart minimums, case packs beyond Shopify&rsquo;s quantity rules, and payment methods shown only to approved companies.</li>
         <li><strong>Terms.</strong> A working draft on your own data before you sign, a fixed price per phase, and code in your own repository.</li>
       </ul>
