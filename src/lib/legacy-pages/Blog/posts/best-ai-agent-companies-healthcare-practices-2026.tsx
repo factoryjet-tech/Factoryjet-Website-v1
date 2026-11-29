@@ -1,6 +1,7 @@
 import React from 'react';
 import styles from './best-ai-agent-companies-healthcare-practices-2026.visual-qa.module.css';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const SLUG = 'best-ai-agent-companies-healthcare-practices-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
@@ -719,7 +720,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">What FactoryJet builds for healthcare practices</h2>
       <p className="mb-4">
-        We are FactoryJet. We have served 500+ businesses and we build custom AI agents for operations work. Our founder, Bhavesh Barot, is involved in every project.
+        We are FactoryJet. We have served 500+ businesses and we build custom AI agents for operations work.<ClutchRatingLink prefix=" " />. Our founder, Bhavesh Barot, is involved in every project.
       </p>
       <ul className="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Front desk phone agents.</strong> Booking, rescheduling, eligibility checks, intake forms by text, refill requests and emergency handoff, in English and Spanish. See <a href="/services/healthcare-ai-agents" className={link}>healthcare AI agents</a> and <a href="/services/ai-receptionist" className={link}>AI receptionist</a>.</li>

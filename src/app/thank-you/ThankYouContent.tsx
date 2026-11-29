@@ -33,6 +33,7 @@ import { useEffect } from 'react';
 import { CheckCircle, CalendarClock, ArrowRight } from 'lucide-react';
 import { fireLeadConversion } from '@/utils/leadConversion';
 import { consumeLeadProof } from '@/utils/submitLead';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CALENDLY_URL = 'https://calendly.com/bhavesh-factoryjet/30min';
 
@@ -149,7 +150,7 @@ export default function ThankYouContent() {
 
       {/* Trust strip */}
       <div className="mt-9 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-[13px] font-semibold text-slate-600">
-        <span>500+ businesses served</span>
+        <span>500+ businesses served<ClutchRatingLink /></span>
         <span className="text-[#F05A28]">•</span>
         <span>12+ years expertise</span>
         <span className="text-[#F05A28]">•</span>

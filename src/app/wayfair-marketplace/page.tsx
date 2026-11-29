@@ -15,6 +15,7 @@ import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 import { ORG_ID, ORG_REF, FOUNDER_ID } from '@/data/organization';
 
 import WayfairOrderFlow from './WayfairOrderFlow';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /wayfair-marketplace, built 2026-10-05.
@@ -590,7 +591,7 @@ export default function WayfairMarketplacePage() {
                 </div>
 
                 <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-fj-neutral-200 pt-6 font-fj-mono text-xs text-fj-neutral-600">
-                  <span>500+ businesses served</span>
+                  <span>500+ businesses served<ClutchRatingLink /></span>
                   <span className="hidden sm:inline" aria-hidden="true">&middot;</span>
                   <span>Founded 2014</span>
                   <span className="hidden sm:inline" aria-hidden="true">&middot;</span>

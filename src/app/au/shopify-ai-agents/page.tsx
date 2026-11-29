@@ -12,6 +12,7 @@ import '@/components/v2/AiAgentDevelopmentSections.css';
 import '../au-page.css';
 import '../au-hub.css';
 import StickyCtaLabel from '@/components/v2/StickyCtaLabel';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import './page.css';
 
 /* ─────────────────────────────────────────────────────────────────────────────
@@ -486,7 +487,7 @@ export default function ShopifyAiAgentsAUPage() {
 
         <div className="wrap byline">
           <div className="av">BB</div>
-          <div className="who"><b><a href="/about">Bhavesh Barot</a></b>, Founder and CEO (<a href="https://www.linkedin.com/in/bhavesh-ai-gtm-expert/" {...extLink}>LinkedIn</a>)<br /><span>500+ businesses served since 2014</span></div>
+          <div className="who"><b><a href="/about">Bhavesh Barot</a></b>, Founder and CEO (<a href="https://www.linkedin.com/in/bhavesh-ai-gtm-expert/" {...extLink}>LinkedIn</a>)<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
           <div className="upd">Last updated<br />31 October 2026</div>
         </div>
 

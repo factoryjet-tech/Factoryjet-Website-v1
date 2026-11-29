@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 // Market price sources, each fetched and read on 22 Oct 2026.
 const SRC = {
@@ -280,7 +281,7 @@ export const post: BlogPost = {
       <p className="mb-4 text-gray-700 leading-relaxed">
         FactoryJet works this way. Sites of 5 pages or fewer have 7-day delivery, you own the code, and we quote a
         fixed price in writing after a short scoping call. FactoryJet was founded in 2014, has served 500+ businesses,
-        keeps a 97% on-time delivery record and schedules calls in US business hours.
+        keeps a 97% on-time delivery record and schedules calls in US business hours.<ClutchRatingLink prefix=" " />.
       </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4 text-gray-900">What a 5-page small business site should include</h2>

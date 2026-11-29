@@ -55,6 +55,8 @@ export const CLUTCH_RATING = '5.0';
 export const CLUTCH_REVIEW_COUNT = 4;
 export const CLUTCH_CHECKED = '2026-11-29';
 export const CLUTCH_RATING_LABEL = `Rated ${CLUTCH_RATING} on Clutch (${CLUTCH_REVIEW_COUNT} reviews)`;
+/** Mid-sentence form, for use inside brackets in prose. */
+export const CLUTCH_RATING_INLINE = `rated ${CLUTCH_RATING} on Clutch from ${CLUTCH_REVIEW_COUNT} reviews`;
 
 /** Full entity. Render ONLY in src/app/layout.tsx. */
 export const ORGANIZATION_SCHEMA = {

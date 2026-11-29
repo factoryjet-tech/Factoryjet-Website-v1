@@ -12,6 +12,7 @@ import ServiceJourneyRow, { type ServiceJourneyStage } from '@/components/v2/Ser
 import FAQ from '@/components/v2/FAQ';
 import FinalCTA from '@/components/v2/FinalCTA';
 import MidPageCTA from '@/components/v2/MidPageCTA';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    Built 2026-10-18 as Page A of the Japan/Korea English test.
@@ -944,7 +945,7 @@ export default function KoreanBeautyBrandsShopifyPage() {
                 <div className="rounded-xl border border-fj-neutral-200 bg-white p-6 sm:p-8">
                   <p className="fj-eyebrow">WHERE WE STAND</p>
                   <p className="mt-3 font-fj-body text-[1rem] leading-[1.7] text-fj-neutral-600">
-                    This page is new and we have not yet launched a Korean beauty brand in the US. We say that plainly. What we bring is 500+ projects delivered since 2014, 97% delivered on time or early, and US Shopify builds. The draft store you see before signing is how you check us.
+                    This page is new and we have not yet launched a Korean beauty brand in the US. We say that plainly. What we bring is 500+ projects delivered since 2014, 97% delivered on time or early<ClutchRatingLink prefix=" (" inline />), and US Shopify builds. The draft store you see before signing is how you check us.
                   </p>
                   <Link href="/case-studies" className={`mt-4 inline-block ${linkClass}`}>See our case studies</Link>
                 </div>

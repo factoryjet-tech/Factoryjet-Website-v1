@@ -15,6 +15,7 @@ import JsonLd from '@/components/JsonLd';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 
 import './tiktok-shop-agency.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const URL = 'https://factoryjet.com/services/tiktok-shop-agency';
 const TITLE = 'TikTok Shop Agency: US Setup & Management | FactoryJet';
@@ -268,7 +269,7 @@ export default function TikTokShopAgencyPage() {
                 <HeroInlineForm region="us" source="us_services_tiktok_shop_agency_hero" service="E-commerce" submitLabel="Get my free audit" />
               </div>
               <div className="tts-trust">
-                <span className="tk"><Check size={15} strokeWidth={2.4} /> 500+ businesses served</span>
+                <span className="tk"><Check size={15} strokeWidth={2.4} /> 500+ businesses served<ClutchRatingLink /></span>
                 <span className="tk"><Check size={15} strokeWidth={2.4} /> 12 years in commerce</span>
                 <span className="tk"><Check size={15} strokeWidth={2.4} /> In-house senior team</span>
               </div>

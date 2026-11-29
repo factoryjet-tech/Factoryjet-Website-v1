@@ -14,6 +14,7 @@ import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 import { ORG_ID, ORG_REF, FOUNDER_ID } from '@/data/organization';
 import StickyCtaLabel from '@/components/v2/StickyCtaLabel';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /services/financial-services-ai-agents, built 2026-11-24.
@@ -596,7 +597,7 @@ export default function FinancialServicesAiAgentsPage() {
                 <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-fj-neutral-200 pt-5 font-fj-mono text-xs text-fj-neutral-600">
                   <span>Demo on your data before you sign</span>
                   <span>500+ businesses served</span>
-                  <span>97% on-time delivery</span>
+                  <span>97% on-time delivery<ClutchRatingLink /></span>
                   <span>Founded 2014</span>
                 </div>
               </div>

@@ -4,6 +4,7 @@ import WebflowCollectionVisual from './WebflowCollectionVisual';
 import { WEBFLOW_FAQ_CATEGORIES, WEBFLOW_FAQS } from './WebflowDevelopmentFaqs';
 import './AiAgentDevelopmentSections.css';
 import './WebflowDevelopmentSections.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /*
  * Webflow Development service page (/services/webflow-development), built
@@ -245,7 +246,7 @@ export default function WebflowDevelopmentSections() {
             <div className="ledgercell"><div className="k">Founded</div><div className="v"><strong className="ledger-number">2014</strong></div></div>
             <div className="ledgercell"><div className="k">Build timelines</div><div className="v"><strong className="ledger-number">3–5 wks</strong>for a custom marketing site. 5–8 weeks with a migration, 8–14 for enterprise builds.</div></div>
             <div className="ledgercell"><div className="k">What you own</div><div className="v">The Webflow Workspace, site plan, domain, analytics and Search Console. All in your name, with your billing.</div></div>
-            <div className="ledgercell"><div className="k">Track record</div><div className="v"><strong className="ledger-number">500+</strong>businesses served across web, commerce and AI work, with 97% on-time delivery.</div></div>
+            <div className="ledgercell"><div className="k">Track record</div><div className="v"><strong className="ledger-number">500+</strong>businesses served across web, commerce and AI work, with 97% on-time delivery.<ClutchRatingLink prefix=" " />.</div></div>
           </div>
         </div>
 

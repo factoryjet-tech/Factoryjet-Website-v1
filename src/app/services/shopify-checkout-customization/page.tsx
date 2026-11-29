@@ -15,6 +15,7 @@ import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 import { ORG_ID, ORG_REF, FOUNDER_ID } from '@/data/organization';
 
 import CheckoutMapDiagram from './CheckoutMapDiagram';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /services/shopify-checkout-customization, built 2026-10-05.
@@ -877,7 +878,7 @@ export default function ShopifyCheckoutCustomizationPage() {
 
                 <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-fj-neutral-200 pt-5 font-fj-mono text-xs text-fj-neutral-600">
                   <span>Registered Shopify Partner</span>
-                  <span>500+ businesses served</span>
+                  <span>500+ businesses served<ClutchRatingLink /></span>
                   <span>Founded 2014</span>
                   <span>Shopify facts checked {CHECKED_ON}</span>
                 </div>

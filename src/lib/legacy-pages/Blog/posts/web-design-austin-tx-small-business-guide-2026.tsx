@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 // Every outside figure below was fetched and read on 22 Oct 2026.
 const SRC = {
@@ -365,7 +366,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-8 mb-4 text-gray-900">What FactoryJet offers Austin businesses</h2>
       <p className="mb-4 text-gray-700 leading-relaxed">
-        FactoryJet has served 500+ businesses since 2014, with 97% on-time delivery. We work remotely with Austin
+        FactoryJet has served 500+ businesses since 2014, with 97% on-time delivery.<ClutchRatingLink prefix=" " />. We work remotely with Austin
         clients and schedule calls in Central Time business hours. Sites of 5 pages or fewer have 7-day delivery once
         your content is ready. Every build includes LocalBusiness schema, Core Web Vitals checks, accessibility testing
         and full ownership of the code, and we quote a fixed price in writing after a short scoping call.

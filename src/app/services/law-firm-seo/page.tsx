@@ -11,6 +11,7 @@ import MidPageCTA from '@/components/v2/MidPageCTA';
 import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 
 import './law-firm-seo.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /us/services/law-firm-seo
@@ -1249,7 +1250,7 @@ export default function LawFirmSEOPage() {
                 <p className="section-sub light reveal reveal-delay-2" style={{ marginBottom: '32px' }}>FactoryJet is not a platform. It is a senior team that has built and ranked websites across every legal sub-category, from single-attorney PI firms to 40-lawyer full-service practices.</p>
 
                 <div className="trust-chips reveal reveal-delay-3">
-                  <span className="trust-chip">500+ businesses served</span>
+                  <span className="trust-chip">500+ businesses served<ClutchRatingLink /></span>
                   <span className="trust-chip">US legal SEO specialists</span>
                   <span className="trust-chip">Built to Google YMYL standards</span>
                   <span className="trust-chip">GSC-verified results</span>

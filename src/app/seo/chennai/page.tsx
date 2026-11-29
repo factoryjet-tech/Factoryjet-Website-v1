@@ -16,6 +16,7 @@ import FAQ from '@/components/v2/FAQ';
 import FinalCTA from '@/components/v2/FinalCTA';
 import SiteHeader from '@/components/v2/SiteHeader';
 import SiteFooter from '@/components/v2/SiteFooter';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 export const metadata: Metadata = {
   title: 'SEO Company in Chennai | Best SEO Services | FactoryJet',
@@ -465,7 +466,7 @@ export default function SeoChennai() {
             <p className="font-fj-mono font-medium uppercase text-[#B23E13]" style={{ fontSize: '11px', letterSpacing: '0.14em' }}>RESULTS</p>
             <h2 className="fj-display mt-3 font-semibold text-fj-ink" style={{ fontSize: 'clamp(1.6rem, 4vw, 2.4rem)', lineHeight: 1.15, letterSpacing: '-0.02em' }}>Real SEO results for Chennai businesses, case studies on the way</h2>
             <p className="mx-auto mt-4 max-w-2xl font-fj-body text-fj-neutral-600" style={{ fontSize: '1.0625rem', lineHeight: 1.6 }}>
-              We are building Chennai-specific case studies. Our broader track record, 500+ businesses, 4.9-star average on Google, uses the same fundamentals we bring to every Chennai engagement. Manufacturing, IT, or local services: the process is the same, the results are documented.
+              We are building Chennai-specific case studies. Our broader track record, 500+ businesses, 4.9-star average on Google, uses the same fundamentals we bring to every Chennai engagement.<ClutchRatingLink prefix=" " />. Manufacturing, IT, or local services: the process is the same, the results are documented.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <a href="/portfolio" className="inline-flex items-center gap-2 rounded-full border border-fj-ink/15 bg-white px-6 py-3 font-fj-body font-semibold text-fj-ink transition hover:border-[#F05A28] hover:text-[#F05A28]" style={{ fontSize: '0.9375rem' }}>See our full portfolio →</a>

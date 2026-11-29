@@ -1,6 +1,7 @@
 import React from 'react';
 import './best-ai-receptionists-australia-2026/page.css';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const PAGE_URL = 'https://factoryjet.com/blog/best-ai-receptionists-australia-2026';
 const IMG = '/blog-images/best-ai-receptionists-australia-2026';
@@ -691,7 +692,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Where FactoryJet fits</h2>
       <p className="mb-4">
-        We are FactoryJet. We have served 500+ businesses since 2014, most of that time building online stores and the operations behind them. We design, build, integrate and support custom AI receptionists and AI agents, and you own everything we build. Bhavesh, our founder, reads every request.
+        We are FactoryJet. We have served 500+ businesses since 2014, most of that time building online stores and the operations behind them.<ClutchRatingLink prefix=" " />. We design, build, integrate and support custom AI receptionists and AI agents, and you own everything we build. Bhavesh, our founder, reads every request.
       </p>
       <p className="mb-4">
         How we work: we show working software on your own call types before you sign. Each phase has a fixed price, quoted in writing. Changes are quoted and approved per request, with no monthly minimum. The AI and hosting can run in your own accounts at cost.

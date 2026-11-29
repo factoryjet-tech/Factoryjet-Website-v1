@@ -6,6 +6,7 @@ import ModalCTAButton from '@/components/v2/ModalCTAButton';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import Breadcrumbs from '@/components/v2/Breadcrumbs';
 import './ai-seo.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/ai-seo';
 const UPDATED = '2026-10-21';
@@ -254,7 +255,7 @@ export default function AiSeoUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ projects, AI-native since day one</span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ projects, AI-native since day one<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br /><time dateTime={UPDATED}>{UPDATED_LABEL}</time></div>
                 </div>
 

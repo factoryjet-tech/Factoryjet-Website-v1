@@ -8,6 +8,7 @@ import { twinAlternates } from '@/data/hreflangMap';
 import '../ai-agents/ai-agents.css';
 import './page.css';
 import StickyCtaLabel from '@/components/v2/StickyCtaLabel';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* /uk/ai-automation, built 2026-10-29.
 
@@ -479,7 +480,7 @@ export default function AiAutomationUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b><a href="/author/bhavesh-barot" style={{ textDecoration: 'underline' }}>Bhavesh Barot</a></b>, Founder<br /><span>500+ businesses served since 2014</span></div>
+                  <div className="who"><b><a href="/author/bhavesh-barot" style={{ textDecoration: 'underline' }}>Bhavesh Barot</a></b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 

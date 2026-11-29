@@ -10,6 +10,7 @@ import AuthorCard from '@/components/v2/AuthorCard';
 import WebDesignValueCalculator from '@/components/v2/WebDesignValueCalculator';
 import WebDesignCityLinksUS from '@/components/v2/WebDesignCityLinksUS';
 import '@/components/v2/PlatformPage.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const PAGE_MODIFIED = '2026-10-21';
 const CANONICAL = 'https://factoryjet.com/raleigh/web-design';
@@ -561,6 +562,7 @@ export default function RaleighWebDesignPage() {
                     </div>
                   ))}
                 </div>
+                <p style={{ fontSize: '12.5px', color: '#6E6E80', margin: '12px 0 0', lineHeight: 1.45 }}><ClutchRatingLink prefix="" /></p>
 
                 {/* Bottom Actions */}
                 <div style={{ marginTop: '32px' }}>

@@ -10,6 +10,7 @@ import Breadcrumbs, { type BreadcrumbItem } from '@/components/v2/Breadcrumbs';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 import StickyCtaLabel from '@/components/v2/StickyCtaLabel';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL_URL = 'https://factoryjet.com/services/agriculture-equipment-ai-agents';
 const PAGE_TITLE = 'Agriculture Equipment AI Agents | FactoryJet';
@@ -506,7 +507,7 @@ export default function AgricultureEquipmentAiAgentsPage() {
                 <ul className="mt-6 border-t border-[#E7DED6]">
                   <li className="text-sm text-[#14110F] py-2.5 border-b border-[#E7DED6]">Fixed price per phase, in writing</li>
                   <li className="text-sm text-[#14110F] py-2.5 border-b border-[#E7DED6]">A demo on your own data before you sign</li>
-                  <li className="text-sm text-[#14110F] py-2.5 border-b border-[#E7DED6]">500+ projects delivered, 97% on time</li>
+                  <li className="text-sm text-[#14110F] py-2.5 border-b border-[#E7DED6]">500+ projects delivered, 97% on time<ClutchRatingLink /></li>
                 </ul>
               </div>
             </div>

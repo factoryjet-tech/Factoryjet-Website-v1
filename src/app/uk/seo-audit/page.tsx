@@ -5,6 +5,7 @@ import Breadcrumbs from '@/components/v2/Breadcrumbs';
 import ModalCTAButton from '@/components/v2/ModalCTAButton';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import './seo-audit.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/seo-audit';
 const UPDATED = '2026-10-10';
@@ -269,7 +270,7 @@ export default function SeoAuditUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ projects delivered</span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ projects delivered<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 

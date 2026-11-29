@@ -5,6 +5,7 @@ import MobileStickyBar from './MobileStickyBar';
 import './AiAgentDevelopmentSections.css';
 import './HomeSections.css';
 import './HomeExtraSections.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /*
  * Homepage. Rebuilt 2026-11-15 as a short page for one buyer (mid-market DTC and
@@ -97,7 +98,7 @@ export default function HomeSections() {
                 trustText="We reply within 24 hours. No sales pressure."
               />
               <aside className="hero-proof" aria-label="Selected FactoryJet clients and track record">
-                <p><strong>500+ businesses served</strong> across web, commerce and AI engagements.</p>
+                <p><strong>500+ businesses served</strong> across web, commerce and AI engagements.<ClutchRatingLink prefix=" " />.</p>
                 <div className="proof-brands" aria-label="Selected clients">
                   <span><b>Exaco</b>Shopify + QuickBooks</span>
                   <span><b>Sow Easy</b>WooCommerce + Odoo</span>

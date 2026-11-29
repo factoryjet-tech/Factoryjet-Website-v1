@@ -1,6 +1,7 @@
 import React from 'react';
 import styles from './best-bigcommerce-agencies-2026.visual-qa.module.css';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const SLUG = 'best-bigcommerce-agencies-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
@@ -941,7 +942,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">FactoryJet on BigCommerce: what we build</h2>
       <p className="mb-4">
-        FactoryJet has built commerce systems since 2014 and has served 500+ businesses. Bhavesh Barot, the founder, takes the first call on every project himself. We work remotely with US clients and hold calls in US business hours.
+        FactoryJet has built commerce systems since 2014 and has served 500+ businesses.<ClutchRatingLink prefix=" " />. Bhavesh Barot, the founder, takes the first call on every project himself. We work remotely with US clients and hold calls in US business hours.
       </p>
       <table className={styles.profileFacts}><tbody><tr><th scope="row"><strong>Stores.</strong></th><td> Custom themes, multi-storefront setups and headless storefronts on Next.js. See <a href="/bigcommerce-development" className={link}>BigCommerce development</a>.</td></tr><tr><th scope="row"><strong>B2B Edition.</strong></th><td> Company accounts, price lists, quotes, payment terms and buyer portals. See <a href="/services/bigcommerce-b2b" className={link}>BigCommerce B2B Edition</a>.</td></tr><tr><th scope="row"><strong>Integrations.</strong></th><td> NetSuite, Odoo, SAP Business One, ERPNext and custom ERPs, plus QuickBooks, Xero, HubSpot, EDI and punchout catalogs.</td></tr><tr><th scope="row"><strong>Migrations.</strong></th><td> From Magento and WooCommerce, with products, customers, orders and content moved and a redirect for every old web address. See <a href="/replatforming" className={link}>replatforming</a>.</td></tr><tr><th scope="row"><strong>AI agents.</strong></th><td> Agents that prepare quotes, purchase orders and sales orders in the store and the ERP, with a person approving before anything posts. See <a href="/services/erp-ai-agents" className={link}>ERP AI agents</a>.</td></tr></tbody></table>
       <p className="mb-4">

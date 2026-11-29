@@ -10,6 +10,7 @@ import FinalCTA from '@/components/v2/FinalCTA';
 import FAQ, { type FAQItem, type FAQCategory } from '@/components/v2/FAQ';
 import Breadcrumbs, { type BreadcrumbItem } from '@/components/v2/Breadcrumbs';
 import HeroInlineForm from '@/components/HeroInlineForm';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /services/home-services-seo: US hub for trade SEO (built 24 Nov 2026).
@@ -1308,7 +1309,7 @@ export default function HomeServicesSeoPage() {
               One team for search, the website and the AI answers
             </h2>
             <p className="mt-4 max-w-[760px] font-fj-body font-medium text-fj-neutral-700" style={{ fontSize: '1.0625rem', lineHeight: 1.65 }}>
-              FactoryJet has served 500+ businesses since 2014, with 97% on-time delivery. We build websites and
+              FactoryJet has served 500+ businesses since 2014, with 97% on-time delivery<ClutchRatingLink prefix=". " />. We build websites and
               run search, so a fix to page speed or structure ships in the same sprint instead of waiting in
               another vendor&rsquo;s queue.
             </p>

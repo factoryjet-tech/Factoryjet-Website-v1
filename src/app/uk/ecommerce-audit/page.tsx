@@ -7,6 +7,7 @@ import MidPageCTA from '@/components/v2/MidPageCTA';
 import { twinAlternates } from '@/data/hreflangMap';
 import '../ai-agents/ai-agents.css';
 import './page.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* /uk/ecommerce-audit, built 2026-10-29.
 
@@ -314,7 +315,7 @@ export default function EcommerceAuditUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><a href="/author/bhavesh-barot" style={{ color: 'inherit' }}><b>Bhavesh Barot</b></a>, Founder<br /><span>500+ businesses since 2014</span></div>
+                  <div className="who"><a href="/author/bhavesh-barot" style={{ color: 'inherit' }}><b>Bhavesh Barot</b></a>, Founder<br /><span>500+ businesses since 2014<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />31 October 2026</div>
                 </div>
 

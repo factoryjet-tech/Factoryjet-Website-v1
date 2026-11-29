@@ -9,6 +9,7 @@ import MidPageCTA from '@/components/v2/MidPageCTA';
 import AuFaq from '../components/AuFaq';
 import VisualSlot from '../components/VisualSlot';
 import CatalogueDiagram from './CatalogueDiagram';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import '@/components/v2/AiAgentDevelopmentSections.css';
 import '../au-page.css';
 import './page.css';
@@ -450,6 +451,7 @@ export default function EcommerceSeoAUPage() {
               </div>
             ))}
           </div>
+          <p className="wrap" style={{ margin: '0 auto', padding: '0 0 16px', fontSize: 13, color: 'var(--muted)' }}><ClutchRatingLink prefix="" /></p>
         </div>
 
         <div className="wrap byline">

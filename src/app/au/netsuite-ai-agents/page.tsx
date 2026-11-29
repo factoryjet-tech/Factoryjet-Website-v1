@@ -13,6 +13,7 @@ import '../au-page.css';
 import '../au-hub.css';
 import './page.css';
 import StickyCtaLabel from '@/components/v2/StickyCtaLabel';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /au/netsuite-ai-agents, built 2026-10-29. Australian twin of
@@ -449,7 +450,7 @@ export default function NetSuiteAiAgentsAUPage() {
 
         <div className="wrap byline">
           <div className="av">BB</div>
-          <div className="who"><b><a href="/about">Bhavesh Barot</a></b>, Founder<br /><span>500+ businesses served since 2014. Builds AI agents on NetSuite, Odoo, SAP Business One and ERPNext.</span></div>
+          <div className="who"><b><a href="/about">Bhavesh Barot</a></b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink />. Builds AI agents on NetSuite, Odoo, SAP Business One and ERPNext.</span></div>
           <div className="upd">Last updated<br />31 October 2026</div>
         </div>
 

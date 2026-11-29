@@ -10,6 +10,7 @@ import { CANONICAL, CRUMBS, CITATIONS, SERVICE_AREAS } from './pageData';
 import { FAQ_CATEGORIES as BASE_FAQ_CATEGORIES, FAQ_ITEMS as BASE_FAQ_ITEMS } from './faqData';
 import AuFaq from '../components/AuFaq';
 import VisualSlot from '../components/VisualSlot';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import '@/components/v2/AiAgentDevelopmentSections.css';
 import '../au-page.css';
 import '../au-city.css';
@@ -383,7 +384,7 @@ export default function MelbournePage() {
 
         <div className="wrap byline">
           <div className="av">BB</div>
-          <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014</span></div>
+          <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
           <div className="upd">Last updated<br />26 September 2026</div>
         </div>
 

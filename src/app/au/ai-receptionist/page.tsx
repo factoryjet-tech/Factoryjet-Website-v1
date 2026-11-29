@@ -13,6 +13,7 @@ import '@/components/v2/AiAgentDevelopmentSections.css';
 import '../au-page.css';
 import './page.css';
 import CallRoutingDiagram from './CallRoutingDiagram';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/au/ai-receptionist';
 const UPDATED = '2026-10-22';
@@ -462,6 +463,7 @@ export default function AiReceptionistAUPage() {
               </div>
             ))}
           </div>
+          <p className="wrap" style={{ margin: '0 auto', padding: '0 0 16px', fontSize: 13, color: 'var(--muted)' }}><ClutchRatingLink prefix="" /></p>
         </div>
 
         <div className="wrap byline">

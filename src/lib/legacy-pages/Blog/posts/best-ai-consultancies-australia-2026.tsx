@@ -1,6 +1,7 @@
 import visualQa from './best-ai-consultancies-australia-2026.visual-qa.module.css';
 import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const PAGE_URL = 'https://factoryjet.com/blog/best-ai-consultancies-australia-2026';
 const IMG = '/blog-images/best-ai-consultancies-australia-2026';
@@ -851,7 +852,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Where FactoryJet fits</h2>
       <p className="mb-4">
-        We are FactoryJet. We have served 500+ businesses since 2014, most of that time in commerce: online stores, B2B ordering and the operations behind them. Our founder, Bhavesh Barot, is involved in every engagement. Before a contract, we show working software on your own data.
+        We are FactoryJet. We have served 500+ businesses since 2014, most of that time in commerce: online stores, B2B ordering and the operations behind them.<ClutchRatingLink prefix=" " />. Our founder, Bhavesh Barot, is involved in every engagement. Before a contract, we show working software on your own data.
       </p>
       <p className="mb-4">
         <strong>Where we fit:</strong> a small or mid-size Australian business that wants the readiness assessment, the use case shortlist and the AI usage policy from the same team that will build the first system. Businesses that sell online or run order-heavy operations get the most from us, because that is where we have worked longest.

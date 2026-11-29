@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 export const post: BlogPost = {
   id: '227',
@@ -182,7 +183,7 @@ export const post: BlogPost = {
       </p>
       <p className="mb-8">
         FactoryJet has served 500+ businesses across web, commerce and AI work, and Shopify builds
-        are a big part of that. Here are the real numbers, organized
+        are a big part of that.<ClutchRatingLink prefix=" " />. Here are the real numbers, organized
         by what you&apos;re actually buying, checked against Shopify&apos;s own pricing and
         published 2026 market data.
       </p>

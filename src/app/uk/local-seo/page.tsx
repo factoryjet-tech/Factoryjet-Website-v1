@@ -5,6 +5,7 @@ import ModalCTAButton from '@/components/v2/ModalCTAButton';
 import Breadcrumbs from '@/components/v2/Breadcrumbs';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import './local-seo.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/local-seo';
 const UPDATED = '2026-08-25';
@@ -249,7 +250,7 @@ export default function LocalSeoUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ projects delivered</span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ projects delivered<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{UPDATED_HUMAN}</div>
                 </div>
 

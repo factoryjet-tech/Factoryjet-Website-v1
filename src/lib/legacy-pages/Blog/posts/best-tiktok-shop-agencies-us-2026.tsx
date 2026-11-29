@@ -1,6 +1,7 @@
 import React from 'react';
 import styles from './best-tiktok-shop-agencies-us-2026.visual-qa.module.css';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const SLUG = 'best-tiktok-shop-agencies-us-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
@@ -758,7 +759,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">What FactoryJet does on TikTok Shop</h2>
       <p className="mb-4">
-        We are FactoryJet. We have served 500+ businesses, most of them in commerce. Bhavesh, our founder, reads every request.
+        We are FactoryJet. We have served 500+ businesses, most of them in commerce.<ClutchRatingLink prefix=" " />. Bhavesh, our founder, reads every request.
       </p>
       <ul className="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Setup.</strong> Seller Center, product listings, Shopify connection, shipping and return rules. See <a href="/services/tiktok-shop-agency" className={link}>TikTok Shop agency</a>.</li>

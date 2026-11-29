@@ -1,6 +1,7 @@
 import React from 'react';
 import styles from './best-ai-agent-development-companies-for-manufacturers-2026.visual-qa.module.css';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const SLUG = 'best-ai-agent-development-companies-for-manufacturers-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
@@ -933,7 +934,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Where FactoryJet fits</h2>
       <p className="mb-4">
-        We are FactoryJet. We have served 500+ businesses since 2014, most of that time in commerce: online stores, B2B ordering and the operations behind them. Our founder, Bhavesh Barot, is involved in every project. We design, build, implement and support, and you own everything we build.
+        We are FactoryJet. We have served 500+ businesses since 2014, most of that time in commerce: online stores, B2B ordering and the operations behind them.<ClutchRatingLink prefix=" " />. Our founder, Bhavesh Barot, is involved in every project. We design, build, implement and support, and you own everything we build.
       </p>
       <p className="mb-4">
         For manufacturers and distributors we build four things: RFQ and quoting agents that work from your ERP, purchase and sales order agents, EDI and punchout catalog integrations, and B2B ordering portals. We have worked on Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs.

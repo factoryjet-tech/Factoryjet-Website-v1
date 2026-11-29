@@ -13,6 +13,7 @@ import Breadcrumbs, { type BreadcrumbItem } from '@/components/v2/Breadcrumbs';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 import { twinAlternates } from '@/data/hreflangMap';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /services/ecommerce-audit, built 2026-09-20.
@@ -560,7 +561,7 @@ export default function EcommerceAuditPage() {
                 <div className="mt-8 flex flex-wrap items-center gap-6 border-t border-fj-neutral-200 pt-6 font-fj-mono text-xs text-fj-neutral-400">
                   <span>500+ businesses served</span>
                   <span className="hidden sm:inline">&middot;</span>
-                  <span>4.9/5 average Google review rating</span>
+                  <span>4.9/5 average Google review rating<ClutchRatingLink /></span>
                   <span className="hidden sm:inline">&middot;</span>
                   <span>Real human, not a checker tool</span>
                 </div>

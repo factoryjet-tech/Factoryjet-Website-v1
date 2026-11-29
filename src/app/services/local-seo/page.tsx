@@ -15,6 +15,7 @@ import MidPageCTA from '@/components/v2/MidPageCTA';
 import Breadcrumbs, { type BreadcrumbItem } from '@/components/v2/Breadcrumbs';
 import LocalSeoOpportunityEstimator from '@/components/v2/LocalSeoOpportunityEstimator';
 import './local-seo.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /us/services/local-seo, "Navigator (light)", built 2026-06-02.
@@ -621,7 +622,7 @@ export default function LocalSeoServicePage() {
               <div className="hstat rise d5">
                 <div className="s"><span className="n"><span className="star">&#9733;</span> 4.9</span><span className="l">Google review rating</span></div>
                 <span className="sep" />
-                <div className="s"><span className="n">500+</span><span className="l">businesses served</span></div>
+                <div className="s"><span className="n">500+</span><span className="l">businesses served<ClutchRatingLink /></span></div>
                 <span className="sep" />
                 <div className="s"><span className="n">7-day</span><span className="l">builds, Lighthouse 95+</span></div>
               </div>

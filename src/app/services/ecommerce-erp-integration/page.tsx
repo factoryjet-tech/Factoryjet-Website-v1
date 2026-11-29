@@ -17,6 +17,7 @@ import { ORG_ID, ORG_REF, FOUNDER_ID } from '@/data/organization';
 import OwnerMapDiagram from './OwnerMapDiagram';
 import { twinAlternates } from '@/data/hreflangMap';
 import StickyCtaLabel from '@/components/v2/StickyCtaLabel';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /services/ecommerce-erp-integration, built 2026-10-11.
@@ -1190,7 +1191,7 @@ export default function EcommerceErpIntegrationPage() {
                 </div>
 
                 <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-fj-neutral-200 pt-5 font-fj-mono text-xs text-fj-neutral-600">
-                  <span>500+ businesses served</span>
+                  <span>500+ businesses served<ClutchRatingLink /></span>
                   <span>Founded 2014</span>
                   <span>Working demo on your data before a contract</span>
                   <span>Connector prices read {CHECKED_ON}</span>

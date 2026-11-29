@@ -14,6 +14,7 @@ import SeoLinkEquityChecklist from '@/components/commerce/SeoLinkEquityChecklist
 import AnswerFirstDefinition from '@/components/commerce/AnswerFirstDefinition';
 import JsonLd from '@/components/JsonLd';
 import '@/components/v2/PlatformPage.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 // Lazy-load the estimator as a separate chunk so its ~255 KiB JS doesn't block
 // initial render. ssr stays true (required in a Server Component) so the
@@ -638,7 +639,7 @@ export default function WooCommerceToShopifyPage() {
                 </h2>
 
                 <p className="pp-lead" style={{ color: '#494852', margin: '0 0 28px', fontSize: '16px', lineHeight: 1.6 }}>
-                  FactoryJet has served 500+ businesses since 2014 and is a registered Shopify Partner. On a WooCommerce move, most of the work sits in the data: plugin fields hidden in post meta, orders split between old and new tables, and URLs that all change. We also build and maintain WooCommerce stores through our{' '}
+                  FactoryJet has served 500+ businesses since 2014 and is a registered Shopify Partner.<ClutchRatingLink prefix=" " />. On a WooCommerce move, most of the work sits in the data: plugin fields hidden in post meta, orders split between old and new tables, and URLs that all change. We also build and maintain WooCommerce stores through our{' '}
                   <Link href="/services/woocommerce-development" style={linkStyle}>WooCommerce development</Link>{' '}
                   team, so we read the source store from the inside. Larger moves run through our{' '}
                   <Link href="/services/shopify-migration-agency" style={linkStyle}>Shopify migration agency</Link>{' '}

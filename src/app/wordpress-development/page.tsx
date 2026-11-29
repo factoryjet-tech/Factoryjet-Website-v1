@@ -19,6 +19,7 @@ import TestimonialsSection from '@/components/v2/TestimonialsSection';
 import FAQ from '@/components/v2/FAQ';
 import FinalCTA from '@/components/v2/FinalCTA';
 import GetFreeQuoteCTA from '@/components/v2/GetFreeQuoteCTA';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    SEO / Metadata
@@ -980,6 +981,7 @@ export default function WordPressDevelopmentPage() {
                 />
               </div>
             </div>
+            <p className="mt-6 font-fj-body text-fj-neutral-400" style={{ fontSize: '0.8125rem', lineHeight: 1.55 }}><ClutchRatingLink prefix="" /></p>
           </div>
         </section>
 

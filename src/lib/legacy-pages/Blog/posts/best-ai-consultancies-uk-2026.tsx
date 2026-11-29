@@ -1,6 +1,7 @@
 import visualQa from './best-ai-consultancies-uk-2026.visual-qa.module.css';
 import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const SLUG = 'best-ai-consultancies-uk-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
@@ -1010,7 +1011,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Where FactoryJet fits</h2>
       <p className="mb-4">
-        We are FactoryJet. We have served 500+ businesses since 2014, most of that time in commerce: online stores, B2B ordering and the operations behind them. Our founder, Bhavesh Barot, is involved in every project. For UK clients we run an AI readiness assessment, tell you whether to buy a tool or build one, and then design, build and support the AI agent or integration if a build is the right call. You own what we build.
+        We are FactoryJet. We have served 500+ businesses since 2014, most of that time in commerce: online stores, B2B ordering and the operations behind them.<ClutchRatingLink prefix=" " />. Our founder, Bhavesh Barot, is involved in every project. For UK clients we run an AI readiness assessment, tell you whether to buy a tool or build one, and then design, build and support the AI agent or integration if a build is the right call. You own what we build.
       </p>
       <p className="mb-4">
         <strong>Where we fit:</strong> UK small and mid-size businesses that sell online or run order-heavy operations and want the advice and the build from one team. Buyers who want to see working software on their own data before they sign a contract, a fixed quote per stage and a team that stays after launch.

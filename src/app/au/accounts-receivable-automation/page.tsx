@@ -13,6 +13,7 @@ import '../au-page.css';
 import '../au-hub.css';
 import StickyCtaLabel from '@/components/v2/StickyCtaLabel';
 import pageStyles from './page-styles';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/au/accounts-receivable-automation';
 const PUBLISHED = '2026-10-29';
@@ -418,6 +419,7 @@ export default function AccountsReceivableAutomationAUPage() {
               </div>
             ))}
           </div>
+          <p className="wrap" style={{ margin: '0 auto', padding: '0 0 16px', fontSize: 13, color: 'var(--muted)' }}><ClutchRatingLink prefix="" /></p>
         </div>
 
         <div className="wrap byline">

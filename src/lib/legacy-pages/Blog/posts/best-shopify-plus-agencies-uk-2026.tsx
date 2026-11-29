@@ -1,6 +1,7 @@
 import visualQa from './best-shopify-plus-agencies-uk-2026.visual-qa.module.css';
 import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const PAGE_URL = 'https://factoryjet.com/blog/best-shopify-plus-agencies-uk-2026';
 const IMG = '/images/blog/best-shopify-plus-agencies-uk-2026';
@@ -919,7 +920,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Where FactoryJet fits</h2>
       <p className="mb-4">
-        We are FactoryJet. We have served 500+ businesses since 2014, most of that time in commerce: online stores, B2B ordering and the operations behind them. Our founder, Bhavesh Barot, is involved in every project. FactoryJet is a registered Shopify Partner. We design, build, migrate and support Shopify and Shopify Plus stores, and you own everything we build.
+        We are FactoryJet. We have served 500+ businesses since 2014, most of that time in commerce: online stores, B2B ordering and the operations behind them.<ClutchRatingLink prefix=" " />. Our founder, Bhavesh Barot, is involved in every project. FactoryJet is a registered Shopify Partner. We design, build, migrate and support Shopify and Shopify Plus stores, and you own everything we build.
       </p>
       <p className="mb-4">
         <strong>Where we fit:</strong> brands and B2B sellers that want one team for the store, the integrations (Xero, HubSpot, WhatsApp, EDI, punchout catalogues, and ERPs such as Odoo, NetSuite and SAP Business One) and AI agents in day-to-day operations. Before a contract, we show working software on your own data. We quote the build, and any support you choose, as fixed prices in writing after a short scoping call, and we stay on after launch. We work remotely with UK clients and schedule calls in UK business hours.

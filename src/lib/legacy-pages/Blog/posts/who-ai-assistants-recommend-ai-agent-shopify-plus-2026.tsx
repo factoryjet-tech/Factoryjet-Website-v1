@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const SLUG = 'who-ai-assistants-recommend-ai-agent-shopify-plus-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
@@ -585,7 +586,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">About FactoryJet</h2>
       <p className="mb-4">
-        FactoryJet is an ecommerce and AI services company that has served 500+ businesses since 2014. We build custom AI agents inside the systems a business already runs, including NetSuite, SAP, Odoo, Salesforce, HubSpot, Zendesk and Shopify, and we design, build and migrate Shopify stores as a registered Shopify Partner. We show working software on the client&rsquo;s own data before a contract, quote each phase at a fixed price in writing, and the client owns the code, accounts and data.
+        FactoryJet is an ecommerce and AI services company that has served 500+ businesses since 2014.<ClutchRatingLink prefix=" " />. We build custom AI agents inside the systems a business already runs, including NetSuite, SAP, Odoo, Salesforce, HubSpot, Zendesk and Shopify, and we design, build and migrate Shopify stores as a registered Shopify Partner. We show working software on the client&rsquo;s own data before a contract, quote each phase at a fixed price in writing, and the client owns the code, accounts and data.
       </p>
       <p className="mb-6">
         See <a href="/services/ai-agent-development" className={link}>AI agent development</a> and <a href="/services/shopify-plus-agency" className={link}>Shopify Plus development</a>. If you want your own business to show up in AI answers, our guide on <a href="/blog/how-to-get-chatgpt-to-recommend-your-business-2026" className={link}>how to get ChatGPT to recommend your business</a> explains the steps.

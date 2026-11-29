@@ -16,6 +16,7 @@ import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import AiVisibilityCtaBand from '@/components/ai-visibility/AiVisibilityCtaBand';
 
 import './agentic-commerce.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 // Freshness signal. Bump only when the page content actually changes.
 const PAGE_MODIFIED = '2026-10-22';
@@ -242,7 +243,7 @@ export default function AgenticCommercePage() {
             <div className="agc-hero-copy">
               <span className="agc-pill"><span className="d" /> Agentic Commerce · Field Guide 2026</span>
               <h1 className="agc-h1 disp">Agentic commerce: how <span className="u">AI agents</span> are rewiring the way the world buys</h1>
-              <p className="agc-lead">AI agents are discovering products, comparing options, and checking out for shoppers. Here is what agentic commerce means, who is building it, and how brands get ready. Written from 12 years of commerce work and 500+ businesses served.</p>
+              <p className="agc-lead">AI agents are discovering products, comparing options, and checking out for shoppers. Here is what agentic commerce means, who is building it, and how brands get ready. Written from 12 years of commerce work and 500+ businesses served.<ClutchRatingLink prefix=" " />.</p>
               <HeroInlineForm region="us" source="us_agentic_commerce_hero" submitLabel="Get my readiness audit" />
               <div className="agc-trust">
                 <span className="tk"><Check size={15} strokeWidth={2.4} /> 500+ businesses served</span>

@@ -12,6 +12,7 @@ import '@/components/v2/AiAgentDevelopmentSections.css';
 import '../au-page.css';
 import '../au-hub.css';
 import pageStyles from './page-styles';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* Same engineering visuals and page-owned styles as /au/ai-agents (mirrored template).
    Both files are imported read-only; nothing in /au/ai-agents is changed by this page. */
@@ -543,7 +544,7 @@ export default function DocumentIntakeAiAgentsAUPage() {
 
         <div className="wrap byline">
           <div className="av">BB</div>
-          <div className="who"><b><a href="/about">Bhavesh Barot</a></b>, Founder<br /><span>ERP builds on Odoo, NetSuite, SAP Business One and ERPNext. 500+ businesses served.</span></div>
+          <div className="who"><b><a href="/about">Bhavesh Barot</a></b>, Founder<br /><span>ERP builds on Odoo, NetSuite, SAP Business One and ERPNext. 500+ businesses served.<ClutchRatingLink prefix=" " /></span></div>
           <div className="upd">Last updated<br />31 October 2026</div>
         </div>
 

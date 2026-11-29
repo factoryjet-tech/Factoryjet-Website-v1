@@ -18,6 +18,7 @@ import FAQ, { type FAQItem, type FAQCategory } from '@/components/v2/FAQ';
 import FinalCTA from '@/components/v2/FinalCTA';
 import Heading from '@/components/v2/Heading';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/digital-marketing/mumbai';
 
@@ -780,7 +781,7 @@ export default function MumbaiDigitalMarketingPage() {
                     Mumbai, the MMR and all of India
                   </p>
                   <p className="mt-0.5 font-fj-display text-sm font-semibold text-fj-ink">
-                    500+ businesses, 12 years
+                    500+ businesses, 12 years<ClutchRatingLink />
                   </p>
                 </div>
               </div>

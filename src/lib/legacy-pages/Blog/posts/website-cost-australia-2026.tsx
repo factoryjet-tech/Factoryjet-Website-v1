@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /*
  * Website cost in Australia (2026 guide). AU Wave 4, page 1. Built 2026-09-26.
@@ -721,7 +722,7 @@ export const post: BlogPost = {
       </p>
       <ul>
         <li><strong>7-day delivery for sites up to 5 pages,</strong> once we have what we need from you. Larger sites and online stores get their own fixed timeline up front.</li>
-        <li><strong>97% on-time delivery</strong> across our projects.</li>
+        <li><strong>97% on-time delivery</strong> across our projects.<ClutchRatingLink prefix=" " />.</li>
         <li><strong>You own everything:</strong> the domain, the hosting account, the design and the content.</li>
         <li><strong>We stay after launch.</strong> We support and improve what we build, so you are not left looking for help when something needs changing.</li>
       </ul>

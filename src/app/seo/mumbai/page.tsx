@@ -16,6 +16,7 @@ import FAQ from '@/components/v2/FAQ';
 import FinalCTA from '@/components/v2/FinalCTA';
 import SiteHeader from '@/components/v2/SiteHeader';
 import SiteFooter from '@/components/v2/SiteFooter';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 export const metadata: Metadata = {
   title: 'SEO Company in Mumbai India | Best SEO Services | FactoryJet',
@@ -771,7 +772,7 @@ export default function SeoMumbaiPage() {
               className="mx-auto mt-4 max-w-2xl font-fj-body text-fj-neutral-600"
               style={{ fontSize: '1.0625rem', lineHeight: 1.6 }}
             >
-              We are building Mumbai-specific case studies: first-page rankings achieved, organic traffic growth month-on-month, and the lead volume change from Google. Our broader track record, 500+ businesses, 4.9-star average on Google, is built on the same SEO fundamentals we bring to every Mumbai engagement.
+              We are building Mumbai-specific case studies: first-page rankings achieved, organic traffic growth month-on-month, and the lead volume change from Google. Our broader track record, 500+ businesses, 4.9-star average on Google, is built on the same SEO fundamentals we bring to every Mumbai engagement.<ClutchRatingLink prefix=" " />.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <a

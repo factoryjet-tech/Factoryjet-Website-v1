@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /*
  * Best WordPress development companies in Australia (2026). Rewritten 2026-09-26 (AU Wave 4 fact pass).
@@ -226,7 +227,7 @@ export const post: BlogPost = {
         <a href="https://factoryjet.com/contact" className="inline-block bg-white text-[#0052CC] font-bold px-8 py-3 rounded-xl hover:bg-blue-50 transition-colors text-lg">
           Book a Free 30-Min Consultation →
         </a>
-        <p className="text-blue-200 text-sm mt-6">500+ businesses · 97% on-time delivery · Supported after launch</p>
+        <p className="text-blue-200 text-sm mt-6">500+ businesses · 97% on-time delivery<ClutchRatingLink /> · Supported after launch</p>
       </div>
     </>
   ),

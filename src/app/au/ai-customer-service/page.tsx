@@ -12,6 +12,7 @@ import '@/components/v2/AiAgentDevelopmentSections.css';
 import '../au-page.css';
 import './page.css';
 import TicketFlowDiagram, { TicketJobDiagram } from './TicketDiagram';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/au/ai-customer-service';
 const UPDATED = '2026-10-11';
@@ -439,6 +440,7 @@ export default function AiCustomerServiceAUPage() {
               </div>
             ))}
           </div>
+          <p className="wrap" style={{ margin: '0 auto', padding: '0 0 16px', fontSize: 13, color: 'var(--muted)' }}><ClutchRatingLink prefix="" /></p>
         </div>
 
         <div className="wrap byline">

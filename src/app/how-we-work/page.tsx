@@ -9,6 +9,7 @@ import FAQ, { type FAQItem } from '@/components/v2/FAQ';
 import Breadcrumbs, { type BreadcrumbItem } from '@/components/v2/Breadcrumbs';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /how-we-work: the engagement and data-handling trust page.
@@ -297,7 +298,7 @@ export default function HowWeWorkPage() {
                   </ul>
                   <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 border-t border-fj-neutral-200 pt-4 font-fj-mono text-xs text-fj-neutral-600">
                     <span>500+ businesses served</span>
-                    <span>97% on-time delivery</span>
+                    <span>97% on-time delivery<ClutchRatingLink /></span>
                     <span>Founded 2014</span>
                   </div>
                 </div>

@@ -14,6 +14,7 @@ import ZeroDowntimeMigrationMatrix from '@/components/commerce/ZeroDowntimeMigra
 import SeoLinkEquityChecklist from '@/components/commerce/SeoLinkEquityChecklist';
 import AnswerFirstDefinition from '@/components/commerce/AnswerFirstDefinition';
 import '@/components/v2/PlatformPage.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 // Lazy-load the estimator as a separate chunk so its ~255 KiB JS doesn't block
 // initial render. ssr stays true (required in a Server Component) so the
@@ -562,7 +563,7 @@ export default function BigCommerceToShopifyPage() {
                 </h2>
 
                 <p className="pp-lead" style={{ color: '#494852', margin: '0 0 28px', fontSize: '16px', lineHeight: 1.6 }}>
-                  FactoryJet has served 500+ businesses since 2014 and is a registered Shopify Partner. On a BigCommerce move the work that decides the outcome is the modifier list, the custom fields, the B2B price lists and the redirect map, so our audit starts there. You see the new store running on your own data before you sign.
+                  FactoryJet has served 500+ businesses since 2014 and is a registered Shopify Partner.<ClutchRatingLink prefix=" " />. On a BigCommerce move the work that decides the outcome is the modifier list, the custom fields, the B2B price lists and the redirect map, so our audit starts there. You see the new store running on your own data before you sign.
                 </p>
 
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '16px' }}>

@@ -13,6 +13,7 @@ import StickyCtaLabel from '@/components/v2/StickyCtaLabel';
 import JsonLd from '@/components/JsonLd';
 import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 import { ORG_ID, ORG_REF, FOUNDER_ID } from '@/data/organization';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /services/video-seo, built 2026-11-24.
@@ -681,7 +682,7 @@ export default function VideoSeoPage() {
                 </div>
                 <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-fj-neutral-200 pt-5 font-fj-mono text-xs text-fj-neutral-600">
                   <span>500+ businesses served</span>
-                  <span>97% on-time delivery</span>
+                  <span>97% on-time delivery<ClutchRatingLink /></span>
                   <span>Founded 2014</span>
                   <span>No monthly minimum</span>
                 </div>

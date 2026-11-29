@@ -16,6 +16,7 @@ import FinalCTA from '@/components/v2/FinalCTA';
 import { twinAlternates } from '@/data/hreflangMap';
 import { FOUNDER_ID } from '@/data/organization';
 import StickyCtaLabel from '@/components/v2/StickyCtaLabel';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    SEO / Metadata
@@ -690,6 +691,7 @@ export default function CrmAiAgentsPage() {
                 </li>
               ))}
             </ul>
+            <p className="mt-3 font-fj-body text-[0.9375rem] leading-relaxed text-fj-neutral-600"><ClutchRatingLink prefix="" /></p>
           </div>
         </section>
 

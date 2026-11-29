@@ -10,6 +10,7 @@ import AuthorCard from '@/components/v2/AuthorCard';
 import LocalSeoOpportunityEstimator from '@/components/v2/LocalSeoOpportunityEstimator';
 import SeoCityLinksUS from '@/components/v2/SeoCityLinksUS';
 import '@/components/v2/PlatformPage.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const PAGE_MODIFIED = '2026-10-21';
 const CANONICAL = 'https://factoryjet.com/lakewood-ranch/seo';
@@ -543,6 +544,7 @@ export default function LakewoodRanchSeoPage() {
                     </div>
                   ))}
                 </div>
+                <p style={{ fontSize: '12.5px', color: '#6E6E80', margin: '12px 0 0', lineHeight: 1.45 }}><ClutchRatingLink prefix="" /></p>
 
                 {/* Bottom Actions: Discovery Call CTA Button */}
                 <div style={{ marginTop: '32px' }}>

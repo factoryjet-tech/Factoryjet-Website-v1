@@ -1,5 +1,6 @@
 import LeadFormInline from '@/components/LeadFormInline'
 import ContactMethods from './ContactMethods'
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* FAQ. This one array feeds both the visible accordion and the FAQPage JSON-LD
    below, so the two cannot drift. Each answer opens with a fact that stands on
@@ -104,6 +105,7 @@ export default function ContactView() {
                 {FACTS.map((fact) => (
                   <li key={fact}>{fact}</li>
                 ))}
+                <li><ClutchRatingLink prefix="" /></li>
               </ul>
 
               <p className="text-[13px] text-slate-500">

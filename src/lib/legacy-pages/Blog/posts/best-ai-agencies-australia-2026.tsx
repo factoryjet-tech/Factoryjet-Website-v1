@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const PAGE_URL = 'https://factoryjet.com/blog/best-ai-agencies-australia-2026';
 const IMG = '/blog-images/best-ai-agencies-australia-2026';
@@ -662,7 +663,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Where FactoryJet fits</h2>
       <p className="mb-4">
-        We are FactoryJet. We have served 500+ businesses since 2014, most of that time in commerce: online stores, B2B ordering and the operations behind them. Our founder, Bhavesh Barot, is involved in every project. We design, build, integrate and support AI agents, AI receptionists and customer service agents, and you own everything we build.
+        We are FactoryJet. We have served 500+ businesses since 2014, most of that time in commerce: online stores, B2B ordering and the operations behind them.<ClutchRatingLink prefix=" " />. Our founder, Bhavesh Barot, is involved in every project. We design, build, integrate and support AI agents, AI receptionists and customer service agents, and you own everything we build.
       </p>
       <p className="mb-4">
         <strong>Where we fit:</strong> Australian SMBs that sell online or run order-heavy operations and want one team for the store, the integrations (Shopify, Xero, MYOB, HubSpot) and the AI. Businesses that want a fixed quote per stage and a team that stays after launch.

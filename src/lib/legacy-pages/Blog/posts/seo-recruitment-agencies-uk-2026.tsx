@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 // UK page plan 2026-10-21 (docs/reports/2026-10-21-uk-page-plan.md), refresh 6.
 // Rewritten 21 Oct 2026. The earlier version carried figures that had no findable source
@@ -226,7 +227,7 @@ export const post: BlogPost = {
       </p>
 
       <p className="text-sm text-gray-600 mb-6">
-        FactoryJet: 500+ businesses served · 97% on-time delivery · founded 2014.
+        FactoryJet: 500+ businesses served · 97% on-time delivery<ClutchRatingLink /> · founded 2014.
       </p>
     </>
   ),

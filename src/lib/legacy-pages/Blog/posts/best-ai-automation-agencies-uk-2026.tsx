@@ -1,6 +1,7 @@
 import visualQa from './best-ai-automation-agencies-uk-2026.visual-qa.module.css';
 import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const PAGE_URL = 'https://factoryjet.com/blog/best-ai-automation-agencies-uk-2026';
 const IMG = '/images/blog/best-ai-automation-agencies-uk-2026';
@@ -819,7 +820,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Where FactoryJet fits</h2>
       <p className="mb-4">
-        We are FactoryJet. We have served 500+ businesses since 2014, most of that time in commerce: online stores, B2B ordering and the operations behind them. Our founder, Bhavesh Barot, is involved in every project. We design, build, implement and support workflow automation and AI agents, and you own what we build.
+        We are FactoryJet. We have served 500+ businesses since 2014, most of that time in commerce: online stores, B2B ordering and the operations behind them.<ClutchRatingLink prefix=" " />. Our founder, Bhavesh Barot, is involved in every project. We design, build, implement and support workflow automation and AI agents, and you own what we build.
       </p>
       <p className="mb-4">
         <strong>Where we fit:</strong> UK small and mid-size businesses that sell online or run order-heavy operations and want one team for the store, the integrations and the automation. We build in n8n, Make and Zapier, and connect Shopify, WooCommerce, Xero, HubSpot and WhatsApp. We have worked on Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs, on quoting and RFQs, purchase and sales orders, daily bookkeeping, EDI and punchout catalogues (your catalogue opened from inside a buyer&rsquo;s purchasing system). We also build AI voice agents, for small offices and for call centres.

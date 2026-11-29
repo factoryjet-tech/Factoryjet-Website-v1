@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const SLUG = 'best-shopify-plus-b2b-agencies-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
@@ -700,7 +701,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">What FactoryJet builds for Shopify B2B</h2>
       <p className="mb-4">
-        We are FactoryJet, and we have served 500+ businesses since 2014. We are a registered Shopify Partner without a higher tier, which is why our entry says so. Our founder, Bhavesh Barot, joins the first call.
+        We are FactoryJet, and we have served 500+ businesses since 2014.<ClutchRatingLink prefix=" " />. We are a registered Shopify Partner without a higher tier, which is why our entry says so. Our founder, Bhavesh Barot, joins the first call.
       </p>
       <ul className="list-disc pl-6 mb-4 space-y-2">
         <li><strong>B2B setup.</strong> Company accounts, a price list per customer from your contracts, net 30 or net 60 terms, and quantity rules such as minimums and case packs.</li>

@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 // Every Google statement below was fetched and read on 22 Oct 2026.
 const SRC = {
@@ -327,7 +328,7 @@ export const post: BlogPost = {
         <h3 className="text-xl md:text-2xl font-bold text-gray-900 mb-2">Want pages built to be quoted by AI search?</h3>
         <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-6">
           FactoryJet builds sites with answer-first pages, structured data that matches the page, and Core Web Vitals
-          in the green. 500+ businesses served, 97% on-time delivery, founded 2014. Book a 30-minute call with founder
+          in the green. 500+ businesses served, 97% on-time delivery, founded 2014.<ClutchRatingLink prefix=" " />. Book a 30-minute call with founder
           Bhavesh Barot, or read about our <a href="/services/ai-seo" className="text-[#B23E13] underline">AI SEO
           service</a>.
         </p>

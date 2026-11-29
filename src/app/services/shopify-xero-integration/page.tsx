@@ -12,6 +12,7 @@ import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 import { twinAlternates } from '@/data/hreflangMap';
 import { ORG_REF } from '@/data/organization';
 import styles from './page.module.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 // Source snapshots and approval sentences: reports/chatgpt-buyer-pages-2026-11-26/P3-XERO-US.md.
 // Connector capabilities are vendor descriptions, not results from a FactoryJet app trial.
@@ -176,7 +177,7 @@ export default function ShopifyXeroIntegrationPage() {
               <p className={styles.lead}>{COPY.hero}</p>
               <p>Retail orders, wholesale invoices, bundles or foreign-currency sales: start with what needs to reach the books and who controls stock.</p>
               <HeroInlineForm region="us" source="services_shopify_xero_integration_hero" service="Shopify Xero Integration" submitLabel="See it on my products" trustText={COPY.demo} />
-              <ul className={styles.proof}><li>Registered Shopify Partner</li><li>500+ businesses since 2014</li><li>97% of projects shipped on time</li></ul>
+              <ul className={styles.proof}><li>Registered Shopify Partner</li><li>500+ businesses since 2014</li><li>97% of projects shipped on time<ClutchRatingLink /></li></ul>
             </div>
             <figure className={styles.ledger}>
               <figcaption className={styles.eyebrow}>The connection to agree before the app</figcaption>

@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 // AU Wave 4, page 11 of pipeline/research/AU-EXPANSION-PLAN-2026-09-26.md (ecommerce platform comparison guide).
 // Keywords: data/au-competitors-2026-09-26/candidate_volumes.json (AU Google Ads volumes, location 2036).
@@ -1057,7 +1058,7 @@ export const post: BlogPost = {
       <p className={pCls}>
         For timelines: stores of up to 5 pages come with 7-day delivery once content is ready; a custom-theme store on
         a platform typically takes 3 to 5 weeks; advanced builds with subscriptions, B2B or migration take 5 to 8
-        weeks; and headless or fully custom builds take 8 to 14 weeks. We keep 97% of projects on time. We quote a
+        weeks; and headless or fully custom builds take 8 to 14 weeks. We keep 97% of projects on time.<ClutchRatingLink prefix=" " />. We quote a
         fixed scope after a call, and we will tell you if a cheaper platform or a DIY start is the smarter move.
       </p>
       <p className={pCls}>

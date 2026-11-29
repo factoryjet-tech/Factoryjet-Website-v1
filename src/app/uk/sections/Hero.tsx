@@ -1,5 +1,6 @@
 import Image from "next/image";
 import UkAuditButton from "./UkAuditButton";
+import ClutchRatingLink from "@/components/v2/ClutchRatingLink";
 
 // ── Hero ─────────────────────────────────────────────────────────────────────
 //
@@ -184,6 +185,7 @@ export default function Hero() {
               </li>
             ))}
           </ul>
+          <p className="font-fj-body mt-2 text-[13px] text-fj-neutral-600"><ClutchRatingLink prefix="" /></p>
         </div>
 
         {/* Right column, 5 of 12 */}

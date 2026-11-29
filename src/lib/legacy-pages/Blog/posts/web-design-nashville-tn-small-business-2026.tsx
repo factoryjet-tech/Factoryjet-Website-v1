@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 export const post: BlogPost = {
   id: '201',
@@ -165,7 +166,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-8 mb-4">What FactoryJet Delivers for Nashville SMBs</h2>
       <p className="mb-4">
-        FactoryJet has served 500+ businesses across the US, UK and UAE, including US small businesses in hospitality, healthcare, retail, and professional services. For Nashville SMBs, we deliver: custom Next.js builds (never templates), Lighthouse 95+ on every project, WCAG 2.2 Level AA compliance, full technical SEO including schema markup and XML sitemaps, 7-day delivery on 5-page sites, US business-hour project management, and full code ownership at project completion.
+        FactoryJet has served 500+ businesses across the US, UK and UAE, including US small businesses in hospitality, healthcare, retail, and professional services.<ClutchRatingLink prefix=" " />. For Nashville SMBs, we deliver: custom Next.js builds (never templates), Lighthouse 95+ on every project, WCAG 2.2 Level AA compliance, full technical SEO including schema markup and XML sitemaps, 7-day delivery on 5-page sites, US business-hour project management, and full code ownership at project completion.
       </p>
       <p className="mb-4">
         Websites, Shopify stores and monthly maintenance are each quoted at a fixed price in writing after a short scoping call.

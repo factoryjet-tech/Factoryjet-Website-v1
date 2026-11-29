@@ -16,6 +16,7 @@ import FAQ from '@/components/v2/FAQ';
 import FinalCTA from '@/components/v2/FinalCTA';
 import SiteHeader from '@/components/v2/SiteHeader';
 import SiteFooter from '@/components/v2/SiteFooter';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 export const metadata: Metadata = {
   title: 'SEO Company in Bangalore | Best SEO Services | FactoryJet',
@@ -725,7 +726,7 @@ export default function SeoBangalore() {
               Real SEO results for Bangalore businesses, case studies on the way
             </h2>
             <p className="mx-auto mt-4 max-w-2xl font-fj-body text-fj-neutral-600" style={{ fontSize: '1.0625rem', lineHeight: 1.6 }}>
-              We are building Bangalore-specific case studies: first-page rankings achieved, organic traffic growth month-on-month, and the lead volume change from Google. Our broader track record, 500+ businesses, 4.9-star average on Google, is built on the same SEO fundamentals we bring to every Bangalore engagement.
+              We are building Bangalore-specific case studies: first-page rankings achieved, organic traffic growth month-on-month, and the lead volume change from Google. Our broader track record, 500+ businesses, 4.9-star average on Google, is built on the same SEO fundamentals we bring to every Bangalore engagement.<ClutchRatingLink prefix=" " />.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <a href="/portfolio" className="inline-flex items-center gap-2 rounded-full border border-fj-ink/15 bg-white px-6 py-3 font-fj-body font-semibold text-fj-ink transition hover:border-[#F05A28] hover:text-[#F05A28]" style={{ fontSize: '0.9375rem' }}>See our full portfolio →</a>

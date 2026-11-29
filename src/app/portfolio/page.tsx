@@ -6,6 +6,7 @@ import FAQ from '@/components/v2/FAQ';
 import PortfolioGrid from './PortfolioGrid';
 import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 import { portfolioAlternatesUS } from '@/data/hreflangMap';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 export const metadata: Metadata = {
   title: 'Portfolio: Stores, Sites and AI Agents We Built | FactoryJet',
@@ -164,7 +165,7 @@ export default function USPortfolioPage() {
         <PortfolioGrid
           intro={
             <>
-              FactoryJet has served 500+ businesses since 2014. Recent work: a custom Shopify theme for Shopholistico,
+              FactoryJet has served 500+ businesses since 2014.<ClutchRatingLink prefix=" " />. Recent work: a custom Shopify theme for Shopholistico,
               an AI agent for Washington Law Group, websites with ongoing SEO for Impulse Branding Solutions and Yadav
               Entrance Automation, a booking site for RDB Travels and a Next.js site for Flying Pixel, a drone survey company. Platforms
               include Shopify, WooCommerce, Commerceflo, WordPress and ERPNext.

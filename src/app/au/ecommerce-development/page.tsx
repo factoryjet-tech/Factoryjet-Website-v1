@@ -11,6 +11,7 @@ import VisualSlot from '../components/VisualSlot';
 import '@/components/v2/AiAgentDevelopmentSections.css';
 import '../au-page.css';
 import { CommerceArchitecture, CommerceServiceDiagram, CommerceChannelsDiagram } from './CommerceDiagram';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import '../au-hub.css';
 import './visual.css';
 
@@ -546,7 +547,7 @@ export default function EcommerceDevelopmentAUPage() {
 
         <div className="wrap byline">
           <div className="av">BB</div>
-          <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014</span></div>
+          <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
           <div className="upd">Last updated<br />26 September 2026</div>
         </div>
 

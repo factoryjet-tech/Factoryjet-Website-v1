@@ -12,6 +12,7 @@ import ComparisonTable from '@/components/v2/ComparisonTable';
 import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 
 import './dental-seo.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /us/services/dental-seo, production page
@@ -640,7 +641,7 @@ export default function DentalSEOPage() {
                 <div className="avatar">V</div>
               </div>
               <span className="trust-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-              <span>Trusted by 500+ businesses across the US, UK and UAE</span>
+              <span>Trusted by 500+ businesses across the US, UK and UAE<ClutchRatingLink /></span>
             </div>
           </div>
 

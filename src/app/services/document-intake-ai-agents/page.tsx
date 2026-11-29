@@ -15,6 +15,7 @@ import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 import { ORG_ID, ORG_REF, FOUNDER_ID } from '@/data/organization';
 import { twinAlternates } from '@/data/hreflangMap';
 import StickyCtaLabel from '@/components/v2/StickyCtaLabel';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /services/document-intake-ai-agents, built 2026-10-11.
@@ -1286,7 +1287,7 @@ export default function DocumentIntakeAiAgentsPage() {
 
                 <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-fj-neutral-200 pt-5 font-fj-mono text-xs text-fj-neutral-600">
                   <span>Demo on your own documents before a contract</span>
-                  <span>500+ businesses served</span>
+                  <span>500+ businesses served<ClutchRatingLink /></span>
                   <span>Founded 2014</span>
                   <span>Sources read {CHECKED_ON}</span>
                 </div>

@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 export const post: BlogPost = {
   id: '237',
@@ -169,7 +170,7 @@ export const post: BlogPost = {
       <div className="bg-orange-50 border border-orange-200 p-5 rounded-lg my-8 not-prose">
         <p className="font-semibold text-orange-900 mb-2">Not sure TikTok Shop is the right channel to start with?</p>
         <p className="text-orange-800 mb-3">
-          Get a free, no-pitch teardown of your marketplace mix. FactoryJet has helped 500+ brands across the US, UK and UAE sell across TikTok Shop, Amazon, and their own stores, and the founder replies within 24 hours.
+          Get a free, no-pitch teardown of your marketplace mix. FactoryJet has helped 500+ brands across the US, UK and UAE sell across TikTok Shop, Amazon, and their own stores, and the founder replies within 24 hours.<ClutchRatingLink prefix=" " />.
         </p>
         <a
           href="/contact"

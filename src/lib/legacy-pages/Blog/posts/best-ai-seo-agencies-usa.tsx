@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 export const post: BlogPost = {
   id: '236',
@@ -273,7 +274,7 @@ export const post: BlogPost = {
       <h2 className="text-2xl font-bold mt-8 mb-4">The 12 best AI SEO agencies in the USA, reviewed</h2>
 
       <h3 className="text-xl font-bold mt-6 mb-3">1. FactoryJet: best for small and mid-sized US businesses (disclosure: this is us)</h3>
-      <p className="mb-4">FactoryJet was founded in 2014 and has served 500+ businesses. Our AI SEO retainer is month-to-month and covers ChatGPT, Perplexity, Claude, Gemini and Google AI Overviews, with citations per engine and Google rankings in every monthly report. Founder Bhavesh Barot reads every enquiry and usually replies within 2 to 3 hours. For online stores, we are a registered Shopify Partner.</p>
+      <p className="mb-4">FactoryJet was founded in 2014 and has served 500+ businesses.<ClutchRatingLink prefix=" " />. Our AI SEO retainer is month-to-month and covers ChatGPT, Perplexity, Claude, Gemini and Google AI Overviews, with citations per engine and Google rankings in every monthly report. Founder Bhavesh Barot reads every enquiry and usually replies within 2 to 3 hours. For online stores, we are a registered Shopify Partner.</p>
       <p className="mb-4"><strong>Where others beat us:</strong> authority and scale. We had 63 referring domains when we measured on 17 Aug 2026, and most of those are scraper sites we never earned. Our average Google position for ai seo agency was around 62 in September 2026. If you want a large account team and a long bench of public case studies, iPullRank, Seer Interactive or WebFX is a better fit. <a href="/services/ai-seo" className="text-[#B23E13] underline">See our AI SEO service.</a></p>
 
       <h3 className="text-xl font-bold mt-6 mb-3">2. iPullRank: best for enterprise technical depth</h3>

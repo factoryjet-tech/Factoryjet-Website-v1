@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 export const post: BlogPost = {
   id: '108',
@@ -55,7 +56,7 @@ export const post: BlogPost = {
       </div>
 
       <p className="text-lg leading-relaxed mb-6">
-        London's top web design agencies for SMBs in 2026 include established studios like Cyber-Duck and Pixelmatters (£15,000–£50,000 projects), mid-tier specialists like Yoyo Design and Distinction (£8,000–£20,000), and lean remote teams like FactoryJet (serving 500+ businesses, fixed quote after scoping). The best choice depends on your budget, timeline, and technical requirements rather than agency size or location.
+        London's top web design agencies for SMBs in 2026 include established studios like Cyber-Duck and Pixelmatters (£15,000–£50,000 projects), mid-tier specialists like Yoyo Design and Distinction (£8,000–£20,000), and lean remote teams like FactoryJet (serving 500+ businesses, fixed quote after scoping).<ClutchRatingLink prefix=" " />. The best choice depends on your budget, timeline, and technical requirements rather than agency size or location.
       </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">How We Evaluated These 12 London Agencies</h2>

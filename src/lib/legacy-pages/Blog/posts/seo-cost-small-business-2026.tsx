@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 // Every source below was fetched and read on 22 Oct 2026.
 const SRC = {
@@ -484,7 +485,7 @@ export const post: BlogPost = {
         <div>
           <p className="font-semibold text-gray-900">Bhavesh Barot</p>
           <p className="text-sm text-gray-600">
-            Founder, FactoryJet. Bhavesh has led web design, ecommerce and SEO work for 500+ businesses since founding FactoryJet in 2014.
+            Founder, FactoryJet. Bhavesh has led web design, ecommerce and SEO work for 500+ businesses since founding FactoryJet in 2014.<ClutchRatingLink prefix=" " />.
           </p>
           <p className="text-xs text-gray-500 mt-3">
             Sources checked 22 Oct 2026:{' '}

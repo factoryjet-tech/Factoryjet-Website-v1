@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 // Every outside figure on this page was fetched and read on 22 Oct 2026.
 const SRC = {
@@ -350,7 +351,7 @@ export const post: BlogPost = {
       <h2 className="text-2xl font-bold mt-8 mb-4 text-gray-900">How FactoryJet works with Miami businesses</h2>
       <p className="mb-4 text-gray-700 leading-relaxed">
         FactoryJet works remotely with US clients and schedules calls in US business hours. We have served 500+
-        businesses since 2014 with 97% on-time delivery. Sites of 5 pages or fewer are delivered in 7 days. We build
+        businesses since 2014 with 97% on-time delivery.<ClutchRatingLink prefix=" " />. Sites of 5 pages or fewer are delivered in 7 days. We build
         English and Spanish versions with hreflang that lists every page, and we can show you working pages on your own
         content before you sign. For stores, see{' '}
         <a href="/services/ecommerce-development" className="text-[#B23E13] underline">ecommerce development</a>,{' '}

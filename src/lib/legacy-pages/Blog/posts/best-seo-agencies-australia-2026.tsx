@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const PAGE_URL = 'https://factoryjet.com/blog/best-seo-agencies-australia-2026';
 const IMG = '/blog-images/best-seo-agencies-australia-2026';
@@ -558,7 +559,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Where FactoryJet fits</h2>
       <p className="mb-4">
-        We are FactoryJet. We have served 500+ businesses since 2014, most of that time building websites and online stores. That is why our SEO starts on the site itself: the same engineers who find what holds your rankings back make the changes to your pages and your site speed. Bhavesh, our founder, reads every request.
+        We are FactoryJet. We have served 500+ businesses since 2014, most of that time building websites and online stores.<ClutchRatingLink prefix=" " />. That is why our SEO starts on the site itself: the same engineers who find what holds your rankings back make the changes to your pages and your site speed. Bhavesh, our founder, reads every request.
       </p>
       <p className="mb-6">
         Choose a firm above if you want a published price before the first call. Choose us if your SEO problems sit inside the website and you want them fixed by the people who build it. See how we work on our{' '}

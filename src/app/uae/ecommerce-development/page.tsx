@@ -5,6 +5,7 @@ import SiteHeader from '@/components/v2/SiteHeader';
 import SiteFooter from '@/components/v2/SiteFooter';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import { ecommerceDevelopmentAlternatesUAE } from '@/data/hreflangMap';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import './ecommerce-development.css';
 
 const CANONICAL = 'https://factoryjet.com/uae/ecommerce-development';
@@ -240,7 +241,7 @@ export default function EcommerceDevelopmentUAEPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ projects delivered</span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ projects delivered<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />1 August 2026</div>
                 </div>
 

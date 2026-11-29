@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 export const post: BlogPost = {
   id: '101',
@@ -285,7 +286,7 @@ export const post: BlogPost = {
         <a href="https://factoryjet.com/contact" className="inline-block bg-white text-[#0052CC] font-bold px-8 py-3 rounded-xl hover:bg-blue-50 transition-colors text-lg">
           Book a Free 30-Min Consultation →
         </a>
-        <p className="text-blue-200 text-sm mt-6">500+ businesses served · 97% on-time delivery · founded 2014</p>
+        <p className="text-blue-200 text-sm mt-6">500+ businesses served · 97% on-time delivery<ClutchRatingLink /> · founded 2014</p>
       </div>
     </>
   ),

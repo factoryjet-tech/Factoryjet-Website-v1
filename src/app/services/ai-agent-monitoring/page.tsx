@@ -14,6 +14,7 @@ import MidPageCTA from '@/components/v2/MidPageCTA';
 import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 import '@/components/v2/PlatformPage.css';
 import StickyCtaLabel from '@/components/v2/StickyCtaLabel';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
 // datePublished keeps the value it already had. Only the modified date moves.
@@ -1181,7 +1182,7 @@ export default function AiAgentMonitoringPage() {
                 <p className="pp-eyebrow">{'// The team'}</p>
                 <h2 className="pp-h2">Who does the work</h2>
                 <p className="text-sm md:text-base text-[#46403B] leading-relaxed mt-4">
-                  Every engagement starts with a call with founder Bhavesh Barot and an audit of how your agent behaves today. FactoryJet has worked with 500+ businesses, and the engineers who read your traces also build agents through our{' '}
+                  Every engagement starts with a call with founder Bhavesh Barot and an audit of how your agent behaves today. FactoryJet has worked with 500+ businesses<ClutchRatingLink prefix=" (" inline />), and the engineers who read your traces also build agents through our{' '}
                   <Link href="/services/ai-agent-development" className={LINK_CLASS}>
                     AI agent development
                   </Link>{' '}

@@ -10,6 +10,7 @@ import FinalCTA from '@/components/v2/FinalCTA';
 import FAQ, { type FAQItem, type FAQCategory } from '@/components/v2/FAQ';
 import Breadcrumbs, { type BreadcrumbItem } from '@/components/v2/Breadcrumbs';
 import HeroInlineForm from '@/components/HeroInlineForm';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /services/hvac-seo: US HVAC SEO trade page (built 24 Nov 2026).
@@ -1292,7 +1293,7 @@ export default function HvacSeoPage() {
               <p className="mt-4 font-fj-body font-medium text-fj-neutral-700" style={{ fontSize: '1.0625rem', lineHeight: 1.65 }}>
                 A good tech checks the thermostat, the filter and the breaker before quoting a new compressor.
                 We work the same way: Business Profile, service area and emergency page before any blog plan.
-                FactoryJet has served 500+ businesses since 2014, with 97% on-time delivery.
+                FactoryJet has served 500+ businesses since 2014, with 97% on-time delivery<ClutchRatingLink prefix=". " />.
               </p>
               <ul className="mt-6 space-y-3">
                 {[

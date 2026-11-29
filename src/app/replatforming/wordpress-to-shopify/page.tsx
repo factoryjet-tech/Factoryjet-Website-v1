@@ -9,6 +9,7 @@ import EnterpriseArchitectureBlueprint from '@/components/v2/EnterpriseArchitect
 import AuthorCard from '@/components/v2/AuthorCard';
 import CommerceRoiCalculator from '@/components/v2/CommerceRoiCalculator';
 import '@/components/v2/PlatformPage.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const PAGE_MODIFIED = '2026-10-22';
 
@@ -567,7 +568,7 @@ export default function WordPressToShopifyPage() {
                 </h2>
 
                 <p className="pp-lead" style={{ color: '#494852', margin: '0 0 28px', fontSize: '16px', lineHeight: 1.6 }}>
-                  WordPress is generous at export and Shopify is strict at import, so the work sits in between. FactoryJet is a registered Shopify Partner that has served 500+ businesses since 2014, and we build both sides: WordPress and Shopify. You see your own posts running on a Shopify demo before you sign.
+                  WordPress is generous at export and Shopify is strict at import, so the work sits in between. FactoryJet is a registered Shopify Partner that has served 500+ businesses since 2014, and we build both sides: WordPress and Shopify.<ClutchRatingLink prefix=" " />. You see your own posts running on a Shopify demo before you sign.
                 </p>
 
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '16px' }}>

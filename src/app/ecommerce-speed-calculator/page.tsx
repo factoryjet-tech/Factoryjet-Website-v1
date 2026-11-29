@@ -6,6 +6,7 @@ import FAQ from '@/components/v2/FAQ';
 import HeroInlineForm from '@/components/HeroInlineForm';
 import EcommerceSpeedCalculator from '@/components/commerce/EcommerceSpeedCalculator';
 import '@/components/v2/PlatformPage.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
 const IMG = '/images/us/marketplace';
@@ -457,6 +458,7 @@ export default function EcommerceSpeedCalculatorPage() {
                 </div>
               ))}
             </div>
+            <p style={{ marginTop: '14px', fontSize: '13px', color: '#6E6E80' }}><ClutchRatingLink prefix="" /></p>
           </div>
         </section>
 

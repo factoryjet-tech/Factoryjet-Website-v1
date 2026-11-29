@@ -12,6 +12,7 @@ import MidPageCTA from '@/components/v2/MidPageCTA'
 import ModalCTAButton from '@/components/v2/ModalCTAButton'
 import { getCityDepth } from '@/data/countries/gb/cityDepth'
 import { getCityMarket, type CityMarket } from '@/data/countries/gb/cityMarket'
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink'
 
 /**
  * UK city hub, rebuilt 2026-08-03.
@@ -424,6 +425,7 @@ export default function CityHubPage({ city }: CityHubPageProps) {
                   <li key={t} className="font-fj-body text-[14px] text-fj-ink">{t}</li>
                 ))}
               </ul>
+              <p className="mt-2 font-fj-body text-[14px] text-fj-ink"><ClutchRatingLink prefix="" /></p>
             </div>
           </div>
         </section>

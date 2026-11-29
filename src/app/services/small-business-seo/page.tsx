@@ -15,6 +15,7 @@ import MidPageCTA from '@/components/v2/MidPageCTA';
 import Breadcrumbs, { type BreadcrumbItem } from '@/components/v2/Breadcrumbs';
 import LocalSeoOpportunityEstimator from '@/components/v2/LocalSeoOpportunityEstimator';
 import './small-business-seo.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /us/services/small-business-seo, built 2026-06-03. US SEO program.
@@ -591,7 +592,7 @@ export default function SmallBusinessSeoServicePage() {
               <div className="hstat rise d5">
                 <div className="s"><span className="n"><span className="star">&#9733;</span> 4.9</span><span className="l">Google review rating</span></div>
                 <span className="sep" />
-                <div className="s"><span className="n">500+</span><span className="l">businesses served</span></div>
+                <div className="s"><span className="n">500+</span><span className="l">businesses served<ClutchRatingLink /></span></div>
                 <span className="sep" />
                 <div className="s"><span className="n">Month-to-month</span><span className="l">no lock-in</span></div>
               </div>

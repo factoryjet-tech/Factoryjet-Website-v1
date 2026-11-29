@@ -7,6 +7,7 @@ import ModalCTAButton from '@/components/v2/ModalCTAButton';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import { twinAlternates } from '@/data/hreflangMap';
 import '../ai-agents/ai-agents.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* /uk/shopify-xero-integration, built 2026-10-11.
 
@@ -636,7 +637,7 @@ export default function ShopifyXeroIntegrationUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014</span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{READ_ON_STOCK}</div>
                 </div>
 

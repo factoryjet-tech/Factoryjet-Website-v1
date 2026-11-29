@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const SLUG = 'best-ai-agent-companies-financial-services';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
@@ -622,7 +623,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">What FactoryJet builds for financial services</h2>
       <p className="mb-4">
-        We are FactoryJet. Since 2014 we have served 500+ businesses with 97% on-time delivery, and we design, build, implement and support custom AI agents. Bhavesh Barot, who founded FactoryJet, takes part in every project.
+        We are FactoryJet. Since 2014 we have served 500+ businesses with 97% on-time delivery, and we design, build, implement and support custom AI agents.<ClutchRatingLink prefix=" " />. Bhavesh Barot, who founded FactoryJet, takes part in every project.
       </p>
       <ul className="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Lenders, banks and credit unions.</strong> An agent lists what does not match the record and hands the decision to a person. See <a href="/services/financial-services-ai-agents" className={link}>AI agents for financial services</a>.</li>

@@ -16,6 +16,7 @@ import JsonLd from '@/components/JsonLd';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 
 import './walmart-marketplace-agency.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const URL = 'https://factoryjet.com/services/walmart-marketplace-agency';
 
@@ -333,7 +334,7 @@ export default function WalmartMarketplaceAgencyPage() {
             <div className="wmp-hero-copy">
               <span className="wmp-pill"><span className="d" /> Walmart Marketplace Agency · United States</span>
               <h1 className="wmp-h1 disp">The Walmart Marketplace agency that gets you <span className="u">approved and selling</span></h1>
-              <p className="wmp-lead">Seller application and approval, Walmart Connect ads, WFS fulfillment, and Buy Box strategy, run by one senior in-house team. Built on 12 years and 500+ commerce builds.</p>
+              <p className="wmp-lead">Seller application and approval, Walmart Connect ads, WFS fulfillment, and Buy Box strategy, run by one senior in-house team. Built on 12 years and 500+ commerce builds<ClutchRatingLink prefix=". " />.</p>
               <HeroInlineForm region="us" source="us_services_walmart_marketplace_agency_hero" submitLabel="Get my free audit" />
               <div className="wmp-trust">
                 <span className="tk"><Check size={15} strokeWidth={2.4} /> 500+ businesses served</span>

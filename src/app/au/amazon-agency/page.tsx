@@ -8,6 +8,7 @@ import ModalCTAButton from '@/components/v2/ModalCTAButton';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import AuFaq from '../components/AuFaq';
 import { twinAlternates } from '@/data/hreflangMap';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import '@/components/v2/AiAgentDevelopmentSections.css';
 import '../au-page.css';
 import './page.css';
@@ -411,7 +412,7 @@ export default function AmazonAgencyAUPage() {
 
         <div className="wrap byline">
           <div className="av">BB</div>
-          <div className="who"><b><a href="/about">Bhavesh Barot</a></b>, Founder<br /><span>500+ businesses served since 2014</span></div>
+          <div className="who"><b><a href="/about">Bhavesh Barot</a></b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
           <div className="upd">Last updated<br />31 October 2026</div>
         </div>
 

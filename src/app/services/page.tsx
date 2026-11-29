@@ -11,6 +11,7 @@ import Breadcrumbs, { type BreadcrumbItem } from '@/components/v2/Breadcrumbs';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 import StickyCtaLabel from '@/components/v2/StickyCtaLabel';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /services: the US services hub.
@@ -368,7 +369,7 @@ export default function USServicesHubPage() {
                 </div>
 
                 <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-fj-neutral-200 pt-5 font-fj-mono text-xs text-fj-neutral-600">
-                  <span>500+ businesses served</span>
+                  <span>500+ businesses served<ClutchRatingLink /></span>
                   <span>Founded 2014</span>
                   <span>Registered Shopify Partner</span>
                   <span>You own the code</span>

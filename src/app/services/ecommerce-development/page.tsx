@@ -24,6 +24,7 @@ import FAQ from '@/components/v2/FAQ';
 import FinalCTA from '@/components/v2/FinalCTA';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import EcommerceRoiCalculator from '@/components/commerce/EcommerceRoiCalculator';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    SEO / Metadata
@@ -875,7 +876,7 @@ export default function EcommerceDevelopmentPage() {
                   ))}
                 </div>
                 <p className="mt-5 font-fj-body text-[0.875rem] leading-relaxed text-fj-neutral-600">
-                  500+ projects delivered since 2014.{' '}
+                  500+ projects delivered since 2014<ClutchRatingLink prefix=". " />.{' '}
                   <Link href="/case-studies" className="font-medium text-[#B23E13] underline underline-offset-2">
                     See all case studies
                   </Link>

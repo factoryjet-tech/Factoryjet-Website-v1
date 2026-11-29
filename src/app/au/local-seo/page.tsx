@@ -12,6 +12,7 @@ import '@/components/v2/AiAgentDevelopmentSections.css';
 import '../au-page.css';
 import './page.css';
 import { LocalCoverageDiagram, LocalWorkDiagram, LocalReviewDiagram } from './LocalDiagram';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/au/local-seo';
 const UPDATED = '2026-10-10';
@@ -416,6 +417,7 @@ export default function LocalSeoAUPage() {
               </div>
             ))}
           </div>
+          <p className="wrap" style={{ margin: '0 auto', padding: '0 0 16px', fontSize: 13, color: 'var(--muted)' }}><ClutchRatingLink prefix="" /></p>
         </div>
 
         <div className="wrap byline">

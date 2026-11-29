@@ -16,6 +16,7 @@ import JsonLd from '@/components/JsonLd';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 
 import './amazon-agency.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const URL = 'https://factoryjet.com/services/amazon-agency';
 
@@ -231,7 +232,7 @@ export default function AmazonAgencyPage() {
             <div className="amz-hero-copy">
               <span className="amz-pill"><span className="d" /> Amazon Agency · United States</span>
               <h1 className="amz-h1 disp">The Amazon agency that grows your sales and <span className="u">protects your margin</span></h1>
-              <p className="amz-lead">Amazon advertising, PPC management, SEO, and account management, run by one senior in-house team. Built on 12 years and 500+ commerce builds.</p>
+              <p className="amz-lead">Amazon advertising, PPC management, SEO, and account management, run by one senior in-house team. Built on 12 years and 500+ commerce builds<ClutchRatingLink prefix=". " />.</p>
               <HeroInlineForm region="us" source="us_services_amazon_agency_hero" submitLabel="Get my free audit" />
               <div className="amz-trust">
                 <span className="tk"><Check size={15} strokeWidth={2.4} /> 500+ businesses served</span>

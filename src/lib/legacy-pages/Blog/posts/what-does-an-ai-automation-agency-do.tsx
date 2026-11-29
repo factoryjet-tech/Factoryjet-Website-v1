@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const PAGE_URL = 'https://factoryjet.com/blog/what-does-an-ai-automation-agency-do';
 
@@ -409,7 +410,7 @@ export const post: BlogPost = {
         <a href="https://factoryjet.com/contact" className="inline-block bg-white text-[#0052CC] font-bold px-8 py-3 rounded-xl hover:bg-blue-50 transition-colors text-lg no-underline">
           Book a free 30-minute call
         </a>
-        <p className="text-blue-100 text-sm mt-6">500+ businesses served across the US, UK and UAE</p>
+        <p className="text-blue-100 text-sm mt-6">500+ businesses served across the US, UK and UAE<ClutchRatingLink /></p>
       </div>
 
       <p className="mb-4"><em>Bhavesh Barot is the founder of FactoryJet. He runs the first workflow-mapping call himself. If you want a straight answer about whether your process is worth automating yet, <a href="https://calendly.com/bhavesh-factoryjet/30min" className="text-[#B23E13] underline" target="_blank" rel="noopener noreferrer">book a 30-minute call</a> or read more about our <a href="/services/ai-automation" className="text-[#B23E13] underline">AI automation work</a>.</em></p>

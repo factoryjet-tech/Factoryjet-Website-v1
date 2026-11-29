@@ -17,6 +17,7 @@ import SeoLinkEquityChecklist from '@/components/commerce/SeoLinkEquityChecklist
 import AnswerFirstDefinition from '@/components/commerce/AnswerFirstDefinition';
 import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 import '@/components/v2/PlatformPage.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 // Lazy-load the estimator as a separate chunk so its ~255 KiB JS doesn't block
 // initial render. ssr stays true (required in a Server Component) so the
@@ -564,7 +565,7 @@ export default function SFCCToShopifyPlusPage() {
                 </h2>
 
                 <p className="pp-lead" style={{ color: '#494852', margin: '0 0 28px', fontSize: '16px', lineHeight: 1.6 }}>
-                  FactoryJet has served 500+ businesses since 2014 and is a registered Shopify Partner. An SFCC estate usually carries years of cartridges, jobs and promotion rules. We list each one before we price the work, so the fixed price per phase covers what your store does today, and you see a demo on your own catalog before you sign.
+                  FactoryJet has served 500+ businesses since 2014 and is a registered Shopify Partner.<ClutchRatingLink prefix=" " />. An SFCC estate usually carries years of cartridges, jobs and promotion rules. We list each one before we price the work, so the fixed price per phase covers what your store does today, and you see a demo on your own catalog before you sign.
                 </p>
 
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '16px' }}>

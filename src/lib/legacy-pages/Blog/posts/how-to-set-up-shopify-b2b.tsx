@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const SLUG = 'how-to-set-up-shopify-b2b';
 const IMG = `/images/blog/${SLUG}`;
@@ -342,7 +343,7 @@ export const post: BlogPost = {
         A store with one or two wholesale tiers and no ERP sync can follow the 9 steps above alone. Help pays off when you have many contract price lists, buyers who need size and color order grids or CSV upload, cart rules Shopify does not cover, or an ERP that must stay the record for prices and credit. Where Shopify has no setting, such as a cart minimum for a single customer group, we write a Shopify Function.
       </p>
       <p className="mb-4">
-        FactoryJet is a registered Shopify Partner and has served 500+ businesses since 2014. Our Shopify work includes Exaco&rsquo;s QuickBooks-connected store and a custom theme for DTF Virginia, a print shop where resellers can sign up for an account. On a B2B project we set up the companies, load your contract prices into catalogs (one per customer on Plus), put net 30 or net 60 payment terms on each location and add minimums and case-pack rules, then build the ERP sync.
+        FactoryJet is a registered Shopify Partner and has served 500+ businesses since 2014.<ClutchRatingLink prefix=" " />. Our Shopify work includes Exaco&rsquo;s QuickBooks-connected store and a custom theme for DTF Virginia, a print shop where resellers can sign up for an account. On a B2B project we set up the companies, load your contract prices into catalogs (one per customer on Plus), put net 30 or net 60 payment terms on each location and add minimums and case-pack rules, then build the ERP sync.
       </p>
       <p className="mb-6">
         Every build comes with a working draft on your real products with one of your actual price lists before any contract, a written fixed price for each phase, code in your own repository, and defects found after launch fixed at no extra charge during a cover period set before work starts. To compare other firms first, read <a href="/blog/best-shopify-plus-b2b-agencies-2026" className={link}>our list of Shopify Plus B2B agencies</a>. For the wider integration picture, see <a href="/services/ecommerce-erp-integration" className={link}>ecommerce ERP integration</a>.

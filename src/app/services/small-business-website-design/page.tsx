@@ -23,6 +23,7 @@ import TestimonialsSection from '@/components/v2/TestimonialsSection';
 import FAQ from '@/components/v2/FAQ';
 import FinalCTA from '@/components/v2/FinalCTA';
 import WebDesignValueCalculator from '@/components/v2/WebDesignValueCalculator';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ----------------------------------------------------------------------------─
    SEO / Metadata
@@ -857,6 +858,7 @@ export default function SmallBusinessWebDesignPage() {
                   </div>
                 ))}
               </div>
+              <p className="px-7 py-3.5 font-fj-body text-[0.8125rem] text-fj-neutral-400"><ClutchRatingLink prefix="" /></p>
             </div>
           }
         />

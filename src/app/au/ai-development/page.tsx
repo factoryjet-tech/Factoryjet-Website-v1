@@ -15,6 +15,7 @@ import { aiDevelopmentAlternates } from '@/data/hreflangMap';
 
 import './visual.css';
 import { SystemBoundary, SystemServiceDiagram, DraftBillDiagram } from './SystemDiagram';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/au/ai-development';
 const UPDATED = '2026-10-21';
@@ -512,7 +513,7 @@ export default function AiDevelopmentAUPage() {
 
         <div className="wrap byline">
           <div className="av">BB</div>
-          <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014</span></div>
+          <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
           <div className="upd">Last updated<br />26 September 2026</div>
         </div>
 

@@ -13,6 +13,7 @@ import '../au-page.css';
 import '../au-hub.css';
 import './page.css';
 import StickyCtaLabel from '@/components/v2/StickyCtaLabel';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/au/ai-integration-services';
 const UPDATED = '2026-10-31';
@@ -440,7 +441,7 @@ export default function AiIntegrationServicesAUPage() {
 
         <div className="wrap byline">
           <div className="av">BB</div>
-          <div className="who"><b><a href="/about">Bhavesh Barot</a></b>, Founder<br /><span>500+ businesses served since 2014</span></div>
+          <div className="who"><b><a href="/about">Bhavesh Barot</a></b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
           <div className="upd">Last updated<br />31 October 2026</div>
         </div>
 

@@ -7,6 +7,7 @@ import ModalCTAButton from '@/components/v2/ModalCTAButton';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import { auHubAlternates } from '@/data/hreflangMap';
 import { AU_FOOTER_COLUMNS } from '@/data/auFooterColumns';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import './au-service.css';
 import '../au-design-review/review.css';
 
@@ -484,7 +485,7 @@ export function AustraliaHubContent({ reviewConcept }: { reviewConcept?: Austral
                   </p>
                   <div className="byline mt-6" style={{ maxWidth: 580 }}>
                     <div className="av">BB</div>
-                    <div className="who"><b>Bhavesh Barot</b>, Founder &amp; CEO<br /><span>500+ businesses served since 2014</span></div>
+                    <div className="who"><b>Bhavesh Barot</b>, Founder &amp; CEO<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
                     <div className="upd">Last updated<br />25 September 2026</div>
                   </div>
                   <div className="mt-6" style={{ maxWidth: 580 }}>

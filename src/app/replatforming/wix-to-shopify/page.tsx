@@ -9,6 +9,7 @@ import EnterpriseArchitectureBlueprint from '@/components/v2/EnterpriseArchitect
 import AuthorCard from '@/components/v2/AuthorCard';
 import CommerceRoiCalculator from '@/components/v2/CommerceRoiCalculator';
 import '@/components/v2/PlatformPage.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const PAGE_MODIFIED = '2026-10-22';
 
@@ -573,7 +574,7 @@ export default function WixToShopifyPage() {
                 </h2>
 
                 <p className="pp-lead" style={{ color: '#494852', margin: '0 0 28px', fontSize: '16px', lineHeight: 1.6 }}>
-                  A Wix move is decided by what Wix lets you take with you. FactoryJet has served 500+ businesses since 2014 and is a registered Shopify Partner. We plan each Wix job around the four limits below, then show you a working Shopify demo on your own products before you sign.
+                  A Wix move is decided by what Wix lets you take with you. FactoryJet has served 500+ businesses since 2014 and is a registered Shopify Partner.<ClutchRatingLink prefix=" " />. We plan each Wix job around the four limits below, then show you a working Shopify demo on your own products before you sign.
                 </p>
 
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '16px' }}>

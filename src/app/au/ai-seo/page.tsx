@@ -14,6 +14,7 @@ import '../au-page.css';
 import './page.css';
 import './visual.css';
 import CitationDiagram from './CitationDiagram';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* /au/ai-seo: AI SEO and generative engine optimisation (GEO) for Australian
    businesses. Built 2026-09-25 from brief_au_ai_seo.json and the AU market
@@ -432,7 +433,7 @@ export default function AiSeoAUPage() {
 
         <div className="wrap byline">
           <div className="av">BB</div>
-          <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014</span></div>
+          <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
           <div className="upd">Last updated<br />21 October 2026</div>
         </div>
 

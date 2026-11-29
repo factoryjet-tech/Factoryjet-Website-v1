@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /*
   SOURCES (all fetched 16 Nov 2026; every number on this page traces to one of these):
@@ -783,7 +784,7 @@ export const post: BlogPost = {
           </p>
           <p style={{ color: '#6b7280', fontSize: '14px', lineHeight: 1.6, margin: 0 }}>
             Founder of FactoryJet. 500+ businesses served across web, commerce and AI work, 12+
-            years in web development and e-commerce. Runs SEO and AI search programs where every
+            years in web development and e-commerce.<ClutchRatingLink prefix=" " />. Runs SEO and AI search programs where every
             report shows rankings next to AI assistant mentions.
           </p>
         </div>

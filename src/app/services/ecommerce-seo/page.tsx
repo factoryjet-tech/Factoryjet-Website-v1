@@ -13,6 +13,7 @@ import HeroInlineForm from '@/components/HeroInlineForm';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import EcomFx from './EcomFx';
 import './ecommerce-seo.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /us/services/ecommerce-seo, built 2026-06-02. Page #4 of the US SEO program.
@@ -415,7 +416,7 @@ export default function EcommerceSeoServicePage() {
               <div className="hstat rise d5">
                 <div className="s"><span className="n"><span className="star">&#9733;</span> 4.9</span><span className="l">Google review rating</span></div>
                 <span className="sep" />
-                <div className="s"><span className="n">500+</span><span className="l">businesses served</span></div>
+                <div className="s"><span className="n">500+</span><span className="l">businesses served<ClutchRatingLink /></span></div>
                 <span className="sep" />
                 <div className="s"><span className="n">Shopify</span><span className="l">+ Woo, Magento, custom</span></div>
               </div>

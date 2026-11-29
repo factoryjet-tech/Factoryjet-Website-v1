@@ -7,6 +7,7 @@ import HeroInlineForm from '@/components/HeroInlineForm';
 import ModalCTAButton from '@/components/v2/ModalCTAButton';
 import EcommerceRoiCalculator from '@/components/commerce/EcommerceRoiCalculator';
 import '@/components/v2/PlatformPage.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
 const IMG = '/images/us/marketplace';
@@ -565,6 +566,7 @@ export default function TargetPlusMarketplacePage() {
                   {['Fixed price per phase, in writing', 'A demo on your own data before you sign', '500+ projects delivered, 97% on time'].map((t) => (
                     <li key={t} style={{ fontSize: '14px', color: 'var(--pp-ink)', padding: '10px 0', borderBottom: '1px solid var(--pp-line)' }}>{t}</li>
                   ))}
+                  <li style={{ fontSize: '14px', color: 'var(--pp-ink)', padding: '10px 0', borderBottom: '1px solid var(--pp-line)' }}><ClutchRatingLink prefix="" /></li>
                 </ul>
               </div>
             </div>

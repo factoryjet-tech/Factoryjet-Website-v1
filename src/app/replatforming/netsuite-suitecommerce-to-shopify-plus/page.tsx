@@ -14,6 +14,7 @@ import ZeroDowntimeMigrationMatrix from '@/components/commerce/ZeroDowntimeMigra
 import SeoLinkEquityChecklist from '@/components/commerce/SeoLinkEquityChecklist';
 import AnswerFirstDefinition from '@/components/commerce/AnswerFirstDefinition';
 import '@/components/v2/PlatformPage.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 // Lazy-load the estimator as a separate chunk so its ~255 KiB JS doesn't block
 // initial render. ssr stays true (required in a Server Component) so the
@@ -556,7 +557,7 @@ export default function NetSuiteToShopifyPage() {
                 </h2>
 
                 <p className="pp-lead" style={{ color: '#494852', margin: '0 0 28px', fontSize: '16px', lineHeight: 1.6 }}>
-                  FactoryJet has served 500+ businesses since 2014 and is a registered Shopify Partner. We have built NetSuite integrations, alongside Odoo, SAP Business One and ERPNext work. When Oracle&apos;s own connector fits better than custom work, we say so.
+                  FactoryJet has served 500+ businesses since 2014 and is a registered Shopify Partner.<ClutchRatingLink prefix=" " />. We have built NetSuite integrations, alongside Odoo, SAP Business One and ERPNext work. When Oracle&apos;s own connector fits better than custom work, we say so.
                 </p>
 
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '16px' }}>

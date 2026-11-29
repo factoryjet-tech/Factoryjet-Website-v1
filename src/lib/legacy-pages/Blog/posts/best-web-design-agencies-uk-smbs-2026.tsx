@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 export const post: BlogPost = {
   id: '106',
@@ -82,7 +83,7 @@ export const post: BlogPost = {
       <h2 className="text-2xl font-bold mt-8 mb-4">The 10 best UK web design agencies for small businesses</h2>
       <ol className="list-decimal pl-6 space-y-5 mb-8">
         <li>
-          <strong><a href="/uk/web-design" className="text-blue-600 underline hover:text-blue-800 transition-colors">FactoryJet</a></strong>: ecommerce and AI services company that has served 500+ businesses since 2014, with 97% of projects delivered on time and a 4.9 average Google rating. Websites of up to 5 pages are delivered in 7 days. Every phase gets a fixed price, quoted in writing after a short scoping call, so you know the cost before work starts. You own the code, accounts and data, with no FactoryJet subscription or lock-in. FactoryJet is a registered Shopify Partner, so a site that later needs a shop does not need a new supplier.
+          <strong><a href="/uk/web-design" className="text-blue-600 underline hover:text-blue-800 transition-colors">FactoryJet</a></strong>: ecommerce and AI services company that has served 500+ businesses since 2014, with 97% of projects delivered on time and a 4.9 average Google rating.<ClutchRatingLink prefix=" " />. Websites of up to 5 pages are delivered in 7 days. Every phase gets a fixed price, quoted in writing after a short scoping call, so you know the cost before work starts. You own the code, accounts and data, with no FactoryJet subscription or lock-in. FactoryJet is a registered Shopify Partner, so a site that later needs a shop does not need a new supplier.
         </li>
         <li>
           <strong><a href="https://www.red-website-design.co.uk/" className="text-blue-600 underline hover:text-blue-800 transition-colors" target="_blank" rel="noopener noreferrer">Red Website Design</a></strong> (Victoria House, Widnes): says it is &quot;particularly suitable for startups, sole traders and established small businesses&quot;. Building websites since 2011, it claims &quot;5000+ websites built&quot; and &quot;500+ positive reviews&quot;. It builds brochure, ecommerce and booking sites on WordPress and WooCommerce, and advertises &quot;Affordable website design from £399&quot;.

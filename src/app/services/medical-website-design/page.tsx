@@ -18,6 +18,7 @@ import MidPageCTA from '@/components/v2/MidPageCTA';
 import FAQ from '@/components/v2/FAQ';
 import FinalCTA from '@/components/v2/FinalCTA';
 import '@/components/v2/MedicalWebsiteDesignSections.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /services/medical-website-design: US medical, dental and specialty practice
@@ -882,6 +883,7 @@ export default function MedicalWebsiteDesignPage() {
                 </li>
               ))}
             </ul>
+            <p className="medical-patient-stat-label"><ClutchRatingLink prefix="" /></p>
           </div>
         </section>
 

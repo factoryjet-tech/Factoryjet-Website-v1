@@ -9,6 +9,7 @@ import EnterpriseArchitectureBlueprint from '@/components/v2/EnterpriseArchitect
 import AuthorCard from '@/components/v2/AuthorCard';
 import CommerceRoiCalculator from '@/components/v2/CommerceRoiCalculator';
 import '@/components/v2/PlatformPage.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const PAGE_MODIFIED = '2026-11-26';
 
@@ -615,7 +616,7 @@ export default function SquarespaceToShopifyPage() {
                 </h2>
 
                 <p className="pp-lead" style={{ color: '#494852', margin: '0 0 28px', fontSize: '16px', lineHeight: 1.6 }}>
-                  Squarespace exports products as CSV and supported page content as WordPress-format XML. Customers and orders need separate exports. Product photos and theme styling need their own work. FactoryJet, a registered Shopify Partner serving 500+ businesses since 2014, plans each Squarespace job around these limits and shows you a working Shopify demo on your own catalog before you commit.
+                  Squarespace exports products as CSV and supported page content as WordPress-format XML. Customers and orders need separate exports. Product photos and theme styling need their own work. FactoryJet, a registered Shopify Partner serving 500+ businesses since 2014, plans each Squarespace job around these limits and shows you a working Shopify demo on your own catalog before you commit.<ClutchRatingLink prefix=" " />.
                 </p>
 
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '16px' }}>

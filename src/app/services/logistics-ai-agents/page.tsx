@@ -14,6 +14,7 @@ import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 import { ORG_ID, ORG_REF, FOUNDER_ID } from '@/data/organization';
 import StickyCtaLabel from '@/components/v2/StickyCtaLabel';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /services/logistics-ai-agents, built 2026-11-08.
@@ -1082,7 +1083,7 @@ export default function LogisticsAiAgentsPage() {
                   <span>Demo on your own data before a contract</span>
                   <span>500+ businesses served</span>
                   <span>97% on-time delivery</span>
-                  <span>4.9 / 5 average Google rating</span>
+                  <span>4.9 / 5 average Google rating<ClutchRatingLink /></span>
                   <span>Vendor pages read {CHECKED_ON}</span>
                 </div>
               </div>

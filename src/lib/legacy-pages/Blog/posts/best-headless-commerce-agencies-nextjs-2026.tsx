@@ -1,6 +1,7 @@
 import React from 'react';
 import styles from './best-headless-commerce-agencies-nextjs-2026.visual-qa.module.css';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const SLUG = 'best-headless-commerce-agencies-nextjs-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
@@ -706,7 +707,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">What FactoryJet builds headless</h2>
       <p className="mb-4">
-        We are FactoryJet. We have served 500+ businesses, most of them in commerce. Our founder, Bhavesh Barot, is involved in every project.
+        We are FactoryJet. We have served 500+ businesses, most of them in commerce.<ClutchRatingLink prefix=" " />. Our founder, Bhavesh Barot, is involved in every project.
       </p>
       <ul className="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Storefronts.</strong> Next.js with the App Router on Shopify, BigCommerce or Commerceflo, with Sanity for content. See <a href="/services/headless-shopify-development" className={link}>headless Shopify development</a> and <a href="/headless-commerce" className={link}>headless commerce</a>.</li>

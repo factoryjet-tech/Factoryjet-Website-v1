@@ -13,6 +13,7 @@ import ZeroDowntimeMigrationMatrix from '@/components/commerce/ZeroDowntimeMigra
 import SeoLinkEquityChecklist from '@/components/commerce/SeoLinkEquityChecklist';
 import AnswerFirstDefinition from '@/components/commerce/AnswerFirstDefinition';
 import '@/components/v2/PlatformPage.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 // Lazy-load the estimator as a separate chunk so its ~255 KiB JS doesn't block
 // initial render. ssr stays true (required in a Server Component) so the
@@ -583,7 +584,7 @@ export default function ReplatformingHubPage() {
                 </h2>
 
                 <p className="pp-lead" style={{ color: '#494852', margin: '0 0 28px', fontSize: '16px', lineHeight: 1.6 }}>
-                  FactoryJet has served 500+ businesses since 2014, with 97% of projects delivered on time, and is a registered Shopify Partner. We treat a replatform as three jobs: moving data, keeping URLs, and keeping the ERP in step. The Shopify build itself runs through our{' '}
+                  FactoryJet has served 500+ businesses since 2014, with 97% of projects delivered on time, and is a registered Shopify Partner.<ClutchRatingLink prefix=" " />. We treat a replatform as three jobs: moving data, keeping URLs, and keeping the ERP in step. The Shopify build itself runs through our{' '}
                   <Link href="/services/shopify-migration-agency" style={linkStyle}>Shopify migration agency</Link>{' '}
                   and{' '}
                   <Link href="/services/shopify-plus-agency" style={linkStyle}>Shopify Plus development</Link>{' '}

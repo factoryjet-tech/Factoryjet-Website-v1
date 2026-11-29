@@ -15,6 +15,7 @@ import JsonLd from '@/components/JsonLd';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 
 import './ecommerce-growth-agency.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const URL = 'https://factoryjet.com/services/ecommerce-growth-agency';
 const PAGE_TITLE = 'Ecommerce Growth Agency for US Brands | FactoryJet';
@@ -240,7 +241,7 @@ export default function EcommerceGrowthAgencyPage() {
             <div>
               <span className="ega-pill"><span className="d" /> Ecommerce Growth Agency · United States</span>
               <h1 className="ega-h1 disp">The ecommerce growth agency that turns your store into a <span className="u">revenue engine</span></h1>
-              <p className="ega-lead">One team for the whole funnel: paid ads, email and SMS, ecommerce SEO, CRO, and AI automation. Founded 2014, with 500+ businesses served.</p>
+              <p className="ega-lead">One team for the whole funnel: paid ads, email and SMS, ecommerce SEO, CRO, and AI automation. Founded 2014, with 500+ businesses served<ClutchRatingLink prefix=". " />.</p>
               <HeroInlineForm region="us" source="us_services_ecommerce_growth_hero" submitLabel="Get my free audit" />
               <div className="ega-trust">
                 <span className="tk"><Check size={15} strokeWidth={2.4} /> 500+ businesses served</span>

@@ -11,6 +11,7 @@ import HeroInlineForm from '@/components/HeroInlineForm';
 import Breadcrumbs, { type BreadcrumbItem } from '@/components/v2/Breadcrumbs';
 import JsonLd from '@/components/JsonLd';
 import '@/components/v2/PlatformPage.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /*
  * Magento to Shopify Plus migration: cost, timeline and runbook.
@@ -908,6 +909,7 @@ export default function MagentoToShopifyPage() {
                   {point}
                 </li>
               ))}
+              <li style={{ background: '#FFFFFF', border: '1px solid #E6E6EC', borderRadius: '999px', padding: '8px 16px', fontSize: '14px', fontWeight: 600, color: '#141414' }}><ClutchRatingLink prefix="" /></li>
             </ul>
           </div>
         </section>

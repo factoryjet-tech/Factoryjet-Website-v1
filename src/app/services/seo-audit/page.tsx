@@ -15,6 +15,7 @@ import MidPageCTA from '@/components/v2/MidPageCTA';
 import Breadcrumbs, { type BreadcrumbItem } from '@/components/v2/Breadcrumbs';
 import AuditFx from './AuditFx';
 import './seo-audit.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    /us/services/seo-audit, built 2026-06-03. US SEO program.
@@ -686,7 +687,7 @@ export default function SeoAuditServicePage() {
               <div className="hstat rise d5">
                 <div className="s"><span className="n"><span className="star">&#9733;</span> 4.9</span><span className="l">Google review rating</span></div>
                 <span className="sep" />
-                <div className="s"><span className="n">500+</span><span className="l">sites audited &amp; built</span></div>
+                <div className="s"><span className="n">500+</span><span className="l">sites audited &amp; built<ClutchRatingLink /></span></div>
                 <span className="sep" />
                 <div className="s"><span className="n">Real human</span><span className="l">not a checker tool</span></div>
               </div>

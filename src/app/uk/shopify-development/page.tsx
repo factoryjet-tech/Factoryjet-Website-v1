@@ -6,6 +6,7 @@ import AuthorCard from '@/components/v2/AuthorCard';
 import Breadcrumbs from '@/components/v2/Breadcrumbs';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import './shopify-development.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
 const CANONICAL = 'https://factoryjet.com/uk/shopify-development';
@@ -429,7 +430,7 @@ export default function ShopifyDevelopmentPage() {
           <a href="#services" className="btn btn-outline">See What We Build</a>
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '20px', marginTop: '24px' }}>
-          <span className="trust-pill"><span className="dot dot-green"></span> 500+ businesses served</span>
+          <span className="trust-pill"><span className="dot dot-green"></span> 500+ businesses served<ClutchRatingLink /></span>
           <span className="trust-pill"><span className="dot dot-green"></span> Building ecommerce since 2014</span>
           <span className="trust-pill"><span className="dot dot-green"></span> Quoted before work starts</span>
         </div>

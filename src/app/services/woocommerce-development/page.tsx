@@ -19,6 +19,7 @@ import PricingTiers from '@/components/v2/PricingTiers';
 import FAQ from '@/components/v2/FAQ';
 import FinalCTA from '@/components/v2/FinalCTA';
 import MidPageCTA from '@/components/v2/MidPageCTA';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ----------------------------------------------------------------------------─
    SEO / Metadata
@@ -684,7 +685,7 @@ export default function WoocommerceDevelopmentPage() {
                   ))}
                 </div>
                 <p className="mt-5 font-fj-body text-[0.875rem] leading-relaxed text-fj-neutral-600">
-                  500+ projects delivered for businesses in the US, the UK and the UAE.{' '}
+                  500+ projects delivered for businesses in the US, the UK and the UAE<ClutchRatingLink prefix=". " />.{' '}
                   <Link href="/case-studies" className="font-medium text-[#B23E13] underline underline-offset-2">
                     See all case studies
                   </Link>

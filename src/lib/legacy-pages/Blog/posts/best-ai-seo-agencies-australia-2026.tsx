@@ -1,6 +1,7 @@
 import React from 'react';
 import './best-ai-seo-agencies-australia-2026/page.css';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const PAGE_URL = 'https://factoryjet.com/blog/best-ai-seo-agencies-australia-2026';
 const IMG = '/blog-images/best-ai-seo-agencies-australia-2026';
@@ -605,7 +606,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Where FactoryJet fits</h2>
       <p className="mb-4">
-        We are FactoryJet. We have served 500+ businesses since 2014, most of that time building online stores and the websites and systems around them. That is why our AI SEO starts on the site itself: the same engineers who test your buyer questions in ChatGPT, Claude, Gemini, Perplexity and Google AI Overviews make the changes to your pages. Our founder, Bhavesh Barot, is involved in every project.
+        We are FactoryJet. We have served 500+ businesses since 2014, most of that time building online stores and the websites and systems around them.<ClutchRatingLink prefix=" " />. That is why our AI SEO starts on the site itself: the same engineers who test your buyer questions in ChatGPT, Claude, Gemini, Perplexity and Google AI Overviews make the changes to your pages. Our founder, Bhavesh Barot, is involved in every project.
       </p>
       <p className="mb-6">
         Choose a firm above if you want an agency that also runs your paid ads, or a price list before the first call. Choose us if you want the AI search work and the website changes done by one team. See how we work on our{' '}

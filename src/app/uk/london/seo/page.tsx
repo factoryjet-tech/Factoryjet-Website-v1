@@ -14,6 +14,7 @@ import AuthorCard from '@/components/v2/AuthorCard';
 import LocalSeoArchitectureBlueprint from '@/components/v2/LocalSeoArchitectureBlueprint';
 import CityLinksUK from '@/components/v2/CityLinksUK';
 import './london-seo.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/london/seo';
 const UPDATED = '2026-08-25';
@@ -638,7 +639,7 @@ export default function LondonSeoPage() {
                     <div className="who">
                       <b>Bhavesh Barot</b>, Founder
                       <br />
-                      <span>500+ sites and SEO projects</span>
+                      <span>500+ sites and SEO projects<ClutchRatingLink /></span>
                     </div>
                     <div className="upd">
                       Last updated

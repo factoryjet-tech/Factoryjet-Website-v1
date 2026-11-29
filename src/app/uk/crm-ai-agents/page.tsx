@@ -8,6 +8,7 @@ import { twinAlternates } from '@/data/hreflangMap';
 import '../ai-agents/ai-agents.css';
 import './page.css';
 import StickyCtaLabel from '@/components/v2/StickyCtaLabel';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* /uk/crm-ai-agents, built 2026-10-29.
 
@@ -330,7 +331,7 @@ export default function CrmAiAgentsUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b><a href="/author/bhavesh-barot" style={{ color: 'inherit' }}>Bhavesh Barot</a></b>, Founder<br /><span>500+ businesses since 2014</span></div>
+                  <div className="who"><b><a href="/author/bhavesh-barot" style={{ color: 'inherit' }}>Bhavesh Barot</a></b>, Founder<br /><span>500+ businesses since 2014<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />31 October 2026</div>
                 </div>
 

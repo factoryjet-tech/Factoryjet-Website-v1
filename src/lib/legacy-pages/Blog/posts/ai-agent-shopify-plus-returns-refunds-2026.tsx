@@ -1,6 +1,7 @@
 import React from 'react';
 import './ai-agent-shopify-plus-returns-refunds-2026/page.css';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const SLUG = 'ai-agent-shopify-plus-returns-refunds-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
@@ -429,7 +430,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">What FactoryJet builds for Shopify returns</h2>
       <p className="mb-4">
-        We are FactoryJet. We have served 500+ businesses, most of them in commerce, and we are a registered Shopify Partner. We build a returns and exchanges agent for your store, as part of our <a href="/services/shopify-ai-agents" className={link}>Shopify AI agents</a> work:
+        We are FactoryJet. We have served 500+ businesses, most of them in commerce, and we are a registered Shopify Partner.<ClutchRatingLink prefix=" " />. We build a returns and exchanges agent for your store, as part of our <a href="/services/shopify-ai-agents" className={link}>Shopify AI agents</a> work:
       </p>
       <ul className="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Starts when</strong> a customer asks to return or exchange an item.</li>

@@ -17,6 +17,7 @@ import FinalCTA from '@/components/v2/FinalCTA';
 import HeroBrowserMockup from '@/components/v2/HeroBrowserMockup';
 import SiteHeader from '@/components/v2/SiteHeader';
 import SiteFooter from '@/components/v2/SiteFooter';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    SEO / Metadata
@@ -579,7 +580,7 @@ export default function SeoHubPage() {
               Built on the work behind 500+ websites
             </h2>
             <p className="mx-auto mt-4 max-w-2xl font-fj-body text-fj-neutral-600" style={{ fontSize: '1.0625rem', lineHeight: 1.6 }}>
-              Our SEO sits on the same work behind 500+ websites we have built: solid basics, real content, and a 4.9 average Google review rating.
+              Our SEO sits on the same work behind 500+ websites we have built: solid basics, real content, and a 4.9 average Google review rating.<ClutchRatingLink prefix=" " />.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
               <a

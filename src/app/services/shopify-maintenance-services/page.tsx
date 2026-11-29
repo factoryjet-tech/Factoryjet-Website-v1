@@ -13,6 +13,7 @@ import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 import { twinAlternates } from '@/data/hreflangMap';
 import '@/components/v2/PlatformPage.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const PAGE_URL = 'https://factoryjet.com/services/shopify-maintenance-services';
 const PAGE_MODIFIED = '2026-10-31';
@@ -891,6 +892,7 @@ export default function ShopifyMaintenanceServicesPage() {
                     </li>
                   ))}
                 </ul>
+                <p style={{ marginTop: '10px', fontSize: '14px', color: '#46403B' }}><ClutchRatingLink prefix="" /></p>
               </div>
 
               <div>

@@ -8,6 +8,7 @@ import JsonLd from '@/components/JsonLd';
 import { twinAlternates } from '@/data/hreflangMap';
 import '../ai-agents/ai-agents.css';
 import './page.css';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* /uk/bigcommerce-b2b, built 2026-10-29.
 
@@ -358,7 +359,7 @@ export default function BigCommerceB2BUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><a href="/about" style={{ color: 'inherit' }}><b>Bhavesh Barot</b></a>, Founder<br /><span>500+ businesses served since 2014</span></div>
+                  <div className="who"><a href="/about" style={{ color: 'inherit' }}><b>Bhavesh Barot</b></a>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />17 November 2026</div>
                 </div>
 

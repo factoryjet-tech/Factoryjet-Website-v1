@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 // Provenance (checked Sep 17, 2026). Every price and statistic below links to its source
 // in the article body: Shopify's ecommerce cost guide, credit card fee guide, pricing page
@@ -200,7 +201,7 @@ export const post: BlogPost = {
         (checked September 17, 2026 and again on November 29, 2026) and US government data. Every number links to where it came
         from, and anything that is our opinion is labeled as opinion. Here is the first one, from
         building websites for 500+ businesses: the monthly platform fee is almost never the line
-        that hurts. Payment fees, apps and paid work after launch usually cost more.
+        that hurts.<ClutchRatingLink prefix=" " />. Payment fees, apps and paid work after launch usually cost more.
       </p>
 
       <hr className="my-8 border-gray-200" />

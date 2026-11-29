@@ -1,6 +1,7 @@
 import React from 'react';
 import styles from './best-shopify-plus-agencies-usa-2026.visual-qa.module.css';
 import type { BlogPost, FAQItem } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const SLUG = 'best-shopify-plus-agencies-usa-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
@@ -956,7 +957,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">What FactoryJet builds on Shopify Plus</h2>
       <p className="mb-4">
-        We are FactoryJet. We have served 500+ businesses since 2014, most of that time in commerce: online stores, B2B ordering and the operations behind them. Our founder, Bhavesh Barot, is involved in every project. We are a registered Shopify Partner, and we work remotely with US clients and schedule calls in US business hours.
+        We are FactoryJet. We have served 500+ businesses since 2014, most of that time in commerce: online stores, B2B ordering and the operations behind them.<ClutchRatingLink prefix=" " />. Our founder, Bhavesh Barot, is involved in every project. We are a registered Shopify Partner, and we work remotely with US clients and schedule calls in US business hours.
       </p>
       <ul className="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Stores.</strong> Custom themes, checkout extensions, Shopify Functions and expansion stores. See <a href="/services/shopify-plus-agency" className={link}>Shopify Plus development</a> and <a href="/services/shopify-checkout-customization" className={link}>checkout customization</a>.</li>

@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost } from '../data.types';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 // Every figure below was read on the linked page on 22 Oct 2026.
 const SRC = {
@@ -213,7 +214,7 @@ export const post: BlogPost = {
             </tr>
             <tr className="bg-gray-50">
               <td className="border p-3 font-semibold"><a href="/services/web-design" className="text-[#B23E13] underline">FactoryJet</a></td>
-              <td className="border p-3">Founded 2014; 500+ businesses served; 97% on-time delivery; registered Shopify Partner</td>
+              <td className="border p-3">Founded 2014; 500+ businesses served; 97% on-time delivery<ClutchRatingLink prefix="; " />; registered Shopify Partner</td>
               <td className="border p-3">Fixed price in writing after a short scoping call</td>
               <td className="border p-3">Sites of 5 pages or fewer needing 7-day delivery, and buyers who want a working demo before signing</td>
             </tr>

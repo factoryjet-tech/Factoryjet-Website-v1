@@ -6,6 +6,7 @@ import SiteFooter from '@/components/v2/SiteFooter';
 import FAQ from '@/components/v2/FAQ';
 import HeroInlineForm from '@/components/HeroInlineForm';
 import EcommerceRoiCalculator from '@/components/commerce/EcommerceRoiCalculator';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import '@/components/v2/PlatformPage.css';
 
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
@@ -410,6 +411,7 @@ export default function ShopifyVsMagentoPage() {
                 </div>
               ))}
             </div>
+            <p style={{ marginTop: 12, fontSize: 13 }}><ClutchRatingLink prefix="" /></p>
           </div>
         </section>
 
