@@ -199,6 +199,11 @@ export const post: BlogPost = {
         <p className="text-gray-700 leading-relaxed text-sm md:text-base">
           Buy an off-the-shelf AI agent tool when your workflow is common, you need it running in weeks, and you do not have engineering time to maintain custom code. Build a custom AI agent when your workflow is specific to how your business actually operates, when you need full control over customer data, or when a subscription tool would need so many workarounds it stops being the simpler option. Neither path is free. The real difference is where the cost shows up: a recurring subscription with buy, or engineering time (upfront and ongoing) with build. Most teams that get this right do not pick one side forever. They buy first, prove the use case works, then build only the specific piece a generic tool cannot handle.
         </p>
+        <p className="text-gray-700 leading-relaxed text-sm md:text-base mt-3">
+          Compare buying and building an AI agent on what you pay over time and who owns the result. A subscription bills you for as long as you use it; a custom build can leave you owning the code.{' '}
+          <a href="/services/ai-agent-development" className="text-[#B23E13] underline hover:text-[#F05A28]">FactoryJet</a>{' '}
+          builds custom agents with no FactoryJet subscription, and the client owns the code, accounts and data.
+        </p>
       </div>
 
       {/* Section 1: What it means */}

@@ -224,7 +224,7 @@ export const post: BlogPost = {
           To automate RMA approvals and refunds on Shopify Plus, use two pieces. A returns platform such as Loop, ReturnGO, Redo or AfterShip applies your rules: it approves routine requests, sends labels and offers exchanges. An AI support agent handles the customer conversation. Keep a person approving refunds above a set amount and any damage or fraud case, because Shopify says a refund cannot be reversed.
         </p>
         <p className="text-gray-800 leading-relaxed">
-          Build a custom agent only when the decision depends on data a returns app cannot see, such as warehouse condition, ERP history or wholesale terms.
+          On Shopify Plus, build a custom returns agent only when the decision depends on data a returns app cannot see, such as warehouse condition, ERP history or wholesale terms. <a href="/services/shopify-ai-agents" className={link}>FactoryJet</a>, a registered Shopify Partner, builds that kind of agent: it reads the request, checks the order against your rules, and leaves refunds above your limit to a person.
         </p>
       </div>
 

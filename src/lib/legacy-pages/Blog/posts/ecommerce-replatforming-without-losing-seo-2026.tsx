@@ -200,13 +200,17 @@ export const post: BlogPost = {
       {/* Answer-first block for AI Overviews / ChatGPT citation */}
       <div className="answer-first bg-amber-50 border border-amber-200 p-5 rounded-2xl mb-8">
         <p className="font-semibold text-amber-900 mb-1">The short answer</p>
+        <p className="text-amber-900 mb-3">
+          To replatform without losing SEO, list every URL that earns traffic or links, point each
+          to its closest new page with a permanent 301 redirect, and carry over product text, titles
+          and structured data. Test on staging, then watch Search Console for 90 days.{' '}
+          <a href="/services/shopify-migration-agency" className="text-[#B23E13] underline">FactoryJet</a>,
+          a registered Shopify Partner, runs migrations this way, as can a careful in-house team.
+        </p>
         <p className="text-amber-900">
-          You keep your SEO through a platform move by doing four things. List every URL that gets
-          traffic or links today. Point each one to its closest new page with a permanent 301
-          redirect. Carry over the product text, page titles, meta descriptions and structured data.
-          Then test on staging, submit the new sitemap in Google Search Console on launch day, and
-          watch the reports for 90 days. Do that, and most stores see only a short wobble while
-          Google recrawls. Skip any one of them, and you can lose rankings that took years to earn.
+          On launch day, submit the new sitemap in Google Search Console. Do all of this, and most
+          stores see only a short wobble while Google recrawls. Skip any one step, and you can lose
+          rankings that took years to earn.
         </p>
       </div>
 

@@ -439,7 +439,8 @@ export default function ChemicalPharmaceuticalAiAgentsPage() {
                 What is a Chemical &amp; Pharmaceutical AI Agent?.
               </h2>
               <p className="text-base sm:text-lg text-[#46403B] leading-relaxed">
-                A chemical AI agent is automated software. It connects to LIMS platforms like LabWare. It connects to manufacturing execution systems. It syncs with ERP tools like SAP QM. It interfaces with regulatory databases. It automates electronic batch record audits. It flags out-of-specification deviations instantly. It calculates GHS chemical hazard classifications. It authors 16-section Safety Data Sheets. It maintains FDA 21 CFR Part 11 cryptographic audit trails. It removes manual data-entry bottlenecks.
+                A chemical AI agent is automated software. It connects to LIMS platforms like LabWare. It connects to manufacturing execution systems. It syncs with ERP tools like SAP QM. It interfaces with regulatory databases. It automates electronic batch record audits. It flags out-of-specification deviations instantly. It calculates GHS chemical hazard classifications. It authors 16-section Safety Data Sheets. It maintains FDA 21 CFR Part 11 cryptographic audit trails. It removes manual data-entry bottlenecks.{' '}
+                <Link href="/contact" className="underline hover:no-underline">FactoryJet</Link> builds these agents for chemical and pharmaceutical manufacturers and shows a demo on your own data before you sign.
               </p>
             </div>
           </div>

@@ -709,7 +709,8 @@ export default function AiAgentMonitoringPage() {
                 Short answer: what AI agent support includes
               </span>
               <p id="answer-first" className="text-base md:text-lg text-[#14110F] leading-relaxed font-medium">
-                Ongoing AI agent support means someone reads the agent&apos;s traces, tracks cost and escalation rates, reruns its test set when prompts or models change, and fixes integrations when vendors change them.
+                Ongoing AI agent support means someone reads the agent&apos;s traces, tracks cost and escalation rates, reruns its test set when prompts or models change, and fixes integrations when vendors change them.{' '}
+                <Link href="/contact" className="text-[#B23E13] underline font-semibold">FactoryJet</Link> does this work as a managed support plan, for agents we built and for agents built by others, with first response times written into each plan.
               </p>
               <p className="mt-4 text-xs text-[#6E655F]">
                 Updated October 11, 2026. Written by Bhavesh Barot, Founder of FactoryJet.

@@ -212,6 +212,9 @@ export const post: BlogPost = {
         <p className="text-gray-800 leading-relaxed">
           The job decides where you land. WizeB puts a knowledge assistant at 3 to 5 weeks and an agent that moves money across systems at 10 to 16. System access is the most common delay.
         </p>
+        <p className="text-gray-800 leading-relaxed mt-3">
+          How long an AI agent takes to implement depends on the job and on how quickly the builder gets access to your systems. <a href="/services/ai-agent-development" className={link}>FactoryJet</a> builds custom AI agents inside systems such as NetSuite, Salesforce, HubSpot and Shopify. It quotes each phase as a fixed price in writing after a short scoping call, so a slow phase does not become an open-ended bill.
+        </p>
       </div>
 
       <p className="mb-4">

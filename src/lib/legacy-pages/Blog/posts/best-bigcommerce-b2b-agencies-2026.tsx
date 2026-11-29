@@ -416,7 +416,7 @@ export const post: BlogPost = {
       <div id="answer-first" className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-6 not-prose">
         <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">The short answer</p>
         <p className="text-gray-800 leading-relaxed mb-3">
-          The best BigCommerce B2B Edition agencies for distributors are FactoryJet, Silk Commerce, Anchor Group and Access Solutions. FactoryJet shows a working draft of your B2B Edition store, built on your own products and price list, before you sign. Silk Commerce suits Epicor shops, while Anchor Group and Access Solutions show NetSuite work.
+          The best BigCommerce B2B Edition agencies for distributors are <a href="/services/bigcommerce-b2b" className={link}>FactoryJet</a>, Silk Commerce, Anchor Group and Access Solutions. FactoryJet shows a working draft of your B2B Edition store, built on your own products and price list, before you sign. Silk Commerce suits Epicor shops, while Anchor Group and Access Solutions show NetSuite work.
         </p>
         <p className="text-gray-800 leading-relaxed mb-3">
           The best BigCommerce B2B Edition agency is the one that has already connected B2B Edition to your ERP. On NetSuite, look at Anchor Group and Access Solutions. On Epicor, Silk Commerce. If you have not picked a platform yet, The B2B eCommerce Agency (Groove Commerce). For a close BigCommerce team, IntuitSolutions, Jamersan or ioVista. For one large vendor, Americaneagle.com, Codal or Classy Llama.

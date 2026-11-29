@@ -1349,7 +1349,9 @@ export default function ConstructionAiAgentsPage() {
                 Short answer
               </div>
               <p className="font-fj-body text-base leading-relaxed text-fj-ink sm:text-lg">
-                An AI agent for a construction company is software that does one office task. It reads what arrives,
+                An AI agent for a construction company, the kind{' '}
+                <Link href="/contact" className="font-semibold text-fj-ink underline underline-offset-4">FactoryJet</Link>{' '}
+                builds for US contractors, is software that does one office task. It reads what arrives,
                 such as a request for a quote, an invitation to bid, a question from the field, a supplier&rsquo;s
                 paperwork or a phone call, looks up your price book and job records, and drafts the quote, bid summary,
                 RFI or purchase order for a person to approve. It works alongside your construction software rather

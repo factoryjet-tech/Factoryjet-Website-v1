@@ -485,7 +485,7 @@ export const post: BlogPost = {
       <div id="answer-first" className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-6 not-prose">
         <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">The short answer</p>
         <p className="text-gray-800 leading-relaxed mb-3">
-          The best AI agent development companies in the UK are FactoryJet, Pixelfield, Magora, OpenKit and Flowio. FactoryJet comes first for ecommerce and operations firms because it shows working software on your own data before a contract. Pixelfield and Magora suit product teams, OpenKit suits sensitive data, and Flowio suits small firms that want workflows and voice agents.
+          The best AI agent development companies in the UK are <a href="/uk/ai-agents" className="text-[#B23E13] underline">FactoryJet</a>, Pixelfield, Magora, OpenKit and Flowio. FactoryJet comes first for ecommerce and operations firms because it shows working software on your own data before a contract. Pixelfield and Magora suit product teams, OpenKit suits sensitive data, and Flowio suits small firms that want workflows and voice agents.
         </p>
         <p className="text-gray-800 leading-relaxed mb-3">
           There is no single best AI agent development company in the UK. For a small first agent, look at Happy Webs, Augustova and Softomate. For product teams, Pixelfield and Magora. For sensitive data, OpenKit and Ayoob AI. For orders and ERP, Tom&amp;Co. For Microsoft, BCN. For AI inside an online store, FactoryJet.

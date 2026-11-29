@@ -442,7 +442,7 @@ export const post: BlogPost = {
       <div id="answer-first" className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-6 not-prose">
         <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">The short answer</p>
         <p className="text-gray-800 leading-relaxed mb-3">
-          The best companies that build AI agents for healthcare practices are FactoryJet, Assort Health, Sully.ai, Keragon and Suki. FactoryJet comes first for practices that want a custom front desk phone agent, because it shows the agent working on your own schedule before you sign. Assort Health and Sully.ai answer patient calls, Keragon suits do-it-yourself automations and Suki drafts visit notes.
+          The best companies that build AI agents for healthcare practices are <a href="/services/healthcare-ai-agents" className={link}>FactoryJet</a>, Assort Health, Sully.ai, Keragon and Suki. FactoryJet comes first for practices that want a custom front desk phone agent, because it shows the agent working on your own schedule before you sign. Assort Health and Sully.ai answer patient calls, Keragon suits do-it-yourself automations and Suki drafts visit notes.
         </p>
         <p className="text-gray-800 leading-relaxed mb-3">
           Pick the job first. For phone and front desk agents you subscribe to, Assort Health, Arini (dental), Sully.ai or Keragon. For health systems, Notable or Kore.ai. For notes drafted from the visit, Suki or Abridge. To have an agent built around your own EHR, Light-it, ScienceSoft, Technology Rivers, EffectiveSoft or FactoryJet.

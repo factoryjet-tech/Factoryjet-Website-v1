@@ -214,10 +214,11 @@ export const post: BlogPost = {
           The short answer
         </p>
         <p className="text-lg leading-relaxed text-[#1F2937] mb-0">
-          A migration to Shopify Plus costs about <strong>$15,000 to $40,000</strong> from a mid-market WooCommerce
-          store and <strong>$200,000 to $500,000 or more</strong> from an enterprise Salesforce Commerce Cloud store, on
-          the Elogic Commerce cost index (updated 3 November 2026). Shopify says Plus migrations average{' '}
-          <strong>three to four months</strong>. The Plus plan itself is <strong>$2,300 or $2,500 a month</strong>.
+          A migration to Shopify Plus costs <strong>$15,000 to $40,000</strong> from mid-market WooCommerce and{' '}
+          <strong>$200,000 to $500,000 or more</strong> from Salesforce Commerce Cloud (Elogic Commerce index, 3 November
+          2026). Shopify says Plus migrations average <strong>three to four months</strong> and Plus costs{' '}
+          <strong>$2,300 or $2,500 a month</strong>. <a href="/services/shopify-migration-agency">FactoryJet</a> quotes
+          each phase at a fixed price in writing after a short scoping call.
         </p>
       </div>
 

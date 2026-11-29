@@ -514,7 +514,7 @@ export const post: BlogPost = {
       <div id="answer-first" className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-6 not-prose">
         <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">The short answer</p>
         <p className="text-gray-800 leading-relaxed mb-3">
-          The best AI automation agencies for US small businesses are FactoryJet, SuperDupr, AutomateNexus and XRAY. FactoryJet builds n8n, Make or Zapier workflows for online stores and order-heavy businesses at a fixed price per phase, and the client owns every workflow. SuperDupr suits missed calls, AutomateNexus fixed-price builds and XRAY hourly help.
+          The best AI automation agencies for US small businesses are <a href="/services/ai-automation" className={link}>FactoryJet</a>, SuperDupr, AutomateNexus and XRAY. FactoryJet builds n8n, Make or Zapier workflows for online stores and order-heavy businesses at a fixed price per phase, and the client owns every workflow. SuperDupr suits missed calls, AutomateNexus fixed-price builds and XRAY hourly help.
         </p>
         <p className="text-gray-800 leading-relaxed mb-3">
           For US small businesses, the best AI automation agency depends on the job. For missed calls and lead follow-up, SuperDupr or Epiphany Dynamics. For a fixed-price build you own, AutomateNexus. For help by the hour, XRAY. For one mid-size workflow, QueryNow or Revere Advisory. For agencies, E2M or White Label IQ. For online stores, FactoryJet, Bitcot or The Snow Media.

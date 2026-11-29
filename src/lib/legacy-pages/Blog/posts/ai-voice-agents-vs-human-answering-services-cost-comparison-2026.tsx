@@ -212,7 +212,7 @@ export const post: BlogPost = {
     { q: 'Is a business responsible for what its AI agent tells a caller?', a: "A Canadian tribunal said yes. In Moffatt v. Air Canada (2024 BCCRT 149, 14 February 2024), Air Canada's website chatbot told a customer that a bereavement fare could be claimed after booking, which was not the airline's policy. The tribunal found Air Canada did not take reasonable care to make its chatbot accurate and ordered it to pay C$812.02. A voice agent should answer refund and policy questions from your written policy, and hand off when it is unsure." },
     { q: 'What does the phone line for an AI voice agent cost?', a: "Twilio, a phone carrier many voice platforms connect to, listed these US prices on 29 November 2026: a local number at $1.15 a month, receiving calls on it at $0.0085 a minute, making calls at $0.0140 a minute, and call recording at $0.0025 a minute. Some platforms bundle the line. Bland AI says telephony is billed separately from its per-minute rate, and Vapi lists Twilio inbound at $0.008 a minute as a pass-through." },
     { q: 'How do we measure whether the voice agent is working?', a: 'Four numbers monthly: calls answered against calls received, bookings completed by the agent, transfers to a human and why, and abandoned calls. Traffic-style metrics tell you nothing here. The single most revealing habit is listening to five real recordings a week for the first two months.' },
-    { q: 'Can it handle a sudden spike in call volume?', a: 'Yes, up to the concurrent call limit on your plan. On 29 November 2026 Retell AI included 20 concurrent calls on pay as you go, Bland AI 10 on Start and 50 on Build, and Vapi 4 on its usage-only plan with extra lines at $10 a line a month. On a custom build, concurrency is a configuration setting. A storm, a product recall or a busy Monday is when calls are worth the most, so size the limit for that day.' },
+    { q: 'Can it handle a sudden spike in call volume?', a: 'Yes, up to the concurrent call limit on your plan. On 29 November 2026 Retell AI included 20 concurrent calls on pay as you go, Bland AI 10 on Start and 50 on Build, and Vapi 4 on its usage-only plan with extra lines at $10 a line a month. On a custom build, such as one from FactoryJet, concurrency is a configuration setting. A storm, a product recall or a busy Monday is when calls are worth the most, so size the limit for that day.' },
   ],
   content: (
     <article className="prose prose-lg max-w-none text-[#14110F]">
@@ -225,6 +225,10 @@ export const post: BlogPost = {
           <Ext href={SRC.masterOfCode}>Master of Code Global</Ext>. Renting starts lower. On the price lists we read on 29 November 2026, Retell AI lists $0.07 to $0.31 a minute and Bland AI $0.14 a minute, pay as you go, and a ready-made AI receptionist costs $29 a month at Dialzara, $79 at Goodcall and $99 at My AI Front Desk.
         </strong>{' '}
         Each list price is the published price on that vendor&apos;s own pricing page. The build ranges are what each firm publishes for the US market, and the prices are in US dollars.
+      </p>
+      <p>
+        What you pay depends on what you buy. Retell AI charges $0.07 to $0.31 a minute and Dialzara rents a finished receptionist from $29 a month (both read 29 November 2026). For a custom build,{' '}
+        <Link href="/services/ai-receptionist" className={linkClass}>FactoryJet</Link> is one option: it quotes a fixed price per phase in writing after a short scoping call, and you own the code.
       </p>
       <p>
         The figures sit far apart because they are three different purchases. A platform sells minutes, and you or a developer build the agent on it. A receptionist product sells a finished agent on a monthly plan. A custom build is a project, made for your call types and your systems, and you own what is built. A human answering service is the fourth option, and two of them publish their prices as well.

@@ -452,6 +452,9 @@ export const post: BlogPost = {
       <div id="answer-first" className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-6 not-prose">
         <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">The short answer</p>
         <p className="text-gray-800 leading-relaxed mb-3">
+          The best TikTok Shop agencies for US brands are <a href="/services/tiktok-shop-agency" className={link}>FactoryJet</a>, MediaLabs, Pattern and Hamster Garage. FactoryJet connects TikTok Shop to Shopify, and the brand owns the shop, the accounts and the data, with no FactoryJet subscription or lock-in. MediaLabs runs creators and ads, Pattern runs TikTok Shop alongside Amazon, and Hamster Garage runs affiliate programs.
+        </p>
+        <p className="text-gray-800 leading-relaxed mb-3">
           Pick by what you need run every day. For a TikTok Shop specialist, MediaLabs, The Brand Buddies or Top Growth Marketing; for creators and affiliates only, Hamster Garage. To run TikTok Shop alongside Amazon and Walmart, Pattern, Velocity Sellers, Eva Commerce, Sequence Commerce, Marketplace Velocity, CoreTrex, ASL Ecommerce or Darkroom. For TikTok Shop on one catalog with Shopify and marketplaces, FactoryJet.
         </p>
       </div>

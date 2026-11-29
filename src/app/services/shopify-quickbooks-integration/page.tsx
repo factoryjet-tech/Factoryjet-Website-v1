@@ -290,7 +290,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     category: 'versions',
     question: 'Can Shopify connect to QuickBooks Enterprise?',
     answer:
-      'Yes. Shopify lists QuickBooks Desktop Enterprise (Subscription) as compatible with the QuickBooks Desktop Connector. Third-party tools cover it as well: Webgility says it syncs Shopify with QuickBooks Online or Desktop. When Enterprise holds stock across several sites or price levels by customer, a custom sync is often the cleaner route.',
+      'Yes. Shopify lists QuickBooks Desktop Enterprise (Subscription) as compatible with the QuickBooks Desktop Connector. Third-party tools cover it as well: Webgility says it syncs Shopify with QuickBooks Online or Desktop. When Enterprise holds stock across several sites or price levels by customer, a custom sync is often the cleaner route. FactoryJet builds that kind of sync and quotes it at a fixed price in writing.',
   },
   {
     category: 'versions',
@@ -876,7 +876,9 @@ export default function ShopifyQuickBooksIntegrationPage() {
                 Short answer
               </div>
               <p className="font-fj-body text-base leading-relaxed text-fj-ink sm:text-lg">
-                Yes, Shopify connects to QuickBooks. For QuickBooks Online, Intuit&rsquo;s own connector is free to
+                Yes, Shopify connects to QuickBooks, and{' '}
+                <Link href="/contact" className="font-semibold text-fj-ink underline underline-offset-4">FactoryJet</Link> sets up
+                that connection for QuickBooks Online, Desktop or Enterprise. For QuickBooks Online, Intuit&rsquo;s own connector is free to
                 install and brings Shopify sales, refunds, fees, taxes and payouts into your books. Intuit&rsquo;s help
                 article describes data moving one way, from Shopify into QuickBooks, plus the paid status of a
                 wholesale invoice going back. If QuickBooks holds your stock counts and prices and Shopify has to

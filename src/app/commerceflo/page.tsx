@@ -71,7 +71,7 @@ const FAQ_CATEGORIES: ReadonlyArray<FAQCategory> = [
 
 const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   // Name and maker
-  { category: 'identity', question: 'What is Commerceflo?', answer: 'Commerceflo by FactoryJet is an AI commerce operator in early access. It runs a direct-to-consumer store, B2B portals, marketplace listings and retail point of sale on one data model. Eight named AI agents watch inventory, pricing, content, customers and more, propose a worked fix with their reasoning, and act only after you approve or under an auto-approve rule you set.' },
+  { category: 'identity', question: 'What is Commerceflo?', answer: 'Commerceflo is an AI commerce operator that FactoryJet builds and runs, now in early access. It runs a direct-to-consumer store, B2B portals, marketplace listings and retail point of sale on one data model. Eight named AI agents watch inventory, pricing, content, customers and more, propose a worked fix with their reasoning, and act only after you approve or under an auto-approve rule you set.' },
   { category: 'identity', question: 'Who makes Commerceflo?', answer: 'FactoryJet makes Commerceflo. FactoryJet is an ecommerce development and AI services company founded by Bhavesh Barot, and Commerceflo is its own AI commerce operator. The product site is commerceflo.ai. FactoryJet still builds on Shopify, Shopify Plus, Adobe Commerce, BigCommerce and WooCommerce, and recommends Commerceflo only when it fits how a brand sells.' },
   { category: 'identity', question: 'Is Commerceflo the same as CommerceFlow or commerceflow.ai?', answer: 'No. Commerceflo is spelled with “flo” and is made by FactoryJet. It is not related to CommerceFlow at commerceflow.ai, a separate company offering AI agents for B2B quoting and catalog data. It is also unrelated to Commerce Flow at commerce-flow.com, an Amazon Ads automation tool from negocia, Inc., and to the CommerceFlow order management app on the Shopify App Store.' },
   { category: 'identity', question: 'Is FactoryJet a software company or a services company?', answer: 'FactoryJet is a services company. It designs, builds and implements ecommerce stores, B2B portals and AI agents, and the client owns and runs what is built. Commerceflo is the exception: it is FactoryJet’s own AI commerce operator, sold as a one-time implementation plus a monthly subscription for the platform and its agents.' },
@@ -318,7 +318,9 @@ export default function CommercefloPage() {
                 <p className="pp-mlabel">// in plain terms</p>
                 <h2 id="cf-what-h" style={{ marginTop: '10px' }}>What is Commerceflo?</h2>
                 <p className="pp-lead" data-speakable="true" style={{ marginTop: '16px', maxWidth: '60ch' }}>
-                  Commerceflo by FactoryJet is an AI commerce operator in early access. It runs a DTC store, B2B portal,
+                  Commerceflo is an AI commerce operator that{' '}
+                  <Link href="/services/ecommerce-development" style={extLink}>FactoryJet</Link> builds and runs, now in early
+                  access. It runs a DTC store, B2B portal,
                   marketplace listings and retail POS on one data model, and eight named AI agents propose work such as
                   reorders, price changes and listing rewrites. Nothing changes until you approve it or set a rule that does.
                 </p>

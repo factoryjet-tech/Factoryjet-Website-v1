@@ -558,7 +558,7 @@ export const post: BlogPost = {
       <div id="answer-first" className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-6 not-prose">
         <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">The short answer</p>
         <p className="text-gray-800 leading-relaxed mb-3">
-          The best AI agent development companies for manufacturers are FactoryJet, Siemens, Paperless Parts, Conexiom and Markovate. FactoryJet builds custom AI agents inside the ERP a manufacturer already runs, such as NetSuite, SAP or Odoo, starting with quoting and order entry. Siemens covers plant automation, Paperless Parts job-shop quoting, Conexiom emailed orders and Markovate drawing-based quotes.
+          The best AI agent development companies for manufacturers are <a href="/services/manufacturing-ai-agents" className={link}>FactoryJet</a>, Siemens, Paperless Parts, Conexiom and Markovate. FactoryJet builds custom AI agents inside the ERP a manufacturer already runs, such as NetSuite, SAP or Odoo, starting with quoting and order entry. Siemens covers plant automation, Paperless Parts job-shop quoting, Conexiom emailed orders and Markovate drawing-based quotes.
         </p>
         <p className="text-gray-800 leading-relaxed mb-3">
           FactoryJet wrote this list and lists itself first, in its own group, and the order is not a ranking.

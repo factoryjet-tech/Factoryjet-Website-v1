@@ -369,6 +369,16 @@ export const post: BlogPost = {
           $135,980 a year, the Bureau of Labor Statistics (BLS) wage for software developers in
           May 2025. AI titles average $152,060 on Indeed and $184,757 on Built In.
         </p>
+        <p className="text-amber-900 mt-3">
+          To hire an AI agent developer, use a freelancer for one narrow build, an employee once AI
+          work is permanent and full-time, and a development firm for a fixed-scope build across
+          several systems.{' '}
+          <a href="/services/ai-agent-development" className="text-[#B23E13] underline">
+            FactoryJet
+          </a>{' '}
+          is one such firm: it quotes each phase as a fixed price in writing after a short scoping
+          call, and you own the code, accounts and data.
+        </p>
       </div>
 
       <div className="overflow-x-auto mb-3">

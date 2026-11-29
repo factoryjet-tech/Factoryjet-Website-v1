@@ -5,9 +5,9 @@ import type { BlogPost, FAQItem } from '../data.types';
 const SLUG = 'best-bigcommerce-agencies-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const IMG = `/images/blog/${SLUG}`;
-const TITLE = 'Best BigCommerce Agencies and Developers (2026): 14 Compared by Buyer Type, Including Us';
+const TITLE = 'Best BigCommerce Agencies and Developers (2026): 13 Compared by Buyer Type, Including Us';
 const META_DESCRIPTION =
-  'Compare 14 BigCommerce agencies and developers for 2026: B2B Edition, mid-market DTC, headless and migrations. Directory tier, base, systems and how to choose.';
+  'Compare 13 BigCommerce agencies and developers for 2026: B2B Edition, mid-market DTC, headless and migrations. Directory tier, base, systems and how to choose.';
 
 // Sources for FIRMS, all opened on 11 October 2026: `source` is the page on the
 // firm's own site that the profile leans on, `alsoRead` a second page on that
@@ -134,23 +134,6 @@ const FIRMS: Firm[] = [
     what: 'Jamersan calls itself a Shopify Plus and BigCommerce agency and dates its work to 1999. Its directory profile says it began working with BigCommerce in 2018 and lists vehicle fitment data among its skills. Its case studies lean toward parts and trade supply. For J&L Building Materials, a building materials distributor whose contractors used to phone in or visit a branch to order, it set up BigCommerce B2B Edition for online ordering and connected a roofing measurement tool that produces a materials list for a house.',
     bestFor: 'Auto parts sellers and trade distributors moving phone and counter orders online.',
     ask: 'How it would handle the fitment data or trade tools your buyers already use.',
-  },
-  {
-    name: 'Groove Commerce',
-    url: 'https://www.groovecommerce.com/',
-    source: 'https://www.groovecommerce.com/bigcommerce-agency/',
-    alsoRead: 'https://www.groovecommerce.com/',
-    directory: 'https://partners.bigcommerce.com/directory/partner/125675/groove-commerce',
-    tier: 'Preferred',
-    b2bBadge: true,
-    group: 'Mid-market DTC',
-    base: 'Baltimore, Maryland',
-    type: 'Design, development and marketing for BigCommerce stores',
-    clients: 'Consumer brands; its homepage describes work for the US Open Shop and Elmhurst 1925',
-    tools: 'BigCommerce, Shopify, HubSpot, Klaviyo',
-    what: 'Groove Commerce designs, builds and markets ecommerce stores, and its directory profile gives 2007 as its founding year. One team covers store design, front and back-end development, search, paid ads and email. It has a framework called Velocity that it says gets a brand selling on BigCommerce in as little as 8 weeks. Its homepage says it overhauled the US Open Shop store on BigCommerce and reports a 36% lift in conversion rate. It also sets up B2B features such as purchase order forms, bulk ordering and payment terms with B2B Edition.',
-    bestFor: 'Consumer brands that want one agency for the store and the marketing that feeds it.',
-    ask: 'What the 8 week Velocity timeline includes, and what would push your project past it.',
   },
   {
     name: 'DigitlHaus',
@@ -312,12 +295,12 @@ const GROUP_INTRO: Record<Group, string> = {
   'B2B and wholesale':
     'Firms whose own pages put B2B first. Each comes at it from a different side: dealer self-service, wholesale on standard BigCommerce, the NetSuite connection, and parts and trade supply. All four carry the B2B Specialized badge in the BigCommerce directory.',
   'Mid-market DTC':
-    'Firms that lead with design and marketing for consumer brands. DTC stands for direct-to-consumer, where the brand sells to the shopper with no retailer in between. All three sit at the Preferred tier in the directory, and all three sell marketing services alongside the build.',
+    'Firms that lead with design and marketing for consumer brands. DTC stands for direct-to-consumer, where the brand sells to the shopper with no retailer in between. Both sit at the Preferred tier in the directory, and both sell marketing services alongside the build.',
   'Headless and composable':
     'Three firms whose pages name headless or composable builds on BigCommerce. In a headless build the storefront is written separately from the commerce engine. In a composable one you choose each part of the stack yourself. Catalyst is the headless storefront framework BigCommerce makes, built with Next.js.',
   Migrations:
     'These three put replatforming first. They differ in the routes they name. 1Digital Agency lists six platforms it moves stores between, Forix lists three routes into BigCommerce, and Classy Llama works across four platforms.',
-  Us: 'FactoryJet wrote this page, builds on BigCommerce and lists itself first. Our entry follows the same template as the other 13.',
+  Us: 'FactoryJet wrote this page, builds on BigCommerce and lists itself first. Our entry follows the same template as the other 12.',
 };
 
 const GROUP_LABEL: Record<Group, string> = {
@@ -402,7 +385,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'Who are the best BigCommerce developers?',
-    a: 'The right developer changes with the work. Wholesale and B2B builds point to Silk Commerce, IntuitSolutions, Anchor Group and Jamersan. A mid-market consumer brand should look at Groove Commerce, DigitlHaus and EYStudios. Headless storefronts are the ground of Codal, Americaneagle.com and MoJo Active. A move from another platform suits 1Digital Agency, Classy Llama and Forix, and a store that must stay in step with an ERP suits FactoryJet. All 14 were checked on their own sites on 11 October 2026.',
+    a: 'The right developer changes with the work. Wholesale and B2B builds point to Silk Commerce, IntuitSolutions, Anchor Group and Jamersan. A mid-market consumer brand should look at DigitlHaus and EYStudios. Headless storefronts are the ground of Codal, Americaneagle.com and MoJo Active. A move from another platform suits 1Digital Agency, Classy Llama and Forix, and a store that must stay in step with an ERP suits FactoryJet. All 13 were checked on their own sites on 11 October 2026.',
   },
   {
     q: 'Which are the best BigCommerce agencies in 2026?',
@@ -422,7 +405,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'How do I check the partner tier of a BigCommerce agency?',
-    a: 'Go to partners.bigcommerce.com/directory, type the agency name into the search box and open its profile. The tier badge sits under Partner details, next to badges such as B2B Specialized, the partner type, the website and the headquarters address. Trust the badge over wording on an agency site or in the profile text, because that wording can describe an earlier tier. For the 13 other firms here, the profile carries a link to the listing as it stood on 11 October 2026.',
+    a: 'Go to partners.bigcommerce.com/directory, type the agency name into the search box and open its profile. The tier badge sits under Partner details, next to badges such as B2B Specialized, the partner type, the website and the headquarters address. Trust the badge over wording on an agency site or in the profile text, because that wording can describe an earlier tier. For the 12 other firms here, the profile carries a link to the listing as it stood on 11 October 2026.',
   },
   {
     q: 'Is an Elite BigCommerce partner always the best choice?',
@@ -430,7 +413,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'What does B2B Specialized mean in the BigCommerce directory?',
-    a: 'B2B Specialized is a badge on some BigCommerce partner profiles, and the directory lets you filter by it. On 11 October 2026, 76 partners carried it, and 60 of those list North America as a region they serve. Eleven of the 13 other firms on this page carry it. Treat the badge as a reason to ask about wholesale work, then ask to see a live B2B store the firm has built.',
+    a: 'B2B Specialized is a badge on some BigCommerce partner profiles, and the directory lets you filter by it. On 11 October 2026, 76 partners carried it, and 60 of those list North America as a region they serve. Ten of the 12 other firms on this page carry it. Treat the badge as a reason to ask about wholesale work, then ask to see a live B2B store the firm has built.',
   },
   {
     q: 'What is BigCommerce B2B Edition?',
@@ -462,7 +445,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'How long does a BigCommerce build take?',
-    a: 'Few firms print a timeline. On the pages we opened on 11 October 2026, Groove Commerce says its Velocity framework gets a brand selling on BigCommerce in as little as 8 weeks, and Forix says a full redesign usually takes 6 to 12 weeks. FactoryJet says a store on a custom theme usually takes 3 to 5 weeks, a B2B Edition build or a migration 5 to 8 weeks and a headless build 8 to 14 weeks. Every extra system to connect lengthens the plan.',
+    a: 'Few firms print a timeline. On the pages we opened on 11 October 2026, Forix says a full redesign usually takes 6 to 12 weeks. FactoryJet says a store on a custom theme usually takes 3 to 5 weeks, a B2B Edition build or a migration 5 to 8 weeks and a headless build 8 to 14 weeks. Every extra system to connect lengthens the plan.',
   },
   {
     q: 'What is BigCommerce called now?',
@@ -478,7 +461,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'What companies use BigCommerce?',
-    a: 'Going by what the agencies on this page publish, BigCommerce stores include the US Open Shop (named by Groove Commerce), Gildan (Silk Commerce), DLT Trading and Springfield Armory (EYStudios) and J&L Building Materials (Jamersan). Those are the agencies own statements, seen on their sites on 11 October 2026. When a firm shows you a logo, ask what it built for that brand, on which plan and in which year.',
+    a: 'Going by what the agencies on this page publish, BigCommerce stores include Gildan (Silk Commerce), DLT Trading and Springfield Armory (EYStudios) and J&L Building Materials (Jamersan). Those are the agencies own statements, seen on their sites on 11 October 2026. When a firm shows you a logo, ask what it built for that brand, on which plan and in which year.',
   },
   {
     q: 'Should I hire a freelance BigCommerce developer or an agency?',
@@ -494,7 +477,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'Do BigCommerce agencies also build on Shopify?',
-    a: 'Many do. On the pages we read, IntuitSolutions says it specializes in BigCommerce and Shopify, Jamersan calls itself a Shopify Plus and BigCommerce agency, DigitlHaus offers Shopify and BigCommerce services, and Classy Llama works on Adobe Commerce, Magento, Shopify and BigCommerce. Groove Commerce, Codal and Silk Commerce list Shopify as well. That helps when you are still choosing a platform. Ask the firm which one it would put you on and what in your business drives that answer.',
+    a: 'Many do. On the pages we read, IntuitSolutions says it specializes in BigCommerce and Shopify, Jamersan calls itself a Shopify Plus and BigCommerce agency, DigitlHaus offers Shopify and BigCommerce services, and Classy Llama works on Adobe Commerce, Magento, Shopify and BigCommerce. Codal and Silk Commerce list Shopify as well. That helps when you are still choosing a platform. Ask the firm which one it would put you on and what in your business drives that answer.',
   },
   {
     q: 'Can a BigCommerce agency add AI agents to my store?',
@@ -517,22 +500,22 @@ export const post: BlogPost = {
   slug: SLUG,
   title: TITLE,
   excerpt:
-    'A fact-checked guide to BigCommerce agencies and developers for 2026, grouped by buyer: B2B and wholesale, mid-market consumer brands, headless builds and migrations. Where each firm is, its tier in the BigCommerce partner directory, the systems it names and how to choose. FactoryJet wrote it and is one of the 14.',
+    'A fact-checked guide to BigCommerce agencies and developers for 2026, grouped by buyer: B2B and wholesale, mid-market consumer brands, headless builds and migrations. Where each firm is, its tier in the BigCommerce partner directory, the systems it names and how to choose. FactoryJet wrote it and is one of the 13.',
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Oct 11, 2026',
-  dateModified: 'Nov 18, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '24 min read',
   imageUrl: `${IMG}/hero.webp`,
   imageAlt:
     'A woman in a denim shirt places a plain brown parcel into one of four open wooden crates on a long table while a man in a grey sweater holds another parcel beside a roll of orange tape',
   meta: {
-    title: 'Best BigCommerce Agencies 2026: 14 Compared | FactoryJet',
+    title: 'Best BigCommerce Agencies 2026: 13 Compared | FactoryJet',
     description: META_DESCRIPTION,
   },
   keyTakeaways: [
-    'The right BigCommerce agency depends on the job. This page sorts 14 firms into four jobs: B2B and wholesale, a mid-market consumer brand, a headless storefront and a migration.',
-    'Each profile was written from two sources opened on 11 October 2026: the firm website and its BigCommerce partner directory profile. No firm paid for a place. FactoryJet wrote this list and lists itself first; the order of the other 13 carries no ranking.',
+    'The right BigCommerce agency depends on the job. This page sorts 13 firms into four jobs: B2B and wholesale, a mid-market consumer brand, a headless storefront and a migration.',
+    'Each profile was written from two sources opened on 11 October 2026: the firm website and its BigCommerce partner directory profile. No firm paid for a place. FactoryJet wrote this list and lists itself first; the order of the other 12 carries no ranking.',
     'The BigCommerce partner directory listed 755 agencies on 11 October 2026. Its tier filters showed 14 Elite, 12 Preferred, 30 Partner and 694 Enrolled. Elite and Preferred together are 26 listings.',
     'A tier is a first filter. The public pages we read do not list what an agency must do to reach each tier, so check the work as well as the badge.',
     'Wholesale on BigCommerce does not always call for B2B Edition. IntuitSolutions says most merchants can start B2B on standard BigCommerce, and B2B Edition adds company accounts, quotes, invoices and a buyer portal.',
@@ -554,7 +537,7 @@ export const post: BlogPost = {
               description: META_DESCRIPTION,
               inLanguage: 'en-US',
               datePublished: '2026-10-11',
-              dateModified: '2026-11-18',
+              dateModified: '2026-11-29',
               isPartOf: { '@type': 'WebSite', '@id': 'https://factoryjet.com/#website', url: 'https://factoryjet.com' },
               publisher: { '@id': 'https://factoryjet.com/#organization' },
               about: { '@type': 'Thing', name: 'BigCommerce agencies and developers in the United States' },
@@ -583,10 +566,13 @@ export const post: BlogPost = {
       <div id="answer-first" className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-6 not-prose">
         <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">In short</p>
         <p className="text-gray-800 leading-relaxed mb-3">
-          The best BigCommerce agency depends on the job. A store that must stay in step with an ERP: FactoryJet. B2B and wholesale: Silk Commerce, IntuitSolutions, Anchor Group or Jamersan. A mid-market consumer brand: Groove Commerce, DigitlHaus or EYStudios. A headless storefront: Codal, Americaneagle.com or MoJo Active. A migration: 1Digital Agency, Classy Llama or Forix.
+          The best BigCommerce agencies in 2026 are <a href="/services/bigcommerce-b2b" className={link}>FactoryJet</a>, Silk Commerce, IntuitSolutions and Anchor Group. FactoryJet builds B2B Edition stores connected to NetSuite, Odoo or SAP Business One, and shows working software on your own data before you sign. Silk Commerce suits manufacturers and distributors, IntuitSolutions wholesale on BigCommerce and Anchor Group stores on NetSuite.
         </p>
         <p className="text-gray-800 leading-relaxed mb-3">
-          Each of the 14 was checked on its own website on 11 October 2026, and 13 of them in BigCommerce&rsquo;s partner directory as well. We recorded the address, the directory tier, the work the firm takes on and the systems it names. FactoryJet wrote this list and lists itself first. No firm paid for a place, and the order of the other 13 carries no ranking.
+          The best BigCommerce agency depends on the job. A store that must stay in step with an ERP: FactoryJet. B2B and wholesale: Silk Commerce, IntuitSolutions, Anchor Group or Jamersan. A mid-market consumer brand: DigitlHaus or EYStudios. A headless storefront: Codal, Americaneagle.com or MoJo Active. A migration: 1Digital Agency, Classy Llama or Forix.
+        </p>
+        <p className="text-gray-800 leading-relaxed mb-3">
+          Each of the 13 was checked on its own website on 11 October 2026, and 12 of them in BigCommerce&rsquo;s partner directory as well. We recorded the address, the directory tier, the work the firm takes on and the systems it names. FactoryJet wrote this list and lists itself first. No firm paid for a place, and the order of the other 12 carries no ranking.
         </p>
         <p className="text-gray-800 leading-relaxed">
           For a quick steer, <a href="/contact" className={link}>tell us what you sell and which systems you run</a>. The founder will say which of the four groups your project belongs in.
@@ -603,13 +589,13 @@ export const post: BlogPost = {
         So we started from the directory. We counted every tier, picked US agencies whose own sites name one of four kinds of buyer, and kept only what is written on each firm&rsquo;s site and its directory profile. Each profile ends with the links we used.
       </p>
       <p className="mb-4">
-        <strong>Who wrote this.</strong> FactoryJet builds BigCommerce stores for a living, and we list ourselves first on this page. No firm paid or asked to be listed. Our entry is written to the same template as the other 13. Keep the author in mind with any agency list, this one included.
+        <strong>Who wrote this.</strong> FactoryJet builds BigCommerce stores for a living, and we list ourselves first on this page. No firm paid or asked to be listed. Our entry is written to the same template as the other 12. Keep the author in mind with any agency list, this one included.
       </p>
       <p className="mb-6">
         Eight terms come up on every agency site, so here they are in plain words. <strong>BigCommerce</strong> is a platform for running an online store, sold as a subscription. A <strong>BigCommerce agency</strong> or <strong>developer</strong> designs and builds stores on it. <strong>B2B</strong>, or wholesale, is selling to other companies on agreed price lists and payment terms. <strong>B2B Edition</strong> is BigCommerce&rsquo;s add-on set of tools for that kind of selling. <strong>Stencil</strong> is BigCommerce&rsquo;s standard theme system. <strong>Headless</strong> means the part shoppers see is built separately and fetches products, prices and carts from BigCommerce, and <strong>Catalyst</strong> is the framework BigCommerce makes for it. An <strong>ERP</strong> is the back-office system where orders, stock and accounts are kept.
       </p>
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">The 14 firms in one table</h2>
+      <h2 className="text-2xl font-bold mt-10 mb-4">The 13 firms in one table</h2>
       <p className="mb-4">
         Start with the Suits column. The rows that share your kind of business are the profiles to read first.
       </p>
@@ -643,10 +629,11 @@ export const post: BlogPost = {
         <li><strong>Measure the demand.</strong> &ldquo;BigCommerce developers&rdquo; gets 320 US Google searches a month, and the related searches for agencies and partners bring the group to about 830 (DataForSEO, October 2026). We ran four of those searches on 11 October, and an AI answer appeared in Google&rsquo;s results for all four.</li>
         <li><strong>Open the 12 lists that assistants link to.</strong> They showed us which firms get named again and again. Nothing on this page is taken from them.</li>
         <li><strong>Start from BigCommerce&rsquo;s own directory.</strong> We filtered it by tier and by region, counted each group and opened the profile of every firm we considered.</li>
-        <li><strong>Keep firms with a US head office.</strong> Each of the other 13 shows a US headquarters on its directory profile and a US address on its own site.</li>
+        <li><strong>Keep firms with a US head office.</strong> Each of the other 12 shows a US headquarters on its directory profile and a US address on its own site.</li>
         <li><strong>Use two sources per firm.</strong> What a firm builds, and for whom, comes from its own site. Its tier and badges come from its directory profile. Both were opened on 11 October 2026.</li>
         <li><strong>Mark a claim as a claim.</strong> When a firm states a project count, a client name or a result, the profile says the firm states it.</li>
         <li><strong>Group by buyer, with no scores.</strong> Each profile says who the firm suits and gives one question to put to it. There are no star ratings and no positions.</li>
+        <li><strong>Removed since publication.</strong> Groove Commerce was removed on 29 November 2026: its site now describes a B2B consultancy for manufacturers and distributors and no longer mentions BigCommerce.</li>
         <li><strong>Take prices from BigCommerce.</strong> Plan prices come from its price page and build ranges from its cost guide. No agency&rsquo;s price is estimated here.</li>
       </ol>
 
@@ -688,10 +675,10 @@ export const post: BlogPost = {
         The directory also shows badges. The one that matters for wholesale is B2B Specialized. On 11 October, 76 partners carried it, and 60 of those list North America as a region they serve.
       </p>
       <p className="mb-6">
-        Of the 13 other firms on this page, the directory listed {tierCount('Elite')} as Elite, {tierCount('Preferred')} as Preferred, {tierCount('Partner')} at the Partner tier and {tierCount('Enrolled')} as Enrolled, and {badgeCount} carry the B2B Specialized badge. Read the badge on the directory profile itself. Tiers move, and the wording on an agency site or in its profile text can describe an earlier tier.
+        Of the 12 other firms on this page, the directory listed {tierCount('Elite')} as Elite, {tierCount('Preferred')} as Preferred, {tierCount('Partner')} at the Partner tier and {tierCount('Enrolled')} as Enrolled, and {badgeCount} carry the B2B Specialized badge. Read the badge on the directory profile itself. Tiers move, and the wording on an agency site or in its profile text can describe an earlier tier.
       </p>
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">The 14 BigCommerce agencies and developers, by the buyer they suit</h2>
+      <h2 className="text-2xl font-bold mt-10 mb-4">The 13 BigCommerce agencies and developers, by the buyer they suit</h2>
       <p className="mb-6">
         Us first, then four groups: B2B and wholesale, mid-market consumer brands, headless builds and migrations. Within a group the order means nothing.
       </p>
@@ -849,7 +836,7 @@ export const post: BlogPost = {
         </table>
       </div>
       <p className="mb-6">
-        Groove Commerce, Codal and 1Digital Agency also describe B2B Edition or B2B portal work on their sites. FactoryJet sets up B2B Edition with company accounts, price lists, quotes and payment terms, and connects it to whichever system is the master for prices and stock. See <a href="/services/bigcommerce-b2b" className={link}>BigCommerce B2B Edition development</a>. For portals on any platform, read <a href="/b2b-ecommerce" className={link}>B2B ecommerce</a>.
+        Codal and 1Digital Agency also describe B2B Edition or B2B portal work on their sites. FactoryJet sets up B2B Edition with company accounts, price lists, quotes and payment terms, and connects it to whichever system is the master for prices and stock. See <a href="/services/bigcommerce-b2b" className={link}>BigCommerce B2B Edition development</a>. For portals on any platform, read <a href="/b2b-ecommerce" className={link}>B2B ecommerce</a>.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">What BigCommerce and a build cost</h2>
@@ -905,12 +892,12 @@ export const post: BlogPost = {
         </table>
       </div>
       <p className="mb-6">
-        On the pages we read, none of the 13 other firms shows a fixed price for a BigCommerce build. DigitlHaus says it scopes the whole project upfront so the client knows the precise cost before work starts. FactoryJet gives two fixed prices in writing after a short scoping call, one for the build and one for ongoing support.
+        On the pages we read, none of the 12 other firms shows a fixed price for a BigCommerce build. DigitlHaus says it scopes the whole project upfront so the client knows the precise cost before work starts. FactoryJet gives two fixed prices in writing after a short scoping call, one for the build and one for ongoing support.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Which kind of BigCommerce agency you need</h2>
       <p className="mb-4">Each line below is something a buyer might say. Find yours, and it names the firms to call.</p>
-      <table className={[styles.profileFacts, styles.choiceFacts].join(' ')}><tbody><tr><th scope="row">&ldquo;Our dealers still phone and email their orders, and we make or distribute the goods.&rdquo;</th><td>Silk Commerce, whose B2B page is written for that case. Jamersan if you sell auto parts or building materials.</td></tr><tr><th scope="row">&ldquo;We run NetSuite, and the store has to agree with it.&rdquo;</th><td>Anchor Group, which works on NetSuite itself as well as BigCommerce.</td></tr><tr><th scope="row">&ldquo;We want to add wholesale to the store we have, and we are unsure about B2B Edition.&rdquo;</th><td>IntuitSolutions, which says on its own page that B2B Edition is not always required.</td></tr><tr><th scope="row">&ldquo;We are a consumer brand and want the store and the marketing from one agency.&rdquo;</th><td>Groove Commerce. EYStudios if brand design, photography and video matter most. DigitlHaus for a fully custom store with the scope agreed first.</td></tr><tr><th scope="row">&ldquo;We want a custom storefront that our marketing team can change without a developer.&rdquo;</th><td>Americaneagle.com, which names Catalyst and Makeswift. Codal and MoJo Active also build headless storefronts.</td></tr><tr><th scope="row">&ldquo;We are leaving Magento, WooCommerce, Volusion or Shopify, and our search rankings have to survive the move.&rdquo;</th><td>1Digital Agency or Forix. Classy Llama if the project has already stalled once.</td></tr><tr><th scope="row">&ldquo;We run several brands or regions and want one back end.&rdquo;</th><td>Americaneagle.com and 1Digital Agency both name multi-storefront builds.</td></tr><tr><th scope="row">&ldquo;We need the store joined to our ERP, with quotes and orders flowing both ways.&rdquo;</th><td>FactoryJet builds the store and the integration as one project. See <a href="/bigcommerce-development" className={link}>BigCommerce development</a>, <a href="/services/ecommerce-erp-integration" className={link}>ecommerce ERP integration</a> and <a href="/services/erp-ai-agents" className={link}>ERP AI agents</a>.</td></tr></tbody></table>
+      <table className={[styles.profileFacts, styles.choiceFacts].join(' ')}><tbody><tr><th scope="row">&ldquo;Our dealers still phone and email their orders, and we make or distribute the goods.&rdquo;</th><td>Silk Commerce, whose B2B page is written for that case. Jamersan if you sell auto parts or building materials.</td></tr><tr><th scope="row">&ldquo;We run NetSuite, and the store has to agree with it.&rdquo;</th><td>Anchor Group, which works on NetSuite itself as well as BigCommerce.</td></tr><tr><th scope="row">&ldquo;We want to add wholesale to the store we have, and we are unsure about B2B Edition.&rdquo;</th><td>IntuitSolutions, which says on its own page that B2B Edition is not always required.</td></tr><tr><th scope="row">&ldquo;We are a consumer brand and want the store and the marketing from one agency.&rdquo;</th><td>EYStudios if brand design, photography and video matter most. DigitlHaus for a fully custom store with the scope agreed first.</td></tr><tr><th scope="row">&ldquo;We want a custom storefront that our marketing team can change without a developer.&rdquo;</th><td>Americaneagle.com, which names Catalyst and Makeswift. Codal and MoJo Active also build headless storefronts.</td></tr><tr><th scope="row">&ldquo;We are leaving Magento, WooCommerce, Volusion or Shopify, and our search rankings have to survive the move.&rdquo;</th><td>1Digital Agency or Forix. Classy Llama if the project has already stalled once.</td></tr><tr><th scope="row">&ldquo;We run several brands or regions and want one back end.&rdquo;</th><td>Americaneagle.com and 1Digital Agency both name multi-storefront builds.</td></tr><tr><th scope="row">&ldquo;We need the store joined to our ERP, with quotes and orders flowing both ways.&rdquo;</th><td>FactoryJet builds the store and the integration as one project. See <a href="/bigcommerce-development" className={link}>BigCommerce development</a>, <a href="/services/ecommerce-erp-integration" className={link}>ecommerce ERP integration</a> and <a href="/services/erp-ai-agents" className={link}>ERP AI agents</a>.</td></tr></tbody></table>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Choosing a BigCommerce developer in six steps</h2>
       <p className="mb-4">Each step opens to show the detail.</p>

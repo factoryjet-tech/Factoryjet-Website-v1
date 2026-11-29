@@ -528,7 +528,8 @@ export default function AiReceptionistPage() {
               </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-[#14110F] font-heading mb-3">What Is an AI Virtual Receptionist, and What Does It Do?</h2>
               <p className="text-base sm:text-lg text-[#14110F] leading-relaxed font-medium">
-                An AI virtual receptionist (also called an AI receptionist) is an automated voice system that answers a business phone line 24 hours a day, holds a natural spoken conversation with the caller, and completes the task the caller rang about. It greets the caller, answers routine questions, qualifies the enquiry, books the appointment inside the CRM or scheduling software the business already uses, and transfers urgent calls to a human. Unlike a traditional answering service, which takes a message for someone else to action later, an AI receptionist finishes the job on the call itself, at any hour, on every line at once.
+                An AI virtual receptionist (also called an AI receptionist) is an automated voice system that answers a business phone line 24 hours a day, holds a natural spoken conversation with the caller, and completes the task the caller rang about. It greets the caller, answers routine questions, qualifies the enquiry, books the appointment inside the CRM or scheduling software the business already uses, and transfers urgent calls to a human. Unlike a traditional answering service, which takes a message for someone else to action later, an AI receptionist finishes the job on the call itself, at any hour, on every line at once.{' '}
+                <Link href="/contact" className="underline decoration-[#F05A28]/40 hover:text-[#F05A28]">FactoryJet</Link> builds custom AI receptionists around your call flow and the CRM or dispatch software you already run, and shows you a demo on your own data before you sign.
               </p>
             </div>
           </div>

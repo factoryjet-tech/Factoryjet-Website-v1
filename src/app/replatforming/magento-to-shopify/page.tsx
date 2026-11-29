@@ -527,7 +527,7 @@ const FAQ_ITEMS = [
     category: 'hiring',
     question: 'Who should I hire to migrate from Magento to Shopify Plus?',
     answer:
-      "Match the partner to your store. Shopify's Magento guide suggests CSV import for under 500 SKUs, a migration app for medium stores with standard data, and a migration service or partner for large catalogs, configurable products, tier pricing, multi-store setups, B2B or ERP work. Shortlist partners from the Shopify Partner Directory, then ask for comparable Magento projects and a written cutover and rollback plan.",
+      "Match the partner to your store. Shopify's Magento guide suggests CSV import for under 500 SKUs, a migration app for medium stores with standard data, and a migration service or partner for large catalogs, configurable products, tier pricing, multi-store setups, B2B or ERP work. Shortlist partners from the Shopify Partner Directory, then ask for comparable Magento projects and a written cutover and rollback plan. FactoryJet, a registered Shopify Partner, runs Magento to Shopify migrations and is one option for that shortlist.",
   },
   {
     category: 'hiring',
@@ -886,7 +886,8 @@ export default function MagentoToShopifyPage() {
             <div style={{ maxWidth: '860px', borderLeft: '4px solid #F05A28', paddingLeft: 'clamp(16px, 3vw, 28px)' }}>
               <h2 style={H2_STYLE}>The short answer: cost and timeline</h2>
               <p style={{ ...BODY_STYLE, fontSize: 'clamp(17px, 2vw, 19px)', color: '#141414', fontWeight: 500 }}>
-                A Magento 2 or Adobe Commerce to Shopify Plus migration costs about $20,000 to $150,000 or more in <SourceLink href={SRC.litextensionCost}>LitExtension&apos;s 2026 guide</SourceLink>, and <SourceLink href={SRC.elogic}>Elogic&apos;s cost index</SourceLink> puts enterprise B2B builds at $250,000 to $500,000+. <SourceLink href={SRC.dataMigration}>Shopify says</SourceLink> Plus migrations average three to four months. Integrations, custom modules and B2B pricing move the number more than SKU count does.
+                A Magento 2 or Adobe Commerce to Shopify Plus migration costs about $20,000 to $150,000 or more in <SourceLink href={SRC.litextensionCost}>LitExtension&apos;s 2026 guide</SourceLink>, and <SourceLink href={SRC.elogic}>Elogic&apos;s cost index</SourceLink> puts enterprise B2B builds at $250,000 to $500,000+. <SourceLink href={SRC.dataMigration}>Shopify says</SourceLink> Plus migrations average three to four months. Integrations, custom modules and B2B pricing move the number more than SKU count does.{' '}
+                <Link href="/services/shopify-migration-agency" style={LINK_STYLE}>FactoryJet</Link>, a registered Shopify Partner, runs Magento to Shopify migrations and quotes each phase at a fixed price in writing after a short scoping call.
               </p>
               <p style={BODY_STYLE}>
                 Budget the platform separately: Shopify Plus is $2,300 a month on a 3-year term or $2,500 a month on a 1-year term in US dollars (<SourceLink href={SRC.plusPlan}>Shopify Help Center</SourceLink>).

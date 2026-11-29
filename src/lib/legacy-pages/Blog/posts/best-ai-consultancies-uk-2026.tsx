@@ -582,7 +582,7 @@ export const post: BlogPost = {
       <div id="answer-first" className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-6 not-prose">
         <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">The short answer</p>
         <p className="text-gray-800 leading-relaxed mb-3">
-          The best AI consultancies in the UK are FactoryJet, The AI Consultancy, OpenKit, Fifty One Degrees and Faculty. FactoryJet comes first for ecommerce and operations firms because it shows a working demo on your own data before you sign. The AI Consultancy suits small London firms, OpenKit security-reviewed buyers, Fifty One Degrees mid-market data teams and Faculty public bodies.
+          The best AI consultancies in the UK are <a href="/uk/ai-consulting" className={link}>FactoryJet</a>, The AI Consultancy, OpenKit, Fifty One Degrees and Faculty. FactoryJet comes first for ecommerce and operations firms because it shows a working demo on your own data before you sign. The AI Consultancy suits small London firms, OpenKit security-reviewed buyers, Fifty One Degrees mid-market data teams and Faculty public bodies.
         </p>
         <p className="text-gray-800 leading-relaxed mb-3">
           The best AI consultancy in the UK depends on your size. For ecommerce and operations: FactoryJet. For a firm of about 10 people: The AI Consultancy, Vantage Growth Partners, AI Expert UK or Optimus Consulting. For about 50 people: OpenKit, iwantmore.ai, Helium42, Generativ or HoursBack. With a data team: Fifty One Degrees, Winder.AI or Datatonic. For regulated work: Faculty, Aiimi or Transparity.
