@@ -15,7 +15,7 @@ export const washingtonLawGroupCaseStudy: CaseStudy = {
   metaDescription:
     'How FactoryJet built Washington Law Group a crash-news monitoring agent with article checks, a missing-name watchlist and source-linked email alerts.',
   snapshot: {
-    who: 'Washington Law Group, a US personal injury firm that handles truck and commercial-vehicle accident cases.',
+    who: 'Washington Law Group (reviewed on Clutch by Mike Allahyari as owner of Nonprofit Wrongful Death Advocate), a US personal injury firm that handles truck and commercial-vehicle accident cases.',
     problem: 'Serious commercial-vehicle crashes are first reported by local news and state police across 50 states, far more sources than anyone at a firm can read every day.',
     built: 'An agent that reads published crash reports, extracts facts, applies the firm’s rules, checks extracted names against article text and emails qualifying cases with source links.',
     status: 'Delivered system with support records through 12 November 2026. The firm reviews the alerts. Production uptime was not rechecked for this case update.',
@@ -24,7 +24,7 @@ export const washingtonLawGroupCaseStudy: CaseStudy = {
     { label: 'AI agent development', href: '/services/ai-agent-development' },
     { label: 'AI agents for law firms', href: '/services/legal-ai-agents' },
   ],
-  modifiedDate: '2026-11-25',
+  modifiedDate: '2026-11-29',
   client: 'Washington Law Group',
   tagline: 'A crash-news monitoring agent with article checks, a missing-name watchlist and source-linked alerts for the firm to review.',
   industry: 'Legal',
@@ -36,7 +36,7 @@ export const washingtonLawGroupCaseStudy: CaseStudy = {
   ],
   headline: 'An AI Agent That Finds Serious Commercial-Vehicle Crashes for Washington Law Group',
   summary:
-    'Washington Law Group is a personal injury firm that follows serious commercial-vehicle crash reports. FactoryJet built a monitoring workflow that reads published reports, applies the firm’s rules and emails qualifying cases with source links. Extracted names are checked against article text, and unnamed cases stay on a watchlist. The firm reviews the alerts. Support is documented through 12 November 2026; no hours-saved or signed-case result is claimed.',
+    'Washington Law Group (Nonprofit Wrongful Death Advocate on the client’s Clutch review) is a personal injury firm that follows serious commercial-vehicle crash reports. FactoryJet built a monitoring workflow that reads published reports, applies the firm’s rules and emails qualifying cases with source links. Extracted names are checked against article text, and unnamed cases stay on a watchlist. The firm reviews the alerts. Support is documented through 12 November 2026; no hours-saved or signed-case result is claimed.',
   category: 'AI Agents',
   location: 'Washington State, USA',
   heroStats: [
@@ -99,7 +99,17 @@ export const washingtonLawGroupCaseStudy: CaseStudy = {
   publishedDate: '2026-09-29',
   ctaTeaser: 'If your team reads the same sources every day looking for the few that matter, an agent can do the reading and hand you the shortlist.',
   relatedSlugs: ['rdb-travels-cab-booking-website', 'yadav-entrance-automation-website-seo'],
+  testimonial: {
+    quote:
+      'If you’re looking for competent work with a friendly, very responsive team, then this is who you should hire.',
+    author: 'Mike Allahyari',
+    title: 'Owner, Nonprofit Wrongful Death Advocate (Clutch review of this project)',
+  },
   faqs: [
+    {
+      q: 'Where can I read the client’s review of this project?',
+      a: 'On FactoryJet’s Clutch profile (clutch.co/profile/factoryjet-private). Mike Allahyari reviewed this project there as owner of Nonprofit Wrongful Death Advocate, so the review names that organisation rather than Washington Law Group. It is the same accident-detection system described on this page, rated 5.0. Clutch shows the review as not verified.',
+    },
     {
       q: 'Where does the agent find accidents?',
       a: 'Only in published sources. It reads a licensed news API, a public nationwide news index, local publisher news feeds, the California Highway Patrol incident feed and state police newsrooms that publish crash releases. It does not buy crash reports or use driver records. It does not look up anyone\'s address or phone number.',
