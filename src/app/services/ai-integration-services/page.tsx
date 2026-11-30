@@ -75,7 +75,7 @@ export const metadata: Metadata = {
 
 // Freshness signal. Benchmark: 56% of AI-Overview-cited pages carry it.
 // Keep honest: bump when the page's content actually changes.
-const PAGE_MODIFIED = '2026-10-31';
+const PAGE_MODIFIED = '2026-11-30';
 const webPageSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
@@ -160,7 +160,7 @@ const howToSchema = {
       '@type': 'HowToStep',
       position: 5,
       name: 'Stage 5 | Launch & Training',
-      text: 'Your AI solution goes live. We train your team, provide documentation, and offer 30-day post-launch support.',
+      text: 'Your AI solution goes live. We train your team, provide documentation, and fix defects inside the build price for a cover period agreed before work starts.',
     },
   ],
 };
@@ -195,7 +195,7 @@ const INTEGRATION_TYPES = [
     name: 'CRM AI Integration',
     description:
       'We add AI-powered workflows directly inside HubSpot, Salesforce, Pipedrive, or Zoho. Sales reps generate email drafts with one click based on contact history. AI handles lead scoring and summarizes call notes without leaving your CRM.',
-    example: 'Sales reps cut email writing time from 45 min to 8 min per day.',
+    example: 'Example: a follow-up draft appears on the contact record for the rep to edit and send.',
     linkLabel: 'See CRM AI agents',
     linkHref: '/services/crm-ai-agents',
   },
@@ -203,7 +203,7 @@ const INTEGRATION_TYPES = [
     name: 'E-Commerce AI Integration',
     description:
       'We connect AI directly to Shopify, WooCommerce, or BigCommerce. Automatically generate product descriptions and SEO metadata for every new SKU. Analyze customer review sentiment to surface instant buying recommendations.',
-    example: 'Shopify brands see 18–25% higher conversion on AI-written product pages.',
+    example: 'Example: each new SKU gets a description and SEO fields drafted for your team to approve.',
     linkLabel: 'Explore ecommerce solutions',
     linkHref: '/services/ecommerce-development',
   },
@@ -211,7 +211,7 @@ const INTEGRATION_TYPES = [
     name: 'Support Desk AI Integration',
     description:
       'We integrate AI with Zendesk, Intercom, Freshdesk, or Help Scout. Incoming tickets are classified and tagged by topic and urgency before an agent opens them. Draft replies pull verified answers from your documentation.',
-    example: 'Teams report 35% reduction in average handle time per ticket.',
+    example: 'Example: tickets arrive tagged by topic and urgency, with a draft reply attached.',
     linkLabel: 'Explore AI chatbot services',
     linkHref: '/services/ai-chatbot-development',
   },
@@ -219,7 +219,7 @@ const INTEGRATION_TYPES = [
     name: 'Document AI Integration',
     description:
       'Extract structured data from PDFs, scanned forms, contracts, and invoices automatically. Connect document storage in Google Drive or Box directly to QuickBooks and your CRM. Eliminate manual data entry completely.',
-    example: 'Processes 200+ documents per hour vs. 10–15 manually.',
+    example: 'Example: invoice fields land in QuickBooks, with unclear values flagged for a person.',
     linkLabel: 'See AI agent development',
     linkHref: '/services/ai-agent-development',
   },
@@ -227,7 +227,7 @@ const INTEGRATION_TYPES = [
     name: 'Custom App AI Integration',
     description:
       'Embed GPT, Claude or custom fine-tuned models directly into your internal web app or admin panel via REST API. AI features appear as native parts of your existing interface. Your team requires no new logins.',
-    example: 'Most custom integrations go live in 2–3 weeks from kickoff.',
+    example: 'Most single integrations go live in 1–3 weeks from kickoff.',
     linkLabel: 'See web app development',
     linkHref: '/services/web-application-development',
   },
@@ -235,7 +235,7 @@ const INTEGRATION_TYPES = [
     name: 'Database & Analytics AI Integration',
     description:
       'Add natural-language queries to your existing databases. Ask questions in plain English and receive accurate SQL results instantly. Anomaly detection flags unusual revenue or inventory patterns before issues escalate.',
-    example: 'Finance teams catch data anomalies days earlier than before.',
+    example: 'Example: an alert when revenue or stock moves outside the range you set.',
     linkLabel: 'Explore AI SEO & data',
     linkHref: '/services/ai-seo',
   },
@@ -264,22 +264,22 @@ const INTEGRATION_JOURNEY_STAGES: ServiceJourneyStage[] = [
     number: '04',
     title: 'Deploy & Monitor',
     description:
-      'We manage production rollout with quality monitoring dashboards and full prompt libraries. Every client gets a 30-day support window. We also provide clear staff training.',
+      'We manage production rollout with quality monitoring dashboards and full prompt libraries. Defects are fixed inside the build price for a cover period agreed before work starts. We also provide clear staff training.',
   },
 ];
 
 const ROI_STATS = [
   {
-    value: '80%',
-    label: 'reduction in copywriting time after AI product description integration.',
-    microcopy: 'reported by Shopify brand clients.',
-    categoryLabel: 'CONTENT CREATION',
+    value: 'Demo first',
+    label: 'working software on your own data before you sign.',
+    microcopy: 'you see it run before you commit.',
+    categoryLabel: 'BEFORE YOU SIGN',
   },
   {
-    value: '35%',
-    label: 'reduction in support ticket handle time after AI triage integration.',
-    microcopy: 'average across FactoryJet support desk integrations.',
-    categoryLabel: 'SUPPORT EFFICIENCY',
+    value: 'Defect cover',
+    label: 'defects fixed inside the build price for an agreed cover period.',
+    microcopy: 'support after that is optional, with no monthly minimum.',
+    categoryLabel: 'AFTER LAUNCH',
   },
   {
     value: 'Fixed Price',
@@ -301,12 +301,6 @@ const MARKET_STATS = [
     label: 'productivity improvement in tasks where humans work alongside AI vs. without it.',
     microcopy: 'Stanford Human-AI Collaboration Study.',
     categoryLabel: 'PRODUCTIVITY LIFT',
-  },
-  {
-    value: '18%',
-    label: 'average conversion rate improvement on AI-generated product descriptions vs. manual copy.',
-    microcopy: 'Shopify merchant study: FactoryJet client data.',
-    categoryLabel: 'CONVERSION IMPACT',
   },
 ];
 
@@ -377,7 +371,7 @@ const COMPARISON_ROWS = [
     ],
   },
   {
-    feature: '30-day post-launch support.',
+    feature: 'Defects fixed inside the build price.',
     values: [
       <CompareIcon key="fj" kind="yes" />,
       <CompareIcon key="us" kind="partial" />,
@@ -409,7 +403,7 @@ const PRICING_TIERS = [
       'API integration with output validation.',
       'Lightweight monitoring for output quality.',
       'Full integration documentation and code ownership.',
-      '14-day post-launch support window.',
+      'Defects fixed inside the build price for an agreed cover period.',
     ],
     cta: { label: 'Get a Quote', modal: true as const, region: 'us' as const },
   },
@@ -425,8 +419,8 @@ const PRICING_TIERS = [
       'Fine-tuned prompts with A/B testing for best-performing versions.',
       'Human-in-the-loop review flows where needed.',
       'Team training and full prompt library documentation.',
-      '30-day post-launch support window.',
-      'Monthly retainer option for ongoing optimization.',
+      'Defects fixed inside the build price for an agreed cover period.',
+      'Optional support after launch, each change quoted, no monthly minimum.',
     ],
     cta: { label: 'Get a Custom Quote', modal: true as const, region: 'us' as const },
     popular: true,
@@ -440,11 +434,9 @@ const PRICING_TIERS = [
       'Custom LLM fine-tuning on your proprietary content and terminology.',
       'Legacy system and ERP integration.',
       'Private cloud deployment option (no data to third-party model providers).',
-      'HIPAA / SOC 2 pattern-compliant data handling.',
       'Advanced output quality analytics.',
       'Dedicated engineering point of contact.',
-      'SLA-backed response and uptime commitments.',
-      '90-day post-launch support and model improvement window.',
+      'Defects fixed inside the build price for an agreed cover period.',
     ],
     cta: { label: 'Schedule an Enterprise Call', modal: true as const, region: 'us' as const },
   },
@@ -485,7 +477,7 @@ const FAQ_ITEMS = [
     category: 'what-is',
     question: 'Which AI models can you integrate: GPT, Claude, Gemini or others?',
     answer:
-      'We integrate OpenAI GPT models, Anthropic Claude and Google Gemini, and open-weight models such as Mistral and Llama. We pick the model per task and keep it behind your own integration layer, so it can be swapped when a provider retires a version. Selection depends on your goals, budget, and privacy standards. For most businesses, GPT or Claude provides the best mix of speed, accuracy, and value. For regulated environments, we deploy private models that keep all data on your own servers.',
+      'We integrate OpenAI GPT models, Anthropic Claude and Google Gemini, and open-weight models such as Mistral and Llama. We pick the model per task and keep it behind your own integration layer, so it can be swapped when a provider retires a version. Selection depends on your goals, budget, and privacy standards. For most businesses, GPT or Claude provides the best mix of speed, accuracy, and value. For regulated environments, we can run open-weight models on servers you control, and we map where any other service, such as email or logging, sends data.',
   },
 
   /* ── Process & Timeline ── */
@@ -493,7 +485,7 @@ const FAQ_ITEMS = [
     category: 'process',
     question: 'What does the AI integration process look like?',
     answer:
-      'Our process runs in four clear stages. First is Discover: we audit your stack and identify high-value integration points. Second is Design: we map API architecture and prompt engineering. Third is Build: we develop connectors with weekly demos in your actual tools. Fourth is Deploy: we launch with monitoring, full documentation, and 30-day support. Most builds require zero UI changes.',
+      'Our process runs in four clear stages. First is Discover: we audit your stack and identify high-value integration points. Second is Design: we map API architecture and prompt engineering. Third is Build: we develop connectors with weekly demos in your actual tools. Fourth is Deploy: we launch with monitoring, full documentation, and defect cover inside the build price. Most builds require zero UI changes.',
   },
   {
     category: 'process',
@@ -511,7 +503,7 @@ const FAQ_ITEMS = [
     category: 'process',
     question: 'What happens after the AI integration is deployed?',
     answer:
-      'Every build includes a dedicated 30-day post-launch window. We monitor output accuracy, refine prompt instructions, and adapt to vendor API updates. We also provide thorough team training. After 30 days, your team can self-manage easily or retain us for ongoing feature enhancements.',
+      'Defects in the agreed work are fixed inside the build price for a cover period written into your proposal. During that period we monitor output accuracy, refine prompt instructions, adapt to vendor API updates and train your team. After it, support is optional: each change is quoted and approved first, with no monthly minimum, or your team can run it.',
   },
 
   /* ── Pricing & ROI ── */
@@ -519,7 +511,7 @@ const FAQ_ITEMS = [
     category: 'pricing',
     question: 'How much do AI integration services cost?',
     answer:
-      'A first done-for-you AI install for an owner-led business typically costs $4,500 to $25,000, according to a September 2026 market range from consultant Justin McKelvey. Key cost drivers include system count, API complexity, and custom fine-tuning needs. Enterprise integrations with compliance rules and legacy systems are scoped individually. FactoryJet AI integrations are fixed-price and scoped to your build, with the quote fixed upfront and zero hourly billing.',
+      'FactoryJet AI integrations are a fixed price per phase, quoted in writing after a short call, with zero hourly billing. Key cost drivers include system count, API complexity, and custom fine-tuning needs. Enterprise integrations with compliance rules and legacy systems are scoped individually.',
   },
   {
     category: 'pricing',
@@ -531,13 +523,13 @@ const FAQ_ITEMS = [
     category: 'pricing',
     question: 'What is the ROI from AI integration services?',
     answer:
-      'ROI comes from two main sources: hours saved and higher conversion. For example, sales reps using automated email drafts spend 8 minutes daily instead of 45 minutes. E-commerce stores using AI product descriptions report 18–25% higher conversion rates compared to manual copy. Most client builds recover their investment within 60–90 days.',
+      'ROI comes from two main sources: hours saved on repeat work and fewer manual errors. We estimate both for your workflow in the Discover stage, before you commit, so the business case uses your numbers rather than an industry average.',
   },
   {
     category: 'pricing',
     question: 'Are there ongoing costs after the integration is built?',
     answer:
-      'You pay AI model API costs directly to OpenAI, Anthropic, or Google at raw cost with zero agency markup. You can also select an optional monthly retainer for prompt tuning or new connectors. FactoryJet charges zero ongoing platform fees once your project is deployed.',
+      'You pay AI model API costs directly to OpenAI, Anthropic, or Google at raw cost with zero agency markup. Support after launch is optional: each change, such as prompt tuning or a new connector, is quoted and approved first, with no monthly minimum. FactoryJet charges zero ongoing platform fees once your project is deployed.',
   },
 
   /* ── Technical & Security ── */
@@ -589,7 +581,7 @@ const FAQ_ITEMS = [
     category: 'trust',
     question: 'What results have other businesses gotten from FactoryJet AI integrations?',
     answer:
-      'A Shopify brand cut copywriting time by 80% while boosting conversion by 18%. A B2B SaaS client reduced sales email writing time from 45 minutes to 8 minutes daily. A professional firm saved 2–3 hours per document review. We share relevant case studies on our discovery call.',
+      'We have delivered AI and CRM integrations, including HubSpot and Salesforce work, and a live AI agent for a US law firm that checks published news and police sources and emails the firm. We share the cases that match your tools on the discovery call, and we measure results on your own workflow rather than quote averages.',
   },
   {
     category: 'trust',
@@ -601,7 +593,7 @@ const FAQ_ITEMS = [
     category: 'trust',
     question: 'How is FactoryJet different from a large AI development agency?',
     answer:
-      'We provide three distinct advantages. First is pricing: a fixed price paid by milestone, from specialized engineers who have supported US businesses for 12+ years. Second is speed: direct access to the engineers building your solution without account layers. Third is SMB depth: over 500 projects delivered. We understand how to integrate AI inside a 15-person firm effectively.',
+      'We provide three distinct advantages. First is pricing: a fixed price paid by milestone, from specialized engineers who have supported US businesses for 12+ years. Second is speed: direct access to the engineers building your solution without account layers. Third is SMB depth: over 500 businesses served. We understand how to integrate AI inside a 15-person firm effectively.',
   },
   // Added 2026-10-10 from a US buyer search seen in Search Console. Clutch and GoodFirms lines
   // restate help.clutch.co and goodfirms.co as read on 2026-10-09. The 54 of 910 count is from
@@ -736,6 +728,7 @@ export default function AIIntegrationServicesPage() {
 
         {/* ── 2. TRUST STATS ───────────────────────────────────────────────── */}
         <BigThreeTrustBlock
+          variant="statement"
           eyebrow="BY THE NUMBERS"
           headline="500+ businesses. 12 years of building. One goal: your results."
         />
@@ -791,8 +784,8 @@ export default function AIIntegrationServicesPage() {
               <div className="grid grid-cols-3 gap-3" aria-hidden>
                 {[
                   { value: '1–3wk', label: 'To first integration.' },
-                  { value: '4×', label: 'Productivity lift.' },
-                  { value: '60–90d', label: 'Typical payback.' },
+                  { value: 'Fixed', label: 'Price per phase.' },
+                  { value: 'Yours', label: 'Code and accounts.' },
                 ].map((b) => (
                   <div
                     key={b.value}
@@ -963,8 +956,8 @@ export default function AIIntegrationServicesPage() {
         <IndustriesGrid
           variant="cards"
           eyebrow="WHAT WE BUILD"
-          headline="Six AI Integration Categories That Deliver Immediate ROI"
-          lead="These six integration categories deliver the fastest payback for US businesses. We implement each category with custom prompt engineering and clean APIs."
+          headline="Six AI Integration Categories We Build"
+          lead="Six ways AI connects to the tools you already run. We build each one with custom prompt engineering and clean APIs."
           sectors={INTEGRATION_TYPES}
         />
 
@@ -997,7 +990,7 @@ export default function AIIntegrationServicesPage() {
               >
                 Anthropic Claude Tool Use
               </a>
-              . Every connection enforces strict JSON schemas, role permissions, and zero data leakage.
+              . Every connection enforces strict JSON schemas and role permissions, and every request is logged.
             </p>
 
             <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -1091,7 +1084,7 @@ export default function AIIntegrationServicesPage() {
           <PricingTiers
             eyebrow="PRICING"
             headline="Fixed-Price AI Integration. You Own the Code."
-            lead="Three tiers based on the number of systems and complexity of integration. Every tier includes custom prompt engineering, code ownership, and post-launch support."
+            lead="Three tiers based on the number of systems and complexity of integration. Every tier includes custom prompt engineering, code ownership, and defect cover after launch."
             tiers={PRICING_TIERS}
             footnote="AI model API costs go directly to the provider. No FactoryJet platform fees after delivery."
           />
@@ -1139,7 +1132,7 @@ export default function AIIntegrationServicesPage() {
             sub="We will audit your software stack and pinpoint high-value integration opportunities. You get a fixed-price estimate before committing to anything."
             primaryCta={{ label: 'Get a Quote', modal: true, region: 'us' }}
             secondaryCta={{ label: 'See All AI Services', href: '/services' }}
-            objectionHandler="Most integrations pay for themselves within 60–90 days. Free call, fixed price, no hidden fees."
+            objectionHandler="Free call, fixed price per phase, no hidden fees."
           />
         </div>
 

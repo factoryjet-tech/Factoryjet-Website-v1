@@ -49,7 +49,10 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
    - Client names appear in ONE block (section 7) and nowhere else: not in the
      hero, the meta description, the schema or the FAQ. Named with his
      permission that day: Sow Easy, GPSUK, Impulse Branding Solutions, Yadav
-     Entrance Automation. The two QuickBooks projects in progress stay unnamed.
+     Entrance Automation. 2026-11-30: Bhavesh confirmed the QuickBooks
+     Enterprise project is Exaco (live per Bhavesh 15 Nov; nameable anywhere
+     since 29 Oct), so it is named in section 7 only. The QuickBooks Online
+     project stays unnamed.
      Each line restates the public case study or his own words. No results are
      claimed for any of them.
    - No FactoryJet prices. The only dollar figure is the sourced market range
@@ -78,7 +81,7 @@ const PAGE_TITLE = 'ERP AI Agents: Odoo, NetSuite, SAP Business One | FactoryJet
 const PAGE_DESC =
   'We design, build and support AI agents inside Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs. They draft quotes, orders and bookkeeping for approval.';
 const PAGE_PUBLISHED = '2026-10-09';
-const PAGE_MODIFIED = '2026-10-31';
+const PAGE_MODIFIED = '2026-11-30';
 const CHECKED_ON = '9 Oct 2026';
 const OG_IMAGE = 'https://factoryjet.com/og-default.png';
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
@@ -425,7 +428,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     category: 'systems',
     question: 'Do you work with QuickBooks?',
     answer:
-      'Yes. Many smaller distributors keep stock and books in QuickBooks instead of a full ERP. On 9 Oct 2026 we had two Shopify and QuickBooks projects in progress, one on QuickBooks Online and one on QuickBooks Enterprise. Our Shopify QuickBooks integration page covers which system keeps what.',
+      'Yes. Many smaller distributors keep stock and books in QuickBooks instead of a full ERP. One Shopify store we built is connected to QuickBooks Enterprise and live, and a Shopify and QuickBooks Online build is in progress. Our Shopify QuickBooks integration page covers which system keeps what.',
   },
   // ── What the agent does ──────────────────────────────────────────
   {
@@ -754,9 +757,9 @@ const WORK: ReadonlyArray<{ who: string; kind: string; what: string; href: strin
     span: 'lg:col-span-7',
   },
   {
-    who: 'Two QuickBooks projects, unnamed',
-    kind: 'Shopify · QuickBooks Online and Enterprise',
-    what: 'In progress on 9 Oct 2026: one Shopify store joined to QuickBooks Online, and one joined to QuickBooks Enterprise, the desktop edition. We cannot name either client yet.',
+    who: 'Exaco (European Garden)',
+    kind: 'Shopify · QuickBooks Enterprise · live',
+    what: 'A new Shopify store connected to QuickBooks Enterprise, the desktop edition. The store and the QuickBooks link are both live. This is integration work, not an AI agent. A second Shopify and QuickBooks Online build is in progress and stays unnamed.',
     href: '/services/shopify-quickbooks-integration',
     cta: 'See how that work is done',
     span: 'lg:col-span-5',

@@ -40,7 +40,7 @@ const CANONICAL_URL = 'https://factoryjet.com/how-we-work';
 const PAGE_TITLE = 'How We Work: Demo First, Fixed Price per Phase | FactoryJet';
 const PAGE_DESC =
   'How a FactoryJet project runs: a scoping call, working software on your own data before you sign, a fixed price per phase, defect cover and no monthly minimum.';
-const PAGE_MODIFIED = '2026-11-13';
+const PAGE_MODIFIED = '2026-11-30';
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
 
 export const metadata: Metadata = {
@@ -125,7 +125,7 @@ const DATA_PRACTICES = [
   { t: 'Demo samples on your terms', d: 'The demo runs on a few of your real records. Remove names and personal details first if you prefer; the demo still shows what the software does.' },
   { t: 'Accounts in your name', d: 'Your store, ERP, AI and hosting accounts stay yours. The code lives in your repository from day one, so access to it never depends on us.' },
   { t: 'Access limited to each step', d: 'Workflows connect with API credentials limited to what each step needs, and no credentials are stored in plain text.' },
-  { t: 'Data can stay where it has to', d: 'For medical and financial teams we can run self-hosted n8n inside your own infrastructure, so the data never leaves it. AI builds can be hosted in UK or EU cloud regions.' },
+  { t: 'Data can stay where it has to', d: 'For medical and financial teams we can run self-hosted n8n inside your own infrastructure, so the workflow runs there. We map every other service the data passes through, such as the AI model, email or logging, and agree each one with you. AI builds can be hosted in UK or EU cloud regions.' },
   { t: 'A person approves the output', d: 'On most of our builds the agent drafts the record, such as a sales order, a bill or a quote, and a person on your team approves it.' },
   { t: 'Health businesses', d: 'For clinics and other health businesses we scope which pages and forms handle patient information before we quote. Your practice remains the covered entity responsible for HIPAA compliance.' },
 ];

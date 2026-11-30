@@ -293,13 +293,13 @@ const LeadFormInline: React.FC<LeadFormInlineProps> = ({
         </fieldset>
 
         <div>
-          <label className="block text-sm font-medium text-slate-700 mb-2">What do you need?</label>
-          <div className="flex flex-wrap gap-2">
+          <p id={`${source}-service-label`} className="block text-sm font-medium text-slate-700 mb-2">What do you need?</p>
+          <div role="group" aria-labelledby={`${source}-service-label`} className="flex flex-wrap gap-2">
             {SERVICES.map((s) => {
               const selected = service === s;
               return (
                 <button
-                  key={s} type="button"
+                  key={s} type="button" aria-pressed={selected}
                   onClick={() => { setService(s); trackServiceSelection(s.toLowerCase(), s); }}
                   className={`px-4 py-2 rounded-full text-sm font-medium border transition-all ${
                     selected
@@ -322,15 +322,15 @@ const LeadFormInline: React.FC<LeadFormInlineProps> = ({
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-sm font-medium text-slate-700 mb-1.5">Full name *</label>
-            <input ref={nameRef} type="text" name="name" value={name}
+            <label htmlFor={`${source}-name`} className="block text-sm font-medium text-slate-700 mb-1.5">Full name *</label>
+            <input ref={nameRef} id={`${source}-name`} type="text" name="name" value={name}
               onChange={(e) => { setName(e.target.value); clearInvalid('name'); }}
               placeholder="Jane Doe" required autoComplete="name" aria-invalid={invalid === 'name' || undefined}
               className={`${inputCls} ${invalid === 'name' ? '!border-red-600' : ''}`} />
           </div>
           <div>
-            <label className="block text-sm font-medium text-slate-700 mb-1.5">Email address *</label>
-            <input ref={emailRef} type="email" name="email" value={email}
+            <label htmlFor={`${source}-email`} className="block text-sm font-medium text-slate-700 mb-1.5">Email address *</label>
+            <input ref={emailRef} id={`${source}-email`} type="email" name="email" value={email}
               onChange={(e) => { setEmail(e.target.value); clearInvalid('email'); }}
               placeholder="jane@company.com" required autoComplete="email" aria-invalid={invalid === 'email' || undefined}
               className={`${inputCls} ${invalid === 'email' ? '!border-red-600' : ''}`} />
@@ -355,10 +355,10 @@ const LeadFormInline: React.FC<LeadFormInlineProps> = ({
         </div>
 
         <div>
-          <label className="block text-sm font-medium text-slate-700 mb-1.5">
+          <label htmlFor={`${source}-message`} className="block text-sm font-medium text-slate-700 mb-1.5">
             Anything we should know? <span className="text-slate-500 font-normal">(optional)</span>
           </label>
-          <textarea name="message" value={message} onChange={(e) => setMessage(e.target.value)} rows={4}
+          <textarea id={`${source}-message`} name="message" value={message} onChange={(e) => setMessage(e.target.value)} rows={4}
             placeholder="Example: We sell on Shopify and use QuickBooks. We want orders to sync without retyping."
             className={`${inputCls} resize-none`} />
         </div>

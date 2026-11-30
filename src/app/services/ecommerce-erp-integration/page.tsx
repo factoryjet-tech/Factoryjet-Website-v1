@@ -43,6 +43,10 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
      Each line restates that client's own case study in src/data/case-studies.
      Add no metric or scope that the case study does not state. Do not say
      where Sow Easy is based.
+   * 2026-11-30: Exaco added (Bhavesh: nameable anywhere 29 Oct, Shopify store
+     and QuickBooks Enterprise link both live 15 Nov, and confirmed it is the
+     QuickBooks Enterprise project on 30 Nov). GroFresh restates its public
+     case study (ERPNext implementation). No metric for either.
    * Nothing here says FactoryJet is a partner of any ERP maker or platform.
    * The owner map is the starting map FactoryJet proposes on a scoping call.
      Do not harden it into a statistic about what "most" stores do.
@@ -60,7 +64,7 @@ const PAGE_TITLE = 'Ecommerce ERP Integration Services | FactoryJet';
 const PAGE_DESC =
   'Ecommerce ERP integration for Shopify, BigCommerce, WooCommerce and Adobe Commerce stores on QuickBooks, NetSuite, Odoo, SAP Business One or ERPNext.';
 const PAGE_PUBLISHED = '2026-10-11';
-const PAGE_MODIFIED = '2026-11-25';
+const PAGE_MODIFIED = '2026-11-30';
 const CHECKED_ON = '11 Oct 2026';
 const OG_IMAGE = 'https://factoryjet.com/og-default.png';
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
@@ -1570,28 +1574,46 @@ export default function EcommerceErpIntegrationPage() {
                 <ul className="mt-4 grid gap-3">
                   {[
                     {
+                      href: '/services/shopify-quickbooks-integration',
+                      tag: 'Shopify + QuickBooks Enterprise · Live',
+                      name: 'Exaco',
+                      body: 'A new Shopify store for the European Garden brand, connected to QuickBooks Enterprise. The store and the QuickBooks link are both live.',
+                      cta: 'See the QuickBooks work',
+                    },
+                    {
+                      href: '/case-studies/grofresh-manufacturing-erp',
+                      tag: 'ERPNext implementation · Delivered',
+                      name: 'GroFresh Agro',
+                      body: 'A food processing manufacturer moved from Tally and spreadsheets to ERPNext, from raw material sourcing to dispatch, with batch tracking and lot traceability.',
+                      cta: 'Read the case study',
+                    },
+                    {
                       href: '/case-studies/sow-easy-distributor-portal',
                       tag: 'Odoo to WooCommerce · Build in progress',
                       name: 'Sow Easy',
                       body: 'A WooCommerce trade store that reads stock, pricing and SKUs from Odoo, with trade ordering. The store and the Odoo link are being tested on staging, and launch is still ahead.',
+                      cta: 'Read the case study',
                     },
                     {
                       href: '/case-studies/gpsuk-promotional-products',
                       tag: 'Trade storefront · Live',
                       name: 'GPSUK',
                       body: 'A Commerceflo trade storefront where business buyers log in, see their own account pricing and move from quote to order without retyping.',
+                      cta: 'Read the case study',
                     },
                     {
                       href: '/case-studies/yadav-entrance-automation-website-seo',
                       tag: 'Product catalog site · Live',
                       name: 'Yadav Entrance Automation',
                       body: 'A hand-built website with a page per product, and specifications and FAQs on each, for a maker of high speed doors, rolling shutters and dock levellers.',
+                      cta: 'Read the case study',
                     },
                     {
                       href: '/case-studies/impulse-branding-migration',
                       tag: 'Website, SEO and AI search',
                       name: 'Impulse Branding Solutions',
                       body: 'A Next.js website for a commercial signage and fit-out company, with service, sector and project pages buyers can check. We run its ongoing SEO and AI search work.',
+                      cta: 'Read the case study',
                     },
                   ].map((w) => (
                     <li key={w.href}>
@@ -1603,7 +1625,7 @@ export default function EcommerceErpIntegrationPage() {
                         <span className="mt-2 font-fj-display text-lg font-semibold text-fj-ink">{w.name}</span>
                         <span className="mt-1.5 font-fj-body text-[15px] leading-relaxed text-fj-neutral-600">{w.body}</span>
                         <span className="mt-3 inline-flex items-center gap-2 font-fj-body text-sm font-semibold text-fj-ink group-hover:text-[#B23E13]">
-                          Read the case study
+                          {w.cta}
                           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true" className="h-4 w-4">
                             <path d="M5 12h14M13 6l6 6-6 6" strokeLinecap="round" strokeLinejoin="round" />
                           </svg>

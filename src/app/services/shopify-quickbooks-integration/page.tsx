@@ -41,6 +41,11 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
      Shopify to QuickBooks Online, one Shopify to QuickBooks Enterprise) with
      no client name, no trade or industry and no results. They sit in the one
      "Current projects" block. Do not add detail beyond what is there.
+   - 2026-11-30: Bhavesh confirmed the QuickBooks Enterprise project is Exaco
+     (European Garden). Exaco may be named anywhere (approved 29 Oct 2026),
+     logos and screens approved 13 Nov, store and QuickBooks Enterprise link
+     both live per Bhavesh 15 Nov. No sync cadence, error rate or result
+     figures. The QuickBooks Online project stays unnamed.
    - No FactoryJet prices. The only dollar figures are a third-party app's list
      price and a sourced market rate, both inside the one cost FAQ answer.
    - "QuickBooks is most often the master for items, stock and prices" is how
@@ -58,7 +63,7 @@ const PAGE_TITLE = 'Shopify QuickBooks Integration Services | FactoryJet';
 const PAGE_DESC =
   'Shopify QuickBooks integration for Online, Desktop and Enterprise. Keep items, stock and prices in step, with orders, fees and payouts in your books.';
 const PAGE_PUBLISHED = '2026-10-08';
-const PAGE_MODIFIED = '2026-10-31';
+const PAGE_MODIFIED = '2026-11-30';
 const CHECKED_ON = '8 Oct 2026';
 const OG_IMAGE = 'https://factoryjet.com/og-default.png';
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
@@ -1179,22 +1184,46 @@ export default function ShopifyQuickBooksIntegrationPage() {
                 <ul className="mt-4 grid gap-3">
                   {[
                     {
+                      tag: 'Exaco · Shopify + QuickBooks Enterprise · Live',
+                      body: 'A new Shopify store for the European Garden brand, connected to QuickBooks Enterprise. Orders, refunds and payouts post to the right accounts. The store and the QuickBooks link are both live.',
+                      img: '/clients/screens/european-garden.webp',
+                      alt: 'European Garden Shopify store homepage, built for Exaco',
+                      href: 'https://europeangarden.com',
+                    },
+                    {
                       tag: 'Shopify to QuickBooks Online · In progress',
                       body: 'Orders, refunds and payouts from a Shopify store posting to the right accounts in QuickBooks Online.',
                     },
-                    {
-                      tag: 'Shopify to QuickBooks Enterprise · In progress',
-                      body: 'Orders, refunds and payouts from a Shopify store posting to the right accounts in QuickBooks Enterprise.',
-                    },
                   ].map((w) => (
                     <li key={w.tag} className="rounded-2xl border border-fj-neutral-200 bg-white p-5">
+                      {'img' in w && w.img ? (
+                        <img
+                          src={w.img}
+                          alt={w.alt}
+                          width={1200}
+                          height={750}
+                          loading="lazy"
+                          decoding="async"
+                          className="mb-4 h-40 w-full rounded-xl border border-fj-neutral-200 object-cover object-top"
+                        />
+                      ) : null}
                       <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13]">{w.tag}</p>
                       <p className="mt-2 font-fj-body text-[15px] leading-relaxed text-fj-neutral-600">{w.body}</p>
+                      {'href' in w && w.href ? (
+                        <a
+                          href={w.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="mt-2 inline-block font-fj-body text-sm font-semibold text-[#B23E13] underline underline-offset-2"
+                        >
+                          See the live store
+                        </a>
+                      ) : null}
                     </li>
                   ))}
                 </ul>
                 <p className="mt-4 font-fj-body text-sm leading-relaxed text-fj-neutral-600">
-                  Both builds are under way, so neither client is named and no results are reported yet.
+                  The QuickBooks Online build is under way, so that client is not named. We publish no result figures for either project.
                 </p>
                 <p className="mt-6 font-fj-body text-[15px] leading-relaxed text-fj-neutral-600">
                   Outgrowing QuickBooks? Our{' '}

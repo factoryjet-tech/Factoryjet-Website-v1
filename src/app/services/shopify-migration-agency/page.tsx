@@ -13,33 +13,33 @@ import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 import { twinAlternates } from '@/data/hreflangMap';
 import '@/components/v2/PlatformPage.css';
 
-const PAGE_MODIFIED = '2026-10-31';
+const PAGE_MODIFIED = '2026-11-30';
 const CANONICAL = 'https://factoryjet.com/services/shopify-migration-agency';
 
 export const metadata: Metadata = {
-  title: 'Shopify Migration Agency | Zero-Downtime | FactoryJet.',
-  description: 'Shopify migration agency. Zero-downtime replatforming from Magento, WooCommerce and BigCommerce to Shopify Plus, with every old URL redirected and checked.',
+  title: 'Shopify Migration Agency | Data Checks and Cutover | FactoryJet.',
+  description: 'Shopify migration agency. Replatforming from Magento, WooCommerce and BigCommerce to Shopify or Shopify Plus, with data reconciled and every old URL redirected and checked.',
   alternates: { canonical: CANONICAL, languages: twinAlternates['shopify-migration'] },
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',
-    title: 'Shopify Migration Agency | Zero-Downtime Replatforming | FactoryJet.',
-    description: 'Shopify migration agency. Zero-downtime replatforming from Magento, WooCommerce and BigCommerce to Shopify Plus, with every old URL redirected and checked.',
+    title: 'Shopify Migration Agency | Data Checks and Cutover | FactoryJet.',
+    description: 'Shopify migration agency. Replatforming from Magento, WooCommerce and BigCommerce to Shopify or Shopify Plus, with data reconciled and every old URL redirected and checked.',
     url: CANONICAL,
     images: [
       {
         url: 'https://factoryjet.com/images/us/shopify-migration/hero-migration-engineer-progress-bars.webp',
         width: 1024,
         height: 1024,
-        alt: 'Enterprise Shopify Plus Migration Engineering Dashboard',
+        alt: 'Shopify migration engineering dashboard',
       },
     ],
     locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Shopify Migration Agency | Zero-Downtime Replatforming | FactoryJet.',
-    description: 'Shopify migration agency. Zero-downtime replatforming from Magento, WooCommerce and BigCommerce to Shopify Plus, with every old URL redirected and checked.',
+    title: 'Shopify Migration Agency | Data Checks and Cutover | FactoryJet.',
+    description: 'Shopify migration agency. Replatforming from Magento, WooCommerce and BigCommerce to Shopify or Shopify Plus, with data reconciled and every old URL redirected and checked.',
     images: ['https://factoryjet.com/images/us/shopify-migration/hero-migration-engineer-progress-bars.webp'],
   },
 };
@@ -84,8 +84,8 @@ const MIGRATION_PLATFORMS = [
     link: '/replatforming/salesforce-commerce-cloud-to-shopify-plus',
     badge: 'Global Enterprise Scale',
     pain: 'Brands face steep percentage-of-GMV licensing fees and proprietary vendor lock-in. Multi-month developer onboarding cycles stall product releases.',
-    solution: 'We migrate multi-location catalogs to Shopify Plus Markets and modern Next.js frontends. Brands save over $300,000 annually in licensing and hosting fees.',
-    keyStats: ['Save $300k+/yr licensing.', 'Modern React/Next.js stack.', 'Rapid sprint cadence.'],
+    solution: 'We migrate multi-location catalogs to Shopify Plus Markets and modern Next.js frontends.',
+    keyStats: ['Hosting run by Shopify.', 'Modern React/Next.js stack.', 'Rapid sprint cadence.'],
   },
   {
     name: 'Custom PHP / Laravel / Rails',
@@ -119,7 +119,7 @@ const MIGRATION_PLATFORMS = [
 const MIGRATION_DATA_PROTOCOLS = [
   {
     title: '100,000+ SKU Catalog & Metafields ETL.',
-    desc: 'We map complex legacy databases directly into Shopify variants. We convert custom attributes into structured Metafields with zero data corruption.',
+    desc: 'We map complex legacy databases directly into Shopify variants. We convert custom attributes into structured Metafields and check the converted values against the source.',
     points: ['Variant attribute preservation.', 'Media asset CDN transfer.', 'Custom metadata schema mapping.'],
   },
   {
@@ -130,12 +130,12 @@ const MIGRATION_DATA_PROTOCOLS = [
   {
     title: 'Historical Orders, Invoices & Tax Reconciliation.',
     desc: 'We import past orders, line items, and refund records into Shopify Plus. This ensures smooth customer service and accurate ERP financial reporting.',
-    points: ['100% order history retention.', 'Financial settlement checks.', 'ERP & accounting sync continuity.'],
+    points: ['Order counts and totals reconciled against the source.', 'Financial settlement checks.', 'ERP & accounting sync continuity.'],
   },
   {
     title: '1:1 301 URL Redirect Mapping & SEO Shield.',
     desc: 'Every legacy URL maps to Shopify with strict 301 redirects. This preserves backlinks, domain authority, and search traffic.',
-    points: ['Zero 404 crawl errors.', 'Google Search Console sync.', 'Backlink juice preservation.'],
+    points: ['Crawl check for 404s after launch.', 'Google Search Console sync.', 'Backlink juice preservation.'],
   },
 ];
 
@@ -173,7 +173,7 @@ const ENTERPRISE_ETL_DATA = [
     source: 'Legacy url_rewrite tables, historical XML sitemaps, Google Search Console indexed URL inventory.',
     destination: 'Cloudflare Edge Worker 301 Redirect Rules & Shopify URL Redirect API.',
     transformation: 'We map legacy paths to Shopify URLs via regex. We strip query strings and old file extensions.',
-    validation: 'Automated crawl checks verify 301 statuses. Every link lands with zero redirect loops.',
+    validation: 'Automated crawl checks verify 301 statuses. Redirect loops and chains are flagged and fixed.',
   },
 ];
 
@@ -219,7 +219,7 @@ const MIGRATION_ROADMAP = [
       'Historical order records and invoice data. Full financial settlement settlement.',
       'Customer profile migration. Sign-in by email code, plus the pre-launch customer email.',
       'Subscription contract migration. Recharge, Skio, or native Shopify Subscriptions.',
-      'Loyalty points and reward balances transferred. Zero customer balance loss.',
+      'Loyalty points and reward balances transferred. Balances checked before and after cutover.',
     ],
   },
   {
@@ -229,7 +229,7 @@ const MIGRATION_ROADMAP = [
     deliverables: [
       '1:1 301 permanent redirect map uploaded. Validated across staging edge proxies.',
       'Deep JSON-LD Schema.org graphs. Product, AggregateOffer, BreadcrumbList, Organization.',
-      'Core Web Vitals lab and field validation. Guaranteed 95+ mobile performance score.',
+      'Core Web Vitals lab and field validation before launch.',
       'Pre-launch Google Search Console URL inspection. Crawler simulation testing.',
     ],
   },
@@ -245,14 +245,14 @@ const MIGRATION_ROADMAP = [
     ],
   },
   {
-    phase: 'Phase 7: Zero-Downtime DNS Cutover & Hypercare War Room.',
+    phase: 'Phase 7: DNS Cutover & Post-Launch Monitoring.',
     timeline: 'Launch Day & Post-Launch.',
-    desc: 'We execute live cutovers using Cloudflare Edge routing. Delta order syncing runs smoothly. We provide 30 days of dedicated engineering hypercare.',
+    desc: 'We execute live cutovers using Cloudflare Edge routing. Delta order syncing runs smoothly. Defects are fixed inside the build price for a cover period agreed before work starts.',
     deliverables: [
       'Delta sync of orders and customers. Captures records during the final cutover window.',
-      'Zero-downtime DNS switchover. Live transaction settlement and webhook monitoring.',
+      'Planned DNS switchover with order sync. Live transaction settlement and webhook monitoring.',
       'Immediate post-launch search crawler indexing monitoring and 404 error log scanning.',
-      '30-day dedicated post-launch hypercare engineering retainer with guaranteed SLA response times.',
+      'Defects fixed inside the build price for an agreed cover period; further support optional, with no monthly minimum.',
     ],
   },
 ];
@@ -264,7 +264,7 @@ const FAQS = [
   },
   {
     question: "How do you prevent 404 errors during migration?",
-    answer: "We crawl every URL indexed by search engines and historical server logs. Then we build a full 1:1 redirect map. Redirects run at the edge via Cloudflare Workers and Shopify native rules. Shoppers land directly on destination pages with zero 404 errors.",
+    answer: "We crawl every URL indexed by search engines and historical server logs. Then we build a full 1:1 redirect map. Redirects run at the edge via Cloudflare Workers and Shopify native rules. After launch we crawl again and fix any URL that returns a 404.",
   },
   {
     question: "What happens to our historical order records and invoices?",
@@ -276,11 +276,11 @@ const FAQS = [
   },
   {
     question: "What happens to customer loyalty points and store credit during migration?",
-    answer: "We extract loyalty points and tier statuses. Store credit ledgers transfer cleanly. Then we import balances directly into your new loyalty app on Shopify Plus. Customers retain every dollar of credit.",
+    answer: "We extract loyalty points and tier statuses. Store credit ledgers transfer cleanly. Then we import balances directly into your new loyalty app on Shopify Plus. We check every balance against the old system before and after cutover.",
   },
   {
     question: "Will our store experience any downtime during the platform migration?",
-    answer: "No. Your current store remains live and takes orders normally throughout development. We build and test everything on private staging servers. During cutover, we sync delta orders. We switch DNS in minutes with zero downtime.",
+    answer: "Your current store stays live and takes orders throughout development. We build and test everything on private staging servers. At cutover we switch DNS and run a delta sync that copies any orders placed on the old store during the switch into Shopify, so none are missed.",
   },
   {
     question: "How do you handle orders placed on the old store right before DNS cutover?",
@@ -328,7 +328,7 @@ const FAQS = [
   },
   {
     question: 'What makes custom ETL migration safer than Cart2Cart?',
-    answer: "Generic migration apps use rigid field mappings. They often corrupt variant sets and truncate metafields. We write custom ETL scripts tailored to your database schema. This guarantees full data accuracy.",
+    answer: "Generic migration apps use rigid field mappings. They often corrupt variant sets and truncate metafields. We write custom ETL scripts tailored to your database schema. We then reconcile record counts and totals against the source before launch.",
   },
   {
     question: "How do you audit and verify that 100% of URLs are correctly 301 redirected?",
@@ -336,7 +336,7 @@ const FAQS = [
   },
   {
     question: "What post-launch support is provided after migration cutover?",
-    answer: "Every migration project includes 30 days of dedicated hypercare support. We monitor server logs and Google indexing. We verify ERP sync health. Your store operates smoothly with senior engineer support.",
+    answer: "Defects in the agreed work are fixed inside the build price for a cover period written into your proposal. During that period we monitor server logs, Google indexing and ERP sync health. After it, support is optional: each change is quoted and approved first, with no monthly minimum.",
   },
 ];
 
@@ -346,9 +346,9 @@ const migrationPageSchema = {
     {
       '@type': 'Service',
       '@id': `${CANONICAL}#service`,
-      name: 'Enterprise Shopify Migration & Replatforming Services',
+      name: 'Shopify Migration & Replatforming Services',
       description:
-        'Enterprise Shopify Plus migration agency specializing in zero-downtime database ETL replatforming from Magento, WooCommerce, BigCommerce, and Salesforce to Shopify Plus, with every historical URL mapped to a 301 redirect.',
+        'Shopify migration agency for database ETL replatforming from Magento, WooCommerce, BigCommerce, and Salesforce to Shopify or Shopify Plus, with every historical URL mapped to a 301 redirect and checked.',
       provider: { '@type': 'Organization', '@id': 'https://factoryjet.com/#organization', name: 'FactoryJet', url: 'https://factoryjet.com' },
       serviceType: 'E-Commerce Development',
       areaServed: [
@@ -361,8 +361,8 @@ const migrationPageSchema = {
       '@type': 'WebPage',
       '@id': CANONICAL,
       url: CANONICAL,
-      name: 'Shopify Migration Agency | Zero-Downtime Replatforming | FactoryJet',
-      description: 'Shopify migration agency. Zero-downtime replatforming from Magento, WooCommerce and BigCommerce to Shopify Plus, with every old URL redirected and checked.',
+      name: 'Shopify Migration Agency | Data Checks and Cutover | FactoryJet',
+      description: 'Shopify migration agency. Replatforming from Magento, WooCommerce and BigCommerce to Shopify or Shopify Plus, with data reconciled and every old URL redirected and checked.',
       datePublished: '2026-01-15',
       dateModified: PAGE_MODIFIED,
       inLanguage: 'en-US',
@@ -405,13 +405,13 @@ export default function ShopifyMigrationPage() {
         <section className="pp-hero">
           <div className="pp-hero-badge">
             <span className="pp-pulse-dot" />
-            ENTERPRISE REPLATFORMING &amp; DATA MIGRATION
+            REPLATFORMING &amp; DATA MIGRATION
           </div>
           <h1 className="pp-hero-title">
-            Enterprise Shopify Migration Agency: Zero Downtime. Every Old URL Redirected.
+            Shopify Migration Agency: Checked Data, Planned Cutover, Every Old URL Redirected.
           </h1>
           <p className="pp-hero-sub">
-            Migrate your store from Magento, WooCommerce, BigCommerce, or Salesforce to Shopify Plus. We run automated database ETL. We move customer accounts and map 301 redirects. ERPs sync with zero downtime and full data integrity.
+            Migrate your store from Magento, WooCommerce, BigCommerce, or Salesforce to Shopify or Shopify Plus. We run automated database ETL. We move customer accounts and map 301 redirects. Your current store keeps taking orders while we build, and orders placed during the switch are synced across.
           </p>
 
           <div className="pp-hero-ctas" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1.25rem', width: '100%', maxWidth: '580px', margin: '0 auto' }}>
@@ -467,7 +467,7 @@ export default function ShopifyMigrationPage() {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '2rem', color: '#cbd5e1', lineHeight: '1.8', fontSize: '1.05rem' }}>
               <div>
                 <p style={{ marginBottom: '1.25rem' }}>
-                  Replatforming projects often go wrong after launch. Search traffic falls when old URLs break. Customers who were never told how to sign in get locked out. Missing order records paralyze customer support. Unplanned launch downtime costs hundreds of thousands in lost revenue.
+                  Replatforming projects often go wrong after launch. Search traffic falls when old URLs break. Customers who were never told how to sign in get locked out. Missing order records paralyze customer support. Unplanned launch downtime loses orders.
                 </p>
                 <p>
                   These failures stem from flawed migration engineering, not the destination platform. Many agencies rely on generic migration apps or unverified CSV exports. These tools truncate custom product metafields. They break parent-child variant links and fail to map complex URL hierarchies. Before you shortlist a partner, you can{' '}
@@ -483,7 +483,7 @@ export default function ShopifyMigrationPage() {
                   <strong>FactoryJet treats replatforming as a disciplined software engineering process.</strong> We build custom, auditable database ETL pipelines in Python and Node.js. Our scripts extract raw data from legacy MySQL, PostgreSQL, or Oracle databases. We sanitize attributes and load records cleanly via Shopify Plus GraphQL APIs.
                 </p>
                 <p>
-                  We set up <strong>sign-in by email code</strong> and tell customers how it works before launch. We validate 1:1 301 redirects at the edge. Coverage reaches 100% of historical URLs. We run live delta sync during cutover. This guarantees zero downtime and protects search rankings.
+                  We set up <strong>sign-in by email code</strong> and tell customers how it works before launch. We validate 1:1 301 redirects at the edge. We check redirect coverage against the full list of historical URLs. We run live delta sync during cutover so orders placed during the switch are not lost.
                 </p>
                 <p style={{ marginTop: '1.25rem' }}>
                   When the move also needs a new storefront, our{' '}
@@ -535,14 +535,14 @@ export default function ShopifyMigrationPage() {
           </div>
         </section>
 
-        {/* 4 PILLARS OF ZERO DATA LOSS */}
+        {/* 4 PILLARS OF DATA INTEGRITY */}
         <section id="migration-protocols" className="pp-section" style={{ background: '#090d16' }}>
           <div className="pp-container">
             <div className="pp-section-header">
-              <span className="pp-badge">ZERO DATA LOSS ARCHITECTURE.</span>
-              <h2 className="pp-section-title">The 4 Pillars of Enterprise Migration Integrity.</h2>
+              <span className="pp-badge">DATA CHECKS AT EVERY STEP.</span>
+              <h2 className="pp-section-title">The 4 Pillars of Migration Data Integrity.</h2>
               <p className="pp-section-sub">
-                How our team guarantees data integrity. Complete continuity during high-volume replatforming.
+                How our team checks data integrity. Complete continuity during high-volume replatforming.
               </p>
             </div>
 
@@ -631,7 +631,7 @@ export default function ShopifyMigrationPage() {
               <span className="pp-badge">SPRINT METHODOLOGY.</span>
               <h2 className="pp-section-title">The 10-Week Enterprise Replatforming Sprint Roadmap.</h2>
               <p className="pp-section-sub">
-                A milestone-driven migration process. Designed for complete transparency, data checks, and zero launch risk.
+                A milestone-driven migration process. Designed for complete transparency, data checks, and a planned launch.
               </p>
             </div>
 
@@ -679,7 +679,7 @@ export default function ShopifyMigrationPage() {
             <div className="pp-section-header" style={{ marginBottom: '1.5rem' }}>
               <span className="pp-badge">US REGIONAL COVERAGE.</span>
               <h2 className="pp-section-title" style={{ fontSize: '1.5rem' }}>
-                Local E-Commerce Engineering Teams Across Major US Markets
+                Ecommerce Development by US City
               </h2>
             </div>
             <EcommerceCityLinksUS currentCity="" />

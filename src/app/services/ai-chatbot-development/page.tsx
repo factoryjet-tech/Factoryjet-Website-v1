@@ -75,7 +75,7 @@ export const metadata: Metadata = {
 
 // Freshness signal. Benchmark: 56% of AI-Overview-cited pages carry it.
 // Keep honest: bump when the page's content actually changes.
-const PAGE_MODIFIED = '2026-10-11';
+const PAGE_MODIFIED = '2026-11-30';
 const webPageSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
@@ -160,7 +160,7 @@ const howToSchema = {
       '@type': 'HowToStep',
       position: 5,
       name: 'Stage 5 | Launch & Training',
-      text: 'Your AI solution goes live. We train your team, provide documentation, and offer 30-day post-launch support.',
+      text: 'Your AI solution goes live. We train your team, provide documentation, and fix defects inside the build price for a cover period agreed before work starts.',
     },
   ],
 };
@@ -195,7 +195,7 @@ const CHATBOT_TYPES = [
     name: 'Customer Support Chatbot',
     description:
       'Handles your top 60–70% of support questions automatically. Pulls live order data, return policies, and product specs. Routes complex queries to human agents with full conversation history.',
-    example: 'Avg. 68% ticket deflection in the first 30 days.',
+    example: 'Example: an order question is answered from live store data, and anything unclear goes to a person.',
     linkLabel: 'See how it works',
     linkHref: '/contact',
   },
@@ -203,7 +203,7 @@ const CHATBOT_TYPES = [
     name: 'Lead Generation Chatbot',
     description:
       'Engages website visitors the moment they land. Qualifies prospects with smart interactive questions. Collects contact details and books meetings directly into your calendar.',
-    example: '2–5× more qualified leads captured vs. a static contact form.',
+    example: 'Example: a visitor answers two questions and books a call straight into your calendar.',
     linkLabel: 'Start a conversation',
     linkHref: '/contact',
   },
@@ -211,7 +211,7 @@ const CHATBOT_TYPES = [
     name: 'E-Commerce Chatbot',
     description:
       'Connects directly to your Shopify or WooCommerce store. Answers product inquiries and tracks orders in real time. Handles return requests without human intervention.',
-    example: 'Shopify clients report 35% fewer "where\'s my order?" emails.',
+    example: 'Example: "where\'s my order?" is answered with the live tracking status.',
     linkLabel: 'See pricing',
     linkHref: '#pricing',
   },
@@ -219,7 +219,7 @@ const CHATBOT_TYPES = [
     name: 'Appointment Booking Chatbot',
     description:
       'Checks real-time calendar availability and qualifies prospects. Confirms appointments automatically without email delays. Connects with Google Calendar, Calendly, and Acuity.',
-    example: 'Healthcare and service businesses fill 25–40% more off-hours slots.',
+    example: 'Example: an after-hours request is checked against your calendar and confirmed.',
     linkLabel: 'Book a strategy call',
     linkHref: '/contact',
   },
@@ -227,7 +227,7 @@ const CHATBOT_TYPES = [
     name: 'Internal Knowledge Chatbot',
     description:
       'Trained on your SOPs, company handbooks, and internal documentation. Answers employee questions instantly from verified company knowledge. Cuts team onboarding time significantly.',
-    example: 'Teams reclaim 4–6 hours/week on internal "where do I find X?" questions.',
+    example: 'Example: "where do I find X?" is answered from your own handbook, with the source linked.',
     linkLabel: 'Learn more',
     linkHref: '/contact',
   },
@@ -270,16 +270,16 @@ const CHATBOT_JOURNEY_STAGES: ServiceJourneyStage[] = [
     number: '05',
     title: 'Deploy & Train',
     description:
-      'Live launch with monitoring, a conversation dashboard, and a recorded training session for your team. 30-day post-launch support included. Your code, your data, your call on what happens next.',
+      'Live launch with monitoring, a conversation dashboard, and a recorded training session for your team. Defects are fixed inside the build price for an agreed cover period. Your code, your data, your call on what happens next.',
   },
 ];
 
 const ROI_STATS = [
   {
-    value: '65%',
-    label: 'average support ticket deflection',
-    microcopy: 'across FactoryJet chatbot deployments',
-    categoryLabel: 'TICKET DEFLECTION',
+    value: 'Demo first',
+    label: 'a working chatbot on your own questions before you sign',
+    microcopy: 'you see it answer before you commit',
+    categoryLabel: 'BEFORE YOU SIGN',
   },
   {
     value: '<5s',
@@ -383,7 +383,7 @@ const COMPARISON_ROWS = [
     ],
   },
   {
-    feature: '30-day post-launch support.',
+    feature: 'Defects fixed inside the build price.',
     values: [
       <CompareIcon key="fj" kind="yes" />,
       <CompareIcon key="us" kind="partial" />,
@@ -415,7 +415,7 @@ const PRICING_TIERS = [
       'GPT-4o or Claude as the underlying model.',
       'Admin panel to review conversations.',
       'Live handoff to your email or Slack.',
-      '14-day post-launch support window.',
+      'Defects fixed inside the build price for an agreed cover period.',
     ],
     cta: { label: 'Get a Quote', modal: true as const, region: 'us' as const },
   },
@@ -432,7 +432,7 @@ const PRICING_TIERS = [
       'Multi-channel (website + WhatsApp or SMS).',
       'Smart escalation with full transcript handoff.',
       'Team training session and documentation.',
-      '30-day post-launch support window.',
+      'Defects fixed inside the build price for an agreed cover period.',
     ],
     cta: { label: 'Get a Custom Quote', modal: true as const, region: 'us' as const },
     popular: true,
@@ -450,7 +450,7 @@ const PRICING_TIERS = [
       'Private cloud deployment option.',
       'Advanced analytics with conversion attribution.',
       'Dedicated engineering point of contact.',
-      '90-day post-launch support and iteration window.',
+      'Defects fixed inside the build price for an agreed cover period.',
     ],
     cta: { label: 'Schedule an Enterprise Call', modal: true as const, region: 'us' as const },
   },
@@ -541,7 +541,7 @@ const FAQ_ITEMS = [
     category: 'process',
     question: 'What does the AI chatbot development process look like?',
     answer:
-      'Our build follows five stages. First, we map questions in Discovery. Next, we design conversational logic. Then, we connect your tools in Build. Afterward, we tune responses in Testing. Finally, we launch with full team training and 30-day support.',
+      'Our build follows five stages. First, we map questions in Discovery. Next, we design conversational logic. Then, we connect your tools in Build. Afterward, we tune responses in Testing. Finally, we launch with full team training and defect cover inside the build price.',
   },
   {
     category: 'process',
@@ -559,7 +559,7 @@ const FAQ_ITEMS = [
     category: 'process',
     question: 'What happens after the chatbot launches?',
     answer:
-      'Every project includes a 30-day post-launch warranty. We monitor conversation logs, tune answer quality, and train your staff. Afterward, you can self-manage or retain us for ongoing updates.',
+      'Defects in the agreed work are fixed inside the build price for a cover period written into your proposal. During that period we monitor conversation logs, tune answer quality and train your staff. After it, support is optional: each change is quoted and approved first, with no monthly minimum, or your team can run it.',
   },
   {
     category: 'process',
@@ -585,13 +585,13 @@ const FAQ_ITEMS = [
     category: 'pricing',
     question: 'What return on investment can I expect from an AI chatbot?',
     answer:
-      'Chatbots deflecting 65% of support tickets typically pay for themselves within 90 days. Instant responses under 5 seconds also double lead-to-meeting conversion rates compared to delayed email follow-ups.',
+      'Return comes from support questions answered without a person and from leads answered while they are still on your site. In Discovery we count your repeat questions and current response times, so the business case uses your numbers rather than an industry average.',
   },
   {
     category: 'pricing',
     question: 'Are there ongoing costs after the chatbot is built?',
     answer:
-      'Yes. FactoryJet quotes the build, and any support you choose, as fixed prices in writing after a short scoping call. With ongoing support, we can keep managing the servers, AI, APIs and maintenance, so your team does not have to. You can also choose an optional monthly retainer for continuous feature additions.',
+      'Yes. FactoryJet quotes the build, and any support you choose, as fixed prices in writing after a short scoping call. With ongoing support, we can keep managing the servers, AI, APIs and maintenance, so your team does not have to. There is no monthly minimum: each new feature is quoted and approved first.',
   },
 
   /* ── Technical & Integrations ── */
@@ -655,7 +655,7 @@ const FAQ_ITEMS = [
     category: 'trust',
     question: 'What results have other businesses gotten from FactoryJet chatbots?',
     answer:
-      'Recent clients include an e-commerce brand deflecting 68% of support tickets within one month. A B2B firm boosted demo bookings by 40%. A clinic filled 30% more after-hours appointments.',
+      'We have delivered AI and CRM integrations, including HubSpot and Salesforce work, and a live AI agent for a US law firm that checks published news and police sources and emails the firm. We share the cases that match your use case on the discovery call, and we measure results on your own questions rather than quote averages.',
   },
   {
     category: 'trust',
@@ -780,7 +780,7 @@ export default function AIChatbotDevelopmentPage() {
                 AI CHATBOT IN ACTION
               </p>
               <p className="mt-4 font-fj-display text-[2rem] font-medium leading-[1.1] tracking-[-0.025em] text-fj-ink">
-                68% of support tickets handled automatically, before your team starts the day.
+                Routine questions answered automatically, before your team starts the day.
               </p>
               <div className="mt-6 space-y-3">
                 {[
@@ -809,6 +809,7 @@ export default function AIChatbotDevelopmentPage() {
 
         {/* ── 2. TRUST STATS ───────────────────────────────────────────────── */}
         <BigThreeTrustBlock
+          variant="statement"
           eyebrow="BY THE NUMBERS"
           headline="500+ businesses. 12 years of building. One goal: your results."
         />
@@ -846,7 +847,7 @@ export default function AIChatbotDevelopmentPage() {
                 {[
                   { value: '24/7', label: 'Always live' },
                   { value: '<5s', label: 'Response time' },
-                  { value: '65%', label: 'Tickets deflected' },
+                  { value: 'Yours', label: 'Code and data' },
                 ].map((b) => (
                   <div
                     key={b.value}
@@ -1011,6 +1012,7 @@ export default function AIChatbotDevelopmentPage() {
 
         {/* ── 6. CHATBOT TYPES ─────────────────────────────────────────────── */}
         <IndustriesGrid
+          variant="cards"
           eyebrow="WHAT WE BUILD"
           headline="Six Types of AI Chatbots We Build for US Businesses"
           lead="Different problems call for different chatbot architectures. We build all six types and help you figure out which one fits your situation before we start."
@@ -1220,7 +1222,7 @@ export default function AIChatbotDevelopmentPage() {
             headline="Transparent, Fixed-Price AI Chatbot Development"
             lead="No hourly billing. No scope creep surprises. Every tier includes a fixed scope, a fixed price, and a delivery timeline we stand behind."
             tiers={PRICING_TIERS}
-            footnote="Every scope is quoted fixed-price after a discovery call. Monthly retainer options available. You own all code and conversation data."
+            footnote="Every scope is quoted fixed-price after a discovery call. Support after launch is optional, with no monthly minimum. You own all code and conversation data."
           />
         </div>
 
@@ -1266,7 +1268,7 @@ export default function AIChatbotDevelopmentPage() {
             sub="We'll review your current support or lead flow, identify where a chatbot would make the biggest difference, and give you a fixed-price estimate, before you commit to anything."
             primaryCta={{ label: 'Get a Quote', modal: true, region: 'us' }}
             secondaryCta={{ label: 'See All AI Services', href: '/services' }}
-            objectionHandler="Most clients see full ROI within 90 days. Free call, fixed price, no hidden fees."
+            objectionHandler="Free call, fixed price per phase, no hidden fees."
           />
         </div>
 
