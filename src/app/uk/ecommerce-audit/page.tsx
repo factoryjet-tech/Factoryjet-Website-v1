@@ -315,7 +315,7 @@ export default function EcommerceAuditUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><a href="/author/bhavesh-barot" style={{ color: 'inherit' }}><b>Bhavesh Barot</b></a>, Founder<br /><span>500+ businesses since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><a href="/author/bhavesh-barot" style={{ color: 'inherit' }}><b>Bhavesh Barot</b></a>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />31 October 2026</div>
                 </div>
 
@@ -618,8 +618,8 @@ export default function EcommerceAuditUKPage() {
         <section className="sec-lg dot-grid">
           <div className="wrap">
             <div style={{ maxWidth: 760 }}>
-              <span className="eyebrow">UK work behind the method</span>
-              <h2>UK trade store projects behind this audit method</h2>
+              <span className="eyebrow">Related UK work</span>
+              <h2>Related UK work: trade store projects</h2>
               <p className="lead mt-4">
                 Both projects are about what happens after the click: account prices, stock held in another system,
                 and orders that must reach the back office without retyping. That is the part of a store most audits

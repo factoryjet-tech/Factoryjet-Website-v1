@@ -20,8 +20,6 @@ import FinalCTA from './sections/FinalCTA';
 import Breadcrumbs from '@/components/v2/Breadcrumbs';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import AuthorCard from '@/components/v2/AuthorCard';
-import WebDesignArchitectureBlueprint from '@/components/v2/WebDesignArchitectureBlueprint';
-import WebDesignValueCalculator from '@/components/v2/WebDesignValueCalculator';
 import CityLinksUK from '@/components/v2/CityLinksUK';
 import Footer from '@/app/uk/sections/Footer';
 
@@ -165,14 +163,8 @@ export default function Page() {
 
           <ChoosingAnAgency />
 
-          <div id="birmingham-architecture-blueprint">
-            <WebDesignArchitectureBlueprint />
-          </div>
-
           <TechStack />
           <Pricing />
-
-          <WebDesignValueCalculator city="Birmingham" region="uk" />
 
           <LocalSignals />
           <Cities />

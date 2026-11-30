@@ -6,8 +6,6 @@ import ModalCTAButton from '@/components/v2/ModalCTAButton';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import Breadcrumbs from '@/components/v2/Breadcrumbs';
 import AuthorCard from '@/components/v2/AuthorCard';
-import WebDesignArchitectureBlueprint from '@/components/v2/WebDesignArchitectureBlueprint';
-import WebDesignValueCalculator from '@/components/v2/WebDesignValueCalculator';
 import CityLinksUK from '@/components/v2/CityLinksUK';
 import './web-design.css';
 
@@ -48,7 +46,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'getting-started', question: 'What does web design in the UK actually cover?',
     answer: 'Web design UK covers everything between a blank page and a live site: planning what each page needs to say, designing how it looks, building it so it loads fast on a phone, and setting up the on-page SEO so Google and AI assistants can read it. At FactoryJet that is one job handled by one team, not a designer, a developer and an SEO agency invoicing you separately and blaming each other when something breaks.' },
   { category: 'getting-started', question: 'How long does it take to design and build a website?',
-    answer: 'A standard custom web design project runs about four weeks from brief to launch. We also offer express delivery of up to a five-page site in seven days. Larger ecommerce stores and web apps are scoped individually, because a 200-product catalogue with payments and stock control is a different job from a brochure site. You get the real timeline before you commit, not an optimistic one you discover halfway through.' },
+    answer: 'A standard custom web design project runs about four weeks from brief to launch. We also offer express delivery of a business website of up to five pages in under seven days. Larger ecommerce stores and web apps are scoped individually, because a 200-product catalogue with payments and stock control is a different job from a brochure site. You get the real timeline before you commit, not an optimistic one you discover halfway through.' },
   { category: 'getting-started', question: 'Do I own the website and the code when it is finished?',
     answer: 'Yes, one hundred percent. We push the full codebase to your GitHub account at launch, along with the design files and the documentation the build needs. There is no rented platform you have to keep paying us to access and no licence that quietly expires. If you ever move to another team, everything goes with you and any competent developer can pick it up without a handover call.' },
   { category: 'getting-started', question: 'Can you redesign my existing site without losing my Google rankings?',
@@ -213,7 +211,7 @@ export default function WebDesignUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 540 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ sites delivered</span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served</span></div>
                   <div className="upd">Last updated<br />25 August 2026</div>
                 </div>
 
@@ -227,7 +225,7 @@ export default function WebDesignUKPage() {
                 <span className="eyebrow">Why brands pick FactoryJet</span>
                 <div className="scorecard-row">
                   <div><div className="scorecard-metric">Lighthouse Score</div><div className="scorecard-note">audited before every handover</div></div>
-                  <div className="scorecard-val">95+</div>
+                  <div className="scorecard-val">90+</div>
                 </div>
                 <div className="scorecard-row">
                   <div><div className="scorecard-metric">Core Web Vitals</div><div className="scorecard-note">LCP, CLS, INP on delivery</div></div>
@@ -238,7 +236,7 @@ export default function WebDesignUKPage() {
                   <div className="scorecard-val">4 wks</div>
                 </div>
                 <div className="scorecard-row">
-                  <div><div className="scorecard-metric">Sites Delivered</div><div className="scorecard-note">UK and global,</div></div>
+                  <div><div className="scorecard-metric">Businesses Served</div><div className="scorecard-note">UK and global</div></div>
                   <div className="scorecard-val">500+</div>
                 </div>
                 <div className="scorecard-row">
@@ -277,7 +275,7 @@ export default function WebDesignUKPage() {
         <section className="stats-band">
           <div className="wrap">
             <div className="col-4" style={{ gap: 20 }}>
-              <div className="trust-pill"><span className="dot dot-orange" />500+ sites delivered</div>
+              <div className="trust-pill"><span className="dot dot-orange" />500+ businesses served</div>
               <div className="trust-pill"><span className="dot dot-orange" />Fixed scope, no surprises</div>
               <div className="trust-pill"><span className="dot dot-orange" />Senior engineers, not juniors</div>
               <div className="trust-pill"><span className="dot dot-orange" />You own the code</div>
@@ -297,7 +295,7 @@ export default function WebDesignUKPage() {
                     Most web design companies hand you a template on a slow platform and call it a website. Our web
                     design services start somewhere else: with how your customers actually decide to buy. We map that
                     decision, then build responsive web design around it. The result is professional web design that a
-                    visitor can read in three seconds and act on, from a team that has shipped more than 500 sites.
+                    visitor can read in three seconds and act on, from a team that has served more than 500 businesses.
                   </p>
                   <p>
                     Speed is not a nice-to-have, and it is not a matter of opinion either. Google publishes a hard
@@ -334,18 +332,6 @@ export default function WebDesignUKPage() {
                     ownership at the end.
                   </p>
                 </div>
-                <ul className="col-2 mt-8">
-                  <li className="card">
-                    <div className="stat-num">2.3&times;</div>
-                    <p className="mb-2" style={{ color: 'var(--ink)', fontWeight: 600, marginTop: 8 }}>Mobile add-to-cart lift</p>
-                    <p style={{ fontSize: 13 }}>vs. a generic theme, averaged across our ecommerce builds.</p>
-                  </li>
-                  <li className="card">
-                    <div className="stat-num">&lt;1.5s</div>
-                    <p className="mb-2" style={{ color: 'var(--ink)', fontWeight: 600, marginTop: 8 }}>Typical mobile load</p>
-                    <p style={{ fontSize: 13 }}>on delivery, measured in Lighthouse before handover.</p>
-                  </li>
-                </ul>
               </div>
 
               <div className="card" style={{ padding: 8 }}>
@@ -506,10 +492,10 @@ export default function WebDesignUKPage() {
                 <tbody>
                   <tr><td className="feat">Custom, conversion-first design</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">Template only</span></td><td><span className="partial">Sometimes</span></td></tr>
                   <tr><td className="feat">Mobile Lighthouse 90+ on delivery</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">Rarely</span></td><td><span className="partial">Varies</span></td></tr>
-                  <tr><td className="feat">You own 100% of the code</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">Rented platform</span></td><td><span className="partial">Often locked</span></td></tr>
+                  <tr><td className="feat">You own 100% of the code</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">Rented platform</span></td><td><span className="partial">Check the contract</span></td></tr>
                   <tr><td className="feat">On-page SEO and schema included</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">Add-on</span></td><td><span className="partial">Extra cost</span></td></tr>
-                  <tr><td className="feat">Delivery time</td><td className="fj"><span className="yes">4 weeks, 7-day express</span></td><td>Weeks of your own time</td><td>8 to 12 weeks typical</td></tr>
-                  <tr><td className="feat">Who does the work</td><td className="fj"><span className="yes">Senior engineers</span></td><td>You</td><td><span className="partial">Often juniors</span></td></tr>
+                  <tr><td className="feat">Delivery time</td><td className="fj"><span className="yes">4 weeks; up to 5 pages in under 7 days</span></td><td>Weeks of your own time</td><td>Varies by agency</td></tr>
+                  <tr><td className="feat">Who does the work</td><td className="fj"><span className="yes">Senior engineers</span></td><td>You</td><td><span className="partial">Ask who is on it</span></td></tr>
                 </tbody>
               </table>
             </div>
@@ -750,7 +736,7 @@ export default function WebDesignUKPage() {
               </li>
               <li className="svc-card">
                 <h3>Professional services and B2B</h3>
-                <p className="mt-4">Firms that win work through trust: clear business website design, case studies, and a fast site that reassures a buyer before they ever pick up the phone. This is what a b2b web design agency is for, since a longer sales cycle needs a site built to be read closely, not skimmed.</p>
+                <p className="mt-4">Firms that win work through trust: clear business website design, case studies, and a fast site that reassures a buyer before they ever get in touch. This is what a b2b web design agency is for, since a longer sales cycle needs a site built to be read closely, not skimmed.</p>
               </li>
             </ul>
           </div>
@@ -760,8 +746,8 @@ export default function WebDesignUKPage() {
         <section className="sec-lg">
           <div className="wrap">
             <span className="eyebrow">The UK web design market</span>
-            <h2 style={{ maxWidth: 760 }}>Every month, tens of thousands of UK businesses search for web design</h2>
-            <div className="col-6040 mt-8">
+            <h2 style={{ maxWidth: 760 }}>Most UK business websites were built once and left alone</h2>
+            <div className="mt-8" style={{ maxWidth: 900 }}>
               <div>
                 <div className="stack">
                   <p>
@@ -777,12 +763,6 @@ export default function WebDesignUKPage() {
                     . Almost every one of them has a website, and a large share of those sites were built once, years
                     ago, on a theme nobody has looked at since. That is the market a UK web design agency is actually
                     competing in: not against nothing, but against a lot of sites that stopped being fit for purpose.
-                  </p>
-                  <p>
-                    The terms &quot;web design&quot; and &quot;website design&quot; each draw around 14,800 UK searches a month, and
-                    &quot;web designers near me&quot; another 6,600. These are buyers looking for a website design company right
-                    now, not people browsing for ideas. Most of them land on slow, templated sites that were never
-                    built to convert. We build the fast, conversion-first alternative.
                   </p>
                   <p>
                     Demand is strong across the country, so we serve web design london clients alongside Bristol,
@@ -806,28 +786,6 @@ export default function WebDesignUKPage() {
                 </div>
               </div>
 
-              <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid var(--n200)', padding: '14px 18px' }}>
-                  <span style={{ fontFamily: 'var(--fm)', fontSize: 10, letterSpacing: '.13em', textTransform: 'uppercase', color: 'var(--n400)' }}>UK · Monthly Search Demand</span>
-                  <span style={{ background: '#B23E13', color: '#fff', fontFamily: 'var(--fm)', fontSize: 10, borderRadius: 999, padding: '3px 9px' }}>DataForSEO</span>
-                </div>
-                <div style={{ padding: '4px 18px 14px' }}>
-                  {[
-                    { kw: 'web design', v: '14,800', w: '100%', kd: 'KD 53 · Winnable with speed' },
-                    { kw: 'website design', v: '14,800', w: '100%', kd: 'KD 98 · Long-term target' },
-                    { kw: 'web designers near me', v: '6,600', w: '45%', kd: 'KD 19 · High-intent, winnable' },
-                    { kw: 'web design agency', v: '4,400', w: '30%', kd: 'KD 51 · Core commercial term' },
-                    { kw: 'ecommerce website design', v: '1,600', w: '12%', kd: 'KD 18 · Quick win' },
-                  ].map((r) => (
-                    <div key={r.kw} className="demand-row">
-                      <div className="demand-top"><span className="demand-kw">{r.kw}</span><span className="demand-v">{r.v}<span style={{ fontSize: 9, color: 'var(--n400)' }}> /mo</span></span></div>
-                      <div className="demand-bar"><i style={{ width: r.w }} /></div>
-                      <div className="demand-kd">{r.kd}</div>
-                    </div>
-                  ))}
-                  <p style={{ textAlign: 'center', fontFamily: 'var(--fm)', fontSize: 10, color: 'var(--n400)', marginTop: 10 }}>Source: DataForSEO, United Kingdom, July 2026</p>
-                </div>
-              </div>
             </div>
           </div>
         </section>
@@ -878,15 +836,6 @@ export default function WebDesignUKPage() {
             </div>
           </div>
         </section>
-
-        {/* ═══ 9c. REGIONAL PERFORMANCE BENCHMARK & ARCHITECTURE BLUEPRINT ═══ */}
-
-        <div id="web-architecture-blueprint">
-          <WebDesignArchitectureBlueprint />
-        </div>
-
-        {/* ═══ INTERACTIVE SPEED & PIPELINE VALUE CALCULATOR ═══ */}
-        <WebDesignValueCalculator city="UK" region="uk" />
 
         {/* ═══ 10. FAQ (canonical Linear Minimal) ═══ */}
         <section className="sec-lg dot-grid" id="faq">

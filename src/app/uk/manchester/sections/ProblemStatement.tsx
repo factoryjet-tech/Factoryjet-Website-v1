@@ -2,7 +2,7 @@ import Image from "next/image";
 
 const BODY_PARAGRAPHS = [
   "Walk through the Northern Quarter, Spinningfields or MediaCityUK and you will find businesses spending real money on fit-outs, branding and location. Then look at their websites. Slow WordPress themes last touched in 2021, mobile pages that feel like desktop afterthoughts, no schema, and nothing at all in AI search results.",
-  "The city region has over 1,000 agencies, and crowded does not mean good. Most are template shops: a WordPress install, a premium theme, a contact form and no performance work. That produces sites scoring 40 to 60 on Lighthouse, taking four to six seconds on mobile, invisible when someone asks ChatGPT who builds websites near Deansgate.",
+  "Crowded does not mean good. Plenty of sites are a template install, a premium theme, a contact form and no performance work. They load slowly on mobile, carry no schema, and are easy to miss when someone asks ChatGPT who builds websites near Deansgate.",
 ];
 
 export default function ProblemStatement() {

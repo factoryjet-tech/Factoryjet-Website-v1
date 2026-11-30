@@ -112,7 +112,7 @@ const SOURCE_KEYS = Object.keys(SRC) as SrcKey[];
 /* FAQ source of truth (drives the visible FAQ and the FAQ schema).
    Question wording draws on Google question boxes and related searches for
    "shopify xero integration", "does shopify integrate with xero" and
-   "xero shopify", pulled for the United Kingdom on 2026-10-11 (DataForSEO). */
+   "xero shopify", pulled for the United Kingdom on 2026-10-11 (keyword research). */
 const FAQ_CATEGORIES = [
   { key: 'basics', label: 'Connecting the two' },
   { key: 'apps', label: 'Connector apps' },
@@ -157,7 +157,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'basics',
     question: 'Does Shopify feed into QuickBooks as well?',
     answer:
-      'Yes. Shopify connects to QuickBooks through a separate set of apps, and the questions are the same: which system owns each record, and how payouts, fees and tax reach the books. Our Shopify QuickBooks integration page covers that route. In the UK the Xero pairing is searched for more often: 260 searches a month for Shopify Xero integration against 70 for the QuickBooks pairing (DataForSEO, United Kingdom, 11 October 2026).',
+      'Yes. Shopify connects to QuickBooks through a separate set of apps, and the questions are the same: which system owns each record, and how payouts, fees and tax reach the books. Our Shopify QuickBooks integration page covers that route.',
   },
   {
     category: 'basics',
@@ -637,7 +637,7 @@ export default function ShopifyXeroIntegrationUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{READ_ON_STOCK}</div>
                 </div>
 
@@ -709,7 +709,7 @@ export default function ShopifyXeroIntegrationUKPage() {
           <div className="wrap">
             <ul className="col-4" style={{ gap: 20 }}>
               {[
-                { v: '500+', t: 'businesses served by FactoryJet since it was founded in 2014', s: 'About FactoryJet', u: '/about' },
+                { v: '500+', t: 'businesses served by FactoryJet', s: 'About FactoryJet', u: '/about' },
                 { v: 'Free', t: 'is the price Xero lists for its own Shopify integration, on all Xero plans', s: 'Xero App Store UK', u: SRC.xeroApp.url },
                 { v: '5,000', t: 'sales invoices a month is the volume Xero says it is designed for, so busy shops post summaries', s: 'Xero Developer, system limits', u: SRC.xeroLimits.url },
                 { v: '£90,000', t: 'of taxable turnover is the point where GOV.UK says you must register for VAT', s: 'GOV.UK, VAT thresholds', u: SRC.govVatThresholds.url },

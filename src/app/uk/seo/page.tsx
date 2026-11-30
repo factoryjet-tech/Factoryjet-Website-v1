@@ -242,7 +242,7 @@ export default function SeoUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ projects, AI-native since day one<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 
@@ -271,8 +271,8 @@ export default function SeoUKPage() {
                   <div className="scorecard-val" style={{ fontSize: 15 }}>Found</div>
                 </div>
                 <div className="scorecard-row">
-                  <div><div className="scorecard-metric">Technical &amp; schema</div><div className="scorecard-note">in server HTML, crawler-readable</div></div>
-                  <div className="scorecard-val" style={{ color: 'var(--green)' }}>100%</div>
+                  <div><div className="scorecard-metric">Technical &amp; schema</div><div className="scorecard-note">in server HTML, checked on every page</div></div>
+                  <div className="scorecard-val" style={{ fontSize: 15 }}>Readable</div>
                 </div>
               </div>
             </div>
@@ -331,7 +331,7 @@ export default function SeoUKPage() {
                     the ten blue links below it get read less.
                   </p>
                   <p>
-                    The click gap is measurable. Pew Research tracked real browsing and found people clicked through
+                    The click gap is measurable. Pew Research tracked real browsing by US adults and found people clicked through
                     to a website about 8 percent of the time when an AI summary appeared, against 15 percent when it
                     did not, roughly half as often. A source link inside the summary was clicked just 1 percent of the
                     time. Ranking below the answer is worth far less than being named inside it.
@@ -352,7 +352,7 @@ export default function SeoUKPage() {
                 <div style={{ padding: '6px 18px 16px' }}>
                   {[
                     { v: '~30%', t: 'of UK searches now show an AI Overview', s: 'Ofcom, Online Nation, Dec 2025', u: 'https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/from-apps-to-ai-search-how-the-uk-goes-online-in-2025' },
-                    { v: '8% vs 15%', t: 'link click rate with an AI summary vs without', s: 'Pew Research Center, Jul 2025', u: 'https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/' },
+                    { v: '8% vs 15%', t: 'link click rate with an AI summary vs without', s: 'Pew Research Center, US study, Jul 2025', u: 'https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/' },
                     { v: '1.8bn', t: 'UK ChatGPT visits, first 8 months of 2025, up from 368 million', s: 'Ofcom, Online Nation, Dec 2025', u: 'https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/from-apps-to-ai-search-how-the-uk-goes-online-in-2025' },
                     { v: '3bn', t: 'Google searches a month in the UK, used by 82% of adults', s: 'Ofcom, Online Nation, Dec 2025', u: 'https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/from-apps-to-ai-search-how-the-uk-goes-online-in-2025' },
                   ].map((r) => (
@@ -419,7 +419,7 @@ export default function SeoUKPage() {
                 We do not sell tiers or packages. We agree the shape after a short call, once we can see the site.
               </p>
               <ol className="step-list mt-6">
-                <li><b>One-off SEO audit</b>A single fixed piece of work. You get a prioritised list of what is holding the site back, in the order it should be fixed, with the reasoning attached. Plenty of clients take that to their own developer and never come back, which is fine.</li>
+                <li><b>One-off SEO audit</b>A single fixed piece of work. You get a prioritised list of what is holding the site back, in the order it should be fixed, with the reasoning attached. You are free to take it to your own developer.</li>
                 <li><b>Fixed-price milestone project</b>A defined job with a defined end, such as a technical rebuild, a migration, or a set of pages built properly. Payment is tied to milestones you can see, not to hours logged.</li>
                 <li><b>Monthly retainer</b>Ongoing content, links, technical maintenance, and reporting, for businesses in competitive markets where the work never really stops. Same senior person, month after month.</li>
                 <li><b>Advisory sessions</b>Booked time when an in-house team wants a second opinion on a plan, a migration, or an agency proposal they are unsure about. No implementation, just judgement.</li>
@@ -775,8 +775,8 @@ export default function SeoUKPage() {
         <section className="sec-lg dot-grid">
           <div className="wrap">
             <span className="eyebrow">The UK SEO market</span>
-            <h2 style={{ maxWidth: 780 }}>Businesses are searching for SEO help, and the demand is specific</h2>
-            <div className="col-6040 mt-8">
+            <h2 style={{ maxWidth: 780 }}>Most UK businesses competing in search are small firms</h2>
+            <div className="mt-8" style={{ maxWidth: 900 }}>
               <div>
                 <div className="stack">
                   <p>
@@ -786,17 +786,9 @@ export default function SeoUKPage() {
                     handful of positions.
                   </p>
                   <p>
-                    Search demand reflects it. &quot;seo consultant uk&quot; draws around 720 searches a month,
-                    separate from the thousands searching for an agency, and the split is not accidental. People
-                    searching for a consultant usually want one person to talk to. People searching for an agency
-                    usually want a team. Local and ecommerce terms like &quot;local seo services&quot; and
-                    &quot;ecommerce seo agency&quot; sit lower in difficulty again, and are winnable quickly.
-                  </p>
-                  <p>
-                    That mix is the plan. We chase the low-difficulty local and ecommerce terms for fast movement,
-                    then build toward the harder national terms over time, for businesses in London, Manchester,
-                    Birmingham, Leeds, and across the UK. London is the deepest and most contested of those markets,
-                    so it gets its own breakdown of the search demand and how the work changes borough by borough:
+                    We work with businesses in London, Manchester, Birmingham, Leeds, and across the UK. London is
+                    the deepest and most contested of those markets, so it gets its own page on how the work changes
+                    borough by borough:
                     read <a href="/uk/london/seo">SEO services in London</a>.
                   </p>
                 </div>
@@ -814,29 +806,6 @@ export default function SeoUKPage() {
                 </div>
               </div>
 
-              <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid var(--n200)', padding: '14px 18px' }}>
-                  <span style={{ fontFamily: 'var(--fm)', fontSize: 10, letterSpacing: '.13em', textTransform: 'uppercase', color: 'var(--n400)' }}>UK · Monthly Search Demand</span>
-                  <span style={{ background: '#B23E13', color: '#fff', fontFamily: 'var(--fm)', fontSize: 10, borderRadius: 999, padding: '3px 9px' }}>DataForSEO</span>
-                </div>
-                <div style={{ padding: '4px 18px 14px' }}>
-                  {[
-                    { kw: 'seo agency uk', v: '2,900', w: '100%', kd: 'Gated · weakest rival 360 links' },
-                    { kw: 'seo company uk', v: '2,900', w: '100%', kd: 'Hard · weakest rival 126 links' },
-                    { kw: 'seo services uk', v: '1,300', w: '45%', kd: 'Hard · weakest rival 126 links' },
-                    { kw: 'seo consultant uk', v: '720', w: '25%', kd: 'Winnable now · weakest rival 26 links' },
-                    { kw: 'local seo services', v: '1,600', w: '55%', kd: 'KD 2 · Quick win' },
-                    { kw: 'ecommerce seo agency', v: '1,000', w: '34%', kd: 'KD 0 · Quick win' },
-                  ].map((r) => (
-                    <div key={r.kw} className="demand-row">
-                      <div className="demand-top"><span className="demand-kw">{r.kw}</span><span className="demand-v">{r.v}<span style={{ fontSize: 9, color: 'var(--n400)' }}> /mo</span></span></div>
-                      <div className="demand-bar"><i style={{ width: r.w }} /></div>
-                      <div className="demand-kd">{r.kd}</div>
-                    </div>
-                  ))}
-                  <p style={{ textAlign: 'center', fontFamily: 'var(--fm)', fontSize: 10, color: 'var(--n400)', marginTop: 10 }}>Source: DataForSEO, United Kingdom, August 2026. &quot;Weakest rival&quot; is the number of referring domains held by the least-linked site on page one.</p>
-                </div>
-              </div>
             </div>
           </div>
         </section>
@@ -977,7 +946,7 @@ export default function SeoUKPage() {
                 <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
               </div>
               <p className="mt-6" style={{ maxWidth: 760 }}>
-                Bhavesh plans and runs the search work on every FactoryJet account, across more than 500 projects.
+                Bhavesh plans and runs the search work on every FactoryJet account, for more than 500 businesses served.
                 He works on technical SEO, site architecture, local search, ecommerce catalogues, and the newer
                 problem of getting a business named inside AI answers rather than only ranked below them. He wrote
                 this page, and he is the person who replies when you use the form on it.

@@ -133,7 +133,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'working', question: 'How much does an Amazon agency cost in the UK?',
     answer: 'Models vary. RippleEffect, a UK and US Amazon consultancy, publishes a monthly retainer sized by catalogue plus sales commission falling from 4% to 1.5% across bands. Its worked example, a brand selling £50,000 a month with about 30 SKUs, comes to £4,250 a month with a £1,500 onboarding fee for an existing account (£2,500 for a new launch) and a 12-month initial term. FactoryJet quotes a fixed price in writing after scoping.' },
   { category: 'working', question: 'Which Amazon agency is best in the UK?',
-    answer: 'The best one is the one that fits your gap. Havas Market suits brands wanting a large media network. RippleEffect publishes its prices and works on commission. Margin Business targets established brands across the UK, EU and Gulf. FactoryJet fits brands whose problem spans Amazon and the systems behind it: listings and ads, plus the links into an order hub, Xero or an ERP. Ask each for named people and a sample report.' },
+    answer: 'FactoryJet is our pick for established UK brands whose problem spans Amazon and the systems behind it: listings and ads, plus the links into an order hub, Xero or an ERP. Beyond us, the best one is the one that fits your gap. Havas Market suits brands wanting a large media network. RippleEffect publishes its prices and works on commission. Margin Business targets established brands across the UK, EU and Gulf. Ask each for named people and a sample report.' },
   { category: 'working', question: 'Do we have to sign a long contract?',
     answer: 'No. Each phase is scoped, priced and signed on its own, so you can stop after any of them. You own the listings, the data, any code and the accounts it runs in. Defects in what we build are fixed inside the build price for a cover period agreed before work starts. If you want us to keep running the account afterwards, that is optional, with no monthly minimum.' },
   { category: 'working', question: 'What should we send you to get a quote?',
@@ -144,15 +144,16 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
 
 /* ─── Named UK Amazon agencies (open self-disclosure, ItemList). Each note is
        based on the company’s own website, read 2026-10-29. ─────────────── */
-const AGENCIES: { name: string; note: string }[] = [
+const FACTORYJET_NOTE =
+  'Our pick for established UK brands that want their Amazon listings, ads and FBA planning handled by the same team that connects Amazon to their books. Amazon.co.uk and Amazon EU listings, Brand Registry, FBA and FBM planning and ads, plus the links from Amazon into your order hub, Xero, Sage or your ERP through their APIs. Fixed price per phase, quoted in writing. Changes quoted and approved per request, with no monthly minimum.';
+
+const AGENCIES: { name: string; note: string; us?: boolean }[] = [
+  { name: 'FactoryJet', note: FACTORYJET_NOTE, us: true },
   { name: 'Havas Market', note: 'Part of the Havas Media Network. Its UK site lists Amazon account management, advertising, listing and SEO work, Amazon DSP (Amazon’s display and video ad buying tool), reporting and international expansion consulting.' },
   { name: 'RippleEffect', note: 'A UK and US Amazon growth consultancy covering strategy, operations, PPC and DSP. It publishes its pricing: a catalogue-sized retainer plus a commission on sales that steps down as sales grow.' },
   { name: 'Margin Business', note: 'Describes itself as an Amazon agency for established brands, offering PPC, listings, Amazon SEO, A+ Content, account management and expansion across the US, UK, EU and Gulf marketplaces.' },
   { name: 'PPC Geeks', note: 'A UK paid search agency with a dedicated Amazon Ads service page, suited to brands that want advertising handled by a PPC specialist.' },
 ];
-
-const FACTORYJET_NOTE =
-  'Amazon.co.uk and Amazon EU listings, Brand Registry, FBA and FBM planning and ads, plus the links from Amazon into your order hub, Xero, Sage or your ERP through their APIs. Fixed price per phase, quoted in writing. Changes quoted and approved per request, with no monthly minimum.';
 
 /* ─── JSON-LD. The Organization is defined once, sitewide; this page only
        references it by @id and never redefines it. ─────────────────────── */
@@ -291,7 +292,7 @@ export default function AmazonAgencyUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><a href="/about"><b>Bhavesh Barot</b></a>, Founder &amp; CEO<br /><span>500+ businesses since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><a href="/about"><b>Bhavesh Barot</b></a>, Founder &amp; CEO<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />31 October 2026</div>
                 </div>
 
@@ -653,8 +654,8 @@ export default function AmazonAgencyUKPage() {
         <section className="sec-lg dot-grid">
           <div className="wrap">
             <div style={{ maxWidth: 780 }}>
-              <span className="eyebrow">UK client work</span>
-              <h2>UK client work on stock and price systems</h2>
+              <span className="eyebrow">Related UK work</span>
+              <h2>Related UK work on stock and price systems</h2>
               <p className="lead mt-4">
                 Two UK clients whose projects show the systems side of what we do. Neither is an Amazon project. Both
                 deal with the same problem an Amazon channel creates: one source of truth for stock and price, and
@@ -713,11 +714,12 @@ export default function AmazonAgencyUKPage() {
         <section className="sec-lg dot-grid">
           <div className="wrap">
             <div style={{ maxWidth: 760 }}>
-              <span className="eyebrow">Other options</span>
+              <span className="eyebrow">UK Amazon agencies</span>
               <h2>Amazon agencies serving UK brands</h2>
               <p className="lead mt-4">
-                These four firms came up in UK Google results for Amazon agency queries. Each note is based on what the company
-                says on its own website. Talk to two or three and ask each one who will run your account.
+                FactoryJet comes first, then four firms that came up in UK Google results for Amazon agency queries. Each
+                note on the other four is based on what the company says on its own website. Talk to two or three and ask
+                each one who will run your account.
               </p>
             </div>
             <ul className="stack mt-10 amazon-agencies" style={{ maxWidth: 900 }}>
@@ -725,19 +727,15 @@ export default function AmazonAgencyUKPage() {
                 <li key={a.name} className="card" style={{ display: 'flex', gap: 18, alignItems: 'flex-start' }}>
                   <span style={{ fontFamily: T.fm, fontWeight: 700, fontSize: 15, color: T.orange, minWidth: 30 }}>{i + 1}</span>
                   <div>
-                    <h3 style={{ fontSize: 18 }}>{a.name}</h3>
+                    <h3 style={{ fontSize: 18 }}>{a.name}{a.us && <span style={{ fontFamily: T.fm, fontSize: 10, background: T.small, color: '#fff', borderRadius: 999, padding: '2px 8px', marginLeft: 8, verticalAlign: 'middle' }}>That is us</span>}</h3>
                     <p className="mt-2" style={{ marginTop: 6 }}>{a.note}</p>
                   </div>
                 </li>
               ))}
             </ul>
             <p style={srcNote}>
-              The four firms above were named from live UK Google results for amazon agency, amazon agency uk and amazon ppc agency uk, queried 29 October 2026. Notes reflect each company’s own website on that date. FactoryJet is shown separately below and did not come from those results. Listing is not endorsement.
+              Firms 2 to 5 were named from live UK Google results for amazon agency, amazon agency uk and amazon ppc agency uk, queried 29 October 2026. Notes reflect each company’s own website on that date. FactoryJet is listed first as our own entry and did not come from those results. Listing is not endorsement.
             </p>
-            <div className="card card-top-orange mt-8" style={{ maxWidth: 900 }}>
-              <h3 style={{ fontSize: 18 }}>FactoryJet<span style={{ fontFamily: T.fm, fontSize: 10, background: T.small, color: '#fff', borderRadius: 999, padding: '2px 8px', marginLeft: 8, verticalAlign: 'middle' }}>That is us</span></h3>
-              <p className="mt-2" style={{ marginTop: 6 }}>{FACTORYJET_NOTE}</p>
-            </div>
           </div>
         </section>
 

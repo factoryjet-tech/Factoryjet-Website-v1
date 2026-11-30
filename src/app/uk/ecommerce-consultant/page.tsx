@@ -103,7 +103,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'choosing', question: 'Should we use a big management consultancy for ecommerce?',
     answer: 'Usually only if you are a large retailer running a multi-year programme with many teams. Global strategy firms are built for board-level transformation, and that model tends to be heavy and slow for a UK brand selling online. Most small and mid-sized online retailers get more from a smaller ecommerce consultancy where senior people do the work and the same team can implement it.' },
   { category: 'choosing', question: 'Who are the top ecommerce consultancies in the UK?',
-    answer: 'It depends on what you need. Independent consultants such as Digital Juggler (James Gurd) and Adam Pritchard are well known. Firms such as Vervaunt, Heur, Unified and Visualsoft combine consultancy with delivery or marketing, and Digital Blueprint works with multi-channel retailers. FactoryJet is one option among them. We list each one, with a neutral note, further up this page.' },
+    answer: 'FactoryJet is our pick when you want senior advice and a team that can build the fixes. Beyond us, it depends on what you need. Independent consultants such as Digital Juggler (James Gurd) and Adam Pritchard are well known. Firms such as Vervaunt, Heur, Unified and Visualsoft combine consultancy with delivery or marketing, and Digital Blueprint works with multi-channel retailers. We list each one, with a neutral note, further up this page.' },
   { category: 'choosing', question: 'Do you work with ecommerce businesses in London?',
     answer: 'Yes. We work with online retailers and brands in London and across the rest of the UK, including Manchester, Birmingham, Leeds and Scotland. Ecommerce consulting work is done over video calls, shared screens and written reports, so nobody needs to be on-site. Businesses outside London get the same senior people and the same depth of work.' },
   { category: 'choosing', question: 'Do I have to use FactoryJet to build what you recommend?',
@@ -151,7 +151,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
 /* ─── Named UK ecommerce consultancies (open self-disclosure, ItemList). Each
        note is based on the company’s own homepage, fetched 2026-09-24. ───── */
 const CONSULTANCIES: { name: string; note: string }[] = [
-  { name: 'FactoryJet', note: 'That is us. Senior ecommerce consultants backed by a delivery team: we audit the store, rank the fixes, and can then build and support them on Shopify, Adobe Commerce, BigCommerce or WooCommerce. Founder involved on every engagement. You can also take the plan elsewhere.' },
+  { name: 'FactoryJet', note: 'That is us. Our pick when you want senior advice and a team that can build the fixes. Senior ecommerce consultants backed by a delivery team: we audit the store, rank the fixes, and can then build and support them on Shopify, Adobe Commerce, BigCommerce or WooCommerce. Founder involved on every engagement. You can also take the plan elsewhere.' },
   { name: 'Digital Juggler (James Gurd)', note: 'An independent UK ecommerce consultant with more than 20 years of experience, covering ecommerce strategy, technology selection, replatforming consultancy, training and website optimisation for B2C and B2B brands.' },
   { name: 'Adam Pritchard', note: 'An independent UK ecommerce consultant with more than 20 years of experience, offering ecommerce strategy, paid advertising, SEO, conversion rate optimisation and digital marketing support for startups through to large brands.' },
   { name: 'Vervaunt', note: 'A London-based ecommerce consultancy and performance marketing agency working with premium brands, covering strategy and roadmaps, technology audits, replatforming, conversion optimisation and paid media.' },
@@ -285,7 +285,7 @@ export default function EcommerceConsultantUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />21 October 2026</div>
                 </div>
 
@@ -779,8 +779,8 @@ export default function EcommerceConsultantUKPage() {
               </p>
             </div>
             <ul className="col-3 mt-12">
-              <li className="svc-card"><h3>Direct-to-consumer brands</h3><p className="mt-4">Fashion, home, beauty and lifestyle brands selling on their own store and a marketplace or two. Belle Maison is one DTC brand we work with.</p></li>
-              <li className="svc-card"><h3>B2B and wholesale sellers</h3><p className="mt-4">Manufacturers and distributors moving trade customers from email and phone orders to an online portal. Bombay Petals is one B2B client we support. See our <a href="/uk/b2b-ecommerce">B2B ecommerce</a> work.</p></li>
+              <li className="svc-card"><h3>Direct-to-consumer brands</h3><p className="mt-4">Fashion, home, beauty and lifestyle brands selling on their own store and a marketplace or two.</p></li>
+              <li className="svc-card"><h3>B2B and wholesale sellers</h3><p className="mt-4">Manufacturers and distributors moving trade customers from email and phone orders to an online portal. Related UK work: the <a href="/case-studies/gpsuk-promotional-products">GPSUK</a> trade storefront on Commerceflo. See our <a href="/uk/b2b-ecommerce">B2B ecommerce</a> work.</p></li>
               <li className="svc-card"><h3>Retailers with shops</h3><p className="mt-4">Businesses with physical stores whose online side has grown faster than the systems behind it, especially stock and point of sale.</p></li>
               <li className="svc-card"><h3>Brands about to replatform</h3><p className="mt-4">Teams who have been told they must move platform and want an independent view, a migration plan, and people who can carry it out.</p></li>
               <li className="svc-card"><h3>New launches</h3><p className="mt-4">Founders about to launch who want the platform, integrations, delivery and returns set up properly the first time.</p></li>
@@ -792,7 +792,7 @@ export default function EcommerceConsultantUKPage() {
         {/* ═══ 13. LONDON + UK + DEMAND ═══ */}
         <section className="sec-lg">
           <div className="wrap">
-            <div className="col-6040">
+            <div style={{ maxWidth: 780 }}>
               <div>
                 <span className="eyebrow">London and UK-wide</span>
                 <h2>Ecommerce consultant in London, and across the UK</h2>
@@ -825,33 +825,6 @@ export default function EcommerceConsultantUKPage() {
                   <a className="city-pill" href="/contact">Contact us</a>
                 </div>
               </div>
-
-              <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: `1px solid ${T.n200}`, padding: '14px 18px' }}>
-                  <span style={{ fontFamily: T.fm, fontSize: 10, letterSpacing: '.13em', textTransform: 'uppercase', color: T.n400 }}>UK · Monthly Search Demand</span>
-                  <span style={{ background: T.small, color: '#fff', fontFamily: T.fm, fontSize: 10, borderRadius: 999, padding: '3px 9px' }}>DataForSEO</span>
-                </div>
-                <div style={{ padding: '4px 18px 14px' }}>
-                  <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
-                    {[
-                      { kw: 'ecommerce consultant / consulting', v: '590', w: '100%', kd: 'The head term cluster' },
-                      { kw: 'ecommerce seo consultant', v: '390', w: '66%', kd: 'Search-led buyers' },
-                      { kw: 'ecommerce consultancy', v: '170', w: '29%', kd: 'Buyer intent' },
-                      { kw: 'ecommerce marketing strategy', v: '140', w: '24%', kd: 'Planning stage' },
-                      { kw: 'shopify consultant', v: '110', w: '19%', kd: 'Platform-specific' },
-                      { kw: 'ecommerce consultant uk', v: '90', w: '15%', kd: 'Buyer intent, UK' },
-                      { kw: 'ecommerce consultant london', v: '90', w: '15%', kd: 'Local intent' },
-                    ].map((r) => (
-                      <li key={r.kw} className="demand-row">
-                        <div className="demand-top"><span className="demand-kw">{r.kw}</span><span className="demand-v">{r.v}<span style={{ fontSize: 9, color: T.n400 }}> searches</span></span></div>
-                        <div className="demand-bar"><i style={{ width: r.w }} /></div>
-                        <div className="demand-kd">{r.kd}</div>
-                      </li>
-                    ))}
-                  </ul>
-                  <p style={{ textAlign: 'center', fontFamily: T.fm, fontSize: 10, color: T.n400, marginTop: 10 }}>Source: DataForSEO, United Kingdom, September 2026</p>
-                </div>
-              </div>
             </div>
           </div>
         </section>
@@ -863,7 +836,7 @@ export default function EcommerceConsultantUKPage() {
               <span className="eyebrow">The honest comparison</span>
               <h2>UK ecommerce consultants and consultancies worth knowing</h2>
               <p className="lead mt-4">
-                We are one option, not the only one. These UK ecommerce consultants and firms show up when people
+                FactoryJet comes first, then the UK ecommerce consultants and firms that show up when people
                 search for ecommerce consulting in the UK. Each note is based on what the company says on its own
                 website. Talk to a few and pick the fit.
               </p>

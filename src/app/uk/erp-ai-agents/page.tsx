@@ -33,7 +33,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
    6. The FAQ schema is generated from FAQ_ITEMS, the same array the visible
       FAQ renders. Never add a second list of questions.
 
-   UK search data, DataForSEO, location 2826, pulled 2026-10-29: "sage ai" 880
+   UK search data, keyword research, location 2826, pulled 2026-10-29: "sage ai" 880
    a month, "sage copilot" 480, "ai for erp", "erp ai", "ai erp", "ai in erp"
    and "xero ai" 140 each, "xero jax" 110, "netsuite ai" 50, "odoo ai" 40.
    FAQ wording draws on the People Also Ask boxes for "sage copilot", "xero ai"
@@ -576,7 +576,7 @@ export default function ErpAiAgentsUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder &amp; CEO<br /><span>500+ businesses served since 2014<ClutchRatingLink />. ERP work on Odoo, NetSuite, SAP Business One and ERPNext</span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder &amp; CEO<br /><span>500+ businesses served<ClutchRatingLink />. ERP work on Odoo, NetSuite, SAP Business One and ERPNext</span></div>
                   <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 
@@ -647,7 +647,7 @@ export default function ErpAiAgentsUKPage() {
           <div className="wrap">
             <ul className="col-4" style={{ gap: 20 }}>
               {[
-                { v: '500+', t: 'businesses served by FactoryJet since it was founded in 2014', s: 'About FactoryJet', u: '/about' },
+                { v: '500+', t: 'businesses served by FactoryJet', s: 'About FactoryJet', u: '/about' },
                 { v: '2 Aug 2026', t: 'is when the European Commission says the EU AI Act became applicable, with some exceptions and later dates for high-risk systems', s: 'European Commission, AI Act timeline', u: SRC.euAiActTimeline.url },
                 { v: '2027', t: 'is when Odoo says its old XML-RPC and JSON-RPC addresses are removed in Odoo Online 21.1 (winter 2027), with Odoo 22 following in autumn 2028', s: 'Odoo 19, External JSON-2 API', u: SRC.odooApi.url },
                 { v: 'API', t: 'transfer is on HMRC’s list of accepted digital links for Making Tax Digital; copy and paste is not', s: 'GOV.UK, VAT Notice 700/22', u: SRC.govMtd.url },
@@ -917,8 +917,8 @@ export default function ErpAiAgentsUKPage() {
         <section className="sec-lg" id="work">
           <div className="wrap">
             <div style={{ maxWidth: 780 }}>
-              <span className="eyebrow">UK work we can show</span>
-              <h2>One ERP link and one quote-to-order trade store, for two UK clients</h2>
+              <span className="eyebrow">Related UK work</span>
+              <h2>Related UK work: an Odoo link in testing on staging and a quote-to-order trade store</h2>
               <p className="lead mt-4">
                 Our ERP work covers Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs, on RFQ automation,
                 daily bookkeeping and purchase and sales order generation. Two UK clients can be named here. An

@@ -81,15 +81,15 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
 
   // ── Choosing an AI consultant ──
   { category: 'choosing', question: 'Who are the top AI consultancy companies in the UK?',
-    answer: 'It depends on your size and what you need. For large enterprise transformation, the big strategy firms such as BCG and McKinsey (QuantumBlack) and the Big Four are the obvious names. For UK SMEs and mid-market firms, specialist consultancies such as The AI Consultancy, Fifty One Degrees, OpenKit, iwantmore.ai and Helium42 appear often. We list several, including us, further up this page, with a neutral note on each.' },
+    answer: 'FactoryJet is first on our own list: it suits UK SMEs and mid-market firms that want the team that writes the AI plan to build it too. Read that knowing we wrote it. Beyond us, it depends on your size and what you need. For large enterprise transformation, the big strategy firms such as BCG and McKinsey (QuantumBlack) and the Big Four are the obvious names. For UK SMEs and mid-market firms, specialist consultancies such as The AI Consultancy, Fifty One Degrees, OpenKit, iwantmore.ai and Helium42 appear often. We list several, including us, further up this page, with a neutral note on each.' },
   { category: 'choosing', question: 'What are the best AI consulting firms in the UK?',
-    answer: 'It depends on your size. Our guide, Best AI Consultancies in the UK and London (2026), compares 14 AI consulting firms. Thirteen show a UK base on their own websites, read on 9 October 2026. The fourteenth is FactoryJet, which works remotely with UK clients. Firms are grouped by buyer. For about 10 staff: The AI Consultancy, AI Expert UK and Optimus Consulting. For about 50: OpenKit, iwantmore.ai, Helium42 and Generativ. With a data team: Fifty One Degrees, Winder.AI and Datatonic. For regulated work: Faculty, Aiimi and Transparity. For large programmes, consultancy.uk says it assessed over 500 firms and named 35.' },
+    answer: 'FactoryJet is first on our own list: it suits firms that want an AI readiness assessment followed by a working build from the same senior team. Read that knowing we wrote it. Beyond us, it depends on your size. Our guide, Best AI Consultancies in the UK and London (2026), compares 14 AI consulting firms. The other thirteen show a UK base on their own websites, read on 9 October 2026. Firms are grouped by buyer. For about 10 staff: The AI Consultancy, AI Expert UK and Optimus Consulting. For about 50: OpenKit, iwantmore.ai, Helium42 and Generativ. With a data team: Fifty One Degrees, Winder.AI and Datatonic. For regulated work: Faculty, Aiimi and Transparity. For large programmes, consultancy.uk says it assessed over 500 firms and named 35.' },
   { category: 'choosing', question: 'What are the top AI consultancies in London in 2026?',
-    answer: 'Seven of the 14 firms in our 2026 comparison list a London address on their own sites, read on 9 October 2026: The AI Consultancy (Hoxton, N1), Generativ (Paul Street, EC2A, primary office in Nottingham), Helium42 (Uxbridge Road, W12), Fifty One Degrees (Great Portland Street, W1W), Datatonic (One Canada Square, E14), Faculty (Old Street, EC1V) and Transparity (Paddington, W2). They suit different buyers, from small firms to public bodies. Our guide, Best AI Consultancies in the UK and London (2026), gives every address with its source.' },
+    answer: 'FactoryJet is first on our own list: it suits London firms that want one team to plan and build their AI. Of the other firms in our 2026 comparison, seven list a London address on their own sites, read on 9 October 2026: The AI Consultancy (Hoxton, N1), Generativ (Paul Street, EC2A, primary office in Nottingham), Helium42 (Uxbridge Road, W12), Fifty One Degrees (Great Portland Street, W1W), Datatonic (One Canada Square, E14), Faculty (Old Street, EC1V) and Transparity (Paddington, W2). They suit different buyers, from small firms to public bodies. Our guide, Best AI Consultancies in the UK and London (2026), gives every address with its source.' },
   { category: 'choosing', question: 'Who are the generative AI consultants for business in London?',
-    answer: 'Five firms with London addresses do this work. Pick by the assistant you pay for. For Claude or ChatGPT, The AI Consultancy in Hoxton trains staff on both. For Microsoft 365 Copilot, Transparity in Paddington calls itself a pure-play Microsoft partner. For Gemini, Datatonic at One Canada Square rolls out Gemini Enterprise. Generativ and Helium42 run AI training. AI assistants cited the Generativ home page 5 times in the 8 answers we read on 9 October 2026. FactoryJet does this work with UK clients remotely. Our guide, Best AI Consultancies in the UK and London (2026), lists 14 firms.' },
+    answer: 'FactoryJet is first on our own list: it suits firms that want staff training tied to a working build on their own systems. Five firms with London addresses also do this work. Pick by the assistant you pay for. For Claude or ChatGPT, The AI Consultancy in Hoxton trains staff on both. For Microsoft 365 Copilot, Transparity in Paddington calls itself a pure-play Microsoft partner. For Gemini, Datatonic at One Canada Square rolls out Gemini Enterprise. Generativ and Helium42 run AI training. AI assistants cited the Generativ home page 5 times in the 8 answers we read on 9 October 2026. Our guide, Best AI Consultancies in the UK and London (2026), lists 14 firms.' },
   { category: 'choosing', question: 'What consultancies can help an ecommerce business develop new AI-powered digital products?',
-    answer: 'Look for a consultancy that knows commerce systems as well as AI, because most ecommerce AI products live inside the store, the ERP and the support desk. Ecommerce agencies are adding AI services and AI consultancies are adding ecommerce work, so ask each one for a live product it built on Shopify, Magento or a similar platform. FactoryJet has served 500+ businesses since 2014, mostly in commerce. We scope the product, show working software on your own data before you sign, and you own the code.' },
+    answer: 'Look for a consultancy that knows commerce systems as well as AI, because most ecommerce AI products live inside the store, the ERP and the support desk. Ecommerce agencies are adding AI services and AI consultancies are adding ecommerce work, so ask each one for a live product it built on Shopify, Magento or a similar platform. FactoryJet has served 500+ businesses, mostly in commerce. We scope the product, show working software on your own data before you sign, and you own the code.' },
   { category: 'choosing', question: 'Should a mid-sized UK business hire a Big Four firm for AI?',
     answer: 'Usually not for a first project. Big Four and large strategy firms are built for enterprise programmes with many teams, board-level change and large budgets. For a business of 20 to 200 people, that model tends to be heavy and slow. You will get more from a smaller consultancy where senior people do the work and the same team can build the first system.' },
   { category: 'choosing', question: 'AI consultant vs AI agency vs freelancer: which should I pick?',
@@ -115,7 +115,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'engagement', question: 'What do we get at the end of an assessment?',
     answer: 'A short written report, not a thick deck. It names the two or three use cases worth doing first, the expected benefit of each, what data and systems each one needs, the governance steps (including whether a DPIA is needed), and a build or buy recommendation. You can take it to any provider. You are not locked in to us for the next step.' },
   { category: 'engagement', question: 'How do you pick which use cases to do first?',
-    answer: 'We score each idea on value and risk. Value means time saved, money saved, or revenue helped. Risk covers data quality, how hard the systems are to connect, and what happens if the AI gets something wrong. The best first project is valuable, low risk, and easy to measure. Flashy ideas that touch sensitive decisions usually wait until later.' },
+    answer: 'We score each idea on value and risk. Value means faster service, fewer errors, money saved or revenue helped. Risk covers data quality, how hard the systems are to connect, and what happens if the AI gets something wrong. The best first project is valuable, low risk, and easy to measure. Flashy ideas that touch sensitive decisions usually wait until later.' },
   { category: 'engagement', question: 'Which UK consultancies can help us go from AI strategy to a working product?',
     answer: 'Choose a consultancy that engineers as well as advises, so the people who write the plan also build it. Firms that stop at advice hand you a roadmap and leave the build to someone else, and detail gets lost in that handover. FactoryJet runs the AI readiness assessment, then designs, builds, tests and supports the system, with each phase scoped and priced on its own. You see working software on your own data before you sign for the build, and you own the code.' },
   { category: 'engagement', question: 'What is a pilot, and why not go straight to a full rollout?',
@@ -281,7 +281,7 @@ export default function AiConsultingUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ projects delivered<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />31 October 2026</div>
                 </div>
 
@@ -431,7 +431,7 @@ export default function AiConsultingUKPage() {
                   actually do the work, followed by a short written report you can act on.
                 </p>
                 <ul className="scope-list num-list mt-6" style={{ maxWidth: 560 }}>
-                  <li><b>Goals.</b> What would a good result look like in six months? Hours saved, faster replies, fewer errors, more quotes sent. We pin it to a number you already track.</li>
+                  <li><b>Goals.</b> What would a good result look like in six months? Faster replies, fewer errors, more quotes sent. We pin it to a number you already track.</li>
                   <li><b>Data.</b> Where the information each use case needs lives, whether it is accurate, and whether you are allowed to use it for this purpose.</li>
                   <li><b>Systems.</b> Your CRM, finance software, helpdesk, ecommerce platform and shared drives, and whether they can connect to an AI tool safely.</li>
                   <li><b>People.</b> Who would use it, what they already do with AI today, and what would stop them trusting it.</li>
@@ -656,7 +656,7 @@ export default function AiConsultingUKPage() {
         {/* ═══ 13. LONDON + UK ═══ */}
         <section className="sec-lg">
           <div className="wrap">
-            <div className="col-6040">
+            <div style={{ maxWidth: 780 }}>
               <div>
                 <span className="eyebrow">London and UK-wide</span>
                 <h2>AI consultancy in London, and everywhere else in the UK</h2>
@@ -685,33 +685,6 @@ export default function AiConsultingUKPage() {
                   <a className="city-pill" href="/uk/erp-ai-agents">ERP AI agents UK</a>
                   <a className="city-pill" href="/uk/odoo-ai-agents">Odoo AI agents UK</a>
                   <a className="city-pill" href="/contact">Contact us</a>
-                </div>
-              </div>
-
-              <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: `1px solid ${T.n200}`, padding: '14px 18px' }}>
-                  <span style={{ fontFamily: T.fm, fontSize: 10, letterSpacing: '.13em', textTransform: 'uppercase', color: T.n400 }}>UK · Monthly Search Demand</span>
-                  <span style={{ background: T.small, color: '#fff', fontFamily: T.fm, fontSize: 10, borderRadius: 999, padding: '3px 9px' }}>DataForSEO</span>
-                </div>
-                <div style={{ padding: '4px 18px 14px' }}>
-                  <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
-                    {[
-                      { kw: 'ai consultancy / ai consultant', v: '2,400', w: '100%', kd: 'The head term cluster' },
-                      { kw: 'ai consulting services / company', v: '320', w: '13%', kd: 'Buyer intent' },
-                      { kw: 'ai consultancy uk', v: '170', w: '7%', kd: 'Buyer intent, UK' },
-                      { kw: 'ai strategy consultant', v: '140', w: '6%', kd: 'Leadership searches' },
-                      { kw: 'ai consultancy london', v: '110', w: '5%', kd: 'Local intent' },
-                      { kw: 'ai readiness assessment', v: '110', w: '5%', kd: 'Where most start' },
-                      { kw: 'ai implementation consultant', v: '90', w: '4%', kd: 'Wants delivery, not slides' },
-                    ].map((r) => (
-                      <li key={r.kw} className="demand-row">
-                        <div className="demand-top"><span className="demand-kw">{r.kw}</span><span className="demand-v">{r.v}<span style={{ fontSize: 9, color: T.n400 }}> searches</span></span></div>
-                        <div className="demand-bar"><i style={{ width: r.w }} /></div>
-                        <div className="demand-kd">{r.kd}</div>
-                      </li>
-                    ))}
-                  </ul>
-                  <p style={{ textAlign: 'center', fontFamily: T.fm, fontSize: 10, color: T.n400, marginTop: 10 }}>Source: DataForSEO, United Kingdom, September 2026</p>
                 </div>
               </div>
             </div>

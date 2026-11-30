@@ -12,7 +12,7 @@ const WATERMARKS: Array<{
   left: string;
   rotate: number;
 }> = [
-  { label: "£10B+", top: "8%", left: "4%", rotate: -6 },
+  { label: "£23.9B", top: "8%", left: "4%", rotate: -6 },
   { label: "54%", top: "14%", left: "82%", rotate: 5 },
   { label: "£265B+", top: "62%", left: "6%", rotate: 4 },
   { label: "30%", top: "70%", left: "78%", rotate: -5 },
@@ -120,8 +120,8 @@ export default function FinalCTA() {
           >
             Whether you need a high-performance website, a revenue-generating
             online store, custom AI agents that work 24/7, or AI SEO that gets
-            you found in ChatGPT and Google alike, FactoryJet delivers it all
-            at pricing that makes traditional agencies uncomfortable. Start
+            you found in ChatGPT and Google alike, FactoryJet builds it at a
+            fixed price per agreed scope, with a demo before you sign. Start
             with a free digital audit.
           </p>
 

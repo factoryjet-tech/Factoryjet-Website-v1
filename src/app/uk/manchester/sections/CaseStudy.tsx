@@ -31,7 +31,7 @@ const WORK = [
     caseStudy: "/case-studies/yadav-entrance-automation-website-seo",
   },
   {
-    tag: "Shopify · US store",
+    tag: "US build: Shopify store",
     client: "Shopholistico",
     summary:
       "A custom Shopify theme for a whole-food supplement brand selling across the US, with subscribe-and-save plans, bundles and two landing pages built for Meta ads.",

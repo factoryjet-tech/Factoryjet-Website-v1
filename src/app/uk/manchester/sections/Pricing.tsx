@@ -3,11 +3,11 @@ import UkAuditButton from "@/app/uk/sections/UkAuditButton";
 
 const PRICING_ROWS = [
   {
-    service: "Custom Website (5–8 pages)",
+    service: "Custom Website (5 to 8 pages)",
     included: "Custom design, build, on-page SEO, launch & training",
   },
   {
-    service: "Premium Website (10–20 pages)",
+    service: "Premium Website (10 to 20 pages)",
     included: "Deeper content, advanced design, integrations",
   },
   {
@@ -30,7 +30,7 @@ const PRICING_ROWS = [
 
 const INCLUDES = [
   "Next.js 15 build",
-  "Lighthouse 90+ guaranteed",
+  "Speed test results sent to you",
   "Full schema stack",
   "90-day post-launch support",
   "Mobile-first responsive",

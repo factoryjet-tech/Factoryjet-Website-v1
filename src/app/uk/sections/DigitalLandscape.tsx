@@ -149,8 +149,7 @@ export default function DigitalLandscape() {
                 integrated AI into their operations, and 87% of those using
                 it describe their adoption as only partial. Among small
                 businesses with under 50 employees, just 26% have adopted AI
-                at all, with the top barriers being lack of expertise (35%),
-                high costs (30%), and uncertain ROI (25%).
+                at all.
               </p>
               <p>
                 This gap represents one of the largest business opportunities

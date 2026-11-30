@@ -28,7 +28,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
       and shares no sentence with /services/ecommerce-erp-integration.
    5. The FAQ schema is generated from FAQ_ITEMS, the same array the visible
       FAQ renders. Never add a second list of questions.
-   6. Keyword and question wording: DataForSEO, United Kingdom (2826), pulled
+   6. Keyword and question wording: keyword research, United Kingdom (2826), pulled
       2026-10-29. Monthly searches: "erp integration" 140, "ecommerce erp
       integration" 50, "shopify netsuite integration" 40, "shopify sage
       integration" 30, "magento erp integration" 30, "shopify erp" 30. */
@@ -93,7 +93,7 @@ const srcOn = (id: SrcKey): string | undefined => (SRC[id] as { on?: string }).o
 /* FAQ source of truth (drives the visible FAQ and the FAQ schema).
    Question wording draws on Google question boxes for "ecommerce erp
    integration" and "erp integration", United Kingdom, 2026-10-29
-   (DataForSEO), plus the system pairs UK buyers search for by name. */
+   (keyword research), plus the system pairs UK buyers search for by name. */
 const FAQ_CATEGORIES = [
   { key: 'basics', label: 'ERP integration basics' },
   { key: 'systems', label: 'Stores, ERPs and connectors' },
@@ -451,7 +451,7 @@ export default function EcommerceErpIntegrationUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
                 <p className="mt-4" style={{ maxWidth: 560, fontSize: 14, color: T.n400 }}>
@@ -531,7 +531,7 @@ export default function EcommerceErpIntegrationUKPage() {
           <div className="wrap">
             <ul className="col-4" style={{ gap: 20 }}>
               {[
-                { v: '500+', t: 'businesses served by FactoryJet since it was founded in 2014', s: 'About FactoryJet', u: '/about' },
+                { v: '500+', t: 'businesses served by FactoryJet', s: 'About FactoryJet', u: '/about' },
                 { v: '20 / 5 / 0', t: 'per cent: the standard, reduced and zero VAT rates an order line can carry', s: 'GOV.UK, VAT rates', u: SRC.govVatRates.url },
                 { v: '10x', t: 'the API allowance on Shopify Plus (1,000 points a second) against standard Shopify plans (100)', s: 'Shopify Dev, rate limits', u: SRC.shopifyLimits.url },
                 { v: '6 years', t: 'is the minimum GOV.UK sets for keeping the VAT records your link writes', s: 'GOV.UK, VAT records', u: SRC.govVatRecords.url },
@@ -827,8 +827,8 @@ export default function EcommerceErpIntegrationUKPage() {
         <section className="sec-lg" id="recent-work">
           <div className="wrap">
             <div style={{ maxWidth: 780 }}>
-              <span className="eyebrow">Recent UK work</span>
-              <h2>Two UK trade builds: one ERP link, one trade storefront</h2>
+              <span className="eyebrow">Related UK work</span>
+              <h2>Two related UK trade builds: an Odoo link in testing and a trade storefront</h2>
             </div>
             <ul className="col-2 mt-8">
               <li className="card">

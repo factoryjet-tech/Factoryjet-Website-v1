@@ -597,7 +597,7 @@ export default function AccountsPayableAutomationUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />11 October 2026</div>
                 </div>
 
@@ -652,12 +652,10 @@ export default function AccountsPayableAutomationUKPage() {
               </p>
             </div>
             <p className="lead mt-8" style={{ maxWidth: 920 }}>
-              On 11 October 2026 we searched Google UK for “accounts payable automation”. Of the nine organic results
-              we logged, eight came from companies that sell finance or document software and one was a software review
-              site. Renting a product
+              Renting an accounts payable product
               suits a finance team whose invoices are tidy and whose approvals fit the product’s settings. FactoryJet
               does the other job, an agent built around your suppliers, your purchase orders, your approval limits and
-              your ledger. This page covers both routes, with prices read on each vendor’s own page that day.
+              your ledger. This page covers both routes, with prices read on each vendor’s own page on 11 October 2026.
             </p>
           </div>
         </section>
@@ -1171,10 +1169,10 @@ export default function AccountsPayableAutomationUKPage() {
           </div>
         </section>
 
-        {/* 14. ENGAGEMENT SHAPES + DEMAND */}
+        {/* 14. ENGAGEMENT SHAPES */}
         <section className="sec-lg dot-grid">
           <div className="wrap">
-            <div className="col-6040">
+            <div style={{ maxWidth: 760 }}>
               <div>
                 <span className="eyebrow">Scope first</span>
                 <h2>Three ways to scope an AP automation project with us</h2>
@@ -1196,30 +1194,6 @@ export default function AccountsPayableAutomationUKPage() {
                 </div>
               </div>
 
-              <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: `1px solid ${T.n200}`, padding: '14px 18px' }}>
-                  <span style={{ fontFamily: T.fm, fontSize: 12, letterSpacing: '.13em', textTransform: 'uppercase', color: T.n400 }}>UK · Monthly Search Demand</span>
-                  <span style={{ background: T.small, color: '#fff', fontFamily: T.fm, fontSize: 12, borderRadius: 999, padding: '3px 9px' }}>DataForSEO</span>
-                </div>
-                <div style={{ padding: '4px 18px 14px' }}>
-                  <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
-                    {[
-                      { kw: 'accounts payable automation', v: '390', w: '100%', kd: 'The head term' },
-                      { kw: 'invoice automation', v: '110', w: '28%', kd: 'The same job, named by the document' },
-                      { kw: 'invoice processing automation', v: '90', w: '23%', kd: 'Finance teams comparing methods' },
-                      { kw: 'ai invoice processing', v: '70', w: '18%', kd: 'Buyers asking what AI adds' },
-                      { kw: 'ai accounts payable', v: '30', w: '8%', kd: 'The newest wording' },
-                    ].map((r) => (
-                      <li key={r.kw} className="demand-row">
-                        <div className="demand-top"><span className="demand-kw">{r.kw}</span><span className="demand-v">{r.v}<span style={{ fontSize: 12, color: T.n400 }}> searches</span></span></div>
-                        <div className="demand-bar"><i style={{ width: r.w }} /></div>
-                        <div className="demand-kd">{r.kd}</div>
-                      </li>
-                    ))}
-                  </ul>
-                  <p style={{ textAlign: 'center', fontFamily: T.fm, fontSize: 12, color: T.n400, marginTop: 10 }}>Source: DataForSEO, United Kingdom, read on 11 October 2026</p>
-                </div>
-              </div>
             </div>
             <p className="mt-8" style={{ maxWidth: 760 }}>
               Buying for another market? See{' '}

@@ -74,7 +74,7 @@ export default function CityLinksUK({
               marginBottom: '8px',
             }}
           >
-            United Kingdom Engineering Network
+            UK cities we work with
           </span>
           <h2
             style={{
@@ -85,7 +85,7 @@ export default function CityLinksUK({
               margin: '0 0 10px',
             }}
           >
-            Digital Engineering &amp; AI Search Hubs Across Great Britain
+            FactoryJet in other UK cities
           </h2>
           <p
             style={{
@@ -96,7 +96,7 @@ export default function CityLinksUK({
               lineHeight: 1.6,
             }}
           >
-            Explore regional commercial telemetry, high-performance Next.js architectures, and localized AI search optimization across all major UK metros.
+            Pick a city or a service to see what we build for businesses there: websites, online stores, AI agents and SEO.
           </p>
         </div>
 
@@ -113,7 +113,7 @@ export default function CityLinksUK({
               textAlign: 'center',
             }}
           >
-            Regional City Hubs
+            Cities
           </div>
           <div
             style={{
@@ -176,7 +176,7 @@ export default function CityLinksUK({
               marginBottom: '12px',
             }}
           >
-            National Specialized Capabilities
+            UK services
           </div>
           <div
             style={{

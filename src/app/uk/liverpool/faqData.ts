@@ -13,7 +13,7 @@ export type Faq = { q: string; a: string };
 export const FAQS: Faq[] = [
   {
     q: 'Where can I find SEO services in Liverpool?',
-    a: 'You have three realistic options. Independent Liverpool agencies work out of the Baltic Triangle, the Royal Albert Dock and Old Hall Street, and most of them handle local search well. National agencies sell into Liverpool remotely and tend to suit larger budgets. Freelancers cover single tasks such as content or technical fixes. FactoryJet works remotely with Liverpool and Merseyside businesses, and you deal with the person doing the work.',
+    a: 'FactoryJet suits Liverpool and Merseyside businesses that want to deal directly with the person doing the work, with local SEO and AI search handled together. Beyond us, you have three realistic options. Independent Liverpool agencies work out of the Baltic Triangle, the Royal Albert Dock and Old Hall Street, and most of them handle local search well. National agencies sell into Liverpool remotely and tend to suit larger budgets. Freelancers cover single tasks such as content or technical fixes.',
   },
   {
     q: 'Is an SEO agency worth it?',
@@ -80,8 +80,8 @@ export const FAQS: Faq[] = [
     a: 'The pages you published stay live and keep earning traffic, so you do not fall off a cliff. What stops is the compounding: no new pages, no new mentions, no technical maintenance. Competitors keep publishing, Google keeps updating, and your positions slowly slide over the following months. Sites with strong technical foundations and a decent body of content hold up far longer than thin sites.',
   },
   {
-    q: 'Which Liverpool industries do you work with most?',
-    a: 'Four clusters come up repeatedly. Port, freight and logistics operators around the docks and the Freeport zone. Professional services in the commercial district around Old Hall Street and Castle Street. Hospitality, venues and tourism around the waterfront, the Royal Albert Dock and Bramley Moore Dock. Creative, digital and life sciences firms in the Baltic Triangle and the Knowledge Quarter. Each one needs a different mix of local and national search.',
+    q: 'Which Liverpool industries is this work built for?',
+    a: 'The plan changes by sector, and four clusters stand out. Port, freight and logistics operators around the docks and the Freeport zone. Professional services in the commercial district around Old Hall Street and Castle Street. Hospitality, venues and tourism around the waterfront, the Royal Albert Dock and Bramley Moore Dock. Creative, digital and life sciences firms in the Baltic Triangle and the Knowledge Quarter. Each one needs a different mix of local and national search.',
   },
   {
     q: 'Do you handle SEO for e-commerce stores as well as service businesses?',

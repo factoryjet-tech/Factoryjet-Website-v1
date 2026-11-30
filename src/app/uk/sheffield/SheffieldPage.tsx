@@ -97,26 +97,22 @@ const PROCESS_STEPS = [
   },
 ];
 
-// ─── Section 10 data (Testimonials) ──────────────────────────────────────────
-
-const TESTIMONIALS = [
+// ─── Section 10 data (Work you can check) ───────────────────────────────────
+// 2026-11-30: three named Sheffield testimonials (Whitfield, Holbrook,
+// Patterson) were removed. No client record backed them. These two entries are
+// real UK clients with case studies in src/data/case-studies/index.ts.
+const UK_WORK = [
   {
-    quote: "FactoryJet delivered our new website in exactly 6 days. It looks better than anything I\u2019ve seen from Sheffield agencies charging three times the price. The AI chatbot alone has brought in 12 new enquiries in the first month.",
-    name: "James Whitfield",
-    title: "Owner",
-    company: "Whitfield Professional Services, Sheffield",
+    client: "GPSUK",
+    tag: "Related UK work · Commerceflo trade storefront",
+    desc: "A trade storefront for a UK promotional products supplier. Business buyers log in, see their own account prices, and move from quote to order without retyping. Live, with SEO and AI search work ongoing.",
+    href: "/case-studies/gpsuk-promotional-products",
   },
   {
-    quote: "I was sceptical about the 7-day promise but they delivered on day 5. Our Ecclesall Road shop now ranks on page one for \u201csheffield independent gifts\u201d and footfall has genuinely increased. Worth every penny.",
-    name: "Sarah Holbrook",
-    title: "Founder",
-    company: "Holbrook Gifts, Ecclesall Road",
-  },
-  {
-    quote: "As a plumber in Sheffield I never thought I needed a proper website. FactoryJet proved me wrong. I now get 80% of my new jobs through the site. The Google ranking for \u201cemergency plumber Sheffield\u201d is incredible.",
-    name: "Mark Patterson",
-    title: "Director",
-    company: "Patterson Plumbing Services, Sheffield",
+    client: "Sow Easy",
+    tag: "Related UK work · WooCommerce plus Odoo",
+    desc: "A WooCommerce trade store for a B2B distributor, reading stock, pricing and SKUs from Odoo. The build is in progress and being tested on staging before launch.",
+    href: "/case-studies/sow-easy-distributor-portal",
   },
 ];
 
@@ -174,7 +170,7 @@ const STATS = [
     prefix: "",
     suffix: "",
     display: "7",
-    label: "Days to go from brief to live website, guaranteed",
+    label: "Days or fewer to launch a business website of up to 5 pages",
   },
   {
     id: "lcp",
@@ -244,9 +240,6 @@ export default function SheffieldPage() {
   const processSteps = useRef<(HTMLDivElement | null)[]>([]);
   const aiRef        = useRef<HTMLElement>(null);
   const aiLeftRef    = useRef<HTMLDivElement>(null);
-  const aiRightRef   = useRef<HTMLDivElement>(null);
-  const testimonialsRef  = useRef<HTMLElement>(null);
-  const testimonialCards = useRef<(HTMLDivElement | null)[]>([]);
   const credRef          = useRef<HTMLElement>(null);
   const credStatRefs     = useRef<(HTMLSpanElement | null)[]>([]);
 
@@ -308,37 +301,16 @@ export default function SheffieldPage() {
   // GSAP: Section 8, AI columns slide (x-only, no opacity)
   useGSAP(() => {
     if (typeof window === "undefined") return;
-    if (!aiLeftRef.current || !aiRightRef.current) return;
+    if (!aiLeftRef.current) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const trigger = { trigger: aiRef.current, start: "top 78%", toggleActions: "play none none none" };
     gsap.fromTo(aiLeftRef.current,
       { x: -60 }, { x: 0, duration: 0.9, ease: "power2.out", immediateRender: false, scrollTrigger: trigger }
     );
-    gsap.fromTo(aiRightRef.current,
-      { x: 60 }, { x: 0, duration: 0.9, ease: "power2.out", immediateRender: false, scrollTrigger: trigger }
-    );
     return () => { ScrollTrigger.getAll().forEach((t) => t.kill()); };
   }, []);
 
   // Section 9 pricing: handled in PricingSection dynamic component
-
-  // GSAP: Section 10, testimonial cards stagger (y-only, no opacity)
-  useGSAP(() => {
-    if (typeof window === "undefined") return;
-    const cards = testimonialCards.current.filter(Boolean);
-    if (!cards.length) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    gsap.fromTo(
-      cards,
-      { y: 40 },
-      {
-        y: 0, duration: 0.7, stagger: 0.12, ease: "power2.out",
-        immediateRender: false,
-        scrollTrigger: { trigger: testimonialsRef.current, start: "top 80%", toggleActions: "play none none none" },
-      }
-    );
-    return () => { ScrollTrigger.getAll().forEach((t) => t.kill()); };
-  }, []);
 
   return (
     <>
@@ -621,38 +593,30 @@ export default function SheffieldPage() {
               {/* ── Right column: comparison visual ──────────────────── */}
               <div ref={whyRightRef} data-gsap="true" className="flex flex-col gap-5">
 
-                {/* Speed comparison bars */}
+                {/* Delivery time. 2026-11-30: the "traditional agencies 6 to 12
+                    weeks" bar and the "up to 8x faster" line were removed; neither
+                    had a source. The 7-day figure is scoped to what it covers. */}
                 <div className="bg-white rounded-2xl border border-[#E9ECEF] p-6 flex flex-col gap-5">
                   <p className="text-[11px] font-semibold uppercase tracking-[0.1em] text-[#5C6270]">
-                    Delivery time comparison
+                    Delivery time
                   </p>
 
-                  {/* Traditional agencies bar */}
                   <div className="flex flex-col gap-[6px]">
-                    <div className="flex items-center justify-between">
-                      <span className="text-[13px] font-medium text-[#5C6270]">Traditional agencies</span>
-                      <span className="text-[12px] font-semibold text-[#5C6270]">6 to 12 weeks</span>
-                    </div>
-                    <div className="h-[8px] w-full rounded-full bg-[#F1F3F5]">
-                      <div className="h-full w-full rounded-full bg-[#D1D5DB]" />
+                    <div className="flex items-center justify-between gap-4">
+                      <span className="text-[13px] font-semibold text-[#0a0a0a]">Business website, up to 5 pages</span>
+                      <span className="text-[12px] font-bold text-[#B23E13] whitespace-nowrap">Under 7 days</span>
                     </div>
                   </div>
 
-                  {/* FactoryJet bar */}
                   <div className="flex flex-col gap-[6px]">
-                    <div className="flex items-center justify-between">
-                      <span className="text-[13px] font-semibold text-[#0a0a0a]">FactoryJet</span>
-                      <span className="text-[12px] font-bold text-[#B23E13]">7 days</span>
-                    </div>
-                    <div className="h-[8px] w-full rounded-full bg-[#F1F3F5]">
-                      <div className="h-full w-[12%] rounded-full bg-[#F05A28]" />
+                    <div className="flex items-center justify-between gap-4">
+                      <span className="text-[13px] font-medium text-[#5C6270]">Larger sites and online stores</span>
+                      <span className="text-[12px] font-semibold text-[#5C6270] whitespace-nowrap">Date set in your quote</span>
                     </div>
                   </div>
 
                   <p className="text-[12px] text-[#5C6270] pt-2 border-t border-[#E9ECEF]">
-                    Our AI-assisted process is{" "}
-                    <span className="font-bold text-[#B23E13]">up to 8× faster</span>{" "}
-                    than traditional Sheffield agencies, zero compromise on quality.
+                    SEO work runs month by month and is reported in enquiries.
                   </p>
                 </div>
 
@@ -668,7 +632,7 @@ export default function SheffieldPage() {
                     Fixed-price, quoted up front
                   </p>
                   <p className="text-[13px] text-[#343A40] leading-[1.6]">
-                    Every Sheffield project is fixed-price and scoped to your build. The main drivers are page count, design depth, and any integrations you need. You get one quote up front after a free discovery call, so you know the full cost before work starts, and it typically lands well below what a traditional Sheffield agency charges.
+                    Every Sheffield project is fixed-price and scoped to your build. The main drivers are page count, design depth, and any integrations you need. You get one quote up front after a free discovery call, so you know the full cost before work starts. You see a demo before you sign.
                   </p>
                   <p className="text-[12px] text-[#5C6270] pt-3 border-t border-[#E9ECEF]">
                     No hidden extras. No lock-in contracts. Everything included.
@@ -745,7 +709,7 @@ export default function SheffieldPage() {
                 <p className="text-[14px] text-white/90 leading-[1.7] flex-1">
                   An assistant on your own site, trained on your pages. It answers the
                   questions people ask at nine in the evening, captures the details, and
-                  emails the conversation to you. No extra staff required.
+                  emails the conversation to you.
                 </p>
                 <div className="mt-2 p-4 rounded-xl bg-white/10 border border-white/15 flex flex-col gap-2">
                   <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-white/85">
@@ -922,7 +886,7 @@ export default function SheffieldPage() {
                 className="font-clash font-bold leading-[1.05] tracking-[-0.03em] text-[#0a0a0a]"
                 style={{ fontSize: "clamp(32px, 3.6vw, 52px)" }}
               >
-                Your Sheffield website, live in 7 days
+                A business website of up to 5 pages, live in under 7 days
               </h2>
             </div>
 
@@ -976,7 +940,7 @@ export default function SheffieldPage() {
                 onClick={() => openModal('uk')}
                 className="group inline-flex items-center gap-2 bg-[#B23E13] hover:bg-[#9A3510] text-white text-[16px] font-semibold px-8 py-4 rounded-lg transition-all duration-200 hover:-translate-y-[1px]"
               >
-                Start your 7-day build
+                Start your website build
                 <span className="inline-block transition-transform duration-200 group-hover:translate-x-1">→</span>
               </button>
             </div>
@@ -995,10 +959,10 @@ export default function SheffieldPage() {
           className="bg-white min-h-screen flex items-center border-t border-[#E9ECEF] overflow-hidden"
         >
           <div className="w-full max-w-[1400px] mx-auto px-6 md:px-10 lg:px-20 py-20 overflow-hidden">
-            <div className="grid grid-cols-1 lg:grid-cols-[55fr_45fr] gap-10 lg:gap-16 xl:gap-24 items-center">
+            <div className="grid grid-cols-1 gap-10 items-center">
 
-              {/* ── Left column ──────────────────────────────────────── */}
-              <div ref={aiLeftRef} data-gsap="true" className="flex flex-col">
+              {/* ── Left column. 2026-11-30: the chat mock-up on the right was removed. ── */}
+              <div ref={aiLeftRef} data-gsap="true" className="flex flex-col max-w-[760px]">
                 <p className="text-[12px] font-semibold uppercase tracking-[0.1em] text-[#B23E13] mb-5">
                   Where the AI actually helps
                 </p>
@@ -1046,10 +1010,6 @@ export default function SheffieldPage() {
                 </div>
               </div>
 
-              {/* ── Right column: AI chat mockup ─────────────────────── */}
-              <div ref={aiRightRef} data-gsap="true" className="flex items-center justify-center">
-                <AIChatMockup />
-              </div>
             </div>
           </div>
         </section>
@@ -1061,59 +1021,53 @@ export default function SheffieldPage() {
         <PricingSection />
 
         {/* ════════════════════════════════════════════════════════════════
-            SECTION 10, TESTIMONIALS
-            bg #F8F9FA. Staggered 3-card grid. Jet Blue left border.
+            SECTION 10, WORK YOU CAN CHECK
+            bg #F8F9FA. Two real UK case studies plus the Clutch link.
         ════════════════════════════════════════════════════════════════ */}
         <section
-          id="testimonials"
-          ref={testimonialsRef}
+          id="work"
           className="bg-[#F8F9FA] border-t border-[#E9ECEF]"
         >
           <div className="w-full max-w-[1400px] mx-auto px-6 md:px-10 lg:px-20 py-24">
             {/* Header */}
-            <div className="max-w-[560px] mb-16">
+            <div className="max-w-[640px] mb-12">
               <p className="text-[12px] font-semibold uppercase tracking-[0.1em] text-[#B23E13] mb-4">
-                Client Stories
+                Work you can check
               </p>
               <h2
                 className="font-clash font-bold leading-[1.05] tracking-[-0.03em] text-[#0a0a0a]"
                 style={{ fontSize: "clamp(28px, 3.6vw, 48px)" }}
               >
-                Sheffield businesses getting results
+                Related UK work
               </h2>
+              <p className="mt-4 text-[15px] text-[#5C6270] leading-[1.7]">
+                Two UK clients whose builds you can read about in full. Neither is in
+                Sheffield. Our reviews are on Clutch:{" "}
+                <ClutchRatingLink prefix="" className="underline underline-offset-2 text-[#B23E13]" />.
+              </p>
             </div>
 
-            {/* Staggered card grid */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-start">
-              {TESTIMONIALS.map((t, i) => (
-                <div
-                  key={i}
-                  ref={(el) => { testimonialCards.current[i] = el; }}
-                  data-gsap="true"
-                  className={[
-                    "bg-white rounded-2xl p-6 md:p-8 flex flex-col gap-5",
-                    i === 1 ? "md:mt-10" : i === 2 ? "md:mt-5" : "",
-                  ].join(" ")}
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {UK_WORK.map((w) => (
+                <li
+                  key={w.client}
+                  className="bg-white rounded-2xl p-6 md:p-8 flex flex-col gap-4"
                   style={{ borderLeft: "3px solid #F05A28" }}
                 >
-                  {/* Stars */}
-                  <div className="flex gap-1">
-                    {Array.from({ length: 5 }).map((_, s) => (
-                      <span key={s} className="text-[#FF6B35] text-[16px]">★</span>
-                    ))}
-                  </div>
-                  {/* Quote */}
-                  <p className="text-[15px] text-[#343A40] leading-[1.75] italic flex-1">
-                    {"\u201c"}{t.quote}{"\u201d"}
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#B23E13]">
+                    {w.tag}
                   </p>
-                  {/* Attribution */}
-                  <div className="border-t border-[#E9ECEF] pt-4">
-                    <p className="text-[14px] font-semibold text-[#0a0a0a]">{t.name}</p>
-                    <p className="text-[13px] text-[#5C6270]">{t.title}, {t.company}</p>
-                  </div>
-                </div>
+                  <h3 className="text-[20px] font-semibold text-[#0a0a0a]">{w.client}</h3>
+                  <p className="text-[15px] text-[#343A40] leading-[1.7] flex-1">{w.desc}</p>
+                  <Link
+                    href={w.href}
+                    className="inline-flex items-center min-h-[44px] text-[15px] font-semibold text-[#B23E13] underline underline-offset-4"
+                  >
+                    Read the {w.client} case study
+                  </Link>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
         </section>
 
@@ -1309,7 +1263,7 @@ export default function SheffieldPage() {
 
                 {/* Trust chips */}
                 <div className="flex flex-wrap gap-2">
-                  {["7-day delivery", "No contracts", "Free consultation", "30 days support"].map((chip) => (
+                  {["5-page sites in under 7 days", "No contracts", "Free consultation", "30 days support"].map((chip) => (
                     <span
                       key={chip}
                       className="text-[12px] font-semibold text-white/70 border border-white/[0.18] px-3 py-1 rounded-full"
@@ -1482,9 +1436,9 @@ function BrowserMockup({ onCtaClick }: { onCtaClick: () => void }) {
         {/* Stats row, Jet Blue cards */}
         <div className="flex gap-3">
           {[
-            { label: "7 Days", sub: "Delivery" },
-            { label: "90+",    sub: "Lighthouse" },
-            { label: "5★",     sub: "Rated" },
+            { label: "< 7 days", sub: "5-page site" },
+            { label: "CWV",      sub: "Tested" },
+            { label: "5.0",      sub: "Clutch" },
           ].map((stat) => (
             <div
               key={stat.label}
@@ -1587,91 +1541,3 @@ function TrendIcon() {
   return <TrendingUp size={20} strokeWidth={1.8} className="text-[#F05A28]" />;
 }
 
-// ─── AI Chat Mockup (Section 8) ───────────────────────────────────────────────
-
-function AIChatMockup() {
-  return (
-    <div
-      className="w-full max-w-[400px] rounded-2xl overflow-hidden border border-white/10 bg-[#1a1a2e] flex flex-col"
-      style={{
-        boxShadow: "0 0 40px rgba(0,82,204,0.15), 0 24px 48px rgba(0,0,0,0.4)",
-      }}
-    >
-      {/* Header */}
-      <div className="flex items-center gap-3 px-5 py-4 border-b border-white/[0.06] bg-[#13132a]">
-        <div className="w-8 h-8 rounded-full bg-[#F05A28] flex items-center justify-center flex-shrink-0">
-          <Bot size={16} strokeWidth={2} className="text-white" />
-        </div>
-        <div>
-          <p className="text-[13px] font-semibold text-white leading-none mb-[2px]">FactoryJet AI</p>
-          <p className="text-[11px] text-[#10B981] flex items-center gap-1">
-            <span className="w-[6px] h-[6px] rounded-full bg-[#10B981] inline-block" />
-            Online now
-          </p>
-        </div>
-      </div>
-
-      {/* Chat body */}
-      <div className="flex flex-col gap-4 p-5 flex-1">
-
-        {/* AI message */}
-        <div className="flex items-start gap-3 max-w-[85%]">
-          <div className="w-6 h-6 rounded-full bg-[#F05A28] flex items-center justify-center flex-shrink-0 mt-1">
-            <Bot size={12} strokeWidth={2} className="text-white" />
-          </div>
-          <div className="bg-[#F05A28] rounded-2xl rounded-tl-sm px-4 py-3">
-            <p className="text-[13px] text-white leading-[1.6]">
-              Hi! I&rsquo;m the FactoryJet AI. I can help you get a Sheffield website quote, answer questions, or book a consultation. What do you need?
-            </p>
-          </div>
-        </div>
-
-        {/* User message */}
-        <div className="flex justify-end">
-          <div className="bg-white rounded-2xl rounded-tr-sm px-4 py-3 max-w-[80%]">
-            <p className="text-[13px] text-[#0a0a0a] leading-[1.6]">
-              How much does a 5-page website cost for my Sheffield plumbing business?
-            </p>
-          </div>
-        </div>
-
-        {/* AI reply */}
-        <div className="flex items-start gap-3 max-w-[90%]">
-          <div className="w-6 h-6 rounded-full bg-[#F05A28] flex items-center justify-center flex-shrink-0 mt-1">
-            <Bot size={12} strokeWidth={2} className="text-white" />
-          </div>
-          <div className="bg-[#F05A28] rounded-2xl rounded-tl-sm px-4 py-3">
-            <p className="text-[13px] text-white leading-[1.6]" suppressHydrationWarning>
-              Great question! Our{" "}
-              <span className="font-semibold">Starter package is fixed-price and quoted up front</span>
-              {" "}, that{"\u2019"}s a full 5-page custom site, Sheffield local SEO,
-              and delivered in 5 days. Want me to book a free 30-min call?
-            </p>
-          </div>
-        </div>
-
-        {/* Typing indicator */}
-        <div className="flex items-center gap-3">
-          <div className="w-6 h-6 rounded-full bg-[#F05A28]/30 flex items-center justify-center flex-shrink-0">
-            <Bot size={12} strokeWidth={2} className="text-[#F05A28]" />
-          </div>
-          <div className="bg-[#252540] rounded-2xl rounded-tl-sm px-4 py-3 flex items-center gap-[5px]">
-            <span className="w-[6px] h-[6px] rounded-full bg-white/50 animate-bounce-dot" style={{ animationDelay: "0ms" }} />
-            <span className="w-[6px] h-[6px] rounded-full bg-white/50 animate-bounce-dot" style={{ animationDelay: "150ms" }} />
-            <span className="w-[6px] h-[6px] rounded-full bg-white/50 animate-bounce-dot" style={{ animationDelay: "300ms" }} />
-          </div>
-        </div>
-      </div>
-
-      {/* Input bar */}
-      <div className="px-4 py-3 border-t border-white/[0.06] flex items-center gap-3">
-        <div className="flex-1 h-9 bg-white/[0.06] rounded-lg px-3 flex items-center">
-          <span className="text-[12px] text-white/25">Type a message…</span>
-        </div>
-        <div className="w-9 h-9 rounded-lg bg-[#F05A28] flex items-center justify-center flex-shrink-0">
-          <span className="text-white text-[14px]">↑</span>
-        </div>
-      </div>
-    </div>
-  );
-}

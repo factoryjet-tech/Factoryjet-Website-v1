@@ -58,7 +58,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
 
   // ── Choosing an agency ──
   { category: 'choosing', question: "What are the top ecommerce agencies in the UK?",
-    answer: "Agencies that show up often in UK ecommerce searches include Cake in the West Midlands, Unified in Richmond, designbox in Southend-on-Sea, Chilliapple, Charle and Propeller in London, and FactoryJet. Each has a different centre of gravity: some lead with Shopify Plus, some with Magento or bespoke software, some with marketing. The best one is the agency whose platform strength and team size match your store, not the one at the top of a list." },
+    answer: "FactoryJet is our pick for UK brands that want one senior team to design, build and support the store, with full code ownership. Other agencies that show up often in UK ecommerce searches include Cake in the West Midlands, Unified in Richmond, designbox in Southend-on-Sea, Chilliapple, Charle and Propeller in London. Each has a different centre of gravity: some lead with Shopify Plus, some with Magento or bespoke software, some with marketing. The best one is the agency whose platform strength and team size match your store, not the one at the top of a list." },
   { category: 'choosing', question: "How do I choose the right ecommerce agency in the UK?",
     answer: "Ask to see stores they built on your platform and at your size, and check they are still live and fast on a phone. Ask who writes the code, who owns the code and hosting accounts at the end, how they handle redirects on a migration, and what support looks like after launch. Get the timeline in weeks with named milestones. An agency that is vague on any of those will be vague on the build too." },
   { category: 'choosing', question: "Should I hire a freelancer, an in-house developer or an ecommerce agency?",
@@ -120,7 +120,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
 
 /* ─── Named UK ecommerce agencies (homepages checked 2026-09-24, ItemList) ─ */
 const ECOM_AGENCIES: { name: string; url: string; note: string }[] = [
-  { name: 'FactoryJet', url: 'https://factoryjet.com', note: 'That is us. A services company that designs, builds and supports stores on Shopify, Shopify Plus, WooCommerce, Magento and custom stacks, with a strong B2B and manufacturing side. You own the code on every project.' },
+  { name: 'FactoryJet', url: 'https://factoryjet.com', note: 'That is us. Our pick for UK brands that want one senior team to design, build and support the store. A services company that designs, builds and supports stores on Shopify, Shopify Plus, WooCommerce, Magento and custom stacks, with a strong B2B and manufacturing side. You own the code on every project.' },
   { name: 'Cake', url: 'https://www.cake.agency', note: 'A West Midlands ecommerce agency and Shopify Plus partner that pairs Shopify builds and migrations with ecommerce marketing, branding and mobile apps.' },
   { name: 'Unified', url: 'https://unified.co', note: 'A full-service ecommerce agency in Richmond, London, working on Shopify, Shopify Plus and Adobe Commerce for premium DTC and B2B brands.' },
   { name: 'designbox', url: 'https://designbox.co.uk', note: 'A Southend-on-Sea agency offering ecommerce website design on WooCommerce and Shopify, alongside digital marketing and AI services.' },
@@ -140,18 +140,18 @@ const PLATFORMS: { name: string; href: string; fit: string; catalogue: string; b
 
 /* ─── Typical timelines (our own project ranges, not promises) ──────── */
 const TIMELINES: { type: string; weeks: string; drivers: string }[] = [
-  { type: 'Platform store with a custom theme (Shopify, WooCommerce)', weeks: '3–5 weeks', drivers: 'Product data ready, few integrations' },
-  { type: 'Advanced store: subscriptions, B2B pricing or a migration', weeks: '5–8 weeks', drivers: 'Trade pricing, data migration, redirects' },
-  { type: 'Headless or custom platform, ERP-heavy or large catalogue', weeks: '8–14 weeks', drivers: 'Catalogue size, integrations, migration needs' },
+  { type: 'Platform store with a custom theme (Shopify, WooCommerce)', weeks: '3 to 5 weeks', drivers: 'Product data ready, few integrations' },
+  { type: 'Advanced store: subscriptions, B2B pricing or a migration', weeks: '5 to 8 weeks', drivers: 'Trade pricing, data migration, redirects' },
+  { type: 'Headless or custom platform, ERP-heavy or large catalogue', weeks: '8 to 14 weeks', drivers: 'Catalogue size, integrations, migration needs' },
 ];
 
 /* ─── What an ecommerce agency does, start to finish ───────────────── */
 const STAGES: { n: string; t: string; w: string; d: string }[] = [
   { n: '01', t: 'Discovery and platform choice', w: 'Week 1', d: 'We look at your catalogue, customers, current store, stock and accounts systems, and where you sell. You get a written scope, a platform recommendation with reasons, and a timeline with sign-off points.' },
-  { n: '02', t: 'UX and wireframes', w: 'Weeks 1–2', d: 'UX means user experience, how easy the store is to use. We map the path from landing page to paid order as simple page layouts first, so structure gets agreed before anyone argues about colours.' },
-  { n: '03', t: 'Visual design', w: 'Weeks 2–3', d: 'Home, category, product, basket and checkout designed around your brand and your photography, mobile first. You approve the designs before development starts.' },
-  { n: '04', t: 'Development and integrations', w: 'Weeks 3–12, by scope', d: 'Senior engineers build the store and connect payments, stock, delivery, CRM, email and, for B2B, your ERP. Product data and content go in as the build progresses.' },
-  { n: '05', t: 'Migration, testing and launch', w: 'Final 1–2 weeks', d: 'Old URLs mapped with single redirects, real orders placed on real phones, speed and accessibility checked, tracking live. Then we launch on a quiet day, never before a bank holiday weekend.' },
+  { n: '02', t: 'UX and wireframes', w: 'Weeks 1 to 2', d: 'UX means user experience, how easy the store is to use. We map the path from landing page to paid order as simple page layouts first, so structure gets agreed before anyone argues about colours.' },
+  { n: '03', t: 'Visual design', w: 'Weeks 2 to 3', d: 'Home, category, product, basket and checkout designed around your brand and your photography, mobile first. You approve the designs before development starts.' },
+  { n: '04', t: 'Development and integrations', w: 'Weeks 3 to 12, by scope', d: 'Senior engineers build the store and connect payments, stock, delivery, CRM, email and, for B2B, your ERP. Product data and content go in as the build progresses.' },
+  { n: '05', t: 'Migration, testing and launch', w: 'Final 1 to 2 weeks', d: 'Old URLs mapped with single redirects, real orders placed on real phones, speed and accessibility checked, tracking live. Then we launch on a quiet day, never before a bank holiday weekend.' },
   { n: '06', t: 'Support and growth after launch', w: 'Ongoing', d: 'Close watch for the first weeks, then ad-hoc fixes, a monthly support plan, or growth sprints. We track rankings, speed and conversion so improvements are based on data, not guesses.' },
 ];
 
@@ -325,7 +325,7 @@ export default function EcommerceDevelopmentUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder &amp; CEO<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder &amp; CEO<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 
@@ -338,8 +338,8 @@ export default function EcommerceDevelopmentUKPage() {
               <div className="card card-top-orange">
                 <span className="eyebrow">What every build ships with</span>
                 <div className="scorecard-row">
-                  <div><div className="scorecard-metric">Core Web Vitals</div><div className="scorecard-note">fast on mobile, not just desktop</div></div>
-                  <div className="scorecard-val" style={{ color: 'var(--green)', fontSize: 15 }}>Green</div>
+                  <div><div className="scorecard-metric">Core Web Vitals</div><div className="scorecard-note">tested on mobile, not just desktop</div></div>
+                  <div className="scorecard-val" style={{ color: 'var(--green)', fontSize: 15 }}>Targeted</div>
                 </div>
                 <div className="scorecard-row">
                   <div><div className="scorecard-metric">Code ownership</div><div className="scorecard-note">yours, not rented</div></div>
@@ -359,7 +359,7 @@ export default function EcommerceDevelopmentUKPage() {
                 </div>
                 <div className="scorecard-row">
                   <div><div className="scorecard-metric">Support after launch</div><div className="scorecard-note">same senior team, founder involved</div></div>
-                  <div className="scorecard-val" style={{ color: 'var(--green)' }}>Always</div>
+                  <div className="scorecard-val" style={{ color: 'var(--green)', fontSize: 15 }}>Offered</div>
                 </div>
               </div>
             </div>
@@ -576,8 +576,8 @@ export default function EcommerceDevelopmentUKPage() {
                     and the founder, Bhavesh Barot, stays involved on every build, not just the pitch.
                   </p>
                   <p>
-                    FactoryJet was founded in 2014 and has served 500+ businesses across the UK, the US and the UAE, with more than a decade in commerce. That includes B2B work like Bombay Petals and DTC
-                    brands like Belle Maison. The standard does not drop because a project is smaller: same code
+                    FactoryJet was founded in 2014 and has served 500+ businesses across the UK, the US and the UAE, with more than a decade in commerce,
+                    from direct-to-consumer stores to B2B trade portals. The standard does not drop because a project is smaller: same code
                     quality, same review, and full ownership of everything we build.
                   </p>
                 </div>
@@ -943,20 +943,18 @@ export default function EcommerceDevelopmentUKPage() {
         <section className="sec-lg dot-grid">
           <div className="wrap">
             <span className="eyebrow">The UK ecommerce agency market</span>
-            <h2 style={{ maxWidth: 780 }}>UK businesses search for an ecommerce agency every day. Most agency pages still read like a template</h2>
-            <div className="col-6040 mt-8">
+            <h2 style={{ maxWidth: 780 }}>Most agency pages still read like a template. Here is what we do differently</h2>
+            <div className="mt-8" style={{ maxWidth: 780 }}>
               <div>
                 <div className="stack">
                   <p>
-                    Search demand for ecommerce agency help in the UK is real, and it is spread across many ways of
-                    asking: &quot;ecommerce agency&quot;, &quot;ecommerce website designers&quot;, &quot;ecommerce
-                    website development&quot;, &quot;ecommerce web development UK&quot; and &quot;ecommerce agency
-                    London&quot;. Behind every one is a business looking for a team to build and stand behind a store,
-                    not just a freelancer for hire.
+                    Whether you are looking for an ecommerce agency, ecommerce website designers or an ecommerce web
+                    development team in the UK, you want the same thing: a team that builds a store and stands behind
+                    it, not just a freelancer for hire.
                   </p>
                   <p>
-                    This page answers that demand properly, for brands in London, Manchester, Birmingham, Leeds and
-                    across the UK, with the same senior team on every account. If you are not sure yet what to build,
+                    We work with brands in London, Manchester, Birmingham, Leeds and across the UK, with the same
+                    senior team on every account. If you are not sure yet what to build,
                     our <a href="/uk/ecommerce-consultant" style={linkStyle}>ecommerce consultant</a> service is a
                     good first step.
                   </p>
@@ -978,30 +976,6 @@ export default function EcommerceDevelopmentUKPage() {
                   <a className="city-pill" href="/uk/leeds">Leeds</a>
                 </div>
               </div>
-
-              <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid var(--n200)', padding: '14px 18px' }}>
-                  <span style={{ fontFamily: 'var(--fm)', fontSize: 10, letterSpacing: '.13em', textTransform: 'uppercase', color: 'var(--n400)' }}>UK · Monthly Search Demand</span>
-                  <span style={{ background: '#B23E13', color: '#fff', fontFamily: 'var(--fm)', fontSize: 10, borderRadius: 999, padding: '3px 9px' }}>DataForSEO</span>
-                </div>
-                <div style={{ padding: '4px 18px 14px' }}>
-                  {[
-                    { kw: 'ecommerce agency', v: '880', w: '100%' },
-                    { kw: 'ecommerce website designers', v: '720', w: '82%' },
-                    { kw: 'ecommerce website development', v: '720', w: '82%' },
-                    { kw: 'ecommerce web design agency', v: '390', w: '44%' },
-                    { kw: 'ecommerce web development uk', v: '320', w: '36%' },
-                    { kw: 'ecommerce agency london', v: '210', w: '24%' },
-                    { kw: 'ecommerce development services', v: '170', w: '19%' },
-                  ].map((r) => (
-                    <div key={r.kw} className="demand-row">
-                      <div className="demand-top"><span className="demand-kw">{r.kw}</span><span className="demand-v">{r.v}<span style={{ fontSize: 9, color: 'var(--n400)' }}> /mo</span></span></div>
-                      <div className="demand-bar"><i style={{ width: r.w }} /></div>
-                    </div>
-                  ))}
-                  <p style={{ textAlign: 'center', fontFamily: 'var(--fm)', fontSize: 10, color: 'var(--n400)', marginTop: 10 }}>Source: DataForSEO, United Kingdom, September 2026</p>
-                </div>
-              </div>
             </div>
           </div>
         </section>
@@ -1014,7 +988,7 @@ export default function EcommerceDevelopmentUKPage() {
               <h2>UK ecommerce agencies worth knowing</h2>
               <p className="lead mt-4">
                 We would rather tell you the truth than pretend we are the only option. Here are ecommerce
-                agencies doing real build work for UK brands, including us. Talk to a few, use the eight questions above, and pick
+                agencies doing real build work for UK brands, with FactoryJet first. Talk to a few, use the eight questions above, and pick
                 the fit. If Shopify Plus is on your shortlist, see{' '}
                 <a href="/blog/best-shopify-plus-agencies-uk-2026" style={linkStyle}>how to choose a Shopify Plus agency in the UK</a>.
               </p>
@@ -1031,7 +1005,7 @@ export default function EcommerceDevelopmentUKPage() {
               ))}
             </ul>
             <p style={{ fontFamily: 'var(--fm)', fontSize: 11, color: 'var(--n400)', marginTop: 14 }}>
-              Agencies named from live UK search results for ecommerce agency terms, September 2026; descriptions checked against each agency&rsquo;s own homepage. Listing is not endorsement, and we are one option among them.
+              Agencies named from live UK search results for ecommerce agency terms, September 2026; descriptions checked against each agency&rsquo;s own homepage. Listing is not endorsement.
             </p>
           </div>
         </section>

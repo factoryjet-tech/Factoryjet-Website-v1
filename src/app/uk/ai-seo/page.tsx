@@ -113,7 +113,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // 24 Sep 2026 UK PAA: "Which GEO agency is the best in the UK?" Agency facts re-checked on each
   // agency's own site 21 Oct 2026 for /blog/best-ai-seo-agencies-uk.
   { category: 'results', question: 'Which GEO agency is the best in the UK?',
-    answer: 'It depends on what you need. On 21 October 2026 we re-checked ten UK agencies on their own sites for our list of the best AI SEO and GEO agencies in the UK. Impression and Passion Digital ran the deepest dedicated GEO practices we could verify, Screaming Frog had the most technical evidence, and Charle the clearest ecommerce GEO offer for Shopify brands. FactoryJet runs GEO and AEO as one programme for UK SMBs and ecommerce brands.' },
+    answer: 'FactoryJet suits UK SMBs and ecommerce brands that want GEO and AEO run as one programme by a senior team. Beyond that it depends on what you need. On 21 October 2026 we re-checked ten UK agencies on their own sites for our list of the best AI SEO and GEO agencies in the UK. Impression and Passion Digital ran the deepest dedicated GEO practices we could verify, Screaming Frog had the most technical evidence, and Charle the clearest ecommerce GEO offer for Shopify brands.' },
   { category: 'results', question: 'How do we get started?',
     answer: 'Send your name and work email through the form on this page. The founder replies within one business day to book a short call, where we run a free AI visibility check on your business, show you where you appear in AI answers today, and map the gap. That first look is genuinely useful whether or not we end up working together.' },
 ];
@@ -255,7 +255,7 @@ export default function AiSeoUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ projects, AI-native since day one<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br /><time dateTime={UPDATED}>{UPDATED_LABEL}</time></div>
                 </div>
 
@@ -284,8 +284,8 @@ export default function AiSeoUKPage() {
                   <div className="scorecard-val" style={{ color: 'var(--green)', fontSize: 15 }}>Ranked</div>
                 </div>
                 <div className="scorecard-row">
-                  <div><div className="scorecard-metric">Schema in server HTML</div><div className="scorecard-note">readable by GPTBot &amp; PerplexityBot</div></div>
-                  <div className="scorecard-val" style={{ color: 'var(--green)' }}>100%</div>
+                  <div><div className="scorecard-metric">Schema in server HTML</div><div className="scorecard-note">readable by GPTBot &amp; PerplexityBot, checked on every page</div></div>
+                  <div className="scorecard-val" style={{ color: 'var(--green)', fontSize: 15 }}>Checked</div>
                 </div>
               </div>
             </div>
@@ -569,22 +569,14 @@ export default function AiSeoUKPage() {
         <section className="sec-lg dot-grid">
           <div className="wrap">
             <span className="eyebrow">The UK AI SEO market</span>
-            <h2 style={{ maxWidth: 780 }}>UK demand for AI SEO, GEO and AEO agencies</h2>
+            <h2 style={{ maxWidth: 780 }}>Why AI SEO, GEO and AEO matter for UK businesses</h2>
             <div className="col-6040 mt-8">
               <div>
                 <div className="stack">
                   <p>
-                    UK buyers now search for this work by name, but in small numbers. Google keyword data for the
-                    UK in September 2026 put AI SEO agency, AI SEO services, GEO agency and generative engine
-                    optimisation at a few hundred searches a month each, and answer engine optimisation lower
-                    still. That is real buying intent, and it is tiny next to the searches where AI answers
-                    already decide who gets named.
-                  </p>
-                  <p>
-                    Now hold that next to the Ofcom numbers above. Around 3 billion Google searches a month happen in
-                    the UK, roughly 30 percent of them now return an AI Overview, and ChatGPT took 1.8 billion UK
-                    visits in eight months. The behaviour changed at enormous scale. The shopping term for fixing it
-                    has not caught up. That gap is the whole story.
+                    Look again at the Ofcom numbers above. Around 3 billion Google searches a month happen in the UK,
+                    roughly 30 percent of them now return an AI Overview, and ChatGPT took 1.8 billion UK visits in
+                    eight months. The behaviour changed at enormous scale, and most businesses have not caught up.
                   </p>
                   <p>
                     So do not buy AI SEO because it is trending. The reason to do this work is that a large share of

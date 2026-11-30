@@ -86,7 +86,7 @@ const SOURCE_KEYS = Object.keys(SRC) as SrcKey[];
 /* FAQ source of truth (drives the visible FAQ and the FAQ schema).
    Question wording draws on Google People Also Ask for "ai integration
    services" and "ai integration uk", pulled for the United Kingdom on
-   2026-10-29 (DataForSEO), plus questions UK buyers put in written briefs. */
+   2026-10-29 (keyword research), plus questions UK buyers put in written briefs. */
 const FAQ_CATEGORIES = [
   { key: 'basics', label: 'What AI integration is' },
   { key: 'systems', label: 'Your systems' },
@@ -431,7 +431,7 @@ export default function AiIntegrationServicesUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><a href="/about" style={{ color: T.ink, textDecoration: 'underline' }}><b>Bhavesh Barot</b></a>, Founder and CEO of FactoryJet<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><a href="/about" style={{ color: T.ink, textDecoration: 'underline' }}><b>Bhavesh Barot</b></a>, Founder and CEO of FactoryJet<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 
@@ -504,7 +504,7 @@ export default function AiIntegrationServicesUKPage() {
           <div className="wrap">
             <ul className="col-4" style={{ gap: 20 }}>
               {[
-                { v: '500+', t: 'businesses served by FactoryJet since it was founded in 2014', s: 'About FactoryJet', u: '/about' },
+                { v: '500+', t: 'businesses served by FactoryJet', s: 'About FactoryJet', u: '/about' },
                 { v: '19 June 2025', t: 'is when the Data (Use and Access) Act received Royal Assent, changing UK GDPR rules on automated decisions', s: 'GOV.UK, commencement plans', u: SRC.duaaCommence.url },
                 { v: '2 Aug 2026', t: 'is when the European Commission says the EU AI Act became applicable, with some exceptions', s: 'European Commission, AI Act', u: SRC.euAiAct.url },
                 { v: 'API', t: 'transfer is on HMRC’s list of accepted digital links for Making Tax Digital; copy and paste is not', s: 'GOV.UK, VAT Notice 700/22', u: SRC.vatNotice.url },
@@ -715,8 +715,8 @@ export default function AiIntegrationServicesUKPage() {
           <div className="wrap">
             <div className="col-6040">
               <div>
-                <span className="eyebrow">UK work</span>
-                <h2>UK trade businesses we build for</h2>
+                <span className="eyebrow">Related UK work</span>
+                <h2>Related UK trade work</h2>
                 <div className="stack mt-6">
                   <p>
                     <b>GPSUK</b> supplies branded promotional products to business buyers in the UK. We built its trade

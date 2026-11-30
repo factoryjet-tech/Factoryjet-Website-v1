@@ -106,10 +106,6 @@
 .uk-londonseo .step p {font-size:12px;color:var(--n500)}
 
 /* ─── AI demo (dark) ─── */
-.uk-londonseo .ai {background:linear-gradient(140deg,#17171c,#0F0F12);color:#fff;border-radius:24px;padding:34px;position:relative;overflow:hidden}
-.uk-londonseo .ai .eyebrow {color:#ff8a5c}
-.uk-londonseo .ai h2 {color:#fff}
-.uk-londonseo .ai p {color:#b7b7b2;font-size:15px;margin-top:12px;max-width:600px}
 .uk-londonseo .ademo {display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:26px;align-items:center}
 .uk-londonseo .atabs {display:flex;gap:6px;margin-bottom:14px}
 .uk-londonseo .atab {font-family:var(--mono);font-size:11px;color:#b7b7b2;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:6px 12px;cursor:pointer;transition:.2s}
@@ -154,14 +150,6 @@
 
 /* ─── market + demand ─── */
 .uk-londonseo .msplit {display:grid;grid-template-columns:1fr .9fr;gap:38px;align-items:start;margin-top:12px}
-.uk-londonseo .mstats {display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
-.uk-londonseo .mstat {background:#fff;color:var(--ink);border:1px solid var(--n200);border-radius:16px;padding:18px}
-.uk-londonseo .mstat .n {font-family:var(--display);font-weight:800;font-size:30px;color:#B23E13}
-.uk-londonseo .mstat .l {font-size:12px;color:var(--n500);margin-top:5px}
-.uk-londonseo .demand {background:#fff;border:1px solid var(--n200);border-radius:18px;overflow:hidden}
-.uk-londonseo .demand .dh {display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--n200);padding:13px 18px}
-.uk-londonseo .demand .dh p {font-family:var(--mono);font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--n400)}
-.uk-londonseo .demand .dh .tag {background:var(--orange-tint);color:#B23E13;font-family:var(--mono);font-size:10px;font-weight:600;border-radius:999px;padding:3px 9px}
 .uk-londonseo .drow {padding:12px 18px;border-bottom:1px solid var(--n100)}
 .uk-londonseo .drow:last-child {border-bottom:none}
 .uk-londonseo .drow-top {display:flex;justify-content:space-between;gap:10px}
@@ -170,7 +158,6 @@
 .uk-londonseo .drow-bar {height:5px;background:var(--n100);border-radius:99px;margin-top:7px;overflow:hidden}
 .uk-londonseo .drow-bar i {display:block;height:100%;background:linear-gradient(90deg,var(--orange),#ff9a6a);border-radius:99px;width:0}
 .uk-londonseo .drow-kd {font-family:var(--mono);font-size:9px;color:var(--n400);margin-top:5px}
-.uk-londonseo .dsrc {text-align:center;padding:9px;font-family:var(--mono);font-size:9.5px;color:var(--n400)}
 .uk-londonseo .pills {display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .uk-londonseo .pills a {font-size:12px;color:#B23E13;border:1px solid #f3c9b6;border-radius:999px;padding:6px 12px;transition:.2s}
 .uk-londonseo .pills a:hover {background:var(--orange-deep);color:#fff;border-color:var(--orange-deep)}
@@ -285,4 +272,4 @@
 
 /* ─── wide table must scroll inside itself, never the page ─── */
 .uk-londonseo .table-scroll {overflow-x:auto;-webkit-overflow-scrolling:touch}
-.uk-londonseo .table-scroll .cmp-table {min-width:640px}
+.uk-londonseo .table-scroll .cmp-table {min-width:420px}

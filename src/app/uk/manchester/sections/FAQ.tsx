@@ -69,30 +69,30 @@ const GENERAL_FAQS = [
   },
   {
     q: "What is the best web design agency in Manchester?",
-    a: 'Manchester has over 1,000 web design agencies, with MadeByShape, Pixel Kicks, Soap Media, and Supremo among the most established. The "best" depends on your needs: if you want template WordPress, many local agencies will serve you. If you want AI-native, performance-engineered websites built on Next.js 15 with guaranteed SEO scores and AI search visibility, FactoryJet is purpose-built for that, at a fraction of the typical Manchester cost.',
+    a: "FactoryJet suits Manchester businesses that want SEO and web design from one team, on a fast custom build they own outright, at a fixed price per agreed scope. MadeByShape, Pixel Kicks, Soap Media and Supremo are among the most established local agencies. The right pick depends on your needs, so ask each one for live sites it built, who does the work, and what you keep if you leave.",
   },
   {
     q: "How long does it take to build a website in Manchester?",
-    a: "Most Manchester agencies quote 6–12 weeks for a custom website. FactoryJet delivers in 2–4 weeks because we design in code (not Figma-to-handoff) and use a component-based architecture that eliminates rebuild cycles. Complex e-commerce builds may take 4–6 weeks.",
+    a: "Most FactoryJet builds go live in 2 to 4 weeks, because we design in code rather than handing off design files and reuse tested components. A business website of up to 5 pages can go live in under 7 days. Complex ecommerce builds take longer, often 4 to 6 weeks. Your quote states the date.",
   },
   {
     q: "Do I need a Manchester-based web designer?",
-    a: "No. What you need is a web design team that understands Manchester's market, competitors and customer behaviour, and delivers a website that performs on every technical metric. FactoryJet serves Manchester businesses remotely with UK-hours availability, direct engineer access, and deep local market research baked into every project.",
+    a: "No. What you need is a web design team that understands Manchester's market, competitors and customer behaviour, and delivers a website that performs on every technical metric. FactoryJet works with Manchester businesses during UK hours, with direct engineer access and local market research in every project.",
   },
 ];
 
 const TECHNOLOGY_FAQS = [
   {
     q: "What technology should my Manchester website use?",
-    a: "In 2026, the highest-performing websites use React-based frameworks like Next.js 15. WordPress still powers many Manchester business websites, but it is increasingly outperformed on Core Web Vitals, mobile speed, and AI search visibility. FactoryJet builds exclusively on Next.js 15 with Tailwind CSS 4: the same stack used by Vercel, Notion, and TikTok.",
+    a: "The one your team can keep updated. We build in Next.js when a custom front end pays off, and work inside WordPress, Shopify or Webflow when that is where your site lives. Whatever the platform, the page has to load fast on a phone, render its text on the server, and carry schema that matches what the page says.",
   },
   {
     q: "Will my website rank on Google in Manchester?",
-    a: "Every FactoryJet website ships with a Lighthouse SEO score of 100, full schema markup (LocalBusiness, Service, FAQPage, BreadcrumbList, HowTo), server-side rendering for instant crawlability, and AI search visibility built in. We guarantee the technical foundation that gives you the best possible chance.",
+    a: "No one can guarantee a ranking. What we control is the technical side: every page tested against Google's Core Web Vitals pass marks on a real mobile connection, schema that matches the page (Service, FAQPage, BreadcrumbList), server-side rendering so crawlers read every word, and a page for each service you sell. Content, reviews and links do the rest, and we work on those too.",
   },
   {
     q: "What is AI search visibility and why does it matter?",
-    a: "AI search visibility means your website can be found and cited by AI systems like ChatGPT, Perplexity, Google AI Overviews, and Claude. Most WordPress sites are invisible to AI crawlers because they rely on JavaScript rendering. FactoryJet builds AI visibility into every page from day one.",
+    a: "AI search visibility means your website can be found and cited by AI systems like ChatGPT, Perplexity, Google AI Overviews and Claude. Pages that render their text on the server, answer questions plainly and carry schema matching the content are easier for those systems to read and quote. FactoryJet builds that into every page from day one.",
   },
   {
     q: "What is included in a FactoryJet website?",
@@ -107,11 +107,11 @@ const SERVICES_FAQS = [
   },
   {
     q: "Can you redesign my existing Manchester website?",
-    a: "Absolutely. Most of our Manchester clients come to us with outdated WordPress sites that score 30–50 on Lighthouse and have zero AI visibility. We rebuild from the ground up on Next.js 15, migrating your content while dramatically improving performance, design, and search visibility.",
+    a: "Yes. We audit the current site first, then either fix it in place or rebuild it. Content moves across, and old URLs are redirected so the search visibility you already have carries over.",
   },
   {
     q: "Do you offer SEO services for Manchester businesses?",
-    a: "Yes, but not traditional SEO. We specialise in AI-powered SEO (GEO, AEO, AIO), which optimises your website for both Google and AI search systems including schema markup, structured data, server-side rendering, and expanded visible content.",
+    a: "Yes: technical fixes, local listings, service pages, links, and AI search on top. We optimise for Google and for AI assistants such as ChatGPT and Perplexity, using schema markup, server-side rendering and pages that answer real buyer questions.",
   },
   {
     q: "What industries do you serve in Manchester?",
@@ -122,7 +122,7 @@ const SERVICES_FAQS = [
 const COMPARISONS_FAQS = [
   {
     q: "How does FactoryJet compare to a Manchester website design company that uses WordPress?",
-    a: "Most build on WordPress with a premium theme and no performance work, and the result often scores 40 to 60 on Lighthouse. We build on Next.js 15, so every site ships with Lighthouse 90+, full schema, server-side rendering and AI search visibility. Scope is fixed and quoted in writing after a free call.",
+    a: "WordPress can rank well; the difference is the work done on it. Many template builds ship with a premium theme and little performance work. We build in Next.js when a custom front end pays off, test every page against Google's Core Web Vitals pass marks, and add full schema and server-side rendering. Scope is fixed and quoted in writing after a free call.",
   },
   {
     q: "What makes a digital agency different from a traditional web development company?",

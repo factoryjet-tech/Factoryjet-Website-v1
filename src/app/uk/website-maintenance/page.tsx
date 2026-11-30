@@ -306,7 +306,7 @@ export default function WebsiteMaintenanceUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><a href="/author/bhavesh-barot" style={{ color: 'inherit' }}><b>Bhavesh Barot</b></a>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><a href="/author/bhavesh-barot" style={{ color: 'inherit' }}><b>Bhavesh Barot</b></a>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 
@@ -643,9 +643,9 @@ export default function WebsiteMaintenanceUKPage() {
                 <span className="eyebrow">How we work with you</span>
                 <h2>Terms for website maintenance with FactoryJet</h2>
                 <p className="lead mt-4" style={{ maxWidth: 560 }}>
-                  FactoryJet has served 500+ businesses since 2014. We design, build and
-                  support stores and B2B sites, and maintenance is part of that same contract. We work
-                  remotely with UK businesses and hold calls in UK business hours.
+                  FactoryJet has served 500+ businesses. We design, build and
+                  support stores and B2B sites, and maintenance is part of that same contract. We hold
+                  video calls in UK business hours.
                 </p>
                 <ul className="scope-list num-list mt-6" style={{ maxWidth: 580 }}>
                   <li><b>A check on your own site before you sign.</b> You see a written review of your actual website.</li>
@@ -726,8 +726,8 @@ export default function WebsiteMaintenanceUKPage() {
         <section className="sec-lg">
           <div className="wrap">
             <div style={{ maxWidth: 780 }}>
-              <span className="eyebrow">UK work and platforms</span>
-              <h2>Platforms we maintain, and UK sites we work on</h2>
+              <span className="eyebrow">Platforms and related UK work</span>
+              <h2>Platforms we maintain, and related UK work</h2>
               <div className="stack mt-6">
                 <p>
                   <b>WordPress and WooCommerce</b> get the most attention, because plugins carry the most risk, so

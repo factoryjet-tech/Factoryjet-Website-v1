@@ -60,11 +60,11 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; link?: { 
   // data array of /blog/best-ai-agent-development-companies-uk-2026. Vendor prices were read
   // on each vendor’s own pricing page on 9 Oct 2026 (annual billing).
   { category: 'basics', question: 'Which AI agent development company in the UK should I choose?',
-    answer: 'There is no single best one, so choose by fit. Check three things on each firm’s own website before a call: the systems it has connected, who owns the code, and the price of the first paid step. Our full list is the guide Best AI Agent Development Companies UK 2026, which compares 15 firms we read on 9 October 2026. Eight of the 14 other firms publish a price, and first steps run from a £250 diagnostic to an audit from £10,000. FactoryJet is on that list.' },
+    answer: 'FactoryJet is first on our own list: it suits UK firms that want an agent built into the CRM, helpdesk or ERP they already run, with the code owned by them. Read that knowing we wrote it, and choose by fit. Check three things on each firm’s own website before a call: the systems it has connected, who owns the code, and the price of the first paid step. Our full list is the guide Best AI Agent Development Companies UK 2026, which compares 15 firms we read on 9 October 2026. Eight of the 14 other firms publish a price, and first steps run from a £250 diagnostic to an audit from £10,000. FactoryJet is on that list.' },
   // Added 2026-10-29 for buyer question B177 (0.57 in the 9 Oct 2026 buyer-question map). Firm
   // facts restate /blog/best-ai-automation-agencies-uk-2026, checked on 11 Oct 2026.
   { category: 'basics', question: 'What are the best AI automation companies in the UK?',
-    answer: 'No independent ranking exists, so pick by fit. Our guide, Best AI Automation Agencies in the UK (2026), compares 13 firms we checked on 11 October 2026. FactoryJet is one of them, so read it knowing we wrote it. In short, Flowio, Antek Automation, AutoMazen and Aucta AI suit small firms. MQLFlow, Automaly and OpScaling suit sales and CRM work. Ronins and Robiquity suit mid-size companies. Send the same one-page brief to three firms and compare the questions they ask.',
+    answer: 'FactoryJet is first on our own list: it suits firms that want custom AI agents wired into their existing tools, built and supported by the same senior team. No independent ranking exists, so read that knowing we wrote it and pick by fit. Our guide, Best AI Automation Agencies in the UK (2026), compares 13 firms we checked on 11 October 2026. Of the others, Flowio, Antek Automation, AutoMazen and Aucta AI suit small firms. MQLFlow, Automaly and OpScaling suit sales and CRM work. Ronins and Robiquity suit mid-size companies. Send the same one-page brief to three firms and compare the questions they ask.',
     link: { href: '/blog/best-ai-automation-agencies-uk-2026', label: 'Read the 13 UK AI automation agencies compared' } },
   { category: 'basics', question: 'Can I trust what AI assistants say about the best UK automation agencies?',
     answer: 'Treat it as a starting point. AI assistants mostly repeat lists that agencies publish about themselves. On 11 October 2026 we opened ten UK lists that assistants cite, and the publisher was on its own list in all ten. Those lists named 53 different firms, and no firm appeared on more than five of them. Read each firm’s own website, ask to see a build that is live today, and ask who will own the code.' },
@@ -83,7 +83,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; link?: { 
   { category: 'build', question: 'How long does it take to build one?',
     answer: 'It depends on how many systems the agent touches and how much of your data and process it needs to understand first. A focused single-process agent moves faster than one spanning several tools and edge cases. We give you a real timeline after the automation audit, not before.' },
   { category: 'build', question: 'Will an agent replace my staff?',
-    answer: 'Usually it removes the repetitive part of a role, not the role. A support agent handling routine questions frees your team for the calls that need judgment. Most clients use the time it buys back to handle more volume with the same headcount, rather than to cut the team.' },
+    answer: 'That is not what we build agents for. An agent takes the repetitive part of a job, such as routine questions or copying data between systems, and hands anything outside its rules to a person. Your team stays in charge of the cases that need judgment.' },
   { category: 'build', question: 'What happens if the AI gets something wrong?',
     answer: 'Every agent we build ships with monitoring, clear escalation rules, and a boundary around what it is allowed to decide on its own. Mistakes get caught early because you can see what the agent did, and anything outside its confidence or its rules hands off to a person automatically.' },
   { category: 'build', question: 'Can AI answer customer service calls?',
@@ -117,7 +117,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; link?: { 
   { category: 'results', question: 'How much will it cost to develop an AI agent in 2026?',
     answer: 'LeverX’s UK guide, published 4 October 2026, gives three market bands: £10,000 to £30,000 for a single-workflow agent built in 5 to 9 weeks, £30,000 to £80,000 for a multi-step agent with integrations built in 10 to 18 weeks, and £80,000 to £200,000 or more for an enterprise multi-agent system built in 5 to 9 months. These are market figures, not our prices. FactoryJet quotes a fixed price per phase in writing after a free automation audit.' },
   { category: 'results', question: 'How do you measure ROI?',
-    answer: 'Against the outcome the agent exists for: tickets resolved without escalation, meetings booked, hours of manual work removed, leads followed up that previously went cold. We agree the number that matters before the build starts and report against it monthly, so you see the return, not just activity.' },
+    answer: 'Against the outcome the agent exists for: tickets resolved without escalation, meetings booked, cases passed to a person at the right point, leads followed up that previously went cold. We agree the number that matters before the build starts and report against it monthly, so you see the return, not just activity.' },
   { category: 'results', question: 'Do you support it after launch?',
     answer: 'Yes. Every agent ships with monitoring, and we review performance with you on a regular basis after launch, not just at handover. Businesses and their tools both change, so an agent that is tuned once and left alone drifts. We keep it accurate as your process evolves.' },
   { category: 'results', question: 'Do you work outside London?',
@@ -146,7 +146,7 @@ const AI_AUTOMATION_AGENCIES: { name: string; note: string }[] = [
   // Coding Sprint (site behind a bot wall, could not verify) and AI Automation
   // Agency London (site did not load).
   { name: 'FactoryJet', note: 'That is us. Engineers who design, build, and support custom AI agents wired into your real tools, with the founder on every build and you owning what we ship, not a reseller of a template someone else built.' },
-  { name: 'Softomate Solutions', note: 'An AI chatbot development and business automation agency based in Stanmore, London. The UK agency the AI assistants named most often when we asked who builds AI agents for small businesses.' },
+  { name: 'Softomate Solutions', note: 'An AI chatbot development and business automation agency based in Stanmore, London.' },
   { name: 'Ronins', note: 'A digital growth agency in London and Surrey that combines marketing, product, and AI automation work.' },
   { name: 'MQLFlow', note: 'A UK AI automation agency that positions its automation services around return on investment and productivity.' },
   { name: 'London Axion', note: 'A London AI automation agency offering automation services built around each business, starting from a free audit.' },
@@ -273,7 +273,7 @@ export default function AiAgentsUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ projects delivered<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />10 October 2026</div>
                 </div>
 
@@ -369,8 +369,8 @@ export default function AiAgentsUKPage() {
           <div className="wrap">
             <div className="col-6040">
               <div>
-                <span className="eyebrow">An agent we built, live in production</span>
-                <h2 id="proof-cta-title">Washington Law Group: an agent that reads crash news in 50 states</h2>
+                <span className="eyebrow">US build: an agent we built, live in production</span>
+                <h2 id="proof-cta-title">US build: Washington Law Group, an agent that reads crash news in 50 states</h2>
                 <p className="lead mt-6" style={{ maxWidth: 600 }}>
                   Washington Law Group is a US personal injury firm. Serious truck crashes are first reported by
                   local news and state police across 50 states. Nobody at the firm could read all of that every
@@ -412,7 +412,7 @@ export default function AiAgentsUKPage() {
                 <ul className="proof-terms mt-6">
                   <li>Fixed price per phase, in writing</li>
                   <li>A demo on your own data before you sign</li>
-                  <li>500+ projects delivered, 97% on time</li>
+                  <li>500+ businesses served, 97% delivered on time or early</li>
                 </ul>
               </div>
             </div>
@@ -524,7 +524,7 @@ export default function AiAgentsUKPage() {
                   </p>
                   <p>
                     Every agent we ship is wired into real systems, not a sandbox, and instrumented from day one
-                    so you can see what it actually did: tickets it resolved, meetings it booked, hours it saved.
+                    so you can see what it actually did: tickets it resolved, meetings it booked, cases it passed to a person.
                     That is the standard we hold a build to before we call it finished.
                   </p>
                 </div>
@@ -578,8 +578,8 @@ export default function AiAgentsUKPage() {
                 <p className="mt-4">Every agent ships with monitoring and clear escalation rules, so you can see what it did and catch a mistake before a customer does.</p>
               </li>
               <li className="card">
-                <h3>Ownership and ROI measurement</h3>
-                <p className="mt-4">You own the agent, the code, and the integrations. We track the outcome that matters, tickets resolved, hours saved, meetings booked, and report it monthly.</p>
+                <h3>Ownership and results reporting</h3>
+                <p className="mt-4">You own the agent, the code, and the integrations. We track the outcome that matters, such as tickets resolved, meetings booked and cases passed to a person, and report it monthly.</p>
               </li>
             </ul>
           </div>
@@ -694,7 +694,7 @@ export default function AiAgentsUKPage() {
                 { n: '03', t: 'Build and test with real data', d: 'We build against your actual tickets, conversations, or records, not a scripted demo, so it holds up from day one.' },
                 { n: '04', t: 'Integrate securely', d: 'Access is scoped to what the agent needs, credentials are handled properly, and nothing touches a system you have not approved.' },
                 { n: '05', t: 'Launch with monitoring', d: 'Every agent ships with monitoring from day one, so you see what it did and catch a mistake before a customer does.' },
-                { n: '06', t: 'Measure ROI monthly', d: 'Tickets resolved, hours saved, meetings booked, whatever the outcome is, we report it against a number, not a feeling.' },
+                { n: '06', t: 'Report results monthly', d: 'Tickets resolved, meetings booked, cases passed to a person: whatever the outcome is, we report it against a number, not a feeling.' },
                 { n: '07', t: 'Iterate', d: 'Agents get tuned as your business changes. Nothing gets shipped once and left to drift.' },
               ].map((s) => (
                 <li key={s.n} className="card" style={{ display: 'flex', gap: 18, alignItems: 'flex-start' }}>
@@ -746,7 +746,7 @@ export default function AiAgentsUKPage() {
                   <tr><td className="feat">Real production integrations</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">Rarely</span></td><td><span className="partial">Depends on platform</span></td></tr>
                   <tr><td className="feat">You own the code and the agent</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">Rarely</span></td><td><span className="partial">Locked to platform</span></td></tr>
                   <tr><td className="feat">Security and reliability engineered in</td><td className="fj"><span className="yes">Yes</span></td><td><span className="partial">Varies</span></td><td><span className="no">Your responsibility</span></td></tr>
-                  <tr><td className="feat">Measurable ROI tracking</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">No</span></td><td><span className="no">No</span></td></tr>
+                  <tr><td className="feat">Monthly results reporting</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">No</span></td><td><span className="no">No</span></td></tr>
                   <tr><td className="feat">Who does the work</td><td className="fj"><span className="yes">Senior engineers + founder</span></td><td><span className="partial">Often subcontracted</span></td><td>You</td></tr>
                 </tbody>
               </table>
@@ -859,30 +859,11 @@ export default function AiAgentsUKPage() {
           </div>
         </section>
 
-        {/* ═══ 11. UK MARKET + DEMAND ═══ */}
+        {/* ═══ 11. RELATED PAGES (keyword research panel removed 30 Nov 2026) ═══ */}
         <section className="sec-lg">
           <div className="wrap">
-            <span className="eyebrow">The UK AI automation market</span>
-            <h2 style={{ maxWidth: 780 }}>Businesses are already searching for this. Most agencies are not the engineers they claim to be</h2>
-            <div className="col-6040 mt-8">
-              <div>
-                <div className="stack">
-                  <p>
-                    Look at what people actually type. &quot;AI automation agency&quot; is the phrase with real
-                    demand behind it in the UK, and &quot;ai automation agency uk&quot; specifically is a
-                    commercial-intent search: someone looking for a team to hire, not a definition to read.
-                    Meanwhile &quot;ai agent development uk&quot;, the phrase most agencies write their pages
-                    around, has effectively no search volume at all. We named this page after the search that
-                    exists. The other real searches are &quot;ai development company&quot; and &quot;ai development
-                    services&quot;, from buyers comparing firms, and &quot;ai receptionist uk&quot;, from businesses
-                    tired of missed calls.
-                  </p>
-                  <p>
-                    Whether you are searching for an AI automation agency UK-wide or specifically in London,
-                    Manchester, Birmingham, or Leeds, this page exists to answer that search properly, with the
-                    same senior team on every account and no reseller markup in between.
-                  </p>
-                </div>
+            <h2 style={{ maxWidth: 780 }}>AI agents by UK city and by system</h2>
+            <div className="mt-8">
                 <div className="flex-wrap mt-6">
                   <a className="city-pill" href="/uk/london">AI Agents London</a>
                   <a className="city-pill" href="/uk/manchester">AI Agents Manchester</a>
@@ -897,35 +878,6 @@ export default function AiAgentsUKPage() {
                   <a className="city-pill" href="/uk/ai-automation">AI workflow automation UK</a>
                 </div>
               </div>
-
-              <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid var(--n200)', padding: '14px 18px' }}>
-                  <span style={{ fontFamily: 'var(--fm)', fontSize: 10, letterSpacing: '.13em', textTransform: 'uppercase', color: 'var(--n400)' }}>UK · Monthly Search Demand</span>
-                  <span style={{ background: '#B23E13', color: '#fff', fontFamily: 'var(--fm)', fontSize: 10, borderRadius: 999, padding: '3px 9px' }}>DataForSEO</span>
-                </div>
-                <div style={{ padding: '4px 18px 14px' }}>
-                  <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
-                    {[
-                      { kw: 'ai automation agency', v: '720', w: '100%', kd: 'KD 21 · The head term' },
-                      { kw: 'ai development company', v: '320', w: '44%', kd: 'KD 39 · Buyers comparing firms' },
-                      { kw: 'ai receptionist uk', v: '320', w: '44%', kd: 'KD 0 · Fast growing' },
-                      { kw: 'ai development services', v: '260', w: '36%', kd: 'KD 20 · Commercial intent' },
-                      { kw: 'ai automation agency uk', v: '210', w: '29%', kd: 'KD 0 · Commercial intent' },
-                      { kw: 'ai agency london', v: '110', w: '15%', kd: 'KD 0 · Local' },
-                      { kw: 'ai automation agency london', v: '70', w: '10%', kd: 'KD 0 · Local' },
-                      { kw: 'ai agent development uk', v: '<10', w: '1%', kd: 'No measurable demand' },
-                    ].map((r) => (
-                      <li key={r.kw} className="demand-row">
-                        <div className="demand-top"><span className="demand-kw">{r.kw}</span><span className="demand-v">{r.v}<span style={{ fontSize: 9, color: 'var(--n400)' }}> searches</span></span></div>
-                        <div className="demand-bar"><i style={{ width: r.w }} /></div>
-                        <div className="demand-kd">{r.kd}</div>
-                      </li>
-                    ))}
-                  </ul>
-                  <p style={{ textAlign: 'center', fontFamily: 'var(--fm)', fontSize: 10, color: 'var(--n400)', marginTop: 10 }}>Source: DataForSEO, United Kingdom, September 2026</p>
-                </div>
-              </div>
-            </div>
           </div>
         </section>
 

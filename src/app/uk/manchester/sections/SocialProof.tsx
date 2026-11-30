@@ -53,9 +53,7 @@ const TESTIMONIALS = [
 ];
 
 const STATS = [
-  { value: "100", label: "Lighthouse SEO score" },
-  { value: "92+", label: "Lighthouse performance" },
-  { value: "2–4wk", label: "Average delivery" },
+  { value: "2-4 wk", label: "Average delivery" },
   { value: "100%", label: "Code and IP ownership" },
   { value: "45+", label: "Countries served" },
   { value: "90 days", label: "Free post-launch support" },

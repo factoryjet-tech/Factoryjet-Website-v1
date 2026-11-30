@@ -99,7 +99,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'access', question: 'What is the catch with a free SEO audit?',
     answer: 'The honest answer is that we hope some people who see good work will ask us to do more of it. That is the entire business case. What we do not do is pad the findings, invent urgency, or hold back the useful half until you pay. If the audit is only valuable when you buy something, it was never really free.' },
   { category: 'access', question: 'Can I get the audit without a call?',
-    answer: 'You can have the written findings without the walkthrough, yes, though we would gently push for fifteen minutes on the phone at the start. Without a short conversation we are guessing at which pages and enquiries actually matter to you, and an audit aimed at the wrong part of the site is a waste of everyone\u2019s time.' },
+    answer: 'You can have the written findings without the walkthrough, yes, though we would gently push for fifteen minutes on a video call at the start. Without a short conversation we are guessing at which pages and enquiries actually matter to you, and an audit aimed at the wrong part of the site is a waste of everyone\u2019s time.' },
   { category: 'access', question: 'Is a website audit the same thing as an SEO audit?',
     answer: 'They overlap heavily, and most people mean the same thing by both. A website audit sometimes stretches wider, into design, accessibility, and conversion. Ours covers the search and technical side in full, and we flag design or usability problems we spot along the way, because a page that loses visitors also loses rankings eventually.' },
   { category: 'access', question: 'Do you audit sites outside the UK?',
@@ -270,7 +270,7 @@ export default function SeoAuditUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ projects delivered<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 
@@ -379,7 +379,7 @@ export default function SeoAuditUKPage() {
                     blue-link rankings is already missing a third of the picture.
                   </p>
                   <p>
-                    The click math backs this up. Pew Research Center tracked real browsing and found people
+                    The click math backs this up. Pew Research Center tracked real browsing by US adults and found people
                     clicked a link about 8 percent of the time when an AI summary appeared, against 15 percent
                     when it did not, roughly half as often. A source link inside the AI summary itself was clicked
                     just 1 percent of the time. Ranking well is worth less than it used to be.
@@ -401,8 +401,8 @@ export default function SeoAuditUKPage() {
                 <div style={{ padding: '6px 18px 16px' }}>
                   {[
                     { v: '~30%', t: 'of UK searches now show an AI Overview', s: 'Ofcom, Online Nation, Dec 2025', u: 'https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/from-apps-to-ai-search-how-the-uk-goes-online-in-2025' },
-                    { v: '8% vs 15%', t: 'link click rate with an AI summary vs without', s: 'Pew Research Center, Jul 2025', u: 'https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/' },
-                    { v: '1%', t: 'of clicks land on a source link inside the AI summary itself', s: 'Pew Research Center, Jul 2025', u: 'https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/' },
+                    { v: '8% vs 15%', t: 'link click rate with an AI summary vs without (US study)', s: 'Pew Research Center, Jul 2025', u: 'https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/' },
+                    { v: '1%', t: 'of clicks land on a source link inside the AI summary itself (US study)', s: 'Pew Research Center, Jul 2025', u: 'https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/' },
                   ].map((r) => (
                     <div key={r.t} style={{ padding: '13px 0', borderBottom: '1px solid var(--n200)' }}>
                       <div style={{ display: 'flex', alignItems: 'baseline', gap: 10 }}>

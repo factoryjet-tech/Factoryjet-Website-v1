@@ -15,8 +15,6 @@ import Footer from "./sections/Footer";
 import AuthorCard from '@/components/v2/AuthorCard';
 import Breadcrumbs from '@/components/v2/Breadcrumbs';
 import MidPageCTA from '@/components/v2/MidPageCTA';
-import WebDesignArchitectureBlueprint from '@/components/v2/WebDesignArchitectureBlueprint';
-import WebDesignValueCalculator from '@/components/v2/WebDesignValueCalculator';
 
 import { ukMetadata } from "./metadata";
 import { ukSchemas, UK_CRUMBS } from "./schema";
@@ -109,11 +107,9 @@ export default function UKPage() {
         <TechStack />
         <Pricing />
 
-        <div id="uk-architecture-blueprint">
-          <WebDesignArchitectureBlueprint />
-        </div>
-
-        <WebDesignValueCalculator city="UK" region="uk" />
+        {/* 2026-11-30: web design blueprint (7-day sprint protocol) and the
+            value calculator (£ revenue projections) removed: modelled
+            revenue printed as an outcome, and the 7-day claim had no scope. */}
 
         <FAQ />
 

@@ -178,7 +178,7 @@ const FAQ_CATEGORIES = [
 const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // ── Choosing ──
   { category: 'choose', question: 'What is the best BigCommerce B2B Edition agency for a UK distributor with a large catalogue?',
-    answer: 'The best one has built a B2B Edition store connected to an ERP like yours and will test search with your full catalogue before launch. B2B Edition already gives you company accounts, price lists, quotes and an invoice portal. The hard part is the work around it: price and stock sync from Sage, Business Central, NetSuite or Odoo, search across every SKU, product data and punchout. Ask each agency to show you a live wholesale store close to your own. FactoryJet does this work and builds a draft on your own products before you sign.' },
+    answer: 'FactoryJet is our pick for UK distributors who want B2B Edition joined to their ERP and tested on their full catalogue before they sign. Whoever you choose, the best one has built a B2B Edition store connected to an ERP like yours and will test search with your full catalogue before launch. B2B Edition already gives you company accounts, price lists, quotes and an invoice portal. The hard part is the work around it: price and stock sync from Sage, Business Central, NetSuite or Odoo, search across every SKU, product data and punchout. Ask each agency to show you a live wholesale store close to your own. We build a draft on your own products before you sign.' },
   { category: 'choose', question: 'BigCommerce vs Shopify for B2B: which is better?',
     answer: 'Both run hosted B2B for UK wholesalers, so the answer comes from your ERP, your price rules and your team. BigCommerce B2B Edition suits distributors who want company hierarchies, sales-agent quotes and an invoice portal inside the platform’s own B2B layer, with trade and retail on separate storefronts of one account. Shopify Plus suits brands whose direct-to-consumer channel is the bigger business. We build on both, so we have no reason to push either.' },
   { category: 'choose', question: 'Is BigCommerce better than WooCommerce for B2B?',
@@ -359,7 +359,7 @@ export default function BigCommerceB2BUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><a href="/about" style={{ color: 'inherit' }}><b>Bhavesh Barot</b></a>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><a href="/about" style={{ color: 'inherit' }}><b>Bhavesh Barot</b></a>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />17 November 2026</div>
                 </div>
 
@@ -870,8 +870,8 @@ export default function BigCommerceB2BUKPage() {
         <section className="sec-lg dot-grid" id="uk-trade-work">
           <div className="wrap">
             <div style={{ maxWidth: 780 }}>
-              <span className="eyebrow">UK trade work</span>
-              <h2>UK trade projects behind our BigCommerce B2B approach</h2>
+              <span className="eyebrow">Related UK work</span>
+              <h2>Related UK work: trade projects, not BigCommerce builds</h2>
               <p className="lead mt-4">
                 FactoryJet has worked with more than 500 businesses since 2014, and builds B2B ecommerce on
                 BigCommerce, Shopify Plus, Adobe Commerce and WooCommerce. Two UK trade projects show the work

@@ -32,7 +32,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
       no reciprocal en-GB/en-US pair. Fixing that needs an edit to both files.
    5. The FAQ schema is generated from FAQ_ITEMS and the Service offers from
       AGENT_JOBS, the same arrays the page renders. Never add a second list.
-   6. Search demand used to shape the title and FAQs (DataForSEO, United
+   6. Search demand used to shape the title and FAQs (keyword research, United
       Kingdom, 29 October 2026): "shopify ai" 260 a month, "shopify flow" 260,
       "shopify inventory management" 110, "shopify xero" 110. Google question
       boxes for "shopify sidekick" and "shopify ai" fed the basics FAQs. */
@@ -470,7 +470,7 @@ export default function ShopifyAiAgentsUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><a href="/author/bhavesh-barot" style={{ color: 'inherit' }}><b>Bhavesh Barot</b></a>, Founder &amp; CEO, FactoryJet<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><a href="/author/bhavesh-barot" style={{ color: 'inherit' }}><b>Bhavesh Barot</b></a>, Founder &amp; CEO, FactoryJet<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 
@@ -516,7 +516,7 @@ export default function ShopifyAiAgentsUKPage() {
                 happen under your rules, and prepares the work through Shopify’s official API. For UK stores the
                 common jobs are marketplace order exceptions, trade POs, returns inside the 14-day cancellation
                 window, stock checks against the warehouse system and payout checks against Xero or Sage.
-                FactoryJet is an ecommerce and AI services company that has served 500+ businesses since 2014,
+                FactoryJet is an ecommerce and AI services company that has served 500+ businesses,
                 and it designs, builds and supports these agents for UK Shopify stores.
               </p>
             </div>
@@ -813,8 +813,8 @@ export default function ShopifyAiAgentsUKPage() {
         <section className="sec-lg" id="uk-work">
           <div className="wrap">
             <div style={{ maxWidth: 820 }}>
-              <span className="eyebrow">UK work</span>
-              <h2>Two UK trade builds where the record-owner question came first</h2>
+              <span className="eyebrow">Related UK work</span>
+              <h2>Two related UK trade builds where the record-owner question came first</h2>
               <p className="lead mt-4">
                 Neither runs on Shopify. Both are UK trade businesses where we had to settle which system owns
                 stock, price and the customer before anything was built, which is the same first step every agent

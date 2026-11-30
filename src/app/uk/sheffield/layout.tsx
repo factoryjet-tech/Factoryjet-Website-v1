@@ -54,9 +54,9 @@ const breadcrumbSchema = {
 const howToSchema = {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  name: "How FactoryJet builds your Sheffield website in 7 days",
+  name: "How FactoryJet builds a Sheffield business website of up to 5 pages in under 7 days",
   description:
-    "Our 7-day process for delivering a professional, AI-powered website for Sheffield businesses.",
+    "Our 7-day process for a business website of up to 5 pages for Sheffield businesses. Larger sites and stores take longer.",
   step: [
     {
       "@type": "HowToStep",

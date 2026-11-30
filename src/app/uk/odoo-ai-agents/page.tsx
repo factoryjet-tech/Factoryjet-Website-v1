@@ -31,7 +31,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
    6. The FAQ schema is generated from FAQ_ITEMS, the same array the visible
       FAQ renders. Never add a second list of questions.
 
-   UK search demand (DataForSEO Google Ads volumes, location 2826, pulled
+   UK search demand (Google Ads volumes, location 2826, pulled
    2026-10-29): "odoo partner uk" 110, "odoo uk" 70, "odoo api" 70, "odoo 20"
    50, "odoo ai" 40, "odoo mcp" 40, "odoo xero integration" 20, "odoo ai
    agent" 10, "odoo making tax digital" 10. An AI Overview showed on all four
@@ -505,7 +505,7 @@ export default function OdooAiAgentsUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b><a href="/about" style={{ color: 'inherit', textDecoration: 'underline' }}>Bhavesh Barot</a></b>, Founder & CEO<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><b><a href="/about" style={{ color: 'inherit', textDecoration: 'underline' }}>Bhavesh Barot</a></b>, Founder & CEO<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 
@@ -581,7 +581,7 @@ export default function OdooAiAgentsUKPage() {
           <div className="wrap">
             <ul className="col-4" style={{ gap: 20 }}>
               {[
-                { v: '500+', t: 'businesses served by FactoryJet since it was founded in 2014', s: 'About FactoryJet', u: '/about' },
+                { v: '500+', t: 'businesses served by FactoryJet', s: 'About FactoryJet', u: '/about' },
                 { v: 'Custom', t: 'is the only Odoo plan where outside software can reach your data through the API', s: 'Odoo docs, External JSON-2 API', u: SRC.odooApi.url },
                 { v: '3 months', t: 'is the longest an Odoo API key can last, so an agent’s key is renewed on a timetable', s: 'Odoo docs, External JSON-2 API', u: SRC.odooApi.url },
                 { v: 'One', t: 'company and one user can be connected to HMRC at a time from an Odoo database', s: 'Odoo docs, UK localisation', u: SRC.odooUk.url },
@@ -818,8 +818,8 @@ export default function OdooAiAgentsUKPage() {
         <section className="sec-lg" id="work">
           <div className="wrap">
             <div style={{ maxWidth: 780 }}>
-              <span className="eyebrow">Work we can show</span>
-              <h2>UK wholesale client work: Sow Easy with Odoo, GPSUK on Commerceflo</h2>
+              <span className="eyebrow">Related UK work</span>
+              <h2>Related UK trade work: Sow Easy on WooCommerce with Odoo, GPSUK on Commerceflo</h2>
             </div>
             <ul className="col-2 mt-10">
               <li className="plat-card">

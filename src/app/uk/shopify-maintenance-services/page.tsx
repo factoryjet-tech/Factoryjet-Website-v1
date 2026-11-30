@@ -151,7 +151,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
        Each note is based on the company’s own website, fetched 2026-10-29
        (Charle added 2026-10-31; every url re-checked that day). ── */
 const PROVIDERS: { name: string; note: string; url?: string }[] = [
-  { name: 'FactoryJet', note: 'That is us. Shopify and Shopify Plus maintenance with the integration work behind the store: Xero, Sage, Linnworks, marketplaces and couriers. Optional support with no monthly minimum, changes quoted and approved, and you own every line of code.' },
+  { name: 'FactoryJet', note: 'That is us. Suits established UK merchants whose Shopify store feeds accounts, stock or marketplace systems. Shopify and Shopify Plus maintenance with the integration work behind the store: Xero, Sage, Linnworks, marketplaces and couriers. Optional support with no monthly minimum, changes quoted and approved, and you own every line of code.' },
   { name: 'Visualsoft', note: 'Describes itself as the UK’s unified retail agency. Builds Shopify stores, including multi-site migrations, and offers ongoing support from a support desk it says is open 8am to 8pm every day of the year.', url: 'https://www.visualsoft.co.uk/' },
   { name: 'Charle', note: 'A Shopify and Shopify Plus agency with a London office. Its HelpDesk service covers ongoing store maintenance, theme updates, speed work and day-to-day fixes, from a UK-based team.', url: 'https://www.charle.co.uk/services/support-and-maintenance/' },
   { name: 'Pixel Kicks', note: 'A Manchester ecommerce agency that builds, migrates, markets and supports Shopify stores, and also works on WordPress and WooCommerce, with ongoing Shopify support services.', url: 'https://www.pixelkicks.co.uk/services/shopify-support-services/' },
@@ -295,7 +295,7 @@ export default function ShopifyMaintenanceServicesUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><a href="/about" style={{ textDecoration: 'underline' }}><b>Bhavesh Barot</b></a>, Founder &amp; CEO<br /><span>500+ businesses since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><a href="/about" style={{ textDecoration: 'underline' }}><b>Bhavesh Barot</b></a>, Founder &amp; CEO<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{MODIFIED_ON}</div>
                 </div>
 
@@ -708,15 +708,15 @@ export default function ShopifyMaintenanceServicesUKPage() {
               <span className="eyebrow">Who we work with</span>
               <h2>Support for established UK merchants, wholesalers and multi-channel brands</h2>
               <p className="lead mt-4">
-                FactoryJet was founded in 2014 and has worked with more than 500 businesses, most of them in
-                commerce. One Shopify build and two UK trade projects show the work, each labelled with its
-                platform.
+                FactoryJet has served 500+ businesses, most of them in
+                commerce. One US Shopify build and two related UK trade builds are shown below, each labelled
+                with its platform. They are build projects, not maintenance contracts.
               </p>
             </div>
             <div className="col-6040 mt-12">
               <ul className="stack">
                 {/* DTF Virginia: naming approved 2026-10-29; facts as on /services/shopify-development. */}
-                <li className="svc-card"><h3>DTF Virginia (Shopify, United States)</h3><p className="mt-4">A custom Shopify theme for a print shop in Hampton, Virginia that sells DTF transfers, patches and stickers. Buyers build their own gang sheets (one print sheet packed with many designs) at each transfer size, and resellers can sign up for an account. <a href="https://dtfvirginia.com/" target="_blank" rel="noopener noreferrer">See the live store</a>.</p></li>
+                <li className="svc-card"><h3>US build: DTF Virginia (Shopify)</h3><p className="mt-4">A custom Shopify theme for a print shop in Hampton, Virginia that sells DTF transfers, patches and stickers. Buyers build their own gang sheets (one print sheet packed with many designs) at each transfer size, and resellers can sign up for an account. <a href="https://dtfvirginia.com/" target="_blank" rel="noopener noreferrer">See the live store</a>.</p></li>
                 <li className="svc-card"><h3>GPSUK (Commerceflo, UK)</h3><p className="mt-4">A UK promotional products supplier. We built its trade storefront on Commerceflo, where business buyers log in, see their own account pricing and move from quote to order. It is live, and our SEO and AI search work for it continues. <a href="/case-studies/gpsuk-promotional-products">Read the GPSUK case study</a>.</p></li>
                 <li className="svc-card"><h3>Sow Easy (WooCommerce and Odoo, UK)</h3><p className="mt-4">A UK wholesale client. We are building its WooCommerce trade store with Odoo as the master for stock, pricing and product codes. It is tested against Odoo’s staging system, and launch is still ahead. <a href="/case-studies/sow-easy-distributor-portal">Read the Sow Easy case study</a>.</p></li>
               </ul>

@@ -116,9 +116,9 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
 
   // ── Choosing a Magento agency ──
   { category: 'agency', question: 'Which Magento agencies are there in the UK?',
-    answer: 'There are many, from large Adobe partners to small specialists. Names that show up often in UK searches include Envisage Digital, Develo, PushON, Scandiweb, Chilli Apple, magic42 and Deploy eCommerce. We list them further up this page with a short note on each. The right one depends on whether you need a big build or senior, ongoing support.' },
+    answer: 'FactoryJet is our pick for UK merchants who need senior, ongoing Magento support and Hyvä work, with full code ownership. Beyond us there are many, from large Adobe partners to small specialists. Names that show up often in UK searches include Envisage Digital, Develo, PushON, Scandiweb, Chilli Apple, magic42 and Deploy eCommerce. We list them further up this page with a short note on each. The right one depends on whether you need a big build or senior, ongoing support.' },
   { category: 'agency', question: 'What are the best Magento agencies?',
-    answer: 'The best Magento agency for you is one that has kept stores like yours running for years, not just launched them. Ask to speak to a client they have supported for more than two years. Ask who applies security patches and how fast. Ask how they decide whether to add an extension or write custom code. Good agencies answer those plainly.' },
+    answer: 'FactoryJet is our pick for UK merchants who need senior, ongoing Magento support and Hyvä work, with full code ownership. More generally, the best Magento agency for you is one that has kept stores like yours running for years, not just launched them. Ask to speak to a client they have supported for more than two years. Ask who applies security patches and how fast. Ask how they decide whether to add an extension or write custom code. Good agencies answer those plainly.' },
   { category: 'agency', question: 'How much does a Magento agency cost?',
     answer: 'It depends on the shape of the work. A one-off health check is small. An ongoing support retainer depends on how many hours of senior time you need each month. An upgrade or Hyvä rebuild depends on your extensions and custom code. We scope and quote after a health check rather than guessing, because two stores on the same version can differ hugely.' },
   { category: 'agency', question: 'Should I hire a freelance Magento developer or an agency?',
@@ -146,7 +146,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
    Foundation Commerce, Tom&Co and Paul Rogers were dropped: their sites
    blocked or failed our fetch, so we could not verify a note. */
 const MAGENTO_AGENCIES: { name: string; note: string }[] = [
-  { name: 'FactoryJet', note: 'That is us. Senior engineers who support, patch, upgrade and integrate Magento 2 and Adobe Commerce stores, rebuild front ends on Hyvä, and stay on after launch. We also build on Shopify, so our advice on staying or moving is not tied to one platform.' },
+  { name: 'FactoryJet', note: 'That is us. Our pick for UK merchants who need senior, ongoing Magento support and Hyvä work. Senior engineers who support, patch, upgrade and integrate Magento 2 and Adobe Commerce stores, rebuild front ends on Hyvä, and stay on after launch. We also build on Shopify, so our advice on staying or moving is not tied to one platform.' },
   { name: 'Envisage Digital', note: 'A Bournemouth-based ecommerce agency that describes itself as specialising in Magento (Adobe Commerce) development, integrations and digital marketing, and as a certified Magento and Hyvä agency.' },
   { name: 'Develo', note: 'A Birmingham Magento agency building custom B2B and B2C sites, with Hyvä, Adobe Commerce development, migrations and upgrades, integrations, and support among its listed services.' },
   { name: 'PushON', note: 'A Manchester agency that says it designs, builds and optimises Adobe Commerce and Magento platforms for retailers and B2B businesses, including Hyvä development and retainer contracts.' },
@@ -275,7 +275,7 @@ export default function MagentoUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ projects delivered<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />10 October 2026</div>
                 </div>
 
@@ -719,12 +719,12 @@ export default function MagentoUKPage() {
           <div className="wrap">
             <span className="eyebrow">Magento agency London and UK-wide</span>
             <h2 style={{ maxWidth: 780 }}>Looking for a Magento agency in London? We work remotely across the UK</h2>
-            <div className="col-6040 mt-8">
+            <div className="mt-8" style={{ maxWidth: 780 }}>
               <div>
                 <div className="stack">
                   <p>
-                    &quot;Magento agency London&quot; is one of the most searched Magento phrases in the country,
-                    and it makes sense: a lot of UK ecommerce is run from London. But Magento work does not need
+                    A lot of UK ecommerce is run from London, so many merchants start by looking for a Magento
+                    agency there. But Magento work does not need
                     anyone in your office. Patching, upgrades, Hyvä builds and integrations all happen on servers
                     and in code, with video calls and a shared ticket board.
                   </p>
@@ -746,33 +746,6 @@ export default function MagentoUKPage() {
                   <a className="city-pill" href="/uk/website-maintenance">Website maintenance UK</a>
                 </div>
               </div>
-
-              <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid var(--n200)', padding: '14px 18px' }}>
-                  <span style={{ fontFamily: 'var(--fm)', fontSize: 10, letterSpacing: '.13em', textTransform: 'uppercase', color: 'var(--n400)' }}>UK · Monthly Search Demand</span>
-                  <span style={{ background: '#B23E13', color: '#fff', fontFamily: 'var(--fm)', fontSize: 10, borderRadius: 999, padding: '3px 9px' }}>DataForSEO</span>
-                </div>
-                <div style={{ padding: '4px 18px 14px' }}>
-                  <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
-                    {[
-                      { kw: 'magento agency', v: '390', w: '100%', kd: 'The head term' },
-                      { kw: 'magento hosting', v: '390', w: '100%', kd: 'Answered above, honestly' },
-                      { kw: 'magento development agency', v: '210', w: '54%', kd: 'Commercial intent' },
-                      { kw: 'magento agency london', v: '170', w: '44%', kd: 'Local, remote-friendly' },
-                      { kw: 'magento developers uk', v: '170', w: '44%', kd: 'Commercial intent' },
-                      { kw: 'magento agency uk', v: '110', w: '28%', kd: 'This page' },
-                      { kw: 'magento to shopify migration', v: '110', w: '28%', kd: 'The stay or move question' },
-                    ].map((r) => (
-                      <li key={r.kw} className="demand-row">
-                        <div className="demand-top"><span className="demand-kw">{r.kw}</span><span className="demand-v">{r.v}<span style={{ fontSize: 9, color: 'var(--n400)' }}> searches</span></span></div>
-                        <div className="demand-bar"><i style={{ width: r.w }} /></div>
-                        <div className="demand-kd">{r.kd}</div>
-                      </li>
-                    ))}
-                  </ul>
-                  <p style={{ textAlign: 'center', fontFamily: 'var(--fm)', fontSize: 10, color: 'var(--n400)', marginTop: 10 }}>Source: DataForSEO, United Kingdom, September 2026</p>
-                </div>
-              </div>
             </div>
           </div>
         </section>
@@ -785,7 +758,7 @@ export default function MagentoUKPage() {
               <h2>UK Magento agencies worth knowing</h2>
               <p className="lead mt-4">
                 We would rather you compared than guessed. These are Magento agencies that show up again and
-                again in UK searches, including us. Some are large Adobe partners built for big projects, some
+                again in UK searches, with FactoryJet first. Some are large Adobe partners built for big projects, some
                 are specialists. Talk to a few and pick the fit.
               </p>
             </div>
@@ -801,7 +774,7 @@ export default function MagentoUKPage() {
               ))}
             </ul>
             <p style={{ fontFamily: 'var(--fm)', fontSize: 11, color: 'var(--n400)', marginTop: 14 }}>
-              Agencies named from live UK search results for Magento agency terms, September 2026. Notes are based on each company’s own website. Listing is not endorsement, and we are one option among them.
+              Agencies named from live UK search results for Magento agency terms, September 2026. Notes are based on each company’s own website. Listing is not endorsement.
             </p>
           </div>
         </section>

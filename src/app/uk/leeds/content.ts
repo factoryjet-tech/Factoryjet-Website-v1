@@ -210,7 +210,7 @@ export const INCLUDED: string[] = [
   'Every account in your name, including Analytics, Search Console and your Google Business Profile',
   'A written scope agreed before the first invoice',
   'Monthly reporting you can read without a glossary',
-  'Direct access to us by email, phone or WhatsApp during UK hours',
+  'Direct access to the person doing the work by email or video call',
   'Full handover of documents and access if you leave',
 ]
 
@@ -225,7 +225,7 @@ export const NOT_INCLUDED: string[] = [
 
 /* ── Who this fits ────────────────────────────────────────────────────────── */
 export const GOOD_FIT: string[] = [
-  'You sell to customers in Leeds and West Yorkshire and want the phone to ring',
+  'You sell to customers in Leeds and West Yorkshire and want more enquiries from them',
   'You have a site that works but almost no organic enquiries',
   'You lost traffic after a redesign or a platform move',
   'You are spending on Google Ads and want a channel that keeps running when the budget stops',
@@ -338,7 +338,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: 'Do I actually need a Leeds agency, or does location not matter?',
-    a: 'For the work itself, location does not matter. Nobody needs to be in the room to fix a canonical tag. What matters is whether the team understands your market and answers the phone. Where local knowledge does help is area pages and local link building, because knowing that Wetherby and Morley are different markets stops you writing one page for both.',
+    a: 'For the work itself, location does not matter. Nobody needs to be in the room to fix a canonical tag. What matters is whether the team understands your market and replies when you need them. Where local knowledge does help is area pages and local link building, because knowing that Wetherby and Morley are different markets stops you writing one page for both.',
   },
   {
     q: 'We already show up on Google Maps. Do we still need SEO?',
@@ -366,7 +366,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: 'Do you write the content or do we have to?',
-    a: 'We write it. You review it. The parts we cannot invent are the ones only you know: the objections you hear on the phone, why a job went wrong, what a client actually asked. A short call a month gives us that, and it is the difference between content that sounds like everyone else and content worth reading.',
+    a: 'We write it. You review it. The parts we cannot invent are the ones only you know: the objections you hear from customers, why a job went wrong, what a client actually asked. A short call a month gives us that, and it is the difference between content that sounds like everyone else and content worth reading.',
   },
   {
     q: 'Do you build links, and are they safe?',

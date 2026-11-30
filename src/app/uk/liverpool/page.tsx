@@ -16,8 +16,6 @@ import FinalCTA from './sections/FinalCTA';
 import Breadcrumbs from '@/components/v2/Breadcrumbs';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import AuthorCard from '@/components/v2/AuthorCard';
-import LocalSeoArchitectureBlueprint from '@/components/v2/LocalSeoArchitectureBlueprint';
-import LocalSeoOpportunityEstimator from '@/components/v2/LocalSeoOpportunityEstimator';
 import CityLinksUK from '@/components/v2/CityLinksUK';
 import Footer from '@/app/uk/sections/Footer';
 
@@ -291,20 +289,6 @@ export default function Page() {
             </div>
           </div>
         </section>
-
-        {/* Regional performance benchmark for the SEO vertical */}
-
-        <div id="liverpool-local-seo-blueprint">
-          <LocalSeoArchitectureBlueprint
-            city="Liverpool"
-            region="uk"
-            title="How local search actually works, layer by layer"
-            subtitle="Your Google Business Profile, review flow, structured data and page speed all feed the same result. This shows how they connect, and where most Liverpool sites break."
-            ctaLabel="Get a free Liverpool site review"
-          />
-        </div>
-
-        <LocalSeoOpportunityEstimator city="Liverpool" region="uk" />
 
         <FAQ />
 

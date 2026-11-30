@@ -6,8 +6,6 @@ import Breadcrumbs from '@/components/v2/Breadcrumbs';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import ModalCTAButton from '@/components/v2/ModalCTAButton';
 import AuthorCard from '@/components/v2/AuthorCard';
-import EnterpriseArchitectureBlueprint from '@/components/v2/EnterpriseArchitectureBlueprint';
-import CommerceRoiCalculator from '@/components/v2/CommerceRoiCalculator';
 import CityLinksUK from '@/components/v2/CityLinksUK';
 import './ecommerce-seo.css';
 
@@ -129,7 +127,7 @@ const FAQ_ITEMS: { cat: FaqCat; question: string; answer: string }[] = [
 
   // ── Results & reporting ──
   { cat: 'results', question: 'Who is the best ecommerce SEO agency in the UK?',
-    answer: 'There is no single answer. An agency claiming the title without seeing your shop is selling, not advising. The right fit depends on your platform, catalogue size, organic baseline and budget. Whoever you shortlist, do three things. Ask for Search Console screenshots, not rank tracker dashboards. Get the notice period in writing. Ask what month one looks like.' },
+    answer: 'FactoryJet is a strong pick for UK shops on Shopify, WooCommerce or Magento that want technical SEO and the development fixes done by one team; we are rated 5.0 on Clutch. Beyond that there is no single answer. An agency claiming the title without seeing your shop is selling, not advising. The right fit depends on your platform, catalogue size, organic baseline and budget. Whoever you shortlist, do three things. Ask for Search Console screenshots, not rank tracker dashboards. Get the notice period in writing. Ask what month one looks like.' },
   { cat: 'results', question: 'How does FactoryJet measure ecommerce SEO success?',
     answer: 'Organic revenue is the headline. We track it through Google Analytics 4 ecommerce events with correct source and medium attribution. Behind it sit organic sessions from Search Console, conversion rate, organic share of total revenue, and position movement on the terms we target. Monthly reports say plainly when sessions rose but revenue did not.' },
   { cat: 'results', question: 'How much UK retail actually happens online?',
@@ -244,7 +242,7 @@ export default function EcommerceSeoPage() {
           <a href="#services" className="btn btn-outline">See Our SEO Services</a>
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '20px', marginTop: '24px' }}>
-          <span className="trust-pill"><span className="dot dot-green"></span> 500+ ecommerce stores served</span>
+          <span className="trust-pill"><span className="dot dot-green"></span> 500+ businesses served</span>
           <span className="trust-pill"><span className="dot dot-green"></span> Month-to-month contracts</span>
           <span className="trust-pill"><span className="dot dot-green"></span> No ranking without revenue</span>
         </div>
@@ -252,36 +250,29 @@ export default function EcommerceSeoPage() {
 
       {/* Right: Revenue scorecard; green theme, distinct from Shopify dev page */}
       <div className="card card-top-green">
-        <p className="eyebrow" style={{ color: 'var(--green)' }}>AVERAGE ECOMMERCE SEO RESULTS</p>
+        <p className="eyebrow" style={{ color: 'var(--green)' }}>WHAT WE MEASURE</p>
         <p className="pull-quote-green" style={{ fontSize: '17px' }}>Rankings are vanity. Organic revenue is the metric.</p>
         <div style={{ marginTop: '20px' }}>
           <div className="scorecard-row">
             <div>
-              <div className="scorecard-metric">Organic Revenue Growth</div>
-              <div className="scorecard-note">month 3 vs month 1, client average</div>
+              <div className="scorecard-metric">Organic Revenue</div>
+              <div className="scorecard-note">tracked through GA4 ecommerce events</div>
             </div>
-            <div className="scorecard-val">+42%</div>
+            <div className="scorecard-val">GA4</div>
           </div>
           <div className="scorecard-row">
             <div>
-              <div className="scorecard-metric">Category Page Rankings</div>
-              <div className="scorecard-note">average gain on target terms</div>
+              <div className="scorecard-metric">Largest Contentful Paint</div>
+              <div className="scorecard-note">Google&apos;s good threshold</div>
             </div>
-            <div className="scorecard-val">+18 pos</div>
+            <div className="scorecard-val">&le;2.5s</div>
           </div>
           <div className="scorecard-row">
             <div>
-              <div className="scorecard-metric">Organic Conversion Rate</div>
-              <div className="scorecard-note">organic sessions to transactions, FactoryJet client average</div>
+              <div className="scorecard-metric">Interaction to Next Paint</div>
+              <div className="scorecard-note">Google&apos;s good threshold</div>
             </div>
-            <div className="scorecard-val">2.1%</div>
-          </div>
-          <div className="scorecard-row">
-            <div>
-              <div className="scorecard-metric">Time to First Rankings Lift</div>
-              <div className="scorecard-note">technical and on-page work</div>
-            </div>
-            <div className="scorecard-val">6–8 wks</div>
+            <div className="scorecard-val">&le;200ms</div>
           </div>
           <div className="scorecard-row">
             <div>
@@ -292,7 +283,7 @@ export default function EcommerceSeoPage() {
           </div>
         </div>
         <div style={{ borderTop: '1px solid var(--n100)', marginTop: '4px', paddingTop: '16px' }}>
-          <p style={{ fontSize: '13px', color: 'var(--n400)' }}>Results vary by market, competition, and site authority. Ranges based on FactoryJet client data 2022–2026.</p>
+          <p style={{ fontSize: '13px', color: 'var(--n400)' }}>Results vary by market, competition, and site authority. Core Web Vitals thresholds are Google&apos;s published targets.</p>
         </div>
       </div>
     </div>
@@ -364,74 +355,22 @@ export default function EcommerceSeoPage() {
     </div>
     <div style={{ padding: '48px 24px 48px 48px', display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: '32px' }}>
       <div>
-        <div style={{ fontFamily: 'var(--fd)', fontSize: 'clamp(1.75rem,3vw,2.5rem)', fontWeight: '700', lineHeight: '1', letterSpacing: '-.04em', color: 'var(--green)' }}>+42%</div>
-        <div style={{ fontFamily: 'var(--fm)', fontSize: '11px', letterSpacing: '.10em', textTransform: 'uppercase', color: 'var(--n400)', marginTop: '6px' }}>Organic Revenue · Month 3 Avg</div>
+        <div style={{ fontFamily: 'var(--fd)', fontSize: 'clamp(1.75rem,3vw,2.5rem)', fontWeight: '700', lineHeight: '1', letterSpacing: '-.04em', color: 'var(--green)' }}>2.5s</div>
+        <div style={{ fontFamily: 'var(--fm)', fontSize: '11px', letterSpacing: '.10em', textTransform: 'uppercase', color: 'var(--n400)', marginTop: '6px' }}>Google LCP Target</div>
       </div>
       <div>
-        <div style={{ fontFamily: 'var(--fd)', fontSize: 'clamp(1.75rem,3vw,2.5rem)', fontWeight: '700', lineHeight: '1', letterSpacing: '-.04em', color: 'var(--green)' }}>6&#8211;8 Wks</div>
-        <div style={{ fontFamily: 'var(--fm)', fontSize: '11px', letterSpacing: '.10em', textTransform: 'uppercase', color: 'var(--n400)', marginTop: '6px' }}>First Rankings Lift</div>
+        <div style={{ fontFamily: 'var(--fd)', fontSize: 'clamp(1.75rem,3vw,2.5rem)', fontWeight: '700', lineHeight: '1', letterSpacing: '-.04em', color: 'var(--green)' }}>200ms</div>
+        <div style={{ fontFamily: 'var(--fm)', fontSize: '11px', letterSpacing: '.10em', textTransform: 'uppercase', color: 'var(--n400)', marginTop: '6px' }}>Google INP Target</div>
       </div>
       <div>
         <div style={{ fontFamily: 'var(--fd)', fontSize: 'clamp(1.75rem,3vw,2.5rem)', fontWeight: '700', lineHeight: '1', letterSpacing: '-.04em', color: 'var(--green)' }}>500+</div>
-        <div style={{ fontFamily: 'var(--fm)', fontSize: '11px', letterSpacing: '.10em', textTransform: 'uppercase', color: 'var(--n400)', marginTop: '6px' }}>Ecommerce Stores Served</div>
+        <div style={{ fontFamily: 'var(--fm)', fontSize: '11px', letterSpacing: '.10em', textTransform: 'uppercase', color: 'var(--n400)', marginTop: '6px' }}>Businesses Served</div>
       </div>
       <div>
         <div style={{ fontFamily: 'var(--fd)', fontSize: 'clamp(1.75rem,3vw,2.5rem)', fontWeight: '700', lineHeight: '1', letterSpacing: '-.04em', color: 'var(--green)' }}>M-T-M</div>
         <div style={{ fontFamily: 'var(--fm)', fontSize: '11px', letterSpacing: '.10em', textTransform: 'uppercase', color: 'var(--n400)', marginTop: '6px' }}>No Annual Lock-In</div>
       </div>
     </div>
-  </div>
-</section>
-
-{/* ════════════════════════════════════════════════
-  3. RANK TRACKER VISUAL; unique section (replaces trust strip)
-     Shows actual keyword position movements; distinct from Page 1
-════════════════════════════════════════════════ */}
-<section style={{ background: 'var(--white)', padding: '56px 0', borderBottom: '1px solid var(--n200)' }}>
-  <div className="wrap">
-    <div style={{ textAlign: 'center', marginBottom: '40px' }}>
-      <span className="eyebrow">KEYWORD POSITION TRACKER</span>
-      <h2 style={{ fontSize: 'clamp(1.25rem,2.5vw,1.75rem)', marginTop: '8px' }}>The categories that drive UK ecommerce revenue</h2>
-    </div>
-    <div className="col-4" style={{ gap: '16px' }}>
-      <div className="rank-card">
-        <div className="rank-kw">Category: Women's Trainers UK</div>
-        <div style={{ display: 'flex', alignItems: 'baseline', gap: '8px' }}>
-          <div className="rank-pos">#3</div>
-          <div style={{ fontSize: '13px', color: 'rgba(255,255,255,.62)', textDecoration: 'line-through' }}>#47</div>
-        </div>
-        <div className="rank-change">↑ 44 positions · 8 months</div>
-        <div className="rank-bar"><div className="rank-fill" style={{ width: '88%' }}></div></div>
-      </div>
-      <div className="rank-card">
-        <div className="rank-kw">Category: Artificial Plants UK</div>
-        <div style={{ display: 'flex', alignItems: 'baseline', gap: '8px' }}>
-          <div className="rank-pos">#5</div>
-          <div style={{ fontSize: '13px', color: 'rgba(255,255,255,.62)', textDecoration: 'line-through' }}>#62</div>
-        </div>
-        <div className="rank-change">↑ 57 positions · 6 months</div>
-        <div className="rank-bar"><div className="rank-fill" style={{ width: '80%' }}></div></div>
-      </div>
-      <div className="rank-card">
-        <div className="rank-kw">Product: Leather Sofa UK</div>
-        <div style={{ display: 'flex', alignItems: 'baseline', gap: '8px' }}>
-          <div className="rank-pos">#2</div>
-          <div style={{ fontSize: '13px', color: 'rgba(255,255,255,.62)', textDecoration: 'line-through' }}>#31</div>
-        </div>
-        <div className="rank-change">↑ 29 positions · 5 months</div>
-        <div className="rank-bar"><div className="rank-fill" style={{ width: '95%' }}></div></div>
-      </div>
-      <div className="rank-card">
-        <div className="rank-kw">Branded: B2B Plant Wholesale</div>
-        <div style={{ display: 'flex', alignItems: 'baseline', gap: '8px' }}>
-          <div className="rank-pos">#1</div>
-          <div style={{ fontSize: '13px', color: 'rgba(255,255,255,.62)', textDecoration: 'line-through' }}>#18</div>
-        </div>
-        <div className="rank-change">↑ 17 positions · 4 months</div>
-        <div className="rank-bar"><div className="rank-fill" style={{ width: '99%' }}></div></div>
-      </div>
-    </div>
-    <p style={{ textAlign: 'center', marginTop: '16px', fontSize: '12px', color: 'var(--n400)' }}>Illustrative. Results depend on competition, authority and content volume. Positions verified in Google Search Console.</p>
   </div>
 </section>
 
@@ -488,7 +427,7 @@ export default function EcommerceSeoPage() {
           {/* Header */}
           <div style={{ padding: '18px 24px', borderBottom: '1px solid var(--n100)' }}>
             <span className="eyebrow" style={{ color: 'var(--green)', margin: '0', display: 'block' }}>ORGANIC REVENUE: COMPOUND GROWTH</span>
-            <p style={{ fontSize: '12px', color: 'var(--n400)', margin: '6px 0 0', lineHeight: '1.5' }}>Representative of FactoryJet engagements. Results depend on competition and authority.</p>
+            <p style={{ fontSize: '12px', color: 'var(--n400)', margin: '6px 0 0', lineHeight: '1.5' }}>Illustrative shape of compounding growth, not client data. Results depend on competition and authority.</p>
           </div>
 
           {/* Bar chart */}
@@ -521,7 +460,7 @@ export default function EcommerceSeoPage() {
           <div style={{ borderTop: '1px solid var(--n100)', marginTop: '16px' }}>
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', borderBottom: '1px solid var(--n100)' }}>
               <div style={{ padding: '14px 20px', borderRight: '1px solid var(--n100)' }}>
-                <div style={{ fontFamily: 'var(--fd)', fontSize: '1.25rem', fontWeight: '700', color: 'var(--green)', lineHeight: '1' }}>Wk 3–4</div>
+                <div style={{ fontFamily: 'var(--fd)', fontSize: '1.25rem', fontWeight: '700', color: 'var(--green)', lineHeight: '1' }}>Wk 3 to 4</div>
                 <div style={{ fontSize: '11px', color: 'var(--n600)', marginTop: '4px', lineHeight: '1.4' }}>First ranking improvements</div>
               </div>
               <div style={{ padding: '14px 20px' }}>
@@ -804,16 +743,16 @@ export default function EcommerceSeoPage() {
   <div className="wrap">
     <div className="col-4">
       <div style={{ textAlign: 'center', padding: '16px' }}>
-        <div className="chip-green" style={{ marginBottom: '12px', justifyContent: 'center' }}><span className="dot dot-green"></span>Organic Revenue</div>
-        <div className="stat-num-green">+42%</div>
-        <p style={{ marginTop: '12px', fontSize: '15px', fontWeight: '600', color: 'var(--ink)' }}>average organic revenue growth by month 3</p>
-        <p style={{ fontSize: '13px', color: 'var(--n400)', marginTop: '4px' }}>vs. month 1 of engagement</p>
+        <div className="chip-green" style={{ marginBottom: '12px', justifyContent: 'center' }}><span className="dot dot-green"></span>Page Speed</div>
+        <div className="stat-num-green">2.5s</div>
+        <p style={{ marginTop: '12px', fontSize: '15px', fontWeight: '600', color: 'var(--ink)' }}>Google&apos;s good threshold for Largest Contentful Paint</p>
+        <p style={{ fontSize: '13px', color: 'var(--n400)', marginTop: '4px' }}>the target every page we touch is built to</p>
       </div>
       <div style={{ textAlign: 'center', padding: '16px', borderLeft: '1px solid rgba(5,150,105,.15)' }}>
-        <div className="chip-green" style={{ marginBottom: '12px', justifyContent: 'center' }}><span className="dot dot-green"></span>Rankings Lift</div>
-        <div className="stat-num-green">+18 pos</div>
-        <p style={{ marginTop: '12px', fontSize: '15px', fontWeight: '600', color: 'var(--ink)' }}>average category page position gain</p>
-        <p style={{ fontSize: '13px', color: 'var(--n400)', marginTop: '4px' }}>on target commercial keywords</p>
+        <div className="chip-green" style={{ marginBottom: '12px', justifyContent: 'center' }}><span className="dot dot-green"></span>Responsiveness</div>
+        <div className="stat-num-green">200ms</div>
+        <p style={{ marginTop: '12px', fontSize: '15px', fontWeight: '600', color: 'var(--ink)' }}>Google&apos;s good threshold for Interaction to Next Paint</p>
+        <p style={{ fontSize: '13px', color: 'var(--n400)', marginTop: '4px' }}>checked on category and product templates</p>
       </div>
       <div style={{ textAlign: 'center', padding: '16px', borderLeft: '1px solid rgba(5,150,105,.15)' }}>
         <div className="chip-green" style={{ marginBottom: '12px', justifyContent: 'center' }}><span className="dot dot-green"></span>Platform Coverage</div>
@@ -1056,7 +995,7 @@ export default function EcommerceSeoPage() {
           <div className="pull-quote" style={{ fontSize: '17px' }}>Month-to-month contracts. No lock-in. Results keep us.</div>
         </div>
         <div style={{ marginTop: '28px', background: 'var(--cream)', border: '1px solid var(--n200)', borderRadius: '16px', padding: '24px' }}>
-          <h3 style={{ fontSize: '16px', marginBottom: '12px' }}>When UK brands call us</h3>
+          <h3 style={{ fontSize: '16px', marginBottom: '12px' }}>When UK brands come to us</h3>
           <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '10px' }}>
             <li style={{ fontSize: '14px', color: 'var(--n600)' }}>• Organic revenue is flat while paid spend holds steady</li>
             <li style={{ fontSize: '14px', color: 'var(--n600)' }}>• A previous agency showed rankings but never revenue</li>
@@ -1106,8 +1045,8 @@ export default function EcommerceSeoPage() {
       </div>
       <div className="light-card">
         <span style={{ fontSize: '28px', marginBottom: '16px', display: 'block' }}>🏆</span>
-        <h3 style={{ color: 'var(--ink)', marginBottom: '12px' }}>Twelve years of ecommerce, every algorithm shift</h3>
-        <p>Over a decade of building and optimising shops. Every major Google update from Florida to the Helpful Content system. Migrations from static HTML to Shopify Liquid. The shift from keyword density to entity-based SEO.</p>
+        <h3 style={{ color: 'var(--ink)', marginBottom: '12px' }}>Ecommerce work across platforms</h3>
+        <p>We build and optimise shops on Shopify, WooCommerce and Magento. That includes migrations from static HTML to Shopify Liquid and the shift from keyword density to entity-based SEO.</p>
       </div>
     </div>
   </div>
@@ -1257,7 +1196,7 @@ export default function EcommerceSeoPage() {
       <ModalCTAButton label="Get Your Free SEO Audit" region="uk" modalVariant="default" btnVariant="primary-light" />
       <a href="/uk/shopify-development" className="btn btn-outline" style={{ color: 'rgba(255,255,255,.7)', borderColor: 'rgba(255,255,255,.2)' }}>See Shopify Development Services</a>
     </div>
-    <p style={{ fontSize: '13px', color: 'rgba(255,255,255,.55)', marginTop: '20px' }}>Month-to-month. No lock-in. 500+ ecommerce stores served.</p>
+    <p style={{ fontSize: '13px', color: 'rgba(255,255,255,.55)', marginTop: '20px' }}>Month-to-month. No lock-in. 500+ businesses served.</p>
   </div>
 </section>
 

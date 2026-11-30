@@ -19,7 +19,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
    2025, and the EU AI Act for UK stores that sell into the EU. No sentence is
    copied from the US page.
 
-   UK monthly searches (DataForSEO Google Ads, location 2826, pulled
+   UK monthly searches (Google Ads, location 2826, pulled
    2026-10-29): "ai for ecommerce" 260, "ai in ecommerce" 260, "ecommerce ai"
    260, "ecommerce chatbot" 30, "ecommerce automation" 30, "ai chatbot for
    ecommerce" 20, "ai tools for ecommerce" 20. "ecommerce ai agents" and "ai
@@ -165,7 +165,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'working', question: 'Who owns the agent, and what happens after launch?',
     answer: 'You own the code and the repository from day one. Defects are fixed inside the build price for a cover period agreed before work starts. Support after that is optional, each change is quoted and approved, and there is no monthly minimum. If you want, we keep managing the servers, AI models, API connections and maintenance, and FactoryJet quotes that support as a fixed price in writing.' },
   { category: 'working', question: 'Have you worked with UK commerce businesses before?',
-    answer: 'Yes. GPSUK, a UK supplier of branded promotional products, runs its trade storefront on Commerceflo, built by FactoryJet, so business buyers reorder at their own account prices. FactoryJet has worked with more than 500 businesses since 2014.' },
+    answer: 'Yes. GPSUK, a UK supplier of branded promotional products, runs its trade storefront on Commerceflo, built by FactoryJet, so business buyers reorder at their own account prices. FactoryJet has served 500+ businesses.' },
 ];
 
 /* ─── JSON-LD. The Organization is defined once, sitewide; this page only
@@ -302,7 +302,7 @@ export default function EcommerceAiAgentsUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><a href="/author/bhavesh-barot" style={{ color: 'inherit', textDecoration: 'underline' }}><b>Bhavesh Barot</b></a>, Founder<br /><span>500+ businesses since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><a href="/author/bhavesh-barot" style={{ color: 'inherit', textDecoration: 'underline' }}><b>Bhavesh Barot</b></a>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 
@@ -598,7 +598,7 @@ export default function EcommerceAiAgentsUKPage() {
           <div className="wrap">
             <div className="col-6040">
               <div>
-                <span className="eyebrow">UK commerce work</span>
+                <span className="eyebrow">Related UK work</span>
                 <h2>Two UK trade sellers whose data an agent would work on</h2>
                 <div className="stack mt-6">
                   <p>

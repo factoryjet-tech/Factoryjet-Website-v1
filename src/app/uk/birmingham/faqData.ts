@@ -22,7 +22,7 @@ export const FAQS = [
   },
   {
     q: "Do I need a Birmingham SEO agency, or will any UK agency do?",
-    a: "For local search, local knowledge matters more than a local postcode. What matters is whether the agency knows which Birmingham directories, chambers, trade bodies and news sites actually pass weight, how the map pack behaves across the city centre and the suburbs, and which nearby towns your customers really search from. We work remotely and meet in person when it helps. You are not paying for a city centre office.",
+    a: "For local search, local knowledge matters more than a local postcode. What matters is whether the agency knows which Birmingham directories, chambers, trade bodies and news sites actually pass weight, how the map pack behaves across the city centre and the suburbs, and which nearby towns your customers really search from.",
   },
   {
     q: "We come up when people search our own name, but nothing else. Why?",

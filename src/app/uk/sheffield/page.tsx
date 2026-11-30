@@ -3,8 +3,6 @@ import SheffieldPage from './SheffieldPage';
 import AuthorCard from '@/components/v2/AuthorCard';
 import Breadcrumbs from '@/components/v2/Breadcrumbs';
 import MidPageCTA from '@/components/v2/MidPageCTA';
-import WebDesignArchitectureBlueprint from '@/components/v2/WebDesignArchitectureBlueprint';
-import WebDesignValueCalculator from '@/components/v2/WebDesignValueCalculator';
 import CityLinksUK from '@/components/v2/CityLinksUK';
 import ModalCTAButton from '@/components/v2/ModalCTAButton';
 import Footer from '@/app/uk/sections/Footer';
@@ -140,7 +138,7 @@ export default function Page() {
                 The Typical UK Agency Frustration vs FactoryJet Engineering Approach
               </h2>
               <p className="text-fj-neutral-600 mt-4 text-sm leading-relaxed">
-                Traditional regional digital agencies rely on slow page builders, 12-week delivery delays, and proprietary platform lock-in. FactoryJet delivers deterministic Next.js 15 apps, sub-second LCP speeds, and 100% full IP code ownership.
+                Many regional agencies build on page builders, bill by the day and host the site themselves. FactoryJet builds in Next.js, measures every page against Google's Core Web Vitals thresholds before launch, and hands you the full codebase.
               </p>
             </div>
 
@@ -155,14 +153,14 @@ export default function Page() {
                 </thead>
                 <tbody>
                   <tr className="border-b border-fj-neutral-200">
-                    <td className="p-4 font-semibold text-fj-ink">Core Web Vitals SLA</td>
-                    <td className="p-4 text-fj-neutral-600">Unverified; average 3.9s LCP</td>
-                    <td className="p-4 text-[#047857] font-semibold">Guaranteed &lt; 1.2s LCP (95+ score)</td>
+                    <td className="p-4 font-semibold text-fj-ink">Core Web Vitals</td>
+                    <td className="p-4 text-fj-neutral-600">Often not measured or shared</td>
+                    <td className="p-4 text-[#047857] font-semibold">Measured against Google&apos;s published thresholds (LCP within 2.5s) before launch, reading shared with you</td>
                   </tr>
                   <tr className="border-b border-fj-neutral-200">
                     <td className="p-4 font-semibold text-fj-ink">Delivery Speed</td>
-                    <td className="p-4 text-fj-neutral-600">8 to 16 weeks typical timeline</td>
-                    <td className="p-4 text-[#047857] font-semibold">7-Day Express Delivery SLA</td>
+                    <td className="p-4 text-fj-neutral-600">Timeline set by the agency&apos;s queue</td>
+                    <td className="p-4 text-[#047857] font-semibold">A business website of up to 5 pages in under 7 days; larger builds dated in your quote</td>
                   </tr>
                   <tr className="border-b border-fj-neutral-200">
                     <td className="p-4 font-semibold text-fj-ink">Pricing Model</td>
@@ -172,7 +170,7 @@ export default function Page() {
                   <tr className="border-b border-fj-neutral-200">
                     <td className="p-4 font-semibold text-fj-ink">SEO Reporting</td>
                     <td className="p-4 text-fj-neutral-600">Impression charts, no enquiry tracking</td>
-                    <td className="p-4 text-[#047857] font-semibold">Calls and form fills traced back to searches</td>
+                    <td className="p-4 text-[#047857] font-semibold">Enquiries traced back to searches</td>
                   </tr>
                   <tr>
                     <td className="p-4 font-semibold text-fj-ink">Code &amp; IP Ownership</td>
@@ -200,14 +198,8 @@ export default function Page() {
           </div>
         </section>
 
-        {/* ── REGIONAL BENCHMARK & ARCHITECTURE BLUEPRINT ── */}
-
-        <div id="sheffield-architecture-blueprint">
-          <WebDesignArchitectureBlueprint />
-        </div>
-
-        {/* ── INTERACTIVE SPEED & PIPELINE VALUE CALCULATOR ── */}
-        <WebDesignValueCalculator city="Sheffield" region="uk" />
+        {/* 2026-11-30: the architecture blueprint (unscoped 7-day sprint) and the
+            speed value calculator (modelled £ projections) were removed. */}
 
         {/* ── SOURCES AND ONWARD LINKS ── */}
         <SheffieldSources />

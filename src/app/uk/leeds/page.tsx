@@ -9,8 +9,6 @@ import MidPageCTA from '@/components/v2/MidPageCTA'
 import ModalCTAButton from '@/components/v2/ModalCTAButton'
 import AuthorCard from '@/components/v2/AuthorCard'
 import CityLinksUK from '@/components/v2/CityLinksUK'
-import WebDesignArchitectureBlueprint from '@/components/v2/WebDesignArchitectureBlueprint'
-import WebDesignValueCalculator from '@/components/v2/WebDesignValueCalculator'
 import HeroInlineForm from '@/components/HeroInlineForm'
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink'
 import UkFooter from '@/app/uk/sections/Footer'
@@ -60,19 +58,20 @@ import {
  *  - A comparative pricing claim in FAQ copy. Removed under the no-pricing rule.
  *
  * Commercial target: "seo agency leeds", 480 searches/month, high advertiser
- * competition (DataForSEO, 2026-08-25). The page keeps its wider city-hub job, since
+ * competition (internal keyword research, 2026-08-25). The page keeps its wider city-hub job, since
  * /uk/web-design, /uk/seo and /uk/local-seo all link here, but it now leads
  * with search rather than with web design.
  *
- * Server component. No client JS beyond the lead form, the modal button and the
- * two interactive blueprint/calculator blocks that were already here.
+ * Server component. No client JS beyond the lead form and the modal button.
+ * 2026-11-30: the web design blueprint and value calculator were removed (modelled
+ * revenue shown as an outcome, 7-day claim without scope), and so were the
+ * unsourced Leeds market tiles and news headline.
  */
 
 const CANONICAL = 'https://factoryjet.com/uk/leeds'
 const UPDATED = '2026-08-25'
 
 const city = leedsCity
-const fmt = (n: number) => n.toLocaleString('en-GB')
 
 export const metadata: Metadata = {
   title: 'SEO Agency Leeds | Local and Organic Search | FactoryJet',
@@ -271,7 +270,7 @@ export default function Page() {
                 An SEO agency for Leeds businesses
               </h1>
               <p className="mt-6 max-w-[58ch] font-fj-body text-[1.0625rem] leading-[1.65] text-fj-neutral-600">
-                Search work for the roughly {fmt(city.businesses)} businesses trading in Leeds.
+                Search work for businesses trading in Leeds and West Yorkshire.
                 We fix what is stopping Google reading your site, get your Google Business
                 Profile working, and build the pages and links that bring enquiries. Written
                 scope before anything starts, and every account stays in your name.
@@ -537,25 +536,7 @@ export default function Page() {
         <section className="border-t border-fj-neutral-200 bg-white px-6 py-16 md:px-8 md:py-20">
           <div className="mx-auto max-w-[1160px]">
             <h2 className={H2}>The Leeds market, in numbers</h2>
-            <p className={LEAD}>{city.newsHook}.</p>
-            <ul className="mt-10 grid grid-cols-2 gap-x-8 gap-y-9 lg:grid-cols-3">
-              {[
-                ['Businesses trading in Leeds', fmt(city.businesses)],
-                ['Population', fmt(city.population)],
-                ['Local economy', `£${city.gdpBn}bn`],
-                ['Small and medium businesses', fmt(city.keyStats.smeCount)],
-                ['Tech jobs in the area', fmt(city.keyStats.techJobs)],
-                ['Digital business growth', city.keyStats.digitalBusinessGrowth],
-              ].map(([k, v]) => (
-                <li key={k}>
-                  <p className="font-fj-body text-[13px] text-fj-neutral-400">{k}</p>
-                  <p className="mt-1 font-fj-display text-[1.75rem] font-bold tracking-[-0.02em] text-fj-ink">
-                    {v}
-                  </p>
-                </li>
-              ))}
-            </ul>
-            <div className="mt-12 grid items-start gap-10 lg:grid-cols-[1.15fr_1fr] lg:gap-14">
+            <div className="mt-10 grid items-start gap-10 lg:grid-cols-[1.15fr_1fr] lg:gap-14">
               <div>
                 <p className="max-w-[68ch] font-fj-body text-[1rem] leading-[1.75] text-fj-neutral-600">
                   For scale, the Office for National Statistics counted 2.73 million VAT or PAYE
@@ -731,14 +712,6 @@ export default function Page() {
           note="Bhavesh replies within one business day."
         />
 
-        {/* ── Existing authority blocks, kept from the previous build. ─────── */}
-
-        <div id="leeds-architecture-blueprint">
-          <WebDesignArchitectureBlueprint />
-        </div>
-
-        <WebDesignValueCalculator city="Leeds" region="uk" />
-
         {/* ── FAQ. 25 questions. Same array as the FAQPage schema above. ───── */}
         <section className="border-t border-fj-neutral-200 bg-white px-6 py-16 md:px-8 md:py-20">
           <div className="mx-auto max-w-[880px]">
@@ -821,8 +794,7 @@ export default function Page() {
               ))}
             </ul>
             <p className="mt-8 font-fj-body text-[13px] text-fj-neutral-400">
-              Last reviewed {UPDATED}. Search volume for &ldquo;seo agency leeds&rdquo; and the
-              competitive picture behind this page were measured on that date.
+              Last reviewed {UPDATED}.
             </p>
           </div>
         </section>

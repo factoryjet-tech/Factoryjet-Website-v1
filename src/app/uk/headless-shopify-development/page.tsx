@@ -831,7 +831,7 @@ export default function HeadlessShopifyDevelopmentUKPage() {
         <section className="sec-lg" id="uk-work">
           <div className="wrap">
             <div style={{ maxWidth: 760 }}>
-              <span className="eyebrow">Our work, labelled by platform</span>
+              <span className="eyebrow">Related work, labelled by platform</span>
               <h2>Commerce we have built: UK trade stores and a US Shopify store</h2>
               <p className="lead mt-4">
                 The two UK projects below are not Shopify builds. Both show trade buyers ordering at their own prices,
@@ -853,7 +853,7 @@ export default function HeadlessShopifyDevelopmentUKPage() {
             </ul>
             {/* DTF Virginia: naming approved 2026-10-29; facts as on /services/shopify-development. */}
             <div className="card mt-6">
-              <h3>DTF Virginia (Shopify, United States)</h3>
+              <h3>US build: DTF Virginia (Shopify)</h3>
               <p className="mt-4">
                 A custom Shopify theme for a print shop in Hampton, Virginia that sells DTF transfers, patches and
                 stickers. Buyers build their own gang sheets (one print sheet packed with many designs) at each

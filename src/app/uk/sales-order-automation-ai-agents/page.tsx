@@ -288,7 +288,7 @@ export default function SalesOrderAutomationUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><a href="/about" style={{ textDecoration: 'underline' }}><b>Bhavesh Barot</b></a>, Founder<br /><span>500+ businesses since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><a href="/about" style={{ textDecoration: 'underline' }}><b>Bhavesh Barot</b></a>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 
@@ -389,8 +389,8 @@ export default function SalesOrderAutomationUKPage() {
           <div className="wrap">
             <div className="col-6040">
               <div>
-                <span className="eyebrow">UK trade orders we already handle</span>
-                <h2 id="proof-cta-title">GPSUK: trade reorders that are no longer rebuilt by hand</h2>
+                <span className="eyebrow">Related UK trade work</span>
+                <h2 id="proof-cta-title">GPSUK: a trade storefront so reorders arrive as orders</h2>
                 <p className="lead mt-6" style={{ maxWidth: 600 }}>
                   GPSUK supplies branded promotional products to UK business customers. Most of their orders are
                   repeats, and each one used to be rebuilt by email against a price that lived in someone&apos;s inbox.
@@ -432,7 +432,7 @@ export default function SalesOrderAutomationUKPage() {
                 <ul className="proof-terms mt-6">
                   <li>A demo on your own data before you sign</li>
                   <li>Fixed price per phase, in writing</li>
-                  <li>500+ projects delivered, 97% on time</li>
+                  <li>500+ businesses served, 97% delivered on time or early</li>
                 </ul>
               </div>
             </div>
@@ -730,7 +730,7 @@ export default function SalesOrderAutomationUKPage() {
                 </div>
               </div>
               <div className="card card-top-orange">
-                <span className="eyebrow">Proof from UK trade work</span>
+                <span className="eyebrow">Related UK trade work</span>
                 <div className="stack" style={{ marginTop: 8 }}>
                   <p style={{ fontSize: 14 }}>
                     <b>GPSUK</b>, a UK promotional products supplier, runs its trade storefront on Commerceflo, built

@@ -520,14 +520,6 @@
 .uk-webdesign .plat-pill {margin-left:auto;font-family:var(--fm);font-size:9.5px;letter-spacing:.06em;color:#B23E13;background:var(--orange-bg);border:1px solid var(--orange-bd);border-radius:999px;padding:3px 8px}
 .uk-webdesign .plat-best {font-size:13px;color:var(--ink);margin-top:8px}
 .uk-webdesign .plat-best b {color:#B23E13}
-.uk-webdesign .demand-row {padding:12px 0;border-bottom:1px solid var(--n100)}
-.uk-webdesign .demand-row:last-child {border-bottom:none}
-.uk-webdesign .demand-top {display:flex;justify-content:space-between;gap:10px;align-items:baseline}
-.uk-webdesign .demand-kw {font-size:13.5px;font-weight:500;color:var(--ink)}
-.uk-webdesign .demand-v {font-family:var(--fm);font-size:13.5px;font-weight:600;color:var(--ink)}
-.uk-webdesign .demand-bar {height:4px;background:var(--n100);border-radius:99px;margin-top:8px;overflow:hidden}
-.uk-webdesign .demand-bar i {display:block;height:100%;border-radius:99px;background:var(--orange)}
-.uk-webdesign .demand-kd {font-family:var(--fm);font-size:10px;color:var(--n400);margin-top:5px}
 
 /* list-reset for card grids (2026-08-03).
    The card grids are real <ul>/<ol> now so the list items count toward

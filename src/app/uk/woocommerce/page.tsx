@@ -93,7 +93,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'agency', question: 'Should I hire a freelance WooCommerce developer or an agency?',
     answer: 'A good freelancer is fine for a small, clearly defined job. The risk is cover. When they are ill, on holiday or busy with a bigger client, nobody else knows your store, and checkout problems do not wait. An agency gives you more than one person who knows your code, plus code review. For a store that earns real money, that cover matters.' },
   { category: 'agency', question: 'Who are the best WooCommerce developers in the UK?',
-    answer: 'The best WooCommerce developer for you is one who has kept stores like yours running for years, not just launched them. Ask to speak to a client they have supported for more than two years. Ask how they handle plugin updates and who fixes things at the weekend. We list several WooCommerce agencies that work with UK shops on this page, including us, so you can compare.' },
+    answer: 'FactoryJet is our pick for UK shops that want the same developers every month, tested updates, and Xero and courier links done properly. More generally, the best WooCommerce developer for you is one who has kept stores like yours running for years, not just launched them. Ask to speak to a client they have supported for more than two years. Ask how they handle plugin updates and who fixes things at the weekend. We list FactoryJet first and then several other WooCommerce agencies that work with UK shops on this page, so you can compare.' },
   { category: 'agency', question: 'How much does a WooCommerce developer or agency cost?',
     answer: 'It depends on the shape of the work. A store health check is small. A support retainer depends on how many hours of developer time you need each month. A new build depends on your catalogue, design, integrations and custom features. We scope after looking at your store, because two WooCommerce sites with the same theme can need very different amounts of work.' },
   { category: 'agency', question: 'Can you take over a WooCommerce store another developer built?',
@@ -117,7 +117,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
    fetched 2026-09-24. magic42 was dropped: its current homepage lists
    Magento and Shopify only and its WooCommerce page failed our fetch. */
 const WOO_AGENCIES: { name: string; note: string }[] = [
-  { name: 'FactoryJet', note: 'That is us. WooCommerce developers who build new stores, write custom plugins, fix slow and broken stores, connect them to Xero, Sage, couriers and stock systems, and stay on for support. We also build on Shopify and Magento, so our advice on staying or moving is not tied to one platform.' },
+  { name: 'FactoryJet', note: 'That is us. Our pick for UK shops that want the same developers every month and tested updates. WooCommerce developers who build new stores, write custom plugins, fix slow and broken stores, connect them to Xero, Sage, couriers and stock systems, and stay on for support. We also build on Shopify and Magento, so our advice on staying or moving is not tied to one platform.' },
   { name: 'WooCommerce.com agency directory', note: 'Not an agency but worth knowing. WooCommerce’s own site lists Woo Agency Partners it describes as vetted and verified, and can match you with a developer for smaller fixes. A good place to build a shortlist.' },
   { name: 'Fhoke', note: 'An independent web design agency in London and Salisbury, working since 2008, that designs and develops WooCommerce, Shopify and BigCommerce stores and runs a dedicated WooCommerce agency service.' },
   { name: 'VisionSharp', note: 'A Manchester web agency specialising in ecommerce, WooCommerce and bespoke development, with projects overseen by its founders and ongoing WooCommerce support listed among its services.' },
@@ -247,7 +247,7 @@ export default function WooCommerceUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ projects delivered<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />10 October 2026</div>
                 </div>
 
@@ -720,7 +720,7 @@ export default function WooCommerceUKPage() {
           <div className="wrap">
             <span className="eyebrow">WooCommerce agency London and UK-wide</span>
             <h2 style={{ maxWidth: 780 }}>Looking for a WooCommerce agency in London? We work across the UK</h2>
-            <div className="col-6040 mt-8">
+            <div className="mt-8" style={{ maxWidth: 780 }}>
               <div>
                 <div className="stack">
                   <p>
@@ -757,33 +757,6 @@ export default function WooCommerceUKPage() {
                   <a className="city-pill" href="/uk/ecommerce-audit">Free ecommerce audit UK</a>
                 </div>
               </div>
-
-              <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid var(--n200)', padding: '14px 18px' }}>
-                  <span style={{ fontFamily: 'var(--fm)', fontSize: 10, letterSpacing: '.13em', textTransform: 'uppercase', color: 'var(--n400)' }}>UK · Monthly Search Demand</span>
-                  <span style={{ background: '#B23E13', color: '#fff', fontFamily: 'var(--fm)', fontSize: 10, borderRadius: 999, padding: '3px 9px' }}>DataForSEO</span>
-                </div>
-                <div style={{ padding: '4px 18px 14px' }}>
-                  <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
-                    {[
-                      { kw: 'woocommerce developer', v: '260', w: '100%', kd: 'The head term' },
-                      { kw: 'woocommerce agency', v: '210', w: '81%', kd: 'Commercial intent' },
-                      { kw: 'woocommerce development agency', v: '170', w: '65%', kd: 'Commercial intent' },
-                      { kw: 'woocommerce agency uk', v: '90', w: '35%', kd: 'This page' },
-                      { kw: 'woocommerce development services', v: '90', w: '35%', kd: 'Covered above' },
-                      { kw: 'woocommerce agency london', v: '50', w: '19%', kd: 'Local, remote-friendly' },
-                      { kw: 'woocommerce expert', v: '50', w: '19%', kd: 'Support and fixes' },
-                    ].map((r) => (
-                      <li key={r.kw} className="demand-row">
-                        <div className="demand-top"><span className="demand-kw">{r.kw}</span><span className="demand-v">{r.v}<span style={{ fontSize: 9, color: 'var(--n400)' }}> searches</span></span></div>
-                        <div className="demand-bar"><i style={{ width: r.w }} /></div>
-                        <div className="demand-kd">{r.kd}</div>
-                      </li>
-                    ))}
-                  </ul>
-                  <p style={{ textAlign: 'center', fontFamily: 'var(--fm)', fontSize: 10, color: 'var(--n400)', marginTop: 10 }}>Source: DataForSEO, United Kingdom, September 2026</p>
-                </div>
-              </div>
             </div>
           </div>
         </section>
@@ -796,7 +769,7 @@ export default function WooCommerceUKPage() {
               <h2>UK WooCommerce agencies and developers worth knowing</h2>
               <p className="lead mt-4">
                 We would rather you compared than guessed. These are WooCommerce development companies and resources
-                that show up again and again in UK searches, including us. Some are design-led studios, some are
+                that show up again and again in UK searches, with FactoryJet first. Some are design-led studios, some are
                 systems specialists. Talk to a few and pick the fit.
               </p>
             </div>
@@ -812,7 +785,7 @@ export default function WooCommerceUKPage() {
               ))}
             </ul>
             <p style={{ fontFamily: 'var(--fm)', fontSize: 11, color: 'var(--n400)', marginTop: 14 }}>
-              Named from live UK search results for WooCommerce agency and developer terms, September 2026. Notes are based on each company’s own website. Listing is not endorsement, and we are one option among them.
+              Named from live UK search results for WooCommerce agency and developer terms, September 2026. Notes are based on each company’s own website. Listing is not endorsement.
             </p>
           </div>
         </section>

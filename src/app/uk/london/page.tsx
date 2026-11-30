@@ -33,13 +33,14 @@ const breadcrumbSchema = {
   })),
 };
 
-/* ─── Hero demand snapshot rows (SSR-safe static bars) ──────────────── */
+/* ─── Hero service links. 2026-11-30: this panel used to show our keyword
+   research (search volumes and bars) to buyers. Volumes removed; the links stay. */
 const SNAPSHOT = [
-  { kw: 'web design london', sub: ' · agency', v: '4,400', w: '100%', href: '/uk/london/web-design' },
-  { kw: 'seo agency london', sub: '', v: '3,600', w: '82%', href: '/uk/london/seo' },
-  { kw: 'web design agency london', sub: '', v: '2,400', w: '55%', href: '/uk/london/web-design' },
-  { kw: 'ecommerce web design london', sub: '', v: '320', w: '18%', href: '/uk/ecommerce-development' },
-  { kw: 'local seo london', sub: '', v: '260', w: '14%', href: '/uk/london/seo' },
+  { kw: 'Web design in London', href: '/uk/london/web-design' },
+  { kw: 'SEO agency in London', href: '/uk/london/seo' },
+  { kw: 'Ecommerce development', href: '/uk/ecommerce-development' },
+  { kw: 'Local SEO in London', href: '/uk/london/seo#local-mechanics' },
+  { kw: 'AI agents and automation', href: '/services/ai-agent-development' },
 ];
 
 /* ─── Service router routes (drives the interactive router) ─────────── */
@@ -55,7 +56,7 @@ const ROUTES: {
     h: 'Web Design London',
     p: 'Fast, conversion-first websites on the right platform for your goals: Next.js, Webflow, WordPress, Framer, or Shopify. Custom design, mobile-first, yours to keep.',
     href: '/uk/london/web-design',
-    kv: [['Platforms', '5+'], ['Delivery', '4 wks / 7-day'], ['Lighthouse', '95+']],
+    kv: [['Platforms', '5+'], ['Up to 5 pages', 'Under 7 days'], ['Lighthouse', '90+']],
   },
   {
     rt: 'E-Commerce',
@@ -94,7 +95,7 @@ const AREAS = [
     name: 'Shoreditch & Old Street',
     strategy: 'AI-citation first',
     body:
-      'Silicon Roundabout buyers research in ChatGPT and Perplexity before they open Google, so generative and answer engine optimisation lead here, alongside fast, investor-ready sites on Next.js. For a Shoreditch startup, being quoted in an AI answer is where a growing share of your buyers now start, so we build for it from day one.',
+      'Tech buyers often compare suppliers in AI assistants as well as Google, so we build for both: generative and answer engine optimisation alongside fast, investor-ready sites on Next.js. For a Shoreditch startup, that means clear, answer-first pages an AI assistant can quote, from day one.',
   },
   {
     tag: 'Retail · Hospitality · DTC',
@@ -381,11 +382,11 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'f1', question: 'Are you an AI company that works with London businesses?',
     answer: 'Yes. We build AI agents for London firms: customer service on chat, email and WhatsApp, enquiry qualification, booking and back-office work such as invoice chasing. Each agent has one written job, runs inside the tools you already use, and is shown working on your own data before you sign a contract.' },
   { category: 'f1', question: 'Why choose FactoryJet over a traditional London agency?',
-    answer: 'You get a fixed quote instead of open-ended day rates, full code ownership, monthly rather than annual commitments, and a team that builds for both Google and AI search. Most London agencies do one or two of those. Few do all four.' },
+    answer: 'You get a fixed quote instead of open-ended day rates, full code ownership, monthly rather than annual commitments, and a team that builds for both Google and AI search.' },
 
   // Websites & platforms
   { category: 'f2', question: 'How long does it take to build a website?',
-    answer: 'A standard custom site is about four weeks, with a seven-day express option for up to a five-page site. Larger ecommerce and web-app builds are scoped individually so the timeline is honest rather than optimistic.' },
+    answer: 'A standard custom site is about four weeks. A business website of up to 5 pages can be built in under 7 days. Larger ecommerce and web-app builds are scoped individually so the timeline is honest rather than optimistic.' },
   { category: 'f2', question: 'Which platform should I use: WordPress, Shopify, Webflow, Framer, or Next.js?',
     answer: 'Next.js for speed and custom sites, WordPress for content you edit daily, Webflow for design-led sites with a visual CMS, Framer for a fast launch, and Shopify for ecommerce. We recommend the platform that fits your goals, not the one that is easiest for us.' },
   { category: 'f2', question: 'Do I own the website and the code?',
@@ -399,7 +400,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'f2', question: 'Can you connect my Shopify store to Xero?',
     answer: 'Yes. Sales post to Xero split by VAT rate, and refunds, Shopify fees and payouts go to the accounts your accountant chooses. Most stores need a connector app set up properly rather than custom code. We set it up, test it against a month of real orders, and write down what each line in Xero means.' },
   { category: 'f2', question: 'What does an ecommerce agency in London actually do?',
-    answer: 'It designs and builds the online shop, connects it to payments, delivery and accounting, and supports it after launch. Some agencies also run SEO and ads. Ask any London ecommerce agency which of those it does in-house, and who you call when checkout breaks on a Saturday.' },
+    answer: 'It designs and builds the online shop, connects it to payments, delivery and accounting, and supports it after launch. Some agencies also run SEO and ads. Ask any London ecommerce agency which of those it does in-house, and who fixes it when checkout breaks on a Saturday.' },
 
   // SEO & AI search
   { category: 'f3', question: 'Do you offer SEO for London businesses?',
@@ -423,7 +424,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'f4', question: 'Is an SEO agency worth it?',
     answer: 'It is worth it when you already have search demand you are not capturing, and not worth it when nobody is searching for what you sell. Check the second thing first. Google notes that a small local business can do much of the work itself using the official starter guide, so an agency should be earning its place, not filling a gap you could close yourself.' },
   { category: 'f4', question: 'What are the best SEO agencies in the UK?',
-    answer: 'There is no single best, and any list that claims otherwise is usually a paid placement. Judge on evidence instead: ask for work in your sector, ask what results they expect and in what timeframe, ask how they measure success, and check their references. Google publishes those exact questions in its own guidance on hiring an SEO.' },
+    answer: 'FactoryJet is the first name we put forward: it suits London and UK businesses that want technical, local and AI search work done by senior people on a month to month contract. Whoever you shortlist, judge on evidence: ask for work in your sector, ask what results they expect and in what timeframe, ask how they measure success, and check their references. Google publishes those exact questions in its own guidance on hiring an SEO.' },
   { category: 'f4', question: 'Do you charge central-London day rates?',
     answer: 'No. We are a senior remote team working to a fixed, scoped quote. Your budget goes into the build rather than into a Zone 1 office. The scope is written down before we start, so the figure you agree is the figure you pay.' },
   { category: 'f4', question: 'Do I have to sign a long contract?',
@@ -547,8 +548,8 @@ export default function LondonHubPage() {
                   <a className="b2" href="#services">Explore London services</a>
                 </div>
                 <div className="hstats">
-                  <div className="hstat"><div className="n">500+</div><div className="l">sites delivered</div></div>
-                  <div className="hstat"><div className="n">7-day</div><div className="l">express delivery available</div></div>
+                  <div className="hstat"><div className="n">500+</div><div className="l">businesses served</div></div>
+                  <div className="hstat"><div className="n">7-day</div><div className="l">websites of up to 5 pages</div></div>
                   <div className="hstat"><div className="n">100%</div><div className="l">you own the code</div></div>
                 </div>
                 <div style={{ maxWidth: 540, marginTop: 24 }}>
@@ -562,19 +563,17 @@ export default function LondonHubPage() {
               <MotionFadeUp delay={0.1}>
                 <div className="snap">
                   <div className="sh">
-                    <p>What London searches for</p>
-                    <span className="tag">DataForSEO · monthly</span>
+                    <p>London services</p>
                   </div>
                   {SNAPSHOT.map((s) => (
-                    <a className="srow" href={s.href} key={s.kw + s.v}>
+                    <a className="srow" href={s.href} key={s.kw}>
                       <div className="t">
-                        <span className="kw">{s.kw}{s.sub ? <span>{s.sub}</span> : null}</span>
-                        <span className="v">{s.v}</span>
+                        <span className="kw">{s.kw}</span>
+                        <span className="v" aria-hidden="true">&rarr;</span>
                       </div>
-                      <div className="sbar"><i style={{ width: s.w }} /></div>
                     </a>
                   ))}
-                  <div className="sf">Tap a term to jump to the service · Source: DataForSEO, Jul 2026</div>
+                  <div className="sf">Tap a service to see how it works</div>
                 </div>
               </MotionFadeUp>
             </div>
@@ -894,13 +893,10 @@ export default function LondonHubPage() {
                 <h2>London is the UK&apos;s biggest and most contested market</h2>
                 <p style={{ fontSize: 16, color: 'var(--n500)', marginTop: 12 }}>
                   Demand is huge, and so is the competition. The businesses that show up on page one and in AI answers
-                  take the work. Here is the monthly search demand we are helping London brands win, and the size of
-                  the field they are competing in.
+                  take the work. Here is the size of the field London businesses are competing in.
                 </p>
               </div>
               <div className="mstats">
-                <div className="mstat"><div className="n">4,400</div><div className="l">&quot;web design london&quot; searches / month</div><div className="src">DataForSEO, Jul 2026</div></div>
-                <div className="mstat"><div className="n">3,600</div><div className="l">&quot;seo agency london&quot; searches / month</div><div className="src">DataForSEO, Aug 2026</div></div>
                 <div className="mstat"><div className="n">538k</div><div className="l">VAT or PAYE businesses in London</div><div className="src">ONS, March 2025</div></div>
                 <div className="mstat"><div className="n">19.7%</div><div className="l">of all UK businesses are in London</div><div className="src">ONS, March 2025</div></div>
               </div>
@@ -1180,8 +1176,7 @@ export default function LondonHubPage() {
                 <span className="eyebrow">Who wrote this</span>
                 <h2>Who runs the work, and what this page is based on</h2>
                 <p style={{ fontSize: 16, marginTop: 12 }}>
-                  Every factual claim on this page links to a primary source you can open and check. Search volumes
-                  come from DataForSEO and are labelled with the month they were measured.
+                  Every factual claim on this page links to a primary source you can open and check.
                 </p>
               </div>
               <div style={{ marginTop: 24 }}>

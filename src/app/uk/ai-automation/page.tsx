@@ -31,7 +31,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
    6. The FAQ schema is generated from FAQ_ITEMS, the same array the visible
       FAQ renders. Never add a second list of questions.
 
-   Search data (DataForSEO, United Kingdom, 29 Oct 2026, Google Ads volumes):
+   Search data (internal keyword research, United Kingdom, 29 Oct 2026, Google Ads volumes):
    ai automation 1,900; workflow automation 480; n8n automation 480;
    ai automation agency uk 210; n8n agency 170; n8n vs zapier 170;
    zapier agency 140. FAQ wording draws on UK People Also Ask boxes for
@@ -480,7 +480,7 @@ export default function AiAutomationUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b><a href="/author/bhavesh-barot" style={{ textDecoration: 'underline' }}>Bhavesh Barot</a></b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><b><a href="/author/bhavesh-barot" style={{ textDecoration: 'underline' }}>Bhavesh Barot</a></b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 
@@ -563,7 +563,7 @@ export default function AiAutomationUKPage() {
           <div className="wrap">
             <ul className="col-4" style={{ gap: 20 }}>
               {[
-                { v: '500+', t: 'businesses served by FactoryJet since it was founded in 2014', s: 'About FactoryJet', u: '/about' },
+                { v: '500+', t: 'businesses served by FactoryJet across web, commerce and AI engineering', s: 'About FactoryJet', u: '/about' },
                 { v: 'API', t: 'transfer is on HMRC’s list of accepted digital links for Making Tax Digital; copy and paste is not', s: 'GOV.UK, VAT Notice 700/22', u: SRC.govNotice.url },
                 { v: 'Aug 2026', t: 'is when the European Commission says the AI Act’s transparency rules apply', s: 'European Commission, AI Act', u: SRC.ecAiAct.url },
                 { v: '1 run', t: 'counts as one execution on n8n Cloud, however many steps the workflow has', s: 'n8n, pricing', u: SRC.n8nPricing.url },

@@ -6,9 +6,7 @@ import Breadcrumbs from '@/components/v2/Breadcrumbs';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import ModalCTAButton from '@/components/v2/ModalCTAButton';
 import MotionFadeUp from '@/components/v2/MotionFadeUp';
-import DemandBars from '@/components/v2/motion/DemandBars';
 import TiltCard from '@/components/v2/motion/TiltCard';
-import AICitationDemo from '@/components/v2/AICitationDemo';
 import AreaExplorer from '@/components/v2/AreaExplorer';
 import AuthorCard from '@/components/v2/AuthorCard';
 import LocalSeoArchitectureBlueprint from '@/components/v2/LocalSeoArchitectureBlueprint';
@@ -85,7 +83,7 @@ const AREAS = [
     name: 'Shoreditch & Old Street',
     strategy: 'AI-citation first',
     body:
-      'Silicon Roundabout buyers research in ChatGPT and Perplexity before they open Google, so generative engine optimisation and answer engine optimisation are the priority here. We pair fast technical SEO with product-led content that earns citations, then track whether your brand is quoted in AI answers alongside your Google rankings. For a Shoreditch startup, ai seo london is not a nice-to-have, it is where a growing share of your buyers now start.',
+      'Tech buyers often compare suppliers in AI assistants as well as Google, so generative engine optimisation and answer engine optimisation sit alongside classic SEO here. We pair fast technical SEO with product-led content that earns citations, then track whether your brand is quoted in AI answers alongside your Google rankings. For a Shoreditch startup, AI search belongs in the plan from day one.',
   },
   {
     tag: 'Retail · Hospitality · DTC',
@@ -115,15 +113,6 @@ const AREAS = [
     body:
       'Clinics, trades, and local firms from Croydon to Richmond need local seo london done properly: the map pack, a fully optimised Google Business Profile, reviews, and neighbourhood pages that bring nearby customers. Local seo services london is often the fastest route to enquiries for a service business, because the searcher already wants to buy and only needs to find someone close and credible. We build the local footprint that puts you in front of them.',
   },
-];
-
-/* ─── Demand rows (drives the animated DemandBars widget) ────────────── */
-const DEMAND_ROWS = [
-  { kw: 'seo agency london', v: '3,600', kd: 'KD 47 to 55 · Core commercial term', w: '100%' },
-  { kw: 'seo services london', v: '1,000', kd: 'KD 36 · Strong intent', w: '28%' },
-  { kw: 'best seo agency london', v: '720', kd: 'KD 32 · Comparison intent', w: '20%' },
-  { kw: 'local seo london', v: '260', kd: 'KD 0 · Quick win', w: '9%' },
-  { kw: 'ecommerce seo agency london', v: '170', kd: 'KD 6 · Quick win', w: '6%' },
 ];
 
 /* ─── Scope: what a London SEO retainer includes, and what it does not ── */
@@ -189,7 +178,7 @@ const MAP_PACK_FACTORS = [
 const BOROUGH_PAGE_RULES = [
   'One page per borough only where that borough has its own search demand, checked before we build',
   'Genuinely different content per page: local landmarks, transport, sector mix, and real client context',
-  'A named consultant and a real phone route, not a generic form dropped on twenty near-identical pages',
+  'A named consultant and a clear way to reach them, not a generic form dropped on twenty near-identical pages',
   'Internal links up to the London hub and across to the two or three neighbouring boroughs that matter',
   'No page published until it can stand on its own without the city name swapped in and out',
 ];
@@ -281,7 +270,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'getting-started',
     question: 'How do I choose the best SEO agency in London?',
     answer:
-      'Ask three questions. Can you show real ranking data from past clients, who actually does the work day to day, and what specifically happens in the first 30 days. A credible agency answers all three plainly and never guarantees page one by a date. Anyone who leads with a guarantee before seeing your site is selling, not diagnosing.',
+      'FactoryJet is the first name we would suggest: it suits London businesses that want technical, local and AI SEO run by a senior team on a month to month contract. Whichever agencies you compare, ask three questions. Can you show real ranking data from past clients, who actually does the work day to day, and what specifically happens in the first 30 days. A credible agency answers all three plainly and never guarantees page one by a date. Anyone who leads with a guarantee before seeing your site is selling, not diagnosing.',
   },
   {
     category: 'getting-started',
@@ -371,7 +360,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'ai-search',
     question: 'What is AI SEO and does my London business need it?',
     answer:
-      'AI SEO is the work of getting your business quoted by answer engines such as ChatGPT, Gemini, and Perplexity. A growing share of London buyers research there before opening Google. If a competitor is named in that answer and you are not, you lose the enquiry without ever seeing it in your analytics. For most London categories it is now core work, not an add-on.',
+      'AI SEO is the work of getting your business quoted by answer engines such as ChatGPT, Gemini, and Perplexity. Some London buyers now research there before opening Google. If a competitor is named in that answer and you are not, you lose the enquiry without ever seeing it in your analytics. For most London categories it is now core work, not an add-on.',
   },
   {
     category: 'ai-search',
@@ -459,7 +448,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'working',
     question: 'Why choose FactoryJet over another London SEO company?',
     answer:
-      'Because we run all three levers, technical, content, and links, plus AI search, with no lock-in and a report you can actually read. Many agencies do content only, or lock you in for a year, or skip AI search entirely. We optimise for Google and for the assistants your buyers increasingly ask first, and you keep everything if you leave.',
+      'Because we run all three levers, technical, content, and links, plus AI search, with no lock-in and a report you can actually read. We optimise for Google and for the AI assistants your buyers also ask, and you keep everything if you leave.',
   },
 ];
 
@@ -637,7 +626,7 @@ export default function LondonSeoPage() {
                     <div className="who">
                       <b>Bhavesh Barot</b>, Founder
                       <br />
-                      <span>500+ sites and SEO projects<ClutchRatingLink /></span>
+                      <span>500+ businesses served<ClutchRatingLink /></span>
                     </div>
                     <div className="upd">
                       Last updated
@@ -813,7 +802,7 @@ export default function LondonSeoPage() {
                   </div>
                   <ul className="proofcta-terms">
                     <li>Fixed price per phase, in writing</li>
-                    <li>500+ projects delivered, 97% on time</li>
+                    <li>500+ businesses served, 97% delivered on time or early</li>
                     <li>4.9 average client rating</li>
                   </ul>
                 </div>
@@ -862,23 +851,8 @@ export default function LondonSeoPage() {
             </div>
           </section>
 
-          {/* ═══ 5. AI CITATION DEMO (the one dark section, mid-page) ═══ */}
-          <section className="sec">
-            <div className="wrap">
-              <MotionFadeUp>
-                <div className="ai">
-                  <span className="eyebrow">The 2026 edge · live demo</span>
-                  <h2>Watch a London brand get cited in an AI answer</h2>
-                  <p>
-                    Half your customers still use Google. A growing half ask an AI assistant. Most
-                    agencies optimise only for the first. We build for both. Tap an engine below to
-                    see how a well-optimised London business gets quoted in a generated answer.
-                  </p>
-                  <AICitationDemo />
-                </div>
-              </MotionFadeUp>
-            </div>
-          </section>
+          {/* 2026-11-30: the AI citation demo was removed. It showed a scripted
+              ChatGPT answer naming FactoryJet, which read as a real recommendation. */}
 
           {/* ═══ 6. WHY LONDON SEO IS DIFFERENT ═══ */}
           <section className="sec dotbg">
@@ -914,11 +888,11 @@ export default function LondonSeoPage() {
                     </p>
                   </div>
                   <div className="card">
-                    <h3>London sells globally, so SEO goes international</h3>
+                    <h3>Selling beyond the UK? SEO goes international</h3>
                     <p style={{ fontSize: 14 }}>
-                      A large share of London businesses serve customers well beyond the UK. That
-                      makes hreflang, market-specific content, and a structure that stops your own
-                      pages competing across countries essential rather than optional.
+                      If you sell to customers outside the UK, hreflang, market-specific content,
+                      and a structure that stops your own pages competing across countries become
+                      essential rather than optional.
                     </p>
                   </div>
                   <div className="card">
@@ -930,11 +904,10 @@ export default function LondonSeoPage() {
                     </p>
                   </div>
                   <div className="card">
-                    <h3>London adopts AI search early</h3>
+                    <h3>Buyers also ask AI assistants</h3>
                     <p style={{ fontSize: 14 }}>
-                      London&apos;s tech, finance, and creative sectors are among the heaviest users
-                      of AI assistants for research. If your buyers already ask an assistant for
-                      recommendations, being absent from those answers costs you enquiries today.
+                      Some buyers now ask ChatGPT, Gemini or Perplexity for recommendations before
+                      they search. If yours do, being absent from those answers costs you enquiries.
                     </p>
                   </div>
                 </div>
@@ -1060,9 +1033,9 @@ export default function LondonSeoPage() {
           <section className="sec dotbg">
             <div className="wrap">
               <MotionFadeUp>
-                <span className="eyebrow">How we compare</span>
+                <span className="eyebrow">What you get</span>
                 <h2 style={{ maxWidth: 640 }}>
-                  FactoryJet vs. a typical London agency vs. a freelancer
+                  What you get with FactoryJet
                 </h2>
                 <div className="table-scroll">
                   <table className="cmp-table">
@@ -1070,17 +1043,15 @@ export default function LondonSeoPage() {
                       <tr>
                         <th>What you get</th>
                         <th className="fj">FactoryJet</th>
-                        <th>Typical London agency</th>
-                        <th>Freelancer</th>
                       </tr>
                     </thead>
                     <tbody>
-                      <tr><td>Lock-in contract</td><td className="fj"><span className="yes">None, month to month</span></td><td><span className="mid">6 to 12 months</span></td><td>Varies</td></tr>
-                      <tr><td>AI SEO (GEO + AEO) included</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">Rarely</span></td><td><span className="no">Rarely</span></td></tr>
-                      <tr><td>Technical + content + links</td><td className="fj"><span className="yes">All three</span></td><td><span className="mid">Often content only</span></td><td><span className="mid">Usually one</span></td></tr>
-                      <tr><td>Local map pack + national organic</td><td className="fj"><span className="yes">Both</span></td><td><span className="mid">One or the other</span></td><td><span className="mid">One</span></td></tr>
-                      <tr><td>Written scope before work starts</td><td className="fj"><span className="yes">Always</span></td><td><span className="mid">Sometimes</span></td><td><span className="mid">Sometimes</span></td></tr>
-                      <tr><td>Who does the work</td><td className="fj"><span className="yes">Senior team</span></td><td><span className="mid">Often juniors</span></td><td>The freelancer</td></tr>
+                      <tr><td>Lock-in contract</td><td className="fj"><span className="yes">None, month to month</span></td></tr>
+                      <tr><td>AI SEO (GEO + AEO) included</td><td className="fj"><span className="yes">Yes</span></td></tr>
+                      <tr><td>Technical + content + links</td><td className="fj"><span className="yes">All three</span></td></tr>
+                      <tr><td>Local map pack + national organic</td><td className="fj"><span className="yes">Both</span></td></tr>
+                      <tr><td>Written scope before work starts</td><td className="fj"><span className="yes">Always</span></td></tr>
+                      <tr><td>Who does the work</td><td className="fj"><span className="yes">Senior team</span></td></tr>
                     </tbody>
                   </table>
                 </div>
@@ -1146,8 +1117,7 @@ export default function LondonSeoPage() {
                       Web Vitals thresholds
                     </a>
                     : Largest Contentful Paint within 2.5 seconds, Interaction to Next Paint of 200
-                    milliseconds or less, and Cumulative Layout Shift of 0.1 or less. Most London
-                    sites we audit fail at least one.
+                    milliseconds or less, and Cumulative Layout Shift of 0.1 or less.
                   </p>
                 </div>
               </MotionFadeUp>
@@ -1221,52 +1191,22 @@ export default function LondonSeoPage() {
               <MotionFadeUp>
                 <span className="eyebrow">The London SEO market</span>
                 <h2 style={{ maxWidth: 760 }}>
-                  Thousands of London businesses search for an <mark>SEO agency</mark> every month
+                  SEO for businesses in every London borough
                 </h2>
-                <div className="msplit">
-                  <div>
-                    <p className="lead">
-                      &quot;<mark>seo agency london</mark>&quot; alone draws around 3,600 searches a
-                      month, with &quot;seo services london&quot; another 1,000, and comparison terms
-                      such as &quot;best seo agency london&quot; adding more. The top three organic
-                      results take most of the clicks, so the gap between page one and page two is
-                      the gap between a full pipeline and silence. These are buyers with intent, not
-                      people browsing for ideas.
-                    </p>
-                    <p className="lead">
-                      We serve every London borough, from a City law firm to a Croydon clinic, and
-                      pair local work with national organic so you show up whichever way a buyer
-                      searches. Working remotely with regular video reviews keeps overheads out of
-                      your scope, so more of the budget goes into work that moves rankings.
-                    </p>
-                    <div className="mstats">
-                      <div className="mstat">
-                        <div className="n">3,600</div>
-                        <div className="l">&quot;seo agency london&quot; monthly searches</div>
-                      </div>
-                      <div className="mstat">
-                        <div className="n">1,000</div>
-                        <div className="l">&quot;seo services london&quot; monthly searches</div>
-                      </div>
-                    </div>
-                    <div className="pills">
-                      <Link href="/uk/london">London overview</Link>
-                      <Link href="/uk/london/web-design">London web design</Link>
-                      <Link href="/uk/seo">UK SEO</Link>
-                      <Link href="/uk/local-seo">Local SEO</Link>
-                      <Link href="/uk/ai-seo">AI search &amp; GEO</Link>
-                      <Link href="/uk/seo-audit">Technical SEO audit</Link>
-                    </div>
-                  </div>
-                  <div className="demand">
-                    <div className="dh">
-                      <p>London · Monthly Search Demand</p>
-                      <span className="tag">DataForSEO · Aug 2026</span>
-                    </div>
-                    <DemandBars rows={DEMAND_ROWS} />
-                    <div className="dsrc">
-                      Source: DataForSEO, London / United Kingdom, August 2026
-                    </div>
+                <div style={{ maxWidth: 780, marginTop: 12 }}>
+                  <p className="lead">
+                    We serve every London borough, from a City law firm to a Croydon clinic, and
+                    pair local work with national organic so you show up whichever way a buyer
+                    searches. Working remotely with regular video reviews keeps overheads out of
+                    your scope, so more of the budget goes into work that moves rankings.
+                  </p>
+                  <div className="pills">
+                    <Link href="/uk/london">London overview</Link>
+                    <Link href="/uk/london/web-design">London web design</Link>
+                    <Link href="/uk/seo">UK SEO</Link>
+                    <Link href="/uk/local-seo">Local SEO</Link>
+                    <Link href="/uk/ai-seo">AI search &amp; GEO</Link>
+                    <Link href="/uk/seo-audit">Technical SEO audit</Link>
                   </div>
                 </div>
               </MotionFadeUp>

@@ -12,13 +12,10 @@ import Image from "next/image";
  * add the publisher with it or leave it out.
  */
 
+// 2026-11-30: tiles with no named, linked source (tech output, ecosystem value,
+// AI index rank, gigabit coverage, 2024 registrations) were removed.
 const STATS = [
   { label: "Greater Manchester GVA", value: "£100B" },
-  { label: "Tech sector annual output", value: "£30B+" },
-  { label: "Digital ecosystem value", value: "£5B" },
-  { label: "AI Cities Index rank", value: "#1" },
-  { label: "Gigabit broadband coverage", value: "94%" },
-  { label: "New companies registered (2024)", value: "13,202" },
 ];
 
 const PARAGRAPHS = [
@@ -46,7 +43,7 @@ export default function CityContext() {
         <h2
           className="mt-3 mb-10 max-w-3xl font-fj-display text-3xl font-bold leading-tight text-fj-ink md:text-4xl"
         >
-          Manchester is growing faster than any UK city outside London
+          Who buys SEO and web design in Manchester
         </h2>
 
         {/* 60 / 40 split */}

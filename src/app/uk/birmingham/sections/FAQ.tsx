@@ -71,8 +71,8 @@ export default function FAQ() {
                   marginTop: 10,
                 }}
               >
-                {FAQS.length} answers, in plain English. Every one of them is a question a
-                Birmingham business has actually asked us on a first call.
+                {FAQS.length} answers, in plain English, to the questions Birmingham
+                businesses ask before they hire an SEO agency.
               </p>
             </div>
           </aside>

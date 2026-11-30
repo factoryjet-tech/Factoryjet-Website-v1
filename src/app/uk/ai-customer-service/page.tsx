@@ -128,7 +128,7 @@ const RENT_OPTIONS: { name: string; suits: string; price: string; currency: stri
 /* ─── FAQ source of truth (drives UI + FAQPage schema). Questions marked
        "question box" were shown by Google UK beside the results for "ai
        customer service", "ai customer service chatbot" and "ai customer
-       service agent" on 2026-10-11 (DataForSEO). ─────────────────────── */
+       service agent" on 2026-10-11. ───────────────────────────────── */
 const FAQ_CATEGORIES = [
   { key: 'basics',   label: 'AI customer service basics' },
   { key: 'choosing', label: 'Rent, build and choosing a tool' },
@@ -166,7 +166,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'The one that fits where your answers live. If your team already works in Zendesk, Intercom, Gorgias or Freshdesk and your help centre answers most questions, that product’s own AI agent is the best first test. If the answer sits in another system, such as your ERP, your accounts package or a booking platform, a custom agent built around those systems fits better. Test any option on 20 of your hardest real questions before you decide.' },
   // buyer question from the 9 Oct 2026 UK run: "Which company has AI chatbot?"
   { category: 'choosing', question: 'Which company has an AI chatbot for customer service?',
-    answer: 'Among helpdesk products with a public list price on 11 October 2026: Intercom (Fin, $0.99 per outcome), Zendesk (AI agents with plans from £15 to £89 per agent a month paid yearly), Gorgias (AI Agent, for online shops) and Freshdesk (Freddy AI Agent). Those are products you rent. Companies such as FactoryJet build a custom agent instead, which you own. The table on this page shows what each vendor lists and the currency its page showed.' },
+    answer: 'FactoryJet builds a custom AI customer service agent that you own; it suits firms whose answers sit in their own ERP, accounts or booking systems. Among helpdesk products you rent, with a public list price on 11 October 2026: Intercom (Fin, $0.99 per outcome), Zendesk (AI agents with plans from £15 to £89 per agent a month paid yearly), Gorgias (AI Agent, for online shops) and Freshdesk (Freddy AI Agent). The table on this page shows what each vendor lists and the currency its page showed.' },
   // question box
   { category: 'choosing', question: 'Can I use ChatGPT for customer service?',
     answer: 'The model behind ChatGPT can be used, through a business account, connected to your own approved answers. A personal chat app is the wrong place for customer messages, because they hold personal data that UK GDPR makes you responsible for. The ICO says you must tell people how their data is used at the time you collect it, and that sending personal information to a separate organisation outside the UK is covered by its transfer rules.' },
@@ -217,19 +217,6 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'Yes. We show working software on your own data before a contract. For a support agent that usually means a demo that answers a sample of your real past questions from your own help pages, so you can judge the answers and the handover for yourself. You then get the build and the ongoing support quoted as fixed prices in writing.' },
   { category: 'working', question: 'Who owns the AI agent you build?',
     answer: 'You do. The prompts, the approved answers, the integration code and the documentation belong to you. Your helpdesk login and your AI provider account are registered to your business. FactoryJet designs, builds and supports the agent, and can keep managing the servers, AI, APIs and maintenance after launch so your team does not have to.' },
-];
-
-/* Questions Google UK showed in its question boxes on 2026-10-11. Each one is
-   answered in FAQ_ITEMS above; this list only links to that section. */
-const QUESTION_BOXES = [
-  'Does AI do customer service?',
-  'Are there AI customer service agents?',
-  'How to create an AI customer service agent?',
-  'How to tell if a customer service agent is AI?',
-  'What is the best AI tool for customer service?',
-  'Can I use ChatGPT for customer service?',
-  'How much do AI agents cost?',
-  'Can you talk to someone through AI?',
 ];
 
 /* Eight checks before launch, each tied to the CMA guidance of 9 March 2026. */
@@ -367,7 +354,7 @@ export default function AiCustomerServiceUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />11 October 2026</div>
                 </div>
 
@@ -782,10 +769,10 @@ export default function AiCustomerServiceUKPage() {
           </div>
         </section>
 
-        {/* ═══ 11. HOW FACTORYJET WORKS + QUESTION BOXES ═══ */}
+        {/* ═══ 11. HOW FACTORYJET WORKS (scraped question-box list removed 30 Nov 2026) ═══ */}
         <section className="sec-lg" id="how-we-work">
           <div className="wrap">
-            <div className="col-6040">
+            <div style={{ maxWidth: 780 }}>
               <div>
                 <span className="eyebrow">Working with FactoryJet</span>
                 <h2>How FactoryJet builds and supports an AI customer service agent</h2>
@@ -807,20 +794,6 @@ export default function AiCustomerServiceUKPage() {
                 <div className="mt-8">
                   <ModalCTAButton label="Plan my AI customer service" region="uk" modalVariant="default" btnVariant="primary-light" />
                 </div>
-              </div>
-
-              <div className="card card-top-orange">
-                <span className="eyebrow">Google UK question boxes, 11 October 2026</span>
-                <p className="mt-4" style={{ fontSize: 14 }}>
-                  Google UK showed these questions beside its results for “ai customer service”, “ai customer service
-                  chatbot” and “ai customer service agent” on 11 October 2026. Each one is answered in the FAQ below.
-                </p>
-                <ul className="scope-list mt-4">
-                  {QUESTION_BOXES.map((q) => (
-                    <li key={q}><a href="#faq">{q}</a></li>
-                  ))}
-                </ul>
-                <p style={{ fontFamily: T.fm, fontSize: 12, color: T.n400, marginTop: 10 }}>Source: Google UK results pulled through DataForSEO, 11 October 2026</p>
               </div>
             </div>
           </div>

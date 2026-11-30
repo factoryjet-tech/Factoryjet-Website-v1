@@ -1,72 +1,36 @@
 import { Check } from "lucide-react";
 
+// 2026-11-30: the "Typical Manchester Agency" column, the named competitor
+// cards and the Lighthouse and SEO score rows that promised fixed scores were removed. They
+// made claims about named firms and promises we cannot evidence.
 const TABLE_ROWS = [
   {
     feature: "Technology",
-    factoryjet: "Next.js 15 + React",
-    competitor: "WordPress / Craft CMS",
+    factoryjet: "Next.js 15 + React, or your existing WordPress, Shopify or Webflow site",
   },
   {
-    feature: "Performance (Lighthouse)",
-    factoryjet: "90+ guaranteed",
-    competitor: "40–65 typical",
-  },
-  {
-    feature: "SEO Score",
-    factoryjet: "100 guaranteed",
-    competitor: "70–85 typical",
+    feature: "Page speed",
+    factoryjet: "Tested against Google's Core Web Vitals pass marks on a real mobile connection, results sent to you",
   },
   {
     feature: "AI Search Visibility",
     factoryjet: "Full schema stack (GEO/AEO)",
-    competitor: "None or basic",
   },
   {
     feature: "Mobile Experience",
-    factoryjet: "Engineered, not responsive",
-    competitor: "Responsive template",
+    factoryjet: "Designed for phones first",
   },
   {
     feature: "Delivery Timeline",
-    factoryjet: "2–4 weeks",
-    competitor: "6–12 weeks",
+    factoryjet: "Most builds go live in 2 to 4 weeks; your quote states the date",
   },
   {
     feature: "Web Design Cost",
     factoryjet: "Fixed price, quoted upfront",
-    competitor: "Variable, often premium",
   },
   {
     feature: "Post-Launch Support",
     factoryjet: "Included 90 days",
-    competitor: "Paid from day 1",
-  },
-];
-
-const COMPETITOR_CARDS = [
-  {
-    name: "MadeByShape",
-    specialty: "CRAFT CMS / SHOPIFY",
-    description:
-      "Award-winning Manchester agency (est. 2010). Design-first with strong branding credentials. Mid-to-premium positioning with a clean, modern portfolio.",
-  },
-  {
-    name: "Pixel Kicks",
-    specialty: "SHOPIFY / WOOCOMMERCE",
-    description:
-      "Manchester e-commerce specialist with a strong client roster including GMI Construction and UA92. Focused on established platform builds.",
-  },
-  {
-    name: "Soap Media",
-    specialty: "FULL-SERVICE AGENCY",
-    description:
-      "Established Manchester agency (est. 2005). Full-service digital: web design, PPC, SEO. Broad portfolio across industries and sectors.",
-  },
-  {
-    name: "Supremo",
-    specialty: "BRANDING / DESIGN",
-    description:
-      "Manchester boutique design agency with strong visual identity work and branding-led web design. Portfolio-focused with premium aesthetics.",
   },
 ];
 
@@ -87,7 +51,7 @@ export default function CompetitorComparison() {
             className="font-semibold uppercase"
             style={{ color: "#B23E13", fontSize: "13px", letterSpacing: "0.15em", marginBottom: "16px" }}
           >
-            How We Compare
+            What You Get
           </p>
 
           <h2
@@ -102,8 +66,7 @@ export default function CompetitorComparison() {
               marginBottom: "12px",
             }}
           >
-            How FactoryJet Compares to Manchester&apos;s Established Web Design
-            Agencies
+            What you can check before you hire FactoryJet in Manchester
           </h2>
 
           <p
@@ -115,15 +78,15 @@ export default function CompetitorComparison() {
               lineHeight: 1.7,
             }}
           >
-            Manchester&apos;s agency scene is one of the densest in the UK, with
-            MadeByShape, Pixel Kicks, Soap Media and Supremo among the best known.
-            Here is how we compare on the things a buyer can actually check.
+            Whichever Manchester agency you speak to, ask each one the same
+            questions. Here are our answers on the things a buyer can actually
+            check.
           </p>
         </div>
 
         {/* ── Comparison table ─────────────────────────────────────────── */}
         <div className="overflow-x-auto rounded-xl" style={{ border: "1px solid #E5E7EB" }}>
-          <table className="w-full" style={{ borderCollapse: "collapse", minWidth: "600px" }}>
+          <table className="w-full" style={{ borderCollapse: "collapse", minWidth: "480px" }}>
 
             {/* Sticky header */}
             <thead>
@@ -138,7 +101,7 @@ export default function CompetitorComparison() {
                     letterSpacing: "0.1em",
                     color: "#4B5563",
                     fontWeight: 600,
-                    width: "34%",
+                    width: "40%",
                     borderBottom: "1px solid #E5E7EB",
                   }}
                 >
@@ -154,34 +117,18 @@ export default function CompetitorComparison() {
                     letterSpacing: "0.08em",
                     color: "white",
                     fontWeight: 700,
-                    width: "33%",
+                    width: "60%",
                     borderBottom: "1px solid #0047b3",
                   }}
                 >
                   FactoryJet
-                </th>
-                {/* Competitor col */}
-                <th
-                  className="text-left uppercase"
-                  style={{
-                    background: "#F8FAFC",
-                    padding: "16px 24px",
-                    fontSize: "12px",
-                    letterSpacing: "0.1em",
-                    color: "#4B5563",
-                    fontWeight: 600,
-                    width: "33%",
-                    borderBottom: "1px solid #E5E7EB",
-                  }}
-                >
-                  Typical Manchester Agency
                 </th>
               </tr>
             </thead>
 
             {/* Data rows */}
             <tbody>
-              {TABLE_ROWS.map(({ feature, factoryjet, competitor }, i) => (
+              {TABLE_ROWS.map(({ feature, factoryjet }, i) => (
                 <tr
                   key={feature}
                   style={{ background: i % 2 === 0 ? "white" : "#FAFBFC" }}
@@ -219,63 +166,12 @@ export default function CompetitorComparison() {
                       </span>
                     </span>
                   </td>
-                  {/* Competitor value */}
-                  <td
-                    style={{
-                      padding: "16px 24px",
-                      fontSize: "14px",
-                      color: "#6B7280",
-                      fontWeight: 400,
-                      borderBottom: "1px solid #F3F4F6",
-                    }}
-                  >
-                    {competitor}
-                  </td>
                 </tr>
               ))}
             </tbody>
 
           </table>
         </div>
-
-        {/* ── Competitor profile cards ──────────────────────────────────── */}
-        <ul
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 mt-12"
-          style={{ gap: "16px" }}
-        >
-          {COMPETITOR_CARDS.map(({ name, specialty, description }) => (
-            <li
-              key={name}
-              className="competitor-card rounded-xl"
-              style={{
-                background: "#F8FAFC",
-                border: "1px solid #E5E7EB",
-                padding: "20px",
-              }}
-            >
-              <h3
-                className="font-clash"
-                style={{ fontWeight: 800, letterSpacing: "-0.03em", fontSize: "18px", color: "#0a0f1c", marginBottom: "4px" }}
-              >
-                {name}
-              </h3>
-              <p
-                className="font-medium uppercase"
-                style={{
-                  fontSize: "12px",
-                  color: "#4B5563",
-                  letterSpacing: "0.05em",
-                  marginBottom: "8px",
-                }}
-              >
-                {specialty}
-              </p>
-              <p style={{ fontSize: "14px", color: "#374151", lineHeight: 1.55 }}>
-                {description}
-              </p>
-            </li>
-          ))}
-        </ul>
 
         {/* ── "Why the price difference?" callout ──────────────────────── */}
         <div

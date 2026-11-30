@@ -90,7 +90,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'getting-started', question: 'How much does web design cost in London?',
     answer: 'It depends on scope: the number of pages, ecommerce website design versus a marketing site, and any integrations you need. We do not charge central London day rates and we do not sell fixed packages, because a five-page brochure site and a 200-product store are different jobs. You get a fixed quote after a short call, plus smaller website design London options for startups on a tight budget. There are no surprise invoices later.' },
   { category: 'getting-started', question: 'How long does a London web design project take?',
-    answer: 'A standard custom web design London project runs about four weeks from brief to launch. We also offer express delivery of up to a five-page site in seven days. Larger ecommerce and web-app builds are scoped individually, so the timeline stays honest rather than optimistic.' },
+    answer: 'A standard custom web design London project runs about four weeks from brief to launch. We also offer express delivery of a business website of up to five pages in under seven days. Larger ecommerce and web-app builds are scoped individually, so the timeline stays honest rather than optimistic.' },
   { category: 'getting-started', question: 'Do I own the website and the code when it is finished?',
     answer: 'Yes, one hundred percent. We push the full codebase to your GitHub at launch. There is no lock-in and no rented platform you have to keep paying us to access. If you ever move to another web designer or team, everything goes with you.' },
   { category: 'getting-started', question: 'Can you redesign my existing London site without losing my Google rankings?',
@@ -106,7 +106,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'Yes. Ecommerce web design London and Shopify web design London are among our most common builds, for DTC and B2B brands alike. We design product pages and checkout flows that convert on mobile, then wire up the payments, stock, and analytics behind them.' },
 
   { category: 'london', question: 'How do you work with London clients?',
-    answer: 'We work with London clients in every borough, from Shoreditch to Canary Wharf. Projects run remotely with regular video reviews, which keeps your costs down without slowing the work. Most London clients tell us the remote process is faster than trailing across town for meetings.' },
+    answer: 'We work with London clients in every borough, from Shoreditch to Canary Wharf. Projects run remotely with regular video reviews, which keeps your costs down without slowing the work. You get a weekly video review, a staging link you can open any time, and one shared board for feedback.' },
   { category: 'london', question: 'Which London areas do you work with?',
     answer: 'All of them: the City of London, Shoreditch, Soho, Camden, Islington, Hackney, Westminster, Mayfair, Canary Wharf, and Greater London out to Croydon and Richmond. A remote-first process means your location within the capital never limits the quality of the work.' },
   { category: 'london', question: 'Who actually does the work on my project?',
@@ -117,7 +117,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'design', question: 'What makes a London website actually convert visitors into customers?',
     answer: 'Clear hierarchy, fast mobile load, trust signals placed where doubt appears, and one obvious next step per page. We design around the decision your customer is trying to make, which matters more in London because the alternative is one search away. We then prove what works with analytics after launch rather than guessing.' },
   { category: 'design', question: 'Will my website be mobile-first and fast on a phone?',
-    answer: 'Yes. We build mobile-first and audit Lighthouse and Core Web Vitals before every handover. A large share of London browsing happens on the move, on the Tube or the bus, often on patchy signal, so we treat a mid-range phone as the real test, not office wifi. Typical mobile load on delivery is under 1.5 seconds.' },
+    answer: 'Yes. We build mobile-first and audit Lighthouse and Core Web Vitals before every handover. Your visitors may be on the Tube or the bus, often on patchy signal, so we treat a mid-range phone as the real test, not office wifi.' },
   { category: 'design', question: 'Do you write the copy, or do I need to provide it?',
     answer: 'We can do both. Most clients give us the raw facts and let us shape the copy for conversion and SEO. If you have a copywriter or an in-house voice, we build to their words instead. Either way, the writing is made to be read quickly by a time-poor London buyer.' },
   { category: 'design', question: 'Can you match my existing brand and make the site look distinctive?',
@@ -256,7 +256,7 @@ export default function LondonWebDesignPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 540 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ sites delivered</span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served</span></div>
                   <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 
@@ -270,7 +270,7 @@ export default function LondonWebDesignPage() {
                 <span className="eyebrow">Why London brands pick FactoryJet</span>
                 <div className="scorecard-row">
                   <div><div className="scorecard-metric">Lighthouse Score</div><div className="scorecard-note">audited before every handover</div></div>
-                  <div className="scorecard-val">95+</div>
+                  <div className="scorecard-val">90+</div>
                 </div>
                 <div className="scorecard-row">
                   <div><div className="scorecard-metric">Core Web Vitals</div><div className="scorecard-note">LCP, CLS, INP on delivery</div></div>
@@ -281,7 +281,7 @@ export default function LondonWebDesignPage() {
                   <div className="scorecard-val">4 wks</div>
                 </div>
                 <div className="scorecard-row">
-                  <div><div className="scorecard-metric">Sites Delivered</div><div className="scorecard-note">UK and global,</div></div>
+                  <div><div className="scorecard-metric">Businesses Served</div><div className="scorecard-note">UK and global</div></div>
                   <div className="scorecard-val">500+</div>
                 </div>
                 <div className="scorecard-row">
@@ -319,7 +319,7 @@ export default function LondonWebDesignPage() {
         <section className="stats-band">
           <div className="wrap">
             <div className="col-4" style={{ gap: 20 }}>
-              <div className="trust-pill"><span className="dot dot-orange" />500+ sites delivered</div>
+              <div className="trust-pill"><span className="dot dot-orange" />500+ businesses served</div>
               <div className="trust-pill"><span className="dot dot-orange" />Fixed scope, no surprises</div>
               <div className="trust-pill"><span className="dot dot-orange" />Senior engineers, not juniors</div>
               <div className="trust-pill"><span className="dot dot-orange" />You own the code</div>
@@ -419,15 +419,15 @@ export default function LondonWebDesignPage() {
               </div>
               <div className="card">
                 <h3>Most of London browses on the move</h3>
-                <p className="mt-4">A large share of London traffic happens on the Tube, the bus, or between meetings, often on patchy signal. A site that is slow on a mid-range phone loses London customers before it even loads. We treat the throttled-mobile connection as the real test, not the office wifi that flatters most builds.</p>
+                <p className="mt-4">Your visitors may be on the Tube, the bus, or between meetings, often on patchy signal. A site that is slow on a mid-range phone loses London customers before it even loads. We treat the throttled-mobile connection as the real test, not the office wifi that flatters most builds.</p>
               </div>
               <div className="card">
                 <h3>Your audience is global</h3>
                 <p className="mt-4">London businesses sell to customers, partners, and investors abroad. The site has to make sense to someone who has never heard of your high street or your postcode, so plain clarity beats local shorthand. We write and structure pages that read cleanly to a buyer in New York or Berlin as easily as one in Shoreditch.</p>
               </div>
               <div className="card">
-                <h3>Central London day rates are the UK&apos;s highest</h3>
-                <p className="mt-4">We are a senior, remote team working to a fixed quote. Your budget goes into the build, not into the overhead of a Zone 1 office and a full account-management layer. That is how we deliver central-London quality without central-London rates, and why our comparison table lists a firm &quot;no&quot; against day-rate billing.</p>
+                <h3>A fixed quote, not day rates</h3>
+                <p className="mt-4">We are a senior team working to a fixed quote. Your budget goes into the build, not into a full account-management layer. That is why our comparison table lists a firm &quot;no&quot; against day-rate billing.</p>
               </div>
               <div className="card">
                 <h3>The market rewards distinctive work</h3>
@@ -666,18 +666,6 @@ export default function LondonWebDesignPage() {
                     full ownership at the end.
                   </p>
                 </div>
-                <div className="col-2 mt-8">
-                  <div className="card">
-                    <div className="stat-num">2.3&times;</div>
-                    <p className="mb-2" style={{ color: T.ink, fontWeight: 600, marginTop: 8 }}>Mobile add-to-cart lift</p>
-                    <p style={{ fontSize: 13 }}>vs. a generic theme, averaged across our ecommerce builds.</p>
-                  </div>
-                  <div className="card">
-                    <div className="stat-num">&lt;1.5s</div>
-                    <p className="mb-2" style={{ color: T.ink, fontWeight: 600, marginTop: 8 }}>Typical mobile load</p>
-                    <p style={{ fontSize: 13 }}>on delivery, measured in Lighthouse before handover.</p>
-                  </div>
-                </div>
               </div>
 
               <div className="card" style={{ padding: 8 }}>
@@ -802,11 +790,11 @@ export default function LondonWebDesignPage() {
                 <tbody>
                   <tr><td className="feat">Custom, conversion-first design</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">Template only</span></td><td><span className="partial">Sometimes</span></td></tr>
                   <tr><td className="feat">Mobile Lighthouse 90+ on delivery</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">Rarely</span></td><td><span className="partial">Varies</span></td></tr>
-                  <tr><td className="feat">You own 100% of the code</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">Rented platform</span></td><td><span className="partial">Often locked</span></td></tr>
+                  <tr><td className="feat">You own 100% of the code</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">Rented platform</span></td><td><span className="partial">Check the contract</span></td></tr>
                   <tr><td className="feat">On-page SEO and schema included</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">Add-on</span></td><td><span className="partial">Extra cost</span></td></tr>
-                  <tr><td className="feat">Delivery time</td><td className="fj"><span className="yes">4 weeks, 7-day express</span></td><td>Weeks of your own time</td><td>8 to 12 weeks typical</td></tr>
-                  <tr><td className="feat">Central London day rates</td><td className="fj"><span className="yes">No, fixed quote</span></td><td>N/A</td><td><span className="partial">Often high overhead</span></td></tr>
-                  <tr><td className="feat">Who does the work</td><td className="fj"><span className="yes">Senior engineers</span></td><td>You</td><td><span className="partial">Often juniors</span></td></tr>
+                  <tr><td className="feat">Delivery time</td><td className="fj"><span className="yes">4 weeks; up to 5 pages in under 7 days</span></td><td>Weeks of your own time</td><td>Varies by agency</td></tr>
+                  <tr><td className="feat">Central London day rates</td><td className="fj"><span className="yes">No, fixed quote</span></td><td>N/A</td><td><span className="partial">Varies</span></td></tr>
+                  <tr><td className="feat">Who does the work</td><td className="fj"><span className="yes">Senior engineers</span></td><td>You</td><td><span className="partial">Ask who is on it</span></td></tr>
                 </tbody>
               </table>
             </div>
@@ -864,8 +852,8 @@ export default function LondonWebDesignPage() {
             </div>
 
             <p className="lead mt-8" style={{ maxWidth: 820 }}>
-              Four weeks is the standard shape for a marketing site. An express build of up to five pages can be
-              done in seven days. Ecommerce and web applications are scoped on their own, because pretending a
+              Four weeks is the standard shape for a marketing site. An express build of a business website of up to
+              five pages can be done in under seven days. Ecommerce and web applications are scoped on their own, because pretending a
               200-product store fits a four-week template is how projects go wrong. The single biggest cause of
               delay is not engineering, it is waiting for content and sign-off, which is why we ask for a named
               decision maker up front.
@@ -877,18 +865,10 @@ export default function LondonWebDesignPage() {
         <section className="sec-lg">
           <div className="wrap">
             <span className="eyebrow">The London web design market</span>
-            <h2 style={{ maxWidth: 760 }}>Thousands of London businesses search for web design every month</h2>
-            <div className="col-6040 mt-8">
+            <h2 style={{ maxWidth: 760 }}>London web design buyers have plenty of choice</h2>
+            <div className="mt-8" style={{ maxWidth: 900 }}>
               <div>
                 <div className="stack">
-                  <p>
-                    The terms &quot;web design london&quot; and &quot;website design london&quot; each draw around 4,400 UK searches a
-                    month, and &quot;web design agency london&quot; another 2,400. These are London buyers looking for a
-                    website design company right now, not people browsing for ideas. Whether they type &quot;web design
-                    company london&quot;, &quot;website design company london&quot;, or just &quot;web designer london&quot;, most of them
-                    land on slow, templated sites that were never built to convert. We build the fast, conversion-first
-                    alternative.
-                  </p>
                   <p>
                     Demand is spread right across the capital, so we serve web design agencies london clients from
                     Shoreditch and the City through to Canary Wharf, Soho, Camden, and the outer boroughs. People
@@ -915,28 +895,6 @@ export default function LondonWebDesignPage() {
                 </div>
               </div>
 
-              <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: `1px solid `, padding: '14px 18px' }}>
-                  <span style={{ fontFamily: T.fm, fontSize: 10, letterSpacing: '.13em', textTransform: 'uppercase', color: T.n400 }}>London &middot; Monthly Search Demand</span>
-                  <span style={{ background: T.orange, color: '#fff', fontFamily: T.fm, fontSize: 10, borderRadius: 999, padding: '3px 9px' }}>DataForSEO</span>
-                </div>
-                <div style={{ padding: '4px 18px 14px' }}>
-                  {[
-                    { kw: 'web design london', v: '4,400', w: '100%', kd: 'KD 48 · Winnable with speed' },
-                    { kw: 'website design london', v: '4,400', w: '100%', kd: 'KD 77 · Competitive' },
-                    { kw: 'web development in london', v: '4,400', w: '100%', kd: 'KD 28 · Quick win' },
-                    { kw: 'web design agency london', v: '2,400', w: '54%', kd: 'KD 68 · Core commercial term' },
-                    { kw: 'london web designer', v: '880', w: '20%', kd: 'KD 48 · Freelance-intent' },
-                  ].map((r) => (
-                    <div key={r.kw} className="demand-row">
-                      <div className="demand-top"><span className="demand-kw">{r.kw}</span><span className="demand-v">{r.v}<span style={{ fontSize: 9, color: T.n400 }}> searches</span></span></div>
-                      <div className="demand-bar"><i style={{ width: r.w }} /></div>
-                      <div className="demand-kd">{r.kd}</div>
-                    </div>
-                  ))}
-                  <p style={{ textAlign: 'center', fontFamily: T.fm, fontSize: 10, color: T.n400, marginTop: 10 }}>Source: DataForSEO, London / United Kingdom, July 2026</p>
-                </div>
-              </div>
             </div>
           </div>
         </section>
@@ -1111,9 +1069,7 @@ export default function LondonWebDesignPage() {
                 ))}
               </ol>
               <p className="mt-6" style={{ fontSize: 13 }}>
-                Search demand figures shown earlier are from DataForSEO for London and the United Kingdom, and are
-                estimates rather than counts. Delivery timings and Lighthouse scores describe our own completed
-                projects.
+                Delivery timings and Lighthouse scores describe our own completed projects.
               </p>
             </div>
           </div>

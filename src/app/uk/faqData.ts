@@ -49,7 +49,7 @@ export const UK_FAQS: UkFaq[] = [
   {
     cat: "web-design",
     q: "How long does it take to build a website in the UK?",
-    a: "Most UK web design agencies take 8–16 weeks for a standard business website. FactoryJet delivers in 3–6 weeks for most projects, and as fast as 2 weeks for smaller sites. Our faster turnaround comes from building on a component-based architecture with AI-augmented development workflows, not from cutting corners. Every build includes responsive design, SEO optimisation, AI search readiness, and full quality assurance.",
+    a: "A business website of up to 5 pages can go live in under 7 days. Larger sites take a few weeks, set out in a written timeline before work starts. Our faster turnaround comes from building on a component-based architecture with AI-augmented development workflows, not from cutting corners. Every build includes responsive design, SEO optimisation, AI search readiness, and full quality assurance.",
   },
   {
     cat: "web-design",
@@ -59,7 +59,7 @@ export const UK_FAQS: UkFaq[] = [
   {
     cat: "web-design",
     q: "Is WordPress still good for business websites in 2026?",
-    a: "WordPress powers roughly 43% of all websites globally and remains a viable option for many businesses. However, WordPress sites typically score 50–70 on Google Lighthouse performance, require constant security patching, and are not optimised for AI search engines. Modern frameworks like Next.js 15 deliver significantly faster load times (under 2 seconds vs 4–6 seconds for WordPress), better SEO scores (90+ Lighthouse vs 60–80), and built-in AI crawler compatibility. FactoryJet builds exclusively on Next.js for these reasons: the performance difference directly impacts your revenue. Sites loading in one second convert at three times the rate of sites taking five seconds.",
+    a: "WordPress powers roughly 43% of all websites globally and remains a viable option for many businesses. It needs regular plugin and security updates, and heavy themes can make pages slow on a phone. We build most new sites on Next.js because pages are rendered on the server, load fast and are easy for search and AI crawlers to read. If your team already runs WordPress well, we can work with it.",
   },
   {
     cat: "web-design",
@@ -94,7 +94,7 @@ export const UK_FAQS: UkFaq[] = [
   {
     cat: "ecommerce",
     q: "How long does it take to build an e-commerce store in the UK?",
-    a: "With FactoryJet, a Shopify or WooCommerce store can be designed, built, and launched in 3–6 weeks. This includes custom theme development, product data migration if applicable, UK payment gateway integration, shipping configuration, and launch-ready e-commerce SEO. Most traditional agencies quote 8–16 weeks for the same scope. Our faster turnaround comes from building on a component-based architecture with AI-assisted development, not from cutting corners.",
+    a: "With FactoryJet, a Shopify or WooCommerce store can be designed, built and launched in a few weeks, with the timeline set out in writing before work starts. This includes custom theme development, product data migration if applicable, UK payment gateway integration, shipping configuration, and launch-ready e-commerce SEO. Our faster turnaround comes from building on a component-based architecture with AI-assisted development, not from cutting corners.",
   },
   {
     cat: "ai-agents",
@@ -104,7 +104,7 @@ export const UK_FAQS: UkFaq[] = [
   {
     cat: "ai-agents",
     q: "How much does it cost to build an AI agent in the UK?",
-    a: "Costs vary significantly based on complexity, from simple template FAQ chatbots through to enterprise-grade multi-agent systems with complex integrations. FactoryJet’s custom AI agent development is fixed-price and scoped to your build: the main drivers are the number of integrations, the level of autonomy, and workflow complexity. A focused single-function agent is an accessible entry point for UK SMBs, and every project is quoted up front after a free discovery call. Most clients see ROI within three to six months through reduced staffing costs, 24/7 availability, and automated handling of routine interactions.",
+    a: "Costs vary significantly based on complexity, from simple template FAQ chatbots through to enterprise-grade multi-agent systems with complex integrations. FactoryJet’s custom AI agent development is fixed-price and scoped to your build: the main drivers are the number of integrations, the level of autonomy, and workflow complexity. A focused single-function agent is an accessible entry point for UK SMBs, and every project is quoted up front after a free discovery call. We agree in the written scope what the agent must do and how we will measure it, then show it working on your own data before you sign off.",
   },
   {
     cat: "ai-agents",

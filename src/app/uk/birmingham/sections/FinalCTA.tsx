@@ -34,9 +34,10 @@ const WATERMARKS: Array<{
   left: string;
   rotate: number;
 }> = [
-  { label: "£31.9bn", top: "8%", left: "4%", rotate: -6 },
-  { label: "60,000", top: "14%", left: "78%", rotate: 5 },
-  { label: "2.6M", top: "62%", left: "6%", rotate: 4 },
+  // 2026-11-30: were "£31.9bn", "60,000" and "2.6M", unsourced city figures.
+  { label: "SEO", top: "8%", left: "4%", rotate: -6 },
+  { label: "Local", top: "14%", left: "78%", rotate: 5 },
+  { label: "AI search", top: "62%", left: "6%", rotate: 4 },
   // Was "7-day", implying a seven day delivery promise that the FAQ on this same page
   // contradicts. Replaced with something the page actually offers.
   { label: "Free review", top: "68%", left: "72%", rotate: -5 },

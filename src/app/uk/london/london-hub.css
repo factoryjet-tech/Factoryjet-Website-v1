@@ -60,15 +60,12 @@
 .uk-londonhub .snap{background:rgba(255,255,255,.8);border:1px solid var(--n200);border-radius:20px;padding:8px;box-shadow:0 30px 60px -34px rgba(2,8,23,.3);backdrop-filter:blur(6px)}
 .uk-londonhub .snap .sh{display:flex;justify-content:space-between;align-items:center;padding:14px 16px 12px}
 .uk-londonhub .snap .sh p{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--n400)}
-.uk-londonhub .snap .sh .tag{background:var(--orange);color:#fff;font-family:var(--mono);font-size:10px;border-radius:999px;padding:3px 9px}
 .uk-londonhub .srow{display:block;text-decoration:none;color:inherit;padding:11px 16px;border-top:1px solid var(--n100);transition:background .2s}
 .uk-londonhub .srow:hover{background:#FFF6F2}
 .uk-londonhub .srow .t{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
 .uk-londonhub .srow .kw{font-size:13.5px;font-weight:600;color:var(--ink)}
 .uk-londonhub .srow .kw span{color:var(--n400);font-weight:400}
 .uk-londonhub .srow .v{font-family:var(--mono);font-size:13px;font-weight:600;color:#B23E13}
-.uk-londonhub .sbar{height:4px;background:var(--n100);border-radius:99px;margin-top:7px;overflow:hidden}
-.uk-londonhub .sbar i{display:block;height:100%;background:linear-gradient(90deg,var(--orange),#ff9a6a);border-radius:99px}
 .uk-londonhub .snap .sf{padding:11px 16px;font-family:var(--mono);font-size:10px;color:var(--n400);text-align:center;border-top:1px solid var(--n100)}
 
 /* skyline */
@@ -114,7 +111,7 @@
 .uk-londonhub .scard .go{font-family:var(--mono);font-size:10.5px;color:#B23E13;margin-top:8px;display:block;letter-spacing:.04em}
 
 /* market */
-.uk-londonhub .mstats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+.uk-londonhub .mstats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:26px;max-width:560px}
 .uk-londonhub .mstat{background:var(--navy);color:#fff;border-radius:16px;padding:20px}
 .uk-londonhub .mstat .n{font-family:var(--display);font-weight:800;font-size:28px;color:#ff8a5c}
 .uk-londonhub .mstat .l{font-size:12px;color:#b7b7b2;margin-top:5px}

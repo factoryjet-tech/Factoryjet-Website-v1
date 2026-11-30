@@ -12,7 +12,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 /* /uk/shopify-edi-integration, built 2026-10-29.
 
    Why this page exists: United Kingdom searches measured 2026-10-29
-   (DataForSEO, location 2826): "edifact" 210, "edi invoicing" 170, "edi uk"
+   (keyword research, location 2826): "edifact" 210, "edi invoicing" 170, "edi uk"
    140, "edi integration" 110, "tradacoms" 40, "edi retail" 30, "eancom" 20,
    "ecommerce edi" 20, "netsuite edi integration" 20, "shopify edi" 10,
    "shopify edi integration" 10, "edi providers uk" 10. The US twin is /services/shopify-edi-integration.
@@ -99,7 +99,7 @@ const SOURCE_KEYS = Object.keys(SRC) as SrcKey[];
    Question wording draws on Google People Also Ask boxes and related searches
    for "edi integration", "edi uk", "edifact", "tradacoms", "edi invoicing"
    and "edi software", pulled for the United Kingdom on 2026-10-29
-   (DataForSEO, location 2826), plus the searches themselves. */
+   (keyword research, location 2826), plus the searches themselves. */
 const FAQ_CATEGORIES = [
   { key: 'basics', label: 'EDI in the UK' },
   { key: 'retail', label: 'Retailers, GS1 and VAT' },
@@ -426,7 +426,7 @@ export default function ShopifyEdiIntegrationUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 
@@ -813,8 +813,8 @@ export default function ShopifyEdiIntegrationUKPage() {
         <section className="sec-lg dot-grid">
           <div className="wrap">
             <div style={{ maxWidth: 820 }}>
-              <span className="eyebrow">UK trade work</span>
-              <h2>UK trade integration work: GPSUK on Commerceflo and Sow Easy on Odoo</h2>
+              <span className="eyebrow">Related UK work</span>
+              <h2>Related UK trade work: GPSUK on Commerceflo and Sow Easy on WooCommerce with Odoo</h2>
               <p className="lead mt-4">
                 Neither is a Shopify store. Both turned on the question an EDI link turns on: which system owns stock,
                 prices and the order.

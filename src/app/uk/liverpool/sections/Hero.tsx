@@ -189,8 +189,7 @@ export default function Hero() {
               </div>
               <figcaption className="border-t border-fj-neutral-200 px-5 py-4 font-fj-body text-[13px] leading-relaxed text-fj-neutral-600">
                 We work across Liverpool, Wirral, Sefton, Knowsley, St Helens and
-                Halton. Remote, so your budget goes on the work rather than on a
-                city centre office.
+                Halton.
               </figcaption>
             </figure>
           </div>

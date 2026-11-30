@@ -299,7 +299,7 @@ function BirminghamCodeLine() {
       <span style={pun}>,</span>
       <span className="ml-2" style={mute}>seo</span>
       <span style={pun}>:</span>
-      <span className="ml-2" style={str}>&quot;lighthouse-100&quot;</span>
+      <span className="ml-2" style={str}>&quot;core-web-vitals&quot;</span>
       <span style={pun}>,</span>
       <span className="ml-2" style={mute}>city</span>
       <span style={pun}>:</span>

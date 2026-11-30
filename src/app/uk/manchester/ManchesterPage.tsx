@@ -3,7 +3,6 @@ import MidPageCTA from "@/components/v2/MidPageCTA";
 import { crumbs } from "./crumbs";
 
 import Hero from "./sections/Hero";
-import StatsBar from "./sections/StatsBar";
 import MarqueeTicker from "./sections/MarqueeTicker";
 import CityContext from "./sections/CityContext";
 import ProblemStatement from "./sections/ProblemStatement";
@@ -37,8 +36,8 @@ export default function ManchesterPage({ children }: { children?: React.ReactNod
       {/* Section 1: Hero, light cream, asymmetric 7/5 split */}
       <Hero />
 
-      {/* StatsBar, 4 Greater Manchester market stats, white bg */}
-      <StatsBar />
+      {/* 2026-11-30: StatsBar removed. Three of its four tiles had no source and
+          the fourth mislabelled the SAS AI Cities Index. */}
 
       {/* Section 2: MarqueeTicker, Trust signals scrolling ticker */}
       <MarqueeTicker />

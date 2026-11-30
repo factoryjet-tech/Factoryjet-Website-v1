@@ -3,8 +3,6 @@ import Script from 'next/script';
 import Footer from '../sections/Footer';
 import ModalCTAButton from '@/components/v2/ModalCTAButton';
 import AuthorCard from '@/components/v2/AuthorCard';
-import EnterpriseArchitectureBlueprint from '@/components/v2/EnterpriseArchitectureBlueprint';
-import CommerceRoiCalculator from '@/components/v2/CommerceRoiCalculator';
 import CityLinksUK from '@/components/v2/CityLinksUK';
 import Breadcrumbs from '@/components/v2/Breadcrumbs';
 import MidPageCTA from '@/components/v2/MidPageCTA';
@@ -255,29 +253,22 @@ export default function ShopifySeoPage() {
       {/* Scorecard: 2 cols wide */}
       <div className="bento-span2 card" style={{ padding: '0', overflow: 'hidden', alignSelf: 'stretch', display: 'flex', flexDirection: 'column' }}>
         <div style={{ padding: '16px 20px', borderBottom: '1px solid var(--n100)' }}>
-          <span className="eyebrow" style={{ marginBottom: '0' }}>SHOPIFY SEO IMPACT</span>
+          <span className="eyebrow" style={{ marginBottom: '0' }}>WHAT WE MEASURE AND BUILD TO</span>
         </div>
         <div style={{ flex: '1', padding: '4px 20px' }}>
           <div className="scorecard-row">
             <div>
-              <div className="scorecard-metric">Crawl Budget Recovered</div>
-              <div className="scorecard-note">after deduplication fix, avg.</div>
+              <div className="scorecard-metric">Organic Revenue</div>
+              <div className="scorecard-note">tracked through GA4 ecommerce events</div>
             </div>
-            <div className="scorecard-val">74%</div>
+            <div className="scorecard-val">GA4</div>
           </div>
           <div className="scorecard-row">
             <div>
-              <div className="scorecard-metric">Category Page Rankings</div>
-              <div className="scorecard-note">avg. lift on commercial terms</div>
+              <div className="scorecard-metric">Theme Fixes</div>
+              <div className="scorecard-note">Liquid edits done by our own developers</div>
             </div>
-            <div className="scorecard-val">+22 pos</div>
-          </div>
-          <div className="scorecard-row">
-            <div>
-              <div className="scorecard-metric">Organic Revenue Growth</div>
-              <div className="scorecard-note">month 3 vs month 1, avg.</div>
-            </div>
-            <div className="scorecard-val">+38%</div>
+            <div className="scorecard-val">In-house</div>
           </div>
           {/* Replaced 2026-08-25. The old row read "100/100, all clients pass after audit",
               which is wrong twice over: Core Web Vitals is a pass or fail on three field
@@ -302,13 +293,13 @@ export default function ShopifySeoPage() {
       {/* Row 2: 3 bento mini-cards */}
       <div className="bento-span2 card" style={{ textAlign: 'center', padding: '24px 20px' }}>
         <div className="stat-num" style={{ fontSize: 'clamp(1.75rem,3vw,2.5rem)' }}>500+</div>
-        <p style={{ fontSize: '14px', fontWeight: '600', color: 'var(--ink)', marginTop: '8px' }}>Shopify stores built by FactoryJet</p>
-        <p style={{ fontSize: '12px', color: 'var(--n400)', marginTop: '4px' }}>That's where our Shopify SEO insight comes from</p>
+        <p style={{ fontSize: '14px', fontWeight: '600', color: 'var(--ink)', marginTop: '8px' }}>businesses served</p>
+        <p style={{ fontSize: '12px', color: 'var(--n400)', marginTop: '4px' }}>across web, commerce and AI engineering</p>
       </div>
       <div className="bento-span2 card" style={{ textAlign: 'center', padding: '24px 20px' }}>
-        <div className="stat-num" style={{ fontSize: 'clamp(1.75rem,3vw,2.5rem)' }}>10+ yrs</div>
-        <p style={{ fontSize: '14px', fontWeight: '600', color: 'var(--ink)', marginTop: '8px' }}>of dedicated Shopify SEO expertise</p>
-        <p style={{ fontSize: '12px', color: 'var(--n400)', marginTop: '4px' }}>Shopify-specialist team; Online Store 2.0 through Hydrogen</p>
+        <div className="stat-num" style={{ fontSize: 'clamp(1.75rem,3vw,2.5rem)' }}>OS 2.0</div>
+        <p style={{ fontSize: '14px', fontWeight: '600', color: 'var(--ink)', marginTop: '8px' }}>and Hydrogen theme work</p>
+        <p style={{ fontSize: '12px', color: 'var(--n400)', marginTop: '4px' }}>We edit Shopify theme code ourselves</p>
       </div>
       <div className="bento-span2 card" style={{ textAlign: 'center', padding: '24px 20px' }}>
         <div className="stat-num" style={{ fontSize: 'clamp(1.75rem,3vw,2.5rem)' }}>M-T-M</div>
@@ -417,7 +408,7 @@ export default function ShopifySeoPage() {
             </div>
             <div style={{ background: 'var(--cream)', border: '1px solid var(--n200)', borderRadius: '12px', padding: '16px' }}>
               <div style={{ fontSize: '20px', marginBottom: '8px' }}>📋</div>
-              <p style={{ fontSize: '13px', fontWeight: '600', color: 'var(--ink)', marginBottom: '4px' }}>500+ stores built</p>
+              <p style={{ fontSize: '13px', fontWeight: '600', color: 'var(--ink)', marginBottom: '4px' }}>500+ businesses served</p>
               <p style={{ fontSize: '12px', color: 'var(--n400)' }}>Shopify specialists through Online Store 2.0 and Hydrogen</p>
             </div>
             <div style={{ background: 'var(--cream)', border: '1px solid var(--n200)', borderRadius: '12px', padding: '16px' }}>
@@ -525,9 +516,9 @@ export default function ShopifySeoPage() {
         <div className="prob-cell fix">
           <div className="prob-label fix-label">HOW WE FIX IT</div>
           <h3 style={{ fontSize: '17px', marginBottom: '10px' }}>Liquid canonical tag audit + single canonical path enforcement</h3>
-          <p style={{ fontSize: '14px', color: 'var(--n600)' }}>FactoryJet audits your theme's Liquid canonical tag implementation and enforces a single canonical URL path for all products: /products/slug as the canonical, with all /collections/*/products/slug variations pointing to it. We also ensure your sitemap outputs only the canonical product URLs. This fix alone typically recovers 30–50% of wasted crawl budget on large Shopify stores and concentrates link equity on the correct URLs.</p>
+          <p style={{ fontSize: '14px', color: 'var(--n600)' }}>FactoryJet audits your theme's Liquid canonical tag implementation and enforces a single canonical URL path for all products: /products/slug as the canonical, with all /collections/*/products/slug variations pointing to it. We also ensure your sitemap outputs only the canonical product URLs. This concentrates crawl and link equity on the correct URLs.</p>
           <div style={{ marginTop: '12px', padding: '10px 14px', background: 'rgba(5,150,105,.1)', borderRadius: '8px' }}>
-            <p style={{ fontSize: '12px', color: 'var(--green)', fontWeight: '600' }}>Typical outcome: crawl budget waste reduced by 60–70%.</p>
+            <p style={{ fontSize: '12px', color: 'var(--green)', fontWeight: '600' }}>What changes: Google stops spending its crawl on duplicate product URLs.</p>
           </div>
         </div>
       </div>
@@ -542,9 +533,9 @@ export default function ShopifySeoPage() {
         <div className="prob-cell fix">
           <div className="prob-label fix-label">HOW WE FIX IT</div>
           <h3 style={{ fontSize: '17px', marginBottom: '10px' }}>Theme restructuring + collection SEO content above the grid</h3>
-          <p style={{ fontSize: '14px', color: 'var(--n600)' }}>FactoryJet edits your theme's collection Liquid template to render an above-the-fold SEO block before the product grid: H1 with the keyword, 150–200 words of collection-specific content, FAQ schema content, and a keyword-mapped internal link block. We also write or audit the collection description content itself, targeting the UK commercial search terms your competitors are ranking for on their category pages. This is where the majority of ecommerce organic revenue comes from.</p>
+          <p style={{ fontSize: '14px', color: 'var(--n600)' }}>FactoryJet edits your theme's collection Liquid template to render an above-the-fold SEO block before the product grid: H1 with the keyword, 150 to 200 words of collection-specific content, FAQ schema content, and a keyword-mapped internal link block. We also write or audit the collection description content itself, targeting the UK commercial search terms your competitors are ranking for on their category pages. This is where the majority of ecommerce organic revenue comes from.</p>
           <div style={{ marginTop: '12px', padding: '10px 14px', background: 'rgba(5,150,105,.1)', borderRadius: '8px' }}>
-            <p style={{ fontSize: '12px', color: 'var(--green)', fontWeight: '600' }}>Typical outcome: collection page rankings improve 15–30 positions on primary commercial terms within 3 months.</p>
+            <p style={{ fontSize: '12px', color: 'var(--green)', fontWeight: '600' }}>What changes: each collection page carries copy Google can rank for the category search.</p>
           </div>
         </div>
       </div>
@@ -554,14 +545,14 @@ export default function ShopifySeoPage() {
         <div className="prob-cell">
           <div className="prob-label problem">PROBLEM</div>
           <h3 style={{ fontSize: '17px', marginBottom: '10px' }}>Faceted navigation creating thousands of thin pages</h3>
-          <p style={{ fontSize: '14px', color: 'var(--n600)' }}>Shopify's native filtering system (and most filter apps) creates separate crawlable URLs for every combination of filters: ?filter.p.product_type=trainers&filter.v.availability=true. A store with 6 filter types and multiple values per filter can generate 5,000–50,000 thin filter combination pages. Google crawls all of these instead of your actual money pages, dilutes your crawl budget, and often gives thin-content penalties that suppress your real collection pages.</p>
+          <p style={{ fontSize: '14px', color: 'var(--n600)' }}>Shopify's native filtering system (and most filter apps) creates separate crawlable URLs for every combination of filters: ?filter.p.product_type=trainers&filter.v.availability=true. A store with 6 filter types and multiple values per filter can generate 5,000 to 50,000 thin filter combination pages. Google crawls all of these instead of your actual money pages, dilutes your crawl budget, and often gives thin-content penalties that suppress your real collection pages.</p>
         </div>
         <div className="prob-cell fix">
           <div className="prob-label fix-label">HOW WE FIX IT</div>
           <h3 style={{ fontSize: '17px', marginBottom: '10px' }}>Filter URL canonicalisation + robots meta for thin filter pages</h3>
           <p style={{ fontSize: '14px', color: 'var(--n600)' }}>FactoryJet implements canonical tags or robots noindex meta tags for all filter-generated URLs, so Google stops crawling them and redirects its crawl budget to your collection and product pages. Where filter pages have genuine search volume (e.g., specific colour or size queries that UK shoppers actually search), we evaluate whether to give them a real page with real content, which turns a crawl drain into a ranking opportunity. That change is made directly in the Liquid theme. There is no app that does it for you.</p>
           <div style={{ marginTop: '12px', padding: '10px 14px', background: 'rgba(5,150,105,.1)', borderRadius: '8px' }}>
-            <p style={{ fontSize: '12px', color: 'var(--green)', fontWeight: '600' }}>Typical outcome: crawl coverage of real pages doubles within 6 weeks of implementation.</p>
+            <p style={{ fontSize: '12px', color: 'var(--green)', fontWeight: '600' }}>What changes: Google&apos;s crawl goes to your real collection and product pages.</p>
           </div>
         </div>
       </div>
@@ -848,7 +839,7 @@ export default function ShopifySeoPage() {
         <div style={{ fontFamily: 'var(--fm)', fontSize: '10px', letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--orange)', marginBottom: '12px' }}>SHOPIFY SEO 06</div>
         <h3 style={{ fontSize: '16px', marginBottom: '10px' }}>Shopify Migrations; SEO-Safe</h3>
         <p style={{ fontSize: '14px' }}>Migrating to Shopify from WooCommerce, Magento, or another platform without losing your organic search rankings requires careful URL mapping, canonical handling, 301 redirect chains, and GSC monitoring post-launch. FactoryJet does Shopify migrations with SEO continuity as a first-class requirement.</p>
-        <p style={{ fontSize: '13px', color: 'var(--orange)', marginTop: '12px', fontWeight: '600' }}>Most Shopify migrations lose 30–60% of organic traffic. Ours don't.</p>
+        <p style={{ fontSize: '13px', color: 'var(--orange)', marginTop: '12px', fontWeight: '600' }}>We plan every migration around keeping the rankings you already have.</p>
       </div>
     </div>
   </div>
@@ -861,28 +852,28 @@ export default function ShopifySeoPage() {
   <div className="wrap">
     <div className="col-4">
       <div style={{ textAlign: 'center', padding: '16px' }}>
-        <div className="chip" style={{ marginBottom: '12px', justifyContent: 'center' }}><span className="dot dot-orange"></span>Crawl Recovery</div>
-        <div className="stat-num">74%</div>
-        <p style={{ marginTop: '12px', fontSize: '15px', fontWeight: '600', color: 'var(--ink)' }}>crawl budget recovered after deduplication</p>
-        <p style={{ fontSize: '13px', color: 'var(--n400)', marginTop: '4px' }}>average across UK Shopify store audits</p>
+        <div className="chip" style={{ marginBottom: '12px', justifyContent: 'center' }}><span className="dot dot-orange"></span>Page Speed</div>
+        <div className="stat-num">2.5s</div>
+        <p style={{ marginTop: '12px', fontSize: '15px', fontWeight: '600', color: 'var(--ink)' }}>Google&apos;s good threshold for Largest Contentful Paint</p>
+        <p style={{ fontSize: '13px', color: 'var(--n400)', marginTop: '4px' }}>the target we build Shopify templates to</p>
       </div>
       <div style={{ textAlign: 'center', padding: '16px', borderLeft: '1px solid var(--orange-bd)' }}>
-        <div className="chip" style={{ marginBottom: '12px', justifyContent: 'center' }}><span className="dot dot-orange"></span>Ranking Lift</div>
-        <div className="stat-num">+22 pos</div>
-        <p style={{ marginTop: '12px', fontSize: '15px', fontWeight: '600', color: 'var(--ink)' }}>avg. category page position gain</p>
-        <p style={{ fontSize: '13px', color: 'var(--n400)', marginTop: '4px' }}>on target commercial UK Shopify terms</p>
+        <div className="chip" style={{ marginBottom: '12px', justifyContent: 'center' }}><span className="dot dot-orange"></span>Responsiveness</div>
+        <div className="stat-num">200ms</div>
+        <p style={{ marginTop: '12px', fontSize: '15px', fontWeight: '600', color: 'var(--ink)' }}>Google&apos;s good threshold for Interaction to Next Paint</p>
+        <p style={{ fontSize: '13px', color: 'var(--n400)', marginTop: '4px' }}>checked on collection and product templates</p>
       </div>
       <div style={{ textAlign: 'center', padding: '16px', borderLeft: '1px solid var(--orange-bd)' }}>
-        <div className="chip" style={{ marginBottom: '12px', justifyContent: 'center' }}><span className="dot dot-orange"></span>Shopify Specialists</div>
-        <div className="stat-num">10+ yrs</div>
-        <p style={{ marginTop: '12px', fontSize: '15px', fontWeight: '600', color: 'var(--ink)' }}>dedicated Shopify SEO, 500+ stores built</p>
-        <p style={{ fontSize: '13px', color: 'var(--n400)', marginTop: '4px' }}>OS 2.0, Hydrogen, Headless: we know every platform change</p>
+        <div className="chip" style={{ marginBottom: '12px', justifyContent: 'center' }}><span className="dot dot-orange"></span>Layout Stability</div>
+        <div className="stat-num">0.1</div>
+        <p style={{ marginTop: '12px', fontSize: '15px', fontWeight: '600', color: 'var(--ink)' }}>Google&apos;s good threshold for Cumulative Layout Shift</p>
+        <p style={{ fontSize: '13px', color: 'var(--n400)', marginTop: '4px' }}>the usual culprit is lazy-loaded app blocks</p>
       </div>
       <div style={{ textAlign: 'center', padding: '16px', borderLeft: '1px solid var(--orange-bd)' }}>
-        <div className="chip" style={{ marginBottom: '12px', justifyContent: 'center' }}><span className="dot dot-orange"></span>Revenue Growth</div>
-        <div className="stat-num">+38%</div>
-        <p style={{ marginTop: '12px', fontSize: '15px', fontWeight: '600', color: 'var(--ink)' }}>avg. organic revenue month 3 vs month 1</p>
-        <p style={{ fontSize: '13px', color: 'var(--n400)', marginTop: '4px' }}>across active Shopify SEO engagements</p>
+        <div className="chip" style={{ marginBottom: '12px', justifyContent: 'center' }}><span className="dot dot-orange"></span>Track Record</div>
+        <div className="stat-num">500+</div>
+        <p style={{ marginTop: '12px', fontSize: '15px', fontWeight: '600', color: 'var(--ink)' }}>businesses served</p>
+        <p style={{ fontSize: '13px', color: 'var(--n400)', marginTop: '4px' }}>across web, commerce and AI engineering</p>
       </div>
     </div>
   </div>
@@ -1057,7 +1048,7 @@ export default function ShopifySeoPage() {
       </div>
       <div className="light-card">
         <span style={{ fontSize: '28px', marginBottom: '16px', display: 'block' }} aria-hidden="true">🏆</span>
-        <h3 style={{ marginBottom: '12px' }}>A decade of watching Shopify change</h3>
+        <h3 style={{ marginBottom: '12px' }}>We have built through every Shopify change</h3>
         <p>We have built on Shopify through classic themes, through the move to Online Store 2.0 sections, and into Hydrogen and headless builds. That history is useful mainly because it tells you which parts of a store are safe to change and which will break something three templates away. We cannot tell you what the next Google update will do. We can tell you which of your pages are built well enough not to mind.</p>
       </div>
     </div>

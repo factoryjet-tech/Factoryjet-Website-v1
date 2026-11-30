@@ -365,7 +365,7 @@ export default function WhatsAppAiAgentsUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />11 October 2026</div>
                 </div>
 
@@ -419,10 +419,9 @@ export default function WhatsAppAiAgentsUKPage() {
               </p>
             </div>
             <p className="lead mt-8" style={{ maxWidth: 920 }}>
-              We pulled Google’s UK results for six WhatsApp chatbot searches on 11 October 2026. Of the 49 pages
-              listed, 20 had titles that were lists of tools or build-it-yourself guides. This page starts from the
-              rule book. We read Meta’s policy, terms and developer pages and the ICO’s marketing guidance on the same
-              day, and each rule below links to the page it came from. Two of them changed this year. Meta’s terms on
+              This page starts from Meta’s own rules and the ICO’s guidance, so what we build stays allowed. We read
+              Meta’s policy, terms and developer pages and the ICO’s marketing guidance on 11 October 2026, and each
+              rule below links to the page it came from. Two of them changed this year. Meta’s terms on
               AI providers took effect on 15 January 2026, and Meta changed how it charges for replies on 1 October
               2026.
             </p>
@@ -832,10 +831,10 @@ export default function WhatsAppAiAgentsUKPage() {
           </div>
         </section>
 
-        {/* ═══ 11. ENGAGEMENT SHAPES + DEMAND ═══ */}
+        {/* ═══ 11. ENGAGEMENT SHAPES (search demand panel removed 30 Nov 2026) ═══ */}
         <section className="sec-lg">
           <div className="wrap">
-            <div className="col-6040">
+            <div style={{ maxWidth: 780 }}>
               <div>
                 <span className="eyebrow">Scope, not packages</span>
                 <h2>Three ways to start a WhatsApp project with us</h2>
@@ -855,31 +854,6 @@ export default function WhatsAppAiAgentsUKPage() {
                 </p>
                 <div className="mt-8">
                   <ModalCTAButton label="Plan my WhatsApp agent" region="uk" modalVariant="default" btnVariant="primary-light" />
-                </div>
-              </div>
-
-              <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: `1px solid ${T.n200}`, padding: '14px 18px' }}>
-                  <span style={{ fontFamily: T.fm, fontSize: 12, letterSpacing: '.13em', textTransform: 'uppercase', color: T.n400 }}>UK · Monthly Search Demand</span>
-                  <span style={{ background: T.small, color: '#fff', fontFamily: T.fm, fontSize: 12, borderRadius: 999, padding: '3px 9px' }}>DataForSEO</span>
-                </div>
-                <div style={{ padding: '4px 18px 14px' }}>
-                  <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
-                    {[
-                      { kw: 'whatsapp business api', v: '1,000', w: '100%', kd: 'What many people call the Platform' },
-                      { kw: 'whatsapp bot', v: '390', w: '39%', kd: 'The short form' },
-                      { kw: 'whatsapp chatbot', v: '320', w: '32%', kd: 'The head term for this page' },
-                      { kw: 'whatsapp ai chatbot', v: '210', w: '21%', kd: 'AI replies, not menus' },
-                      { kw: 'whatsapp automation', v: '140', w: '14%', kd: 'Reminders and updates' },
-                    ].map((r) => (
-                      <li key={r.kw} className="demand-row">
-                        <div className="demand-top"><span className="demand-kw">{r.kw}</span><span className="demand-v">{r.v}<span style={{ fontSize: 12, color: T.n400 }}> searches</span></span></div>
-                        <div className="demand-bar"><i style={{ width: r.w }} /></div>
-                        <div className="demand-kd">{r.kd}</div>
-                      </li>
-                    ))}
-                  </ul>
-                  <p style={{ textAlign: 'center', fontFamily: T.fm, fontSize: 12, color: T.n400, marginTop: 10 }}>Source: DataForSEO, United Kingdom, October 2026</p>
                 </div>
               </div>
             </div>

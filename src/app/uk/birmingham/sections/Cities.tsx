@@ -7,8 +7,6 @@ type City = {
   slug: string;
   name: string;
   industries: string;
-  population: string;
-  businesses: string;
   col: string;
   active?: boolean;
 };
@@ -19,16 +17,12 @@ const CITIES: City[] = [
     slug: "leeds",
     name: "Leeds",
     industries: "Financial services, legal, fashion",
-    population: "800,000",
-    businesses: "42,000",
     col: "sm:col-span-2 lg:col-span-3",
   },
   {
     slug: "manchester",
     name: "Manchester",
     industries: "Tech, media, professional services",
-    population: "2.8M metro",
-    businesses: "98,000+",
     col: "sm:col-span-2 lg:col-span-3",
   },
   // Row 2
@@ -36,8 +30,6 @@ const CITIES: City[] = [
     slug: "birmingham",
     name: "Birmingham",
     industries: "Manufacturing, retail, finance, professional services",
-    population: "2.6M metro",
-    businesses: "60,000",
     col: "lg:col-span-2",
     active: true,
   },
@@ -45,16 +37,12 @@ const CITIES: City[] = [
     slug: "sheffield",
     name: "Sheffield",
     industries: "Advanced manufacturing, digital",
-    population: "590,000",
-    businesses: "22,000+",
     col: "lg:col-span-2",
   },
   {
     slug: "bristol",
     name: "Bristol",
     industries: "Aerospace, tech startups, creative",
-    population: "470,000",
-    businesses: "25,000+",
     col: "lg:col-span-2",
   },
   // Row 3
@@ -62,24 +50,18 @@ const CITIES: City[] = [
     slug: "edinburgh",
     name: "Edinburgh",
     industries: "Finance, tourism, technology",
-    population: "540,000",
-    businesses: "30,000+",
     col: "lg:col-span-2",
   },
   {
     slug: "liverpool",
     name: "Liverpool",
     industries: "Port/logistics, creative, hospitality",
-    population: "500,000",
-    businesses: "14,000",
     col: "lg:col-span-2",
   },
   {
     slug: "glasgow",
     name: "Glasgow",
     industries: "Energy, tech, professional services",
-    population: "635,000",
-    businesses: "28,000+",
     col: "lg:col-span-2",
   },
   // Row 4
@@ -87,16 +69,12 @@ const CITIES: City[] = [
     slug: "newcastle",
     name: "Newcastle",
     industries: "Tech, health, education",
-    population: "300,000",
-    businesses: "15,000+",
     col: "lg:col-span-2 lg:col-start-2",
   },
   {
     slug: "nottingham",
     name: "Nottingham",
     industries: "Retail, healthcare, education",
-    population: "330,000",
-    businesses: "14,000+",
     col: "lg:col-span-2",
   },
 ];
@@ -201,32 +179,7 @@ function CityCard({ city }: { city: City }) {
           {city.industries}
         </p>
 
-        <div className="mt-4 flex flex-wrap items-center gap-2">
-          <span
-            className="inline-flex items-center rounded-full px-3 py-1 text-[11px] font-semibold"
-            style={{
-              backgroundColor: "#0A0F1C",
-              color: "#FFFFFF",
-              border: "1px solid rgba(255,255,255,0.2)",
-              fontFamily: "var(--font-sans)",
-              letterSpacing: "0.02em",
-            }}
-          >
-            Pop {city.population}
-          </span>
-          <span
-            className="inline-flex items-center rounded-full px-3 py-1 text-[11px] font-semibold"
-            style={{
-              backgroundColor: "#B23E13",
-              color: "#FFFFFF",
-              border: "1px solid #B23E13",
-              fontFamily: "var(--font-sans)",
-              letterSpacing: "0.02em",
-            }}
-          >
-            {city.businesses} businesses
-          </span>
-        </div>
+        {/* 2026-11-30: population and business-count pills removed; unsourced and at odds with the city pages. */}
       </div>
 
       {/* Chevron cue */}
@@ -323,8 +276,7 @@ export default function Cities() {
             }}
           >
             <p>
-              Birmingham is where most of our UK search work starts, but the
-              same team runs it across the other cities below. That matters more
+              The same team runs SEO for businesses in the other cities below. That matters more
               than it sounds: what we learn about which directories, chambers
               and trade titles actually pass weight in one city usually tells us
               where to look in the next one. If your customers sit in more than

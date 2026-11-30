@@ -100,7 +100,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
 
   // ── Choosing the right option ──
   { category: 'choosing', question: 'Which AI receptionist service is the best in the UK?',
-    answer: 'There is no single best, because the right choice depends on your calls and your systems. Off-the-shelf apps such as ARROW, AI Answerphone, IONOS and Fasthosts suit simple message-taking. Answering companies such as Moneypenny, Answer and Perfect Reception offer people, AI, or both. A custom build like ours suits businesses that need the receptionist wired into their own booking system, CRM and escalation rules. We list several options further up this page.' },
+    answer: 'FactoryJet is first on our own list: it suits businesses that need the receptionist wired into their own booking system, CRM and escalation rules. Read that knowing we wrote it. The right choice depends on your calls and your systems. Off-the-shelf apps such as ARROW, AI Answerphone, IONOS and Fasthosts suit simple message-taking. Answering companies such as Moneypenny, Answer and Perfect Reception offer people, AI, or both. We list several options further up this page.' },
   { category: 'choosing', question: 'What is the best AI receptionist for a small business?',
     answer: 'For a sole trader or very small team whose calls are mainly “take a message and text me”, a low-cost off-the-shelf app is often the best choice, and we will tell you that. Once you need real bookings in your own system, different handling for different call types, or a clean handover to named staff, a custom AI receptionist for small business use becomes worth it.' },
   { category: 'choosing', question: 'Is there a free AI receptionist?',
@@ -120,7 +120,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // DHSC written answer of 9 March 2021 (GP practices set staff pay), and The VoIP
   // Shop GP clinic plans (£30 and £120 a month, prices exclude VAT).
   { category: 'setup', question: 'What is the cost of a GP receptionist in the UK?',
-    answer: 'A GP receptionist on NHS band 2 or 3 is paid £25,272 to £27,476 a year, or £12.92 to £14.05 an hour, on the NHS Employers pay scales for 2026/27. Employer National Insurance at 15% above £5,000 takes that to about £28,300 to £30,850, before pension. GP practices set their own pay, so adverts vary. The VoIP Shop lists AI receptionist plans for GP clinics at £30 to £120 a month before VAT. The two are not like for like, because a receptionist also runs the front desk. Our guide AI Cost in the UK (2026) shows the sums.' },
+    answer: 'A GP receptionist on NHS band 2 or 3 is paid £25,272 to £27,476 a year, or £12.92 to £14.05 an hour, on the NHS Employers pay scales for 2026/27. Employer National Insurance at 15% above £5,000 takes that to about £28,300 to £30,850, before pension. GP practices set their own pay, so adverts vary. An AI receptionist takes routine admin calls so your front desk has time for patients in the room.' },
   { category: 'setup', question: 'Can I keep my existing phone number?',
     answer: 'Yes, in almost every case. The simplest route is call forwarding: your number stays with your current provider and you forward calls to the AI receptionist always, after hours, or when the line is busy or unanswered. If you are moving phone provider anyway, you can usually port the number, which means moving it to the new provider. Ofcom says a new provider will ask whether you want to keep your number.' },
   { category: 'setup', question: 'What is number porting and do I need it?',
@@ -293,7 +293,7 @@ export default function AiReceptionistUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />21 October 2026</div>
                 </div>
 
@@ -359,7 +359,7 @@ export default function AiReceptionistUKPage() {
           <div className="wrap">
             <ul className="col-4" style={{ gap: 20 }}>
               {[
-                { v: '500+', t: 'businesses served by FactoryJet since 2014, founder-led on every project', s: 'About FactoryJet', u: '/about' },
+                { v: '500+', t: 'businesses served by FactoryJet, founder-led on every project', s: 'About FactoryJet', u: '/about' },
                 { v: 'At the time', t: 'of the call is when UK GDPR says callers must be told how their data is used', s: 'ICO, right to be informed', u: SRC_ICO_INFORMED },
                 { v: 'Upfront', t: 'is how the ICO says to be when you apply AI to personal data', s: 'ICO guidance', u: SRC_ICO_INFORMED },
                 { v: 'Keep it', t: 'your existing number: forward calls, or ask your new provider to move it', s: 'Ofcom, switching landline', u: SRC_OFCOM },
@@ -740,9 +740,8 @@ export default function AiReceptionistUKPage() {
               <p className="mt-4">
                 Health information about a caller is special category data under UK GDPR, so a practice should
                 expect a DPIA, a clear AI disclosure in the greeting and a written retention period for recordings.
-                For what a practice receptionist costs in staff time next to these plans, see the receptionist
-                section of our <a href="/blog/ai-cost-uk-2026#ai-receptionist-cost" style={{ textDecoration: 'underline', color: T.ink, fontWeight: 600 }}>AI cost in the UK (2026) guide</a>,
-                which works through NHS band 2 and 3 pay for a GP receptionist.
+                For UK market prices for AI receptionists, see the receptionist section of our{' '}
+                <a href="/blog/ai-cost-uk-2026#ai-receptionist-cost" style={{ textDecoration: 'underline', color: T.ink, fontWeight: 600 }}>AI cost in the UK (2026) guide</a>.
               </p>
             </div>
             <p style={srcNote}>
@@ -755,10 +754,10 @@ export default function AiReceptionistUKPage() {
           </div>
         </section>
 
-        {/* ═══ 12. ENGAGEMENT SHAPES + DEMAND ═══ */}
+        {/* ═══ 12. ENGAGEMENT SHAPES (search demand panel removed 30 Nov 2026) ═══ */}
         <section className="sec-lg dot-grid">
           <div className="wrap">
-            <div className="col-6040">
+            <div style={{ maxWidth: 780 }}>
               <div>
                 <span className="eyebrow">Scope, not packages</span>
                 <h2>Three ways to work with us on an AI receptionist</h2>
@@ -778,33 +777,6 @@ export default function AiReceptionistUKPage() {
                 </p>
                 <div className="mt-8">
                   <ModalCTAButton label="Plan my AI receptionist" region="uk" modalVariant="default" btnVariant="primary-light" />
-                </div>
-              </div>
-
-              <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: `1px solid ${T.n200}`, padding: '14px 18px' }}>
-                  <span style={{ fontFamily: T.fm, fontSize: 10, letterSpacing: '.13em', textTransform: 'uppercase', color: T.n400 }}>UK · Monthly Search Demand</span>
-                  <span style={{ background: T.small, color: '#fff', fontFamily: T.fm, fontSize: 10, borderRadius: 999, padding: '3px 9px' }}>DataForSEO</span>
-                </div>
-                <div style={{ padding: '4px 18px 14px' }}>
-                  <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
-                    {[
-                      { kw: 'ai receptionist', v: '1,300', w: '100%', kd: 'The head term' },
-                      { kw: 'ai voice agent', v: '390', w: '30%', kd: 'The technology behind it' },
-                      { kw: 'ai receptionist uk', v: '320', w: '25%', kd: 'Buyer intent, UK' },
-                      { kw: 'ai receptionist for small business', v: '140', w: '11%', kd: 'Small firms comparing options' },
-                      { kw: 'ai phone answering', v: '90', w: '7%', kd: 'Missed-call problem' },
-                      { kw: 'ai call answering', v: '90', w: '7%', kd: 'Missed-call problem' },
-                      { kw: 'ai phone answering service', v: '70', w: '5%', kd: 'Comparing services' },
-                    ].map((r) => (
-                      <li key={r.kw} className="demand-row">
-                        <div className="demand-top"><span className="demand-kw">{r.kw}</span><span className="demand-v">{r.v}<span style={{ fontSize: 9, color: T.n400 }}> searches</span></span></div>
-                        <div className="demand-bar"><i style={{ width: r.w }} /></div>
-                        <div className="demand-kd">{r.kd}</div>
-                      </li>
-                    ))}
-                  </ul>
-                  <p style={{ textAlign: 'center', fontFamily: T.fm, fontSize: 10, color: T.n400, marginTop: 10 }}>Source: DataForSEO, United Kingdom, September 2026</p>
                 </div>
               </div>
             </div>

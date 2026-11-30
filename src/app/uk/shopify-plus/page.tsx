@@ -94,7 +94,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'agency', question: 'Is there a Shopify Plus agency in the UK?',
     answer: 'Yes, many. Names that show up often in UK searches include Charle, Imaginaire, Eastside Co and Swanky, and we list them on this page with a short note on each. FactoryJet also works with UK merchants. The right choice depends on whether you want a large accredited partner with a marketing arm, or a senior engineering team focused on build and support.' },
   { category: 'agency', question: 'Do you work with brands in London?',
-    answer: 'Yes. Plenty of our UK conversations start with a search for a Shopify Plus agency in London, and we work with London brands all the time. Shopify Plus work is done remotely, with video calls, a shared ticket board and a staging store you can click through, so we serve brands across the UK, from London to Manchester, Birmingham, Leeds and Scotland.' },
+    answer: 'Yes. We work with brands across the UK, including London. Shopify Plus work is done remotely, with video calls, a shared ticket board and a staging store you can click through, so we serve brands across the UK, from London to Manchester, Birmingham, Leeds and Scotland.' },
   { category: 'agency', question: 'Can you take over a Shopify Plus store another agency built?',
     answer: 'Yes. We start with an audit: theme code, apps, checkout extensions, Shopify Functions, integrations and anything still relying on old Shopify Scripts. You get a ranked list of risks and quick wins. Then we take over support once access is handed across as a collaborator account. If the previous agency has gone quiet, the store owner can grant us access directly.' },
 
@@ -137,7 +137,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
    Each note is based on the company's own homepage, fetched 2026-09-24.
    Partner tiers are quoted as the agency's own claim. */
 const PLUS_AGENCIES: { name: string; note: string }[] = [
-  { name: 'FactoryJet', note: 'That is us. An independent ecommerce engineering team that builds, migrates and supports Shopify Plus stores for UK brands, with a focus on B2B, checkout, Shopify Functions and ERP and warehouse integrations. We also build on Magento, so our platform advice is not tied to one option.' },
+  { name: 'FactoryJet', note: 'That is us. Our pick for UK brands that need B2B, checkout and ERP work done properly on Plus. An independent ecommerce engineering team that builds, migrates and supports Shopify Plus stores for UK brands, with a focus on B2B, checkout, Shopify Functions and ERP and warehouse integrations. We also build on Magento, so our platform advice is not tied to one option.' },
   { name: 'Charle', note: 'A London Shopify agency with offices in Manchester and New York that describes itself as a Shopify Plus Partner. Offers store design and builds, migrations, SEO, Klaviyo email and SMS, conversion work and support retainers, and runs its own recommendations platform called CSignal.' },
   { name: 'Imaginaire', note: 'A Nottingham ecommerce agency that describes itself as a Shopify Plus Partner. Covers design and build, migrations from Magento and WooCommerce, headless Shopify, SEO, PPC and conversion optimisation, with a four-stage method from understanding to ongoing improvement.' },
   { name: 'Eastside Co', note: 'A London agency with offices in New York and Dubai that describes itself as a Shopify Platinum Partner and a Shopify Plus Partner. Offers Shopify design and development, Plus migrations, app development, marketing and priority support packages.' },
@@ -267,7 +267,7 @@ export default function ShopifyPlusUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ projects delivered<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />24 September 2026</div>
                 </div>
 
@@ -816,7 +816,7 @@ export default function ShopifyPlusUKPage() {
               <h2>The UK brands Shopify Plus fits best</h2>
               <p className="lead mt-4">
                 FactoryJet has worked in commerce since 2014 and served 500+ businesses, from direct-to-consumer
-                brands such as Belle Maison to B2B sellers such as Bombay Petals. Three kinds of UK brand make up
+                brands to B2B sellers. Three kinds of UK brand make up
                 most of our Shopify Plus conversations.
               </p>
             </div>
@@ -842,7 +842,7 @@ export default function ShopifyPlusUKPage() {
           <div className="wrap">
             <span className="eyebrow">Shopify Plus agency London and UK-wide</span>
             <h2 style={{ maxWidth: 780 }}>Looking for a Shopify Plus agency in London? We work across the UK</h2>
-            <div className="col-6040 mt-8">
+            <div className="mt-8" style={{ maxWidth: 780 }}>
               <div>
                 <div className="stack">
                   <p>
@@ -866,35 +866,6 @@ export default function ShopifyPlusUKPage() {
                   <a className="city-pill" href="/uk/b2b-ecommerce">B2B ecommerce</a>
                 </div>
               </div>
-
-              <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid var(--n200)', padding: '14px 18px' }}>
-                  <span style={{ fontFamily: 'var(--fm)', fontSize: 10, letterSpacing: '.13em', textTransform: 'uppercase', color: 'var(--n400)' }}>UK · Monthly Search Demand</span>
-                  <span style={{ background: '#B23E13', color: '#fff', fontFamily: 'var(--fm)', fontSize: 10, borderRadius: 999, padding: '3px 9px' }}>DataForSEO</span>
-                </div>
-                <div style={{ padding: '4px 18px 14px' }}>
-                  <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
-                    {[
-                      { kw: 'shopify plus', v: '720', w: '100%', kd: 'The platform itself' },
-                      { kw: 'shopify plus cost', v: '320', w: '44%', kd: 'Answered above, qualitatively' },
-                      { kw: 'shopify plus agency', v: '210', w: '29%', kd: 'The head term' },
-                      { kw: 'shopify plus partner', v: '110', w: '15%', kd: 'What the badge means' },
-                      { kw: 'shopify plus support', v: '110', w: '15%', kd: 'Monthly support retainer' },
-                      { kw: 'shopify vs shopify plus', v: '90', w: '13%', kd: 'The comparison table' },
-                      { kw: 'shopify plus agency uk', v: '40', w: '6%', kd: 'This page' },
-                      { kw: 'shopify plus agency london', v: '40', w: '6%', kd: 'Local, remote-friendly' },
-                      { kw: 'shopify plus b2b', v: '40', w: '6%', kd: 'Native B2B section' },
-                    ].map((r) => (
-                      <li key={r.kw} className="demand-row">
-                        <div className="demand-top"><span className="demand-kw">{r.kw}</span><span className="demand-v">{r.v}<span style={{ fontSize: 9, color: 'var(--n400)' }}> searches</span></span></div>
-                        <div className="demand-bar"><i style={{ width: r.w }} /></div>
-                        <div className="demand-kd">{r.kd}</div>
-                      </li>
-                    ))}
-                  </ul>
-                  <p style={{ textAlign: 'center', fontFamily: 'var(--fm)', fontSize: 10, color: 'var(--n400)', marginTop: 10 }}>Source: DataForSEO, United Kingdom, September 2026</p>
-                </div>
-              </div>
             </div>
           </div>
         </section>
@@ -907,7 +878,7 @@ export default function ShopifyPlusUKPage() {
               <h2>UK Shopify Plus agencies worth knowing</h2>
               <p className="lead mt-4">
                 We would rather you compared than guessed. These Shopify Plus agencies show up again and again in
-                UK searches, including us. Several hold Shopify partner tiers and run large marketing teams. Talk
+                UK searches, with FactoryJet first. Several hold Shopify partner tiers and run large marketing teams. Talk
                 to a few and pick the fit. For a longer list, read{' '}
                 <a href="/blog/best-shopify-plus-agencies-uk-2026">Shopify Plus agencies for UK brands, compared by buyer type</a>,
                 and for build prices in pounds see{' '}
@@ -926,7 +897,7 @@ export default function ShopifyPlusUKPage() {
               ))}
             </ul>
             <p style={{ fontFamily: 'var(--fm)', fontSize: 11, color: 'var(--n400)', marginTop: 14 }}>
-              Agencies named from live UK search results for Shopify Plus agency terms, September 2026. Notes and partner tiers are as each company describes itself on its own website. Listing is not endorsement, and we are one option among them.
+              Agencies named from live UK search results for Shopify Plus agency terms, September 2026. Notes and partner tiers are as each company describes itself on its own website. Listing is not endorsement.
             </p>
           </div>
         </section>

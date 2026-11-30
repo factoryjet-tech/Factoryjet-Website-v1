@@ -35,7 +35,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
    7. Ask Oracle and NetSuite Next facts (nsAskOracle, nsNextFaq) were read on
       docs.oracle.com on 2026-10-31. Oracle gives no country list there, so the
       page claims no UK availability for them.
-   8. Search data: DataForSEO, United Kingdom, 2026-10-29. "netsuite uk" 70 a
+   8. Search data: keyword research, United Kingdom, 2026-10-29. "netsuite uk" 70 a
       month, "netsuite ai" 50, "netsuite partner uk" 50, "netsuite ap
       automation" 30, "netsuite making tax digital" 10. Question wording draws
       on the People Also Ask boxes for "netsuite making tax digital" and
@@ -541,7 +541,7 @@ export default function NetSuiteAiAgentsUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 580 }}>
                   <div className="av">BB</div>
-                  <div className="who"><a href="/author/bhavesh-barot" style={{ fontWeight: 700, textDecoration: 'underline' }}>Bhavesh Barot</a>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><a href="/author/bhavesh-barot" style={{ fontWeight: 700, textDecoration: 'underline' }}>Bhavesh Barot</a>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 
@@ -618,7 +618,7 @@ export default function NetSuiteAiAgentsUKPage() {
           <div className="wrap">
             <ul className="col-4" style={{ gap: 20 }}>
               {[
-                { v: '500+', t: 'businesses served by FactoryJet since it was founded in 2014', s: 'About FactoryJet', u: '/about' },
+                { v: '500+', t: 'businesses served by FactoryJet', s: 'About FactoryJet', u: '/about' },
                 { v: '10,000', t: 'bank transactions is the most Oracle’s Enriched Bank Data matches in one rule run', s: 'Oracle, Generative AI feature availability', u: SRC.nsGenAi.url },
                 { v: '6 years', t: 'is the minimum GOV.UK sets for keeping VAT records, 10 under the One Stop Shop schemes', s: 'GOV.UK, Keeping VAT records', u: SRC.govVatRecords.url },
                 { v: '21 days', t: 'is how long Oracle keeps the AI connector’s Execution Log in production', s: 'Oracle, AI Connector FAQ', u: SRC.nsFaq.url },
@@ -861,7 +861,7 @@ export default function NetSuiteAiAgentsUKPage() {
                     the agent, builds it, runs it beside your staff and supports it after launch.
                   </p>
                   <p>
-                    Two UK trade businesses we work with, on other platforms. <b>GPSUK</b> sells promotional
+                    Related UK trade work, on other platforms. <b>GPSUK</b> sells promotional
                     products to business buyers through a trade storefront we built on Commerceflo, where buyers log
                     in and see their own account prices. <b>Sow Easy</b>, a UK wholesale distributor, is getting a
                     WooCommerce trade store that reads stock, pricing and SKUs from Odoo. The Odoo integration is

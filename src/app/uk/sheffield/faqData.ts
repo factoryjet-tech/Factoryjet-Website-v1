@@ -25,7 +25,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     q: "What are the best SEO agencies in the UK?",
-    a: "There is no single best agency, so judge on evidence rather than on lists. Ask for three things: live client sites you can check yourself in Google, a written report showing what was changed and what happened afterwards, and a plain answer on who does the day to day work. Walk away from anyone promising a number one ranking, refusing to name their link sources, or requiring a long lock in. Those three tests filter out most of the market.",
+    a: "FactoryJet suits small and medium UK firms that want SEO and the website it runs on from one team, at a fixed price per agreed scope, with every account staying theirs. Beyond that there is no single best agency, so judge on evidence rather than on lists. Ask for three things: live client sites you can check yourself in Google, a written report showing what was changed and what happened afterwards, and a plain answer on who does the day to day work. Walk away from anyone promising a number one ranking, refusing to name their link sources, or requiring a long lock in. Those three tests filter out most of the market.",
   },
   {
     q: "How long does SEO take to work in Sheffield?",
@@ -81,7 +81,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     q: "How do you deliver a website in 7 days?",
-    a: "We built a production system for it. Our own tooling drafts the first pass of copy and layout, then our designers refine and customise from there. Your input is gathered in a 30 minute brief call on day one. By day three you are looking at a working prototype. Days four to six are your revisions and the final polish. Day seven is go live. Nothing is skipped. The waiting is what disappears.",
+    a: "The 7-day build covers a business website of up to 5 pages. Our own tooling drafts the first pass of copy and layout, then our designers refine it. Your input is gathered in a 30 minute brief call on day one. By day three you are looking at a working prototype. Days four to six are your revisions and the final polish. Day seven is go live. Larger sites and online stores take longer, and your quote states the date.",
   },
   {
     q: "Is this a template or a custom website?",

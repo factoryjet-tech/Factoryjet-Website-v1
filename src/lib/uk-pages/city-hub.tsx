@@ -3,10 +3,6 @@ import { CityData, services } from '@/data/uk'
 import HeroInlineForm from '@/components/HeroInlineForm'
 import UkFooter from '@/app/uk/sections/Footer'
 import AuthorCard from '@/components/v2/AuthorCard'
-import WebDesignArchitectureBlueprint from '@/components/v2/WebDesignArchitectureBlueprint'
-import WebDesignValueCalculator from '@/components/v2/WebDesignValueCalculator'
-import RegionalBenchmarkCard from '@/components/v2/RegionalBenchmarkCard'
-import CityLinksUK from '@/components/v2/CityLinksUK'
 import Breadcrumbs from '@/components/v2/Breadcrumbs'
 import MidPageCTA from '@/components/v2/MidPageCTA'
 import ModalCTAButton from '@/components/v2/ModalCTAButton'
@@ -69,7 +65,7 @@ interface CityHubPageProps {
   city: CityData
 }
 
-const UPDATED = '2026-08-24'
+const UPDATED = '2026-11-30'
 
 const LCP_IMAGE = '/images/uk/hero-uk.webp';
 
@@ -113,7 +109,12 @@ const UK_HUBS = [
   { label: 'SEO audit',             href: '/uk/seo-audit' },
 ]
 
-const fmt = (n: number) => n.toLocaleString('en-GB')
+// FAQ questions (with the city name as {city}) whose per-city override is ignored.
+const OVERRIDE_BLOCKED = new Set([
+  'Do I need a local {city} agency?',
+  'How long does a website take to build?',
+  'What are AI agents in a business context?',
+])
 
 /** "a, b and c"  -  plain English, no Oxford comma before the final "and". */
 const listSentence = (items: string[]) =>
@@ -141,15 +142,20 @@ function buildCompetitorAnswer(city: CityData, market: CityMarket | undefined) {
     .slice(0, 3)
     .map((c) => c.domain)
 
+  const us = `FactoryJet builds websites, stores and AI agents for ${city.name} businesses remotely, and suits owners who want a fixed written scope and full ownership of the code.`
+
   if (named.length === 0) {
-    return `There is a real local market here, and plenty of agencies competing in it. We are not going to pretend otherwise. Get more than one quote before you commit. If another team is the better fit for your project, that is a good outcome.`
+    return `${us} There is a real local market here, and plenty of agencies competing in it. Get more than one quote before you commit. If another team is the better fit for your project, that is a good outcome.`
   }
 
-  return `There is a real local market, and we would rather name it than pretend otherwise. ${listSentence(named)} are among the agencies currently ranking on page one for web design in ${city.name}. Get more than one quote. If another team is the better fit for your project, that is a good outcome.`
+  return `${us} ${listSentence(named)} are among the other agencies that have ranked on page one for web design in ${city.name}. Get more than one quote. If another team is the better fit for your project, that is a good outcome.`
 }
 
-/** 22 questions. City-specific where the data genuinely supports it, generic and
- *  honest where it does not. No invented metrics, no client claims. */
+/** 20 questions. City-specific where the data genuinely supports it, generic and
+ *  honest where it does not. No invented metrics, no client claims.
+ *  2026-11-30 (UK Wave 0): removed "How many businesses are there" and "What is
+ *  happening in the market right now", both built on unsourced counts, growth %
+ *  and news headlines from the city JSON. */
 function buildFaqs(city: CityData, market: CityMarket | undefined) {
   const ind = city.primaryIndustries
   const areas = city.cityAreas
@@ -157,19 +163,17 @@ function buildFaqs(city: CityData, market: CityMarket | undefined) {
     { q: `Do you work with businesses in ${city.name}?`,
       a: `Yes. We work with businesses across ${city.name} and the wider ${city.region} area, remotely. Most projects run over video calls and shared documents, which means you get senior people on the work rather than paying for an office you never visit.` },
     { q: `Which ${city.name} areas do you cover?`,
-      a: `All of them. Clients so far have come from ${areas.slice(0, 3).join(', ')} and ${areas[areas.length - 1]}, among others. Because delivery is remote, where you sit in the city makes no difference to cost or timeline.` },
+      a: `All of them, including ${areas.slice(0, 3).join(', ')} and ${areas[areas.length - 1]}. Because delivery is remote, where you sit in the city makes no difference to cost or timeline.` },
     { q: `What kinds of ${city.name} businesses do you usually build for?`,
-      a: `${city.name}'s economy leans heavily on ${ind.slice(0, 3).join(', ').toLowerCase()}, and that is reflected in the work: brochure sites and lead-generation sites for professional services, stores for retailers, and booking or enquiry flows for service businesses.` },
-    { q: `How many businesses are there in ${city.name}?`,
-      a: `Roughly ${fmt(city.businesses)} active businesses, against a population of about ${fmt(city.population)} and a local economy worth around £${city.gdpBn}bn. Around ${fmt(city.keyStats.smeCount)} of those businesses are SMEs, which is the segment we build for.` },
+      a: `${city.name}'s economy leans heavily on ${ind.slice(0, 3).join(', ').toLowerCase()}, and the work that fits those sectors is usually brochure sites and lead-generation sites for professional services, stores for retailers, and booking or enquiry flows for service businesses.` },
     { q: `Is the ${city.name} market competitive for search?`,
       a: `It depends entirely on the term. Broad head terms in a city this size are contested and slow. Service-plus-area terms and near-me searches are far more winnable and convert better, because the intent is specific. We tell you which of the two your budget realistically reaches before you commit.` },
     { q: `Do I need a local ${city.name} agency?`,
-      a: `Only if the work genuinely needs someone on site, and website work does not. What matters is whether the team understands your market and answers the phone. Local presence is worth paying for in trades and hospitality fit-outs, not in web development.` },
+      a: `Only if the work genuinely needs someone on site, and website work does not. What matters is whether the team understands your market and replies quickly. Local presence is worth paying for in trades and hospitality fit-outs, not in web development.` },
     { q: `Who else builds websites in ${city.name}?`,
       a: buildCompetitorAnswer(city, market) },
     { q: 'How long does a website take to build?',
-      a: 'A straightforward brochure site is usually a few weeks from brief to launch. A store, or anything with integrations into systems you already run, takes longer because the work is data and integration rather than design. You get a phased timeline with milestones after scoping, not a guess on the first call.' },
+      a: 'A business website of up to 5 pages can go live in under 7 days. A larger site, a store, or anything with integrations into systems you already run takes longer because the work is data and integration rather than design. You get a phased timeline with milestones after scoping, not a guess on the first call.' },
     { q: 'What does a website cost?',
       a: 'It depends on scope, page count, and how many systems have to connect. We scope it on a short call and send a fixed written proposal before any work starts, rather than putting a number on a page that cannot know your requirements.' },
     { q: 'Do I own the website when it is finished?',
@@ -179,7 +183,7 @@ function buildFaqs(city: CityData, market: CityMarket | undefined) {
     { q: 'Can you rebuild my existing site without losing rankings?',
       a: 'Yes, and this is where most rebuilds go wrong. Every indexed URL gets mapped to a destination before the build starts, redirects are single-hop, and Search Console coverage is watched daily for the first weeks after launch. A redesign that drops your redirect map costs more than it saved.' },
     { q: 'Will I be able to update the site myself?',
-      a: 'Yes. Content editing is handed over with a short training session and plain-English notes. You should not need us to change a phone number or publish a post.' },
+      a: 'Yes. Content editing is handed over with a short training session and plain-English notes. You should not need us to change your opening hours or publish a post.' },
     { q: 'Do you do SEO as well as the build?',
       a: `Yes, and the two work better together. A site built with clean markup, fast pages and a sensible URL structure starts from a much better position than one that gets SEO bolted on afterwards. Our UK SEO work is covered on the SEO hub.` },
     { q: `Can you help us rank for ${city.name} searches specifically?`,
@@ -194,8 +198,6 @@ function buildFaqs(city: CityData, market: CityMarket | undefined) {
       a: 'You can run it yourself or keep us on for support and improvements. There is no automatic retainer. If nothing needs doing in a given month, you should not be paying for a retainer that says otherwise.' },
     { q: 'Do you require a long-term contract?',
       a: 'No. Build work is scoped and priced as a project. Ongoing support is month to month.' },
-    { q: `What is happening in the ${city.name} market right now?`,
-      a: `${city.newsHook}. Local digital business growth is running at about ${city.keyStats.digitalBusinessGrowth}, with roughly ${fmt(city.keyStats.techJobs)} tech jobs in the area. Larger local employers include ${city.keyEmployers.slice(0, 3).join(', ')}.` },
     { q: 'How do we start?',
       a: 'Send a short brief or book a call. We map what you have, what it needs to do, and what is realistically in budget, then send a scoped written proposal. No obligation and no pressure to decide on the call.' },
   ]
@@ -218,8 +220,14 @@ export default function CityHubPage({ city }: CityHubPageProps) {
   const copy = depth?.copy
   // Per-city answer rewrites (only Plymouth today) are merged here, so the visible
   // FAQ and the FAQPage schema below still read one array.
-  const faqs = buildFaqs(city, market).map((f) => ({ ...f, a: copy?.faqAnswers?.[f.q] ?? f.a }))
-  const topTerm = market?.terms?.[0]
+  // 2026-11-30 (UK Wave 0): the Plymouth rewrites of these three answers still carry
+  // claims the template removed (a phone line, "a few weeks" against the 7-day
+  // offer, "frees up hours each week"), so the template answer wins until
+  // cityDepth.ts is corrected.
+  const faqs = buildFaqs(city, market).map((f) => ({
+    ...f,
+    a: (OVERRIDE_BLOCKED.has(f.q.replace(city.name, '{city}')) ? undefined : copy?.faqAnswers?.[f.q]) ?? f.a,
+  }))
 
   const faqSchema = {
     '@context': 'https://schema.org',
@@ -239,7 +247,7 @@ export default function CityHubPage({ city }: CityHubPageProps) {
     '@id': `https://factoryjet.com/uk/${city.slug}#webpage`,
     url: `https://factoryjet.com/uk/${city.slug}`,
     name: `Web Design & Digital Agency ${city.name} | FactoryJet`,
-    description: `Websites, e-commerce, SEO and AI agents for ${city.name} businesses. Sub-second speed, 7-day express delivery, and 100% full IP code ownership.`,
+    description: `Websites, e-commerce, SEO and AI agents for ${city.name} businesses. A fixed written scope before work starts, and you own the code and the data.`,
     inLanguage: 'en-GB',
     datePublished: '2026-08-01',
     dateModified: UPDATED,
@@ -310,7 +318,7 @@ export default function CityHubPage({ city }: CityHubPageProps) {
               <p className="mt-6 max-w-[58ch] font-fj-body text-[1.0625rem] leading-[1.65] text-fj-neutral-600">
                 {copy?.heroLead ?? (
                   <>
-                    Websites, online stores, SEO and AI agents for the roughly {fmt(city.businesses)} businesses
+                    Websites, online stores, SEO and AI agents for businesses
                     trading in {city.name}. Senior people on the build, a fixed written scope before work starts,
                     and you own everything at the end.
                   </>
@@ -336,15 +344,12 @@ export default function CityHubPage({ city }: CityHubPageProps) {
         </section>
 
         {/* Answer-first block. Sits directly under the hero so the page states its
-            position before any marketing. Figures are real: search volumes come
-            from DataForSEO (UK, en), business counts from the city dataset. */}
-        {topTerm && (
-          <section className="border-t border-fj-neutral-200 bg-white px-6 py-12 md:px-8 md:py-14">
+            position before any marketing. 2026-11-30: search volume and business
+            count removed (keyword research and unsourced counts are not buyer copy). */}
+        <section className="border-t border-fj-neutral-200 bg-white px-6 py-12 md:px-8 md:py-14">
             <div className="mx-auto max-w-[1160px]">
               <p className="max-w-[76ch] font-fj-display text-[1.25rem] font-medium leading-[1.55] tracking-[-0.01em] text-fj-ink md:text-[1.4rem]">
-                About {fmt(city.businesses)} businesses trade in {city.name}, and roughly{' '}
-                {fmt(topTerm.volume)} searches a month go to &ldquo;{topTerm.keyword.toLowerCase()}&rdquo; alone.
-                FactoryJet builds the websites, stores, search visibility and AI agents those businesses
+                FactoryJet builds the websites, stores, search visibility and AI agents {city.name} businesses
                 run on, remotely, with a fixed written scope agreed before any work starts.
               </p>
               <p className="mt-5 max-w-[74ch] font-fj-body text-[1rem] leading-[1.75] text-fj-neutral-600">
@@ -358,7 +363,6 @@ export default function CityHubPage({ city }: CityHubPageProps) {
               </p>
             </div>
           </section>
-        )}
 
         {/* Proof + next step (added 2026-11-23). Clarity, 1 to 23 Nov: ChatGPT sent a UK
             visitor to /uk/hull, which had a hero form but no proof near the top and zero
@@ -371,7 +375,7 @@ export default function CityHubPage({ city }: CityHubPageProps) {
           <div className="mx-auto grid max-w-[1160px] gap-10 lg:grid-cols-[1.4fr_1fr] lg:gap-14">
             <div>
               <p className="font-fj-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-fj-neutral-400">
-                UK work you can check
+                Related UK work
               </p>
               <h2 id="city-proof-title" className={`mt-4 ${H2}`}>
                 GPSUK: a trade storefront UK business buyers order from
@@ -428,7 +432,7 @@ export default function CityHubPage({ city }: CityHubPageProps) {
                 <ModalCTAButton label="Get a scoped proposal" region="uk" modalVariant="default" btnVariant="primary-light" />
               </div>
               <ul className="mt-6 flex flex-col gap-2">
-                {['Fixed price per phase, in writing', 'AI agents: a demo on your own data before you sign', '500+ projects delivered, 97% on time'].map((t) => (
+                {['Fixed price per phase, in writing', 'AI agents: a demo on your own data before you sign', '500+ businesses served, 97% delivered on time or early'].map((t) => (
                   <li key={t} className="font-fj-body text-[14px] text-fj-ink">{t}</li>
                 ))}
               </ul>
@@ -437,126 +441,21 @@ export default function CityHubPage({ city }: CityHubPageProps) {
           </div>
         </section>
 
-        {/* Real search demand, as a comparison table */}
-        {market && market.terms.length > 0 && (
-          <section className="px-6 py-16 md:px-8 md:py-20">
-            <div className="mx-auto max-w-[1160px]">
-              <h2 className={H2}>What {city.name} businesses actually search for</h2>
-              <p className={LEAD}>
-                {copy?.termsLead ?? (
-                  <>
-                    Measured monthly search volume in the UK for city-level terms, pulled from Google Ads
-                    keyword data. Competition is the advertiser competition band for the term, not how hard
-                    it is to rank.
-                  </>
-                )}
-              </p>
-              <div className="mt-8 overflow-x-auto">
-                <table className="w-full min-w-[520px] border-collapse text-left">
-                  <thead>
-                    <tr className="border-b border-fj-neutral-200">
-                      <th className="pb-3 font-fj-body text-[13px] font-semibold uppercase tracking-[0.08em] text-fj-neutral-400">Search term</th>
-                      <th className="pb-3 text-right font-fj-body text-[13px] font-semibold uppercase tracking-[0.08em] text-fj-neutral-400">Searches / month</th>
-                      <th className="pb-3 text-right font-fj-body text-[13px] font-semibold uppercase tracking-[0.08em] text-fj-neutral-400">Advertiser competition</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {market.terms.map((t) => (
-                      <tr key={t.keyword} className="border-b border-fj-neutral-200">
-                        <td className="py-3 font-fj-body text-[15px] text-fj-ink">{t.keyword.toLowerCase()}</td>
-                        <td className="py-3 text-right font-fj-body text-[15px] font-semibold text-fj-ink">{fmt(t.volume)}</td>
-                        <td className="py-3 text-right font-fj-body text-[15px] capitalize text-fj-neutral-600">{t.competition}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-              <p className="mt-4 font-fj-body text-[13px] text-fj-neutral-400">
-                Source: Google Ads keyword data via DataForSEO, UK, English. Pulled {UPDATED}.
-              </p>
-            </div>
-          </section>
-        )}
+        {/* 2026-11-30 (UK Wave 0): removed the "What {city} businesses actually search
+            for" volume table, the "Who else ranks" SERP list and the scraped People
+            Also Ask list. Keyword research is internal, not buyer copy. */}
 
-        {/* Real SERP competitors */}
-        {market && market.competitors.length > 0 && (
+        {/* 1. Local market. 2026-11-30 (UK Wave 0): the news headline and the stat
+            grid (economy, tech jobs, growth %, salary, counts) had no source and were
+            removed. The written market note stays. */}
+        {depth && (
           <section className="border-t border-fj-neutral-200 bg-white px-6 py-16 md:px-8 md:py-20">
             <div className="mx-auto max-w-[1160px]">
-              <h2 className={H2}>Who else ranks for web design in {city.name}</h2>
-              <p className={LEAD}>
-                {copy?.competitorsLead ?? (
-                  <>
-                    The agencies currently holding page-one positions for &ldquo;web design {city.name.toLowerCase()}&rdquo;,
-                    with their live position. We would rather name them than pretend the market is empty.
-                    Get more than one quote, and if another team fits your project better, that is a good outcome.
-                  </>
-                )}
-              </p>
-              <ol className="mt-8 flex flex-col gap-3">
-                {market.competitors.map((c) => (
-                  <li key={c.domain} className="flex items-baseline gap-4 border-b border-fj-neutral-200 pb-3">
-                    <span className="w-10 shrink-0 font-fj-mono text-[13px] text-fj-neutral-400">#{c.rank}</span>
-                    <span className="font-fj-body text-[15.5px] text-fj-ink">{c.domain}</span>
-                  </li>
-                ))}
-              </ol>
-              <p className="mt-4 font-fj-body text-[13px] text-fj-neutral-400">
-                Live Google results, UK, pulled {UPDATED}. Positions move.
-              </p>
+              <h2 className={H2}>The {city.name} market</h2>
+              <p className="mt-4 max-w-[74ch] font-fj-body text-[1rem] leading-[1.75] text-fj-neutral-600">{depth.marketNote}</p>
             </div>
           </section>
         )}
-
-        {/* People Also Ask. Rendered ONLY where Google actually returns a PAA block:
-            5 of the 15 cities. The rest get no section rather than another city's
-            questions dressed up as their own. */}
-        {market && market.paa.length > 0 && (
-          <section className="px-6 py-16 md:px-8 md:py-20">
-            <div className="mx-auto max-w-[860px]">
-              <h2 className={H2}>People also ask</h2>
-              <p className={LEAD}>
-                Questions Google surfaces alongside &ldquo;web design {city.name.toLowerCase()}&rdquo;, verbatim
-                from the live results.
-              </p>
-              <ul className="mt-8 flex flex-col gap-3">
-                {market.paa.map((p) => (
-                  <li key={p.q} className="border-b border-fj-neutral-200 pb-3 font-fj-body text-[15.5px] text-fj-ink">
-                    {p.q}
-                  </li>
-                ))}
-              </ul>
-              <p className="mt-4 font-fj-body text-[13px] text-fj-neutral-400">
-                Answers to all of these are in the FAQ below.
-              </p>
-            </div>
-          </section>
-        )}
-
-        {/* 1. Local market numbers */}
-        <section className="border-t border-fj-neutral-200 bg-white px-6 py-16 md:px-8 md:py-20">
-          <div className="mx-auto max-w-[1160px]">
-            <h2 className={H2}>The {city.name} market, in numbers</h2>
-            <p className={LEAD}>{city.newsHook}.</p>
-            <ul className="mt-10 grid grid-cols-2 gap-x-8 gap-y-9 lg:grid-cols-4">
-              {[
-                ['Businesses trading', fmt(city.businesses)],
-                ['Population', fmt(city.population)],
-                ['Local economy', `£${city.gdpBn}bn`],
-                ['SMEs', fmt(city.keyStats.smeCount)],
-                ['Tech jobs in the area', fmt(city.keyStats.techJobs)],
-                ['Digital business growth', city.keyStats.digitalBusinessGrowth],
-                ['Average salary', `£${fmt(city.keyStats.avgSalary)}`],
-                ['Region', city.region],
-              ].map(([k, v]) => (
-                <li key={k}>
-                  <p className="font-fj-body text-[13px] text-fj-neutral-400">{k}</p>
-                  <p className="mt-1 font-fj-display text-[1.75rem] font-bold tracking-[-0.02em] text-fj-ink">{v}</p>
-                </li>
-              ))}
-            </ul>
-            {depth && <p className="mt-10 max-w-[74ch] font-fj-body text-[1rem] leading-[1.75] text-fj-neutral-600">{depth.marketNote}</p>}
-          </div>
-        </section>
 
         {/* 2. Sectors, with a real note each */}
         <section className="px-6 py-16 md:px-8 md:py-20">
@@ -722,8 +621,7 @@ export default function CityHubPage({ city }: CityHubPageProps) {
             <p className={LEAD}>
               {copy?.areasLead ?? (
                 <>
-                  Delivery is remote, so where you sit in the city changes nothing about cost or timeline. These
-                  are simply the areas clients have come from so far.
+                  Delivery is remote, so where you sit in the city changes nothing about cost or timeline.
                 </>
               )}
             </p>
@@ -777,27 +675,28 @@ export default function CityHubPage({ city }: CityHubPageProps) {
           <div className="mx-auto max-w-[1160px]">
             <div className="mx-auto max-w-[860px] text-center">
               <p className="font-fj-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#FF5622]">
-                The Direct Comparison
+                Standard deliverables
               </p>
               <h2 className="mt-3 font-fj-display text-[1.75rem] font-semibold tracking-[-0.02em] text-fj-ink md:text-[2.25rem]">
-                The Typical UK Agency Frustration vs The FactoryJet Engineering Approach
+                What you get on every {city.name} build
               </h2>
               <p className="mt-4 font-fj-body text-[1rem] leading-[1.7] text-fj-neutral-600">
-                Traditional regional digital agencies rely on slow page builders, 12-week delivery delays, and proprietary platform lock-in. FactoryJet delivers deterministic Next.js 15 apps, sub-second LCP speeds, and 100% full IP code ownership.
+                You own the code, the domain and the data. Pages are tested for speed on a phone before
+                launch, redirects are mapped before anything goes live, and you can edit the content yourself.
               </p>
             </div>
 
             {/* Standard Deliverables & Protocols Checklist */}
             <div className="mt-10 rounded-2xl border border-fj-neutral-200 bg-white p-6 md:p-8">
               <h3 className="font-fj-display text-[1.125rem] font-semibold text-fj-ink">
-                Standard Engineering Deliverables for {city.name} Builds:
+                Included in every {city.name} build:
               </h3>
               <ul className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
                 {[
-                  'Server-side rendered Next.js 15 App Router',
-                  'LocalBusiness Schema.org JSON-LD graph',
-                  '95+ Core Web Vitals speed target (< 1.2s LCP)',
-                  '100% complete GitHub code ownership transfer',
+                  'Server-rendered pages search engines can read',
+                  'Structured data (schema) for your business',
+                  'Speed tested on a phone before launch',
+                  'Full code handover to your own GitHub account',
                 ].map((item) => (
                   <li key={item} className="flex items-center gap-2 text-[13.5px] font-medium text-fj-neutral-700">
                     <span className="text-[#10B981] font-bold">✓</span> {item}
@@ -808,7 +707,7 @@ export default function CityHubPage({ city }: CityHubPageProps) {
           </div>
         </section>
 
-        {/* 11. FAQ, 22 questions, marked up as a list for extraction */}
+        {/* 11. FAQ, 20 questions, marked up as a list for extraction */}
         <section className="border-t border-fj-neutral-200 bg-white px-6 py-16 md:px-8 md:py-20">
           <div className="mx-auto max-w-[860px]">
             <h2 className={H2}>Questions from {city.name} businesses</h2>

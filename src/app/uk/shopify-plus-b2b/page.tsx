@@ -327,7 +327,7 @@ export default function ShopifyPlusB2BUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />31 October 2026</div>
                 </div>
 
@@ -727,7 +727,7 @@ export default function ShopifyPlusB2BUKPage() {
           <div className="wrap">
             <div className="col-6040">
               <div>
-                <span className="eyebrow">UK trade work</span>
+                <span className="eyebrow">Related UK work</span>
                 <h2>UK trade stores we have built or are building, and what carries over to Shopify</h2>
                 <div className="stack mt-6">
                   <p>

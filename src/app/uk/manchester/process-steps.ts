@@ -41,7 +41,7 @@ export const STEPS: ProcessStep[] = [
     title: "Build, testing and performance tuning",
     description:
       "Full build in Next.js 15 with Tailwind CSS 4. Schema, sitemap, robots and Core Web Vitals work happen here, then we test on real phones as well as desktop browsers.",
-    deliverables: ["Cross-browser test pass", "Lighthouse 90+ before launch"],
+    deliverables: ["Cross-browser test pass", "Core Web Vitals check before launch"],
   },
   {
     days: "DAY 19 ONWARDS",

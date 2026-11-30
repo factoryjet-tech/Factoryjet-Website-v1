@@ -250,7 +250,7 @@ export default function LocalSeoUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ projects delivered<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{UPDATED_HUMAN}</div>
                 </div>
 
@@ -471,8 +471,7 @@ export default function LocalSeoUKPage() {
                   </p>
                   <p>
                     Bhavesh, our founder, is on every account, and the team that ships the work is the team you talk
-                    to. We have run this for UK service businesses, retailers and multi-location operators. Someone
-                    looking at the map pack right now is usually about to pick up the phone.
+                    to. Someone looking at the map pack right now is usually about to choose who to contact.
                   </p>
                 </div>
               </div>
@@ -759,19 +758,13 @@ export default function LocalSeoUKPage() {
         <section className="sec-lg dot-grid">
           <div className="wrap">
             <span className="eyebrow">The UK local SEO market</span>
-            <h2 style={{ maxWidth: 780 }}>Businesses are searching for local SEO help right now</h2>
-            <div className="col-6040 mt-8">
+            <h2 style={{ maxWidth: 780 }}>Local search is won city by city</h2>
+            <div className="mt-8" style={{ maxWidth: 900 }}>
               <div>
                 <div className="stack">
                   <p>
-                    Demand for local SEO help in the UK is real. These volumes are measured for the United Kingdom
-                    alone, so &quot;local seo services&quot; at 1,600 a month means 1,600 UK searches. Adding the
-                    literal word UK to the phrase brings another 170 a month on top.
-                  </p>
-                  <p>
-                    City-qualified terms show the same intent from another angle. That is why we run this page for
-                    businesses in London, Manchester, Birmingham, Leeds and the rest of the UK, with the same senior
-                    team on every account.
+                    We run local SEO for businesses in London, Manchester, Birmingham, Leeds and the rest of the UK,
+                    with the same senior team on every account.
                   </p>
                 </div>
                 <figure className="card mt-8" style={{ padding: 8 }}>
@@ -801,28 +794,6 @@ export default function LocalSeoUKPage() {
                 </div>
               </div>
 
-              <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid var(--n200)', padding: '14px 18px' }}>
-                  <span style={{ fontFamily: 'var(--fm)', fontSize: 10, letterSpacing: '.13em', textTransform: 'uppercase', color: 'var(--n400)' }}>UK · Monthly Search Demand</span>
-                  <span style={{ background: '#B23E13', color: '#fff', fontFamily: 'var(--fm)', fontSize: 10, borderRadius: 999, padding: '3px 9px' }}>DataForSEO</span>
-                </div>
-                <div style={{ padding: '4px 18px 14px' }}>
-                  {[
-                    { kw: 'local seo services', v: '1,600', w: '100%', kd: 'KD 2 · the phrase this page is written for' },
-                    { kw: 'local seo agency', v: '1,000', w: '63%', kd: 'KD 0 · same buyer, different wording' },
-                    { kw: 'local seo agencies', v: '1,000', w: '63%', kd: 'KD 0 · plural variant' },
-                    { kw: 'local seo services uk', v: '170', w: '11%', kd: 'KD 5 · the literal UK phrasing' },
-                    { kw: 'local seo uk', v: '50', w: '3%', kd: 'KD 10 · low volume, high intent' },
-                  ].map((r) => (
-                    <div key={r.kw} className="demand-row">
-                      <div className="demand-top"><span className="demand-kw">{r.kw}</span><span className="demand-v">{r.v}<span style={{ fontSize: 9, color: 'var(--n400)' }}> /mo</span></span></div>
-                      <div className="demand-bar"><i style={{ width: r.w }} /></div>
-                      <div className="demand-kd">{r.kd}</div>
-                    </div>
-                  ))}
-                  <p style={{ textAlign: 'center', fontFamily: 'var(--fm)', fontSize: 10, color: 'var(--n400)', marginTop: 10 }}>Source: DataForSEO, United Kingdom, August 2026. KD is keyword difficulty, 0 to 100.</p>
-                </div>
-              </div>
             </div>
           </div>
         </section>

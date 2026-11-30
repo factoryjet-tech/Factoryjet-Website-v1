@@ -20,7 +20,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
    owns the topic. /uk/accounts-payable-automation covers the payer side of the
    same law (paying suppliers on time); this page covers the creditor side.
 
-   UK search demand, DataForSEO Google Ads volumes, location 2826, pulled
+   UK search demand, Google Ads volumes, location 2826, pulled
    2026-10-29: "late payment interest calculator" 590, "late payment of
    commercial debts act" 260, "outsourced credit control" 140, "statutory
    interest late payment" 110, "accounts receivable software" 90, "credit
@@ -450,7 +450,7 @@ export default function AccountsReceivableAutomationUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b><a href="/about" style={{ textDecoration: 'underline' }}>Bhavesh Barot</a></b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><b><a href="/about" style={{ textDecoration: 'underline' }}>Bhavesh Barot</a></b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{READ_ON}</div>
                 </div>
 
@@ -795,8 +795,8 @@ export default function AccountsReceivableAutomationUKPage() {
         <section className="sec-lg dot-grid" id="proof">
           <div className="wrap">
             <div style={{ maxWidth: 820 }}>
-              <span className="eyebrow">UK trade work</span>
-              <h2>UK trade stores we have built or are building</h2>
+              <span className="eyebrow">Related UK work</span>
+              <h2>Related UK trade systems work</h2>
               <p className="lead mt-4">
                 Credit control starts where the trade order is placed. Two UK clients, described as their case studies
                 describe them, with no results claimed.

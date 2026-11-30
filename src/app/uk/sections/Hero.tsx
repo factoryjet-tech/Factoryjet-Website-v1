@@ -169,9 +169,9 @@ export default function Hero() {
             className="font-fj-body mt-7 flex list-none flex-wrap items-center gap-x-5 gap-y-2 p-0 text-[13px] text-fj-neutral-600"
           >
             {[
-              "500+ projects delivered worldwide",
+              "500+ businesses served",
               "21 UK city hubs, 10 UK service hubs",
-              "Lighthouse 92+ on every build",
+              "Lighthouse 90+ on mobile as standard",
               "Senior engineers, no account-manager layer",
             ].map((item) => (
               <li key={item} className="flex items-center gap-2">

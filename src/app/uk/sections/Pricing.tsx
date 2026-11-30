@@ -272,7 +272,7 @@ export default function Pricing() {
             Quotes include VAT where applicable. Web design, e-commerce
             development, AI agents, and digital marketing services are all
             legitimate business expenses that can be deducted from your UK
-            taxable profits, reducing the effective cost by 19–25% depending
+            taxable profits, reducing the effective cost by 19% to 25% depending
             on whether you pay corporation tax (limited company) or income tax
             (sole trader). Every engagement starts with a free digital audit
             and a custom written proposal. No obligation. No high-pressure sales.

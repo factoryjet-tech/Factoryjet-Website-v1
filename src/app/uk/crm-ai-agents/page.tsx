@@ -105,11 +105,12 @@ const SRC = {
     url: 'https://developers.hubspot.com/docs/apps/legacy-apps/private-apps/overview',
     label: 'HubSpot Developers, private apps overview',
   },
-  // HubSpot Breeze agents page names Customer agent, Prospecting agent, Data
-  // agent and Breeze Assistant; custom agents built in agent builder use credits.
+  // HubSpot Agent Hub page (re-read 30 Nov 2026; old breeze-ai-agents URL) names
+  // Customer agent, Prospecting agent, Data agent and Breeze Assistant; agent
+  // builder (formerly Breeze studio) agents consume HubSpot Credits.
   hubspotBreeze: {
-    url: 'https://www.hubspot.com/products/artificial-intelligence/breeze-ai-agents',
-    label: 'HubSpot, Breeze AI agents',
+    url: 'https://www.hubspot.com/products/artificial-intelligence/ai-agents',
+    label: 'HubSpot, Agent Hub AI agents',
   },
   // Salesforce UK Agentforce pricing: £1.60 per conversation; Flex Credits £400
   // per 100k credits; page does not say whether VAT is included.
@@ -145,14 +146,14 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // ── CRM agents explained ──
   { category: 'basics', question: 'What is a CRM AI agent?',
     answer: 'It is a piece of software that works inside your CRM the way a careful sales administrator would. It reads a new lead, an email reply or a call note, decides what should change on the record, and either makes that change or asks a person to approve it. The AI model reads and writes the text. Your written rules decide what it may touch.' },
-  { category: 'basics', question: 'Should we use HubSpot Breeze or Salesforce Agentforce instead of a custom agent?',
+  { category: 'basics', question: 'Should we use HubSpot Agent Hub or Salesforce Agentforce instead of a custom agent?',
     answer: 'Use the vendor agents when the job starts and ends inside one CRM and their settings match your process. HubSpot lists a Customer agent, a Prospecting agent and a Data agent. Salesforce prices Agentforce in the UK per conversation or by Flex Credits. A custom agent earns its place when the job crosses into Xero, Sage, NetSuite or a helpdesk, or when you want your own approval rules and code.' },
   { category: 'basics', question: 'How is a CRM agent different from an AI SDR?',
     answer: 'An AI SDR, short for sales development representative, writes to people who are not yet in conversation with you and tries to book meetings. A CRM agent looks after records you already hold: scoring, logging, updating stages and drafting replies. People also call this an AI sales agent. In the UK the SDR job carries more PECR risk, because it sends the first message. We recommend starting with the CRM agent for that reason.' },
   { category: 'basics', question: 'Which CRMs do you build agents for?',
     answer: 'Mostly HubSpot and Salesforce. When the brief calls for it, we also connect agents to Microsoft Dynamics 365 Sales, Zoho CRM or Pipedrive through their APIs. If your marketing runs in HubSpot and your sales team works in Salesforce, one agent can read one and update the other with a shared record ID.' },
   { category: 'basics', question: 'Do we need HubSpot Professional or Enterprise?',
-    answer: 'Not for a custom agent in most cases. It reaches HubSpot through a HubSpot app with scopes a super admin selects, and the edition you pay for decides which objects and properties exist to work with. Edition matters more for HubSpot’s own Breeze features and for moving data regions: HubSpot says paid Starter, Professional and Enterprise accounts can change data centre.' },
+    answer: 'Not for a custom agent in most cases. It reaches HubSpot through a HubSpot app with scopes a super admin selects, and the edition you pay for decides which objects and properties exist to work with. Edition matters more for HubSpot’s own AI features and for moving data regions: HubSpot says paid Starter, Professional and Enterprise accounts can change data centre.' },
 
   // ── What the agent does ──
   { category: 'jobs', question: 'Can an AI agent qualify leads in HubSpot or Salesforce?',
@@ -331,7 +332,7 @@ export default function CrmAiAgentsUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b><a href="/author/bhavesh-barot" style={{ color: 'inherit' }}>Bhavesh Barot</a></b>, Founder<br /><span>500+ businesses since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><b><a href="/author/bhavesh-barot" style={{ color: 'inherit' }}>Bhavesh Barot</a></b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />31 October 2026</div>
                 </div>
 
@@ -619,7 +620,7 @@ export default function CrmAiAgentsUKPage() {
         <section className="sec-lg dot-grid">
           <div className="wrap">
             <span className="eyebrow">Side by side</span>
-            <h2 id="crm-comparison-heading" style={{ maxWidth: 760 }}>Custom agent, HubSpot Breeze or Salesforce Agentforce, or a Zapier flow</h2>
+            <h2 id="crm-comparison-heading" style={{ maxWidth: 760 }}>Custom agent, HubSpot Agent Hub or Salesforce Agentforce, or a Zapier flow</h2>
             <p className="lead mt-4" style={{ maxWidth: 760 }}>
               All three are sensible in the right place. The question is whether the job stays inside one CRM, such
               as HubSpot Sales Hub or Salesforce Sales Cloud, or crosses into the systems your finance and service
@@ -632,7 +633,7 @@ export default function CrmAiAgentsUKPage() {
                   <tr>
                     <th>Question</th>
                     <th className="fj">Custom agent (FactoryJet)</th>
-                    <th>Breeze or Agentforce</th>
+                    <th>Agent Hub or Agentforce</th>
                     <th>Zapier or Make flow</th>
                   </tr>
                 </thead>
@@ -647,8 +648,9 @@ export default function CrmAiAgentsUKPage() {
               </table>
             </div>
             <p className="mt-6" style={{ maxWidth: 820 }}>
-              HubSpot’s Breeze page names a Customer agent, a Prospecting agent and a Data agent, and says custom
-              agents built in its agent builder consume credits. Salesforce’s UK page lists Agentforce at £1.60 per
+              HubSpot’s Agent Hub page (formerly its Breeze AI agents page) names a Customer agent, a Prospecting
+              agent and a Data agent, and says custom agents built in its agent builder consume HubSpot Credits.
+              Product names checked on hubspot.com on 30 November 2026. Salesforce’s UK page lists Agentforce at £1.60 per
               conversation, or Flex Credits at £400 per 100,000 credits; it does not say whether VAT is included and
               notes that prices can change. If your process fits those products, use them. We are glad to say so on
               the first call.

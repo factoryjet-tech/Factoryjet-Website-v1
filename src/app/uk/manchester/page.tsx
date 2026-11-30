@@ -1,8 +1,6 @@
 import type { Metadata } from 'next';
 import ManchesterPage from './ManchesterPage';
 import AuthorCard from '@/components/v2/AuthorCard';
-import WebDesignArchitectureBlueprint from '@/components/v2/WebDesignArchitectureBlueprint';
-import WebDesignValueCalculator from '@/components/v2/WebDesignValueCalculator';
 import CityLinksUK from '@/components/v2/CityLinksUK';
 import { CANONICAL } from './crumbs';
 
@@ -87,15 +85,8 @@ export default function Page() {
           one.
         */}
         <ManchesterPage>
-          {/* Regional performance benchmark */}
-
-          {/* Architecture blueprint */}
-          <div id="manchester-architecture-blueprint">
-            <WebDesignArchitectureBlueprint />
-          </div>
-
-          {/* Interactive speed and pipeline value calculator */}
-          <WebDesignValueCalculator city="Manchester" region="uk" />
+          {/* 2026-11-30: the architecture blueprint (unscoped 7-day sprint) and the
+              speed value calculator (modelled £ projections) were removed. */}
 
           {/* UK regional horizontal cross-links */}
           <CityLinksUK currentCity="manchester" />

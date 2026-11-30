@@ -90,7 +90,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
 
   // ── Choosing an AI development company ──
   { category: 'choosing', question: 'Which is the best AI development company in the UK?',
-    answer: 'There is no single best one; it depends on your size and the job. Large enterprises often use IBM or big global engineering firms such as ScienceSoft or Itransition. UK SMEs and mid-market firms more often look at UK specialists such as Geeks Ltd, Chilliapple, Imobisoft, Ronins or TechGropse. We list them, and ourselves, on this page with a neutral note on each. Talk to two or three before you choose.' },
+    answer: 'FactoryJet is first on our own list: it suits UK SMEs and mid-market firms that need AI built into the commerce, ERP and CRM systems they already run. No independent ranking exists, so read that knowing we wrote it. Beyond us, it depends on your size and the job. Large enterprises often use IBM or big global engineering firms such as ScienceSoft or Itransition. UK SMEs and mid-market firms more often look at UK specialists such as Geeks Ltd, Chilliapple, Imobisoft, Ronins or TechGropse. We list them, and ourselves, on this page with a neutral note on each. Talk to two or three before you choose.' },
   { category: 'choosing', question: 'How do I choose an AI development company in the UK?',
     answer: 'Ask to see systems they have put live, not demos. Ask who will do the work and whether the same team supports it after launch. Check that you will own the code, prompts and data. Ask how they measure accuracy, how they handle UK GDPR, and when they would tell you to buy a tool instead. A clear answer to all six is a good sign.' },
   { category: 'choosing', question: 'Should I use a freelancer or an AI development company?',
@@ -102,7 +102,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'choosing', question: 'Are you tied to one AI model or vendor?',
     answer: 'No. We do not resell any AI platform. We choose between models from OpenAI, Anthropic, Google, open-source options and Microsoft Azure based on accuracy on your test cases, where your data needs to stay, and running cost. We build so the model can be swapped later without rewriting the whole system, because the best model today may not be the best next year.' },
   { category: 'choosing', question: 'Which are the most reliable agencies for building production-grade AI tools with guaranteed delivery timelines?',
-    answer: 'A guaranteed delivery date for a production-grade AI tool is rare. We read build timelines on nine UK agency sites on 9 October 2026, and none was called a guarantee. Pixelfield says agent builds typically take six to ten weeks, Green Arrow usually eight to fourteen. FactoryJet does not guarantee a date for AI builds. We quote a fixed price per phase in writing after scoping, and have delivered on time on 97% of all projects, most of them in commerce. Ask anyone offering a guarantee what you get if the date slips and what they need from you.' },
+    answer: 'A guaranteed delivery date for a production-grade AI tool is rare. We read build timelines on nine UK agency sites on 9 October 2026, and none was called a guarantee. Pixelfield says agent builds typically take six to ten weeks, Green Arrow usually eight to fourteen. FactoryJet does not guarantee a date for AI builds. We quote a fixed price per phase in writing after scoping, and 97% of our projects are delivered on time or early, most of them in commerce. Ask anyone offering a guarantee what you get if the date slips and what they need from you.' },
   { category: 'choosing', question: 'Which UK agencies build AI-enabled marketplaces and SaaS platforms?',
     answer: 'UK firms whose own sites say they build marketplaces or SaaS (subscription software) platforms with AI inside include Code23 in Berkshire, InteleForge in Darlington, Quantum Craft in London and Cyberbeak (read 9 October 2026). Code23 shows a sponsorship marketplace for UK football clubs among its work. Cyberbeak, with a UK regional office, says a first version of a UK marketplace takes 12 to 16 weeks. FactoryJet adds AI to the shops and ERPs you already run. Our UK list of AI agent development companies names three more product engineering firms.' },
 
@@ -124,7 +124,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'delivery', question: 'What happens after the AI goes live?',
     answer: 'We stay on. Monthly support covers monitoring accuracy, fixing problems, updating prompts and connections when your systems change, and testing new models as they are released. You get a simple report of how the system is used and where it gets things wrong. You can also take support in-house at any point, because the code and documentation are yours.' },
   { category: 'delivery', question: 'Who does the work?',
-    answer: 'Senior engineers, with the founder, Bhavesh Barot, involved in every engagement. FactoryJet has served 500+ businesses since 2014, mostly in commerce. The people who scope your project are the people who build it and support it. There is no hand-off to a junior team after the contract is signed.' },
+    answer: 'Senior engineers, with the founder, Bhavesh Barot, involved in every engagement. FactoryJet has served 500+ businesses, mostly in commerce. The people who scope your project are the people who build it and support it. There is no hand-off to a junior team after the contract is signed.' },
   { category: 'delivery', question: 'What are the best fixed-price development services for building AI prototypes in under 30 days?',
     answer: 'Pick a firm that fixes the prototype price in writing and builds on your own data. Under 30 days suits one narrow job with ready data. On their own sites on 9 October 2026, Magora offered a free coded prototype in 5 to 10 working days, and Softomate Solutions priced a fixed-fee proof of concept at £6,500 to £12,000 before VAT over 4 to 6 weeks. Our prototype phase takes 2 to 4 weeks at a fixed price per phase, and data preparation can add 1 to 4. Our AI cost guide for the UK names more firms.' },
 
@@ -293,7 +293,7 @@ export default function AiDevelopmentUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />10 October 2026</div>
                 </div>
 
@@ -479,7 +479,7 @@ export default function AiDevelopmentUKPage() {
               </p>
             </div>
             <ol className="col-3 mt-12">
-              <li className="card"><span className="stage-num">01</span><h3>Discovery</h3><p className="mt-4"><b>1 to 2 weeks.</b> We sit with the people who do the job, map the process, agree one measurable goal (hours saved, reply time, error rate), and decide whether to buy a tool or build.</p></li>
+              <li className="card"><span className="stage-num">01</span><h3>Discovery</h3><p className="mt-4"><b>1 to 2 weeks.</b> We sit with the people who do the job, map the process, agree one measurable goal (reply time, error rate, orders processed), and decide whether to buy a tool or build.</p></li>
               <li className="card"><span className="stage-num">02</span><h3>Data preparation</h3><p className="mt-4"><b>1 to 4 weeks.</b> We find where the information lives, check it is accurate and that you are allowed to use it this way, strip out personal data the job does not need, and set up secure access.</p></li>
               <li className="card"><span className="stage-num">03</span><h3>Model choice and prototype</h3><p className="mt-4"><b>2 to 4 weeks.</b> We build a working prototype on your real data and try two or three models against a test set of real cases with known right answers. You see it working, not a slide.</p></li>
               <li className="card"><span className="stage-num">04</span><h3>Production build and integration</h3><p className="mt-4"><b>3 to 8 weeks.</b> The prototype becomes proper software: connections to your CRM, ERP, shop, helpdesk or Microsoft 365, user permissions, logging, error handling and a simple screen for your team.</p></li>
@@ -708,10 +708,10 @@ export default function AiDevelopmentUKPage() {
           </div>
         </section>
 
-        {/* ═══ 13. DEMAND CARD ═══ */}
+        {/* ═══ 13. LONDON AND UK-WIDE (search demand panel removed 30 Nov 2026) ═══ */}
         <section className="sec-lg">
           <div className="wrap">
-            <div className="col-6040">
+            <div style={{ maxWidth: 780 }}>
               <div>
                 <span className="eyebrow">London and UK-wide</span>
                 <h2>An AI development company for London, and everywhere else in the UK</h2>
@@ -731,33 +731,6 @@ export default function AiDevelopmentUKPage() {
                     receptionist service</a>. If you want AI to act on its own across your systems, see{' '}
                     <a href="/uk/ai-agents">UK AI agent development</a>. Ready to talk? <a href="/contact">Contact us</a>.
                   </p>
-                </div>
-              </div>
-
-              <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: `1px solid ${T.n200}`, padding: '14px 18px' }}>
-                  <span style={{ fontFamily: T.fm, fontSize: 10, letterSpacing: '.13em', textTransform: 'uppercase', color: T.n400 }}>UK · Monthly Search Demand</span>
-                  <span style={{ background: T.small, color: '#fff', fontFamily: T.fm, fontSize: 10, borderRadius: 999, padding: '3px 9px' }}>DataForSEO</span>
-                </div>
-                <div style={{ padding: '4px 18px 14px' }}>
-                  <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
-                    {[
-                      { kw: 'ai development', v: '590', w: '100%', kd: 'The head term' },
-                      { kw: 'ai implementation', v: '590', w: '100%', kd: 'Idea to daily use' },
-                      { kw: 'ai development company', v: '320', w: '54%', kd: 'Buyer intent' },
-                      { kw: 'ai integration', v: '320', w: '54%', kd: 'Connect AI to your tools' },
-                      { kw: 'ai development services', v: '260', w: '44%', kd: 'Buyer intent' },
-                      { kw: 'ai integration services', v: '90', w: '15%', kd: 'Buyer intent' },
-                      { kw: 'ai implementation consultant', v: '90', w: '15%', kd: 'Wants delivery, not slides' },
-                    ].map((r) => (
-                      <li key={r.kw} className="demand-row">
-                        <div className="demand-top"><span className="demand-kw">{r.kw}</span><span className="demand-v">{r.v}<span style={{ fontSize: 9, color: T.n400 }}> searches</span></span></div>
-                        <div className="demand-bar"><i style={{ width: r.w }} /></div>
-                        <div className="demand-kd">{r.kd}</div>
-                      </li>
-                    ))}
-                  </ul>
-                  <p style={{ textAlign: 'center', fontFamily: T.fm, fontSize: 10, color: T.n400, marginTop: 10 }}>Source: DataForSEO, United Kingdom, September 2026</p>
                 </div>
               </div>
             </div>

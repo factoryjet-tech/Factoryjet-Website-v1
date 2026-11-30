@@ -14,7 +14,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 /* /uk/document-intake-ai-agents, built 2026-10-29.
 
    Why this page exists: the US twin (/services/document-intake-ai-agents)
-   had no UK version. UK monthly searches (DataForSEO, location 2826, pulled
+   had no UK version. UK monthly searches (keyword research, location 2826, pulled
    2026-10-29): "intelligent document processing" 140, "document automation"
    90, "ai document processing" 30, "ai invoice processing" 30. The brand
    names UK finance teams already rent are far bigger: Dext 49,500, Hubdoc
@@ -104,7 +104,7 @@ const SOURCE_KEYS = Object.keys(SRC) as SrcKey[];
 /* FAQ source of truth (drives the visible FAQ and the FAQ schema).
    Question wording draws on the Google question boxes returned for
    "intelligent document processing", "hubdoc xero" and "ocr invoice
-   processing" in the United Kingdom on 2026-10-29 (DataForSEO, location
+   processing" in the United Kingdom on 2026-10-29 (keyword research, location
    2826), the related searches for "dext vs autoentry", and the questions
    UK buyers put in written briefs. */
 const FAQ_CATEGORIES = [
@@ -594,7 +594,7 @@ export default function DocumentIntakeAiAgentsUKPage() {
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 
@@ -668,7 +668,7 @@ export default function DocumentIntakeAiAgentsUKPage() {
           <div className="wrap">
             <ul className="col-4" style={{ gap: 20 }}>
               {[
-                { v: '500+', t: 'businesses served by FactoryJet since it was founded in 2014', s: 'About FactoryJet', u: '/about' },
+                { v: '500+', t: 'businesses served by FactoryJet', s: 'About FactoryJet', u: '/about' },
                 { v: '6 years', t: 'is the minimum GOV.UK sets for keeping VAT records, including every invoice you receive', s: 'GOV.UK, Keeping VAT records', u: SRC.govRecords.url },
                 { v: '2029', t: 'is when GOV.UK says mandatory e-invoicing starts for all VAT invoices', s: 'GOV.UK, e-invoicing response', u: SRC.govEinvoice.url },
                 { v: '2,000', t: 'pages is the most Microsoft’s Document Intelligence analyses in one request on its Standard tier', s: 'Microsoft Learn, service limits', u: SRC.azureLimits.url },
@@ -998,8 +998,8 @@ export default function DocumentIntakeAiAgentsUKPage() {
           <div className="wrap">
             <div className="intake-proof">
               <div>
-                <span className="eyebrow">UK work we can name</span>
-                <h2>GPSUK on Commerceflo and Sow Easy on WooCommerce with Odoo: UK systems work an intake agent depends on</h2>
+                <span className="eyebrow">Related UK work</span>
+                <h2>Related UK systems work: GPSUK on Commerceflo and Sow Easy on WooCommerce with Odoo</h2>
                 <div className="stack mt-6">
                   <p>
                     <b>GPSUK</b> supplies promotional products to UK businesses. FactoryJet built its trade
