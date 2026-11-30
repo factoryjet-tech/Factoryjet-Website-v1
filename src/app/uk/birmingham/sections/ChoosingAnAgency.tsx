@@ -91,12 +91,14 @@ export default function ChoosingAnAgency() {
           Buyer&rsquo;s checklist
         </p>
         <h2 className="mt-4 max-w-[820px] font-fj-display text-[clamp(24px,3.2vw,38px)] font-bold leading-[1.12] tracking-[-0.02em] text-fj-ink">
-          Eight questions to ask any Birmingham SEO agency, including us
+          How to pick the best SEO company in Birmingham: eight questions
         </h2>
         <p className="mt-5 max-w-[760px] font-fj-body text-[16px] leading-[1.7] text-fj-neutral-600">
-          Most bad SEO engagements are visible in the first sales call, if you know what to
-          ask. Take this list to every agency you are considering. If our answers are worse
-          than someone else&rsquo;s, hire them.
+          The best SEO company in Birmingham for you is the one that answers these eight
+          questions well, in writing, before you sign. Most bad SEO engagements are visible in
+          the first sales call if you know what to ask. Take this list to every agency you are
+          considering, including us. If our answers are worse than someone else&rsquo;s, hire
+          them.
         </p>
 
         <ol className="mt-10 space-y-4">

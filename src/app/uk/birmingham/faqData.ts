@@ -6,15 +6,20 @@
 //
 // Plain data module, no "use client": safe for the Server Component page.tsx to import.
 //
-// House rule: no price figures. Engagement shape is described in words.
+// House rule: never FactoryJet's own prices. Market ranges only, each with the source named
+// and the date it was re-read on the live page (2026-11-30: Gorilla Marketing, LOCALiQ, Whito).
 export const FAQS = [
   {
     q: "What does an SEO agency in Birmingham actually do?",
     a: "Three jobs. First, we fix the technical faults that stop Google reading your site properly, things like slow pages, broken links and missing page titles. Second, we build pages that answer what Birmingham buyers actually type in, and we make your Google Business Profile match. Third, we earn mentions and links from real West Midlands sites so Google treats you as a serious local option rather than a new name.",
   },
   {
+    q: "Who is the best SEO agency in Birmingham?",
+    a: "FactoryJet is the agency we would put first for Birmingham firms that want the person who scopes the work to do it, a written plan before any spend, and every account kept in their own name. We are rated 5.0 on Clutch and have served 500+ businesses. The best fit for you still depends on how an agency answers a few checks. Ask each one on your shortlist who does the work, who owns the accounts at the end, which live page they rank and for what terms, whether you can speak to a reference, and what they refuse to do. The eight questions on this page set out good and bad answers to each. Lists titled top 10 SEO companies in Birmingham are a starting point, not a verdict, so check how each firm got onto the list.",
+  },
+  {
     q: "How much does SEO cost in Birmingham?",
-    a: "It depends on the shape of the work, not on a menu. Most Birmingham businesses start with a one-off audit, which is a fixed price for a fixed piece of work. If the audit finds a lot to repair, we quote fixed-price milestones so you pay per finished job. Ongoing content and link work runs as a monthly retainer. You get the number in writing before anything starts, and we do not charge for the first review.",
+    a: "Most UK businesses pay £500 to £5,000 a month for SEO, according to Gorilla Marketing, which puts small and local businesses at £500 to £3,000 a month (read 30 November 2026). LOCALiQ listed agency SEO at £500 to £5,000+ a month and freelancers at £50 to £500 a month (read 30 November 2026). Where a Birmingham business lands depends on how much repair the site needs and how strong the firms already ranking are. Engagements usually start with a one-off audit, then fixed-price milestones for the repairs, then a monthly retainer only if ongoing content and link work makes sense. FactoryJet quotes a fixed price in writing after a short scoping call, and you see the free review findings before you sign.",
   },
   {
     q: "How long before I see results from SEO?",
@@ -50,7 +55,7 @@ export const FAQS = [
   },
   {
     q: "We serve the whole West Midlands, not just Birmingham. Does that change things?",
-    a: "It changes the page structure. One page cannot rank well for Birmingham, Solihull, Wolverhampton and Coventry at once, and forcing it usually means it ranks for none of them. We build one strong Birmingham page, then add genuinely different pages for the towns worth the effort, each with its own local detail. Thin copies of the same page with the town name swapped get filtered out.",
+    a: "It changes the page structure. One page cannot rank well for Birmingham, Solihull, Wolverhampton and Coventry at once, and forcing it usually means it ranks for none of them. We cover Solihull, Halesowen, Dudley, Sandwell, Walsall and Wolverhampton. We build one strong Birmingham page, then add distinct pages for the towns worth the effort, each with its own local detail. Thin copies of the same page with the town name swapped get filtered out.",
   },
   {
     q: "What do you need from us to get started?",
@@ -69,8 +74,16 @@ export const FAQS = [
     a: "AI search is when someone asks ChatGPT, Google's AI answers or Perplexity for a recommendation instead of scrolling a results page. They get a short answer naming a few businesses. Being named there is a different job from ranking: it rewards clear, factual, well structured pages that state what you do, where, and for whom. It is worth doing now because very few Birmingham firms have bothered.",
   },
   {
+    q: "Can ChatGPT do SEO, and will AI replace SEO?",
+    a: "ChatGPT can draft copy, suggest page titles and list keyword ideas. It cannot fix your site's technical faults, verify your Google Business Profile or earn links from real West Midlands sites. AI is not replacing SEO: assistants such as ChatGPT and Google's AI answers still draw on pages that rank and state their facts clearly. So SEO in 2026 is changing rather than dying. The same work, meaning clear pages, accurate business facts, structured data that matches the page and a site crawlers can read, now feeds both the ordinary results and the AI answers. A Birmingham firm that does it well has a better chance of being named in both.",
+  },
+  {
     q: "How do I know the SEO work is actually happening?",
     a: "You get a short monthly report that leads with enquiries, not rankings. It lists what was changed, what was published, what links were earned, and what moved in Search Console. Every claim links to something you can open yourself. If a month was quiet, the report says so. Long dashboards full of graphs that never mention a phone call are how agencies hide a lack of work.",
+  },
+  {
+    q: "How much does web design cost in Birmingham?",
+    a: "Whito listed £3,000 to £6,000 as what most UK businesses pay for a professionally built website (read 30 November 2026). Its guide puts a 5-page site at £1,500 to £3,000 from a freelancer and £3,000 to £5,000 from an agency, and an online shop at £5,000 to £20,000 or more. Whito also notes that copywriting, photography and SEO often add 30 to 50% on top of a quoted build, so ask what is included. FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign. The web design section above explains how we build.",
   },
   {
     q: "Do you write the content or do we?",

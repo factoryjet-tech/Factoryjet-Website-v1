@@ -8,11 +8,34 @@ import '../ai-agents/ai-agents.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/ai-receptionist';
-const UPDATED = '2026-10-21';
-const TITLE = 'AI Receptionist UK | Built Into Your Systems | FactoryJet';
-const H1 = 'AI Receptionist UK: Answers Every Call, Books Into Your Diary, Hands Over When It Matters';
+const UPDATED = '2026-11-30';
+const TITLE = 'AI Receptionist UK | 24/7 AI Phone Answering | FactoryJet';
+const H1 = 'AI Receptionist UK: 24/7 AI Phone Answering That Books Your Diary and Hands Over When It Matters';
 const DESCRIPTION =
-  'A custom AI receptionist for UK businesses: answers calls 24/7, books into your diary and hands urgent calls to a person. Built, supported and owned by you.';
+  'A custom AI receptionist for UK businesses. It answers calls 24/7, books into your diary, keeps your number and passes urgent calls to a person. Hear a real test call first.';
+
+/* Real test call, recorded 30 Nov 2026 on a live FactoryJet voice agent built
+   for a fictional clinic. File: public/media/ai-receptionist/ (88 s). The
+   caller's mobile is in Ofcom's 07700 900xxx range reserved for drama. The
+   transcript below is copied word for word from transcript.txt. */
+const DEMO_AUDIO = '/media/ai-receptionist/ai-receptionist-test-call.mp3';
+const DEMO_TRANSCRIPT: { who: 'Receptionist' | 'Caller'; line: string }[] = [
+  { who: 'Receptionist', line: 'Welcome to Wren Street Physiotherapy, I’m the AI assistant. How can I help you today?' },
+  { who: 'Caller', line: 'Hi, I’ve got a sore lower back from lifting boxes last week and I’m looking to book an appointment. How much does a first appointment cost?' },
+  { who: 'Receptionist', line: 'An initial assessment and treatment is £65 for 45 minutes. Would you like to book one?' },
+  { who: 'Caller', line: 'Yeah that sounds alright. What are your opening hours though, I work until six so I’d need something in the evening?' },
+  { who: 'Receptionist', line: 'We’re open Monday to Friday, 8 am to 8 pm, so evenings are no problem. Shall I find you some available slots?' },
+  { who: 'Caller', line: 'Perfect, that works for me. Yeah go on then, what have you got available this week in the evenings?' },
+  { who: 'Receptionist', line: 'I have Thursday 3rd December at 6:30 pm, or Friday 4th December at 5:45 pm. Which suits you?' },
+  { who: 'Caller', line: 'Thursday at half six works great for me. Can I book that in please?' },
+  { who: 'Receptionist', line: 'Of course. Can I take your name please?' },
+  { who: 'Caller', line: 'It’s James Holloway.' },
+  { who: 'Receptionist', line: 'Thanks James. And can I take your mobile number?' },
+  { who: 'Caller', line: 'Yeah it’s 07700 900461.' },
+  { who: 'Receptionist', line: 'You’re booked for Thursday 3rd December at 6:30 pm. I’ve sent a confirmation text to your mobile. Is there anything else I can help with?' },
+  { who: 'Caller', line: 'Brilliant, thanks for that. One more thing though, I’ve got health insurance and I reckon it might cover physio. Can someone help me work out how to claim it?' },
+  { who: 'Receptionist', line: 'I’m putting you through to the team now, and they can already see your details. Goodbye James!' },
+];
 
 /* Design tokens, copied by value from ../ai-agents/ai-agents.css so inline
    styles stay on-system without CSS custom property references in this file. */
@@ -57,16 +80,31 @@ const SRC_ICO_AI =
 const SRC_OFCOM =
   'https://www.ofcom.org.uk/phones-and-broadband/switching-provider/switching-landline';
 
-/* ─── Dental and GP section, each read on 2026-10-21 ─────────────────── */
-// The VoIP Shop, AI receptionist for GP clinics: Premium £30 a month (50 calls),
-// Ultimate £120 (200 calls), extra calls £0.30, "Prices exclude VAT"; transfers
-// to a live person carry additional fees on both plans; lists EMIS Web,
-// SystmOne and Vision.
+/* ─── Dental and GP section; vendor prices re-read on 2026-11-30 ──────── */
+// The VoIP Shop, AI receptionist for GP clinics (re-read 30 Nov 2026): Premium
+// £30 a month "Includes 100 minutes", Ultimate £120 "Includes 450 minutes",
+// "additional minutes £0.30 per minute", "Prices exclude VAT"; transfer to a
+// live agent now listed as an included feature. Lists EMIS Web, SystmOne, Vision
+// (read 21 Oct 2026).
 const SRC_VOIPSHOP_GP = 'https://www.thevoipshop.co.uk/ai-receptionist-for-gp-clinics';
-// Softomate, AI receptionist for dental practices (published 25 June 2026,
-// updated 1 October 2026): "A focused Softomate setup starts from £2,000 plus
-// care from £99 per month"; calls, numbers and AI usage extra.
+// Softomate, AI receptionist for dental practices (updated 1 October 2026,
+// re-read 30 Nov 2026): "from £2,000 one-off", "Monthly care from £99/month";
+// "numbers, calls, messages, AI and paid add-ons are extra"; "Prices exclude VAT".
 const SRC_SOFTOMATE_DENTAL = 'https://www.softomatesolutions.com/blog/ai-receptionist-dental-practices-london-uk/';
+
+/* ─── Cost section, each read on 2026-11-30 ───────────────────────────── */
+// Moneypenny AI receptionist page: "From £49 a month"; FAQ "Plans start from
+// £49 a month". (Its schema says 25 GBP; we quote the visible £49.)
+const SRC_MONEYPENNY_AI = 'https://www.moneypenny.com/uk/ai-receptionist/';
+// Fasthosts AI Receptionist packages: Lite £39/month (30 calls, then £0.49 a
+// call), Plus £69 (100 calls, then £0.39), Unlimited £99; no minimum contract.
+// The page's VAT line is garbled, so we do not state a VAT basis.
+const SRC_FASTHOSTS_PACKAGES = 'https://www.fasthosts.co.uk/package-selection/ai-receptionist';
+// Fasthosts guide "How much does an AI receptionist cost?" (updated 9 Jul 2026):
+// entry-level "£30 to £100 a month"; advanced "£100 to £500 a month"; enterprise or custom
+// "£500 to £4,000+ setup plus monthly fees"; traditional answering service
+// "£50 to £200+ a month". A vendor's own guide; quoted as such.
+const SRC_FASTHOSTS_COST_GUIDE = 'https://www.fasthosts.co.uk/blog/how-much-does-an-ai-receptionist-cost/';
 // NHS Herefordshire and Worcestershire, urgent dental care: out of hours "call
 // 111 for a referral"; A&E or 999 for heavy bleeding that won't stop, severe
 // swelling that affects breathing or vision, serious facial injuries, loss of
@@ -99,8 +137,8 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'In the UK, a virtual receptionist usually means a real person in a call centre who answers your phone using a script, and takes a message or transfers the call. An AI receptionist is software that answers instead of a person. It is available at any hour and can book directly into your systems. A virtual receptionist brings human warmth but usually cannot see your diary or act inside your software.' },
 
   // ── Choosing the right option ──
-  { category: 'choosing', question: 'Which AI receptionist service is the best in the UK?',
-    answer: 'FactoryJet is first on our own list: it suits businesses that need the receptionist wired into their own booking system, CRM and escalation rules. Read that knowing we wrote it. The right choice depends on your calls and your systems. Off-the-shelf apps such as ARROW, AI Answerphone, IONOS and Fasthosts suit simple message-taking. Answering companies such as Moneypenny, Answer and Perfect Reception offer people, AI, or both. We list several options further up this page.' },
+  { category: 'choosing', question: 'Who is the best AI receptionist provider in the UK?',
+    answer: 'FactoryJet is first on our own list for custom builds wired into your booking system, CRM and handover rules, and you can hear a real test call on this page. Read that knowing we wrote it. For simple message-taking, a rentable app such as Fasthosts, ARROW, AI Answerphone or IONOS may suit you better. Answering companies such as Moneypenny, Answer and Perfect Reception offer people, AI, or both. Judge any provider on four things: does it book into your own system, can you hear it on your call types, how does it hand over to a person, and who owns the setup.' },
   { category: 'choosing', question: 'What is the best AI receptionist for a small business?',
     answer: 'For a sole trader or very small team whose calls are mainly “take a message and text me”, a low-cost off-the-shelf app is often the best choice, and we will tell you that. Once you need real bookings in your own system, different handling for different call types, or a clean handover to named staff, a custom AI receptionist for small business use becomes worth it.' },
   { category: 'choosing', question: 'Is there a free AI receptionist?',
@@ -111,8 +149,16 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'An AI receptionist is one kind of AI voice agent. A voice agent is any AI that holds a spoken conversation and takes actions, such as confirming orders, chasing payments or qualifying leads. An AI receptionist is a voice agent focused on incoming calls to your front desk. We build both, and the same engineering sits underneath, which is why our receptionists connect so tightly to your systems.' },
 
   // ── Setup, phone lines & cost ──
-  { category: 'setup', question: 'How much does an AI receptionist cost?',
-    answer: 'It depends on scope. The main drivers are how many call types it handles, how many systems it connects to, how many locations or phone lines are involved, how many calls it takes each month (which sets the usage cost of the voice and AI services), and whether you want ongoing support. We scope after a free first call and quote a fixed price for the build, with monthly support shown separately.' },
+  { category: 'setup', question: 'How much does an AI receptionist cost in the UK per month?',
+    answer: 'Self-serve AI receptionist apps in the UK list roughly £30 to £120 a month: on 30 November 2026 Fasthosts listed £39, £69 and £99 plans, Moneypenny listed AI plans from £49, and The VoIP Shop listed £30 and £120 before VAT. Managed builds add a setup fee; Softomate listed setup from £2,000 plus care from £99 a month. For a custom build, FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign. Scope moves with call types, systems connected, lines and call volume.' },
+  { category: 'setup', question: 'Is an AI receptionist cheaper than a call answering service?',
+    answer: 'They charge in different ways, so compare the pricing model against your call pattern. AI apps charge a flat monthly fee with a call or minute bundle, then a per-call or per-minute rate. Answering services charge a monthly plan or by the call. A custom build is a fixed build price plus usage you pay the voice and AI providers directly. Fasthosts’ own cost guide (updated 9 July 2026) puts traditional answering services at £50 to £200+ a month.' },
+  { category: 'setup', question: 'Can I hear an AI receptionist answer a call before I buy?',
+    answer: 'Yes. Near the top of this page there is a real 1 minute 28 second test call to an AI receptionist we built for a fictional physiotherapy clinic, with the full transcript. It answers a price question and an opening hours question, books an evening slot, sends a confirmation text and hands an insurance question to the team. Before you sign, we run a demo on your own call types.' },
+  { category: 'setup', question: 'Can it text the caller or send a WhatsApp after the call?',
+    answer: 'Yes. In the test call on this page, the receptionist books the slot and sends a confirmation text straight away. A build can send a text or a WhatsApp message with booking details, directions or a link to a form, where the caller agrees to receive it. For a full AI agent on your WhatsApp number, see our WhatsApp AI agents page.' },
+  { category: 'setup', question: 'How do I make my own AI receptionist?',
+    answer: 'For a simple do-it-yourself setup: pick an AI receptionist app, write your greeting and the answers to your common questions, set transfer rules for calls it should pass on, then forward your number to it, starting with after-hours calls. That covers message-taking well. Build instead when calls must book into your own practice or job system, follow rules only your business knows, or cover several sites.' },
   // Buyer question "cost of a gp receptionist uk" (9 Oct 2026 run). Figures match
   // /blog/ai-cost-uk-2026 and were re-read on 9 Oct 2026: NHS Employers pay scales
   // 2026/27 (bands 2 and 3), NHS Health Careers (receptionists typically band 2 or 3),
@@ -144,7 +190,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'rules', question: 'Can a dental practice use an AI receptionist?',
     answer: 'Yes, for the admin calls: new patient enquiries, check-up and hygienist bookings, cancellations, fees and opening hours. It must never assess pain or swelling. One NHS trust’s urgent dental page sends heavy bleeding, swelling that affects breathing or vision, and serious facial injuries to A&E or 999, and out-of-hours urgent care to NHS 111. The receptionist reads out those routes and passes the call to the team. Read on 21 October 2026.' },
   { category: 'rules', question: 'Can a GP surgery use an AI receptionist?',
-    answer: 'For admin calls, yes: booking and changing appointments, repeat prescription requests, test result call-backs and opening hours. Clinical triage stays with the practice’s own care navigation rules and its clinicians. On 21 October 2026 The VoIP Shop listed GP clinic plans at £30 a month for 50 calls and £120 for 200, extra calls £0.30, before VAT, with transfers to a person charged on top. Check it connects to your clinical system, such as EMIS Web or SystmOne.' },
+    answer: 'For admin calls, yes: booking and changing appointments, repeat prescription requests, test result call-backs and opening hours. Clinical triage stays with the practice’s own care navigation rules and its clinicians. On 30 November 2026 The VoIP Shop listed GP clinic plans at £30 a month with 100 minutes and £120 with 450 minutes, extra minutes £0.30, before VAT, with transfer to a live agent included. Check it connects to your clinical system, such as EMIS Web or SystmOne.' },
   { category: 'rules', question: 'What calls should an AI receptionist never handle?',
     answer: 'Anything involving clinical advice, legal advice, emergencies, safeguarding concerns, complaints that need a real apology, or decisions that affect someone’s money or rights. For those, the AI’s only job is to recognise the situation quickly and get the caller to a person. For a medical or dental practice, that means urgent symptoms are routed straight to staff or to NHS 111 or 999 guidance you approve.' },
   { category: 'rules', question: 'Where is the call data stored?',
@@ -285,8 +331,8 @@ export default function AiReceptionistUKPage() {
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  FactoryJet builds a custom AI receptionist for UK businesses. It answers your phone day and night,
-                  works out what each caller needs, answers routine questions, books appointments straight into your
+                  FactoryJet builds a custom AI receptionist for UK businesses: AI call answering that picks up day
+                  and night, works out what each caller needs, answers routine questions, books appointments straight into your
                   diary or booking system, takes clear messages, and passes urgent or sensitive calls to the right
                   person. We design it around your calls, support it after launch, and you own it.
                 </p>
@@ -294,7 +340,7 @@ export default function AiReceptionistUKPage() {
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
                   <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
-                  <div className="upd">Last updated<br />21 October 2026</div>
+                  <div className="upd">Last updated<br />30 November 2026</div>
                 </div>
 
                 <div className="mt-6" style={{ maxWidth: 560 }}>
@@ -319,6 +365,57 @@ export default function AiReceptionistUKPage() {
                     <div className="scorecard-val" style={{ color: T.green, fontSize: 15 }}>To a person</div>
                   </div>
                 </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ═══ 1b. REAL TEST CALL (added 2026-11-30) ═══ */}
+        <section className="sec" id="test-call">
+          <div className="wrap">
+            <div className="col-6040">
+              <div>
+                <span className="eyebrow">Listen before you decide</span>
+                <h2>Hear our AI receptionist take a call</h2>
+                <p className="lead mt-4" style={{ maxWidth: 560 }}>
+                  A real test call to an AI receptionist we built for a fictional physiotherapy clinic. The voice agent
+                  is live; the clinic and caller are made up.
+                </p>
+                <ul className="scope-list mt-6" style={{ maxWidth: 560 }}>
+                  <li><b>Answers a price and an opening hours question</b> from answers the clinic approved.</li>
+                  <li><b>Books an evening slot</b> after offering two real times, then confirms by text.</li>
+                  <li><b>Hands over</b> an insurance question it has no approved answer for, with the caller&rsquo;s details passed to the team.</li>
+                </ul>
+                <p className="mt-6" style={{ maxWidth: 560 }}>
+                  Your version uses your answers, your diary and your handover rules. Before you sign, we run the same
+                  kind of demo on your own call types. Prices for the wider market are in the{' '}
+                  <a href="#cost" style={srcLink}>UK cost section</a> below.
+                </p>
+              </div>
+              <div className="card card-top-orange">
+                <span className="eyebrow">Test call, 1 min 28 s</span>
+                <audio controls preload="none" src={DEMO_AUDIO} style={{ width: '100%', marginTop: 12 }}>
+                  <a href={DEMO_AUDIO}>Download the test call (MP3)</a>
+                </audio>
+                <details className="faq-item mt-6">
+                  <summary>
+                    <span className="q-text">Read the full transcript</span>
+                    <span className="chevron">
+                      <svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 5L7 9L11 5" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                    </span>
+                  </summary>
+                  <div className="faq-ans">
+                    {DEMO_TRANSCRIPT.map((t, i) => (
+                      <p key={i} style={{ marginTop: i === 0 ? 0 : 10 }}>
+                        <b style={{ color: t.who === 'Receptionist' ? T.orange : T.ink }}>{t.who === 'Receptionist' ? 'AI receptionist' : 'Caller'}:</b>{' '}{t.line}
+                      </p>
+                    ))}
+                  </div>
+                </details>
+                <p style={srcNote}>
+                  Recorded 30 November 2026. Wren Street Physiotherapy, its prices and the caller are fictional; the
+                  mobile number is from Ofcom&rsquo;s range set aside for drama.
+                </p>
               </div>
             </div>
           </div>
@@ -452,7 +549,7 @@ export default function AiReceptionistUKPage() {
         <section className="sec-lg dot-grid">
           <div className="wrap">
             <span className="eyebrow">Side by side</span>
-            <h2 style={{ maxWidth: 820 }}>Human receptionist vs answering service vs AI app vs a custom AI receptionist</h2>
+            <h2 style={{ maxWidth: 820 }}>Custom AI receptionist vs AI phone answering service vs human receptionist</h2>
             <p className="lead mt-4" style={{ maxWidth: 760 }}>
               Four common ways UK businesses handle the phone. Each is the right answer for someone. This compares
               them on what actually changes day to day, not on price.
@@ -734,8 +831,8 @@ export default function AiReceptionistUKPage() {
             <div style={{ maxWidth: 820 }} className="mt-10">
               <h3>What practice-ready AI receptionists list, as read on 21 October 2026</h3>
               <ul className="scope-list mt-4">
-                <li><b>The VoIP Shop, AI receptionist for GP clinics.</b> Premium £30 a month with 50 calls, Ultimate £120 a month with 200 calls, extra calls £0.30 each, prices before VAT. Transfers to a live person cost extra on both plans. It lists EMIS Web, SystmOne and Vision.</li>
-                <li><b>Softomate, AI receptionist for dental practices.</b> Set-up from £2,000 and care from £99 a month, with calls, numbers and AI usage charged on top. It names Software of Excellence, Dentally, Exact, R4+ and iSmile as the main UK practice platforms and tells buyers to see a demonstration on their own system.</li>
+                <li><b>The VoIP Shop, AI receptionist for GP clinics.</b> Premium £30 a month with 100 minutes, Ultimate £120 a month with 450 minutes, extra minutes £0.30 each, prices before VAT. Transfer to a live agent is listed on both plans (prices read 30 November 2026). It lists EMIS Web, SystmOne and Vision.</li>
+                <li><b>Softomate, AI receptionist for dental practices.</b> Set-up from £2,000 one-off and care from £99 a month, with numbers, calls, messages and AI usage charged on top, before VAT (read 30 November 2026). It names Software of Excellence, Dentally, Exact, R4+ and iSmile as the main UK practice platforms and tells buyers to see a demonstration on their own system.</li>
               </ul>
               <p className="mt-4">
                 Health information about a caller is special category data under UK GDPR, so a practice should
@@ -745,11 +842,67 @@ export default function AiReceptionistUKPage() {
               </p>
             </div>
             <p style={srcNote}>
-              Sources, read on 21 October 2026:{' '}
+              Sources: vendor prices re-read on 30 November 2026, NHS page read on 21 October 2026:{' '}
               <a href={SRC_VOIPSHOP_GP} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>The VoIP Shop, AI receptionist for GP clinics</a>;{' '}
               <a href={SRC_SOFTOMATE_DENTAL} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Softomate, AI receptionist for dental practices (updated 1 October 2026)</a>;{' '}
               <a href={SRC_NHS_DENTAL} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>NHS Herefordshire and Worcestershire, urgent dental care</a>.
               Vendor prices are each vendor&rsquo;s own list prices. We are not clinicians or lawyers: your clinical lead approves every handover rule.
+            </p>
+          </div>
+        </section>
+
+        {/* ═══ 11c. UK COST (added 2026-11-30; every figure re-read that day) ═══ */}
+        <section className="sec-lg" id="cost">
+          <div className="wrap">
+            <div style={{ maxWidth: 820 }}>
+              <span className="eyebrow">Market prices, sourced</span>
+              <h2>What an AI receptionist costs in the UK</h2>
+              <div className="def mt-6" data-speakable="true">
+                <span className="lab">The short answer</span>
+                <p>
+                  Self-serve AI receptionist apps in the UK list from about £30 to £120 a month, usually with a call
+                  or minute bundle. Managed builds add a one-off setup fee, often £2,000 or more, plus monthly care.
+                  Custom builds wired into your own booking system are quoted per scope. All figures below were read
+                  on the vendors&rsquo; own pages on 30 November 2026.
+                </p>
+              </div>
+            </div>
+            <div className="card mt-8" style={{ padding: 0, overflowX: 'auto' }}>
+              <table className="cmp-table" style={{ minWidth: 680 }}>
+                <thead>
+                  <tr>
+                    <th>Option</th>
+                    <th>What the source lists</th>
+                    <th>What usually costs extra</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td className="feat">Fasthosts AI Receptionist (self-serve app)</td><td>£39 a month (30 calls), £69 (100 calls), £99 (unlimited calls); no minimum contract</td><td>£0.49 or £0.39 a call above the bundle</td></tr>
+                  <tr><td className="feat">Moneypenny AI receptionist</td><td>Plans from £49 a month</td><td>Priced to what you need; ask for a quote</td></tr>
+                  <tr><td className="feat">The VoIP Shop, GP clinics (self-serve app)</td><td>£30 a month (100 minutes), £120 (450 minutes), before VAT</td><td>£0.30 a minute above the bundle</td></tr>
+                  <tr><td className="feat">Softomate, dental practices (managed setup)</td><td>Setup from £2,000 one-off, care from £99 a month, before VAT</td><td>Numbers, calls, messages, AI usage and add-ons</td></tr>
+                  <tr><td className="feat">Fasthosts cost guide (market view)</td><td>Entry-level £30 to £100 a month; advanced with booking and integrations £100 to £500; custom £500 to £4,000+ setup plus monthly fees</td><td>A vendor&rsquo;s own guide, updated 9 July 2026</td></tr>
+                  <tr><td className="feat">Custom AI receptionist (FactoryJet)</td><td>Fixed price in writing after a short scoping call; working demo before you sign</td><td>Voice and AI usage, paid by you directly to the providers</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="stack mt-8" style={{ maxWidth: 760 }}>
+              <p>
+                The apps are priced for message-taking and simple bookings into calendars they support. The price climbs
+                with what the receptionist has to do: how many call types, how many systems it reads and writes, how
+                many lines or sites, and how many calls a month. FactoryJet does not publish a price list, because two
+                clinics with the same call volume can need very different builds. You get a fixed quote for your scope
+                and hear it handle your call types before you commit.
+              </p>
+            </div>
+            <p style={srcNote}>
+              Sources, read on 30 November 2026:{' '}
+              <a href={SRC_FASTHOSTS_PACKAGES} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Fasthosts AI Receptionist packages</a>;{' '}
+              <a href={SRC_MONEYPENNY_AI} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Moneypenny AI receptionist</a>;{' '}
+              <a href={SRC_VOIPSHOP_GP} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>The VoIP Shop, AI receptionist for GP clinics</a>;{' '}
+              <a href={SRC_SOFTOMATE_DENTAL} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Softomate, AI receptionist for dental practices</a>;{' '}
+              <a href={SRC_FASTHOSTS_COST_GUIDE} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Fasthosts, how much does an AI receptionist cost?</a>.
+              Each is the vendor&rsquo;s own list price; check the live page before you buy.
             </p>
           </div>
         </section>
@@ -788,7 +941,7 @@ export default function AiReceptionistUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 760 }}>
               <span className="eyebrow">The honest comparison</span>
-              <h2>UK AI receptionist and call answering providers worth knowing</h2>
+              <h2>Best AI receptionist options for UK firms, by fit</h2>
               <p className="lead mt-4">
                 We are one option, not the only one. These UK providers show up when people search for an AI
                 receptionist in the UK or ask AI assistants for one. They range from self-serve apps to answering

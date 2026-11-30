@@ -32,7 +32,35 @@ export const SOURCES = {
     href: 'https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025',
     label: 'ONS, UK Business: activity, size and location, 2025',
   },
+  // 2026-11-30: Leeds local authority (E08000035), 2026 reference year, read
+  // live from the Nomis API (dataset NM_141_1) on 30 Nov 2026. Totals: 35,980
+  // local units; 29,020 employ 0 to 9 people (80.7 per cent); 250 employ 250+.
+  nomisLeeds: {
+    href: 'https://www.nomisweb.co.uk/datasets/idbrlu',
+    label: 'ONS, UK Business Counts: local units by employment size band, Leeds, 2026 (Nomis)',
+  },
+  // UK price sources, each figure re-read on the live page on 30 Nov 2026.
+  loudCrowd: {
+    href: 'https://www.loudcrowd.agency/blog/how-much-does-seo-cost-per-month-uk/',
+    label: 'Loud Crowd, How much does SEO cost per month in the UK (8 September 2026)',
+  },
+  ibix: {
+    href: 'https://ibixagency.com/blog-seo-cost-uk',
+    label: 'IBIX Agency, SEO cost UK (updated 29 July 2026)',
+  },
+  irvale: {
+    href: 'https://www.irvale.com/blog/uk-website-pricing-report-2026',
+    label: 'Irvale, The 2026 UK Website Pricing Report (30 June 2026)',
+  },
 } as const
+
+/* ── Leeds business register, rendered in the market section. Read live from
+ *    Nomis on 2026-11-30 (see SOURCES.nomisLeeds). ─────────────────────────── */
+export const LEEDS_BUSINESS_STATS: { display: string; label: string }[] = [
+  { display: '35,980', label: 'business sites in Leeds on the ONS business register (2026)' },
+  { display: '29,020', label: 'of them employ fewer than ten people, about 4 in 5' },
+  { display: '250', label: 'employ 250 people or more' },
+]
 
 /* ── What the retainer actually produces ──────────────────────────────────── */
 export interface WorkGroup {
@@ -43,7 +71,7 @@ export interface WorkGroup {
 
 export const WORK_GROUPS: WorkGroup[] = [
   {
-    title: 'Technical SEO',
+    title: 'Technical SEO for Leeds sites',
     note: 'The plumbing. If this is broken, nothing else you pay for can work.',
     items: [
       'Full crawl of every URL, with the errors ranked by how much traffic they cost',
@@ -109,7 +137,7 @@ export const WORK_GROUPS: WorkGroup[] = [
     ],
   },
   {
-    title: 'AI search visibility',
+    title: 'AI SEO for Leeds businesses',
     note: 'Being quotable when someone asks an assistant instead of typing a keyword.',
     items: [
       'Crawler access checked for the AI bots that read pages to answer questions',
@@ -206,7 +234,7 @@ export const TIMELINE_ROWS: { change: string; when: string }[] = [
 
 /* ── Scope boundaries ─────────────────────────────────────────────────────── */
 export const INCLUDED: string[] = [
-  'A named senior person doing the work, not an account handler passing it on',
+  'A named senior SEO consultant doing the work, not an account handler passing it on',
   'Every account in your name, including Analytics, Search Console and your Google Business Profile',
   'A written scope agreed before the first invoice',
   'Monthly reporting you can read without a glossary',
@@ -248,7 +276,7 @@ export interface Sector {
 export const SECTORS: Sector[] = [
   {
     name: 'Financial and professional services',
-    note: 'Leeds is the largest financial centre in the UK outside London, and HSBC UK moving its head office here brought a further 2,500 jobs. Search buyers in this sector check credentials before they enquire, so people pages, regulatory detail and case evidence do more work than a clever headline.',
+    note: 'Banks, insurers, accountants and advisory firms make up a large share of city-centre employers. Search buyers in this sector check credentials before they enquire, so people pages, regulatory detail and case evidence do more work than a clever headline.',
   },
   {
     name: 'Legal services',
@@ -260,7 +288,7 @@ export const SECTORS: Sector[] = [
   },
   {
     name: 'Digital and technology',
-    note: 'Around 12,000 tech jobs sit in the city and the sector keeps growing. These buyers read documentation, compare in detail, and rarely convert on a first visit, so the content has to hold up under scrutiny.',
+    note: 'Software, data and digital firms sell to buyers who read documentation, compare in detail, and rarely convert on a first visit. The content has to hold up under scrutiny, and vague claims lose the sale.',
   },
   {
     name: 'Health and care',
@@ -311,6 +339,33 @@ export const NEARBY: string[] = [
   'Selby',
 ]
 
+/* ── Web design in Leeds. One section, per Bhavesh's decision 5 (30 Nov 2026):
+ *    "web design leeds" is 880 searches a month, but no child page until this
+ *    page moves. The 7-day line keeps its scope (up to 5 pages). ─────────── */
+export const WEB_DESIGN_ITEMS: { title: string; note: string }[] = [
+  {
+    title: 'Business websites',
+    note: 'A business website of up to 5 pages can go live in under 7 days. Larger sites get a phased timeline after scoping.',
+  },
+  {
+    title: 'Rebuilds that keep your rankings',
+    note: 'Every indexed URL is mapped before the build, redirects are single hop, and Search Console is watched daily after launch.',
+  },
+  {
+    title: 'Online stores',
+    note: 'Shopify and WooCommerce builds, with product and category pages set up for search from day one.',
+  },
+  {
+    title: 'Yours to keep',
+    note: 'You own the code, the domain and the hosting account. You edit the content yourself, with no subscription to us.',
+  },
+]
+
+export const WEB_DESIGN_COSTS: { who: string; range: string }[] = [
+  { who: 'Freelance designer, simple small business site', range: '£800 to £3,000' },
+  { who: 'Web design agency, standard build', range: '£2,500 to £10,000' },
+]
+
 /* ── FAQs. 25 questions, written the way a business owner asks them. ───────
  * page.tsx maps THIS array into FAQPage JSON-LD. Do not create a second copy.
  */
@@ -325,8 +380,12 @@ export const FAQS: Faq[] = [
     a: 'Three things, in this order. It fixes the technical faults stopping Google reading your site properly. It improves the pages closest to a sale, so they answer the question people search. Then it earns links and mentions from other sites, which is the slow part. Anything that does not fall into one of those three buckets is usually filler.',
   },
   {
-    q: 'How much does SEO cost in Leeds?',
-    a: 'It depends on how many pages you have, how competitive your terms are and how much is already broken. We scope it on a short call and send a written proposal before any work starts. Most engagements run either as a one-off audit with a fix list you can hand to anyone, or as a monthly retainer. You will know the full figure before you commit to anything.',
+    q: 'How much does SEO cost per month in Leeds?',
+    a: 'Loud Crowd listed UK SEO retainers at about £300 to £5,000 a month, with £500 to £1,000 for a small business competing in one town and £1,000 to £2,500 across a county or sector (read 30 November 2026). IBIX Agency listed £500 to £1,000 a month as a small agency\'s entry retainer (read 30 November 2026). These are UK figures; we found no Leeds-only survey. FactoryJet does not publish a rate card. You get a fixed price per agreed scope, in writing, after a short call.',
+  },
+  {
+    q: 'Who is the best SEO agency in Leeds?',
+    a: 'The best SEO agency for a Leeds business is one that shows rankings you can check today, names who does the work, lets you leave month to month and keeps every account in your name. FactoryJet is our answer: rated 5.0 on Clutch, 500+ businesses served and 97% delivered on time or early. Whoever you shortlist, us included, ask which live search terms they rank clients for, who writes the pages, where their links come from and how much notice you have to give.',
   },
   {
     q: 'How long before I see results?',
@@ -337,8 +396,8 @@ export const FAQS: Faq[] = [
     a: 'No, and neither can anyone else. Google is clear that there are no secrets that will automatically rank a site first. What we can commit to is the work itself: what gets done, when it gets done, and what we expect it to move. If an agency offers you a guaranteed position, ask them what happens contractually when it does not happen.',
   },
   {
-    q: 'Do I actually need a Leeds agency, or does location not matter?',
-    a: 'For the work itself, location does not matter. Nobody needs to be in the room to fix a canonical tag. What matters is whether the team understands your market and replies when you need them. Where local knowledge does help is area pages and local link building, because knowing that Wetherby and Morley are different markets stops you writing one page for both.',
+    q: 'Do I need a local SEO agency in Leeds, or can a remote team do it?',
+    a: 'A remote team can do it, and FactoryJet works remotely. For the work itself, location does not matter. Nobody needs to be in the room to fix a canonical tag. What matters is whether the team understands your market and replies when you need them. Where local knowledge does help is area pages and local link building, because knowing that Wetherby and Morley are different markets stops you writing one page for both.',
   },
   {
     q: 'We already show up on Google Maps. Do we still need SEO?',
@@ -397,16 +456,20 @@ export const FAQS: Faq[] = [
     a: 'Almost always no. Google does not cold-call small businesses to sell listing fixes. These calls usually push a paid service for something you can do yourself in your Google Business Profile, or they are trying to get access to your account. Do not give anyone access over the phone. Check the profile yourself while you are on the call.',
   },
   {
-    q: 'What is AI search and does it change what SEO means?',
-    a: 'It means people ask ChatGPT, Gemini or Google AI Overviews a question instead of typing keywords, and get an answer with a few sources. The honest position is that it is mostly ordinary good SEO plus being easy to quote: clear structure, plain answers, facts stated with a date. Anyone selling it as a separate secret discipline is overselling.',
+    q: 'Do you offer AI SEO (GEO) for Leeds businesses?',
+    a: 'Yes. AI SEO, also called GEO, means getting your business named when a Leeds buyer asks ChatGPT, Gemini or Google AI Overviews which firm to use. Most of it is ordinary good SEO plus pages a machine can quote: clear structure, direct answers and facts stated with a date. Each month we check which questions those assistants answer for your sector and whether you are named. Nobody can guarantee a mention, and anyone selling it as a secret discipline is overselling.',
   },
   {
-    q: 'Our traffic dropped after a redesign. Can you fix it?',
-    a: 'Usually yes, and this is one of the more fixable problems. It is nearly always the redirect map: old URLs pointing nowhere, or chained through two or three hops. We map every URL that used to have traffic against where it went, repair the gaps, and watch Search Console daily until coverage recovers. Speed matters, so bring it to us early.',
+    q: 'Our traffic dropped after a redesign or site migration. Can an SEO audit fix it?',
+    a: 'Usually yes, and this is one of the more fixable problems. An SEO audit finds the cause. It is nearly always the redirect map: old URLs pointing nowhere, or chained through two or three hops. We map every URL that used to have traffic against where it went, repair the gaps, and watch Search Console daily until coverage recovers. Speed matters, so bring it to us early.',
   },
   {
-    q: 'Do you work with online shops in Leeds?',
+    q: 'Do you offer ecommerce SEO in Leeds?',
     a: 'Yes. E-commerce SEO is a different job from a brochure site because the problems live in category pages, filters and product URLs rather than in blog posts. We work on Shopify, WooCommerce and headless setups. The first thing we usually look at is how many near-duplicate URLs your filters are generating.',
+  },
+  {
+    q: 'How much does a website cost in Leeds?',
+    a: 'Irvale\'s 2026 UK pricing report listed £800 to £3,000 for a simple small business site from a freelance designer and £2,500 to £10,000 for a standard agency build, both citing Duport (read 30 November 2026). Online stores and sites that connect to your stock or accounts systems cost more. FactoryJet quotes a fixed price in writing after a short scoping call, and shows you a working demo before you sign.',
   },
   {
     q: 'What do you need from us each month?',
@@ -426,12 +489,6 @@ export const FAQS: Faq[] = [
  *    /uk/shopify-development all link to this page, so the page has to answer
  *    those visitors too rather than pretending it only does search. ──────── */
 export const OTHER_SERVICES: { name: string; note: string; href: string; cta: string }[] = [
-  {
-    name: 'Website builds and rebuilds',
-    note: 'Fast, custom sites rather than a theme you spend a year fighting. Built so the search work has something solid to stand on: clean markup, sensible URLs and pages that load quickly on a phone in a car park.',
-    href: '/uk/web-design',
-    cta: 'Web design in the UK',
-  },
   {
     name: 'Online stores',
     note: 'Shopify, WooCommerce and headless builds. The platform recommendation follows your catalogue size, your trade rules and what has to connect to your stock system, not what we prefer to build.',

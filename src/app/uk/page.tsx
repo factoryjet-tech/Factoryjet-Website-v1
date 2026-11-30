@@ -21,10 +21,24 @@ import { ukSchemas, UK_CRUMBS } from "./schema";
 
 // Last date the content of /uk actually changed. Matches the `UPDATED` const
 // convention used by the UK hub pages (see src/app/uk/ai-agents/page.tsx).
-const UPDATED = "2026-10-29";
+const UPDATED = "2026-11-30";
+
+// 2026-11-30 (Wave 2): new title and description from the UK copy audit. The
+// hub targets "digital agency uk" plus the brand; "ecommerce agency uk" belongs
+// to /uk/ecommerce-development, so "Ecommerce" left the title. Set here so the
+// shared ./metadata.ts (alternates, robots, OG image) stays untouched.
+const UK_TITLE = "UK Digital Agency: Web, Shopify, AI Agents | FactoryJet";
+const UK_DESCRIPTION =
+  "FactoryJet builds websites, Shopify stores and AI agents for UK firms, and gets them found in Google and AI answers. Fixed price per scope, demo before you sign. Free audit.";
 
 export function generateMetadata(): Metadata {
-  return ukMetadata;
+  return {
+    ...ukMetadata,
+    title: UK_TITLE,
+    description: UK_DESCRIPTION,
+    openGraph: { ...ukMetadata.openGraph, title: UK_TITLE, description: UK_DESCRIPTION },
+    twitter: { ...ukMetadata.twitter, title: UK_TITLE, description: UK_DESCRIPTION },
+  };
 }
 
 export default function UKPage() {

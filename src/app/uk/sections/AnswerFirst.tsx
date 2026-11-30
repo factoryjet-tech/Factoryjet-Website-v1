@@ -14,12 +14,12 @@ import Link from "next/link";
 const SERVICE_HUBS: Array<{ href: string; label: string; blurb: string }> = [
   {
     href: "/uk/web-design",
-    label: "Web design",
+    label: "Website design UK",
     blurb: "Next.js builds for UK businesses that need a site to earn its keep.",
   },
   {
     href: "/uk/ecommerce-development",
-    label: "E-commerce development",
+    label: "Ecommerce agency UK",
     blurb: "Shopify, Shopify Plus, WooCommerce and headless storefronts.",
   },
   {
@@ -29,7 +29,7 @@ const SERVICE_HUBS: Array<{ href: string; label: string; blurb: string }> = [
   },
   {
     href: "/uk/ai-agents",
-    label: "AI agents",
+    label: "AI automation agency UK",
     blurb: "Agents that answer, qualify, and push data into your own systems.",
   },
   {
@@ -39,7 +39,7 @@ const SERVICE_HUBS: Array<{ href: string; label: string; blurb: string }> = [
   },
   {
     href: "/uk/seo",
-    label: "SEO",
+    label: "SEO consultant UK",
     blurb: "Technical fixes, content and links for UK organic search.",
   },
   {
@@ -70,8 +70,38 @@ const IN_SHORT: string[] = [
   "Work is scoped in writing first, then delivered on fixed-price milestones, a one-off audit, or a monthly retainer.",
   "Every build is set up to be readable by Google and by AI answer engines from the first day it goes live.",
   "There are ten UK service hubs and twenty-one UK city pages under this one, each written for its own job.",
-  "We are remote-first and work in UK hours, so there is no travel cost baked into a quote.",
+  "We work in UK hours, and every quote is a fixed price per agreed scope, with a working demo before you sign.",
   "You talk to the engineers doing the work, not to an account manager who relays messages.",
+];
+
+// 2026-11-30 (Wave 2): "factoryjet alternatives" shows at position 1 in GSC
+// with 0 clicks and the page had nothing for that searcher. Honest comparison
+// of the four kinds of supplier. No competitor named, no figures.
+const COMPARE: Array<{ who: string; work: string; scope: string; ai: string }> = [
+  {
+    who: "FactoryJet",
+    work: "The engineers who build it, with no account-manager layer",
+    scope: "Fixed price per agreed scope, working demo before you sign",
+    ai: "Google and AI answer readiness built into every site",
+  },
+  {
+    who: "Large full-service agency",
+    work: "Account managers relay to a delivery team",
+    scope: "Retainers and rate cards, often with a long discovery phase",
+    ai: "Usually a separate service line",
+  },
+  {
+    who: "Specialist agency (Shopify-only, SEO-only)",
+    work: "A deep team on one discipline",
+    scope: "Strong on its own channel; other work goes to other suppliers",
+    ai: "Varies by agency",
+  },
+  {
+    who: "Freelancer",
+    work: "One person does everything",
+    scope: "Lowest cost for small, well-defined jobs; capacity limits",
+    ai: "Depends on the person",
+  },
 ];
 
 export default function AnswerFirst() {
@@ -99,7 +129,7 @@ export default function AnswerFirst() {
                 letterSpacing: "-0.02em",
               }}
             >
-              What FactoryJet does for UK businesses
+              What FactoryJet does as a UK digital agency
             </h2>
 
             {/* Answer-first paragraph: direct, no wind-up. */}
@@ -128,6 +158,39 @@ export default function AnswerFirst() {
                 </li>
               ))}
             </ul>
+
+            <h3 className="font-fj-display mt-10 text-lg font-bold text-fj-ink">
+              How FactoryJet compares with the alternatives
+            </h3>
+            <p className="font-fj-body mt-3 max-w-2xl text-[15px] leading-relaxed text-fj-neutral-600">
+              The usual alternatives to FactoryJet are a large full-service
+              agency, a specialist agency or a freelancer. Pick a specialist when
+              one channel, such as paid ads or a brand campaign, is the whole
+              job. Pick FactoryJet when the site, the shop, the AI agents and the
+              search work need to run on one stack with one team.
+            </p>
+            <div className="mt-4 max-w-2xl overflow-x-auto rounded-xl border border-fj-neutral-200">
+              <table className="font-fj-body w-full min-w-[560px] border-collapse text-left text-[14px] leading-snug">
+                <thead className="bg-fj-cream text-fj-ink">
+                  <tr>
+                    <th scope="col" className="px-4 py-3 font-semibold">Option</th>
+                    <th scope="col" className="px-4 py-3 font-semibold">Who does the work</th>
+                    <th scope="col" className="px-4 py-3 font-semibold">Scope and price</th>
+                    <th scope="col" className="px-4 py-3 font-semibold">AI search</th>
+                  </tr>
+                </thead>
+                <tbody className="text-fj-neutral-600">
+                  {COMPARE.map((r) => (
+                    <tr key={r.who} className="border-t border-fj-neutral-200">
+                      <th scope="row" className="px-4 py-3 font-semibold text-fj-ink">{r.who}</th>
+                      <td className="px-4 py-3">{r.work}</td>
+                      <td className="px-4 py-3">{r.scope}</td>
+                      <td className="px-4 py-3">{r.ai}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           </div>
 
           {/* Right rail, 5 of 12: routing block */}

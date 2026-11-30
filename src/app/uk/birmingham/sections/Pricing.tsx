@@ -149,7 +149,7 @@ export default function Pricing() {
               maxWidth: 760,
             }}
           >
-            We do not publish prices, because a number posted here would be
+            We do not publish our own prices, because a number posted here would be
             wrong for almost everyone reading it. What a Birmingham project
             costs depends on how much repair the site needs, and nobody can
             know that before looking. What we can tell you is the shape:

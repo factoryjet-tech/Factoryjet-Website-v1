@@ -1,0 +1,15 @@
+Receptionist: Welcome to Wren Street Physiotherapy, I'm the AI assistant. How can I help you today?
+Caller: Hi, I've got a sore lower back from lifting boxes last week and I'm looking to book an appointment. How much does a first appointment cost?
+Receptionist: An initial assessment and treatment is £65 for 45 minutes. Would you like to book one?
+Caller: Yeah that sounds alright. What are your opening hours though, I work until six so I'd need something in the evening?
+Receptionist: We're open Monday to Friday, 8 am to 8 pm, so evenings are no problem. Shall I find you some available slots?
+Caller: Perfect, that works for me. Yeah go on then, what have you got available this week in the evenings?
+Receptionist: I have Thursday 3rd December at 6:30 pm, or Friday 4th December at 5:45 pm. Which suits you?
+Caller: Thursday at half six works great for me. Can I book that in please?
+Receptionist: Of course. Can I take your name please?
+Caller: It's James Holloway.
+Receptionist: Thanks James. And can I take your mobile number?
+Caller: Yeah it's 07700 900461.
+Receptionist: You're booked for Thursday 3rd December at 6:30 pm. I've sent a confirmation text to your mobile. Is there anything else I can help with?
+Caller: Brilliant, thanks for that. One more thing though, I've got health insurance and I reckon it might cover physio. Can someone help me work out how to claim it?
+Receptionist: I'm putting you through to the team now, and they can already see your details. Goodbye James!

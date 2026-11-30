@@ -1,10 +1,23 @@
 import UkAuditButton from "./UkAuditButton";
 
-// ── Pricing scope data (numberless — what's included / how we scope) ──────────
+// ── Pricing scope data: what is included, how we scope, UK market range ──
+// 2026-11-30 (Wave 2): `market` is a UK market range from a named third-party
+// source, each re-read on the live page on 30 November 2026. These are market
+// ranges, never FactoryJet prices. Rows with no fetchable UK source say so.
+//   Whito: https://whito.co.uk/research/website-design-costs-uk/ ("Most UK
+//     businesses pay between £3,000 and £6,000"; "E-commerce websites range
+//     from £5,000 to £20,000 or more"; agency maintenance "£50-£200" a month)
+//   Fulminous: https://fulminous.co.uk/ai-agent-development-cost-uk (simple
+//     agent "£8,000 to £25,000", advanced "£75,000 to £200,000+" (dashes written as "to"), excluding VAT)
+//   Gorilla Marketing: https://blog.gorilla.marketing/how-much-does-seo-cost/
+//     ("Most UK businesses pay between £500 and £5,000 per month for SEO")
+//   LOCALiQ: https://localiq.co.uk/blog/how-much-does-seo-cost-in-the-uk
+//     (agency "£500 to £5,000+/mo")
 type Row = {
   service: string;
   included: string;
   drivers: string;
+  market: string;
 };
 
 const ROWS: Row[] = [
@@ -12,31 +25,37 @@ const ROWS: Row[] = [
     service: "Business Website (Next.js 15)",
     included: "Design, build, copy support, on-page SEO, launch & training",
     drivers: "Page count, custom design depth, integrations",
+    market: "£3,000 to £6,000 for most UK business websites (Whito)",
   },
   {
     service: "E-Commerce Store (Shopify/WC)",
     included: "Store build, payment & shipping setup, product config, e-commerce SEO",
     drivers: "Catalogue size, theme customisation, integrations",
+    market: "£5,000 to £20,000 or more (Whito)",
   },
   {
     service: "Custom AI Agent",
     included: "Scoping, build, CRM/tool integration, testing, handover docs",
     drivers: "Number of integrations, autonomy, workflow complexity",
+    market: "£8,000 to £25,000 for a simple agent, up to £200,000 or more for multi-agent systems, before VAT (Fulminous)",
   },
   {
     service: "Monthly SEO + AI SEO",
     included: "Technical SEO, content, authority building, AI-citation reporting",
     drivers: "Competition, target keywords, content volume",
+    market: "£500 to £5,000 a month (Gorilla Marketing; LOCALiQ lists £500 to £5,000+ for agencies)",
   },
   {
     service: "AI SEO Only (GEO/AEO/AIO)",
     included: "Answer-first content, schema, llms.txt, share-of-AI-voice tracking",
     drivers: "Number of target engines and queries, content scope",
+    market: "No separate UK range published by a source we could verify; quoted after scoping",
   },
   {
     service: "Website Maintenance",
     included: "Updates, backups, security, performance & uptime monitoring",
     drivers: "Support hours, response SLA, site complexity",
+    market: "£50 to £200 a month for agency retainers (Whito)",
   },
 ];
 
@@ -48,7 +67,7 @@ export default function Pricing() {
   return (
     <section
       id="pricing"
-      aria-label="UK pricing"
+      aria-label="UK costs"
       className="relative w-full"
       style={{ backgroundColor: "#F8FAFC", maxWidth: "100vw" }}
     >
@@ -112,7 +131,7 @@ export default function Pricing() {
               textTransform: "uppercase",
             }}
           >
-            UK Pricing
+            UK costs
           </p>
 
           <h2
@@ -126,7 +145,7 @@ export default function Pricing() {
               maxWidth: 960,
             }}
           >
-            How Much Do FactoryJet’s Services Cost in the United Kingdom?
+            What Do UK Digital Agency Projects Cost, and How Does FactoryJet Price?
           </h2>
 
           <span
@@ -145,12 +164,13 @@ export default function Pricing() {
               maxWidth: 760,
             }}
           >
-            Every project is fixed-price and scoped to your build. There are no
-            hourly rates and no surprise invoices. The table below shows what is
-            included in each service and the main factors that shape the scope,
-            so you know exactly what you are paying for. We quote the full,
-            written price up front after a free discovery call, before any work
-            starts.
+            Whito, a UK price guide, listed £3,000 to £6,000 for most business
+            websites and £5,000 to £20,000 or more for an online store, and
+            Gorilla Marketing listed £500 to £5,000 a month for SEO (all read
+            30 November 2026). These are market ranges, not our prices.
+            FactoryJet quotes a fixed price in writing after a short scoping
+            call, and shows a working demo before you sign. The table shows
+            what each service includes and what moves the price.
           </p>
         </div>
 
@@ -160,7 +180,7 @@ export default function Pricing() {
             <div
               className="relative overflow-hidden"
               style={{
-                minWidth: 760,
+                minWidth: 980,
                 backgroundColor: "#FFFFFF",
                 border: "1px solid #E2E8F0",
                 borderRadius: 16,
@@ -169,13 +189,13 @@ export default function Pricing() {
             >
               {/* Header row */}
               <div
-                className="grid grid-cols-[1.3fr_1.6fr_1.4fr]"
+                className="grid grid-cols-[1.2fr_1.5fr_1.3fr_1.5fr]"
                 style={{
                   backgroundColor: "#0A0F1C",
                   color: "#FFFFFF",
                 }}
               >
-                {["Service", "What's Included", "What Shapes the Scope"].map(
+                {["Service", "What's Included", "What Shapes the Scope", "UK Market Range"].map(
                   (h, i) => (
                     <div
                       key={h}
@@ -204,7 +224,7 @@ export default function Pricing() {
                   <div
                     key={row.service}
                     data-pricing-row
-                    className="grid grid-cols-[1.3fr_1.6fr_1.4fr] items-center"
+                    className="grid grid-cols-[1.2fr_1.5fr_1.3fr_1.5fr] items-center"
                     style={{
                       backgroundColor: zebra,
                       borderTop: "1px solid #E2E8F0",
@@ -251,6 +271,19 @@ export default function Pricing() {
                     >
                       {row.drivers}
                     </div>
+                    {/* UK market range (third-party source, not our price) */}
+                    <div
+                      className="px-6 py-6"
+                      style={{
+                        color: "#0A0F1C",
+                        fontFamily: "var(--font-sans)",
+                        fontSize: 15,
+                        lineHeight: 1.5,
+                        borderLeft: "1px solid #E2E8F0",
+                      }}
+                    >
+                      {row.market}
+                    </div>
                   </div>
                 );
               })}
@@ -258,6 +291,29 @@ export default function Pricing() {
           </div>
           <div aria-hidden="true" className="fj-price-fade" />
         </div>
+
+        {/* Sources for the market range column */}
+        <p
+          className="mx-auto mt-6"
+          style={{
+            color: "#6b7280",
+            fontFamily: "var(--font-sans)",
+            fontSize: 13.5,
+            lineHeight: 1.7,
+            maxWidth: 960,
+          }}
+        >
+          Market ranges read on 30 November 2026 from{" "}
+          <a href="https://whito.co.uk/research/website-design-costs-uk/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: "#B23E13", textDecoration: "underline" }}>Whito</a>,{" "}
+          <a href="https://fulminous.co.uk/ai-agent-development-cost-uk" target="_blank" rel="noopener noreferrer nofollow" style={{ color: "#B23E13", textDecoration: "underline" }}>Fulminous</a>,{" "}
+          <a href="https://blog.gorilla.marketing/how-much-does-seo-cost/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: "#B23E13", textDecoration: "underline" }}>Gorilla Marketing</a> and{" "}
+          <a href="https://localiq.co.uk/blog/how-much-does-seo-cost-in-the-uk" target="_blank" rel="noopener noreferrer nofollow" style={{ color: "#B23E13", textDecoration: "underline" }}>LOCALiQ</a>.
+          They are not FactoryJet prices. For the detail, read our guides to{" "}
+          <a href="/blog/uk-web-design-agency-pricing-2026-smb-guide" style={{ color: "#B23E13", textDecoration: "underline" }}>UK web design pricing</a>,{" "}
+          <a href="/blog/ecommerce-website-cost-uk-2026" style={{ color: "#B23E13", textDecoration: "underline" }}>the costs of an ecommerce website</a>,{" "}
+          <a href="/blog/ai-cost-uk-2026" style={{ color: "#B23E13", textDecoration: "underline" }}>AI costs in the UK</a> and{" "}
+          <a href="/blog/seo-cost-uk-2026" style={{ color: "#B23E13", textDecoration: "underline" }}>SEO cost in the UK</a>.
+        </p>
 
         {/* Tax / assurance paragraph */}
         <div className="mx-auto mt-12 text-center" style={{ maxWidth: 820 }}>

@@ -9,11 +9,12 @@ import '../ai-agents/ai-agents.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/accounts-payable-automation';
-const UPDATED = '2026-10-31';
-const TITLE = 'Accounts Payable Automation UK | Invoice AI | FactoryJet';
-const H1 = 'Accounts Payable Automation UK: Supplier Invoices Read, Checked, Matched and Routed for Approval';
+const UPDATED = '2026-11-30';
+const PRICES_READ_ON = '30 November 2026';
+const TITLE = 'Accounts Payable Automation UK: AP Software vs AI Agent | FactoryJet';
+const H1 = 'Accounts Payable Automation UK: Supplier Invoices Read, VAT-Checked and Matched to POs';
 const DESCRIPTION =
-  'Accounts payable automation for UK finance teams. An AI agent reads supplier invoices, checks VAT details, matches POs and posts draft bills to your ledger.';
+  'Accounts payable automation for UK firms. Compare AP software list prices, or have an AI agent built that checks VAT, matches POs and drafts bills for approval.';
 
 /* Design colours and fonts, copied by value from ../ai-agents/ai-agents.css so inline
    styles stay on-system without CSS custom property references in this file. */
@@ -143,6 +144,16 @@ const FAQ_ITEMS: {
   },
   {
     category: 'basics',
+    question: 'What is purchase ledger automation?',
+    answer: 'Purchase ledger automation is the UK name for accounts payable automation. The purchase ledger is the supplier side of your books, so automating it means supplier invoices are collected, read, checked against HMRC’s VAT invoice rules, matched to purchase orders and sent for approval as draft bills, with people still approving spend and releasing payments.',
+  },
+  {
+    category: 'basics',
+    question: 'What are the two types of accounts payable?',
+    answer: 'Trade payables and non-trade payables. Trade payables are what you owe for stock, materials and goods you sell or use in production, usually bought against a purchase order. Non-trade payables cover rent, utilities, software, professional fees and other services. An AP agent handles both, and applies purchase order matching only to the trade side.',
+  },
+  {
+    category: 'basics',
     question: 'How do I do accounts payable?',
     answer: 'Accounts payable follows the same seven steps in most businesses. Receive the supplier invoice. Check it is a valid VAT invoice and not a duplicate. Match it to the purchase order and the delivery. Code it to the right nominal and VAT codes. Get it approved by someone with authority for that amount. Enter it in the ledger as a bill. Pay it on or before the due date, then keep the invoice for at least six years.',
     sources: [{ href: SRC_VAT_RECORDS, label: 'GOV.UK, keeping VAT records' }],
@@ -159,8 +170,13 @@ const FAQ_ITEMS: {
   },
   {
     category: 'basics',
-    question: 'What is three-way matching?',
-    answer: 'Three-way matching compares three records before a bill is approved: the purchase order (what you agreed to buy and at what price), the goods received note (what arrived) and the supplier invoice (what you are being charged). If quantities and prices agree within a tolerance you set, the bill moves on. If they differ, a person sees the gap line by line. Two-way matching leaves out the goods received note.',
+    question: 'What is two, three and four-way matching?',
+    answer: 'Two-way matching compares the supplier invoice with the purchase order. Three-way matching adds the goods received note, the record of what arrived. Four-way matching adds an inspection or quality check before the bill can be paid. If quantities and prices agree within a tolerance you set, the bill moves on. If not, a person sees the gap line by line.',
+  },
+  {
+    category: 'basics',
+    question: 'Does the purchase order have to match the invoice exactly?',
+    answer: 'No. You set tolerances for price and quantity, such as a small difference per line, and anything inside them passes. A mismatch outside them goes on hold and to the person who raised the order, with the gap shown. Part deliveries are matched line by line, and the rest of the order stays open for the next invoice.',
   },
   {
     category: 'basics',
@@ -177,8 +193,8 @@ const FAQ_ITEMS: {
   // AI
   {
     category: 'ai',
-    question: 'Can AI do accounts payable?',
-    answer: 'AI can do the paperwork part. Current models read invoices in almost any layout, pull out the supplier, VAT number, line items and totals, and suggest codes from your past bills. AI should not decide what gets paid. In the agents FactoryJet builds, the AI prepares and checks, your written rules decide where each bill goes, and a person approves before anything is posted or paid.',
+    question: 'How is AI used in accounts payable?',
+    answer: 'AI does five jobs in accounts payable: it reads invoices in any layout, checks VAT invoice details, suggests nominal and VAT codes from past bills, spots duplicates and changed bank details, and routes each bill to the right approver. Two jobs stay with people: approving spend and releasing payments. In the agents FactoryJet builds, a person approves before anything is posted or paid.',
   },
   {
     category: 'ai',
@@ -197,15 +213,15 @@ const FAQ_ITEMS: {
   },
   {
     category: 'ai',
-    question: 'How accurate is AI at reading invoices?',
-    answer: 'It depends on your suppliers, so a single percentage would mislead. Clear PDFs read well. Phone photos, handwritten delivery notes and long multi-page invoices are harder. The useful test is your own paper: run a sample of past invoices through the agent, compare each field with what your team entered, and set the agent to flag any field it is unsure of. FactoryJet shows that test on your own invoices before a contract.',
+    question: 'Can AI read messy invoices with different layouts, and how accurate is it?',
+    answer: 'Yes, within limits, and accuracy depends on your suppliers, so a single percentage would mislead. Template OCR breaks when a supplier changes its layout; an AI model reads by meaning, so a new layout is not a new template. Clear PDFs read well. Phone photos, handwritten corrections and PDFs holding several invoices are harder. The useful test is your own paper: run a sample of past invoices through the agent, compare each field with what your team entered, and set the agent to flag any field it is unsure of. FactoryJet shows that test on your own invoices before a contract.',
   },
 
   // Software
   {
     category: 'software',
     question: 'What is the best software for accounts payable automation?',
-    answer: 'It depends on your size and your ledger. A small business on Xero can start with Hubdoc, which Xero includes with its plans. Dext and AutoEntry add capture for other ledgers, at £15.45 to £24.17 a month on their entry plans. ApprovalMax, Lightyear and Zahara add approvals and purchase order matching, at £35.90 to £159 a month on theirs. Larger groups look at Medius or Basware, which quote on request. Prices were read on each vendor’s own page on 11 October 2026 and exclude VAT.',
+    answer: 'It depends on your size and your ledger. A small business on Xero can start with Hubdoc, which Xero includes with its plans. Dext and AutoEntry add capture for other ledgers, at £15.45 a month (AutoEntry) and £290 a year (Dext) on their entry plans. ApprovalMax, Lightyear and Zahara add approvals and purchase order matching, at £35.90 to £159 a month on theirs. Larger groups look at Medius or Basware, which quote on request. Prices were read on each vendor’s own page on 30 November 2026 and exclude VAT.',
     sources: [
       { href: SRC_XERO_PRICING, label: 'Xero UK pricing' },
       { href: SRC_DEXT, label: 'Dext' },
@@ -214,6 +230,11 @@ const FAQ_ITEMS: {
       { href: SRC_LIGHTYEAR, label: 'Lightyear' },
       { href: SRC_ZAHARA, label: 'Zahara' },
     ],
+  },
+  {
+    category: 'software',
+    question: 'Can AP automation match plant and equipment hire invoices to purchase orders?',
+    answer: 'Yes, with rules written for hire. Hire invoices bill by period, from the on-hire date to the off-hire date, rather than by unit, so the agent matches each charge to the hire order and the off-hire note. Days charged after the off-hire date, and damage or cleaning charges, are held for a person to check before approval.',
   },
   {
     category: 'software',
@@ -301,7 +322,7 @@ const FAQ_ITEMS: {
   {
     category: 'build',
     question: 'How much does accounts payable automation cost in the UK?',
-    answer: 'Renting starts low. On 11 October 2026, entry plans for capture tools listed at £15.45 to £24.17 a month and approval tools at £35.90 to £159 a month, before VAT. For a custom build, Fulminous publishes a UK market range of £30,000 to £90,000 before VAT for a back-office agent that covers invoice processing, and LeverX puts a single-workflow agent at £10,000 to £30,000. FactoryJet quotes a fixed price in writing after a short scoping call.',
+    answer: 'Renting starts low. On 30 November 2026, entry plans for capture tools listed at £15.45 a month (AutoEntry) and £290 a year (Dext), and approval tools at £35.90 to £159 a month, before VAT. For a custom build, Fulminous publishes a UK market range of £30,000 to £90,000 before VAT for a back-office agent that covers invoice processing, and LeverX puts a single-workflow agent at £10,000 to £30,000. FactoryJet quotes a fixed price in writing after a short scoping call.',
     sources: [
       { href: SRC_FULMINOUS, label: 'Fulminous, AI agent development cost UK' },
       { href: SRC_LEVERX, label: 'LeverX, AI agent development cost UK' },
@@ -347,8 +368,9 @@ const FAQ_ITEMS: {
 ];
 
 /* Named AP products sold in the UK. ONE array drives the visible table AND the
-   ItemList schema. Every price and feature was read on the vendor’s own page
-   on 11 October 2026. Prices are list prices before VAT. */
+   ItemList schema. Features were first read on 11 October 2026. Every price
+   was re-read on the vendor’s own page on 30 November 2026 (ApprovalMax with
+   GBP selected in its currency menu). Prices are list prices before VAT. */
 const PRODUCTS: { name: string; url: string; does: string; price: string }[] = [
   {
     name: 'Xero with Hubdoc',
@@ -396,13 +418,38 @@ const PRODUCTS: { name: string; url: string; does: string; price: string }[] = [
     name: 'Medius',
     url: SRC_MEDIUS,
     does: 'Accounts payable software that links invoice capture, processing and payment, with ready-made ERP connectors.',
-    price: 'By quote. Its pricing page shows two packages and asks you to contact Medius for a custom quote.',
+    price: 'By quote. Its pricing page shows two packages, AP Essentials and AP 360, and asks you to contact Medius for a custom quote.',
   },
   {
     name: 'Basware',
     url: SRC_BASWARE,
     does: 'AP automation and e-invoicing with AI-based capture, coding and matching against purchase orders and goods receipts.',
-    price: 'By quote. Its page says pricing scales with functions and volumes and asks you to speak to its sales team.',
+    price: 'By quote. Its AP automation page shows no list price and asks you to book a demo or contact its team.',
+  },
+];
+
+/* Small-business guide under the price table. Every price here is a figure
+   already in PRODUCTS, re-read on 30 November 2026. */
+const SMALL_BUSINESS_GUIDE: { when: string; pick: string; price: string }[] = [
+  {
+    when: 'Under about 50 supplier bills a month',
+    pick: 'On Xero: Hubdoc, included with Xero UK plans. On another ledger: AutoEntry’s smallest plan.',
+    price: 'Xero £18 to £70 a month after the introductory offer, Hubdoc included. AutoEntry £15.45 a month for 50 credits.',
+  },
+  {
+    when: 'Up to about 250 bills a month',
+    pick: 'Dext, or a larger AutoEntry plan. Both capture and code bills into the ledger.',
+    price: 'Dext £290 a year for 250 documents a month and 5 users. AutoEntry £27.65 for 100 credits or £51.95 for 200.',
+  },
+  {
+    when: 'Approvals or purchase order matching matter',
+    pick: 'ApprovalMax for Xero (bill to PO matching starts on Advanced) or Lightyear (3-way matching on Standard).',
+    price: 'ApprovalMax Advanced £59.20 per organisation a month, billed yearly. Lightyear Standard £179 a month.',
+  },
+  {
+    when: 'Your checks or systems are your own',
+    pick: 'A custom agent, built by FactoryJet or another firm, around your job system, CIS rules or several entities.',
+    price: 'No list price. FactoryJet quotes a fixed price in writing after a short scoping call and shows a working demo on your invoices before you sign.',
   },
 ];
 
@@ -525,7 +572,7 @@ const jsonLd = {
     {
       '@type': 'ItemList',
       '@id': `${CANONICAL}#products`,
-      name: 'Accounts payable automation products sold in the UK, with list prices read on 11 October 2026',
+      name: 'Accounts payable software sold in the UK, with list prices read on 30 November 2026',
       itemListElement: PRODUCTS.map((p, i) => ({
         '@type': 'ListItem',
         position: i + 1,
@@ -598,7 +645,7 @@ export default function AccountsPayableAutomationUKPage() {
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
                   <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
-                  <div className="upd">Last updated<br />11 October 2026</div>
+                  <div className="upd">Last updated<br />30 November 2026</div>
                 </div>
 
                 <div className={styles.heroForm} style={{ maxWidth: 560 }}>
@@ -638,7 +685,8 @@ export default function AccountsPayableAutomationUKPage() {
                 Accounts payable automation is software that collects supplier invoices, reads them, checks them,
                 matches them to purchase orders and sends them to the right person to approve, so bills reach your
                 ledger without retyping. For a UK business it must also test each invoice against HMRC’s VAT invoice
-                rules and keep a digital record for Making Tax Digital.
+                rules and keep a digital record for Making Tax Digital. In the UK this is also called purchase
+                ledger automation, because the purchase ledger is the supplier side of the books.
               </p>
             </div>
             <div className="def mt-6" style={{ maxWidth: 940 }}>
@@ -655,7 +703,8 @@ export default function AccountsPayableAutomationUKPage() {
               Renting an accounts payable product
               suits a finance team whose invoices are tidy and whose approvals fit the product’s settings. FactoryJet
               does the other job, an agent built around your suppliers, your purchase orders, your approval limits and
-              your ledger. This page covers both routes, with prices read on each vendor’s own page on 11 October 2026.
+              your ledger. This page covers both routes, with accounts payable software prices read on each vendor’s
+              own page on {PRICES_READ_ON}.
             </p>
           </div>
         </section>
@@ -820,18 +869,23 @@ export default function AccountsPayableAutomationUKPage() {
         <section className="sec-lg" id="rent-or-build">
           <div className="wrap">
             <span className="eyebrow">Rent or build</span>
-            <h2 style={{ maxWidth: 860 }}>Rent an AP product or have an agent built: UK list prices read on 11 October 2026</h2>
+            <h2 style={{ maxWidth: 860 }}>Accounts payable software in the UK: 7 products and their list prices</h2>
             <p className="lead mt-4" style={{ maxWidth: 780 }}>
-              Nine products a UK finance team is likely to meet, with what each vendor’s own page says it does and what
-              it lists as the price. FactoryJet wrote this page and builds the custom route, so every row links to the
-              vendor’s own page for you to check. Every figure excludes VAT, and plans change often.
+              These are the AP automation software products a UK finance team is most likely to meet. Seven publish a
+              list price, read on each vendor’s own page on {PRICES_READ_ON}. Medius and Basware, the two built for
+              larger groups, quote on request, so they sit at the foot of the table. FactoryJet wrote this page and
+              builds the custom route, so every row links to the vendor’s page for you to check. Every figure excludes
+              VAT, and plans change often.
+            </p>
+            <p className="mt-4" style={{ maxWidth: 780 }}>
+              If none of these fit your invoices, an agent can be built around them.
             </p>
             <div className={`card mt-8 ${styles.tableBox}`} tabIndex={0} role="region" aria-label="Comparison table" style={{ padding: 0, overflowX: 'auto' }}><table className="cmp-table" style={{ minWidth: 820 }} data-columns={3}>
                 <thead>
                   <tr>
                     <th>Product</th>
                     <th>What its own page says it does</th>
-                    <th className="fj">List price on 11 October 2026, before VAT</th>
+                    <th className="fj">List price on {PRICES_READ_ON}, before VAT</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -846,7 +900,7 @@ export default function AccountsPayableAutomationUKPage() {
               </table>
             </div>
             <p style={srcNote}>
-              Each row was read on the vendor’s own pricing or product page on 11 October 2026:{' '}
+              Each price was read on the vendor’s own pricing or product page on {PRICES_READ_ON}:{' '}
               <a href={SRC_XERO_PRICING} {...ext} style={srcLink}>Xero UK</a>,{' '}
               <a href={SRC_HUBDOC} {...ext} style={srcLink}>Hubdoc</a>,{' '}
               <a href={SRC_DEXT} {...ext} style={srcLink}>Dext</a>,{' '}
@@ -858,6 +912,44 @@ export default function AccountsPayableAutomationUKPage() {
               <a href={SRC_MEDIUS} {...ext} style={srcLink}>Medius</a> and{' '}
               <a href={SRC_BASWARE} {...ext} style={srcLink}>Basware</a>. ApprovalMax prices are for its Small plan size
               with GBP selected. Being listed here is not a recommendation.
+            </p>
+
+            <div className="stack mt-12" style={{ maxWidth: 820 }} id="small-business">
+              <h3>What is the best accounts payable software for small businesses in the UK?</h3>
+              <p>
+                For most UK small businesses, the best accounts payable software is the cheapest tool that fits the
+                ledger you already run. On Xero, start with Hubdoc, which Xero includes in its plans. Move to Dext or
+                AutoEntry as volumes grow, and to ApprovalMax or Lightyear once approvals or purchase order matching
+                matter.
+              </p>
+              <p>
+                FactoryJet sells none of these products. We build a custom agent for the cases they do not cover, such
+                as invoices matched against a job system, CIS deductions or several companies sharing one inbox. The
+                guide below uses only the list prices in the table above, read on {PRICES_READ_ON}, before VAT.
+              </p>
+            </div>
+            <div className={`card mt-6 ${styles.tableBox}`} tabIndex={0} role="region" aria-label="Accounts payable software for a UK small business" style={{ padding: 0, overflowX: 'auto' }}><table className="cmp-table" style={{ minWidth: 820 }} data-columns={3}>
+                <thead>
+                  <tr>
+                    <th>Your situation</th>
+                    <th>Where to start</th>
+                    <th className="fj">Listed price, before VAT</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {SMALL_BUSINESS_GUIDE.map((g) => (
+                    <tr key={g.when}>
+                      <td className="feat">{g.when}</td>
+                      <td>{g.pick}</td>
+                      <td className="fj">{g.price}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p style={srcNote}>
+              A starting point, not advice for your business. Count your supplier bills for a normal month before you
+              choose, because most of these products price by document, credit or user.
             </p>
 
             <div className="col-6040 mt-12">
@@ -894,7 +986,7 @@ export default function AccountsPayableAutomationUKPage() {
             </div>
             <p style={srcNote}>
               Sources: <a href={SRC_FULMINOUS} {...ext} style={srcLink}>Fulminous, AI agent development cost UK</a>;{' '}
-              <a href={SRC_LEVERX} {...ext} style={srcLink}>LeverX, AI agent development cost UK</a>. Both read on 11 October 2026.
+              <a href={SRC_LEVERX} {...ext} style={srcLink}>LeverX, AI agent development cost UK</a>. Both re-read on 30 November 2026.
             </p>
           </div>
         </section>
@@ -1012,13 +1104,20 @@ export default function AccountsPayableAutomationUKPage() {
               <div>
                 <span className="eyebrow">Invoices that need more than a read</span>
                 <h2>Purchase orders, goods received notes and construction invoices</h2>
-                <h3 className="mt-6">Two-way and three-way matching</h3>
+                <h3 className="mt-6">Two, three and four-way matching, and how close is close enough</h3>
                 <div className="stack mt-4">
                   <p>
                     Two-way matching sets the invoice beside the purchase order. Three-way matching adds the goods
-                    received note, the record of what turned up at the door. You set a tolerance, for example a small
-                    price difference per line, and the agent passes anything inside it. Anything outside it goes to a
-                    person with the three records side by side and the gap marked.
+                    received note, the record of what turned up at the door. Four-way matching adds a fourth record,
+                    an inspection or quality check, so a bill waits until someone confirms the goods were fit to use.
+                    Most UK firms need two-way or three-way. Four-way suits goods that are tested on arrival.
+                  </p>
+                  <p>
+                    The purchase order does not have to match the invoice to the penny. You set tolerances, for example
+                    a small price difference per line or a quantity allowance, and the agent passes anything inside
+                    them. Anything outside goes on hold and to the buyer who raised the order, with the records side by
+                    side and the gap marked. A part delivery is matched line by line, and the rest of the order stays
+                    open for the next invoice.
                   </p>
                   <p>
                     The order and the delivery often sit outside the ledger, in a stock system, a job system or a
@@ -1151,13 +1250,13 @@ export default function AccountsPayableAutomationUKPage() {
                 The same seven steps, shaped by the invoices each kind of business receives.
               </p>
             </div>
-            <div className={styles.comparisonBox} tabIndex={0} role="region" aria-label="Comparison table"><table className={styles.comparisonTable} data-comparison-layout><tbody><tr className="svc-card"><th><h3>Wholesalers and distributors</h3></th><td><p className="mt-4">Many supplier invoices against purchase orders, with part deliveries and price changes. Three-way matching against your stock system does most of the work here.</p></td></tr><tr className="svc-card"><th><h3>Construction and trades</h3></th><td><p className="mt-4">Subcontractor invoices under CIS, the reverse charge, retentions and invoices tied to a job number. The rules come from your accountant and the agent applies them to each invoice.</p></td></tr><tr className="svc-card"><th><h3>Multi-entity groups</h3></th><td><p className="mt-4">One shared inbox, several companies and a ledger for each. The agent works out which entity an invoice belongs to and follows that entity’s approvers.</p></td></tr><tr className="svc-card"><th><h3>Ecommerce and retail brands</h3></th><td><p className="mt-4">Stock purchases, carriers, marketplaces and software subscriptions. Recurring invoices are checked against the last one, so a price rise is seen on the day it lands.</p></td></tr><tr className="svc-card"><th><h3>Hospitality groups</h3></th><td><p className="mt-4">Daily deliveries from food and drink suppliers across several sites, often on paper. Delivery notes are matched to the weekly invoice by site.</p></td></tr><tr className="svc-card"><th><h3>Accountancy and bookkeeping practices</h3></th><td><p className="mt-4">The same build set up per client, each in the client’s own ledger, with the practice reviewing the exceptions queue.</p></td></tr></tbody></table></div>
+            <div className={styles.comparisonBox} tabIndex={0} role="region" aria-label="Comparison table"><table className={styles.comparisonTable} data-comparison-layout><tbody><tr className="svc-card"><th><h3>Wholesalers and distributors</h3></th><td><p className="mt-4">Many supplier invoices against purchase orders, with part deliveries and price changes. Three-way matching against your stock system does most of the work here.</p></td></tr><tr className="svc-card"><th><h3>Construction and trades</h3></th><td><p className="mt-4">Subcontractor invoices under CIS, the reverse charge, retentions and invoices tied to a job number. The rules come from your accountant and the agent applies them to each invoice.</p></td></tr><tr className="svc-card"><th><h3>Multi-entity groups</h3></th><td><p className="mt-4">One shared inbox, several companies and a ledger for each. The agent works out which entity an invoice belongs to and follows that entity’s approvers.</p></td></tr><tr className="svc-card"><th><h3>Ecommerce and retail brands</h3></th><td><p className="mt-4">Stock purchases, carriers, marketplaces and software subscriptions. Recurring invoices are checked against the last one, so a price rise is seen on the day it lands.</p></td></tr><tr className="svc-card"><th><h3>Hospitality groups</h3></th><td><p className="mt-4">Daily deliveries from food and drink suppliers across several sites, often on paper. Delivery notes are matched to the weekly invoice by site.</p></td></tr><tr className="svc-card"><th><h3>Plant, tool and equipment hire</h3></th><td><p className="mt-4">Hire invoices bill by period, from the on-hire date to the off-hire date, not by unit. The agent matches each charge to the hire order and the off-hire note, and holds any days charged after the off-hire date, plus damage or cleaning charges, for a person to check.</p></td></tr><tr className="svc-card"><th><h3>Accountancy and bookkeeping practices</h3></th><td><p className="mt-4">The same build set up per client, each in the client’s own ledger, with the practice reviewing the exceptions queue.</p></td></tr></tbody></table></div>
             <p className="mt-8" style={{ maxWidth: 760 }}>
               Accounts payable is one job an agent can take on. For the wider picture, see our{' '}
               <a href="/uk/ai-agents">UK AI agent development service</a> and{' '}
               <a href="/uk/ai-development">AI development and integration</a>. If you are still deciding where AI
               would pay off first, start with <a href="/uk/ai-consulting">AI consulting</a>, or see how{' '}
-              <a href="/uk/ai-automation">AI automation for UK businesses</a> covers other back-office work. For the
+              <a href="/uk/ai-automation">workflow automation for UK businesses</a> covers other back-office work. For the
               money coming in, see <a href="/uk/accounts-receivable-automation">accounts receivable automation for UK firms</a>.
               On the customer side, where orders arrive rather than supplier invoices, see{' '}
               <a href="/uk/sales-order-automation-ai-agents">sales order automation AI agents</a>. For

@@ -24,8 +24,10 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
       plus Odoo, build in progress per src/data/case-studies/index.ts), as
       cleared by Bhavesh on 29 Oct 2026. No metrics for either.
    4. /uk/ai-agents owns "AI automation agency UK" in its title. This page is
-      the workflow tooling page (n8n, Make, Zapier), so its title leads with
-      "AI Workflow Automation UK" to keep the two apart.
+      the workflow tooling page (n8n, Make, Zapier). Since 30 Nov 2026 it targets
+      "workflow automation", "business process automation" and "n8n agency uk"
+      (the "ai workflow automation" SERP is all tool lists and vendors). Never
+      use "AI automation agency" wording here except as a link to /uk/ai-agents.
    5. Structure mirrors /uk/ecommerce-consultant and /uk/shopify-xero-integration
       (imports, components, CSS, schema). The copy is written fresh.
    6. The FAQ schema is generated from FAQ_ITEMS, the same array the visible
@@ -38,14 +40,14 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
    "n8n vs zapier", "zapier agency", "ai automation" and "n8n agency". */
 
 const CANONICAL = 'https://factoryjet.com/uk/ai-automation';
-const UPDATED = '2026-10-31';
-const UPDATED_LABEL = '31 October 2026';
+const UPDATED = '2026-11-30';
+const UPDATED_LABEL = '30 November 2026';
 const READ_ON = '29 October 2026';
 const READ_ON_2 = '31 October 2026';
-const TITLE = 'AI Workflow Automation UK: n8n, Make and Zapier | FactoryJet';
-const H1 = 'AI Workflow Automation for UK Operations Teams';
+const TITLE = 'Workflow and Business Process Automation UK | n8n Agency | FactoryJet';
+const H1 = 'Workflow Automation and n8n Builds for UK Operations Teams';
 const DESCRIPTION =
-  'Workflow automation for UK teams in n8n, Make or Zapier. Orders, payouts, supplier bills and VAT records moved between Xero, Sage, Linnworks and your ERP.';
+  'Workflow automation services for UK teams: n8n, Make and Zapier builds that move orders, payouts and supplier bills between Xero, Sage, Linnworks and your ERP.';
 
 /* Design values, copied from ../ai-agents/ai-agents.css so inline styles stay
    on-system without CSS custom property references in this file. */
@@ -65,7 +67,7 @@ const T = {
 const crumbs = [
   { name: 'FactoryJet', url: 'https://factoryjet.com' },
   { name: 'UK', url: 'https://factoryjet.com/uk' },
-  { name: 'AI Automation', url: CANONICAL },
+  { name: 'Workflow Automation', url: CANONICAL },
 ];
 
 /* Sources. One map, used by every inline source note AND by the visible
@@ -89,6 +91,7 @@ const SRC = {
   sage50Dev: { label: 'Sage UK knowledge base: Sage 50 Accounts, development basics (read 31 October 2026)', url: 'https://gb-kb.sage.com/portal/app/portlets/results/viewsolution.jsp?solutionid=200518071050312' },
   intacctWs: { label: 'Sage Intacct Developer: XML Web Services (read 31 October 2026)', url: 'https://developer.intacct.com/web-services/' },
   msPowerAutomate: { label: 'Microsoft Learn: Power Automate home page (read 31 October 2026)', url: 'https://learn.microsoft.com/en-us/power-automate/getting-started' },
+  n8nLicence: { label: 'n8n on GitHub: LICENSE.md, Sustainable Use License (read 30 November 2026)', url: 'https://github.com/n8n-io/n8n/blob/master/LICENSE.md' },
   msDesktopFlows: { label: 'Microsoft Learn: Introduction to desktop flows (read 31 October 2026)', url: 'https://learn.microsoft.com/en-us/power-automate/desktop-flows/introduction' },
 } as const;
 
@@ -175,6 +178,41 @@ const RANGES: { firm: string; job: string; range: string; vat: string; src: SrcK
   { firm: 'Ronins', job: 'Proof of concept on your own data', range: '£12,000 to £30,000', vat: 'Not stated', src: 'ronins' },
 ];
 
+/* The four checks for hiring an n8n agency (the checklist Google's AI
+   Overview gave for "n8n agency uk" on 30 Nov 2026), with our answers. No
+   n8n partner or accreditation claim is made here. */
+const N8N_AGENCY_CHECKS: { t: string; ask: string; ours: string }[] = [
+  {
+    t: 'Hosting: n8n Cloud or your own servers',
+    ask: 'Will n8n run on n8n Cloud or self-hosted, and if self-hosted, on whose servers and in which region?',
+    ours: 'We pick with you on the scoping call. Self-hosted n8n runs on servers in your name, in a UK or EU cloud region if your DPO wants personal data kept there, and the scope names who handles updates and backups.',
+  },
+  {
+    t: 'Ownership of credentials and workflows',
+    ask: 'Whose account holds the workflows, and whose logins connect to Xero, Sage or the ERP?',
+    ours: 'Yours, from day one. Workflows sit under your company login, each credential is scoped to what its step needs, and any custom code lives in a repository registered to you.',
+  },
+  {
+    t: 'Error alerts and retries',
+    ask: 'What happens at 2am when a step fails, and can a failed record be replayed?',
+    ours: 'Steps that call another system retry before they give up. A step that still fails sends an alert to email or Slack with the record and the reason, the record waits in a queue, and the runbook says who replays it.',
+  },
+  {
+    t: 'Guardrails on AI steps',
+    ask: 'Which steps use AI, on whose AI account, and what stops a wrong answer reaching the ledger?',
+    ours: 'AI is used only where the input has no fixed shape, such as a scanned PDF. It runs on your own AI account, anything below the confidence line you set goes to a named person, and no AI step can release a payment.',
+  },
+];
+
+/* Zapier or Make to n8n, in five steps. */
+const MIGRATION_STEPS: { t: string; d: string }[] = [
+  { t: 'Inventory', d: 'List every zap or scenario, what triggers it, which logins it uses and what breaks if it stops.' },
+  { t: 'Cost check', d: 'Compare the billing units in the table above: Zapier tasks and Make credits per action against one n8n Cloud execution per run, or a self-hosted server.' },
+  { t: 'Rebuild with error handling', d: 'Each workflow is rebuilt in n8n with retries, alerts and a queue for failed records, which many older zaps lack.' },
+  { t: 'Run in parallel', d: 'Old and new run side by side on live records for an agreed period, and the outputs are compared.' },
+  { t: 'Switch over', d: 'The old zap or scenario is turned off only when the outputs agree, and the runbook is handed to whoever owns the workflows.' },
+];
+
 /* FAQ source of truth (drives the visible FAQ and the FAQ schema). */
 const FAQ_CATEGORIES = [
   { key: 'basics', label: 'What it is' },
@@ -189,15 +227,27 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // What it is
   {
     category: 'basics',
-    question: 'What is AI automation for a business?',
+    question: 'What is business process automation, and how is AI automation different?',
     answer:
-      'AI automation is a set of workflows that move records between the systems you already run, so an order, an invoice or a payout is keyed in once and then travels on its own. Most steps follow a fixed rule. AI is added only where a step has to read something messy, such as a PDF purchase order or a customer email.',
+      'Business process automation is a set of workflows that move records between the systems you already run, so an order, an invoice or a payout is keyed in once and then travels on its own. Most steps follow a fixed rule. AI automation adds an AI step only where a step has to read something messy, such as a PDF purchase order or a customer email.',
   },
   {
     category: 'basics',
-    question: 'What does an AI automation agency do?',
+    question: 'What does an n8n or workflow automation agency do?',
     answer:
-      'An AI automation agency maps how a job moves between your systems today, then builds the workflows in a tool that suits the volume, inside accounts you own. Before go-live it tests the awkward cases, such as part refunds or a rejected courier address, and sets an alert on every step that can fail. Good agencies also tell you which steps need no AI at all.',
+      'A workflow automation agency maps how a job moves between your systems today, then builds the workflows in n8n, Make or Zapier, whichever suits the volume, inside accounts you own. Before go-live it tests the awkward cases, such as part refunds or a rejected courier address, and sets an alert on every step that can fail. Good agencies also tell you which steps need no AI at all.',
+  },
+  {
+    category: 'basics',
+    question: 'What is the difference between business process automation and RPA?',
+    answer:
+      'Business process automation moves records between systems through their APIs, the published routes software offers for other software. Robotic process automation (RPA) uses software robots that click through screens the way a person would. RPA helps when an old system has no API, but it breaks when a screen changes, so we use an API wherever one exists.',
+  },
+  {
+    category: 'basics',
+    question: 'How do you create an automated AI workflow?',
+    answer:
+      'In four parts. Pick the trigger, the event that starts it, such as a new order. Add rule steps for everything that follows a fixed pattern. Add an AI step only where the input has no fixed shape, such as a scanned PDF. Finish with a hand-off, where anything unusual goes to a named person with the reason shown.',
   },
   {
     category: 'basics',
@@ -229,6 +279,24 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     question: 'Where does Microsoft Power Automate fit next to n8n, Make and Zapier?',
     answer:
       'Microsoft describes Power Automate as a service for automated workflows between apps and services. Its desktop flows extend its robotic process automation (RPA), software that works through screens the way a person would, to legacy desktop apps. That helps when an old system has no API. Screen steps can break when a screen changes, so we prefer an API wherever a system offers one.',
+  },
+  {
+    category: 'tools',
+    question: 'Who is the best n8n agency in the UK?',
+    answer:
+      'FactoryJet builds n8n, Make and Zapier workflows for UK operations teams, is rated 5.0 on Clutch and delivers 97% of projects on time or early. Judge any n8n agency on the same four points: where n8n will run, who owns the logins and workflows, how failures alert and retry, and whether it shows a working demo on your own records before you sign.',
+  },
+  {
+    category: 'tools',
+    question: 'Is n8n free or open source?',
+    answer:
+      'n8n can be self-hosted at no licence fee. Its code is on GitHub, and the licence file there puts most of it under the Sustainable Use License, which allows use for your own internal business purposes. That is not an OSI-approved open source licence. Self-hosting still costs a server, plus someone’s time for updates, backups and monitoring.',
+  },
+  {
+    category: 'tools',
+    question: 'Can ChatGPT create workflows?',
+    answer:
+      'ChatGPT can draft a workflow plan, or even the JSON that n8n imports, and that is a useful start. Someone still has to connect your real accounts, test the awkward cases, decide what happens when a step fails and look after the server. A drafted workflow with no error handling is the kind that fails quietly on a Friday.',
   },
   {
     category: 'tools',
@@ -301,7 +369,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // Cost
   {
     category: 'cost',
-    question: 'How much does AI automation cost in the UK?',
+    question: 'How much does workflow or AI automation cost in the UK?',
     answer:
       'Published UK ranges, read on 29 October 2026: Augustova lists £4,000 to £15,000 for one repetitive job run by an AI agent, and £8,000 to £25,000 for a custom system of several agents sharing data and hand-offs, both ex VAT. The AI Consultancy lists £5,000 to £15,000 for a no-code workflow with an AI step and £10,000 to £30,000 for self-hosted n8n with AI, also ex VAT. Ronins lists £12,000 to £30,000 for a proof of concept and does not state VAT. FactoryJet quotes a fixed price in writing after a short scoping call.',
   },
@@ -352,8 +420,8 @@ const jsonLd = {
     {
       '@type': 'Service',
       '@id': `${CANONICAL}#service`,
-      name: 'AI Workflow Automation UK',
-      serviceType: 'AI workflow automation in n8n, Make and Zapier: order, payout, supplier bill, ERP and reporting workflows, with support',
+      name: 'Workflow and Business Process Automation UK',
+      serviceType: 'Workflow and business process automation in n8n, Make and Zapier: order, payout, supplier bill, ERP and reporting workflows, with support',
       provider: { '@id': 'https://factoryjet.com/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
       url: CANONICAL,
@@ -462,13 +530,14 @@ export default function AiAutomationUKPage() {
             <div className="col-6040">
               <div>
                 <div className="flex-wrap mb-6">
-                  <span className="chip"><span className="dot dot-orange" />AI Automation UK</span>
+                  <span className="chip"><span className="dot dot-orange" />Workflow Automation UK</span>
                   <span className="chip">n8n, Make, Zapier</span>
                   <span className="chip">Xero, Sage, ERP</span>
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  n8n, Make and Zapier workflows built around Xero, Sage and your ERP. Your orders arrive from Amazon.co.uk, eBay and your own shop. Stock lives in Linnworks, Mintsoft or
+                  Workflow automation and business process automation for UK operations teams, built as n8n, Make and
+                  Zapier workflows around Xero, Sage and your ERP. Your orders arrive from Amazon.co.uk, eBay and your own shop. Stock lives in Linnworks, Mintsoft or
                   an ERP. Payouts land from Stripe, GoCardless and Klarna, and someone matches them in Xero or Sage
                   each week. FactoryJet designs, builds and supports the workflows that join those systems, in n8n,
                   Make or Zapier, so each record is entered once.
@@ -533,9 +602,9 @@ export default function AiAutomationUKPage() {
         <section className="sec">
           <div className="wrap">
             <div className="def" style={{ maxWidth: 940 }} data-speakable="true">
-              <span className="lab">What is AI workflow automation for a UK operations team?</span>
+              <span className="lab">What is business process automation for a UK operations team?</span>
               <p>
-                AI workflow automation is a set of workflows that pass orders, payouts, bills and stock between the systems a business
+                Business process automation is a set of workflows that pass orders, payouts, bills and stock between the systems a business
                 already runs, such as Xero, Sage, Linnworks and an ERP, so nobody keys the same record twice. Most
                 steps follow fixed rules. AI handles only the steps that read documents or emails. FactoryJet builds
                 them in n8n, Make or Zapier, in accounts the client owns.
@@ -583,7 +652,7 @@ export default function AiAutomationUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 780 }}>
               <span className="eyebrow">What we automate</span>
-              <h2>Six workflow chains UK operations teams ask us to build</h2>
+              <h2>Business process automation in practice: six workflow chains UK teams ask us to build</h2>
               <p className="lead mt-4">
                 Each one crosses at least two systems, runs every day, and costs money when a step is missed. That
                 is the bar for automating anything.
@@ -718,6 +787,12 @@ export default function AiAutomationUKPage() {
                 updates and the backups. Building in-house works when you have a developer with time to keep the
                 workflows alive after launch.
               </p>
+              <h3 className="mt-6">Moving from Zapier or Make to n8n</h3>
+              <ol className="scope-list num-list mt-2">
+                {MIGRATION_STEPS.map((m) => (
+                  <li key={m.t}><b>{m.t}.</b> {m.d}</li>
+                ))}
+              </ol>
               <h3 className="mt-6">Where Microsoft Power Automate fits</h3>
               <p>
                 Microsoft describes Power Automate as a service for automated workflows between apps and services.
@@ -736,6 +811,40 @@ export default function AiAutomationUKPage() {
               For a longer side-by-side, read our{' '}
               <a href="/blog/n8n-vs-zapier-vs-make-ai-workflow-automation-2026" style={inlineLink}>n8n vs Zapier vs Make guide</a>.
             </p>
+          </div>
+        </section>
+
+        {/* 6b. HIRING AN n8n AGENCY */}
+        <section className="sec-lg" id="n8n-agency">
+          <div className="wrap">
+            <div style={{ maxWidth: 820 }}>
+              <span className="eyebrow">n8n agency UK</span>
+              <h2>Hiring an n8n agency in the UK: four things to check</h2>
+              <p className="lead mt-4">
+                Before you hire an n8n agency in the UK, check four things: where n8n will run, who owns the logins
+                and workflows, what happens when a step fails, and what limits sit on any AI step. A good agency
+                answers all four in writing before it quotes. Here are our answers, so you can hold any other agency
+                to the same list.
+              </p>
+            </div>
+            <ol className="stack mt-10" style={{ maxWidth: 900 }}>
+              {N8N_AGENCY_CHECKS.map((c, i) => (
+                <li key={c.t} className="card" style={{ display: 'flex', gap: 18, alignItems: 'flex-start' }}>
+                  <span style={{ fontFamily: T.fm, fontWeight: 700, fontSize: 15, color: T.small, minWidth: 34 }}>{String(i + 1).padStart(2, '0')}</span>
+                  <div>
+                    <h3 style={{ fontSize: 18 }}>{c.t}</h3>
+                    <p style={{ marginTop: 6 }}><b>Ask:</b> {c.ask}</p>
+                    <p style={{ marginTop: 6 }}><b>Our answer:</b> {c.ours}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <p className="mt-8" style={{ maxWidth: 820 }}>
+              This page covers rule-based workflows. If you are looking for an{' '}
+              <a href="/uk/ai-agents" style={inlineLink}>AI automation agency</a> to build agents that read a
+              situation and choose what to do, that is our UK AI agents service.
+            </p>
+            <Sources ids={['n8nHosting', 'n8nPricing']} />
           </div>
         </section>
 
@@ -817,7 +926,7 @@ export default function AiAutomationUKPage() {
               </div>
             </div>
             <p className="md:hidden mt-8" style={{ fontFamily: T.fm, fontSize: 12, color: T.n400 }}>Swipe sideways to see every column.</p>
-            <div className="card mt-10" tabIndex={0} role="region" aria-label="UK AI automation build ranges" style={{ padding: 0, overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}><table className="cmp-table" style={{ minWidth: 820 }} data-columns={4}>
+            <div className="card mt-10" tabIndex={0} role="region" aria-label="UK workflow and AI automation build ranges" style={{ padding: 0, overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}><table className="cmp-table" style={{ minWidth: 820 }} data-columns={4}>
                 <thead>
                   <tr>
                     <th scope="col">Agency</th>
@@ -844,9 +953,9 @@ export default function AiAutomationUKPage() {
             </p>
             <Sources ids={['augustovaPricing', 'aiConsultancy', 'ronins']} />
             <p className="mt-6" style={{ maxWidth: 780 }}>
-              Comparing suppliers? Our list of the{' '}
-              <a href="/blog/best-ai-automation-agencies-uk-2026" style={inlineLink}>best AI automation agencies in the UK</a>{' '}
-              names other firms to send the same brief to.
+              Comparing suppliers? Our{' '}
+              <a href="/blog/best-ai-automation-agencies-uk-2026" style={inlineLink}>shortlist of UK automation firms</a>{' '}
+              names others to send the same brief to.
             </p>
           </div>
         </section>
@@ -989,7 +1098,7 @@ export default function AiAutomationUKPage() {
           <div className="wrap">
             <div>
               <span className="eyebrow">FAQ</span>
-              <h2>AI automation questions from UK operations and finance teams</h2>
+              <h2>Workflow automation questions from UK operations and finance teams</h2>
             </div>
             <div className="faq-grid">
               <aside className="faq-sidebar">

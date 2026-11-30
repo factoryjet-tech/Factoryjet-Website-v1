@@ -58,7 +58,7 @@ export default function FAQ() {
                   letterSpacing: "-0.02em",
                 }}
               >
-                Everything Birmingham Businesses Ask Us
+                Birmingham SEO agency questions, answered
               </h2>
 
               <p
@@ -71,8 +71,8 @@ export default function FAQ() {
                   marginTop: 10,
                 }}
               >
-                {FAQS.length} answers, in plain English, to the questions Birmingham
-                businesses ask before they hire an SEO agency.
+                {FAQS.length} answers, in plain English, to the questions people ask
+                before they hire an SEO agency or web designer in Birmingham.
               </p>
             </div>
           </aside>

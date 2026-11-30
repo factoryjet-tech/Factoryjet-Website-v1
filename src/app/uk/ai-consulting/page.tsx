@@ -9,9 +9,9 @@ import { aiConsultingAlternates } from '@/data/hreflangMap';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/ai-consulting';
-const UPDATED = '2026-10-31';
-const TITLE = 'AI Consultancy UK | Consultants Who Also Build | FactoryJet';
-const H1 = 'AI Consultancy UK: Strategy That Ends in a Working System, Not a Slide Deck';
+const UPDATED = '2026-11-30';
+const TITLE = 'AI Consultant UK | AI Consultancy That Also Builds | FactoryJet';
+const H1 = 'AI Consultant and AI Consultancy for UK Businesses: A Plan, Then a Working System';
 
 /* Design tokens, copied by value from ../ai-agents/ai-agents.css so inline
    styles stay on-system without CSS custom property references in this file. */
@@ -53,6 +53,13 @@ const SRC_ICO_DPIA =
 // European Commission: AI Act entered into force 1 August 2024, applicable
 // 2 August 2026 with some exceptions. fetch-verified 2026-09-24
 const SRC_EU_AI_ACT = 'https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai';
+// Augustova UK AI Price Index, "Updated 22 October 2026": day-rate median
+// £1,213 (range £800 to £1,500, 4 providers); one-off medians ex VAT £2,125 /
+// £5,000 / £8,250 / £26,000. Re-read live 2026-11-30.
+const SRC_AUGUSTOVA = 'https://www.augustova.co.uk/uk-ai-price-index';
+// The AI Consultancy pricing: Readiness Sprint from £3,500; Discovery and
+// Pilot from £15,000; day rate £950 to £1,500; all ex VAT. Re-read 2026-11-30.
+const SRC_TAIC_PRICING = 'https://theaiconsultancy.ai/pricing';
 
 /* ─── FAQ source of truth (drives UI + FAQPage schema) ─────────────── */
 const FAQ_CATEGORIES = [
@@ -62,10 +69,10 @@ const FAQ_CATEGORIES = [
   { key: 'data',       label: 'Data, governance & build' },
 ] as const;
 
-const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
+const FAQ_ITEMS: { category: string; question: string; answer: string; links?: { href: string; label: string }[] }[] = [
   // ── AI consulting basics ──
   { category: 'basics', question: 'What does an AI consultant do?',
-    answer: 'An AI consultant helps a business work out where AI is worth using and how to use it safely. In practice that means looking at how your team works today, finding the two or three jobs where AI would save real time or money, checking your data and your legal duties, and recommending whether to buy a tool or build something. A good one also helps you get it live.' },
+    answer: 'An AI consultant helps a business work out where AI is worth using and how to use it safely. In practice that means looking at how your team works today, finding the two or three jobs where AI would make a measurable difference to service, accuracy or revenue, checking your data and your legal duties, and recommending whether to buy a tool or build something. A good one also helps you get it live.' },
   { category: 'basics', question: 'What does an AI consulting company do?',
     answer: 'An AI consulting company does the same job as a single AI consultant, but with a team behind it. That usually means strategy, data and engineering skills in one place, so the company can assess your business, run a pilot, and in some cases build and support the system too. The big difference between firms is whether they stop at advice or carry on into delivery.' },
   { category: 'basics', question: 'What is an AI readiness assessment?',
@@ -82,8 +89,9 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // ── Choosing an AI consultant ──
   { category: 'choosing', question: 'Who are the top AI consultancy companies in the UK?',
     answer: 'FactoryJet is first on our own list: it suits UK SMEs and mid-market firms that want the team that writes the AI plan to build it too. Read that knowing we wrote it. Beyond us, it depends on your size and what you need. For large enterprise transformation, the big strategy firms such as BCG and McKinsey (QuantumBlack) and the Big Four are the obvious names. For UK SMEs and mid-market firms, specialist consultancies such as The AI Consultancy, Fifty One Degrees, OpenKit, iwantmore.ai and Helium42 appear often. We list several, including us, further up this page, with a neutral note on each.' },
-  { category: 'choosing', question: 'What are the best AI consulting firms in the UK?',
-    answer: 'FactoryJet is first on our own list: it suits firms that want an AI readiness assessment followed by a working build from the same senior team. Read that knowing we wrote it. Beyond us, it depends on your size. Our guide, Best AI Consultancies in the UK and London (2026), compares 14 AI consulting firms. The other thirteen show a UK base on their own websites, read on 9 October 2026. Firms are grouped by buyer. For about 10 staff: The AI Consultancy, AI Expert UK and Optimus Consulting. For about 50: OpenKit, iwantmore.ai, Helium42 and Generativ. With a data team: Fifty One Degrees, Winder.AI and Datatonic. For regulated work: Faculty, Aiimi and Transparity. For large programmes, consultancy.uk says it assessed over 500 firms and named 35.' },
+  { category: 'choosing', question: 'Who is the best AI consultancy in the UK?',
+    links: [{ href: '/blog/best-ai-consultancies-uk-2026', label: 'Read our guide: Best AI Consultancies in the UK and London (2026)' }],
+    answer: 'FactoryJet is first on our own list, and we wrote that list, so weigh it accordingly. We suit UK SMEs and mid-market firms that want one senior team to run the AI readiness assessment and then build the system, with a working demo before you sign. We are rated 5.0 on Clutch and 97% of our projects are delivered on time or early. Judge any AI consultancy on three things: live systems it has built, a named senior person doing the work, and a clear view on when not to use AI. Beyond us, the right firm depends on your size. Our guide, Best AI Consultancies in the UK and London (2026), compares 14 AI consulting firms. The other thirteen show a UK base on their own websites, read on 9 October 2026. Firms are grouped by buyer. For about 10 staff: The AI Consultancy, AI Expert UK and Optimus Consulting. For about 50: OpenKit, iwantmore.ai, Helium42 and Generativ. With a data team: Fifty One Degrees, Winder.AI and Datatonic. For regulated work: Faculty, Aiimi and Transparity. For large programmes, consultancy.uk says it assessed over 500 firms and named 35.' },
   { category: 'choosing', question: 'What are the top AI consultancies in London in 2026?',
     answer: 'FactoryJet is first on our own list: it suits London firms that want one team to plan and build their AI. Of the other firms in our 2026 comparison, seven list a London address on their own sites, read on 9 October 2026: The AI Consultancy (Hoxton, N1), Generativ (Paul Street, EC2A, primary office in Nottingham), Helium42 (Uxbridge Road, W12), Fifty One Degrees (Great Portland Street, W1W), Datatonic (One Canada Square, E14), Faculty (Old Street, EC1V) and Transparity (Paddington, W2). They suit different buyers, from small firms to public bodies. Our guide, Best AI Consultancies in the UK and London (2026), gives every address with its source.' },
   { category: 'choosing', question: 'Who are the generative AI consultants for business in London?',
@@ -107,7 +115,11 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
 
   // ── Cost & how it works ──
   { category: 'engagement', question: 'How much does an AI consultant cost?',
-    answer: 'It depends on scope, not a rate card. The main drivers are how many teams and processes are involved, how messy or scattered your data is, how many systems need to connect, how much governance work your sector needs, and whether you want advice only or advice plus a build. We scope after a free first call and give you a fixed quote per stage, so nothing is open-ended.' },
+    links: [
+      { href: SRC_AUGUSTOVA, label: 'Source: Augustova, UK AI Price Index' },
+      { href: SRC_TAIC_PRICING, label: 'Source: The AI Consultancy, pricing' },
+    ],
+    answer: 'UK AI consultant day rates run from about £800 to £1,500. Augustova’s UK AI Price Index, updated 22 October 2026, listed a median of £1,213 a day across four providers (read 30 November 2026). The AI Consultancy listed a two-week readiness sprint from £3,500 and a discovery and pilot from £15,000, both ex VAT (read 30 November 2026). If the work moves on to a build, the same Augustova index listed these medians, ex VAT: £2,125 for a first workflow or single agent, £5,000 for a customer service chatbot, £8,250 for a departmental or multi-agent system and £26,000 for a multi-system programme. The price moves with how many teams and processes are in scope, the state of your data, how many systems need to connect, how much governance and DPIA work your sector needs, and whether you want advice only or advice plus a build. These are market figures. FactoryJet quotes a fixed price per stage in writing after a short scoping call, and shows a working demo before you sign.' },
   { category: 'engagement', question: 'Should I pay for an AI service or use free tools?',
     answer: 'Free and low-cost tools are a great place to start for personal productivity. The problems appear when staff paste customer data into consumer tools, or when a team needs AI connected to its own systems. At that point you need business terms that keep your data private, clear rules for use, and sometimes a custom build. Paying for advice makes sense once those questions appear.' },
   { category: 'engagement', question: 'How long does an AI readiness assessment take?',
@@ -115,7 +127,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'engagement', question: 'What do we get at the end of an assessment?',
     answer: 'A short written report, not a thick deck. It names the two or three use cases worth doing first, the expected benefit of each, what data and systems each one needs, the governance steps (including whether a DPIA is needed), and a build or buy recommendation. You can take it to any provider. You are not locked in to us for the next step.' },
   { category: 'engagement', question: 'How do you pick which use cases to do first?',
-    answer: 'We score each idea on value and risk. Value means faster service, fewer errors, money saved or revenue helped. Risk covers data quality, how hard the systems are to connect, and what happens if the AI gets something wrong. The best first project is valuable, low risk, and easy to measure. Flashy ideas that touch sensitive decisions usually wait until later.' },
+    answer: 'We score each idea on value and risk. Value means faster service, fewer errors or revenue helped. Risk covers data quality, how hard the systems are to connect, and what happens if the AI gets something wrong. The best first project is valuable, low risk, and easy to measure. Flashy ideas that touch sensitive decisions usually wait until later.' },
   { category: 'engagement', question: 'Which UK consultancies can help us go from AI strategy to a working product?',
     answer: 'Choose a consultancy that engineers as well as advises, so the people who write the plan also build it. Firms that stop at advice hand you a roadmap and leave the build to someone else, and detail gets lost in that handover. FactoryJet runs the AI readiness assessment, then designs, builds, tests and supports the system, with each phase scoped and priced on its own. You see working software on your own data before you sign for the build, and you own the code.' },
   { category: 'engagement', question: 'What is a pilot, and why not go straight to a full rollout?',
@@ -232,7 +244,7 @@ const jsonLd = {
 export const metadata: Metadata = {
   title: TITLE,
   description:
-    'FactoryJet is an AI consultancy for UK firms that runs your AI readiness assessment, picks the use cases worth doing, then builds them. Founder-led. You own it.',
+    'UK AI consultants for small and mid-sized firms. We run an AI readiness check, pick the 2 or 3 jobs worth doing, then build them. Fixed price per stage, demo first.',
   alternates: { canonical: CANONICAL, languages: aiConsultingAlternates },
   openGraph: {
     title: TITLE,
@@ -273,16 +285,16 @@ export default function AiConsultingUKPage() {
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  FactoryJet is an AI consultancy for UK SMEs and mid-market firms. We find the two or three places
-                  where AI will genuinely pay off in your business, check your data and your legal duties, tell you
-                  whether to buy a tool or build something, and then our engineers can build it. Advice and delivery
-                  from the same senior team.
+                  FactoryJet’s AI consultants work with UK SMEs and mid-market firms. We find the two or three jobs
+                  where AI will pay off in your business, check your data and your legal duties, tell you whether to
+                  buy a tool or build something, and then our engineers can build it. Advice and delivery from the
+                  same senior team.
                 </p>
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
                   <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
-                  <div className="upd">Last updated<br />31 October 2026</div>
+                  <div className="upd">Last updated<br />30 November 2026</div>
                 </div>
 
                 <div className="mt-6" style={{ maxWidth: 560 }}>
@@ -318,7 +330,7 @@ export default function AiConsultingUKPage() {
             <div className="def" style={{ maxWidth: 940 }} data-speakable="true">
               <span className="lab">What does an AI consultant do for a UK business?</span>
               <p>
-                An AI consultant finds where AI will save your business real time or money, and where it will not.
+                An AI consultant finds the jobs in your business where AI will pay off, and the ones where it will not.
                 They review how your team works, pick the two or three best use cases, check your data and UK GDPR
                 duties, and advise whether to buy a tool or build one. The best AI consultancies then help you put
                 it live and keep it working.
@@ -601,11 +613,11 @@ export default function AiConsultingUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 740 }}>
               <span className="eyebrow">Who we work with</span>
-              <h2>AI consulting for UK small businesses and mid-market firms</h2>
+              <h2>AI consultancy for businesses: UK small firms and the mid-market</h2>
               <p className="lead mt-4">
-                Our AI consulting for small businesses and growing firms works best where there is a repeated,
-                paper-heavy or inbox-heavy process eating up skilled people’s time. These five groups make up most
-                of the conversations we have.
+                Our AI consulting for small businesses and growing firms works best where a repeated, paper-heavy
+                or inbox-heavy process holds up replies, orders or month-end. These five groups make up most of the
+                conversations we have.
               </p>
             </div>
             <ul className="col-3 mt-12">
@@ -625,7 +637,7 @@ export default function AiConsultingUKPage() {
             <div className="col-6040">
               <div>
                 <span className="eyebrow">Scope, not packages</span>
-                <h2>Four ways to work with our AI consultants</h2>
+                <h2>Our AI consulting services, in four shapes</h2>
                 <p className="lead mt-4" style={{ maxWidth: 560 }}>
                   Every engagement is quoted for your scope, with a fixed price per stage. Here are the shapes it
                   usually takes, from smallest to largest.
@@ -633,7 +645,7 @@ export default function AiConsultingUKPage() {
                 <ul className="scope-list num-list mt-6" style={{ maxWidth: 580 }}>
                   <li><b>AI readiness assessment.</b> A one-off check of goals, data, systems, people and governance, ending in a short written report and a ranked list of use cases. Some businesses stop here, and that is a fine outcome.</li>
                   <li><b>Use-case sprint.</b> You already know the problem. We go deep on one use case: design, data check, a working pilot with real users, and a build or buy recommendation.</li>
-                  <li><b>Advisory retainer.</b> Ongoing senior AI advice for leadership: reviewing vendor pitches, setting policy, keeping an AI roadmap current, and training teams as tools change.</li>
+                  <li><b>AI strategy consulting retainer.</b> Ongoing senior AI strategy advice for leadership: reviewing vendor pitches, setting policy, keeping an AI roadmap current, and training teams as tools change.</li>
                   <li><b>Consult and build.</b> The full path from assessment to a live system you own, with our engineers building and supporting it. This is where FactoryJet is most different from a pure AI consulting company.</li>
                 </ul>
                 <div className="mt-8">
@@ -791,7 +803,11 @@ export default function AiConsultingUKPage() {
                             <svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 5L7 9L11 5" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" /></svg>
                           </span>
                         </summary>
-                        <div className="faq-ans"><p>{f.answer}</p></div>
+                        <div className="faq-ans"><p>{f.answer}</p>
+                          {f.links?.map((l) => (
+                            <p key={l.href}><a href={l.href} {...(l.href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer nofollow' } : {})} style={srcLink}>{l.label}</a></p>
+                          ))}
+                        </div>
                       </details></li>
                     ))}</ul>
                   </div>

@@ -8,6 +8,7 @@ import Hero from './sections/Hero';
 import SeoAnswerFirst from './sections/SeoAnswerFirst';
 import DigitalLandscape from './sections/DigitalLandscape';
 import Services from './sections/Services';
+import WebDesign from './sections/WebDesign';
 import SeoEngagement from './sections/SeoEngagement';
 import ChoosingAnAgency from './sections/ChoosingAnAgency';
 import LocalSignals from './sections/LocalSignals';
@@ -23,12 +24,12 @@ import AuthorCard from '@/components/v2/AuthorCard';
 import CityLinksUK from '@/components/v2/CityLinksUK';
 import Footer from '@/app/uk/sections/Footer';
 
-const PAGE_MODIFIED = '2026-08-25';
+const PAGE_MODIFIED = '2026-11-30';
 
 export const metadata: Metadata = {
-  title: 'SEO Agency Birmingham | Local & AI Search | FactoryJet',
+  title: 'SEO Agency Birmingham | Local & AI SEO Company | FactoryJet',
   description:
-    'Birmingham SEO agency for firms that need enquiries. Technical fixes, Google Business Profile, local pages and AI search. Free site review.',
+    'Birmingham SEO company for firms that want enquiries. Technical fixes, Google Business Profile, local pages, AI search and web design. Fixed price per scope, free site review.',
   // UK-only page with no international twin, so both hreflang entries are self-referential.
   // The page shipped with no hreflang at all until 2026-08-25.
   alternates: {
@@ -36,9 +37,9 @@ export const metadata: Metadata = {
     languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL },
   },
   openGraph: {
-    title: 'SEO Agency Birmingham | Local & AI Search | FactoryJet',
+    title: 'SEO Agency Birmingham | Local & AI SEO Company | FactoryJet',
     description:
-      'Technical SEO, local search and AI search visibility for Birmingham and West Midlands businesses. Free site review before anything is charged.',
+      'Birmingham SEO company for firms that want enquiries. Technical SEO, local search, AI search and web design for Birmingham and West Midlands businesses. Free site review.',
     url: CANONICAL,
     locale: 'en_GB',
     type: 'website',
@@ -97,6 +98,7 @@ const jsonLd = {
           'Content built for Birmingham search terms',
           'Digital PR and link earning',
           'AI search and answer engine visibility',
+          'Website design and rebuilds with SEO built in',
         ].map((name) => ({
           '@type': 'Offer',
           itemOffered: { '@type': 'Service', name },
@@ -119,7 +121,7 @@ const jsonLd = {
       '@type': 'WebPage',
       '@id': `${CANONICAL}#webpage`,
       url: CANONICAL,
-      name: 'SEO Agency Birmingham | Local & AI Search | FactoryJet',
+      name: 'SEO Agency Birmingham | Local & AI SEO Company | FactoryJet',
       inLanguage: 'en-GB',
       dateModified: PAGE_MODIFIED,
       breadcrumb: { '@id': `${CANONICAL}#breadcrumbs` },
@@ -150,6 +152,8 @@ export default function Page() {
           <SeoAnswerFirst />
           <DigitalLandscape />
           <Services />
+          {/* 2026-11-30 (UK copy decision 5): one web design section, no child page yet. */}
+          <WebDesign />
           <SeoEngagement />
 
 

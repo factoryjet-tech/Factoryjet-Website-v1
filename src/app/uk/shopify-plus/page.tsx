@@ -9,11 +9,11 @@ import '../ai-agents/ai-agents.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/shopify-plus';
-const UPDATED = '2026-10-31';
-const TITLE = 'Shopify Plus Agency UK | Builds and Migrations | FactoryJet';
+const UPDATED = '2026-11-30';
+const TITLE = 'Shopify Plus Agency UK: Cost, Builds, Migrations | FactoryJet';
 const DESCRIPTION =
-  'Shopify Plus agency in the UK for new builds, migrations to Plus, B2B and checkout work. Straight advice on Shopify Plus cost and when plain Shopify is enough.';
-const H1 = 'Shopify Plus Agency UK: Builds, Migrations and B2B, Plus Straight Advice on When Plus Is Worth It';
+  'Shopify Plus agency for UK brands. Shopify’s UK fee from £1,800 a month, published UK build ranges, when Advanced is enough, and migrations to Plus. Demo before you sign.';
+const H1 = 'Shopify Plus Agency UK: What Plus Costs, When It Is Worth It, and Who Builds It';
 
 /* ONE array drives the visible trail AND the BreadcrumbList JSON-LD, so the
    schema can never describe a trail a human cannot see. Never hand-copy a
@@ -43,11 +43,25 @@ const SRC_SCRIPTS = 'https://help.shopify.com/en/manual/checkout-settings/script
 // Great Britain), must ask an intermediary to register and act on their behalf".
 const SRC_IOSS =
   'https://www.gov.uk/guidance/check-if-you-can-register-for-the-vat-import-one-stop-shop-scheme';
-// fetch-verified 2026-09-24: Shopify's own Plus pricing page. 1-year and 3-year terms; fixed
-// starting price for standard setups; "More complex, higher volume businesses switch to a
-// variable platform fee based on their revenue and business model"; card rates vary by country.
-// Linked so buyers read current figures from Shopify, never from us.
-const SRC_PLUS_PRICING = 'https://www.shopify.com/plus/pricing';
+// Read live 2026-11-30: Shopify's UK Plus pricing page shows "from £1,800/mo" and "Starts at
+// £1,800 GBP/mo"; 1-year and 3-year Plus subscriptions exist; VAT is not mentioned next to the
+// plan price. The Plus plan help article (SRC_PLUS_PLAN, re-read 2026-11-30) says price varies by
+// term and billing currency, the 3-year term is cheaper per month, and "there might be a variable
+// platform fee based on your revenue and business model".
+const SRC_PLUS_PRICING = 'https://www.shopify.com/uk/plus/pricing';
+// Read live 2026-11-30: B2B runs on Basic, Grow, Advanced and Plus. Lower plans: 3 catalogue
+// assignments per B2B market. Plus: unlimited, direct company catalogues, deposits, partial payments.
+const SRC_B2B_PLANS = 'https://help.shopify.com/en/manual/b2b/getting-started/plan-features';
+
+/* Published UK figures for Shopify Plus work. Each row is the named firm's own
+   figure, read on its live page on 2026-11-30. Never FactoryJet prices. */
+const PLUS_COST_ROWS: { job: string; firm: string; range: string; url: string }[] = [
+  { job: 'Native Shopify Plus project', firm: 'Imaginaire (Nottingham)', range: 'From £30k', url: 'https://www.imaginaire.co.uk/ecommerce/shopify-plus' },
+  { job: 'Bespoke Shopify Plus build', firm: 'Limely (Chester)', range: 'From £30,000 + VAT', url: 'https://limely.co.uk/shopify-plus' },
+  { job: 'Magento with custom extensions and an ERP, moving to Shopify Plus', firm: 'Webdigita', range: '£30,000 to £60,000 (4 to 6 months)', url: 'https://webdigita.co.uk/blog/top-ecommerce-migration-agencies-uk-how-to-choose-and-what-it-costs/' },
+  { job: 'Headless Shopify Plus project', firm: 'Imaginaire (Nottingham)', range: 'From £60k', url: 'https://www.imaginaire.co.uk/ecommerce/shopify-plus' },
+  { job: 'Enterprise Adobe Commerce, several stores and B2B, moving to Shopify Plus', firm: 'Webdigita', range: '£60,000 to £150,000+ (6 to 12 months)', url: 'https://webdigita.co.uk/blog/top-ecommerce-migration-agencies-uk-how-to-choose-and-what-it-costs/' },
+];
 
 /* ─── FAQ source of truth (drives UI + FAQPage schema) ─────────────── */
 const FAQ_CATEGORIES = [
@@ -62,27 +76,29 @@ const FAQ_CATEGORIES = [
 const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // ── Shopify Plus basics ──
   { category: 'basics', question: 'What is Shopify Plus?',
-    answer: 'Shopify Plus is Shopify’s top plan for larger and faster-growing brands. It runs on the same hosted platform as every Shopify store, so Shopify still handles hosting, security and updates. On top, it adds deeper checkout customisation, custom Shopify Functions, native B2B wholesale tools, extra expansion stores, more markets and locations, automation tools and priority support.' },
+    answer: 'Shopify Plus is Shopify’s top plan for larger and faster-growing brands. It runs on the same hosted platform as every Shopify store, so Shopify still handles hosting, security and updates. On top, it adds deeper checkout customisation, custom Shopify Functions, B2B without the 3-catalogue limit, extra expansion stores, more markets and locations, automation tools and priority support.' },
   { category: 'basics', question: 'Is there a difference between Shopify and Shopify Plus?',
-    answer: 'Yes, but it is smaller than most people expect. The storefront, themes and admin are the same. The difference sits underneath: Plus lets you customise checkout and write custom back-end logic, run native B2B with company accounts and price lists, open expansion stores, and get priority support. If your problems are about how the store looks, standard Shopify is usually enough.' },
+    answer: 'Yes, but it is smaller than most people expect. The storefront, themes and admin are the same. The difference sits underneath: Plus lets you customise checkout and write custom back-end logic, run B2B with unlimited catalogues, deposits and partial payments, open expansion stores, and get priority support. If your problems are about how the store looks, standard Shopify is usually enough.' },
   { category: 'basics', question: 'Is Shopify Plus worth it?',
     answer: 'It is worth it when a Plus feature solves a problem that is costing you money: wholesale buyers ordering by email, checkout rules you cannot build, several regional stores to run, or app fees piling up to fake what Plus does natively. It is not worth it just because revenue grew. Plenty of brands sell a lot on standard Shopify and should stay there.' },
   { category: 'basics', question: 'When should I upgrade from Shopify to Shopify Plus?',
-    answer: 'Upgrade when you hit a real limit, not a revenue milestone. Common triggers are native B2B, custom checkout logic, needing more than one store for different regions or brands, needing more locations or markets than your plan allows, or wanting priority support during big trading peaks like Black Friday. If none of those apply, spend the money on the store instead.' },
+    answer: 'Upgrade when you hit a real limit, not a revenue milestone. Common triggers are B2B beyond 3 catalogues per market, custom checkout logic, needing more than one store for different regions or brands, needing more locations or markets than your plan allows, or wanting priority support during big trading peaks like Black Friday. If none of those apply, spend the money on the store instead.' },
   { category: 'basics', question: 'What is the difference between Shopify Advanced and Shopify Plus?',
-    answer: 'Advanced is the top standard plan: better reports, more staff accounts and lower card rates than the plans below it. Plus is a separate enterprise plan on a contract. Plus adds custom checkout work, custom Shopify Functions in your own apps, native B2B, expansion stores, unlimited staff accounts and priority support. Check Shopify’s current plan table for exact limits.' },
+    answer: 'Advanced is the top standard plan: better reports, more staff accounts and lower card rates than the plans below it. Plus is a separate enterprise plan on a contract. Plus adds custom checkout work, custom Shopify Functions in your own apps, unlimited B2B catalogues with deposits and partial payments, expansion stores, unlimited staff accounts and priority support. Check Shopify’s current plan table for exact limits.' },
   { category: 'basics', question: 'Is Shopify still worth it in 2026?',
     answer: 'For most UK direct-to-consumer brands, yes. Shopify runs the hosting, security and updates, the app ecosystem is huge, and your team can change most things without a developer. It fits less well if you need very complex product configuration or pricing logic that fights the platform. That is a case-by-case call, and it is exactly what a scoping call is for.' },
 
   // ── Shopify Plus cost ──
   { category: 'cost', question: 'How much does Shopify Plus cost?',
-    answer: 'Shopify sets the Plus fee, not agencies, so read the current figures on Shopify’s own Plus pricing page. The shape is this: a contract on a one-year or three-year term, a fixed starting fee for standard setups, and for bigger or more complex businesses a variable platform fee based on revenue and business model. Card processing rates vary by country.' },
+    answer: 'Shopify’s UK pricing page lists Shopify Plus from £1,800 a month (read 30 November 2026; Shopify does not say whether VAT is included). Plus runs on a 1 or 3 year term, and Shopify says larger or more complex businesses may pay a variable platform fee based on revenue. The build cost sits on top: published UK agency figures start around £30,000.' },
   { category: 'cost', question: 'Why is Shopify Plus so expensive?',
     answer: 'Because it is priced for businesses where the features pay for themselves: native B2B, custom checkout logic, several stores, higher API limits, priority support and a formal uptime commitment. For a brand that needs those, Plus often costs less than the apps and workarounds it replaces. For a brand that does not, it is simply a bigger bill for the same shop.' },
   { category: 'cost', question: 'What drives the cost of a Shopify Plus build?',
     answer: 'Five things: how much custom design you want, how much data and custom logic comes across in a migration, how many systems connect to the store (ERP, warehouse, email, reviews), whether you need B2B or several stores, and how much checkout and Shopify Functions work there is. We scope each one after a discovery call and quote a fixed price per stage.' },
   { category: 'cost', question: 'How much do Shopify Plus agencies charge?',
-    answer: 'It varies widely because the work varies widely. A theme refresh and a replatform from Salesforce Commerce Cloud with an ERP connection are completely different jobs. Most agencies quote fixed-scope builds plus an ongoing support retainer. Be wary of anyone who quotes before seeing your catalogue, integrations and custom logic. We scope first and quote per stage.' },
+    answer: 'Published UK figures start around £30,000 for a Plus build. Imaginaire lists native Plus projects from £30k and headless from £60k, and Limely lists bespoke Plus builds from £30,000 plus VAT. Webdigita lists £30,000 to £60,000 for Magento with an ERP moving to Plus (all read 30 November 2026). FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign.' },
+  { category: 'cost', question: 'What is the downside of Shopify Plus?',
+    answer: 'The main downsides are cost and commitment. Plus starts at £1,800 a month on a 1 or 3 year term, and larger businesses may pay a revenue-based platform fee on top. Checkout changes must go through Shopify’s extensions and Functions, not direct code edits. And since B2B now runs on lower plans too, some brands pay for Plus features they never use.' },
   { category: 'cost', question: 'Are there transaction fees on Shopify Plus?',
     answer: 'If you use Shopify Payments, you pay card processing rates, which Shopify says vary by country. If you use a third-party payment provider instead, Shopify adds its own transaction fee on top of that provider’s fees. Shopify’s Plus pricing page lists the current rates. It is worth modelling both routes before you choose a payment set-up for your UK store.' },
 
@@ -91,6 +107,8 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'A Shopify Plus agency designs, builds, migrates and supports stores on the Plus plan. The useful ones do the engineering below the theme: checkout extensions, Shopify Functions, B2B set-up, multi-store and Markets configuration, and integrations with ERP and warehouse systems. A standard Shopify agency can build a beautiful theme. A Plus agency should also be comfortable with that back-end work.' },
   { category: 'agency', question: 'Do I need a Shopify Plus Partner to run a Plus store?',
     answer: 'No. Shopify runs a partner programme, and agencies that meet its criteria can show partner tiers. It is a useful signal, not a requirement: any competent developer can work on a Plus store once you give them staff or collaborator access. What matters more is whether the team has already done the B2B, checkout and integration work your store needs. If your procurement asks for a badged partner, Shopify’s partner directory lists them.' },
+  { category: 'agency', question: 'Which Shopify Plus agency is the best for UK brands?',
+    answer: 'We put FactoryJet first for UK brands whose Plus work is heavy on B2B, checkout extensions, Shopify Functions and ERP links, with a fixed quote and a working demo before you sign. FactoryJet is rated 5.0 on Clutch. Match any agency to your job: replatform, B2B, conversion or subscriptions. Our blog compares the field in Best Shopify Plus Agencies for UK Brands (2026).' },
   { category: 'agency', question: 'Is there a Shopify Plus agency in the UK?',
     answer: 'Yes, many. Names that show up often in UK searches include Charle, Imaginaire, Eastside Co and Swanky, and we list them on this page with a short note on each. FactoryJet also works with UK merchants. The right choice depends on whether you want a large accredited partner with a marketing arm, or a senior engineering team focused on build and support.' },
   { category: 'agency', question: 'Do you work with brands in London?',
@@ -112,7 +130,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
 
   // ── B2B, checkout and Functions ──
   { category: 'tech', question: 'Does Shopify have a B2B platform?',
-    answer: 'Yes. Shopify B2B lets you sell to trade buyers from the same admin as your retail store. You set up each business as a company, with its own locations, buyer contacts, catalogues, price lists and payment terms. Full native B2B is built for the Plus plan. For bigger wholesale operations, it removes the tag-based workarounds many older Shopify stores still rely on.' },
+    answer: 'Yes. Shopify B2B lets you sell to trade buyers from the same admin as your retail store, and Shopify says it runs on Basic, Grow, Advanced and Plus. Lower plans allow 3 catalogue assignments per B2B market. Plus removes that limit, can tie a catalogue to one company, and adds deposits and partial payments. Net terms work on all four plans.' },
   { category: 'tech', question: 'What is checkout extensibility?',
     answer: 'It is Shopify’s current way to customise checkout safely. In plain terms, you add small approved building blocks to the checkout, such as a gift message box, a delivery date picker or a trust badge, instead of editing checkout code directly. Because the blocks sit on top of Shopify’s checkout, they keep working when Shopify updates it. Plus gets the widest set of options.' },
   { category: 'tech', question: 'What are Shopify Functions, and what happened to Shopify Scripts?',
@@ -268,7 +286,7 @@ export default function ShopifyPlusUKPage() {
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
                   <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
-                  <div className="upd">Last updated<br />24 September 2026</div>
+                  <div className="upd">Last updated<br />30 November 2026</div>
                 </div>
 
                 <div className="mt-6" style={{ maxWidth: 560 }}>
@@ -319,12 +337,11 @@ export default function ShopifyPlusUKPage() {
             <div className="def mt-6" style={{ maxWidth: 940 }}>
               <span className="lab">And how much does Shopify Plus cost?</span>
               <p>
-                Shopify sets that fee, so check{' '}
-                <a href={SRC_PLUS_PRICING} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Shopify’s own Plus pricing page</a>{' '}
-                for current figures. The shape: a one-year or three-year contract, a fixed starting fee for
-                standard setups, and a variable platform fee based on revenue and business model for bigger or
-                more complex businesses. The build cost on top depends on design, migration, integrations and
-                custom logic.
+                <a href={SRC_PLUS_PRICING} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Shopify’s UK pricing page</a>{' '}
+                lists Shopify Plus from £1,800 a month (read 30 November 2026; Shopify does not say whether VAT
+                is included). Plus runs on a 1 or 3 year term, and larger or more complex businesses may pay a
+                variable platform fee based on revenue. The build sits on top: published UK agency figures start
+                around £30,000. <a href="#plus-cost" style={{ textDecoration: 'underline' }}>See the sourced ranges</a>.
               </p>
             </div>
             <p className="lead mt-8" style={{ maxWidth: 920 }}>
@@ -357,6 +374,60 @@ export default function ShopifyPlusUKPage() {
           </div>
         </section>
 
+        {/* ═══ 3b. COST: Shopify's fee, then published UK agency ranges (never our prices) ═══ */}
+        <section className="sec-lg" id="plus-cost">
+          <div className="wrap">
+            <div style={{ maxWidth: 800 }}>
+              <span className="eyebrow">Shopify Plus pricing UK</span>
+              <h2>How much does Shopify Plus cost in the UK?</h2>
+              <p className="lead mt-4" data-speakable="true">
+                Shopify Plus costs from £1,800 a month on Shopify’s UK pricing page, read on 30 November 2026.
+                Shopify’s plan documentation lists 1 year and 3 year terms, with a lower monthly rate on the
+                longer one, and says larger businesses may pay a variable platform fee based on revenue and
+                business model. Card rates are separate, and the build is a separate cost again.
+              </p>
+              <ul className="scope-list yes-list mt-6">
+                <li><b>Platform fee.</b> From £1,800 a month, per <a href={SRC_PLUS_PRICING} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Shopify UK pricing</a>. VAT is not stated next to the price.</li>
+                <li><b>Term.</b> 1 or 3 years, per the <a href={SRC_PLUS_PLAN} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Shopify Plus plan article</a>.</li>
+                <li><b>Variable platform fee.</b> Possible for larger or more complex businesses; it differs for B2B and D2C.</li>
+                <li><b>Build and support.</b> Paid to your agency, on top of Shopify’s fee. Ranges below.</li>
+              </ul>
+            </div>
+
+            <div style={{ maxWidth: 800 }} className="mt-12">
+              <h2>What Shopify Plus agencies charge in the UK</h2>
+              <p className="lead mt-4">
+                Published UK figures for a Shopify Plus build start around £30,000 and pass £150,000 for an
+                enterprise replatform with several stores and B2B. Each row below is the named firm’s own figure,
+                read on its page on 30 November 2026. These are market ranges, not FactoryJet prices.
+              </p>
+            </div>
+            <div className="card mt-8" style={{ padding: 0, overflowX: 'auto', maxWidth: 1000 }}>
+              <table className="cmp-table" style={{ minWidth: 560 }}>
+                <thead>
+                  <tr><th>Job</th><th>Published by</th><th className="fj">Listed price</th></tr>
+                </thead>
+                <tbody>
+                  {PLUS_COST_ROWS.map((r) => (
+                    <tr key={r.job}>
+                      <td className="feat">{r.job}</td>
+                      <td><a href={r.url} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>{r.firm}</a></td>
+                      <td className="fj">{r.range}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p style={{ fontFamily: 'var(--fm)', fontSize: 11, color: 'var(--n400)', marginTop: 14, maxWidth: 1000 }}>
+              Read 30 November 2026 on each firm’s own page. Only Limely states VAT. Scope differs between firms, so ask every bidder to list what the price includes.
+            </p>
+            <p className="mt-6" style={{ maxWidth: 800 }}>
+              <b>How FactoryJet prices Plus work:</b> a fixed price per agreed scope, quoted in writing after a
+              short scoping call, and a working demo before you sign.
+            </p>
+          </div>
+        </section>
+
         {/* ═══ 4. SHOPIFY VS SHOPIFY PLUS (comparison table) ═══ */}
         <section className="sec-lg">
           <div className="wrap">
@@ -375,14 +446,14 @@ export default function ShopifyPlusUKPage() {
                 <thead>
                   <tr>
                     <th>Your situation</th>
-                    <th>Standard Shopify is enough</th>
+                    <th>Standard Shopify (Basic, Grow, Advanced) is enough</th>
                     <th className="fj">Shopify Plus is worth it</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr><td className="feat">Checkout</td><td><span className="yes">Branding, standard fields and App Store apps cover it</span></td><td className="fj"><span className="yes">You need custom checkout steps, fields or rules</span></td></tr>
                   <tr><td className="feat">Discount and shipping logic</td><td><span className="yes">Standard discounts plus public apps do the job</span></td><td className="fj"><span className="yes">You need your own Shopify Functions in a custom app</span></td></tr>
-                  <tr><td className="feat">Trade and wholesale</td><td><span className="partial">A few trade customers, simple price rules</span></td><td className="fj"><span className="yes">Company accounts, price lists, payment terms at scale</span></td></tr>
+                  <tr><td className="feat">Trade and wholesale</td><td><span className="yes">Native B2B with up to 3 catalogues per market and net terms</span></td><td className="fj"><span className="yes">More catalogues, catalogues per company, deposits and partial payments</span></td></tr>
                   <tr><td className="feat">Stores and regions</td><td><span className="yes">One store, Markets for currency and language</span></td><td className="fj"><span className="yes">Separate stores per region, brand or wholesale</span></td></tr>
                   <tr><td className="feat">Team size</td><td><span className="yes">A small team fits the plan’s staff limits</span></td><td className="fj"><span className="yes">Many staff, custom permission groups, one organisation admin</span></td></tr>
                   <tr><td className="feat">Trading peaks</td><td><span className="partial">Standard support is fine for your peaks</span></td><td className="fj"><span className="yes">Big drops or Black Friday where minutes matter</span></td></tr>
@@ -395,8 +466,8 @@ export default function ShopifyPlusUKPage() {
               <p>
                 The mistake we see most often runs both ways. Some brands pay for Plus for two years and never
                 use a single Plus feature, because nobody built the checkout or B2B work they upgraded for.
-                Others stay on Advanced and stack six paid apps to fake wholesale pricing, which costs more, runs
-                slower and breaks more often than native Plus B2B would.
+                Others stay on Advanced and stack paid apps to fake checkout rules or company-specific trade pricing,
+                which costs more, runs slower and breaks more often than the native Plus features would.
               </p>
               <p>
                 If you are still on standard Shopify and mainly want a better-looking, faster store, start with
@@ -425,7 +496,7 @@ export default function ShopifyPlusUKPage() {
               {[
                 { n: '01', t: 'Checkout customisation', d: 'Add your own steps, fields and content to checkout through checkout extensions: small approved building blocks such as a gift message, a delivery date picker or a B2B purchase order number. They survive Shopify’s updates because they sit on top of the checkout, not inside it.' },
                 { n: '02', t: 'Custom Shopify Functions', d: 'A Shopify Function is a small piece of your own code that changes how Shopify’s back end behaves. Only Plus stores can run custom apps that contain Functions. That is how you build discounts, delivery rules and payment rules that no public app offers.' },
-                { n: '03', t: 'Native B2B wholesale', d: 'Trade customers set up as companies, with their own locations, buyers, catalogues, price lists, payment terms, deposits and partial payments. Your wholesale and retail customers shop from the same admin, stock and product data.' },
+                { n: '03', t: 'B2B beyond three catalogues', d: 'Every plan from Basic up now has Shopify B2B with up to 3 catalogue assignments per B2B market. Plus adds unlimited catalogues, catalogues tied to one company or location, deposits and partial payments, per Shopify’s B2B plan table.' },
                 { n: '04', t: 'Nine expansion stores', d: 'Extra stores for other regions, brands or a separate wholesale store, all under one organisation admin, so staff and permissions are managed in one place. Useful when catalogues, stock or teams genuinely differ by market.' },
                 { n: '05', t: 'Up to 50 markets', d: 'Shopify Markets lets one store sell in many countries with local currency, language and domain. On Plus the ceiling is higher, so a single store can cover the UK, Ireland, the EU and beyond before you need separate stores.' },
                 { n: '06', t: 'Unlimited staff and custom permissions', d: 'Unlimited staff accounts and custom user groups, so customer service, warehouse, marketing and finance each see what they need and nothing else. That matters more than it sounds once a team passes a dozen people.' },
@@ -486,7 +557,7 @@ export default function ShopifyPlusUKPage() {
                 <p className="mt-4">Orders, stock, prices and customer accounts flowing between Shopify Plus and NetSuite, Business Central, Sage, Brightpearl, Linnworks or your warehouse partner, with alerts when a sync fails.</p>
               </li>
               <li className="card">
-                <h3>Shopify Plus support</h3>
+                <h3>Shopify Plus support and monthly development</h3>
                 <p className="mt-4">A monthly retainer from the same engineers: fixes, improvements, new extensions, peak-trading preparation and integration monitoring, with a written log of every change. Plus <a href="/uk/shopify-seo">Shopify SEO</a> when you need it. See <a href="/uk/shopify-maintenance-services">Shopify maintenance services in the UK</a>.</p>
               </li>
             </ul>
@@ -539,65 +610,32 @@ export default function ShopifyPlusUKPage() {
           </div>
         </section>
 
-        {/* ═══ 8. MIGRATION STEP BY STEP ═══ */}
+        {/* ═══ 8. UPGRADE + MIGRATION (summary; full detail on /uk/shopify-migration) ═══ */}
         <section className="sec-lg">
           <div className="wrap">
-            <div style={{ maxWidth: 760 }}>
-              <span className="eyebrow">Shopify Plus migration</span>
-              <h2>How a migration to Shopify Plus runs, step by step</h2>
+            <div style={{ maxWidth: 800 }}>
+              <span className="eyebrow">Shopify to Shopify Plus</span>
+              <h2>Upgrading from Shopify to Shopify Plus, or migrating from another platform</h2>
               <p className="lead mt-4">
-                Whether you are coming from Magento, WooCommerce, Salesforce Commerce Cloud or BigCommerce, the
-                steps are the same. What changes is where the complexity hides. Here is the order we work in.
+                Moving from Shopify to Shopify Plus is a plan change, not a migration. Your products, customers,
+                orders and theme stay where they are; you sign Shopify’s Plus agreement and the features switch on.
+                Nothing you upgraded for is built automatically, so plan the checkout extensions, Functions, B2B
+                catalogues or expansion stores before you sign.
+              </p>
+              <ul className="scope-list num-list mt-6">
+                <li><b>Upgrading from standard Shopify.</b> Nothing moves. The work is building the Plus features you pay for in the first 90 days.</li>
+                <li><b>From Magento or Adobe Commerce.</b> Customer groups, tier prices and custom modules mapped to B2B catalogues and Functions, with a full redirect map.</li>
+                <li><b>From WooCommerce, BigCommerce or Salesforce Commerce Cloud.</b> Plugins or custom code replaced with native features, and integrations rewired and tested.</li>
+              </ul>
+              <p className="mt-6">
+                Our <a href="/uk/shopify-migration">Shopify migration page for UK stores</a> covers the full
+                step-by-step method, data and redirect planning, and published UK migration price ranges.
+                If you are on Magento and not yet sure about leaving, our <a href="/uk/magento">UK Magento agency</a> page
+                explains how we decide between staying and moving. For a custom front end on Plus, see{' '}
+                <a href="/uk/headless-shopify-development">headless Shopify development in the UK</a>. If you are
+                staying on your current plan and want a new design, see our <a href="/uk/ecommerce-redesign">UK ecommerce redesign</a> page.
               </p>
             </div>
-            <ol className="stack mt-10" style={{ maxWidth: 900 }}>
-              {[
-                { n: '01', t: 'Audit what you have', d: 'Catalogue structure, customer groups, B2B pricing, extensions or plugins, custom code, integrations and traffic by URL. We write down every behaviour the current store has, including the ones nobody remembers asking for.' },
-                { n: '02', t: 'Map it to Shopify Plus', d: 'Each behaviour gets a home: native Shopify, native B2B, Markets, a Shopify Function, a checkout extension, a public app or custom code. Anything that does not fit is flagged early, before you commit to a timeline.' },
-                { n: '03', t: 'Build the redirect map', d: 'Shopify uses its own URL patterns, so every product, category and content page needs a permanent redirect to its new address. This protects your Google rankings and is treated as a core deliverable, not an afterthought.' },
-                { n: '04', t: 'Test-migrate the data', d: 'Products, variants, images, customers, addresses, order history and trade accounts move in test runs, then get checked against the old store. Customer passwords cannot be moved, so we plan a friendly email for sign-in.' },
-                { n: '05', t: 'Rebuild custom logic and integrations', d: 'Functions, checkout extensions and B2B rules replace old extensions and Scripts. ERP, 3PL, email and review integrations are rewired and tested with real order flows.' },
-                { n: '06', t: 'Build and test the storefront', d: 'Theme build, then full testing on a staging store: checkout with real payment methods, VAT and duties for each market, trade ordering, and mobile speed.' },
-                { n: '07', t: 'Launch at a quiet hour', d: 'A short content freeze, a final data sync, DNS switch and redirect check, with the team watching orders, payments and integrations live.' },
-                { n: '08', t: 'Stay for support', d: 'We watch rankings, errors and integrations closely for the first weeks, then move into a monthly support retainer with the same engineers.' },
-              ].map((s) => (
-                <li key={s.n} className="card" style={{ display: 'flex', gap: 18, alignItems: 'flex-start' }}>
-                  <span style={{ fontFamily: 'var(--fm)', fontWeight: 700, fontSize: 15, color: 'var(--orange)', minWidth: 34 }}>{s.n}</span>
-                  <div>
-                    <h3 style={{ fontSize: 18 }}>{s.t}</h3>
-                    <p className="mt-2" style={{ marginTop: 6 }}>{s.d}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
-
-            <div className="card mt-10" style={{ padding: 0, overflow: 'hidden', maxWidth: 1000 }}>
-              <table className="cmp-table">
-                <thead>
-                  <tr>
-                    <th>Coming from</th>
-                    <th>Where the work usually hides</th>
-                    <th className="fj">What we plan for</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><td className="feat">Magento or Adobe Commerce</td><td>Customer groups, tier prices, configurable products, years of extensions and custom modules</td><td className="fj">Native B2B catalogues, Functions for pricing rules, and a big redirect map</td></tr>
-                  <tr><td className="feat">WooCommerce</td><td>Dozens of plugins, custom fields in WordPress, blog and product content mixed together</td><td className="fj">Replacing plugins with native features or a small set of apps, moving content cleanly</td></tr>
-                  <tr><td className="feat">Salesforce Commerce Cloud</td><td>Deep custom code, complex promotions and tight enterprise integrations</td><td className="fj">Functions and extensions for promotions, careful ERP and order management rewiring</td></tr>
-                  <tr><td className="feat">BigCommerce</td><td>Price lists, customer groups and multi-storefront set-ups</td><td className="fj">Mapping to B2B catalogues and Markets or expansion stores</td></tr>
-                  <tr><td className="feat">Standard Shopify</td><td>Nothing moves: it is a plan change</td><td className="fj">Building the checkout, B2B or multi-store work you upgraded for</td></tr>
-                </tbody>
-              </table>
-            </div>
-            <p className="mt-6" style={{ maxWidth: 820 }}>
-              If you are on Magento and not yet sure about leaving, our <a href="/uk/magento">UK Magento agency</a> page
-              explains how we decide between staying and moving. Many trade sellers weighing Plus B2B should also read
-              our <a href="/uk/b2b-ecommerce">UK B2B ecommerce</a> page and our{' '}
-              <a href="/uk/shopify-plus-b2b">Shopify Plus B2B page for UK wholesalers</a>. If you want a custom front end on
-              Plus, see <a href="/uk/headless-shopify-development">headless Shopify development in the UK</a>. For a move to standard Shopify or Plus, with UK
-              price ranges, see <a href="/uk/shopify-migration">Shopify migration for UK stores</a>. If you are
-              staying on your current plan and want a new design, see our <a href="/uk/ecommerce-redesign">UK ecommerce redesign</a> page.
-            </p>
           </div>
         </section>
 
@@ -607,44 +645,25 @@ export default function ShopifyPlusUKPage() {
           label={'Get my free Shopify Plus review'}
         />
 
-        {/* ═══ 9. B2B ═══ */}
+        {/* ═══ 9. B2B (summary; full detail on /uk/shopify-plus-b2b) ═══ */}
         <section className="sec-lg dot-grid">
           <div className="wrap">
-            <div className="col-6040">
-              <div>
-                <span className="eyebrow">Shopify Plus B2B</span>
-                <h2>Shopify Plus B2B: wholesale set up properly, not with tags</h2>
-                <div className="stack mt-6">
-                  <p>
-                    Many UK brands sell to trade on Shopify with a workaround: tag a customer as wholesale, hide
-                    prices with an app, and handle anything unusual by email. It works for five trade accounts. It
-                    falls apart at fifty.
-                  </p>
-                  <p>
-                    Native B2B on Shopify Plus treats each business as a company. A company has locations (a
-                    head office and three shops, say), buyers who can place orders, and a catalogue with its own
-                    products and prices. You add payment terms, so approved buyers pay on account, and deposits or
-                    partial payments for bigger orders. Retail and wholesale share one admin, one stock pool and
-                    one set of product data.
-                  </p>
-                  <p>
-                    The part most agencies skip is the ERP. Trade customers expect their account balance, credit
-                    limit and negotiated prices to be right. That data usually lives in NetSuite, Business Central
-                    or Sage, so we connect it, rather than asking your team to keep two systems in step by hand.
-                  </p>
-                </div>
-              </div>
-              <div className="card">
-                <span className="eyebrow">What a Plus B2B build covers</span>
-                <ul className="scope-list num-list mt-4">
-                  <li><b>Company set-up.</b> Trade accounts moved in bulk, with locations and buyers.</li>
-                  <li><b>Catalogues and price lists.</b> Per company or per group, including volume pricing.</li>
-                  <li><b>Payment terms.</b> Pay on account, deposits and partial payments where needed.</li>
-                  <li><b>Ordering rules.</b> Minimums and quantity steps, enforced with Shopify Functions.</li>
-                  <li><b>Trade checkout fields.</b> Purchase order numbers and delivery instructions.</li>
-                  <li><b>ERP sync.</b> Prices, stock, credit and invoices kept in step automatically.</li>
-                  <li><b>Quick reorder.</b> A simple way for trade buyers to repeat past orders.</li>
-                </ul>
+            <div style={{ maxWidth: 800 }}>
+              <span className="eyebrow">Shopify Plus B2B</span>
+              <h2>Shopify Plus B2B: what Plus adds for trade selling</h2>
+              <div className="stack mt-6">
+                <p>
+                  Shopify B2B is no longer Plus-only. Shopify’s{' '}
+                  <a href={SRC_B2B_PLANS} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>B2B plan table</a>{' '}
+                  (read 30 November 2026) shows company accounts, net terms and up to 3 catalogue assignments per
+                  B2B market on Basic, Grow and Advanced. Plus adds unlimited catalogues, catalogues tied to one
+                  company or location, and deposits and partial payments for larger trade orders.
+                </p>
+                <p>
+                  The full plan table, UK net terms and VAT set-up, and how we connect trade pricing to your ERP
+                  are on our <a href="/uk/shopify-plus-b2b">Shopify Plus B2B page for UK wholesalers</a>. For B2B on
+                  other platforms, see <a href="/uk/b2b-ecommerce">UK B2B ecommerce</a>.
+                </p>
               </div>
             </div>
           </div>

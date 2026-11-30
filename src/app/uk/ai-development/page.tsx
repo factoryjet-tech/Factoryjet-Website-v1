@@ -866,7 +866,8 @@ export default function AiDevelopmentUKPage() {
                     we think about builds in more depth? Read our guide on{' '}
                     <a href="/blog/how-to-build-an-ai-agent-uk-2026">how to build an AI agent in the UK</a>, or our{' '}
                     <a href="#ai-integration">AI integration services</a> section above. For prices in pounds, see
-                    our <a href="/blog/ai-cost-uk-2026">AI cost guide for the UK</a>.
+                    our <a href="/blog/ai-cost-uk-2026">AI cost guide for the UK</a>. Comparing suppliers? Our list of the{' '}
+                    <a href="/blog/best-ai-development-companies-uk-2026">best AI development companies in the UK</a> sets ten firms side by side.
                   </p>
                 </div>
               </div>

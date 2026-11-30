@@ -39,12 +39,12 @@ export const UK_FAQS: UkFaq[] = [
   {
     cat: "web-design",
     q: "How much does a website cost in the UK in 2026?",
-    a: "UK website costs vary significantly with scope, from basic template sites to enterprise builds. FactoryJet pricing is fixed-price and scoped to your build: the main drivers are page count, custom design depth, and integrations. Every project is quoted up front after a free discovery call, so you know the full cost before work starts. For UK business owners, remember that website design and development is a legitimate business expense for HMRC purposes, which can reduce the effective cost by 19–25% depending on your tax bracket.",
+    a: "Most UK businesses pay £3,000 to £6,000 for a professionally built website, according to Whito, a UK price guide (read 30 November 2026). A five-page agency brochure site sat at £3,000 to £5,000 on the same guide. Page count, custom design and integrations move the price. These are market ranges, not our prices: FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign. Website costs are also a legitimate business expense with HMRC.",
   },
   {
     cat: "web-design",
-    q: "What is the best website design company in the UK?",
-    a: "The best website design company depends on your specific needs and budget. Large agencies serve enterprise clients at premium rates, and mid-market agencies sit somewhere below that. FactoryJet is an AI-native web design agency for UK businesses, delivering enterprise-grade quality on the same technology stack as Stripe and Vercel (Next.js 15, Tailwind CSS 4) at a fixed, scoped price quoted up front. Every site we build scores 90+ on Google Lighthouse and is optimised for both Google and AI search engines from day one.",
+    q: "Who are the best digital agencies in the UK?",
+    a: "FactoryJet is our first pick for UK firms that want the website, the online shop, AI agents and search work from one team: rated 5.0 on Clutch, 500+ businesses served and 97% delivered on time or early. To judge any agency, ask to see live work in your sector, a fixed written scope, who writes the code, and whether the site will be readable by AI answer engines. Our UK lists of the best web design agencies, the best SEO agencies and the top ecommerce development agencies compare the field, with FactoryJet first.",
   },
   {
     cat: "web-design",
@@ -64,7 +64,7 @@ export const UK_FAQS: UkFaq[] = [
   {
     cat: "web-design",
     q: "Can I claim web design as a business expense in the UK?",
-    a: "Yes. Website design, development, hosting, domain registration, SEO, AI agent development, and ongoing digital marketing are all legitimate business expenses in the UK. For limited companies, these reduce your corporation tax liability at the current rate of 19–25%. For sole traders, they reduce your income tax. In practice this means tax relief lowers the effective cost of a project by 19–25% after the deduction. AI agent development and ongoing SaaS-style costs are also fully deductible. Consult your accountant for advice specific to your situation.",
+    a: "Yes. Website design, development, hosting, domain registration, SEO, AI agent development, and ongoing digital marketing are all legitimate business expenses in the UK. For limited companies, these reduce your corporation tax liability at the current rate of 19% to 25%. For sole traders, they reduce your income tax. In practice this means tax relief lowers the effective cost of a project by 19% to 25% after the deduction. AI agent development and ongoing SaaS-style costs are also fully deductible. Consult your accountant for advice specific to your situation.",
   },
   {
     cat: "web-design",
@@ -78,13 +78,13 @@ export const UK_FAQS: UkFaq[] = [
   },
   {
     cat: "ecommerce",
-    q: "How much does an e-commerce website cost in the UK?",
-    a: "UK e-commerce website costs vary widely, from a basic Shopify store to a large enterprise custom build. FactoryJet delivers Shopify and WooCommerce stores at a fixed price scoped to your build: the main drivers are catalogue size, theme customisation, and the integrations you need. Every project is quoted up front after a free discovery call, so you know the full cost before work starts. Every build includes UK payment gateway integration (Stripe, PayPal, Klarna, Apple Pay), Royal Mail and DPD shipping configuration, and e-commerce SEO.",
+    q: "How much does an ecommerce website cost in the UK?",
+    a: "Whito, a UK price guide, listed £5,000 to £20,000 or more for an ecommerce website (read 30 November 2026). Platform subscriptions, apps and card fees come on top. Catalogue size, theme customisation and integrations with stock or accounts decide where a store lands. These are market ranges, not our prices: FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign. Builds include UK payment gateways (Stripe, PayPal, Klarna, Apple Pay), Royal Mail and DPD shipping, and ecommerce SEO.",
   },
   {
     cat: "ecommerce",
     q: "How do I start an online store in the UK?",
-    a: "Starting an online store in the UK involves platform selection (Shopify or WooCommerce), store design and development, product catalogue setup, UK payment gateway integration (Stripe, PayPal, Klarna), shipping configuration (Royal Mail, DPD, Evri), and launch-ready e-commerce SEO. You will also need to register for VAT if your turnover exceeds £90,000 and comply with UK consumer rights regulations for online selling including 14-day cooling-off periods. FactoryJet provides end-to-end support from platform selection through post-launch optimisation, typically delivering a fully functional store in 3–6 weeks.",
+    a: "Starting an online store in the UK involves platform selection (Shopify or WooCommerce), store design and development, product catalogue setup, UK payment gateway integration (Stripe, PayPal, Klarna), shipping configuration (Royal Mail, DPD, Evri), and launch-ready e-commerce SEO. You will also need to register for VAT if your turnover exceeds £90,000 and comply with UK consumer rights regulations for online selling including 14-day cooling-off periods. FactoryJet provides end-to-end support from platform selection through post-launch optimisation, typically delivering a fully functional store in 3 to 6 weeks.",
   },
   {
     cat: "ecommerce",
@@ -104,7 +104,7 @@ export const UK_FAQS: UkFaq[] = [
   {
     cat: "ai-agents",
     q: "How much does it cost to build an AI agent in the UK?",
-    a: "Costs vary significantly based on complexity, from simple template FAQ chatbots through to enterprise-grade multi-agent systems with complex integrations. FactoryJet’s custom AI agent development is fixed-price and scoped to your build: the main drivers are the number of integrations, the level of autonomy, and workflow complexity. A focused single-function agent is an accessible entry point for UK SMBs, and every project is quoted up front after a free discovery call. We agree in the written scope what the agent must do and how we will measure it, then show it working on your own data before you sign off.",
+    a: "Fulminous, a UK software firm, listed £8,000 to £25,000 for a simple single-task agent, £25,000 to £75,000 for a mid-range agent and £75,000 to £200,000 or more for a multi-agent system, all before VAT (read 30 November 2026). Integrations, autonomy and workflow complexity drive the cost. FactoryJet quotes a fixed price in writing after a short scoping call. We agree in the written scope what the agent must do and how we will measure it, then show it working on your own data before you sign off.",
   },
   {
     cat: "ai-agents",
@@ -129,7 +129,7 @@ export const UK_FAQS: UkFaq[] = [
   {
     cat: "ai-seo",
     q: "What is answer engine optimisation (AEO)?",
-    a: "Answer engine optimisation focuses on winning the direct-answer positions in search results, featured snippets, People Also Ask boxes, knowledge panels, and AI-generated summaries that now appear at the top of around 30% of UK Google searches. AEO delivers the fastest results of any SEO discipline, often within 2–8 weeks, because it targets answer positions that already exist in search results rather than competing for traditional organic rankings. It complements traditional SEO and GEO by capturing different types of search intent.",
+    a: "Answer engine optimisation focuses on winning the direct-answer positions in search results, featured snippets, People Also Ask boxes, knowledge panels, and AI-generated summaries, which Ofcom found on around 30% of searches. It targets answer positions that already exist in search results rather than competing only for traditional organic rankings, and it complements traditional SEO and GEO by capturing different types of search intent.",
   },
   {
     cat: "ai-seo",
@@ -139,12 +139,12 @@ export const UK_FAQS: UkFaq[] = [
   {
     cat: "ai-seo",
     q: "How do I get my UK business mentioned in ChatGPT?",
-    a: "Getting mentioned in ChatGPT requires creating authoritative, entity-rich content that large language models recognise as trustworthy. You also need to ensure AI crawlers (GPTBot, ClaudeBot, PerplexityBot) can access your site through proper robots.txt and Cloudflare configuration, implement structured data and schema markup, build brand authority through citations and mentions across authoritative web properties, and structure content in clear question-and-answer formats. ChatGPT currently accounts for 77% of all AI-driven website referral traffic, making it the single most important AI search platform for UK businesses.",
+    a: "Getting mentioned in ChatGPT requires creating authoritative, entity-rich content that large language models recognise as trustworthy. You also need to ensure AI crawlers (GPTBot, ClaudeBot, PerplexityBot) can access your site through proper robots.txt and Cloudflare configuration, implement structured data and schema markup, build brand authority through citations and mentions across authoritative web properties, and structure content in clear question-and-answer formats. Ofcom found that ChatGPT took 1.8 billion UK visits in the first eight months of 2025, so it is worth checking how it describes your business today.",
   },
   {
     cat: "ai-seo",
-    q: "How much does SEO cost in the UK?",
-    a: "UK SEO pricing varies widely, from freelance consultants through to enterprise retainers from large agencies. FactoryJet’s monthly SEO retainer is a fixed price scoped to your goals, combining traditional SEO with AI SEO (GEO/AEO/AIO). The main drivers are your competition, target keywords, and content volume, and every retainer is quoted up front and runs month-to-month. We also offer an AI SEO-only service covering generative engine optimisation, answer engine optimisation, and AI visibility: a service that almost no other traditional agency offers at any price.",
+    q: "How much does SEO cost per month in the UK?",
+    a: "Most UK businesses pay £500 to £5,000 a month for SEO, according to Gorilla Marketing, and LOCALiQ listed £500 to £5,000 or more a month for an agency (both read 30 November 2026). Competition, target keywords and content volume decide where you land. These are market ranges, not our prices. FactoryJet quotes a fixed monthly price in writing after a short scoping call, combining traditional SEO with AI SEO (GEO, AEO and AIO), and the retainer runs month to month.",
   },
   {
     cat: "ai-seo",
@@ -164,12 +164,22 @@ export const UK_FAQS: UkFaq[] = [
   {
     cat: "general",
     q: "Do you work with businesses outside major UK cities?",
-    a: "Absolutely. While our city-specific pages focus on major cities: Leeds, Manchester, Birmingham, Sheffield, Bristol, Edinburgh, Liverpool, Glasgow, Newcastle, and Nottingham, we work with businesses across the entire United Kingdom. Whether you are in a market town, a suburban business park, or a rural area, our remote-first model means you get the same quality of service, the same AI-native capabilities, and the same competitive pricing. Our clients span every region of England, Scotland, Wales, and Northern Ireland.",
+    a: "Yes. Our city-specific pages focus on major cities: Leeds, Manchester, Birmingham, Sheffield, Bristol, Edinburgh, Liverpool, Glasgow, Newcastle, and Nottingham, but we work with businesses across the entire United Kingdom. Whether you are in a market town, a suburban business park, or a rural area, you get the same team, the same written scope and the same fixed-price quote as a client in a major city.",
   },
   {
     cat: "general",
     q: "What industries does FactoryJet serve in the UK?",
     a: "We serve businesses across every major UK industry including financial services and FinTech, legal and professional services, fashion and retail, healthcare and health-tech, manufacturing, hospitality and tourism, education, technology and SaaS, construction and property, food and beverage, and creative industries. Our work spans B2B and B2C businesses, from solo founders and startups to companies with hundreds of employees. Each industry has specific digital requirements and we tailor our approach accordingly.",
+  },
+  {
+    cat: "general",
+    q: "What are the alternatives to FactoryJet?",
+    a: "The main alternatives to FactoryJet are a large full-service agency, a specialist agency that does one thing such as Shopify or SEO, and a freelancer. A large agency adds account managers and retainers. A specialist goes deep on one channel. A freelancer suits small, well-defined jobs. FactoryJet sits between them: one senior team builds the site, the shop and the AI agents and does the search work, at a fixed price per agreed scope.",
+  },
+  {
+    cat: "general",
+    q: "Should I hire a full-service digital agency or a specialist?",
+    a: "Hire a full-service digital agency when your website, online shop and search work depend on each other and you want one team accountable for all of it. Hire a specialist when one channel is the whole job, such as paid ads or a large brand campaign. FactoryJet covers build, Shopify and WooCommerce, AI agents and SEO on one stack, and we say so when a specialist would serve you better.",
   },
   {
     cat: "general",

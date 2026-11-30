@@ -11,7 +11,6 @@ type Service = {
   featured?: boolean;
   body: string[];
   imageSide: "left" | "right";
-  keywords: string;
 };
 
 // 2026-08-25 rewrite. The previous copy in this array named Birmingham competitors and
@@ -21,6 +20,10 @@ type Service = {
 // Unsourced numbers about ourselves are a claim we cannot defend, and unsourced numbers
 // about named competitors are worse than that. Both are gone. Nothing below is a figure we
 // cannot show the working for.
+//
+// 2026-11-30: removed the hidden keyword strings (rendered at font-size 0) that ended each
+// card. Hidden keyword text reads as stuffing to crawlers and assistants. The terms that
+// matter now sit inside the visible body copy.
 const SERVICES: Service[] = [
   {
     id: "seo",
@@ -34,10 +37,8 @@ const SERVICES: Service[] = [
     body: [
       "Most Birmingham businesses that come to us are not missing content. They are carrying a site Google struggles to crawl, a Google Business Profile that has been wrong for two years, and a set of service pages competing with each other for the same search. Publishing more on top of that changes nothing.",
       "So the first month is repair. We crawl every page and list what errors, what redirects more than once and what Google is quietly ignoring. We claim the Business Profile, fix the categories and the service areas, and hunt down the wrong versions of your address sitting in old directories. Then we set up Search Console and Analytics properly, so everything after that is measured on your data rather than on somebody's estimate.",
-      "Only then does content start, one service page at a time, each built to rank on its own rather than as a paragraph inside a page that lists everything you do. You approve every page before it goes live, and the monthly report opens with enquiries.",
+      "That is technical SEO and local SEO, done before anything else. Only then does content start, one service page at a time, each built to rank on its own rather than as a paragraph inside a page that lists everything you do. You approve every page before it goes live, and the monthly report opens with enquiries.",
     ],
-    keywords:
-      "seo agency Birmingham seo Birmingham local seo Birmingham technical seo Birmingham search engine optimisation Birmingham West Midlands",
   },
   {
     id: "ai-seo",
@@ -50,10 +51,8 @@ const SERVICES: Service[] = [
     body: [
       "Search is splitting in two. Some people still scroll a results page. Others type the question into ChatGPT, Perplexity or Google's AI answers and read the short reply that names three or four businesses. Being named in that reply is a different job from ranking tenth, and very few Birmingham firms have started on it.",
       "The work is less exotic than the name suggests. Clear factual pages that state what you do, where you do it and who you do it for. Structured data that matches what the page visibly says rather than describing a page that does not exist. Answer-first paragraphs an assistant can lift without rewriting. An llms.txt file at the site root. And a check that the AI crawlers are not being blocked by a robots rule somebody added years ago.",
-      "It is not a replacement for ordinary search work and we will not sell it as one. It is a second front that is currently cheap to compete on because almost nobody local is competing.",
+      "Some agencies call this generative engine optimisation or answer engine optimisation. It is not a replacement for ordinary search work and we will not sell it as one. It is a second front that is currently cheap to compete on because almost nobody local is competing.",
     ],
-    keywords:
-      "ai seo Birmingham generative engine optimisation Birmingham answer engine optimisation Birmingham GEO Birmingham AI search visibility",
   },
   {
     id: "web-design",
@@ -68,8 +67,6 @@ const SERVICES: Service[] = [
       "When a rebuild is the right call, we build in Next.js with React and Tailwind, or inside WordPress, Shopify, Webflow or Framer if that is what your team can keep updated. Google publishes the pass marks for the three Core Web Vitals and we test against them on a real mobile connection, not on a fast office laptop.",
       "Every migration is planned around keeping what already ranks: a full URL map, single-hop redirects, and the old pages checked page by page before anything is switched over. The code goes to your own repository at the end.",
     ],
-    keywords:
-      "web design Birmingham website redesign Birmingham Next.js developer Birmingham WordPress developer Birmingham site migration",
   },
   {
     id: "ecommerce",
@@ -84,8 +81,6 @@ const SERVICES: Service[] = [
       "We work on Shopify, WooCommerce, Magento, and on headless setups where the storefront is custom and the commerce platform sits behind it. The job is the same in each: get the category structure to match how people search, get product data into structured markup that reflects the page, control what is allowed to be indexed, and make the pages fast enough on a phone to survive the visit.",
       "For Birmingham businesses selling to trade and to the public at once, which is common across the Jewellery Quarter and the manufacturing corridors, that also means keeping the trade side out of the public index without hiding the pages you do want found.",
     ],
-    keywords:
-      "ecommerce seo Birmingham Shopify seo Birmingham WooCommerce Birmingham product page seo B2B ecommerce Birmingham",
   },
 ];
 
@@ -201,12 +196,6 @@ function Panel({ service }: { service: Service }) {
             {service.body.map((p, i) => (
               <p key={i}>{p}</p>
             ))}
-            <span
-              aria-hidden="true"
-              style={{ fontSize: 0, position: "absolute", overflow: "hidden" }}
-            >
-              {service.keywords}
-            </span>
           </div>
         </div>
       </div>

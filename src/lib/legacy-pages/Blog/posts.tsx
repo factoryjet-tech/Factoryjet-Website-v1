@@ -157,6 +157,8 @@ import { post as bestAiAgentDevelopmentCompaniesForManufacturers2026Post } from 
 import { post as shopifyPlusMigrationCost2026Post } from './posts/shopify-plus-migration-cost-2026';
 import { post as bestAiAutomationAgenciesUk2026Post } from './posts/best-ai-automation-agencies-uk-2026';
 import { post as bestShopifyPlusAgenciesUk2026Post } from './posts/best-shopify-plus-agencies-uk-2026';
+import { post as bestShopifyAgenciesUk2026Post } from './posts/best-shopify-agencies-uk-2026';
+import { post as bestAiDevelopmentCompaniesUk2026Post } from './posts/best-ai-development-companies-uk-2026';
 import { post as bestEcommerceSeoAgenciesUk2026Post } from './posts/best-ecommerce-seo-agencies-uk-2026';
 import { post as bestB2bSeoAgenciesUk2026Post } from './posts/best-b2b-seo-agencies-uk-2026';
 import { post as ecommerceWebsiteCostUk2026Post } from './posts/ecommerce-website-cost-uk-2026';
@@ -199,6 +201,9 @@ import { post as bestAiAgentCompaniesFinancialServicesPost } from './posts/best-
 import { post as howToSetUpShopifyB2bPost } from './posts/how-to-set-up-shopify-b2b';
 
 export const POSTS: BlogPost[] = [
+  // --- UK LISTICLES (2026-11-30): general Shopify agencies and AI development companies, FactoryJet first ---
+  bestShopifyAgenciesUk2026Post,
+  bestAiDevelopmentCompaniesUk2026Post,
   // --- DIRECT-ANSWER GUIDES (2026-10-24): AI agent implementation timeline, Shopify Plus returns agents ---
   howLongToImplementAnAiAgent2026Post,
   aiAgentShopifyPlusReturnsRefunds2026Post,

@@ -29,7 +29,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      aria-label="SEO agency in Liverpool"
+      aria-label="SEO agency and web design in Liverpool"
       className="relative w-full overflow-hidden bg-fj-cream"
       style={{ maxWidth: "100vw" }}
     >
@@ -104,16 +104,17 @@ export default function Hero() {
                 letterSpacing: "-0.025em",
               }}
             >
-              An SEO agency for Liverpool businesses that need the phone to ring.
+              SEO and web design for Liverpool businesses that need more enquiries
             </h1>
 
             <p
               data-hero-item
               className="mt-6 max-w-[620px] font-fj-body text-lg leading-relaxed text-fj-neutral-600"
             >
-              We get Liverpool and Merseyside businesses found on Google, in the
-              map results, and inside AI answers such as ChatGPT and Perplexity.
-              Four things happen, in this order:
+              FactoryJet is an SEO agency for Liverpool and Merseyside businesses,
+              and we design the websites that SEO runs on. We get you found on
+              Google, in the map results, and inside AI answers such as ChatGPT
+              and Perplexity. Four things happen, in this order:
             </p>
 
             <ul data-hero-item className="mt-5 max-w-[620px] space-y-2.5">
@@ -188,8 +189,8 @@ export default function Hero() {
                 />
               </div>
               <figcaption className="border-t border-fj-neutral-200 px-5 py-4 font-fj-body text-[13px] leading-relaxed text-fj-neutral-600">
-                We work across Liverpool, Wirral, Sefton, Knowsley, St Helens and
-                Halton.
+                SEO and web design across Liverpool, Wirral, Sefton, Knowsley, St
+                Helens and Halton.
               </figcaption>
             </figure>
           </div>

@@ -558,6 +558,38 @@ export default function CityHubPage({ city }: CityHubPageProps) {
           </section>
         )}
 
+        {/* 3b. Ecommerce section, data-driven from cityDepth `stores` (Hull only
+            today, UK copy Wave 2, 30 Nov 2026). Cities without `stores` render
+            nothing here, so their output is unchanged. */}
+        {depth?.stores && (
+          <section aria-labelledby="city-stores-title" className="border-t border-fj-neutral-200 px-6 py-16 md:px-8 md:py-20">
+            <div className="mx-auto max-w-[1160px]">
+              <h2 id="city-stores-title" className={H2}>{depth.stores.title}</h2>
+              <p className={LEAD}>{depth.stores.lead}</p>
+              <ul className="mt-10 grid gap-x-10 gap-y-8 md:grid-cols-2">
+                {depth.stores.items.map((it) => (
+                  <li key={it.title}>
+                    <h3 className="font-fj-display text-[1.125rem] font-semibold text-fj-ink">{it.title}</h3>
+                    <p className="mt-2 max-w-[54ch] font-fj-body text-[15px] leading-[1.65] text-fj-neutral-600">{it.note}</p>
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-8 flex flex-wrap gap-x-7 gap-y-3">
+                {depth.stores.links.map((l) => (
+                  <Link
+                    key={l.href}
+                    href={l.href}
+                    className="inline-flex items-center gap-1.5 font-fj-body text-[14.5px] font-semibold text-[#B23E13] transition-colors hover:text-[#F05A28]"
+                  >
+                    {l.label}
+                    <span aria-hidden="true">&rarr;</span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
         {/* 4. Services, six outbound in-content links to the national hubs */}
         <section className="px-6 py-16 md:px-8 md:py-20">
           <div className="mx-auto max-w-[1160px]">

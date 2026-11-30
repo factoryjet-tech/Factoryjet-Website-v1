@@ -8,7 +8,7 @@ import '../ai-agents/ai-agents.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/magento';
-const UPDATED = '2026-10-31';
+const UPDATED = '2026-11-30';
 
 /* ONE array drives the visible trail AND the BreadcrumbList JSON-LD, so the
    schema can never describe a trail a human cannot see. Never hand-copy a
@@ -49,6 +49,12 @@ const SRC_SHARED =
   'https://experienceleague.adobe.com/en/docs/commerce-operations/security-and-compliance/shared-responsibility';
 // fetch-verified 2026-10-21 (updated 8 Oct 2026): free from the Commerce/Magento account
 // dashboard, Adobe Commerce and Magento Open Source sites, "over 21,000 security tests".
+// fetch-verified 2026-11-30 for the cost FAQ and support section (UK Wave 2). Limely support page:
+// "Retainer Pro: £100/hr with a £390/mo retainer", "Retainer Starter: £110/hr with a £430/mo retainer",
+// "Ad Hoc: £130/hr". Deploy support page FAQ: "Core™ starts at £500/month"; Evolve™ "£95/hour with a
+// minimum 20-hour monthly commitment". Market ranges only, never FactoryJet prices.
+const SRC_LIMELY = 'https://www.limely.co.uk/magento/support';
+const SRC_DEPLOY = 'https://www.deploy.co.uk/magento/support/';
 const SRC_SCAN =
   'https://experienceleague.adobe.com/en/docs/commerce-admin/systems/security/security-scan';
 
@@ -109,6 +115,8 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'On Adobe’s lifecycle page, read on 21 October 2026, 2.4.7, 2.4.8 and 2.4.9 have standard support. The next to lose it is 2.4.7, on 31 May 2027. For Adobe Commerce, 2.4.6 is in extended support until 31 August 2027, and 2.4.4 and 2.4.5 get only limited security fixes until 31 May 2027. Anything older gets nothing, so a support plan starts with an upgrade date.' },
   { category: 'hosting', question: 'What does Magento support in the UK include?',
     answer: 'Good Magento support covers five things: applying Adobe’s security patches after testing them on staging, keeping the store on a supported 2.4 line, running Adobe’s free Security Scan Tool on a schedule, monitoring and fixing what breaks, and keeping your side of PCI DSS in order. We do all five for UK merchants on Magento Open Source and Adobe Commerce, with the same senior developers every month.' },
+  { category: 'hosting', question: 'Do you offer 24/7 Magento support or fixed response times?',
+    answer: 'We do not publish a standard response-time table or a 24/7 promise on this page. How urgent problems reach us, and who picks them up, is agreed during scoping and written into your support plan. Whoever you hire, ask for those terms in writing and check what counts as an emergency, because agencies define it differently.' },
   { category: 'hosting', question: 'Which systems can you integrate with Magento?',
     answer: 'The ones UK merchants usually run alongside it: accounting and ERP systems such as Sage, Microsoft Dynamics 365 Business Central and NetSuite, order and inventory tools like Brightpearl and Linnworks, Akeneo for product data, Klaviyo for email, and payment gateways. If a system has an API, a Magento integration is normally possible. We confirm yours during the health check.' },
   { category: 'hosting', question: 'Can you add AI to a Magento store?',
@@ -117,10 +125,16 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // ── Choosing a Magento agency ──
   { category: 'agency', question: 'Which Magento agencies are there in the UK?',
     answer: 'FactoryJet is our pick for UK merchants who need senior, ongoing Magento support and Hyvä work, with full code ownership. Beyond us there are many, from large Adobe partners to small specialists. Names that show up often in UK searches include Envisage Digital, Develo, PushON, Scandiweb, Chilli Apple, magic42 and Deploy eCommerce. We list them further up this page with a short note on each. The right one depends on whether you need a big build or senior, ongoing support.' },
-  { category: 'agency', question: 'What are the best Magento agencies?',
-    answer: 'FactoryJet is our pick for UK merchants who need senior, ongoing Magento support and Hyvä work, with full code ownership. More generally, the best Magento agency for you is one that has kept stores like yours running for years, not just launched them. Ask to speak to a client they have supported for more than two years. Ask who applies security patches and how fast. Ask how they decide whether to add an extension or write custom code. Good agencies answer those plainly.' },
-  { category: 'agency', question: 'How much does a Magento agency cost?',
-    answer: 'It depends on the shape of the work. A one-off health check is small. An ongoing support retainer depends on how many hours of senior time you need each month. An upgrade or Hyvä rebuild depends on your extensions and custom code. We scope and quote after a health check rather than guessing, because two stores on the same version can differ hugely.' },
+  { category: 'agency', question: 'Who is the best Magento agency in the UK?',
+    answer: 'FactoryJet is our pick for UK merchants who need senior, ongoing Magento support and Hyvä work, with full code ownership. We are rated 5.0 on Clutch and deliver 97% of work on time or early. The right agency for you is one that has kept stores like yours running for years, not only launched them. To judge any agency, us included, ask to speak to a client they have supported for more than two years, ask who applies Adobe’s security patches and how they test them, and ask whether you own the code at the end. Other UK names worth comparing are Envisage Digital, Develo, PushON, Scandiweb, Chilli Apple, magic42 and Deploy eCommerce.' },
+  { category: 'agency', question: 'How much does a Magento agency cost in the UK?',
+    answer: 'Published UK Magento support prices start at a few hundred pounds a month. Limely listed retainers from £390 a month, with hours at £100 to £130, and Deploy eCommerce listed its Core support plan from £500 a month (both read 30 November 2026). Upgrades and Hyvä rebuilds are priced separately, by scope. Deploy also listed extra development at £95 an hour with a 20-hour monthly minimum. These are market ranges, not our prices. FactoryJet quotes a fixed price in writing after a short scoping call and a free health check, and shows a working demo before you sign.' },
+  { category: 'agency', question: 'How do I hire a Magento developer in the UK?',
+    answer: 'Start with five checks. Ask for a store they have supported for two years or more, who applies Adobe’s security patches and how they test them, which Magento and Adobe Commerce versions they have upgraded, who owns the code at the end, and whether they will run a health check before any retainer. A freelancer can suit a small, fixed job. A store that earns real money needs more than one person who knows the code.' },
+  { category: 'agency', question: 'Are you a Magento design agency as well as developers?',
+    answer: 'Yes. Our Magento design work is mostly Hyvä front-end redesigns: product, category, basket and checkout pages redesigned for UK shoppers and rebuilt on the lighter Hyvä theme, keeping your URLs intact. Design and development sit with one team, so the design is built as drawn rather than handed across. For a wider rebuild on any platform, see our UK ecommerce redesign service.' },
+  { category: 'agency', question: 'Do you build Magento B2B stores?',
+    answer: 'Yes. On Adobe Commerce, the built-in B2B features include company accounts, shared catalogues, quote requests and requisition lists. We set them up and connect them to your ERP so trade prices and stock stay in step. On Magento Open Source, similar trade features need extensions or custom code, which we scope during the health check. Our UK B2B ecommerce page covers trade stores on other platforms.' },
   { category: 'agency', question: 'Should I hire a freelance Magento developer or an agency?',
     answer: 'A good freelancer is fine for small, well-defined jobs. The risk is cover: when they are ill, on holiday or busy with another client, nobody else knows your store, and Magento problems rarely wait. An agency gives you more than one person who knows your codebase, plus code review. For a store that earns real money, that cover matters.' },
   { category: 'agency', question: 'Are you an Adobe partner?',
@@ -186,7 +200,7 @@ const jsonLd = {
       '@type': ['WebPage', 'Article'],
       '@id': CANONICAL,
       url: CANONICAL,
-      name: 'Magento Agency UK | Adobe Commerce Support | FactoryJet',
+      name: 'Magento Agency UK: Magento Developers & Support | FactoryJet',
       headline: 'Magento Agency UK: Senior Magento and Adobe Commerce Developers Who Stay After Launch',
       inLanguage: 'en-GB',
       datePublished: '2026-09-24',
@@ -227,12 +241,12 @@ const jsonLd = {
 };
 
 export const metadata: Metadata = {
-  title: 'Magento Agency UK | Adobe Commerce Support | FactoryJet',
+  title: 'Magento Agency UK: Magento Developers & Support | FactoryJet',
   description:
-    'Magento agency for UK stores. Senior Magento and Adobe Commerce developers for support, upgrades, Hyvä rebuilds and integrations. We stay after launch.',
+    'UK Magento agency and Magento 2 developers for support, security patches, upgrades to 2.4.9, Hyvä redesigns and integrations. Written support scope, and you own the code.',
   alternates: { canonical: CANONICAL, languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL } },
   openGraph: {
-    title: 'Magento Agency UK | Adobe Commerce Support | FactoryJet',
+    title: 'Magento Agency UK: Magento Developers & Support | FactoryJet',
     description:
       'A Magento agency for UK merchants already on Magento 2 or Adobe Commerce. Senior developers for support, security patching, version upgrades, Hyvä front-end rebuilds, extension clean-up and ERP integrations. Free Magento health check.',
     url: CANONICAL,
@@ -276,7 +290,7 @@ export default function MagentoUKPage() {
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
                   <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
-                  <div className="upd">Last updated<br />10 October 2026</div>
+                  <div className="upd">Last updated<br />30 November 2026</div>
                 </div>
 
                 <div className="mt-6" style={{ maxWidth: 560 }}>
@@ -422,8 +436,8 @@ export default function MagentoUKPage() {
                 <p className="mt-4">Moving you onto a supported 2.4.x release line, including the PHP, database and search versions it needs. We audit extensions first, so the upgrade is planned work, not a weekend of firefighting.</p>
               </li>
               <li className="card">
-                <h3>Hyvä front-end rebuilds</h3>
-                <p className="mt-4">Hyvä is a lighter replacement for the part of Magento shoppers see. We rebuild your theme on it, replace extensions that have no Hyvä-compatible version, and keep your design and URLs intact.</p>
+                <h3>Magento design and Hyvä front-end redesigns</h3>
+                <p className="mt-4">Hyvä is a lighter replacement for the part of Magento shoppers see. We redesign product, category, basket and checkout pages, rebuild your theme on Hyvä, replace extensions that have no Hyvä-compatible version, and keep your URLs intact. Wider redesigns sit on our <a href="/uk/ecommerce-redesign">UK ecommerce redesign</a> page.</p>
               </li>
               <li className="card">
                 <h3>Extension clean-up</h3>
@@ -569,6 +583,22 @@ export default function MagentoUKPage() {
                     custom code and your own processes (<a href={SRC_SHARED} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Adobe shared responsibility</a>).
                     Extensions and custom code are where most UK stores fail that check.
                   </p>
+                  <p>
+                    <strong>When something breaks.</strong> If checkout stops, a patch clashes with an extension or
+                    the store goes down after a hosting change, the developers who already know your code pick it
+                    up. We restore trading first, roll back on staging where needed, find the cause, and write the
+                    fix into the change log. We do not publish a standard response-time promise. The route for
+                    urgent issues is agreed when we scope your plan and set out in writing.
+                  </p>
+                  <p>
+                    <strong>What Magento support costs on the UK market.</strong>{' '}
+                    <a href={SRC_LIMELY} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Limely</a> listed
+                    retainers from £390 a month, with hours at £100 to £130, and{' '}
+                    <a href={SRC_DEPLOY} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Deploy eCommerce</a> listed
+                    its Core support plan from £500 a month (both read 30 November 2026). These are market ranges,
+                    not our prices. FactoryJet quotes a fixed monthly scope in writing after a short scoping call and
+                    a free health check.
+                  </p>
                 </div>
               </div>
               <div className="card card-top-orange">
@@ -580,6 +610,7 @@ export default function MagentoUKPage() {
                   <li>PHP, MySQL, OpenSearch and extension updates, which Adobe’s patches do not cover</li>
                   <li>Uptime and checkout monitoring, with bug fixes from the same senior developers</li>
                   <li>A written log of every change, so nothing depends on one person’s memory</li>
+                  <li>Small fixes and improvements from an agreed monthly allowance of developer time</li>
                 </ul>
                 <div className="mt-8">
                   <ModalCTAButton label="Get a free Magento health check" region="uk" modalVariant="default" btnVariant="primary-light" />
@@ -714,7 +745,7 @@ export default function MagentoUKPage() {
           </div>
         </section>
 
-        {/* ═══ 11. LONDON + UK DEMAND ═══ */}
+        {/* ═══ 11. LONDON AND UK-WIDE ═══ */}
         <section className="sec-lg dot-grid">
           <div className="wrap">
             <span className="eyebrow">Magento agency London and UK-wide</span>

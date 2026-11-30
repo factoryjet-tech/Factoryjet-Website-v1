@@ -6,6 +6,7 @@ import { FAQS } from './faqData';
 import Hero from './sections/Hero';
 import DigitalLandscape from './sections/DigitalLandscape';
 import SeoOffer from './sections/SeoOffer';
+import WebDesign from './sections/WebDesign';
 import Services from './sections/Services';
 import LiverpoolMarket from './sections/LiverpoolMarket';
 import Pricing from './sections/Pricing';
@@ -20,12 +21,12 @@ import CityLinksUK from '@/components/v2/CityLinksUK';
 import Footer from '@/app/uk/sections/Footer';
 
 const CANONICAL = 'https://factoryjet.com/uk/liverpool';
-const PAGE_MODIFIED = '2026-08-25';
+const PAGE_MODIFIED = '2026-11-30';
 
 export const metadata: Metadata = {
-  title: 'SEO Agency Liverpool | Local SEO and AI Search | FactoryJet',
+  title: 'SEO and Web Design Liverpool | Local & AI SEO | FactoryJet',
   description:
-    'SEO for Liverpool and Merseyside businesses. Technical fixes, Google Business Profile, service pages and AI search. Free site review.',
+    'SEO and web design for Liverpool and Merseyside businesses. Technical fixes, Google Business Profile, new pages, AI search and fast sites you own. Free site review.',
   // UK-only page with no international twin, so both entries are self-referential.
   alternates: {
     canonical: CANONICAL,
@@ -35,9 +36,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'SEO Agency Liverpool | Local SEO and AI Search | FactoryJet',
+    title: 'SEO and Web Design Liverpool | Local & AI SEO | FactoryJet',
     description:
-      'Technical SEO, local SEO and AI search visibility for Liverpool and Merseyside businesses. Free site review.',
+      'SEO agency and web design for Liverpool, Wirral and Merseyside businesses: technical SEO, local SEO, AI search and websites you own. Free site review.',
     url: CANONICAL,
     type: 'website',
     locale: 'en_GB',
@@ -110,6 +111,7 @@ const jsonLd = {
           { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'AI search visibility' } },
           { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'E-commerce SEO' } },
           { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'One-off SEO audit' } },
+          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Website design and rebuilds' } },
         ],
       },
     },
@@ -117,7 +119,7 @@ const jsonLd = {
       '@type': 'WebPage',
       '@id': `${CANONICAL}#webpage`,
       url: CANONICAL,
-      name: 'SEO Agency Liverpool | Local SEO and AI Search | FactoryJet',
+      name: 'SEO and Web Design Liverpool | Local & AI SEO | FactoryJet',
       inLanguage: 'en-GB',
       dateModified: PAGE_MODIFIED,
       isPartOf: { '@id': 'https://factoryjet.com/#organization' },
@@ -201,6 +203,8 @@ export default function Page() {
         <Hero />
         <DigitalLandscape />
         <SeoOffer />
+        {/* 2026-11-30 (UK copy decision 5): one web design section, no child page yet. */}
+        <WebDesign />
 
         {/* The one dark section on this page, mid-page by design. */}
         <Services />

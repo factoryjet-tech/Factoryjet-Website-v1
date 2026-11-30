@@ -178,7 +178,7 @@ export default function Hero() {
                 maxWidth: 800,
               }}
             >
-              SEO agency in Birmingham for firms that need enquiries, not ranking screenshots
+              Birmingham SEO agency for firms that need more enquiries
             </h1>
 
             {/* Sub-headline */}
@@ -193,9 +193,11 @@ export default function Hero() {
                   lineHeight: 1.65,
                 }}
               >
-                We fix what stops Google reading your site, get your Google Business Profile
-                right, and build pages that answer what Birmingham buyers actually type. Then
-                we report on the enquiries, not on a rankings graph.
+                FactoryJet is an SEO agency for Birmingham businesses, from the city centre and
+                the Jewellery Quarter out to Solihull and the Black Country. We fix what stops
+                Google reading your site, get your Google Business Profile right, and build
+                pages that answer what Birmingham buyers type into Google and AI assistants.
+                Then we report on the enquiries those pages bring in.
               </p>
               <p
                 className="font-fj-body mt-3"

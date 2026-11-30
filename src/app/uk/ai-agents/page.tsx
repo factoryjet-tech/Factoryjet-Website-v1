@@ -8,7 +8,9 @@ import './ai-agents.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/ai-agents';
-const UPDATED = '2026-10-31';
+const UPDATED = '2026-11-30';
+const TITLE = 'AI Automation Agency UK | AI Agents and Chatbots | FactoryJet';
+const H1 = 'AI Automation Agency UK: We Build AI Agents Into the Tools You Already Use';
 
 /* ONE array drives the visible trail AND the BreadcrumbList JSON-LD, so the
    schema can never describe a trail a human cannot see. Never hand-copy a
@@ -27,6 +29,13 @@ const SRC_OFCOM =
   'https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/from-apps-to-ai-search-how-the-uk-goes-online-in-2025';
 const SRC_ICO =
   'https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-are-the-accountability-and-governance-implications-of-ai/';
+// Augustova UK AI Price Index, "Updated 22 October 2026": one-off medians ex VAT
+// £2,125 first workflow or single agent, £5,000 chatbot, £8,250 departmental or
+// multi-agent, £26,000 multi-system. Re-read live 2026-11-30.
+const SRC_AUGUSTOVA = 'https://www.augustova.co.uk/uk-ai-price-index';
+// LeverX UK guide, "Published: Oct 4, 2026": £10K to £30K / £30K to £80K /
+// £80K to £200K+, running costs extra. Re-read live 2026-11-30.
+const SRC_LEVERX = 'https://leverx.com/en-gb/blog/ai-agent-development-cost-uk';
 
 /* ─── FAQ source of truth (drives UI + FAQPage schema) ─────────────── */
 const FAQ_CATEGORIES = [
@@ -36,7 +45,7 @@ const FAQ_CATEGORIES = [
   { key: 'results',      label: 'Results & working with us' },
 ] as const;
 
-const FAQ_ITEMS: { category: string; question: string; answer: string; link?: { href: string; label: string } }[] = [
+const FAQ_ITEMS: { category: string; question: string; answer: string; link?: { href: string; label: string }; sources?: { href: string; label: string }[] }[] = [
   // ── AI agents basics ──
   { category: 'basics', question: 'What is an AI automation agency?',
     answer: 'An AI automation agency builds AI into the way a business already works, instead of selling you a product to log into. The work is mapping which of your processes are worth automating, building an agent or workflow that handles one, connecting it to your existing systems, and keeping it accurate once it is live. It is engineering and integration work, not software resale.' },
@@ -78,8 +87,9 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; link?: { 
     answer: 'Yes. We build support agents trained on your real documentation and past conversations, and the work counts as AI chatbot development in practice: it can answer common questions, look up an order or account, and hand off to a person cleanly when a case needs one. It ships with monitoring so you can see what it answered.' },
   { category: 'build', question: 'Can you build a sales or scheduling agent?',
     answer: 'Yes. These agents qualify a lead, answer early questions, and book a call directly into your calendar, or chase a quote that has gone quiet. They are wired into your CRM and calendar so a booked meeting or updated deal stage happens automatically, not as a manual follow-up task.' },
-  { category: 'build', question: 'Do you build custom agents or use no-code platforms?',
-    answer: 'We build custom AI agents around your actual tools and rules rather than configuring a generic no-code template. No-code platforms are fine for a simple, single-step automation. Once logic branches, data needs handling carefully, or several systems need to talk to each other, a custom build holds up far better.' },
+  { category: 'build', question: 'Do you build on n8n, Make or Zapier, or write custom agents?',
+    link: { href: '/uk/ai-automation', label: 'See our n8n, Make and Zapier workflow automation work' },
+    answer: 'Both, and we pick per job. Where a workflow tool fits, we build in n8n, Make or Zapier: a rules-based flow of a few steps is quicker to build there, cheaper to run and easy for your team to edit. Where logic branches, personal data needs careful handling, or several systems must share state, we write custom code. Many builds use both: the workflow tool moves records and a custom agent, on OpenAI or Claude models, makes the judgement calls.' },
   { category: 'build', question: 'How long does it take to build one?',
     answer: 'It depends on how many systems the agent touches and how much of your data and process it needs to understand first. A focused single-process agent moves faster than one spanning several tools and edge cases. We give you a real timeline after the automation audit, not before.' },
   { category: 'build', question: 'Will an agent replace my staff?',
@@ -112,15 +122,17 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; link?: { 
     answer: 'Sometimes. If the system exports a clean file on a schedule, or has a database we can read safely, an agent can usually still work with it. If it has neither, the honest answer is that the integration will be fragile and we will say so before you spend anything. We check this during the audit, not halfway through a build.' },
 
   // ── Results & working with us ──
-  { category: 'results', question: 'How much does an AI automation agency charge?',
-    answer: 'It depends on how many agents you need, how many systems they touch, and how complex the decisions inside each one are. A single support agent answering FAQs is a smaller job than a multi-agent system running sales, scheduling, and support together. We scope and quote after a free automation audit, not before.' },
-  { category: 'results', question: 'How much will it cost to develop an AI agent in 2026?',
-    answer: 'LeverX’s UK guide, published 4 October 2026, gives three market bands: £10,000 to £30,000 for a single-workflow agent built in 5 to 9 weeks, £30,000 to £80,000 for a multi-step agent with integrations built in 10 to 18 weeks, and £80,000 to £200,000 or more for an enterprise multi-agent system built in 5 to 9 months. These are market figures, not our prices. FactoryJet quotes a fixed price per phase in writing after a free automation audit.' },
+  { category: 'results', question: 'How much does an AI automation agency charge in the UK, and what does an AI agent cost to build?',
+    sources: [
+      { href: SRC_AUGUSTOVA, label: 'Source: Augustova, UK AI Price Index' },
+      { href: SRC_LEVERX, label: 'Source: LeverX, AI agent development cost in the UK' },
+    ],
+    answer: 'UK prices start in the low thousands and climb with scope. Augustova’s UK AI Price Index, updated 22 October 2026, listed these medians, ex VAT: £2,125 for a first workflow or single agent, £5,000 for a customer service chatbot, £8,250 for a departmental or multi-agent system and £26,000 for a multi-system programme (read 30 November 2026). LeverX’s UK guide, published 4 October 2026, listed higher bands for custom builds: £10,000 to £30,000 for a single-workflow agent built in 5 to 9 weeks, £30,000 to £80,000 for a multi-step agent with integrations built in 10 to 18 weeks, and £80,000 to £200,000 or more for an enterprise multi-agent system built in 5 to 9 months (read 30 November 2026). LeverX also notes that model usage, cloud hosting, monitoring and maintenance are running costs on top. The price moves with how many agents you need, how many systems they touch and how complex each decision is. These are market figures, not our prices. FactoryJet quotes a fixed price per phase in writing after a short scoping call, and shows a working demo on your own data before you sign.' },
   { category: 'results', question: 'How do you measure ROI?',
     answer: 'Against the outcome the agent exists for: tickets resolved without escalation, meetings booked, cases passed to a person at the right point, leads followed up that previously went cold. We agree the number that matters before the build starts and report against it monthly, so you see the return, not just activity.' },
   { category: 'results', question: 'Do you support it after launch?',
     answer: 'Yes. Every agent ships with monitoring, and we review performance with you on a regular basis after launch, not just at handover. Businesses and their tools both change, so an agent that is tuned once and left alone drifts. We keep it accurate as your process evolves.' },
-  { category: 'results', question: 'Do you work outside London?',
+  { category: 'results', question: 'Do you work with businesses outside London, in Manchester, Birmingham or Leeds?',
     answer: 'Yes. We work with UK businesses across London, Manchester, Birmingham, Leeds, and everywhere between, all handled remotely with regular video calls. Automation and integration work does not require anyone on-site, so a company anywhere in the UK gets the same senior team and the same build quality.' },
   { category: 'results', question: 'Who does the work?',
     answer: 'Senior engineers, with the founder involved on every build. We are not a sales team that hands your project to a junior team or a subcontractor once the contract is signed. The people who scope your automation audit are the same people who build and support the agent.' },
@@ -185,8 +197,8 @@ const jsonLd = {
       '@type': ['WebPage', 'Article'],
       '@id': CANONICAL,
       url: CANONICAL,
-      name: 'AI Automation Agency UK | AI Agent Development | FactoryJet',
-      headline: 'The AI Automation Agency for UK Businesses That Builds Agents Into Your Actual Tools',
+      name: TITLE,
+      headline: H1,
       inLanguage: 'en-GB',
       datePublished: '2026-07-25',
       dateModified: UPDATED,
@@ -225,12 +237,12 @@ const jsonLd = {
 };
 
 export const metadata: Metadata = {
-  title: 'AI Automation Agency UK | AI Agent Development | FactoryJet',
+  title: TITLE,
   description:
-    'AI automation agency for UK and London firms. We design, build and support custom AI agents, agentic AI and AI integrations wired into your tools. You own it.',
+    'UK AI agency that builds AI agents and chatbots into your CRM, helpdesk, phone and email. Demo on your own data before you sign. Fixed price per phase. You own the code.',
   alternates: { canonical: CANONICAL, languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL } },
   openGraph: {
-    title: 'AI Automation Agency UK | AI Agent Development | FactoryJet',
+    title: TITLE,
     description:
       'An AI automation agency and AI agent development team for UK businesses. We design and build custom AI agents for customer support, sales, and operations, wired into the tools you already run. You own what we build. Free automation audit.',
     url: CANONICAL,
@@ -263,10 +275,10 @@ export default function AiAgentsUKPage() {
                   <span className="chip">AI Agent Development</span>
                   <span className="chip">Custom Built, You Own It</span>
                 </div>
-                <h1>The AI Automation Agency for UK Businesses That Builds Agents Into Your Actual Tools</h1>
+                <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  FactoryJet is an AI automation agency and AI development company working with businesses across
-                  the UK, from London to Leeds. We design, build, and support custom AI agents (customer support,
+                  FactoryJet is a UK AI agency and AI automation agency working with businesses across the UK, from
+                  London to Leeds. We design, build, and support custom AI agents and chatbots (customer support,
                   AI receptionists, sales, scheduling, operations) that plug into the tools you already run: your
                   CRM, helpdesk, phone line, email, and WhatsApp. You own what we build, not us.
                 </p>
@@ -274,7 +286,7 @@ export default function AiAgentsUKPage() {
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
                   <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
-                  <div className="upd">Last updated<br />10 October 2026</div>
+                  <div className="upd">Last updated<br />30 November 2026</div>
                 </div>
 
                 <div className="mt-6" style={{ maxWidth: 560 }}>
@@ -397,6 +409,26 @@ export default function AiAgentsUKPage() {
                 <a className="proof-link mt-6" href="/case-studies/washington-law-group-accident-detection-agent">
                   Read the Washington Law Group case study <span aria-hidden="true">→</span>
                 </a>
+
+                <div className="mt-8" style={{ maxWidth: 600 }}>
+                  <h3>UK builds: GPSUK and Sow Easy</h3>
+                  <p className="mt-4">
+                    Neither of these is an AI agent. They are the UK systems work an agent depends on: records that
+                    move between a store and a back office without anyone retyping them.
+                  </p>
+                  <ul className="mt-4" style={{ display: 'grid', gap: 12 }}>
+                    <li>
+                      <b>GPSUK</b>, a UK supplier of branded promotional products to business buyers. We built its
+                      trade storefront on Commerceflo, where buyers log in, see their own account prices and move from
+                      quote to order. <a href="/case-studies/gpsuk-promotional-products" style={{ textDecoration: 'underline' }}>Read the GPSUK case study</a>
+                    </li>
+                    <li>
+                      <b>Sow Easy</b>, a UK wholesale client. We are building a WooCommerce trade store that reads stock,
+                      pricing and SKUs from Odoo. The store and the Odoo link are in build and being tested on
+                      staging. <a href="/case-studies/sow-easy-distributor-portal" style={{ textDecoration: 'underline' }}>Read the Sow Easy case study</a>
+                    </li>
+                  </ul>
+                </div>
               </div>
 
               <div className="card card-top-orange proof-cta-card">
@@ -542,7 +574,7 @@ export default function AiAgentsUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 720 }}>
               <span className="eyebrow">The standard</span>
-              <h2>What an AI automation engagement includes</h2>
+              <h2>Our AI automation services: what every build includes</h2>
               <p className="lead mt-4">
                 Building AI agents for business is not one trick. It is a stack of engineering that makes an
                 agent reliable, secure, and worth running in production. Every FactoryJet build covers all eight.
@@ -558,7 +590,7 @@ export default function AiAgentsUKPage() {
                 <p className="mt-4">The agent is designed around your CRM, helpdesk, inbox, or WhatsApp as they already exist, not a generic bot that expects you to change how you work.</p>
               </li>
               <li className="card">
-                <h3>Customer support &amp; AI chatbot development</h3>
+                <h3>AI chatbot development for UK businesses</h3>
                 <p className="mt-4">Trained on your real documentation so it can answer common questions directly, escalate cleanly when a case needs a person, and improve as it sees more of your traffic.</p>
               </li>
               <li className="card">
@@ -622,7 +654,7 @@ export default function AiAgentsUKPage() {
               </li>
               <li className="svc-card">
                 <h3>Internal knowledge and operations agents</h3>
-                <p className="mt-4">Agents your own staff talk to: answering process questions from your handbook, preparing reports, matching invoices, or chasing suppliers. Less glamorous than a chatbot, and often the biggest time saving. For supplier invoices, see <a href="/uk/accounts-payable-automation" style={{ textDecoration: 'underline' }}>accounts payable automation for UK finance teams</a>. For purchase orders that arrive by email, see <a href="/uk/sales-order-automation-ai-agents" style={{ textDecoration: 'underline' }}>sales order automation AI agents</a>.</p>
+                <p className="mt-4">Agents your own staff talk to: answering process questions from your handbook, preparing reports, matching invoices, or chasing suppliers. Less glamorous than a chatbot, and often the best first build. For supplier invoices, see <a href="/uk/accounts-payable-automation" style={{ textDecoration: 'underline' }}>accounts payable automation for UK finance teams</a>. For purchase orders that arrive by email, see <a href="/uk/sales-order-automation-ai-agents" style={{ textDecoration: 'underline' }}>sales order automation AI agents</a>.</p>
               </li>
             </ul>
             <p className="mt-8" style={{ maxWidth: 760 }}>
@@ -712,7 +744,7 @@ export default function AiAgentsUKPage() {
     
 
         <MidPageCTA
-          headline={'Have a process eating your team alive?'}
+          headline={'Have a process that holds up your orders or replies?'}
           sub={'Describe the workflow and we will run a free automation audit on it. You get a straight answer on whether an AI agent genuinely helps here, or whether you just need better software. Plenty of times it is the second one.'}
           label={'Get my free automation audit'}
         />
@@ -777,14 +809,14 @@ export default function AiAgentsUKPage() {
               <span className="eyebrow">Who we work with</span>
               <h2>UK businesses ready to automate the repetitive part of the job</h2>
               <p className="lead mt-4">
-                AI automation pays off fastest for businesses with a clear, repeated process eating up hours.
+                AI automation pays off fastest for businesses with a clear, repeated process that holds up replies or orders.
                 Three groups make up most of our work.
               </p>
             </div>
             <ul className="col-3 mt-12">
               <li className="svc-card">
                 <h3>Ecommerce and DTC brands</h3>
-                <p className="mt-4">Order status, returns, and stock questions that eat up your support inbox. We build agents that answer them directly, and can work alongside your <a href="/uk/ecommerce-seo">ecommerce SEO</a> if visibility is also part of the goal. For Shopify stores, see <a href="/uk/shopify-ai-agents" style={{ textDecoration: 'underline' }}>Shopify AI agents for UK brands</a>.</p>
+                <p className="mt-4">Order status, returns, and stock questions that fill your support inbox. We build agents that answer them directly, and can work alongside your <a href="/uk/ecommerce-seo">ecommerce SEO</a> if visibility is also part of the goal. For Shopify stores, see <a href="/uk/shopify-ai-agents" style={{ textDecoration: 'underline' }}>Shopify AI agents for UK brands</a>.</p>
               </li>
               <li className="svc-card">
                 <h3>Professional services and B2B</h3>
@@ -792,7 +824,7 @@ export default function AiAgentsUKPage() {
               </li>
               <li className="svc-card">
                 <h3>Founders and small teams</h3>
-                <p className="mt-4">Teams too small to have someone answering everything all day. An agent handles the volume so your best people spend time on the calls that actually need them.</p>
+                <p className="mt-4">Teams too small to answer every message the moment it arrives. An agent replies to the routine questions at any hour and passes the rest to you with the context attached.</p>
               </li>
             </ul>
           </div>
@@ -818,7 +850,7 @@ export default function AiAgentsUKPage() {
                   <li><b>Delay costs you something measurable.</b> A lead going cold, a customer churning, a refund escalating.</li>
                   <li><b>The systems involved have an API or a clean export.</b> Without one, an integration is fragile.</li>
                   <li><b>A wrong answer is recoverable.</b> Nothing irreversible happens if the agent gets one case wrong before a person catches it.</li>
-                  <li><b>You can name the number that would improve.</b> Tickets resolved, meetings booked, hours returned.</li>
+                  <li><b>You can name the number that would improve.</b> Tickets resolved, meetings booked, reply times.</li>
                   <li><b>Someone internally owns it.</b> Agents drift without an owner, the same way any other system does.</li>
                 </ul>
               </div>
@@ -1046,7 +1078,9 @@ export default function AiAgentsUKPage() {
                         </summary>
                         <div className="faq-ans"><p>{f.answer}</p>{f.link ? (
                           <p><a href={f.link.href} style={{ textDecoration: 'underline' }}>{f.link.label}</a></p>
-                        ) : null}</div>
+                        ) : null}{f.sources?.map((l) => (
+                          <p key={l.href}><a href={l.href} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>{l.label}</a></p>
+                        ))}</div>
                       </details></li>
                     ))}</ul>
                   </div>
@@ -1060,7 +1094,7 @@ export default function AiAgentsUKPage() {
         <section className="dark-sec">
           <div className="wrap" style={{ textAlign: 'center', maxWidth: 640 }}>
             <span className="eyebrow">Ready when you are</span>
-            <h2>See what an agent could take off your plate</h2>
+            <h2>See what an agent could do inside your tools</h2>
             <p className="mt-4">
               Send your name and work email. The founder replies within one business day with a free automation audit:
               which processes are worth automating first, and what a build would actually involve. No spam, no

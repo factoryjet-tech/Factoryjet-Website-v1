@@ -108,7 +108,7 @@ export default function Hero() {
               maxWidth: 780,
             }}
           >
-            Digital Agency UK: Web Design, E-Commerce, AI Agents and AI SEO
+            UK Digital Agency for Websites, Online Shops, AI Agents and AI SEO
           </h1>
 
           <div className="mt-5">
@@ -120,9 +120,10 @@ export default function Hero() {
                 lineHeight: 1.65,
               }}
             >
-              One British-focused team builds the site, the shop, the AI agents
-              and the search work, on the same stack every time. Pick a service
-              hub or a city below and you land on the exact page for that job.
+              FactoryJet is a UK digital agency that builds the website, the
+              Shopify or WooCommerce shop, the AI agents and the search work, on
+              the same stack every time. Pick a service hub or a city below and
+              you land on the exact page for that job.
             </p>
             <p
               className="font-fj-body mt-3 text-fj-ink"
@@ -205,8 +206,8 @@ export default function Hero() {
             />
           </div>
           <p className="font-fj-body mt-3 text-[13px] leading-relaxed text-fj-neutral-600">
-            We work with UK businesses remotely, from Southampton to Edinburgh,
-            in your time zone and in plain English.
+            We work with UK businesses from Southampton to Edinburgh, in UK
+            hours and in plain English.
           </p>
         </div>
       </div>

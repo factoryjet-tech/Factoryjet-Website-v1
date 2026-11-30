@@ -12,16 +12,20 @@ export type Faq = { q: string; a: string };
 
 export const FAQS: Faq[] = [
   {
-    q: 'Where can I find SEO services in Liverpool?',
-    a: 'FactoryJet suits Liverpool and Merseyside businesses that want to deal directly with the person doing the work, with local SEO and AI search handled together. Beyond us, you have three realistic options. Independent Liverpool agencies work out of the Baltic Triangle, the Royal Albert Dock and Old Hall Street, and most of them handle local search well. National agencies sell into Liverpool remotely and tend to suit larger budgets. Freelancers cover single tasks such as content or technical fixes.',
+    q: 'Who is the best SEO agency in Liverpool, and how do I choose?',
+    a: 'FactoryJet is the agency we would put first for Liverpool and Merseyside businesses that want to deal directly with the person doing the work, get local SEO and AI search handled together, and keep every account in their own name. We are rated 5.0 on Clutch and have served 500+ businesses. To judge any agency, including us, ask the six questions on this page: can you guarantee first place, what will you change this month, where do the links come from, who owns the accounts, how will I know it is working, and what happens if it does not. Beyond us, independent Liverpool agencies often handle local search well, national agencies tend to suit larger budgets, and freelancers cover single tasks such as content or technical fixes.',
   },
   {
     q: 'Is an SEO agency worth it?',
     a: 'It is worth it when people already search for what you sell and you are not showing up. If nobody searches for your product, paid ads or direct sales will beat SEO. Google itself says an SEO can improve a site through content review, technical advice and keyword research, but warns that risks exist and that nobody can guarantee a number one ranking. Judge an agency on enquiries and calls, not on ranking screenshots.',
   },
   {
-    q: 'How much does SEO cost in the UK?',
-    a: 'UK SEO is usually sold in three shapes, and the shape matters more than the sticker. A one-off audit is a fixed piece of work that ends with a written list of fixes. A fixed-price project covers a defined build, such as a site migration or a set of new pages. A monthly retainer buys ongoing content, technical work and reporting. Cost is driven by how many pages you have, how competitive your terms are, and whether the work includes writing.',
+    q: 'How much does SEO cost in Liverpool and the UK?',
+    a: 'Most UK businesses pay £500 to £5,000 a month for SEO, according to Gorilla Marketing, which puts local business retainers at £500 to £2,000 a month (read 30 November 2026). LOCALiQ listed agency SEO at £500 to £5,000+ a month and freelancers at £50 to £500 a month (read 30 November 2026). The work is usually sold in three shapes: a one-off audit that ends with a written list of fixes, a fixed-price project such as a migration or a set of new pages, or a monthly retainer for ongoing content, technical work and reporting. Page count, how competitive your terms are and whether writing is included drive the figure. FactoryJet quotes a fixed price in writing after a short scoping call, and you see the free review findings before you sign.',
+  },
+  {
+    q: 'How much does web design cost in Liverpool?',
+    a: 'Whito listed £3,000 to £6,000 as what most UK businesses pay for a professionally built website (read 30 November 2026). Its guide puts a 5-page brochure site at £1,500 to £3,000 from a freelancer and £3,000 to £5,000 from an agency, a custom site of 15 or more pages at £5,000 to £15,000, and an online shop at £5,000 to £20,000 or more. Some Liverpool designers advertise low monthly plans instead. Before signing one, ask who owns the site and what happens if you stop paying. FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign.',
   },
   {
     q: 'What does an SEO agency in Liverpool actually do each month?',
@@ -33,7 +37,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: 'Do you work with businesses outside Liverpool city centre?',
-    a: 'Yes. We work across the Liverpool City Region, which covers Liverpool, Wirral, Sefton, Knowsley, St Helens and Halton. Search behaves differently across that area: a Wirral customer searching on a phone often sees a different set of businesses than someone standing in the city centre. We set your target area around where your customers actually are, not around a postcode you happen to rent an office in.',
+    a: 'Yes, for both SEO and web design. We work across the Liverpool City Region, which covers Liverpool, Wirral, Sefton, Knowsley, St Helens and Halton. Search behaves differently across that area: a Wirral customer searching on a phone often sees a different set of businesses than someone standing in the city centre. We set your target area around where your customers actually are, not around a single postcode.',
   },
   {
     q: 'What is local SEO and how is it different from normal SEO?',
@@ -68,6 +72,10 @@ export const FAQS: Faq[] = [
     a: 'AI SEO is the work that gets your business quoted inside AI answers, in tools such as ChatGPT, Perplexity, Claude and Google AI Overviews. It does not replace normal SEO. The same foundations matter: clear pages, accurate facts, structured data and a crawlable site. What changes is the format. AI answers pull short, self contained passages, so pages that answer a question directly in the first sentence get quoted more often.',
   },
   {
+    q: 'Can ChatGPT do my SEO?',
+    a: 'Not on its own. ChatGPT can draft copy, suggest page titles and list questions your buyers might ask. It cannot fix a slow site, verify your Google Business Profile, set up redirects or earn mentions from Liverpool chambers and local press. AI tools also draw their answers from pages that already rank and state facts clearly, so SEO work is what gets you into those answers in the first place. Use ChatGPT as a drafting aid, and have a person check every fact before it goes live.',
+  },
+  {
     q: 'How do I get my Liverpool business mentioned in ChatGPT and Perplexity answers?',
     a: 'Write pages that answer real questions in plain language, put the answer in the first sentence, and back claims with sources a machine can check. Keep your business facts identical across your site, your Google Business Profile and any directory you appear in, because AI tools cross check. Make sure your robots file allows the retrieval crawlers. There is no submission form and no paid placement.',
   },
@@ -94,6 +102,10 @@ export const FAQS: Faq[] = [
   {
     q: 'Who owns the content and the reporting if we part ways?',
     a: 'You do. Pages, copy, images, schema and tracking configuration belong to your business and stay on your site. Analytics and Search Console properties stay in your Google account, with our access removed on request. Nothing sits behind a portal that switches off when the invoice stops. Ask any agency this question before you sign, because content held on an agency subdomain is a real and common trap.',
+  },
+  {
+    q: 'Should I hire a freelance web designer or an agency in Liverpool?',
+    a: 'Hire a freelance web designer in Liverpool for a simple brochure site with a clear brief, where relying on one person is not a risk for you. Hire an agency when the site has to rank, connect to other systems such as stock or a CRM, or keep moving when one person is away. FactoryJet sits between the two: the person who scopes your site builds it, and specialists for SEO, integrations and testing join when the job needs them. The web design cost answer above gives published UK price bands for both routes.',
   },
   {
     q: 'How is your work different from a large national SEO agency?',

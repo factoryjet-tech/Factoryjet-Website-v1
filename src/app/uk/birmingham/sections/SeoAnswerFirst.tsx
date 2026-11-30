@@ -12,7 +12,7 @@ const AT_A_GLANCE: Array<{ term: string; detail: string }> = [
   {
     term: 'Where we work',
     detail:
-      'Birmingham city centre, the wider city, and the West Midlands boroughs around it: Solihull, Sandwell, Dudley, Walsall and Wolverhampton.',
+      'Birmingham city centre, the Jewellery Quarter and Digbeth, the suburbs (Edgbaston, Harborne, Moseley, Sutton Coldfield) and the boroughs around them: Solihull, Halesowen and Dudley, Sandwell, Walsall and Wolverhampton.',
   },
   {
     term: 'Who it is for',
@@ -85,6 +85,22 @@ export default function SeoAnswerFirst() {
             </p>
 
             <h3 className="mt-10 font-fj-display text-[20px] font-bold text-fj-ink md:text-[22px]">
+              SEO consultant or SEO agency in Birmingham: who does the work
+            </h3>
+            <p className="mt-4 font-fj-body text-[15px] leading-[1.75] text-fj-neutral-600">
+              People searching for an SEO consultant or an SEO expert in Birmingham usually want
+              one senior person who knows the work. People searching for an agency want enough
+              hands to cover technical fixes, content and links at once. FactoryJet sits between
+              the two: the person who scopes your project does the work, with no account handler
+              in between, and specialists join only when a job needs them.
+            </p>
+            <p className="mt-4 font-fj-body text-[15px] leading-[1.75] text-fj-neutral-600">
+              A bigger agency suits you better if you need a large content team writing every
+              week, or a rollout across dozens of locations at once. We will say so on the first
+              call if that is you.
+            </p>
+
+            <h3 className="mt-10 font-fj-display text-[20px] font-bold text-fj-ink md:text-[22px]">
               What happens in the first ninety days
             </h3>
             <ul className="mt-4 space-y-3">
@@ -124,9 +140,9 @@ export default function SeoAnswerFirst() {
             </div>
 
             <p className="mt-4 font-fj-body text-[13px] leading-[1.6] text-fj-neutral-600">
-              No price figures appear on this page on purpose. Birmingham quotes vary by how
-              much repair work a site needs, and a number posted here would be wrong for most
-              readers. You get yours in writing after the free review.
+              We do not publish our own prices. Birmingham quotes vary by how much repair work a
+              site needs. Published UK market ranges, with their sources, are in the FAQ below.
+              Yours comes as a fixed price in writing after the free review.
             </p>
           </aside>
         </div>

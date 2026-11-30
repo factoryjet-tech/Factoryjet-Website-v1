@@ -40,7 +40,7 @@ export default function FAQ() {
                   textTransform: "uppercase",
                 }}
               >
-                Liverpool SEO FAQ
+                Liverpool SEO and web design FAQ
               </p>
 
               <h2
@@ -54,7 +54,7 @@ export default function FAQ() {
                   letterSpacing: "-0.02em",
                 }}
               >
-                What Liverpool businesses ask before they hire an SEO agency
+                What Liverpool businesses ask before they hire an SEO agency or web designer
               </h2>
 
               <p

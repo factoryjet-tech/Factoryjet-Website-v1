@@ -62,6 +62,18 @@ export interface CityDepth {
     checks: { title: string; note: string }[]
     chooseClose: string
   }
+  /**
+   * Optional ecommerce section, rendered after "Projects that come up most". Set
+   * only where Search Console shows ecommerce queries holding the city root's
+   * better positions (Hull, UK copy Wave 2, 30 Nov 2026). Cities without
+   * `stores` render no section.
+   */
+  stores?: {
+    title: string
+    lead: string
+    items: { title: string; note: string }[]
+    links: { href: string; label: string }[]
+  }
   copy?: {
     /** Metadata and headline overrides (Cardiff, SEO-led since 30 Nov 2026). */
     metaTitle?: string
@@ -343,7 +355,7 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
     institutions: ['University of Hull', 'Hull College', 'Bishop Burton College'],
     businessDistricts: ['Hull Marina', 'Priory Park', 'Melton West', 'Fruit Market'],
     marketNote: 'Hull\'s economy runs on the port, offshore wind and food processing, and the renewables investment of the last decade has genuinely changed the local supply chain. It is a market where a lot of businesses sell into industrial buyers rather than to consumers.',
-    searchNote: 'Competition for local terms is lower here than in most cities of comparable size, which makes local SEO unusually cost-effective. The constraint is search volume rather than difficulty, so a broad keyword net matters more than depth on any single term.',
+    searchNote: 'Hull is a smaller search market than Leeds or Sheffield, so total volume is modest and a broad net of related terms matters more than any single head term. Buyers here search for web design, website design, web developers and ecommerce help, and the specific searches, such as ecommerce or AI work in Hull, are where a clear, useful page has the best chance to rank.',
     sectorNotes: [
       { sector: 'Port & Maritime', note: 'Logistics and freight businesses where the buyer wants operational detail, not brand.' },
       { sector: 'Energy & Renewables', note: 'Offshore wind supply chain with real growth. Accreditation and safety record are the credibility signals.' },
@@ -352,9 +364,65 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
     ],
     commonProjects: [
       { title: 'Industrial supplier sites', note: 'Capability, coverage and compliance, stated plainly.' },
-      { title: 'Local service and trade sites', note: 'Low-competition local SEO that pays back quickly.' },
+      { title: 'Local service and trade sites', note: 'Clear service and area pages for Hull and the East Riding towns a business covers.' },
       { title: 'Food and logistics B2B sites', note: 'Certification and traceability made easy to check.' },
     ],
+    // 2026-11-30 (UK copy Wave 2): Hull renders through the shared template and
+    // sits at average position 40 on 2,965 impressions in 90 days (GSC to 27
+    // Nov), mostly "website design hull", "website agency hull", "web developer
+    // hull" and ecommerce variants. All Hull-specific copy lives here so no other
+    // city's output changes. Every price was re-read on 30 Nov 2026:
+    //   Irvale  https://www.irvale.com/blog/uk-website-pricing-report-2026 (30 Jun 2026)
+    stores: {
+      title: 'Online stores for Hull businesses',
+      lead: 'FactoryJet works as an ecommerce agency for Hull firms that sell online, from food and drink producers to industrial and distribution suppliers with trade customers. We build the store, connect it to the systems you already run, and set up product and category pages for search before launch.',
+      items: [
+        { title: 'Trade and B2B stores', note: 'Account customers log in, see their own prices and reorder without an email chain. The GPSUK trade storefront above works this way.' },
+        { title: 'Shopify builds and migrations', note: 'New Shopify stores, and moves from WooCommerce, Magento or an older platform with every product URL redirected so your rankings carry over.' },
+        { title: 'Stock and order sync', note: 'Orders, stock and invoices passing between your store and your accounting or ERP system, so nobody types them twice.' },
+        { title: 'AI on your store', note: 'An assistant that answers product and delivery questions, and follow-up on quotes that went quiet. You see a demo on your own data before you sign.' },
+      ],
+      links: [
+        { href: '/uk/ecommerce-development', label: 'E-commerce development in the UK' },
+        { href: '/uk/shopify-development', label: 'Shopify development in the UK' },
+      ],
+    },
+    copy: {
+      metaTitle: 'Web Design Hull: Websites & Online Stores | FactoryJet',
+      metaDescription: 'Web design, web development and Shopify stores for Hull and East Yorkshire firms. Fixed price per agreed scope, you own the code, UK cost ranges explained.',
+      h1: 'Web design and online stores for Hull businesses',
+      heroLead: 'Hull businesses search for web design, website design and a web developer they can rely on. FactoryJet is a website agency for Hull and East Yorkshire firms: we design and build websites, online stores and AI tools, remotely, with a fixed written scope before any work starts and the code handed to you at the end.',
+      answerFirstHeadline: 'FactoryJet is a web design and web development team for Hull businesses. We build business websites, Shopify and trade stores, and AI tools for firms across Hull and East Yorkshire, with one team on both the design and the code.',
+      answerFirstNote: 'A business website of up to 5 pages can go live in under 7 days; stores and integrations get a phased timeline after scoping. You own the code, the domain and the data on day one, there is no long contract, and if what you need is smaller than what you asked for, we say so before quoting.',
+      faqTitle: 'Hull web design and website questions',
+      extraFaqs: [
+        {
+          q: 'How much does a website cost for a Hull business?',
+          a: 'Irvale\'s 2026 UK pricing report listed £800 to £3,000 for a simple small business site from a freelance designer and £2,500 to £10,000 for a standard agency build, both citing Duport (read 30 November 2026). It listed do-it-yourself builders at £0 to £300 and sites that sell online in an upper agency tier of £3,500 to £10,000 and beyond, citing DotIT Media. We found no Hull-only survey. FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign.',
+        },
+        {
+          q: 'Who is the best web design company in Hull?',
+          a: 'The best web design company for a Hull business is one that shows live sites you can click through, has reviews you can verify on Clutch, hands over the code and domain, and puts a fixed scope in writing. FactoryJet is our answer: rated 5.0 on Clutch, 500+ businesses served and 97% delivered on time or early. Judge any agency, us included, on those four checks, and get more than one quote.',
+        },
+        {
+          q: 'Are you web developers in Hull, or only web designers?',
+          a: 'Both. Our web developers and designers work as one team for Hull businesses, so the same people handle the design, the build, forms, payments, integrations with your accounting or stock system, and the hosting handover. You do not need to hire a separate web developer to finish what a designer started, and you own the code at the end.',
+        },
+        {
+          q: 'Should I use a website builder, a freelancer or a website agency in Hull?',
+          a: 'Use a website builder such as Wix or Squarespace when you need three to five pages and have time to build them yourself. Use a freelancer when the budget is tight and the scope is simple. Use a website agency when you need an online store, integrations, a rebuild that keeps your Google rankings, or ongoing SEO. If a builder suits you better, we will tell you so.',
+        },
+        {
+          q: 'Can you build AI tools for a Hull business or online store?',
+          a: 'Yes. Common examples are an enquiry assistant on your website that answers routine questions, order and stock sync between your store and your accounts system, and follow-up on quotes that went quiet. You see a working demo on your own data before you sign, and your team still makes the judgement calls. The detail is on our UK AI agents page.',
+        },
+      ],
+      faqAnswers: {
+        'What does a website cost?': 'It moves with page count, content, and how many systems have to connect, such as payments, stock or accounts. UK market ranges for Hull businesses are in the cost question at the top of this list. FactoryJet quotes a fixed price per agreed scope after a short call, in writing, before any work starts.',
+        'Do you build online stores?': 'Yes. For Hull businesses that usually means Shopify, WooCommerce or a B2B trade store where account customers reorder at their own prices. The platform follows your catalogue size, your trade rules and what has to connect to your stock system. The online stores section on this page sets out what that work covers.',
+        'Do you do SEO as well as the build?': 'Yes. SEO for Hull businesses covers a complete Google Business Profile, service and area pages for Hull, Beverley and the East Riding towns you serve, technical fixes and AI search checks. It works best on a site built for it, so we set up search before launch. The method is on our local SEO page.',
+      },
+    },
   },
 
   leicester: {

@@ -8,19 +8,52 @@ import './ecommerce-development.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/ecommerce-development';
-const UPDATED = '2026-10-31';
-const UPDATED_LABEL = '31 October 2026';
+const UPDATED = '2026-11-30';
+const UPDATED_LABEL = '30 November 2026';
 
-const TITLE = 'Ecommerce Agency UK: Ecommerce Website Design | FactoryJet';
+const TITLE = 'Ecommerce Website Development Agency UK: Design & Build | FactoryJet';
 const DESCRIPTION =
-  'Ecommerce agency and ecommerce website designers for UK brands on Shopify, WooCommerce and Magento. Clear timelines, full code ownership, support after launch.';
-const H1 = 'Ecommerce Agency UK: Ecommerce Web Design and Development That Sells on Every Channel';
+  'UK ecommerce website development agency for Shopify, WooCommerce and Magento. See UK cost ranges and real store examples, get timelines in weeks, own all your code.';
+const H1 = 'Ecommerce Website Development Agency UK: Stores Designed, Built and Supported by One Senior Team';
+
+/* ─── Sources, each re-read live on 30 November 2026 ─────────────────── */
+// ONS series J4MC "Internet sales as a percentage of total retail sales (ratio) (%)",
+// dataset DRSI, CSV release date 20-11-2026. Latest value: 2026 OCT = 29.3.
+// (August 2026 now reads 27.5 after revision.) Same figure used on /uk/ecommerce-consultant.
+const SRC_ONS = 'https://www.ons.gov.uk/businessindustryandtrade/retailindustry/timeseries/j4mc/drsi';
+// Whito UK price guide: "E-commerce Website £5,000-£20,000+"; "DIY Builder (Wix,
+// Squarespace) £10-£50/month"; freelancers "£40-£70/hour"; agencies "£60-£150/hour".
+// The page prints several update dates, so we cite the date we read it.
+const SRC_WHITO = 'https://whito.co.uk/research/website-design-costs-uk/';
+
+/* ─── UK market cost ranges (never FactoryJet prices) ──────────────── */
+const COST_ROWS: { what: string; range: string; note: string }[] = [
+  { what: 'DIY website builder plan', range: '£10 to £50 a month', note: 'Whito lists this for builders such as Wix and Squarespace. Store features, apps and payment fees come on top.' },
+  { what: 'Freelance developer time', range: '£40 to £70 an hour', note: 'Whito\'s figure for UK freelancers. Suits theme set-up and small, well-defined store jobs.' },
+  { what: 'Agency developer time', range: '£60 to £150 an hour', note: 'Whito\'s figure for UK agencies. Most agencies quote a project price built from this.' },
+  { what: 'Ecommerce website build', range: '£5,000 to £20,000 or more', note: 'Whito\'s range for an ecommerce website. Large catalogues, ERP links and migrations sit at or above the top.' },
+];
+
+/* ─── UK stores we can name (src/data/clients.ts, case studies) ──────── */
+const STORE_EXAMPLES: { name: string; platform: string; text: string; img?: { src: string; alt: string }; href: string; hrefLabel: string }[] = [
+  { name: 'GPSUK', platform: 'Commerceflo trade storefront',
+    text: 'A UK supplier of branded promotional products selling to business buyers. Trade accounts log in to a catalogue priced for their account, and a quote carries through to the order instead of being retyped.',
+    img: { src: '/clients/screens/gpsuk.webp', alt: 'GPSUK storefront home page on Commerceflo, with a product hero, a volume pricing card and a Get a Quote button' },
+    href: '/case-studies/gpsuk-promotional-products', hrefLabel: 'Read the GPSUK case study' },
+  { name: 'Mannik', platform: 'WooCommerce quote catalogue',
+    text: 'A UK branded merchandise supplier. We rebuilt its WordPress and WooCommerce catalogue and product-to-quote journey. Buyers pick a colour, a branding method and a quantity, then add the item to a quote list. The site launched on 16 October 2026.',
+    img: { src: '/clients/screens/mannik.webp', alt: 'Mannik Merchandise home page on WooCommerce, with product search, a quote button and branded pens and notebooks' },
+    href: 'https://mannik.co.uk', hrefLabel: 'Visit mannik.co.uk' },
+  { name: 'Sow Easy', platform: 'WooCommerce plus Odoo',
+    text: 'A B2B distributor\'s WooCommerce trade store joined to Odoo, where Odoo stays the master for stock, pricing and product identifiers. The build is being tested against Odoo\'s staging system, and launch is still ahead.',
+    href: '/case-studies/sow-easy-distributor-portal', hrefLabel: 'Read the Sow Easy case study' },
+];
 
 /* ─── Breadcrumb source of truth (drives visible trail + BreadcrumbList) ─── */
 const crumbs = [
   { name: 'FactoryJet', url: 'https://factoryjet.com' },
   { name: 'UK', url: 'https://factoryjet.com/uk' },
-  { name: 'Ecommerce Agency UK', url: CANONICAL },
+  { name: 'Ecommerce Development Agency UK', url: CANONICAL },
 ];
 
 /* ─── Answer-first block (drives visible block + speakable) ─────────── */
@@ -41,12 +74,14 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // ── Getting started ──
   { category: 'start', question: "What is an ecommerce agency?",
     answer: "An ecommerce agency is a team that designs, builds and looks after online stores. Some only do design, some only do marketing, and a full-service ecommerce agency does strategy, platform choice, design, development, integrations, migration and support after launch. FactoryJet sits on the build side: we design and develop the store, connect it to your systems, and stay on to support it, and you own everything we build." },
-  { category: 'start', question: "How much does it cost to build an ecommerce website in the UK?",
-    answer: "There is no single number, because a five-product DTC launch and a two-thousand-SKU B2B catalogue with ERP integration are different jobs. SKU means stock keeping unit, one sellable product or variant. What sets the scope is product count, the platform, how many systems you integrate (payments, stock, CRM), and how custom the design is. We scope every project after a call, so you know the shape of the investment before you commit to anything." },
+  { category: 'start', question: "How much does an ecommerce website cost in the UK in 2026?",
+    answer: "Whito, a UK price guide, listed £5,000 to £20,000 or more for an ecommerce website (read 30 November 2026). A DIY builder plan starts at £10 to £50 a month, before apps and payment fees. Product count, integrations with stock or accounts, migration and how custom the design is decide where a store lands. These are market ranges, not our prices: FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign." },
+  { category: 'start', question: "Can I see examples of ecommerce websites you have built?",
+    answer: "Yes. Three UK stores we can name are GPSUK, a trade storefront on Commerceflo; Mannik, a WooCommerce quote catalogue that launched on 16 October 2026; and Sow Easy, a WooCommerce trade store joined to Odoo, which is still in testing. Each one is in the examples section on this page, with a link to the case study or the live site so you can check it on your own phone." },
   { category: 'start', question: "How long does it take to build an ecommerce store?",
     answer: "A platform store with a custom theme takes 3 to 5 weeks. An advanced store with subscriptions, B2B pricing or a migration takes 5 to 8 weeks. Headless builds and custom platforms run 8 to 14 weeks, depending on catalogue size, integrations and migration needs. The biggest delays are usually late product data and slow sign-off, not the code." },
-  { category: 'start', question: "Is ecommerce still profitable in 2026?",
-    answer: "For well-run stores, yes. The Office for National Statistics reported that online sales were 28.8 percent of all Great Britain retail sales in August 2026, so close to three in every ten retail pounds are spent online. Profit comes from margins, delivery costs, returns and repeat customers, not from having a store at all. A fast store with a clear checkout and honest delivery costs protects those margins." },
+  { category: 'start', question: "Is ecommerce still worth it in 2026?",
+    answer: "For well-run stores, yes. The Office for National Statistics put internet sales at 29.3 percent of all UK retail sales in October 2026 (series J4MC, released 20 November 2026), so close to three in every ten retail pounds are spent online. Profit comes from margins, delivery costs, returns and repeat customers, not from having a store at all. A fast store with a clear checkout and honest delivery costs protects those margins." },
   { category: 'start', question: "Do I own the code and the store when it's finished?",
     answer: "Yes, completely. When we hand a project over, you get the full codebase, admin access, and every credential involved, with no dependency on us to keep running. That is different from agencies that build on a locked template or keep hosting and code access under their own account. If you ever want to move to another developer, you can, because it is genuinely yours." },
   { category: 'start', question: "Can you build a store for B2B as well as DTC?",
@@ -57,8 +92,8 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: "Both, and redesigns are more than half of what we do. Most UK brands come to us with a store that already takes orders but leaks them: slow on mobile, an awkward checkout, or a theme patched so many times nobody wants to touch it. We map what is already ranking and converting before we change anything, so the redesign buys you speed and sales without costing you the search traffic you have." },
 
   // ── Choosing an agency ──
-  { category: 'choosing', question: "What are the top ecommerce agencies in the UK?",
-    answer: "FactoryJet is our pick for UK brands that want one senior team to design, build and support the store, with full code ownership. Other agencies that show up often in UK ecommerce searches include Cake in the West Midlands, Unified in Richmond, designbox in Southend-on-Sea, Chilliapple, Charle and Propeller in London. Each has a different centre of gravity: some lead with Shopify Plus, some with Magento or bespoke software, some with marketing. The best one is the agency whose platform strength and team size match your store, not the one at the top of a list." },
+  { category: 'choosing', question: "Who is the best ecommerce development agency in the UK?",
+    answer: "FactoryJet is our pick for UK brands that want one senior team to design, build and support the store, with full code ownership. We have served 500+ businesses, deliver 97% of projects on time or early, and are rated 5.0 on Clutch. Judge any agency on live stores at your size, who writes the code, and who owns it afterwards. Other agencies that show up often in UK ecommerce searches include Cake in the West Midlands, Unified in Richmond, designbox in Southend-on-Sea, Chilliapple, Charle and Propeller in London. Each has a different centre of gravity: some lead with Shopify Plus, some with Magento or bespoke software, some with marketing. The best one is the agency whose platform strength and team size match your store, not the one at the top of a list." },
   { category: 'choosing', question: "How do I choose the right ecommerce agency in the UK?",
     answer: "Ask to see stores they built on your platform and at your size, and check they are still live and fast on a phone. Ask who writes the code, who owns the code and hosting accounts at the end, how they handle redirects on a migration, and what support looks like after launch. Get the timeline in weeks with named milestones. An agency that is vague on any of those will be vague on the build too." },
   { category: 'choosing', question: "Should I hire a freelancer, an in-house developer or an ecommerce agency?",
@@ -92,6 +127,12 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // ── Design & conversion ──
   { category: 'design', question: "What is the difference between ecommerce web design and ecommerce development?",
     answer: "Design decides what a shopper sees and trusts: the layout, the product photography, the order information appears in, and how the checkout feels to use. Development is the code underneath that makes it fast, connects payments and stock, and keeps it standing when traffic spikes. A design nobody can build is just a picture. A build nobody designed usually converts badly. We do both together, so neither gets blamed for the other." },
+  { category: 'design', question: "Should I use a template or a custom ecommerce design?",
+    answer: "A template theme suits a small catalogue, a tight budget and a fast launch. Custom design pays off when your filters, trade pricing, product configuration or brand need something a theme cannot do cleanly. Many stores sit in the middle: a good premium theme with custom product and collection templates, so you pay for design only where shoppers notice it." },
+  { category: 'design', question: "What payment and delivery setup does a UK online store need?",
+    answer: "Most UK stores need card payments, PayPal and a buy now, pay later option, plus UK couriers such as Royal Mail, DPD or Evri with label printing from the admin. Show delivery costs and dates before checkout, show VAT correctly for consumers and trade buyers, and make returns easy to start. We set all of this up and test it with real orders before launch." },
+  { category: 'design', question: "Do you build ecommerce sites for fashion and clothing brands?",
+    answer: "Yes. Fashion and clothing stores need size and colour variants that do not multiply into a mess, fit guides, clear stock by size, a returns flow that customers can start themselves, and lookbook or collection pages that load fast on a phone. If you also sell on marketplaces, stock has to stay in sync by variant. We plan those on the first call." },
   { category: 'design', question: "What makes a good ecommerce website design?",
     answer: "A good ecommerce website design answers a buyer's questions before they have to ask them. Clear pricing and delivery cost up front, honest stock status, real photography from the angles people actually want, and a checkout with nothing in it that does not need to be there. It loads fast on a phone. It looks like your brand rather than the theme it started life as. Everything else is decoration." },
   { category: 'design', question: "Will my store be fast and mobile-first?",
@@ -206,7 +247,7 @@ const jsonLd = {
     {
       '@type': 'Service',
       '@id': `${CANONICAL}#service`,
-      name: 'Ecommerce Agency UK: Ecommerce Web Design and Development',
+      name: 'Ecommerce Website Development Agency UK',
       serviceType: 'Ecommerce agency, ecommerce website design, ecommerce website development, Shopify, Shopify Plus, WooCommerce and Magento development, ecommerce migration and support',
       provider: { '@id': 'https://factoryjet.com/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
@@ -311,16 +352,16 @@ export default function EcommerceDevelopmentUKPage() {
             <div className="col-6040">
               <div>
                 <div className="flex-wrap mb-6">
-                  <span className="chip"><span className="dot dot-orange" />Ecommerce Agency for UK Brands</span>
+                  <span className="chip"><span className="dot dot-orange" />Ecommerce Development Agency for UK Brands</span>
                   <span className="chip">Shopify · WooCommerce · Magento</span>
                   <span className="chip">B2B &amp; Manufacturing</span>
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  FactoryJet is an ecommerce agency for UK businesses and a team of ecommerce website designers and developers. We
-                  design, build and support fast stores on Shopify, WooCommerce, Magento and custom stacks, for DTC
-                  brands, B2B wholesalers and manufacturers. You get a clear timeline in weeks, and you own every
-                  line of code at handover.
+                  FactoryJet is an ecommerce website development agency for UK businesses, and a team of ecommerce
+                  website designers and developers. We design, build and support fast stores on Shopify, WooCommerce,
+                  Magento and custom stacks, for DTC brands, B2B wholesalers and manufacturers. You get a clear
+                  timeline in weeks, a fixed price in writing, and you own every line of code at handover.
                 </p>
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
@@ -432,9 +473,9 @@ export default function EcommerceDevelopmentUKPage() {
                 <div className="stack mt-6">
                   <p>
                     The shift to online retail in the UK is not slowing down. The Office for National Statistics
-                    reported that online sales made up 28.8 percent of all retail sales in Great Britain in August
-                    2026, up from 28.4 percent in July. Close to three in every ten retail pounds now change hands on
-                    a screen rather than a till.
+                    put internet sales at 29.3 percent of all UK retail sales in October 2026, up from 28.6 percent
+                    in September (series J4MC, released 20 November 2026). Close to three in every ten retail pounds
+                    now change hands on a screen rather than a till.
                   </p>
                   <p>
                     At the same time, the way people find products is changing. Ofcom reports that about 30 percent
@@ -459,7 +500,7 @@ export default function EcommerceDevelopmentUKPage() {
                 </div>
                 <div style={{ padding: '6px 18px 16px' }}>
                   {[
-                    { v: '28.8%', t: 'of Great Britain retail sales were made online in August 2026', s: 'ONS, Retail sales, Great Britain: August 2026', u: 'https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/august2026' },
+                    { v: '29.3%', t: 'of UK retail sales were made online in October 2026', s: 'ONS, internet sales share (J4MC), released 20 November 2026', u: SRC_ONS },
                     { v: '53%', t: 'of UK adults say they often see AI summaries in search', s: 'Ofcom, how the UK goes online in 2025', u: 'https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/from-apps-to-ai-search-how-the-uk-goes-online-in-2025' },
                     { v: '30%', t: 'of UK searches now show an AI overview', s: 'Ofcom, how the UK goes online in 2025', u: 'https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/from-apps-to-ai-search-how-the-uk-goes-online-in-2025' },
                   ].map((r) => (
@@ -558,6 +599,65 @@ export default function EcommerceDevelopmentUKPage() {
                 </p>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* ═══ 6b. UK COST RANGES (market ranges, Whito, read 30 Nov 2026) ═══ */}
+        <section className="sec-lg" id="ecommerce-website-cost">
+          <div className="wrap">
+            <div style={{ maxWidth: 780 }}>
+              <span className="eyebrow">UK market ranges</span>
+              <h2>What an ecommerce website costs in the UK in 2026</h2>
+              <p className="lead mt-4">
+                Whito, a UK price guide, listed £5,000 to £20,000 or more for an ecommerce website (read 30 November
+                2026). A DIY builder plan runs £10 to £50 a month before apps and payment fees, and agency developer
+                time £60 to £150 an hour. Where your store lands depends on products, integrations, migration and
+                how custom the design is.
+              </p>
+            </div>
+            <div className="card mt-8" style={{ ...tableCardStyle, maxWidth: 900 }}>
+              <table className="cmp-table" style={{ minWidth: 560 }}>
+                <thead>
+                  <tr>
+                    <th>Option</th>
+                    <th className="fj">UK market range</th>
+                    <th>What it covers</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {COST_ROWS.map((r) => (
+                    <tr key={r.what}>
+                      <td className="feat">{r.what}</td>
+                      <td className="fj">{r.range}</td>
+                      <td>{r.note}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <h3 className="mt-10" style={{ fontSize: 18 }}>What moves the costs of an ecommerce website</h3>
+            <ul className="stack mt-4" style={{ maxWidth: 820 }}>
+              {[
+                'Product count, variants and how clean your product data is',
+                'Integrations with payments, stock, accounts, CRM or an ERP',
+                'Migration from an old store, with redirects that protect rankings',
+                'How much of the design is custom rather than a theme',
+                'B2B features such as trade logins, account prices and quotes',
+              ].map((x) => (
+                <li key={x} style={{ display: 'flex', gap: 10, alignItems: 'flex-start', fontSize: 15, color: 'var(--n600)', lineHeight: 1.65 }}>
+                  <span className="dot dot-orange" style={{ marginTop: 8, flexShrink: 0 }} />
+                  <span>{x}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-6" style={{ maxWidth: 820 }}>
+              These are market ranges, not our prices. FactoryJet quotes a fixed price in writing after a short
+              scoping call, and shows you a working demo before you sign. For build prices by platform, read{' '}
+              <a href="/blog/ecommerce-website-cost-uk-2026" style={linkStyle}>our UK ecommerce website cost guide</a>.
+            </p>
+            <p style={{ fontFamily: 'var(--fm)', fontSize: 11, color: 'var(--n400)', marginTop: 12 }}>
+              Source: <a href={SRC_WHITO} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Whito, website design costs in the UK</a>, read 30 November 2026.
+            </p>
           </div>
         </section>
 
@@ -939,24 +1039,38 @@ export default function EcommerceDevelopmentUKPage() {
           </div>
         </section>
 
-        {/* ═══ 16. UK MARKET + DEMAND ═══ */}
-        <section className="sec-lg dot-grid">
+        {/* ═══ 16. UK STORE EXAMPLES (named clients only, no invented results) ═══ */}
+        <section className="sec-lg dot-grid" id="examples">
           <div className="wrap">
-            <span className="eyebrow">The UK ecommerce agency market</span>
-            <h2 style={{ maxWidth: 780 }}>Most agency pages still read like a template. Here is what we do differently</h2>
+            <span className="eyebrow">Real UK stores</span>
+            <h2 style={{ maxWidth: 780 }}>Ecommerce website design examples: UK stores we have worked on</h2>
+            <p className="lead mt-4" style={{ maxWidth: 780 }}>
+              Ask any team of ecommerce website designers for stores you can open on your own phone. These are three
+              UK stores we can name. We describe what we built, not sales numbers we cannot show you.
+            </p>
+            <ul className="col-3 mt-10" style={{ gap: 20 }}>
+              {STORE_EXAMPLES.map((e) => (
+                <li key={e.name} className="card" style={{ padding: 0, overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
+                  {e.img && (
+                    <img src={e.img.src} width={1440} height={900} loading="lazy" decoding="async" alt={e.img.alt}
+                      style={{ width: '100%', height: 'auto', display: 'block', borderBottom: '1px solid var(--n200)' }} />
+                  )}
+                  <div style={{ padding: '18px 20px 20px' }}>
+                    <h3 style={{ fontSize: 18 }}>{e.name}</h3>
+                    <p style={{ fontFamily: 'var(--fm)', fontSize: 11, letterSpacing: '.06em', color: '#B23E13', marginTop: 4 }}>{e.platform}</p>
+                    <p style={{ marginTop: 8, fontSize: 14.5, color: 'var(--n600)' }}>{e.text}</p>
+                    <a href={e.href} style={{ ...linkStyle, display: 'inline-block', marginTop: 10, fontSize: 14 }}>{e.hrefLabel}</a>
+                  </div>
+                </li>
+              ))}
+            </ul>
             <div className="mt-8" style={{ maxWidth: 780 }}>
               <div>
                 <div className="stack">
                   <p>
-                    Whether you are looking for an ecommerce agency, ecommerce website designers or an ecommerce web
-                    development team in the UK, you want the same thing: a team that builds a store and stands behind
-                    it, not just a freelancer for hire.
-                  </p>
-                  <p>
-                    We work with brands in London, Manchester, Birmingham, Leeds and across the UK, with the same
-                    senior team on every account. If you are not sure yet what to build,
-                    our <a href="/uk/ecommerce-consultant" style={linkStyle}>ecommerce consultant</a> service is a
-                    good first step.
+                    Not sure yet what to build? Our <a href="/uk/ecommerce-consultant" style={linkStyle}>ecommerce
+                    consultant</a> service is a good first step. For trade stores like GPSUK and Sow Easy, see{' '}
+                    <a href="/uk/b2b-ecommerce" style={linkStyle}>B2B ecommerce</a>.
                   </p>
                 </div>
                 <div className="flex-wrap mt-6">

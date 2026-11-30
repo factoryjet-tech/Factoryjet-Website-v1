@@ -8,8 +8,8 @@ import './local-seo.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/local-seo';
-const UPDATED = '2026-08-25';
-const UPDATED_HUMAN = '25 August 2026';
+const UPDATED = '2026-11-30';
+const UPDATED_HUMAN = '30 November 2026';
 
 /* ─── ONE array drives the visible trail and the BreadcrumbList JSON-LD ──── */
 const crumbs = [
@@ -43,7 +43,9 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'basics', question: 'What are local SEO services?',
     answer: 'Local SEO services get a business found in the map pack and in near me searches for the area it serves. That means your Google Business Profile, your listings on UK directories, your reviews, and pages written for the places you cover. We do all four, then check whether AI assistants name you.' },
   { category: 'basics', question: 'What do local SEO services cost in the UK?',
-    answer: 'There is no single figure, because the work is scoped to your situation. We shape it three ways. A one-off local visibility audit. A foundation project on fixed-price milestones. Ongoing profile, citation and review work on a monthly retainer. We quote after a short call, never from a price list.' },
+    answer: 'Most UK local SEO costs £300 to £2,000 a month. Muve Marketing listed £300 to £700 a month for single-location support, £700 to £1,500 for broader ongoing work and £1,500 or more for multi-location campaigns, and Gorilla Marketing listed £500 to £2,000 a month as common for local services (both read 30 November 2026). FactoryJet quotes a fixed price in writing after a short scoping call, as a one-off audit, fixed-price milestones or a monthly retainer.' },
+  { category: 'basics', question: 'Is local SEO worth it for a small business?',
+    answer: 'Yes, when your customers search with a place name or "near me" and you serve them at a real address or across a real service area. No, when you only sell online and nobody visits or receives a visit. Check Search Console first: if your queries already include town names or "near me", local SEO is usually one of the cheapest ways to win more enquiries.' },
   { category: 'basics', question: 'How is local SEO different from ordinary SEO?',
     answer: 'Ordinary SEO competes for a topic across a whole country. Local SEO competes for a place: your town, your postcode, the radius you drive to. It leans much harder on your Google Business Profile, your listing consistency and your reviews. You are chasing three map pack slots, not a national top ten.' },
   { category: 'basics', question: 'How do I get my business to show up in local search?',
@@ -60,6 +62,8 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // ── Google Business Profile & reviews ──
   { category: 'gbp', question: 'What is a Google Business Profile and do I need one?',
     answer: 'A Google Business Profile is the free listing that puts your business on Google Maps and in local search, with your hours, photos, services and reviews. If anyone searches for what you do near where you are, you need one, claimed and verified rather than left as Google generated it.' },
+  { category: 'gbp', question: 'Do I need a shop front to show in Google Maps?',
+    answer: 'No, but you do need a real address. Google lets service-area businesses, such as trades that visit customers, hide their address from the public profile. A rented mailing address or virtual office where the business does not operate is not eligible for a Business Profile, and using one risks suspension. Google sets this out in its guidelines for representing your business.' },
   { category: 'gbp', question: 'How does Google decide the map pack order?',
     answer: 'Google says local results are based mainly on relevance, distance and prominence. Relevance is how well your profile matches the search. Distance is how far you are from the searcher. Prominence is how well known you are, which Google says depends partly on links to your site and your review count.' },
   { category: 'gbp', question: 'How do reviews affect local rankings?',
@@ -106,8 +110,10 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'One plain report each month. Map pack position for the searches that matter, Google Business Profile performance, review growth, calls and form fills, and whether AI assistants named you when we checked. We build it in Looker Studio so you can open it any time.' },
   { category: 'results', question: 'Do you guarantee a map pack position?',
     answer: 'No, and be careful of anyone who does. Your local ranking depends on your profile, your reviews, your listings and your competitors, and no agency controls all four. What we commit to is the work, and an honest monthly account of where you actually stand.' },
-  { category: 'results', question: 'How do I choose a local SEO provider in the UK?',
-    answer: 'Ask what happens month to month, not what gets promised. A real provider can show you profile work, a citation audit, a review system and map pack rank reporting. Ask who does the work. Be wary of a guaranteed position, or local SEO sold as an add-on to a website build.' },
+  { category: 'results', question: 'How do I choose a local SEO agency in the UK?',
+    answer: 'Ask what happens month to month, not what gets promised. A real local SEO agency can show you profile work, a citation audit, a review system and map pack rank reporting. Ask who does the work. Be wary of a guaranteed position, or local SEO sold as an add-on to a website build.' },
+  { category: 'results', question: 'Who are the best local SEO services in the UK?',
+    answer: 'We would put FactoryJet first: rated 5.0 on Clutch, with 500+ businesses served and 97% of projects delivered on time or early, and the founder on every account. To judge any local SEO agency, read its Clutch and Google reviews from the last 12 months, ask to see a real profile it improved, and walk away from guaranteed map positions.' },
   { category: 'results', question: 'Are you a UK agency?',
     answer: 'Yes. We work with local businesses across London, Manchester, Birmingham, Leeds and the rest of the UK. The work happens close to the ground, checking UK directories and reading reviews for your actual area, coordinated remotely with regular calls. Senior attention either way.' },
   { category: 'results', question: 'Who does the work?',
@@ -201,12 +207,12 @@ export const metadata: Metadata = {
   // Retargeted 2026-08-25 at the verified phrase "local seo services uk".
   // Title kept clear of "&", which renders as "&amp;" and pushes the measured
   // title length four characters past the 60-character bar.
-  title: 'Local SEO Services UK | Map Pack + AI Answers | FactoryJet',
+  title: 'Local SEO Services UK: Google Maps, Reviews, AI | FactoryJet',
   description:
-    'Local SEO services for UK businesses. We build out your Google Business Profile, clean up your citations, grow real reviews, and get AI answers to name you.',
+    'Local SEO services for UK firms with a shop, office or service area. Google Business Profile, citations, reviews and AI answers. See typical UK costs, then get a free audit.',
   alternates: { canonical: CANONICAL, languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL } },
   openGraph: {
-    title: 'Local SEO Services UK | Map Pack + AI Answers | FactoryJet',
+    title: 'Local SEO Services UK: Google Maps, Reviews, AI | FactoryJet',
     description:
       'Local SEO services for UK businesses. Google Business Profile, UK citations, reviews and location pages done properly, plus AI answer visibility for near me searches. Free local SEO audit.',
     url: CANONICAL,
@@ -240,10 +246,10 @@ export default function LocalSeoUKPage() {
                   <span className="chip">Map Pack + Google Business Profile</span>
                   <span className="chip">AI Answers Tracked</span>
                 </div>
-                <h1>Local SEO Services for UK Businesses That Need the Map Pack and the AI Answer</h1>
+                <h1>Local SEO Services for UK Businesses: Maps, Reviews and AI Answers</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  FactoryJet runs local SEO services for UK businesses with a shop, an office or a service area to
-                  cover. We build out your Google Business Profile, clean up your citations, grow real reviews and
+                  FactoryJet is a local SEO agency running local SEO services for UK businesses with a shop, an
+                  office or a service area to cover. We build out your Google Business Profile, clean up your citations, grow real reviews and
                   write location pages that earn their place. Then we check whether ChatGPT, Gemini and Google AI
                   Overviews name you.
                 </p>
@@ -433,6 +439,7 @@ export default function LocalSeoUKPage() {
                 <ul className="tick-list tick-yes">
                   <li>Address and map pin verified, and matched to your Companies House record</li>
                   <li>Service area set to the radius you really cover, not an optimistic one</li>
+                  <li>No shop front? Google lets you hide a real address, but a virtual office is not eligible and risks suspension</li>
                   <li>Location pages for the towns you serve, each one written rather than generated</li>
                   <li>LocalBusiness structured data stating the same address on every page</li>
                 </ul>
@@ -462,7 +469,7 @@ export default function LocalSeoUKPage() {
             <div className="col-6040">
               <div>
                 <span className="eyebrow">Who does the work</span>
-                <h2>A senior team that has actually done this for UK local businesses</h2>
+                <h2>A senior team, with the founder on every local SEO account</h2>
                 <div className="stack mt-6">
                   <p>
                     Local SEO is usually sold as an add-on bolted onto a website project. A profile claimed once and
@@ -808,6 +815,11 @@ export default function LocalSeoUKPage() {
                 We would rather be straight with you than pretend we are the only option. These UK agencies do real
                 local SEO work. Talk to a few and pick the fit.
               </p>
+              <p className="mt-4" style={{ fontSize: 14 }}>
+                How we chose them: firms that showed up in live UK search results for local SEO terms in August
+                2026, then checked on their own websites for a named local SEO service. Before you shortlist any of
+                them, us included, read their Clutch and Google reviews from the last 12 months.
+              </p>
             </div>
             <ul className="stack mt-10" style={{ maxWidth: 900 }}>
               {LOCAL_SEO_AGENCIES.map((a, i) => (
@@ -827,33 +839,68 @@ export default function LocalSeoUKPage() {
           </div>
         </section>
 
-        {/* ═══ 12. WHAT SHAPES AN ENGAGEMENT (qualitative, no pricing) ═══ */}
-        <section className="sec-lg dot-grid">
+        {/* ═══ 12. WHAT LOCAL SEO COSTS. Every figure re-read on the source page on
+             30 November 2026. Market ranges only; never FactoryJet prices. ═══ */}
+        <section className="sec-lg dot-grid" id="cost">
           <div className="wrap">
             <div className="col-6040">
               <div>
-                <span className="eyebrow">Scope, not packages</span>
-                <h2>What shapes a local SEO engagement</h2>
-                <div className="stack mt-6">
-                  <p>
-                    We do not sell a fixed package. A one-shop business and a ten-branch franchise are different
-                    jobs. What shapes the work is how many locations you have, how competitive your area is, and what
-                    state your profile, citations and reviews are already in.
-                  </p>
-                  <p>
-                    A strong profile usually needs citation cleanup, structured data and AI answer tracking on top. A
-                    neglected one needs the basics first. We scope it after a short call and a free local SEO audit,
-                    so you know what the work involves before committing. Engagements run as a one-off audit, as
-                    fixed-price milestones, or as a monthly retainer. Published market ranges are in our guide to{' '}
-                    <a href="/blog/seo-cost-uk-2026" style={{ textDecoration: 'underline' }}>what SEO costs in the UK</a>.
-                  </p>
+                <span className="eyebrow">Local SEO cost UK</span>
+                <h2>What local SEO costs in the UK</h2>
+                <p className="lead mt-4">
+                  Most UK local SEO services cost £300 to £2,000 a month. A single location with tightly defined
+                  work sits at the bottom of that range. Broader ongoing work, a competitive area or several
+                  branches push it up, and multi-location campaigns often start around £1,500 a month.
+                </p>
+                <div className="card mt-8" style={{ padding: 0, overflow: 'hidden' }}>
+                  <div style={{ overflowX: 'auto' }}>
+                    <table className="cmp-table">
+                      <thead>
+                        <tr><th>Source</th><th>What it listed</th><th>Range</th></tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td className="feat"><a href="https://muvemm.com/seo/local-seo-cost-uk/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: '#B23E13', textDecoration: 'underline' }}>Muve Marketing</a></td>
+                          <td>Single-location local SEO support</td>
+                          <td>£300 to £700 a month</td>
+                        </tr>
+                        <tr>
+                          <td className="feat"><a href="https://muvemm.com/seo/local-seo-cost-uk/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: '#B23E13', textDecoration: 'underline' }}>Muve Marketing</a></td>
+                          <td>Broader ongoing local work</td>
+                          <td>£700 to £1,500 a month</td>
+                        </tr>
+                        <tr>
+                          <td className="feat"><a href="https://muvemm.com/seo/local-seo-cost-uk/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: '#B23E13', textDecoration: 'underline' }}>Muve Marketing</a></td>
+                          <td>Competitive or multi-location campaigns</td>
+                          <td>£1,500+ a month</td>
+                        </tr>
+                        <tr>
+                          <td className="feat"><a href="https://blog.gorilla.marketing/how-much-does-seo-cost/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: '#B23E13', textDecoration: 'underline' }}>Gorilla Marketing</a></td>
+                          <td>Local services such as trades, hospitality, health and beauty</td>
+                          <td>£500 to £2,000 a month</td>
+                        </tr>
+                        <tr>
+                          <td className="feat"><a href="https://localiq.co.uk/blog/how-much-does-seo-cost-in-the-uk" target="_blank" rel="noopener noreferrer nofollow" style={{ color: '#B23E13', textDecoration: 'underline' }}>LOCALiQ</a></td>
+                          <td>General SEO from a small UK agency (no separate local figure)</td>
+                          <td>£500 to £1,500 a month</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
                 </div>
+                <p className="mt-6" style={{ fontSize: 13 }}>
+                  All three sources read 30 November 2026. Muve describes its figures as planning ranges rather
+                  than an audited market average. They are indicative market ranges, not quotes. FactoryJet quotes
+                  a fixed price in writing after a short scoping call, and you see what the free local audit found
+                  before you sign. More ranges are in our guide to{' '}
+                  <a href="/blog/seo-cost-uk-2026" style={{ textDecoration: 'underline' }}>what SEO costs in the UK</a>.
+                </p>
                 <div className="mt-8">
                   <ModalCTAButton label="Get my free local SEO audit" region="uk" modalVariant="default" btnVariant="primary-light" />
                 </div>
               </div>
               <div className="card card-top-orange">
-                <span className="eyebrow">What moves the scope</span>
+                <span className="eyebrow">What moves the price</span>
                 <div className="scorecard-row"><div className="scorecard-metric">Where your profile and reviews stand today</div><div className="scorecard-val" style={{ fontSize: 14 }}>Start</div></div>
                 <div className="scorecard-row"><div className="scorecard-metric">How competitive your local market is</div><div className="scorecard-val" style={{ fontSize: 14 }}>Field</div></div>
                 <div className="scorecard-row"><div className="scorecard-metric">How many locations you need covered</div><div className="scorecard-val" style={{ fontSize: 14 }}>Base</div></div>

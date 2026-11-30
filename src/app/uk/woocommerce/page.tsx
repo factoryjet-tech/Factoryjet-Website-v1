@@ -9,7 +9,7 @@ import '../ai-agents/ai-agents.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/woocommerce';
-const UPDATED = '2026-10-31';
+const UPDATED = '2026-11-30';
 
 /* ONE array drives the visible trail AND the BreadcrumbList JSON-LD, so the
    schema can never describe a trail a human cannot see. Never hand-copy a
@@ -34,6 +34,13 @@ const SRC_REQS = 'https://woocommerce.com/document/server-requirements/';
 // Also read 2026-09-24 (not linked, used for plain-English wording only):
 // developer.woocommerce.com/docs/features/high-performance-order-storage/ says HPOS stores
 // orders in dedicated tables and is enabled by default for new installs from WooCommerce 8.2.
+
+// fetch-verified 2026-11-30 for the cost FAQ and cost paragraph (UK Wave 2). Whito UK website cost
+// research: "E-commerce websites range from £5,000 to £20,000 or more" and "Agency hourly rates:
+// £60-£150/hour" (covers all platforms, not WooCommerce only). Website Helper WooCommerce maintenance
+// page: "Care Plan £30.00 / month", on-demand "£30.00 / hour". Market ranges only, never our prices.
+const SRC_WHITO = 'https://whito.co.uk/research/website-design-costs-uk/';
+const SRC_WOO_CARE = 'https://www.websitehelper.co.uk/woocommerce-maintenance/';
 
 /* ─── FAQ source of truth (drives UI + FAQPage schema) ─────────────── */
 const FAQ_CATEGORIES = [
@@ -70,6 +77,8 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'Yes. Royal Mail Click & Drop can pull WooCommerce orders in so you print labels without copying addresses, and tracking can flow back to the customer. We also connect stores to other UK couriers and shipping platforms, set up shipping zones and rates by weight or basket value, and make sure dispatch status reaches the order automatically, not by hand.' },
   { category: 'build', question: 'Is WooCommerce good for B2B and wholesale?',
     answer: 'It can be, with the right setup. WooCommerce handles trade accounts, customer-specific prices, minimum order quantities, hidden prices for guests, quick order forms and invoice payment terms, through a mix of trusted extensions and custom code. For very complex B2B pricing or huge catalogues, other platforms can fit better. Our UK B2B ecommerce page covers how we decide.' },
+  { category: 'build', question: 'Do you build WooCommerce stores for fashion, clothing and homeware brands?',
+    answer: 'Yes. Fashion, clothing and homeware stores need things a basic shop skips: variants by size and colour, swatches, size guides, clear returns, and stock that stays right when the same item also sells on a marketplace or in a shop. We build those on WooCommerce and connect stock to the system you already use, so overselling stops.' },
   { category: 'build', question: 'Can WooCommerce handle UK VAT?',
     answer: 'Yes. WooCommerce has built-in tax settings where you set UK VAT rates, choose whether prices show including or excluding VAT, and treat zero-rated or reduced-rate products differently. Trade stores often need VAT-exclusive prices for business buyers and inclusive prices for consumers. We set this up with your accountant’s rules and make sure it flows correctly into Xero or Sage.' },
 
@@ -86,16 +95,22 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'Good WooCommerce support covers tested updates for WordPress, WooCommerce and plugins, uptime and error monitoring, backups, security checks, bug fixes and small improvements, from a team that already knows your store. We run it as a monthly retainer with the same developers every month and a written log, so nothing depends on one person remembering what changed.' },
   { category: 'running', question: 'Can you rescue a broken WooCommerce store?',
     answer: 'Yes, and it is a large share of our work. We first get the store stable: restore checkout, stop errors, and take a clean backup. Then we find the cause, whether a plugin clash, a failed update, a hosting limit or custom code. After that we fix the underlying problem and set up staging, so the same thing does not happen after the next update.' },
+  { category: 'running', question: 'Can you fix my WooCommerce store urgently?',
+    answer: 'Yes. Send us the store address and what has gone wrong through the contact form, and say it is urgent. Typical emergencies are checkout down, a white screen after an update, a hacked site, or orders no longer reaching Xero, Sage or your courier. We stabilise the store first, then find and fix the cause. We do not publish a fixed response time.' },
+  { category: 'running', question: 'Do you offer 24/7 WooCommerce support or set response times?',
+    answer: 'We do not publish a standard response-time table or a 24/7 promise on this page. How urgent problems reach us, and who picks them up, is agreed when we scope your support plan and set out in writing. Whoever you hire, ask for those terms on paper and check what counts as an emergency, because WooCommerce agencies define it differently.' },
 
   // ── Hiring a WooCommerce developer ──
   { category: 'agency', question: 'How do I hire a WooCommerce developer in the UK?',
     answer: 'Start with the job, not the CV. Write down what is broken or missing, which plugins and integrations you run, and who hosts the store. Then ask any developer to explain how they test updates, who covers them when they are away, and whether you own the code and logins. WooCommerce.com also lists vetted agency partners, which is a useful starting shortlist.' },
   { category: 'agency', question: 'Should I hire a freelance WooCommerce developer or an agency?',
     answer: 'A good freelancer is fine for a small, clearly defined job. The risk is cover. When they are ill, on holiday or busy with a bigger client, nobody else knows your store, and checkout problems do not wait. An agency gives you more than one person who knows your code, plus code review. For a store that earns real money, that cover matters.' },
-  { category: 'agency', question: 'Who are the best WooCommerce developers in the UK?',
-    answer: 'FactoryJet is our pick for UK shops that want the same developers every month, tested updates, and Xero and courier links done properly. More generally, the best WooCommerce developer for you is one who has kept stores like yours running for years, not just launched them. Ask to speak to a client they have supported for more than two years. Ask how they handle plugin updates and who fixes things at the weekend. We list FactoryJet first and then several other WooCommerce agencies that work with UK shops on this page, so you can compare.' },
-  { category: 'agency', question: 'How much does a WooCommerce developer or agency cost?',
-    answer: 'It depends on the shape of the work. A store health check is small. A support retainer depends on how many hours of developer time you need each month. A new build depends on your catalogue, design, integrations and custom features. We scope after looking at your store, because two WooCommerce sites with the same theme can need very different amounts of work.' },
+  { category: 'agency', question: 'Who is the best WooCommerce agency in the UK?',
+    answer: 'FactoryJet is our pick for UK shops that want the same developers every month, tested updates, and Xero and courier links done properly. We are rated 5.0 on Clutch and deliver 97% of work on time or early. The right agency is one that has kept stores like yours running for years, not only launched them. To judge any WooCommerce developer, us included, ask to speak to a client they have supported for more than two years, ask how they test plugin updates, and ask who fixes things at the weekend. Other UK names worth comparing are Fhoke, VisionSharp, Kanuka Digital, Identify Digital, Envisage Digital, Chilli Apple and Rak Design.' },
+  { category: 'agency', question: 'How much does a WooCommerce developer or agency cost in the UK?',
+    answer: 'UK agencies commonly charge £60 to £150 an hour, and an online store costs £5,000 to £20,000 or more to build, according to Whito’s UK website cost research, which covers all platforms (read 30 November 2026). At the low end, Website Helper listed a WooCommerce care plan at £30 a month (read 30 November 2026). These are market ranges, not our prices. FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign.' },
+  { category: 'agency', question: 'Which UK WooCommerce work can you show?',
+    answer: 'Sow Easy, a UK wholesale client. We are building its WooCommerce trade store on WordPress, with Odoo kept as the source of stock, pricing and SKUs (product codes). The store and the Odoo link are being tested on staging and launch is still ahead, so we claim no results yet. The Sow Easy case study on our site shows how the build is put together.' },
   { category: 'agency', question: 'Can you take over a WooCommerce store another developer built?',
     answer: 'Yes. We start with a health check: code and plugin review, update status, hosting check, speed test and a list of risks in priority order. Then we take over support once admin, hosting and code access are handed across. If the previous developer has gone quiet, we can usually recover access through your hosting account and domain registrar.' },
   { category: 'agency', question: 'Do you work with WooCommerce stores outside London?',
@@ -157,7 +172,7 @@ const jsonLd = {
       '@type': ['WebPage', 'Article'],
       '@id': CANONICAL,
       url: CANONICAL,
-      name: 'WooCommerce Agency UK | WooCommerce Developers | FactoryJet',
+      name: 'WooCommerce Agency UK: Developers, Support & Fixes | FactoryJet',
       headline: 'WooCommerce Agency UK: WooCommerce Developers Who Build, Fix and Stay After Launch',
       inLanguage: 'en-GB',
       datePublished: '2026-09-24',
@@ -199,12 +214,12 @@ const jsonLd = {
 };
 
 export const metadata: Metadata = {
-  title: 'WooCommerce Agency UK | WooCommerce Developers | FactoryJet',
+  title: 'WooCommerce Agency UK: Developers, Support & Fixes | FactoryJet',
   description:
-    'WooCommerce agency for UK shops. WooCommerce developers for new stores, custom plugins, speed fixes, Xero and courier integrations, and ongoing support.',
+    'UK WooCommerce agency and developers for new stores, custom plugins, speed fixes, urgent repairs, Xero and Royal Mail links, and ongoing support. You own all the code.',
   alternates: { canonical: CANONICAL, languages: twinAlternates['woocommerce'] },
   openGraph: {
-    title: 'WooCommerce Agency UK | WooCommerce Developers | FactoryJet',
+    title: 'WooCommerce Agency UK: Developers, Support & Fixes | FactoryJet',
     description:
       'A WooCommerce development agency for UK shops. New stores, custom plugins, speed and hosting fixes, B2B and wholesale, Xero, Sage and Royal Mail integrations, and WooCommerce support from the same team. Free store health check.',
     url: CANONICAL,
@@ -248,7 +263,7 @@ export default function WooCommerceUKPage() {
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
                   <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
-                  <div className="upd">Last updated<br />10 October 2026</div>
+                  <div className="upd">Last updated<br />30 November 2026</div>
                 </div>
 
                 <div className="mt-6" style={{ maxWidth: 560 }}>
@@ -411,7 +426,7 @@ export default function WooCommerceUKPage() {
                 <p className="mt-4">A monthly retainer with the same developers every month: monitoring, bug fixes, small improvements and a written log of every change. You get WooCommerce experts who already know your store when something goes wrong.</p>
               </li>
               <li className="card">
-                <h3>Store rescues and takeovers</h3>
+                <h3>Emergency WooCommerce fixes, rescues and takeovers</h3>
                 <p className="mt-4">Checkout down, white screen, hacked site, or a developer who has vanished. We stabilise first, recover access, then fix the cause. Afterwards the store moves onto proper staging and support so it does not happen again.</p>
               </li>
             </ul>
@@ -422,6 +437,49 @@ export default function WooCommerceUKPage() {
               answer order questions or tidy product data in the store, see our{' '}
               <a href="/uk/ecommerce-ai-agents">UK ecommerce AI agents</a> service.
             </p>
+          </div>
+        </section>
+
+        {/* ═══ 5b. SUPPORT AND EMERGENCY HELP (no response-time promises: none confirmed) ═══ */}
+        <section className="sec-lg" id="support">
+          <div className="wrap">
+            <div className="col-6040">
+              <div>
+                <span className="eyebrow">WooCommerce support and emergency help</span>
+                <h2>What we do when a WooCommerce store breaks</h2>
+                <p className="lead mt-4">
+                  When a WooCommerce store breaks, we get it trading again first and investigate second. That means
+                  restoring checkout, taking a clean backup, and only then tracing the cause, whether a plugin
+                  clash, a failed update, a hosting limit or custom code. Then we fix it on staging so the next
+                  update does not bring it back.
+                </p>
+                <ul className="scope-list num-list mt-6">
+                  <li><b>Tell us what broke.</b> The store address, what you saw, when it started and what changed just before: an update, a new plugin or a hosting move.</li>
+                  <li><b>Stabilise.</b> Restore checkout or put up a holding page, and take a backup before anything else is touched.</li>
+                  <li><b>Recover access.</b> If a previous developer has gone quiet, we work through your hosting account and domain registrar.</li>
+                  <li><b>Find the cause.</b> Error logs, plugin and theme versions, server limits and recent changes, checked one by one.</li>
+                  <li><b>Fix and test.</b> The fix goes onto a staging copy, checkout is tested with a real order, then it goes live.</li>
+                  <li><b>Write it down.</b> What broke, why, and what changed, in a log you keep, plus what would stop it happening again.</li>
+                </ul>
+              </div>
+              <div className="card card-top-orange">
+                <h3>Common WooCommerce emergencies</h3>
+                <ul className="stack mt-4" style={{ paddingLeft: 18 }}>
+                  <li>Checkout errors or a payment gateway that stops taking cards</li>
+                  <li>A white screen or critical error after a WordPress, WooCommerce or plugin update</li>
+                  <li>A hacked site, spam pages or redirects to other sites</li>
+                  <li>Orders no longer reaching Xero, Sage, Royal Mail Click &amp; Drop or your stock system</li>
+                  <li>A store that slows to a crawl during a sale or a busy week</li>
+                </ul>
+                <p className="mt-6" style={{ fontSize: 14 }}>
+                  We do not publish response-time promises on this page. On a support plan, the route for urgent
+                  problems is agreed when we scope the work and set out in writing.
+                </p>
+                <div className="mt-6">
+                  <ModalCTAButton label="Get help with a broken store" region="uk" modalVariant="default" btnVariant="primary-light" />
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -652,22 +710,26 @@ export default function WooCommerceUKPage() {
               <span className="eyebrow">Who we work with</span>
               <h2>The UK businesses WooCommerce fits best</h2>
               <p className="lead mt-4">
-                WooCommerce earns its keep when control, content or custom features matter. Three groups make up
-                most of the stores our WooCommerce web developers look after.
+                WooCommerce earns its keep when control, content or custom features matter. These four groups
+                make up most of the stores our WooCommerce web developers look after.
               </p>
             </div>
-            <ul className="col-3 mt-12">
+            <ul className="col-2 mt-12">
               <li className="svc-card">
                 <h3>Makers and independent retailers</h3>
                 <p className="mt-4">Craft, homeware, food and gift businesses selling their own products, often from a workshop or a high street shop. They need a fast, simple store, reliable Royal Mail labels and an owner who can manage products without calling a developer.</p>
               </li>
               <li className="svc-card">
                 <h3>Wholesalers and trade suppliers</h3>
-                <p className="mt-4">Trade accounts, customer prices, minimum quantities and invoice terms, often alongside a retail shop on the same site. Tied to Xero or Sage and a stock system. Our <a href="/uk/b2b-ecommerce">UK B2B ecommerce</a> page goes deeper.</p>
+                <p className="mt-4">Trade accounts, customer prices, minimum quantities and invoice terms, often alongside a retail shop on the same site. Tied to Xero, Sage or an ERP and a stock system. Sow Easy, a UK wholesale client, is one: we are building its WooCommerce trade store with Odoo as the source of stock, pricing and SKUs. It is on staging and has not launched yet (<a href="/case-studies/sow-easy-distributor-portal">read the case study</a>). Our <a href="/uk/b2b-ecommerce">UK B2B ecommerce</a> page goes deeper.</p>
               </li>
               <li className="svc-card">
                 <h3>Content-led brands</h3>
                 <p className="mt-4">Businesses whose guides, recipes, reviews or courses bring in the traffic, with products sold alongside. WordPress is the strongest content system there is, and WooCommerce lets the shop live in the same place.</p>
+              </li>
+              <li className="svc-card">
+                <h3>Fashion, clothing and homeware stores</h3>
+                <p className="mt-4">Variants by size and colour, swatches, size guides and a returns flow shoppers can follow. Stock has to stay right when the same item also sells on a marketplace or in a shop, so we connect it to the system you already use.</p>
               </li>
             </ul>
           </div>
@@ -715,7 +777,7 @@ export default function WooCommerceUKPage() {
           </div>
         </section>
 
-        {/* ═══ 13. LONDON + UK DEMAND ═══ */}
+        {/* ═══ 13. LONDON AND UK-WIDE ═══ */}
         <section className="sec-lg dot-grid">
           <div className="wrap">
             <span className="eyebrow">WooCommerce agency London and UK-wide</span>
@@ -802,6 +864,16 @@ export default function WooCommerceUKPage() {
                     Two WooCommerce stores built on the same theme can need completely different amounts of work.
                     One has a dozen well-kept plugins. The other has years of custom code nobody wrote down. So we
                     do not sell fixed WooCommerce packages. We look first, then scope.
+                  </p>
+                  <p>
+                    For a sense of the market:{' '}
+                    <a href={SRC_WHITO} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Whito’s UK cost research</a>, which
+                    covers all platforms, puts agency rates at £60 to £150 an hour and online stores at £5,000 to
+                    £20,000 or more, and{' '}
+                    <a href={SRC_WOO_CARE} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Website Helper</a> listed
+                    a WooCommerce care plan at £30 a month (both read 30 November 2026). These are market ranges,
+                    not our prices. FactoryJet quotes a fixed price in writing after a short scoping call, and shows
+                    a working demo before you sign.
                   </p>
                 </div>
 

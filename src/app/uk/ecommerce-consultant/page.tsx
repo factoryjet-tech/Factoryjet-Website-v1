@@ -9,9 +9,11 @@ import '../ai-agents/ai-agents.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/ecommerce-consultant';
-const UPDATED = '2026-10-31';
-const TITLE = 'Ecommerce Consultant UK | Advice You Can Build | FactoryJet';
-const H1 = 'Ecommerce Consultant UK: Senior Advice on What to Fix First, and a Team That Can Build It';
+const UPDATED = '2026-11-30';
+const TITLE = 'Ecommerce Consultant UK: Consulting & Advisory Services | FactoryJet';
+const H1 = 'Ecommerce Consultant UK: Senior Consulting and Advisory Services, With a Team That Can Build the Fixes';
+const DESCRIPTION =
+  'UK ecommerce consultant and advisory services for online stores, startups and trade sellers. A ranked fix list on platform, speed, marketplaces and SEO, and a team to build it.';
 
 /* Design tokens, copied by value from ../ai-agents/ai-agents.css so inline
    styles stay on-system without CSS custom property references in this file. */
@@ -38,8 +40,9 @@ const crumbs = [
 /* ─── External sources, each fetch-verified 2026-09-24 (HTTP 200, claim
        confirmed in the fetched body) ──────────────────────────────────── */
 // ONS series J4MC "Internet sales as a percentage of total retail sales
-// (ratio) (%)", dataset DRSI, released 18 September 2026. Latest value in the
-// CSV: 2026 AUG = 27.3. fetch-verified 2026-09-24
+// (ratio) (%)", dataset DRSI. Re-read 2026-11-30: CSV release date 20-11-2026,
+// latest value 2026 OCT = 29.3 (August 2026 revised to 27.5). Same figure is
+// used on /uk/ecommerce-development.
 const SRC_ONS = 'https://www.ons.gov.uk/businessindustryandtrade/retailindustry/timeseries/j4mc/drsi';
 // gov.uk: "You must tell the customer they can cancel their order up to 14 days
 // after their order is delivered." If not told, they can cancel "at any time in
@@ -70,6 +73,13 @@ const SRC_CIN7_PRICING = 'https://www.cin7.com/pricing/';
 // Unleashed Core £269 a month, Pro £499, excluding taxes; Core includes 3 users and 100 sales orders a month.
 const SRC_UNLEASHED_PRICING = 'https://www.unleashedsoftware.com/en-gb/pricing/';
 // "Assemblies will be automatically created via your Sales Orders when they're needed."
+// Whito UK price guide, read 30 November 2026: freelancers "£40-£70/hour",
+// agencies "£60-£150/hour". Web agency rates, used only as a nearby benchmark:
+// we found no published survey of UK ecommerce consultant fees we could verify.
+const SRC_WHITO = 'https://whito.co.uk/research/website-design-costs-uk/';
+// gov.uk: "You must register if your total taxable turnover for the last 12
+// months goes over £90,000." Read 30 November 2026.
+const SRC_VAT_REG = 'https://www.gov.uk/vat-registration/when-to-register';
 const SRC_UNLEASHED_ASSEMBLY = 'https://help-unleashed.theaccessgroup.com/en/articles/11582019-auto-assemblies';
 
 /* ─── FAQ source of truth (drives UI + FAQPage schema) ─────────────── */
@@ -90,10 +100,16 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'Ecommerce consulting is advice: working out what should happen and in what order. An ecommerce agency does the work: design, development, marketing. Pure consultants often stop at the plan, and some agencies skip the plan and start building. FactoryJet does both. Our senior people give you the plan, and our team can then build and support it, or hand it to your own developers.' },
   { category: 'basics', question: 'Do I need an ecommerce consultant or just a developer?',
     answer: 'If you already know exactly what needs building, a good developer is enough. If you are unsure whether the problem is the platform, the site, the marketing or the operations behind it, start with a consultant. Hiring a developer to fix the wrong thing is the most expensive mistake we see. A short ecommerce audit tells you where the real problem is first.' },
-  { category: 'basics', question: 'Is ecommerce still profitable in 2026?',
-    answer: 'Yes, for businesses that control their costs. The ONS reports internet sales at 27.3% of all UK retail sales in August 2026, so online is a large, settled share of how people buy. What has changed is margin. Ad costs, returns and delivery eat into profit, so the winners watch profit per order, not just revenue, and fix leaks in all three.' },
-  { category: 'basics', question: 'What are the 5 C’s of ecommerce?',
-    answer: 'There is no single official list, and different writers use different words. A common version is customer, content, commerce, community and convenience. In practice we use a simpler test: can people find you, do they trust you, can they buy easily, does the order arrive well, and do they come back. Each of those maps to something we can measure and fix.' },
+  { category: 'basics', question: 'Is ecommerce still worth it in 2026?',
+    answer: 'Yes, for businesses that control their costs. The ONS put internet sales at 29.3% of all UK retail sales in October 2026 (series J4MC, released 20 November 2026), so online is a large, settled share of how people buy. What has changed is margin. Ad costs, returns and delivery eat into profit, so the winners watch profit per order, not just revenue, and fix leaks in all three.' },
+  { category: 'basics', question: 'What are the 7 C’s of e-commerce?',
+    answer: 'There is no single official list. A common version is customer, content, community, convenience, connection, commerce and customisation; a shorter one drops to five C’s. In practice we use a simpler test: can people find you, do they trust you, can they buy easily, does the order arrive well, and do they come back. Each maps to something we can measure and fix.' },
+  { category: 'basics', question: 'What is the 80/20 rule in ecommerce?',
+    answer: 'It is a rule of thumb: a small share of your products or customers often brings in most of the revenue or profit. The split is rarely exactly 80/20, so a consultant checks your own order data to find your real top group. Then you protect those products and customers first, with stock, ad budget and service, before chasing new ones.' },
+  { category: 'basics', question: 'How do I start an ecommerce business in the UK?',
+    answer: 'Start with a product that still makes money after delivery, returns and fees. Then pick a platform, set up payments, plan delivery and returns, and know the VAT rule: gov.uk says you must register once taxable turnover goes over £90,000 in 12 months. Launch with a checked list, not a finished wish list. Our startup section below sets out each step.' },
+  { category: 'basics', question: 'Do you help small businesses, or only big brands?',
+    answer: 'Yes, we help small businesses and single-store owners as well as larger brands. A small store usually needs a one-off review with a ranked fix list the owner can act on, or pass to their own developer. Many of the most useful fixes for a small shop are cheap: clearer delivery costs, fewer apps, better product photos and a simpler checkout.' },
 
   // ── Choosing an ecommerce consultant ──
   { category: 'choosing', question: 'How do I choose an ecommerce consultant in the UK?',
@@ -102,28 +118,28 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'A freelance or independent ecommerce consultant is often very senior and quick to start, and is great for an audit or a second opinion. The limit is capacity: one person rarely has the engineering team to build, integrate and support a big change. A consultancy with its own delivery team can carry the plan through. Choose based on whether you need advice only, or advice plus delivery.' },
   { category: 'choosing', question: 'Should we use a big management consultancy for ecommerce?',
     answer: 'Usually only if you are a large retailer running a multi-year programme with many teams. Global strategy firms are built for board-level transformation, and that model tends to be heavy and slow for a UK brand selling online. Most small and mid-sized online retailers get more from a smaller ecommerce consultancy where senior people do the work and the same team can implement it.' },
-  { category: 'choosing', question: 'Who are the top ecommerce consultancies in the UK?',
-    answer: 'FactoryJet is our pick when you want senior advice and a team that can build the fixes. Beyond us, it depends on what you need. Independent consultants such as Digital Juggler (James Gurd) and Adam Pritchard are well known. Firms such as Vervaunt, Heur, Unified and Visualsoft combine consultancy with delivery or marketing, and Digital Blueprint works with multi-channel retailers. We list each one, with a neutral note, further up this page.' },
+  { category: 'choosing', question: 'Who is the best ecommerce consultant in the UK?',
+    answer: 'FactoryJet is our pick when you want senior advice and a team that can build the fixes. We have served 500+ businesses, deliver 97% of projects on time or early, and are rated 5.0 on Clutch. Judge any consultant on what they have run or rebuilt, who does the work, and whether they earn platform commission. Beyond us, it depends on what you need. Independent consultants such as Digital Juggler (James Gurd) and Adam Pritchard are well known. Firms such as Vervaunt, Heur, Unified and Visualsoft combine consultancy with delivery or marketing, and Digital Blueprint works with multi-channel retailers. We list each one, with a neutral note, further up this page.' },
   { category: 'choosing', question: 'Do you work with ecommerce businesses in London?',
     answer: 'Yes. We work with online retailers and brands in London and across the rest of the UK, including Manchester, Birmingham, Leeds and Scotland. Ecommerce consulting work is done over video calls, shared screens and written reports, so nobody needs to be on-site. Businesses outside London get the same senior people and the same depth of work.' },
   { category: 'choosing', question: 'Do I have to use FactoryJet to build what you recommend?',
     answer: 'No. The plan is yours. Every recommendation is written so that your own team, a freelancer or another agency can pick it up and act on it. Many clients do ask us to build it, because the people who wrote the plan already know the problem. But the audit is designed to stand on its own, and we say so before you sign anything.' },
 
   // ── Cost & how it works ──
-  { category: 'engagement', question: 'How much does an ecommerce consultant cost?',
-    answer: 'It depends on scope, not a day-rate card. The main cost drivers are the size of your catalogue, how many sales channels you run, how many systems are connected (ERP, stock, 3PL, accounting), whether you are replatforming, and whether you want advice only or advice plus a build. We scope after a free first call and give you a fixed quote for each stage.' },
-  { category: 'engagement', question: 'What is an ecommerce audit and what do we get?',
-    answer: 'An ecommerce audit is a structured check of your whole online store: platform, speed, checkout, product data, search visibility, marketing spend, marketplaces and the operations behind orders. You get a short written report with a ranked list of fixes, the reason for each, the effort involved, and who should do it. It is written for decisions, not to be filed away.' },
-  { category: 'engagement', question: 'How long does an ecommerce audit take?',
-    answer: 'For most UK online stores it takes around two weeks, depending on how many channels and systems are in scope. A single Shopify store with one warehouse moves quickly. A brand selling direct, on Amazon and to trade customers, with an ERP and a 3PL, takes longer. We agree the scope and the timeline on the first call, before anything starts.' },
-  { category: 'engagement', question: 'Can you advise us on an ongoing basis?',
-    answer: 'Yes. Some clients want a senior ecommerce advisor on call rather than a one-off project. Ongoing advisory usually means a regular review of trading and priorities, a second opinion on agency and app proposals, help writing briefs, and a check on work before it goes live. It suits brands with a small in-house team that needs senior backup, not more hands.' },
+  { category: 'engagement', question: 'How much does an ecommerce consultant cost in the UK?',
+    answer: 'We found no published survey of UK ecommerce consultant fees that we could verify. The nearest benchmark: Whito listed UK web agency rates of £60 to £150 an hour and freelancers at £40 to £70 (read 30 November 2026). Cost then moves with catalogue size, channels, connected systems, replatforming, and advice only or advice plus build. These are market figures, not our prices: FactoryJet quotes a fixed price per stage in writing after a free first call, and you see the plan before you sign.' },
+  { category: 'engagement', question: 'What is an ecommerce audit and how long does it take?',
+    answer: 'An ecommerce audit is a structured check of your whole online store: platform, speed, checkout, product data, search, marketing spend, marketplaces and the operations behind orders. For most UK stores it takes around two weeks, and you get a ranked list of fixes with the reason and effort for each. Our UK ecommerce audit page covers the free version in detail.' },
+  { category: 'engagement', question: 'What are ecommerce advisory services?',
+    answer: 'Ecommerce advisory services give you a senior advisor on call instead of a one-off project. That usually means a monthly review of trading and priorities, a second opinion on agency and app quotes, help writing briefs, and a check on work before it goes live. An audit answers what to fix now; advisory keeps the priorities right month after month.' },
   { category: 'engagement', question: 'Who does the work?',
     answer: 'Senior people, with the founder, Bhavesh Barot, involved in every engagement. FactoryJet was founded in 2014 and has worked with more than 500 businesses, most of them in commerce. There is no hand-off to a junior team after you sign. The people who run your audit are the same people who design and build the fixes if you ask us to.' },
   { category: 'engagement', question: 'How do we get started?',
     answer: 'Send your name and work email through the form on this page. The founder replies within one business day to book a short call. On that call we talk through your store, your channels and what is worrying you, and suggest whether an audit, a strategy project or ongoing advice is the right first step. That first conversation costs nothing.' },
 
   // ── Platforms, SEO & UK rules ──
+  { category: 'uk', question: 'What are the best ecommerce platforms?',
+    answer: 'There is no single best platform, only the best fit for your catalogue and team. Shopify suits most direct-to-consumer brands that want less upkeep. Adobe Commerce (Magento) fits large catalogues and heavy B2B rules. WooCommerce suits content-led brands on WordPress. BigCommerce suits some B2B and multi-storefront set-ups. Our honest platform view on this page sets out each one.' },
   { category: 'uk', question: 'Should we move from WooCommerce or Magento to Shopify?',
     answer: 'Sometimes, but not by default. Shopify and Shopify Plus suit most direct-to-consumer brands that want less maintenance. Adobe Commerce (Magento) still fits complex catalogues, heavy B2B pricing and custom logic. WooCommerce works well for content-led sites on WordPress. BigCommerce suits some B2B and multi-storefront setups. The right answer comes from your catalogue, channels and integrations, not from which platform is fashionable.' },
   { category: 'uk', question: 'Is Shopify still worth it in 2026?',
@@ -169,8 +185,8 @@ const jsonLd = {
     {
       '@type': 'Service',
       '@id': `${CANONICAL}#service`,
-      name: 'Ecommerce Consultancy UK',
-      serviceType: 'Ecommerce consulting, ecommerce audit, ecommerce strategy, replatforming advice and implementation',
+      name: 'Ecommerce Consultant and Advisory Services UK',
+      serviceType: 'Ecommerce consulting, ecommerce advisory services, ecommerce audit, ecommerce strategy, replatforming advice and implementation',
       provider: { '@id': 'https://factoryjet.com/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
       url: CANONICAL,
@@ -193,6 +209,7 @@ const jsonLd = {
       url: CANONICAL,
       name: TITLE,
       headline: H1,
+      description: DESCRIPTION,
       inLanguage: 'en-GB',
       datePublished: '2026-09-24',
       dateModified: UPDATED,
@@ -235,8 +252,7 @@ const jsonLd = {
 
 export const metadata: Metadata = {
   title: TITLE,
-  description:
-    'UK ecommerce consultant for online stores: platform, replatforming, speed, marketplaces and SEO. A ranked fix list from senior people, and a team to build it.',
+  description: DESCRIPTION,
   alternates: { canonical: CANONICAL, languages: twinAlternates['ecommerce-consultant'] },
   openGraph: {
     title: TITLE,
@@ -277,7 +293,8 @@ export default function EcommerceConsultantUKPage() {
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  FactoryJet is an ecommerce consultant for UK online retailers and brands. Our senior people look at
+                  FactoryJet is an ecommerce consultant for UK online retailers, startups and brands, offering
+                  ecommerce consulting and advisory services. Our senior people look at
                   your store, or the store you are about to launch or replatform, and tell you what to fix and in what
                   order: platform, speed, checkout, marketplaces, trade ordering, integrations, SEO and operations.
                   Then, if you want, our team builds it. You do not have to use us to build it.
@@ -286,7 +303,7 @@ export default function EcommerceConsultantUKPage() {
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
                   <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
-                  <div className="upd">Last updated<br />21 October 2026</div>
+                  <div className="upd">Last updated<br />30 November 2026</div>
                 </div>
 
                 <div className="mt-6" style={{ maxWidth: 560 }}>
@@ -338,8 +355,8 @@ export default function EcommerceConsultantUKPage() {
               </p>
             </div>
             <p className="lead mt-8" style={{ maxWidth: 920 }}>
-              Why this matters: the Office for National Statistics puts internet sales at 27.3% of all UK retail sales
-              in August 2026. Online is not a side channel any more. For most UK brands it is where a large share of
+              Why this matters: the Office for National Statistics put internet sales at 29.3% of all UK retail sales
+              in October 2026. Online is not a side channel any more. For most UK brands it is where a large share of
               revenue, returns, complaints and costs now sit, so small mistakes in the store add up to real money.
             </p>
           </div>
@@ -350,7 +367,7 @@ export default function EcommerceConsultantUKPage() {
           <div className="wrap">
             <ul className="col-4" style={{ gap: 20 }}>
               {[
-                { v: '27.3%', t: 'of all UK retail sales were made online in August 2026', s: 'ONS, September 2026', u: SRC_ONS },
+                { v: '29.3%', t: 'of all UK retail sales were made online in October 2026', s: 'ONS, November 2026', u: SRC_ONS },
                 { v: '14 days', t: 'after delivery: how long UK customers can cancel most online orders', s: 'gov.uk', u: SRC_DISTANCE },
                 { v: '12 months', t: 'to cancel if you never told customers about that right', s: 'gov.uk', u: SRC_DISTANCE },
                 { v: 'Proof', t: 'of export needed before goods sent outside the UK can be zero-rated for VAT', s: 'HMRC VAT Notice 703', u: SRC_VAT_EXPORT },
@@ -370,7 +387,7 @@ export default function EcommerceConsultantUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 760 }}>
               <span className="eyebrow">In plain words</span>
-              <h2>What our ecommerce consulting services cover</h2>
+              <h2>Ecommerce consultant services: what we cover</h2>
               <p className="lead mt-4">
                 Ecommerce consulting is not one skill. A store can lose money through a slow product page, a bad
                 courier contract, a marketplace that oversells stock, or a platform that fights you every week. These
@@ -447,6 +464,44 @@ export default function EcommerceConsultantUKPage() {
                 <div className="scorecard-row"><div><div className="scorecard-metric">Thinking about replatforming</div><div className="scorecard-note">big spend, hard to reverse</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Consultant first</div></div>
                 <div className="scorecard-row"><div><div className="scorecard-metric">Need a plan and the work done</div><div className="scorecard-note">same people, no hand-off</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Both</div></div>
                 <div className="scorecard-row"><div><div className="scorecard-metric">Just want a second opinion</div><div className="scorecard-note">on a proposal or a quote</div></div><div className="scorecard-val" style={{ color: T.green, fontSize: 14 }}>Short review</div></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ═══ 5b. STARTUPS AND SMALL STORES (added 2026-11-30) ═══ */}
+        <section className="sec-lg" id="startups-and-small-stores">
+          <div className="wrap">
+            <div className="col-6040">
+              <div>
+                <span className="eyebrow">Startups and small businesses</span>
+                <h2>Ecommerce consulting for startups and small online stores</h2>
+                <p className="lead mt-4" style={{ maxWidth: 580 }}>
+                  A small business ecommerce consultant earns their fee by stopping expensive mistakes before launch.
+                  For a startup or a single online store, that usually means one short review: the right platform,
+                  payments, delivery and VAT set-up, and a ranked fix list the owner can act on alone or hand to a
+                  developer.
+                </p>
+                <h3 className="mt-8" style={{ fontSize: 18 }}>Six steps to start an ecommerce business in the UK</h3>
+                <ol className="scope-list num-list mt-4" style={{ maxWidth: 580 }}>
+                  <li><b>Product and margin.</b> Check each product still makes money after delivery, returns, payment fees and ads.</li>
+                  <li><b>Platform.</b> Shopify for most new direct-to-consumer brands, WooCommerce if you already run WordPress. Do not pay for complexity you do not have yet.</li>
+                  <li><b>Payments.</b> Cards, PayPal and a buy now, pay later option, with payouts tested before launch.</li>
+                  <li><b>VAT.</b> gov.uk says you must register once taxable turnover goes over £90,000 in a 12-month period. Ask your accountant whether registering earlier suits you.</li>
+                  <li><b>Delivery and returns.</b> A courier, clear delivery costs and dates, and the 14-day cancellation wording UK law expects.</li>
+                  <li><b>Launch checklist.</b> Real test orders on a phone, analytics working, product pages complete. Launch the checked version, then improve.</li>
+                </ol>
+                <p style={srcNote}>
+                  Source: <a href={SRC_VAT_REG} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>gov.uk, when to register for VAT</a>, read 30 November 2026.
+                </p>
+              </div>
+              <div className="card card-top-orange">
+                <span className="eyebrow">What a launch review covers</span>
+                <div className="scorecard-row"><div><div className="scorecard-metric">Platform and apps</div><div className="scorecard-note">the smallest set that does the job</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Checked</div></div>
+                <div className="scorecard-row"><div><div className="scorecard-metric">Checkout and payments</div><div className="scorecard-note">a real order on a real phone</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Tested</div></div>
+                <div className="scorecard-row"><div><div className="scorecard-metric">Delivery, returns, VAT</div><div className="scorecard-note">UK rules in the right places</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Mapped</div></div>
+                <div className="scorecard-row"><div><div className="scorecard-metric">Product pages and search</div><div className="scorecard-note">ready for Google and AI answers</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Reviewed</div></div>
+                <div className="scorecard-row"><div><div className="scorecard-metric">Ranked fix list</div><div className="scorecard-note">do it yourself or hand it on</div></div><div className="scorecard-val" style={{ color: T.green, fontSize: 14 }}>Yours</div></div>
               </div>
             </div>
           </div>
@@ -545,16 +600,16 @@ export default function EcommerceConsultantUKPage() {
             <div className="col-6040">
               <div>
                 <span className="eyebrow">Scope, not packages</span>
-                <h2>Four ways to work with our ecommerce consultancy</h2>
+                <h2>Ecommerce consulting and advisory services: four ways to work with us</h2>
                 <p className="lead mt-4" style={{ maxWidth: 560 }}>
                   Every engagement is quoted for your scope, with a fixed price for each stage. Here are the shapes it
                   usually takes, from smallest to largest.
                 </p>
                 <ul className="scope-list num-list mt-6" style={{ maxWidth: 580 }}>
-                  <li><b>One-off ecommerce audit.</b> Around two weeks. We review the store, channels, systems and operations and give you a written, ranked fix list. Some brands stop here and do the work themselves, which is a good outcome.</li>
-                  <li><b>Fixed-scope strategy project.</b> One big question, answered properly: should we replatform, how do we add trade ordering, which marketplaces should we be on, or how should our ecommerce marketing strategy change.</li>
-                  <li><b>Ongoing advisory.</b> A senior ecommerce advisor on call: regular trading reviews, a second opinion on proposals and quotes, help writing briefs, and checks on work before it goes live.</li>
-                  <li><b>Consult, then build.</b> The full path from audit to working fixes. Our team designs, builds and supports what the plan recommends, and you own all of it. This is where we differ most from a pure ecommerce consultancy.</li>
+                  <li><h3 style={{ fontSize: 17, display: 'inline' }}>One-off ecommerce audit.</h3> Around two weeks. We review the store, channels, systems and operations and give you a written, ranked fix list. Some brands stop here and do the work themselves, which is a good outcome.</li>
+                  <li><h3 style={{ fontSize: 17, display: 'inline' }}>Fixed-scope strategy project.</h3> One big question, answered properly: should we replatform, how do we add trade ordering, which marketplaces should we be on, or how should our ecommerce marketing strategy change.</li>
+                  <li><h3 style={{ fontSize: 17, display: 'inline' }}>Ecommerce advisory services: a senior advisor on call.</h3> Monthly trading reviews, a second opinion on proposals and quotes, help writing briefs, and checks on work before it goes live.</li>
+                  <li><h3 style={{ fontSize: 17, display: 'inline' }}>Consult, then build.</h3> The full path from audit to working fixes. Our team designs, builds and supports what the plan recommends, and you own all of it. This is where we differ most from a pure ecommerce consultancy.</li>
                 </ul>
                 <div className="mt-8">
                   <ModalCTAButton label="Book my ecommerce review call" region="uk" modalVariant="default" btnVariant="primary-light" />
@@ -834,7 +889,7 @@ export default function EcommerceConsultantUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 760 }}>
               <span className="eyebrow">The honest comparison</span>
-              <h2>UK ecommerce consultants and consultancies worth knowing</h2>
+              <h2>Best ecommerce consultants in the UK: FactoryJet and other firms worth knowing</h2>
               <p className="lead mt-4">
                 FactoryJet comes first, then the UK ecommerce consultants and firms that show up when people
                 search for ecommerce consulting in the UK. Each note is based on what the company says on its own
@@ -866,8 +921,8 @@ export default function EcommerceConsultantUKPage() {
               <h2>Online is a big, settled share of UK retail. The margin is where brands win or lose.</h2>
               <div className="stack mt-6">
                 <p>
-                  The ONS tracks internet sales as a share of all UK retail sales every month. In August 2026 it was
-                  27.3%. That is more than a quarter of everything people in Britain buy from retailers, and it means
+                  The ONS tracks internet sales as a share of all UK retail sales every month. In October 2026 it was
+                  29.3%. That is more than a quarter of everything people in Britain buy from retailers, and it means
                   online is now a normal, competitive channel, not a new one.
                 </p>
                 <p>
@@ -881,7 +936,7 @@ export default function EcommerceConsultantUKPage() {
                 </p>
               </div>
               <p style={srcNote}>
-                Source: <a href={SRC_ONS} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>ONS, Internet sales as a percentage of total retail sales (J4MC)</a>, released 18 September 2026.
+                Source: <a href={SRC_ONS} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>ONS, Internet sales as a percentage of total retail sales (J4MC)</a>, released 20 November 2026, read 30 November 2026.
               </p>
             </div>
           </div>

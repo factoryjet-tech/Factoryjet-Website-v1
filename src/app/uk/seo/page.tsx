@@ -8,8 +8,8 @@ import './seo.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/seo';
-const UPDATED = '2026-10-10';
-const UPDATED_LABEL = '10 October 2026';
+const UPDATED = '2026-11-30';
+const UPDATED_LABEL = '30 November 2026';
 
 /* ─── Breadcrumb source of truth (drives trail + BreadcrumbList) ───── */
 const crumbs = [
@@ -42,6 +42,10 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // ── Working with a consultant ──
   { category: 'consultant', question: 'What does an SEO consultant do?',
     answer: 'An SEO consultant is one senior person who plans and runs your search work, instead of a team you get handed to after the sales call. The job covers the same four things an agency does: technical health, page content and structure, links and reputation, and measurement. The difference is that the person who scopes the work is the person doing it, so nothing gets lost between the pitch and the delivery.' },
+  { category: 'consultant', question: 'Who is the best SEO consultant in the UK?',
+    answer: 'We would put FactoryJet first: a founder-led SEO consultancy rated 5.0 on Clutch, with 500+ businesses served and 97% of projects delivered on time or early, and one senior person on your account throughout. The best consultant for you is the one who passes Google\'s hiring questions, shows real past work and refuses to guarantee rankings. Compare at least three before you sign.' },
+  { category: 'consultant', question: 'Should I hire a freelance SEO consultant or an SEO agency?',
+    answer: 'Hire a freelance SEO consultant when you need senior advice and someone else can make the changes. Hire an agency when you need a lot of content and outreach every month. A founder-led consultancy like ours sits between the two: one senior person plans the work, and developers on the same team ship the technical fixes, so you get the judgement without the handover.' },
   { category: 'consultant', question: 'Is an SEO consultant better than an SEO agency?',
     answer: 'Neither is better. They suit different jobs. A consultant fits when you want senior judgement, a clear plan, and someone who can work alongside your existing developer or marketing manager. An agency retainer fits when you need volume: lots of content every month, ongoing digital PR, and a bench of specialists. If your real bottleneck is knowing what to do rather than having hands to do it, pick the consultant.' },
   { category: 'consultant', question: 'How do I choose an SEO consultant in the UK?',
@@ -72,10 +76,12 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'Most teams split SEO into four parts. On-page SEO is your content and page structure. Technical SEO is speed, crawling, and indexing. Off-page SEO is links and reputation. Local SEO is maps and location searches. In 2026 we add a fifth layer: making all four legible to AI engines and answer boxes, so you are named in AI answers as well as ranked below them.' },
 
   // ── SEO vs AI search ──
-  { category: 'ai-search', question: 'Is SEO dead or just evolving in 2026?',
-    answer: 'Evolving, firmly. What changed is where the answer gets read. In the UK, Ofcom reports that about 30 percent of searches now show an AI Overview, so the answer often sits above the links. SEO is not dead, but ranking alone is not the finish line any more. Being named inside the AI answer now matters as much as ranking below it.' },
-  { category: 'ai-search', question: 'Is SEO being phased out?',
-    answer: 'No. Search engines and AI answers both still learn from the open web, and Google AI Overviews are built on the same index that ranks normal results. What is being phased out is the old assumption that a top-ten ranking guarantees clicks. The work is shifting, not disappearing. Businesses structured to be found and quoted are getting more visibility, not less.' },
+  { category: 'ai-search', question: 'Is SEO dead in 2026?',
+    answer: 'No. SEO is changing, not dying. In the UK, Ofcom reports that about 30 percent of searches now show an AI Overview, so the answer often sits above the links. Ranking alone is not the finish line any more. Being named inside the AI answer now matters as much as ranking below it, and both come from the same groundwork.' },
+  { category: 'ai-search', question: 'Can ChatGPT do SEO?',
+    answer: 'Partly. ChatGPT can draft a page outline, suggest keywords, write meta descriptions and explain an error message. It cannot see your Search Console data, fix a crawl fault on your server, earn a real link or judge which pages are worth keeping. Use it to speed up writing and research, and keep a person responsible for the decisions and the fixes.' },
+  { category: 'ai-search', question: 'Will SEO exist in 5 years?',
+    answer: 'Almost certainly, though the work will look different. Search engines and AI assistants both learn from the open web, and Google AI Overviews are built on the same index that ranks normal results. What fades is the idea that a top-ten ranking guarantees clicks. Businesses whose pages are easy to find, read and quote will keep getting seen.' },
   { category: 'ai-search', question: 'Will AI kill SEO?',
     answer: 'AI is changing SEO, not ending it. More than half of UK adults now use tools like ChatGPT and Gemini, so a growing share of buyers form an opinion inside an AI answer before they reach your site. The click is getting rarer, the visibility is not. The winners are businesses built to be the source the engine quotes. That is a change in method, not the end of search.' },
   { category: 'ai-search', question: 'Do you also do AI SEO and GEO?',
@@ -92,16 +98,16 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'Ecommerce SEO is search optimisation for online stores. It covers category and product pages, site structure, fast loading, clean handling of filters and variants, and product schema so your items can appear in search and shopping results. Increasingly it also means being named when a shopper asks a chatbot for the best option. Done well, it brings buyers with intent, not just browsers.' },
   { category: 'local', question: 'Are you an ecommerce SEO agency?',
     answer: 'Yes. We work with Shopify, WooCommerce, and custom stores, optimising category and product pages, fixing the technical issues that hold ranking back, and structuring pages so both Google and AI engines surface your products. We also build the content around buying decisions that pulls in shoppers earlier. If you run a store, our ecommerce SEO and Shopify SEO work is built for exactly that.' },
+  { category: 'local', question: 'Can an online store rank in London local search?',
+    answer: 'Not in the map results, unless it has a real address customers can visit. An online-only store wins London buyers through strong national category pages, product schema and being named in AI answers instead. Build a London page only if you serve London differently, such as same-day delivery. Our ecommerce SEO and local SEO pages cover both routes in detail.' },
   { category: 'local', question: 'Do you work outside London?',
     answer: 'Yes. We are an SEO agency for UK businesses, working with companies across London, Manchester, Birmingham, Leeds, Bristol, and beyond. The work is handled remotely with regular video reviews, so a company anywhere in the UK gets the same senior team and the same standard. Where you are based does not change the quality of the work, only which local searches we target for you.' },
   { category: 'local', question: 'Do you cover SEO in Manchester and other cities?',
     answer: 'We do. We run SEO for businesses in Manchester, Birmingham, Leeds, London, and across the UK, and we build local pages and Google Business Profiles for the areas each client serves. City-level SEO is mostly about local intent and proximity signals, so we target the exact searches your customers in that city use, wherever our team happens to sit.' },
 
   // ── Results & working with us ──
-  { category: 'results', question: 'How much does SEO cost for a small business in the UK?',
-    answer: 'It depends on scope, not a fixed price tag. A local business chasing a handful of searches is a smaller job than a national brand competing in a crowded category. What shapes it is where you are starting, how competitive your market is, and how much content and authority you already have. We scope it after a short call and a free audit, so the plan matches your situation rather than a template.' },
-  { category: 'results', question: 'How much should a small business pay for SEO?',
-    answer: 'Enough to fund real work, not so little that nothing meaningful gets done. Underfunded SEO usually means thin content and low-value links that can do more harm than good. The right level depends on how competitive your market is and how fast you want to move. We would rather scope honestly to your goals than quote a figure that sounds nice and delivers nothing. The free audit shows you what the work involves first.' },
+  { category: 'results', question: 'How much does an SEO consultant cost for a small business in the UK?',
+    answer: 'Most UK small businesses pay £500 to £3,000 a month for SEO, according to Gorilla Marketing, and experienced UK SEO consultants charge about £75 to £200 an hour or £500 to £1,500 a day, according to Itamar Blauer (both read 30 November 2026). The price moves with how competitive your market is and how much content and authority you already have. Very cheap SEO usually means thin content and low-value links. FactoryJet quotes a fixed price in writing after a short scoping call, and you see the free audit findings before you sign.' },
   { category: 'results', question: 'Is SEO worth it for small businesses?',
     answer: 'Often more than for large ones. A focused small business can be genuinely the clearest answer to a specific search, where a sprawling competitor is vague. SEO brings people who are already looking for what you sell, at a lower cost per enquiry than ads over time. It is not instant, but for most small businesses the compounding return makes it one of the best-value channels available.' },
   { category: 'results', question: 'How long does SEO take to work?',
@@ -153,11 +159,11 @@ const jsonLd = {
     {
       '@type': 'Service',
       '@id': `${CANONICAL}#service`,
-      name: 'SEO Consultant UK',
+      name: 'SEO Consultant UK: SEO Consulting Services',
       serviceType: 'SEO consulting',
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
       description:
-        'Founder-led SEO consulting for UK businesses, covering technical SEO, on-page and content, local SEO, ecommerce SEO, and visibility inside AI answers.',
+        'Founder-led SEO consulting services for UK businesses, covering technical SEO, on-page and content, local SEO, ecommerce SEO, and visibility inside AI answers.',
       provider: { '@id': 'https://factoryjet.com/#organization' },
     },
     {
@@ -195,12 +201,12 @@ const jsonLd = {
 };
 
 export const metadata: Metadata = {
-  title: 'SEO Consultant UK | Senior SEO, Founder Led | FactoryJet',
+  title: 'SEO Consultant UK: Founder-Led SEO and AI Search | FactoryJet',
   description:
-    'An SEO consultant for UK businesses who plans and does the work himself. Technical, local and ecommerce SEO, plus AI answers. Free audit before you commit.',
+    'A founder-led SEO consultant for UK businesses. Technical, local and ecommerce SEO plus AI answers. See typical UK SEO costs, then get a free audit and a fixed price.',
   alternates: { canonical: CANONICAL, languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL } },
   openGraph: {
-    title: 'SEO Consultant UK | Senior SEO, Founder Led | FactoryJet',
+    title: 'SEO Consultant UK: Founder-Led SEO and AI Search | FactoryJet',
     description:
       'Founder-led SEO consulting for UK businesses. One senior person on your account, covering technical, on-page, local, and ecommerce SEO, plus visibility inside ChatGPT, Gemini, Perplexity, and Google AI Overviews. Free SEO audit.',
     url: CANONICAL,
@@ -233,11 +239,12 @@ export default function SeoUKPage() {
                   <span className="chip">Founder on every account</span>
                   <span className="chip">Google + AI Answers</span>
                 </div>
-                <h1>SEO Consultant UK: Ranked in Google, Named in the AI Answers Above It</h1>
+                <h1>SEO Consultant UK: One Senior Person Who Plans and Does Your SEO</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
                   Bhavesh Barot is an SEO consultant for UK businesses. One senior person plans your search work
-                  and does it, covering technical, on-page, local, and ecommerce SEO, plus the AI visibility work
-                  most agencies still skip. No handover to a junior, no packages you have to fit into.
+                  and does it, covering technical, on-page, local, and ecommerce SEO, so you rank in Google and get
+                  named in the AI answers above it. No handover to a junior, no packages you have to fit into, and
+                  a fixed price in writing once the free audit is done.
                 </p>
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
@@ -428,7 +435,7 @@ export default function SeoUKPage() {
 
             <div className="col-3 mt-10">
               <div className="svc-card">
-                <h3>Pick a consultant if</h3>
+                <h3>Pick a freelance or founder-led consultant if</h3>
                 <ul className="fact-list mt-4">
                   <li>You already have people who can build, but nobody who can decide what to build.</li>
                   <li>You have been burned by a retainer that produced reports rather than rankings.</li>
@@ -464,7 +471,7 @@ export default function SeoUKPage() {
             <div className="col-6040">
               <div>
                 <span className="eyebrow">Before you hire anyone</span>
-                <h2>The questions Google itself says to ask an SEO</h2>
+                <h2>Questions to ask an SEO consultant before you hire, from Google itself</h2>
                 <div className="stack mt-6">
                   <p>
                     You do not have to take our word for what a good SEO consultant looks like. Google publishes its
@@ -544,7 +551,8 @@ export default function SeoUKPage() {
               <span className="eyebrow">The standard</span>
               <h2>What professional SEO includes in 2026</h2>
               <p className="lead mt-4">
-                Ranking is not one trick, and neither is getting quoted by an AI engine. It is a stack of work that
+                Good SEO consulting services in the UK cover eight areas of work, not one trick. Ranking and
+                getting quoted by an AI engine both come from the same stack of work that
                 makes your business the easiest correct answer to find, read, and trust. Every FactoryJet SEO
                 programme covers all eight.
               </p>
@@ -764,7 +772,7 @@ export default function SeoUKPage() {
                 <p className="mt-4">Firms where a buyer builds a shortlist from a search or an AI answer. We make sure you are on it, with the expertise and trust signals Google and the models want to cite. Comparing firms? See our <a href="/blog/best-b2b-seo-agencies-uk-2026">list of UK B2B SEO agencies</a>.</p>
               </div>
               <div className="svc-card">
-                <h3>Local and small businesses</h3>
+                <h3>An SEO consultant for small businesses</h3>
                 <p className="mt-4">Focused businesses that can be the clearest answer to a specific, local search. We pick the terms you can win, build the local pages, and make you the option engines reach for.</p>
               </div>
             </div>
@@ -821,6 +829,12 @@ export default function SeoUKPage() {
                 search work for UK businesses, including us. Talk to a few, ask them Google&apos;s questions from earlier on this page, and
                 pick the fit.
               </p>
+              <p className="mt-4" style={{ fontSize: 14 }}>
+                How we chose them: firms that showed up in live UK search results for SEO agency terms in July
+                2026, then checked on their own websites for the services they name.
+                Read Clutch and Google reviews dated within the last 12 months before you shortlist anyone. For a
+                longer list, see our <a href="/blog/best-seo-agencies-uk" style={{ textDecoration: 'underline' }}>best SEO agencies in the UK</a> guide.
+              </p>
             </div>
             <ul className="stack mt-10" style={{ maxWidth: 900 }}>
               {SEO_AGENCIES.map((a, i) => (
@@ -839,41 +853,67 @@ export default function SeoUKPage() {
           </div>
         </section>
 
-        {/* ═══ 12. WHAT SHAPES AN ENGAGEMENT (qualitative, no pricing) ═══ */}
-        <section className="sec-lg dot-grid">
+        {/* ═══ 12. WHAT AN SEO CONSULTANT COSTS. Every figure re-read on the source page on
+             30 November 2026. Market ranges only; never FactoryJet prices. ═══ */}
+        <section className="sec-lg dot-grid" id="cost">
           <div className="wrap">
             <div className="col-6040">
               <div>
-                <span className="eyebrow">Scope, not packages</span>
-                <h2>What shapes an SEO engagement</h2>
-                <div className="stack mt-6">
-                  <p>
-                    We do not sell one-size SEO packages, because a local firm chasing a handful of searches and a
-                    national brand fighting for a whole category are different jobs. What shapes the work is where you
-                    are starting, how competitive your market is, and how much content and authority you already have
-                    to build on.
-                  </p>
-                  <p>
-                    A business with a healthy site often needs mostly on-page, technical, and answer-first structure to
-                    start climbing. A newer site needs foundations first. We scope it after a short call and a free SEO
-                    audit, so the plan matches your situation rather than a template, and you know what the work is
-                    before you commit.
-                  </p>
-                  <p>
-                    For published UK market ranges by business type, see our{' '}
-                    <a href="/blog/seo-cost-uk-2026" style={{ textDecoration: 'underline' }}>UK SEO cost guide</a>.
-                  </p>
+                <span className="eyebrow">SEO consultant cost UK</span>
+                <h2>What an SEO consultant costs in the UK</h2>
+                <p className="lead mt-4">
+                  An experienced UK SEO consultant usually charges £75 to £200 an hour or £500 to £1,500 a day.
+                  Monthly SEO for a small or local business usually runs £500 to £3,000. Where you land depends on
+                  how competitive your market is, how much content and authority you already have, and whether you
+                  need advice only or the fixes done too.
+                </p>
+                <div className="card mt-8" style={{ padding: 0, overflow: 'hidden' }}>
+                  <div style={{ overflowX: 'auto' }}>
+                    <table className="cmp-table">
+                      <thead>
+                        <tr><th>Source</th><th>What it listed</th><th>Range</th></tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td className="feat"><a href="https://www.itamarblauer.com/how-much-does-seo-cost/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: '#B23E13', textDecoration: 'underline' }}>Itamar Blauer</a></td>
+                          <td>Experienced UK SEO consultant, day rate</td>
+                          <td>£500 to £1,500 a day</td>
+                        </tr>
+                        <tr>
+                          <td className="feat"><a href="https://localiq.co.uk/blog/how-much-does-seo-cost-in-the-uk" target="_blank" rel="noopener noreferrer nofollow" style={{ color: '#B23E13', textDecoration: 'underline' }}>LOCALiQ</a></td>
+                          <td>Experienced freelancer or consultant, hourly</td>
+                          <td>£75 to £200 an hour</td>
+                        </tr>
+                        <tr>
+                          <td className="feat"><a href="https://blog.gorilla.marketing/how-much-does-seo-cost/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: '#B23E13', textDecoration: 'underline' }}>Gorilla Marketing</a></td>
+                          <td>Experienced freelance SEO consultant, monthly</td>
+                          <td>£500 to £2,000 a month</td>
+                        </tr>
+                        <tr>
+                          <td className="feat"><a href="https://blog.gorilla.marketing/how-much-does-seo-cost/" target="_blank" rel="noopener noreferrer nofollow" style={{ color: '#B23E13', textDecoration: 'underline' }}>Gorilla Marketing</a></td>
+                          <td>Small and local businesses, monthly SEO</td>
+                          <td>£500 to £3,000 a month</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
                 </div>
+                <p className="mt-6" style={{ fontSize: 13 }}>
+                  All three sources read 30 November 2026. They are indicative market ranges, not quotes.
+                  FactoryJet quotes a fixed price in writing after a short scoping call, and you see the free audit
+                  findings before you sign anything. More ranges by business type are in our{' '}
+                  <a href="/blog/seo-cost-uk-2026" style={{ textDecoration: 'underline' }}>UK SEO cost guide</a>.
+                </p>
                 <div className="mt-8">
                   <ModalCTAButton label="Get my free SEO audit" region="uk" modalVariant="default" btnVariant="primary-light" />
                 </div>
               </div>
               <div className="card card-top-orange">
-                <span className="eyebrow">What moves the scope</span>
+                <span className="eyebrow">What moves the price</span>
                 <div className="scorecard-row"><div className="scorecard-metric">Where you rank and appear today</div><div className="scorecard-val" style={{ fontSize: 14 }}>Start</div></div>
                 <div className="scorecard-row"><div className="scorecard-metric">How competitive your market is</div><div className="scorecard-val" style={{ fontSize: 14 }}>Field</div></div>
                 <div className="scorecard-row"><div className="scorecard-metric">Content and authority you already have</div><div className="scorecard-val" style={{ fontSize: 14 }}>Base</div></div>
-                <div className="scorecard-row"><div className="scorecard-metric">Local, national, or ecommerce focus</div><div className="scorecard-val" style={{ fontSize: 14 }}>Reach</div></div>
+                <div className="scorecard-row"><div className="scorecard-metric">Advice only, or the fixes done too</div><div className="scorecard-val" style={{ fontSize: 14 }}>Scope</div></div>
                 <div className="scorecard-row"><div className="scorecard-metric">Free SEO audit before you commit</div><div className="scorecard-val" style={{ color: 'var(--green)', fontSize: 14 }}>Always</div></div>
               </div>
             </div>

@@ -29,6 +29,9 @@ import {
   NEARBY,
   FAQS,
   UK_HUBS,
+  LEEDS_BUSINESS_STATS,
+  WEB_DESIGN_ITEMS,
+  WEB_DESIGN_COSTS,
 } from './content'
 
 /**
@@ -66,17 +69,21 @@ import {
  * 2026-11-30: the web design blueprint and value calculator were removed (modelled
  * revenue shown as an outcome, 7-day claim without scope), and so were the
  * unsourced Leeds market tiles and news headline.
+ * 2026-11-30 (UK copy Wave 2): new title and H1, long-tail H2s for "local seo
+ * leeds" and "ai seo agency leeds", Leeds business counts read live from Nomis,
+ * one "Web design in Leeds" section (decision 5), sourced cost FAQs and a "best
+ * SEO agency in Leeds" FAQ. Unsourced HSBC and tech-jobs figures removed.
  */
 
 const CANONICAL = 'https://factoryjet.com/uk/leeds'
-const UPDATED = '2026-08-25'
+const UPDATED = '2026-11-30'
 
 const city = leedsCity
 
 export const metadata: Metadata = {
-  title: 'SEO Agency Leeds | Local and Organic Search | FactoryJet',
+  title: 'SEO Agency Leeds | Local, Technical and AI SEO | FactoryJet',
   description:
-    'SEO for Leeds businesses: technical fixes, Google Business Profile, area pages and links. Scope up front, accounts stay in your name.',
+    'SEO company for Leeds and West Yorkshire firms: local SEO, technical fixes, Google Business Profile and AI search. UK price ranges, fixed price per scope.',
   keywords: [
     'seo agency leeds',
     'seo leeds',
@@ -99,7 +106,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'SEO Agency Leeds | Local and Organic Search | FactoryJet',
+    title: 'SEO Agency Leeds | Local, Technical and AI SEO | FactoryJet',
     description:
       'SEO for Leeds businesses: technical fixes, Google Business Profile, area pages and links. Written scope before work starts, and every account stays in your name.',
     url: CANONICAL,
@@ -112,7 +119,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'SEO Agency Leeds | Local and Organic Search | FactoryJet',
+    title: 'SEO Agency Leeds | Local, Technical and AI SEO | FactoryJet',
     description:
       'SEO for Leeds businesses: technical fixes, Google Business Profile, area pages and links. No lock-in, and you own every account.',
   },
@@ -186,7 +193,7 @@ const jsonLd = {
       '@type': 'WebPage',
       '@id': `${CANONICAL}#webpage`,
       url: CANONICAL,
-      name: 'SEO Agency Leeds | Local and Organic Search | FactoryJet',
+      name: 'SEO Agency Leeds | Local, Technical and AI SEO | FactoryJet',
       inLanguage: 'en-GB',
       dateModified: UPDATED,
       author: AUTHOR,
@@ -267,13 +274,14 @@ export default function Page() {
             <div>
               <p className={EYEBROW}>Leeds, West Yorkshire</p>
               <h1 className="mt-4 font-fj-display text-[2.5rem] font-bold leading-[1.08] tracking-[-0.03em] text-fj-ink md:text-[3.4rem]">
-                An SEO agency for Leeds businesses
+                SEO agency for Leeds businesses: local, technical and AI search
               </h1>
               <p className="mt-6 max-w-[58ch] font-fj-body text-[1.0625rem] leading-[1.65] text-fj-neutral-600">
-                Search work for businesses trading in Leeds and West Yorkshire.
-                We fix what is stopping Google reading your site, get your Google Business
-                Profile working, and build the pages and links that bring enquiries. Written
-                scope before anything starts, and every account stays in your name.
+                FactoryJet is an SEO agency for Leeds and West Yorkshire businesses that want
+                more enquiries from organic search. We fix what is stopping Google reading your
+                site, get your Google Business Profile working, and build the pages and links that
+                bring enquiries. Written scope before anything starts, and every account stays in
+                your name.
               </p>
               <ul className="mt-7 flex flex-wrap gap-x-7 gap-y-3">
                 {[
@@ -305,7 +313,7 @@ export default function Page() {
         <section className="border-t border-fj-neutral-200 bg-white px-6 py-12 md:px-8 md:py-14">
           <div className="mx-auto max-w-[1160px]">
             <h2 className="max-w-[76ch] font-fj-display text-[1.25rem] font-medium leading-[1.55] tracking-[-0.01em] text-fj-ink md:text-[1.4rem]">
-              An SEO agency in Leeds does three jobs: it repairs the technical faults that stop
+              An SEO company in Leeds does three jobs: it repairs the technical faults that stop
               Google reading your site, it rewrites the pages closest to a sale so they answer
               the search that brought someone there, and it earns links and mentions from other
               sites. FactoryJet does all three, remotely, for businesses across Leeds and West
@@ -324,7 +332,7 @@ export default function Page() {
         {/* ── What the work is. The bulk of the list density. ──────────────── */}
         <section className="px-6 py-16 md:px-8 md:py-20">
           <div className="mx-auto max-w-[1160px]">
-            <h2 className={H2}>What you actually get</h2>
+            <h2 className={H2}>SEO services we run for Leeds businesses</h2>
             <p className={LEAD}>
               Six areas of work. Not every engagement uses all six, and the audit tells you which
               ones your site needs before you commit to any of them.
@@ -343,6 +351,47 @@ export default function Page() {
                   </ul>
                 </div>
               ))}
+            </div>
+          </div>
+        </section>
+
+        {/* ── Long-tail H2s (Wave 2): "local seo leeds" sits at position 13 and
+             "ai seo agency leeds" at 19 in Search Console, 90 days to 27 Nov. ── */}
+        <section className="border-t border-fj-neutral-200 px-6 py-16 md:px-8 md:py-20">
+          <div className="mx-auto grid max-w-[1160px] gap-12 md:grid-cols-[1.1fr_1fr] md:gap-14">
+            <div>
+              <h2 className={H2}>Local SEO in Leeds</h2>
+              <p className={LEAD}>
+                Local SEO in Leeds gets your business into the map results and into searches with a
+                place attached, such as an accountant in Headingley or a plumber in Morley. It rests
+                on a complete Google Business Profile, matching listings, steady reviews and a real
+                page for each service and area you cover. For firms selling within driving distance,
+                it usually pays back first.
+              </p>
+              <Link
+                href="/uk/local-seo"
+                className="mt-4 inline-flex items-center gap-1.5 font-fj-body text-[14.5px] font-semibold text-[#B23E13] transition-colors hover:text-[#F05A28]"
+              >
+                How local SEO works
+                <span aria-hidden="true">&rarr;</span>
+              </Link>
+            </div>
+            <div>
+              <h2 className={H2}>AI SEO agency work for Leeds businesses</h2>
+              <p className={LEAD}>
+                As an AI SEO agency, we work on whether your business gets named when a Leeds buyer
+                asks ChatGPT, Gemini or Google AI Overviews which firm to use. Each month we check the
+                questions those assistants answer for your sector, whether you appear, and which pages
+                they quote. Then we fix those pages. Nobody can guarantee a mention, and we do not
+                promise one.
+              </p>
+              <Link
+                href="/uk/ai-seo"
+                className="mt-4 inline-flex items-center gap-1.5 font-fj-body text-[14.5px] font-semibold text-[#B23E13] transition-colors hover:text-[#F05A28]"
+              >
+                Our AI SEO service
+                <span aria-hidden="true">&rarr;</span>
+              </Link>
             </div>
           </div>
         </section>
@@ -539,21 +588,31 @@ export default function Page() {
             <div className="mt-10 grid items-start gap-10 lg:grid-cols-[1.15fr_1fr] lg:gap-14">
               <div>
                 <p className="max-w-[68ch] font-fj-body text-[1rem] leading-[1.75] text-fj-neutral-600">
-                  For scale, the Office for National Statistics counted 2.73 million VAT or PAYE
-                  registered businesses across the whole of the UK as of March 2025, and found
-                  that professional, scientific and technical firms are the largest single group
-                  at 15.3% of the register. That group is heavily represented in Leeds, which is
-                  one reason the local search market for professional services here is harder
-                  than the population alone would suggest.
+                  The ONS business register counts 35,980 business sites in Leeds for 2026, and
+                  about 4 in 5 of them employ fewer than ten people. Only 250 employ 250 people or
+                  more. So most of the firms you compete with in Leeds search are small businesses
+                  too, working with the same local search tools you have.
                 </p>
+                <dl className="mt-6 grid gap-5 sm:grid-cols-3">
+                  {LEEDS_BUSINESS_STATS.map((st) => (
+                    <div key={st.label} className="border-t border-fj-neutral-200 pt-3">
+                      <dt className="font-fj-display text-[1.75rem] font-bold tracking-[-0.02em] text-fj-ink">
+                        {st.display}
+                      </dt>
+                      <dd className="mt-1 font-fj-body text-[14px] leading-[1.5] text-fj-neutral-600">
+                        {st.label}
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
                 <p className="mt-4">
                   <a
                     className={SOURCE_LINK}
-                    href={SOURCES.onsBusinesses.href}
+                    href={SOURCES.nomisLeeds.href}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Source: {SOURCES.onsBusinesses.label}
+                    Source: {SOURCES.nomisLeeds.label}, read 30 November 2026
                   </a>
                 </p>
               </div>
@@ -676,6 +735,73 @@ export default function Page() {
           </div>
         </section>
 
+        {/* ── Web design in Leeds (decision 5, 30 Nov 2026). "web design leeds" is
+             880 searches a month. One section here, no child page yet. Prices
+             are market ranges re-read on Irvale on 30 Nov 2026, never ours. ── */}
+        <section className="border-t border-fj-neutral-200 px-6 py-16 md:px-8 md:py-20">
+          <div className="mx-auto max-w-[1160px]">
+            <h2 className={H2}>Web design in Leeds</h2>
+            <p className={LEAD}>
+              FactoryJet also builds websites and online stores for Leeds businesses, with search set
+              up before launch rather than bolted on later. You get a fixed written scope before work
+              starts, you own the code and the domain, and a rebuild keeps the rankings you already
+              have. Web design runs as its own project, separate from any SEO retainer.
+            </p>
+            <div className="mt-10 grid gap-10 lg:grid-cols-[1.15fr_1fr] lg:gap-14">
+              <ul className="grid gap-x-8 gap-y-7 sm:grid-cols-2">
+                {WEB_DESIGN_ITEMS.map((w) => (
+                  <li key={w.title}>
+                    <h3 className={H3}>{w.title}</h3>
+                    <p className={`mt-2 ${BODY}`}>{w.note}</p>
+                  </li>
+                ))}
+              </ul>
+              <div className="rounded-2xl border border-fj-neutral-200 bg-white p-6 md:p-8">
+                <h3 className={H3}>What a website costs in the UK</h3>
+                <div className="mt-4 overflow-x-auto">
+                  <table className="w-full min-w-[320px] border-collapse text-left">
+                    <thead>
+                      <tr className="border-b border-fj-neutral-200">
+                        <th scope="col" className="pb-3 pr-4 font-fj-body text-[12px] font-semibold uppercase tracking-[0.08em] text-fj-neutral-400">
+                          Who builds it
+                        </th>
+                        <th scope="col" className="pb-3 font-fj-body text-[12px] font-semibold uppercase tracking-[0.08em] text-fj-neutral-400">
+                          Typical UK range
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {WEB_DESIGN_COSTS.map((c) => (
+                        <tr key={c.who} className="border-b border-fj-neutral-200 last:border-b-0">
+                          <td className="py-3 pr-4 font-fj-body text-[14.5px] leading-[1.5] text-fj-ink">{c.who}</td>
+                          <td className="py-3 font-fj-body text-[14.5px] leading-[1.5] text-fj-neutral-600">{c.range}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                <p className={`mt-4 ${BODY}`}>
+                  Irvale listed these ranges, citing Duport (read 30 November 2026). FactoryJet quotes
+                  a fixed price in writing after a short scoping call, and shows you a working demo
+                  before you sign.
+                </p>
+                <p className="mt-3">
+                  <a className={SOURCE_LINK} href={SOURCES.irvale.href} target="_blank" rel="noopener noreferrer">
+                    Source: {SOURCES.irvale.label}
+                  </a>
+                </p>
+              </div>
+            </div>
+            <Link
+              href="/uk/web-design"
+              className="mt-8 inline-flex items-center gap-1.5 font-fj-body text-[14.5px] font-semibold text-[#B23E13] transition-colors hover:text-[#F05A28]"
+            >
+              Web design in the UK
+              <span aria-hidden="true">&rarr;</span>
+            </Link>
+          </div>
+        </section>
+
         {/* ── The non-search work. /uk/web-design and the e-commerce hubs both
              link here, so those visitors need an answer on this page. ─────── */}
         <section className="border-t border-fj-neutral-200 bg-white px-6 py-16 md:px-8 md:py-20">
@@ -712,7 +838,7 @@ export default function Page() {
           note="Bhavesh replies within one business day."
         />
 
-        {/* ── FAQ. 25 questions. Same array as the FAQPage schema above. ───── */}
+        {/* ── FAQ. 27 questions. Same array as the FAQPage schema above. ───── */}
         <section className="border-t border-fj-neutral-200 bg-white px-6 py-16 md:px-8 md:py-20">
           <div className="mx-auto max-w-[880px]">
             <h2 className={H2}>Questions Leeds business owners ask us</h2>

@@ -21,7 +21,7 @@ type Service = {
 const SERVICES: Service[] = [
   {
     id: "web-design",
-    links: [{ label: "Web design UK", href: "/uk/web-design" }, { label: "London web design", href: "/uk/london/web-design" }, { label: "WooCommerce", href: "/uk/woocommerce" }],
+    links: [{ label: "Website design UK", href: "/uk/web-design" }, { label: "London web design", href: "/uk/london/web-design" }, { label: "WooCommerce", href: "/uk/woocommerce" }],
     number: "01",
     name: "Web Design",
     heading: "Web Design & Development for UK Businesses",
@@ -33,7 +33,7 @@ const SERVICES: Service[] = [
       "FactoryJet builds every website on Next.js 15 and Tailwind CSS 4, the same technology behind Stripe, Vercel and Linear. Each build goes through a speed pass until it clears 90+ on Lighthouse on mobile, and the price is fixed and scoped to your build.",
       "We work with businesses across the entire United Kingdom, from London startups to Leeds financial firms to Edinburgh tech companies to Bristol aerospace innovators. Whether you need a bespoke website design for a professional services firm, a custom website development project with React and headless CMS architecture, a JAMstack development build for maximum performance, or a fixed-price web design package for a growing small business, our web development team plans, builds and tests it with you.",
       "Every website we build is mobile-responsive, SEO-optimised from day one, and structured for AI search visibility, meaning your site is built not just for Google rankings, but for ChatGPT citations, Perplexity references, and Google AI Overview mentions. We also specialise in industry-vertical web design, with experience building high-converting sites for law firms, restaurants, healthcare organisations, real estate businesses, and professional services.",
-      "How much does a website cost in the UK? Traditional agencies tend to charge premium fees for both standard and custom builds. FactoryJet works on a fixed-price model scoped to your project, with the main drivers being page count, design depth, and any integrations you need. Every project is quoted up front after a free discovery call, so you know the full cost before work starts. And for UK business owners, web design is a legitimate business expense claimable against your corporation tax or income tax with HMRC, reducing the effective cost.",
+      "How much does a website cost in the UK? Whito, a UK price guide, listed £3,000 to £6,000 for most professionally built business websites (read 30 November 2026). Page count, design depth and integrations decide where yours lands. FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign. For UK business owners, web design is also a legitimate business expense with HMRC.",
     ],
   },
   {
@@ -55,13 +55,16 @@ const SERVICES: Service[] = [
   },
   {
     id: "ai-agents",
-    links: [{ label: "AI agents UK", href: "/uk/ai-agents" }, { label: "AI development", href: "/uk/ai-development" }, { label: "AI consulting", href: "/uk/ai-consulting" }, { label: "AI receptionist", href: "/uk/ai-receptionist" }, { label: "AI customer service", href: "/uk/ai-customer-service" }, { label: "WhatsApp AI agents", href: "/uk/whatsapp-ai-agents" }, { label: "Accounts payable automation", href: "/uk/accounts-payable-automation" }],
+    links: [{ label: "AI automation agency UK", href: "/uk/ai-agents" }, { label: "AI development", href: "/uk/ai-development" }, { label: "AI consulting", href: "/uk/ai-consulting" }, { label: "AI receptionist", href: "/uk/ai-receptionist" }, { label: "AI customer service", href: "/uk/ai-customer-service" }, { label: "WhatsApp AI agents", href: "/uk/whatsapp-ai-agents" }, { label: "Accounts payable automation", href: "/uk/accounts-payable-automation" }],
     number: "03",
     name: "AI Agents",
     heading: "AI Agent Development for UK Businesses",
-    image: "/images/uk/service-ai-agents.webp",
+    // 2026-11-30: was service-ai-agents.webp, a glowing neural network of
+    // crystal orbs (banned imagery under CLAUDE.md). Reuses the existing
+    // /uk/ai-development photo instead.
+    image: "/images/uk/ai-development/ai-development-hero.webp",
     imageAlt:
-      "Glowing neural network of crystal orbs representing AI agents",
+      "A man at a keyboard and a woman in a cream blazer reviewing a custom internal AI tool on a large monitor in a bright office",
     imageSide: "right",
     featured: true,
     body: [
@@ -73,7 +76,7 @@ const SERVICES: Service[] = [
   },
   {
     id: "ai-seo",
-    links: [{ label: "AI SEO UK", href: "/uk/ai-seo" }, { label: "SEO agency UK", href: "/uk/seo" }, { label: "SEO audit", href: "/uk/seo-audit" }, { label: "Local SEO", href: "/uk/local-seo" }, { label: "Ecommerce SEO", href: "/uk/ecommerce-seo" }],
+    links: [{ label: "AI SEO UK", href: "/uk/ai-seo" }, { label: "SEO consultant UK", href: "/uk/seo" }, { label: "SEO audit", href: "/uk/seo-audit" }, { label: "Local SEO", href: "/uk/local-seo" }, { label: "Ecommerce SEO", href: "/uk/ecommerce-seo" }],
     number: "04",
     name: "AI SEO",
     heading:
