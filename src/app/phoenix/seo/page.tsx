@@ -302,7 +302,7 @@ const FAQ_ITEMS = [
   {
     category: 'process',
     question: 'What happens in the first month of a Phoenix SEO project?',
-    answer: 'We start with the audit. We check your site, Google Business Profile and listings, then map the top 10 results and the map pack for your main search. You get a written list of problems ranked by impact. Each fix is quoted and approved by you before we start it. Founder Bhavesh Barot replies to questions within 24 hours.',
+    answer: 'We start with the audit. We check your site, Google Business Profile and listings, then map the top 10 results and the map pack for your main search. You get a written list of problems ranked by impact. Each fix is quoted and approved by you before we start it. Founder Bhavesh Barot replies to questions within one business day.',
   },
   {
     category: 'process',

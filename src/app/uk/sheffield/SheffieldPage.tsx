@@ -9,6 +9,8 @@ import { CheckCircle2, Menu, X, Monitor, Bot, ShoppingCart, RefreshCw, TrendingU
 import { useContactModal } from "@/context/ContactModalContext";
 import { markLeadSubmitted, submitLead } from "@/utils/submitLead";
 import { FAQ_ITEMS } from "./faqData";
+import HeroInlineForm from "@/components/HeroInlineForm";
+import ClutchRatingLink from "@/components/v2/ClutchRatingLink";
 
 const PricingSection = dynamic(
   () => import("@/components/sections/PricingSection"),
@@ -433,20 +435,23 @@ export default function SheffieldPage() {
                   ))}
                 </div>
 
-                {/* CTAs */}
-                <div className="relative z-10 flex flex-col sm:flex-row gap-3 mb-6">
-                  <button
-                    onClick={() => openModal('uk')}
-                    className="group inline-flex items-center justify-center gap-2 bg-[#B23E13] hover:bg-[#1a6fff] text-white text-[16px] font-semibold px-8 py-[13px] rounded-lg transition-all duration-200 hover:-translate-y-[1px] w-full sm:w-auto"
-                  >
-                    Get My Free Quote
-                    <span className="inline-block transition-transform duration-200 group-hover:translate-x-1">→</span>
-                  </button>
+                {/* 2026-11-30 (fix 8): inline form near the top. The hero button
+                    opened a modal and the only inline form sat near the foot of a
+                    long phone page. Price terms and the Clutch rating sit beside it
+                    (fixes 2 and 5). */}
+                <div className="relative z-10 max-w-[540px] mb-6">
+                  <HeroInlineForm region="uk" source="uk_sheffield_hero" submitLabel="Get my free quote" />
+                  <p className="mt-3 text-[14px] font-semibold text-[#1A1A1A]">
+                    Fixed price per phase, quoted in writing after a short call.
+                  </p>
+                  <p className="mt-1 text-[14px] text-[#343A40]">
+                    <ClutchRatingLink prefix="" />
+                  </p>
                   <Link
                     href="/portfolio"
-                    className="inline-flex items-center justify-center gap-2 border border-[#343A40] hover:border-[#F05A28] hover:text-[#F05A28] text-[#343A40] text-[16px] font-semibold px-8 py-[13px] rounded-lg transition-all duration-200 w-full sm:w-auto"
+                    className="mt-3 inline-flex items-center gap-2 text-[15px] font-semibold text-[#343A40] underline underline-offset-4 hover:text-[#B23E13]"
                   >
-                    See Our Work
+                    See our work
                   </Link>
                 </div>
 
@@ -1281,8 +1286,8 @@ export default function SheffieldPage() {
                     Get found by Sheffield customers.
                   </h2>
                   <p className="text-[16px] text-white/80 leading-[1.7]">
-                    Tell us about your business and we{"\u2019"}ll send back a written plan
-                    within 24 hours. No sales pressure, no hidden costs.
+                    Tell us about your business and we will reply within one business day with next steps and,
+                    after a short call, a fixed price in writing. No sales pressure, no hidden costs.
                   </p>
                 </div>
 
@@ -1403,7 +1408,7 @@ export default function SheffieldPage() {
                   <p className="text-[12px] text-[#ff8255] text-center">{leadErr}</p>
                 )}
                 <p className="text-[12px] text-white/65 text-center">
-                  We respond within 24 hours. No spam, ever.
+                  We reply within one business day. No spam, ever.
                 </p>
               </div>
             </div>

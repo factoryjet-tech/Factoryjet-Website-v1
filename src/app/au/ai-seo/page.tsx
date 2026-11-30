@@ -173,7 +173,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   { category: 'choosing', question: 'Do you work with businesses across Australia?',
     answer: 'Yes. We work with businesses in Sydney, Melbourne, Brisbane, Perth, Adelaide, Canberra and regional Australia. AI SEO work is done remotely with video reviews and shared reports, so where you are makes no difference to the work. The test questions we run are phrased the way Australian buyers ask, with Australian spelling and places, because that changes the answers.' },
   { category: 'choosing', question: 'How do we get started?',
-    answer: 'Run the free AI visibility checker on our site for a quick snapshot, or send your name and work email through the form on this page. The founder replies within 24 hours to book a short call. We look at where you stand in Google and in AI answers today, and tell you honestly whether AI SEO is worth doing for your business right now.' },
+    answer: 'Run the free AI visibility checker on our site for a quick snapshot, or send your name and work email through the form on this page. The founder replies within one business day to book a short call. We look at where you stand in Google and in AI answers today, and tell you honestly whether AI SEO is worth doing for your business right now.' },
 ];
 
 /* ─── Named Australian AI SEO / GEO agencies (open self-disclosure,
@@ -356,6 +356,10 @@ export default function AiSeoAUPage() {
                 anything.
               </p>
               <HeroInlineForm region="au" source="au_ai_seo_hero" submitLabel="Get my AI visibility check" />
+              <p style={{ marginTop: '14px', fontSize: '14px', lineHeight: 1.55, color: '#46403B', maxWidth: '56ch' }}>
+                Fixed price per phase, quoted in writing after a short call, whether you want a one-off audit or
+                ongoing monthly work.
+              </p>
             </div>
 
             <form
@@ -1028,7 +1032,7 @@ export default function AiSeoAUPage() {
           items={FAQ_ITEMS}
           heading="AI SEO questions Australian business owners actually ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light, US finalcta) ═══ */}
@@ -1038,7 +1042,7 @@ export default function AiSeoAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>Find out what AI assistants say about your business</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to book a short call. We will run
+                Send your name and work email. The founder replies within one business day to book a short call. We will run
                 your buyers’ questions across ChatGPT, Claude, Gemini, Perplexity and Google, show you who gets named,
                 and tell you honestly whether AI SEO is worth doing for you. No spam, no obligation.
               </p>

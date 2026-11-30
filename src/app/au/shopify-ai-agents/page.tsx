@@ -419,7 +419,7 @@ export default function ShopifyAiAgentsAUPage() {
                 source="au_shopify_ai_agents_hero"
                 submitLabel="See a demo on my data"
                 service="Shopify AI Agents"
-                trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                trustText="Working software on your own data before you sign. Founder replies within one business day."
               />
             </div>
 
@@ -833,7 +833,7 @@ export default function ShopifyAiAgentsAUPage() {
                 No brief yet? Answer the five points opposite in an email and that will do.
               </p>
               <p>
-                The founder reads every brief and replies within 24 hours with a proposed first job and a date for the
+                The founder reads every brief and replies within one business day with a proposed first job and a date for the
                 demo on your data.
               </p>
               <ModalCTAButton label="Send my brief" region="au" modalVariant="default" btnVariant="secondary-light" className="btn btn-primary" />
@@ -907,7 +907,7 @@ export default function ShopifyAiAgentsAUPage() {
           items={FAQ_ITEMS}
           heading="Shopify AI agent questions Australian store owners ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ SOURCES ═══ */}
@@ -938,7 +938,7 @@ export default function ShopifyAiAgentsAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>See what an agent would do with last week’s orders</h2>
               <p>
-                Send your name and work email, and your brief if you have one. The founder replies within 24 hours to book
+                Send your name and work email, and your brief if you have one. The founder replies within one business day to book
                 a short call about the job and a demo on your own data. No spam, no obligation.
               </p>
             </div>

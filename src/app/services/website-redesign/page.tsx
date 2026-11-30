@@ -699,7 +699,7 @@ export default function WebsiteRedesignPage() {
         {/* ── 1. HERO ──────────────────────────────────────────────────────── */}
         <Hero
         formSlot={<HeroInlineForm region="us" source="us_services_website_redesign_hero"
-          trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+          trustText="Working software on your own data before you sign. Founder replies within one business day."
         />}
           eyebrow="WEBSITE REDESIGN SERVICES · USA"
           headline="Website Redesign Services That Actually Generate Leads."

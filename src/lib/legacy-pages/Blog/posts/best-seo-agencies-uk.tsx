@@ -525,7 +525,7 @@ export const post: BlogPost = {
         Scan this first. Find the rows that match your business, then read those profiles in full.
       </p>
       <p className="md:hidden text-sm text-gray-600 mb-2">Swipe sideways to see every column.</p>
-      <div className="overflow-x-auto mb-8 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div className="overflow-x-auto mb-8 not-prose max-w-full" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: 820 }}>
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -598,6 +598,12 @@ export const post: BlogPost = {
                   </React.Fragment>
                 ))}
               </p>
+              {a.name === 'FactoryJet (that is us)' && (
+                <div className="mt-4 mb-2 not-prose">
+                  <p className="mb-3">Want FactoryJet to do it? Get a written plan for your own site before you sign.</p>
+                  <a href="/uk/seo" className="inline-block bg-[#B23E13] text-white px-5 py-2 rounded font-semibold hover:bg-[#9A3510] transition-colors">Get a UK SEO plan</a>
+                </div>
+              )}
               {a.name === 'Screaming Frog' && (
                 <div className="bg-orange-50 border border-orange-200 p-5 rounded-lg my-8 not-prose">
                   <p className="font-semibold text-orange-900 mb-2">Not sure which group you are in?</p>
@@ -618,7 +624,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         Clutch is a review site that verifies client reviews and shows each agency&rsquo;s minimum project size and hourly rate. Read on {CHECKED}. Ratings from one or two reviews tell you little, so look at the review count first.
       </p>
-      <div className="overflow-x-auto mb-4 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div className="overflow-x-auto mb-4 not-prose max-w-full" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: 620 }}>
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -653,7 +659,7 @@ export const post: BlogPost = {
         Most agencies do not print prices, so start with market ranges. These come from{' '}
         <a href={SRC.whitehat} className={link} rel="noopener" target="_blank">Whitehat SEO&rsquo;s UK SEO pricing guide</a> (page dated 13 April 2026). They are market estimates, not any one agency&rsquo;s price.
       </p>
-      <div className="overflow-x-auto mb-6 not-prose">
+      <div className="overflow-x-auto mb-6 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -726,7 +732,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         These firms came up in the search results or on other lists. We checked them on the same day and kept the notes here, so you can see every firm we looked at.
       </p>
-      <div className="overflow-x-auto mb-8 not-prose">
+      <div className="overflow-x-auto mb-8 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">

@@ -275,6 +275,10 @@ export const post: BlogPost = {
       <p className="mb-4">
         <strong>Note:</strong> We pair GEO with the web development and AI SEO work that makes it stick. If you want a GEO strategy on its own, without that build work, Minuttia and First Page Sage are covered below, though their minimums are higher.
       </p>
+      <p className="mb-3">Want FactoryJet to do it? Get a written plan for your own site before you sign.</p>
+      <p className="mb-4">
+        <a href="/services/generative-engine-optimization" className="inline-block bg-[#B23E13] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#9A3510] transition-colors">Get a GEO plan</a>
+      </p>
 
       {/* Entry 2 */}
       <h3 className="text-xl font-bold mt-8 mb-3">2. Minuttia, Best for B2B SaaS GEO and AEO</h3>

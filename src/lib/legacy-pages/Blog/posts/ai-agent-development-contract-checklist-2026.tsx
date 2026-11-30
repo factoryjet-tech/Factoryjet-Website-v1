@@ -521,7 +521,7 @@ export const post: BlogPost = {
         <p className="mb-4">
           Send us one job you want an agent to do. We build a working version on a sample of your own records, so you
           can test it against your cases before any contract. FactoryJet quotes a fixed price in writing after a short
-          scoping call. Founder replies within 24 hours.
+          scoping call. Founder replies within one business day.
         </p>
         <a
           href="/contact"
@@ -799,7 +799,7 @@ export const post: BlogPost = {
         </h3>
         <p className="text-[#4B5563] text-base leading-relaxed mb-6">
           Tell us the job and the systems behind it. We show the agent working on your own records first, then send
-          a fixed price in writing with the terms above. Founder replies within 24 hours.
+          a fixed price in writing with the terms above. Founder replies within one business day.
         </p>
         <div className="flex flex-wrap items-center gap-4">
           <a

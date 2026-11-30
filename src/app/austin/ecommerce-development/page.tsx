@@ -6,6 +6,7 @@ import SiteFooter from '@/components/v2/SiteFooter';
 import FAQ from '@/components/v2/FAQ';
 import ModalCTAButton from '@/components/v2/ModalCTAButton';
 import HeroInlineForm from '@/components/HeroInlineForm';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import EnterpriseArchitectureBlueprint from '@/components/v2/EnterpriseArchitectureBlueprint';
 import AuthorCard from '@/components/v2/AuthorCard';
 import EcommerceCityLinksUS from '@/components/v2/EcommerceCityLinksUS';
@@ -514,13 +515,13 @@ export default function AustinEcommerceDevelopmentPage() {
                 </h1>
 
                 <p className="pp-lead" style={{ color: '#494852', maxWidth: '52ch', margin: '0 0 24px', fontSize: 'clamp(16px, 1.8vw, 18.5px)', lineHeight: 1.6 }}>
-                  Scale DTC online sales and wholesale B2B dealer ordering with custom Shopify Plus engineering, Shop Pay acceleration, and real-time ERP inventory synchronization.
+                  We build and redesign Shopify stores for Austin brands, add ordering for your wholesale buyers, and connect the store to your accounting or ERP so stock and orders always match.
                 </p>
 
                 {/* Answer-First Brief */}
                 <div style={{ background: '#F6F6F9', borderLeft: '3px solid #FF5622', padding: '14px 18px', borderRadius: '0 12px 12px 0', marginBottom: '28px', maxWidth: '52ch' }}>
                   <p style={{ fontSize: '13.5px', color: '#141414', lineHeight: 1.55, margin: 0, fontWeight: 500 }}>
-                    <strong style={{ color: '#B23E13' }}>Executive Brief:</strong> FactoryJet delivers custom Austin e-commerce development: lightweight Shopify Plus storefronts, wholesale B2B ordering portals, Shop Pay 1-tap checkout acceleration, ERP inventory synchronization, and 100% full code ownership.
+                    <strong style={{ color: '#B23E13' }}>How pricing works:</strong> a fixed price per phase, quoted in writing after a short call. You see a draft of your store on your own products before you sign, and you own all the code.
                   </p>
                 </div>
 
@@ -532,10 +533,12 @@ export default function AustinEcommerceDevelopmentPage() {
                   formId="austin-ecom-hero-form"
                   secondaryHref="#austin-ecom-districts"
                   secondaryLabel="Explore Austin Corridors ↓"
-                  trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                  trustText="Working software on your own data before you sign. Bhavesh, our founder, replies within one business day."
                 />
                 <p style={{ margin: '12px 0 0', fontSize: '13.5px', color: '#494852', lineHeight: 1.5, maxWidth: '52ch' }}>
-                  Have a brief or RFP? Attach it at step 2 and get a fixed price per phase in writing.
+                  Recent Shopify build:{' '}
+                  <Link href="/case-studies/shopholistico-shopify-store" style={{ color: '#B23E13', fontWeight: 600, textDecoration: 'underline', textUnderlineOffset: '3px' }}>Shopholistico</Link>,
+                  a custom theme and store rebuild<ClutchRatingLink />. Have a brief or RFP? Attach it at step 2.
                 </p>
               </div>
 

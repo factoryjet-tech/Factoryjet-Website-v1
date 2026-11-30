@@ -771,7 +771,7 @@ export default function BestEcommercePlatformsPage() {
             <FAQ
               eyebrow="ECOMMERCE PLATFORMS FAQ"
               headline="Questions before you choose."
-              lead="If your question is not below, send a short brief and we usually come back within 24 hours."
+              lead="If your question is not below, send a short brief and we come back within one business day."
               categories={FAQ_CATEGORIES}
               items={FAQ_ITEMS}
             />

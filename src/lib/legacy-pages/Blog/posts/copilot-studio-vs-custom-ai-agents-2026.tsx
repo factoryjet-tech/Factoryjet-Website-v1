@@ -499,7 +499,7 @@ export const post: BlogPost = {
         <p className="mb-4">
           Bring the job, the people who will use the agent and the systems behind it. We will tell you which parts
           Microsoft covers as sold and which need custom work. See a demo on your own data before you sign. Founder replies
-          within 24 hours.
+          within one business day.
         </p>
         <a
           href="/contact"
@@ -799,7 +799,7 @@ export const post: BlogPost = {
         <p className="text-[#4B5563] text-base leading-relaxed mb-6">
           Tell us the job, who will use the agent and the systems behind it. We will map it to the right route and show the
           custom part working on your own data before you sign. FactoryJet quotes a fixed price in writing after a short
-          scoping call. Founder replies within 24 hours.
+          scoping call. Founder replies within one business day.
         </p>
         <div className="flex flex-wrap items-center gap-4">
           <a

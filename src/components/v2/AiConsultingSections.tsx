@@ -1,5 +1,6 @@
 import { Fragment, type ReactNode } from 'react';
 import HeroInlineForm from '@/components/HeroInlineForm';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import { AI_CONSULTING_FAQ_CATEGORIES, AI_CONSULTING_FAQS } from './AiConsultingFaqs';
 import './AiAgentDevelopmentSections.css';
 import './AiConsultingSections.css';
@@ -281,6 +282,8 @@ export default function AiConsultingSections() {
               <h1>AI Consulting Services That End in <span className="hero-emphasis">Working AI, Not a Deck</span></h1>
               <p className="lead" data-speakable>FactoryJet is an AI consulting company for small and mid-size US businesses. We start with an AI readiness assessment, rank the use cases worth doing, then build, implement and support the AI ourselves. You own every line of it.</p>
               <HeroInlineForm source="us_ai_consulting_hero" region="us" submitLabel="Book an AI readiness call" />
+              <p className="hero-proof">Fixed price per phase, quoted in writing after a short call. Where the project allows, you see a working draft on your own data before you sign.</p>
+              <p className="hero-proof">Recent AI build: <a href="/case-studies/washington-law-group-accident-detection-agent">Washington Law Group</a>, an AI agent that finds serious commercial-vehicle crashes<ClutchRatingLink /></p>
               <p className="hero-alt">Already know what to build? See <a href="/services/ai-development">AI development</a> or <a href="/services/ai-agent-development">AI agent development</a>.</p>
             </div>
 

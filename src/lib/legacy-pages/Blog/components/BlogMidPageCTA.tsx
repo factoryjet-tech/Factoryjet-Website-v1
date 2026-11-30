@@ -131,7 +131,7 @@ function TopicMidPageCTA({ topic, service }: { topic: BlogPostCta; service: stri
           <span aria-hidden="true">&rarr;</span>
         </Link>
       </div>
-      <p className="mt-3 text-sm text-[#4A4A45]">Bhavesh replies within 24 hours.</p>
+      <p className="mt-3 text-sm text-[#4A4A45]">Bhavesh, our founder, replies within one business day with next steps and, after a short call, a fixed price in writing.</p>
     </aside>
   );
 }
@@ -159,7 +159,7 @@ export function BlogMidPageCTA({ offer, topic }: { offer: Pick<BlogLeadOffer, 's
           Talk to the founder
           <span aria-hidden="true">&rarr;</span>
         </Link>
-        <span className="text-sm text-[#4A4A45]">Bhavesh replies within 24 hours.</span>
+        <span className="text-sm text-[#4A4A45]">Bhavesh, our founder, replies within one business day with next steps and, after a short call, a fixed price in writing.</span>
       </div>
     </aside>
   );

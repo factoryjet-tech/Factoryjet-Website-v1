@@ -13,7 +13,7 @@ import {
   FileCheck,
 } from 'lucide-react';
 import { useContactModal } from '@/context/ContactModalContext';
-import { submitLead } from '@/utils/submitLead';
+import { submitCalculatorLead, CalculatorSubmitError } from '@/components/commerce/calculatorLead';
 
 interface ReplatformingScopeEstimatorProps {
   className?: string;
@@ -84,6 +84,7 @@ export default function ReplatformingScopeEstimator({
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
+  const [submitFailed, setSubmitFailed] = useState(false);
 
   const sourceObj = SOURCE_PLATFORMS.find((s) => s.id === sourcePlatform) || SOURCE_PLATFORMS[0];
   const skuObj = SKU_TIERS.find((s) => s.id === skuTier) || SKU_TIERS[0];
@@ -111,6 +112,7 @@ export default function ReplatformingScopeEstimator({
 
     setIsSubmitting(true);
     setErrorMsg('');
+    setSubmitFailed(false);
 
     try {
       if (typeof window !== 'undefined' && (window as unknown as { dataLayer?: Array<Record<string, unknown>> }).dataLayer) {
@@ -125,16 +127,17 @@ export default function ReplatformingScopeEstimator({
         });
       }
 
-      await submitLead({
+      const saved = await submitCalculatorLead({
         name: fullName || 'Replatforming Estimator Lead',
         email,
         message: `Replatforming Scope Estimator Request:\nStore URL: ${storeUrl || 'Not provided'}\nSource: ${sourceObj.label} -> Target: ${targetPlatform}\nSKU Count: ${skuObj.label}\nHistorical Orders: ${orderObj.label}\nERP Integration Depth: ${erpObj.label}\nEstimated Timeline: ${minWeeks} to ${maxWeeks} weeks\nProjected Annual DevOps Savings: $${projectedDevopsSavings.toLocaleString()}/yr`,
         source: activeSource,
       });
 
-      setIsSubmitted(true);
+      if (saved) setIsSubmitted(true);
+      else setSubmitFailed(true);
     } catch {
-      setErrorMsg('Failed to send details. Please contact us directly.');
+      setSubmitFailed(true);
     } finally {
       setIsSubmitting(false);
     }
@@ -460,7 +463,7 @@ export default function ReplatformingScopeEstimator({
                 Replatforming Scope Blueprint Sent
               </div>
               <p style={{ fontSize: '12.5px', color: '#047857', margin: '4px 0 12px 0' }}>
-                We will email your custom migration roadmap and ERP integration plan shortly.
+                We will email your custom migration roadmap and ERP integration plan within one business day.
               </p>
               <button
                 type="button"
@@ -546,6 +549,7 @@ export default function ReplatformingScopeEstimator({
               {errorMsg && (
                 <div style={{ color: '#DC2626', fontSize: '12px' }}>{errorMsg}</div>
               )}
+              {submitFailed && <CalculatorSubmitError style={{ color: '#DC2626', fontSize: '12px', margin: 0 }} />}
             </form>
           )}
         </div>

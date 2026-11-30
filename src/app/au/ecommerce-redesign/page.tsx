@@ -356,7 +356,7 @@ export default function EcommerceRedesignAUPage() {
               </p>
               <HeroInlineForm region="au" source="au_ecommerce_redesign_hero"
                 submitLabel="See a draft of my store"
-                trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                trustText="Working software on your own data before you sign. Founder replies within one business day."
                 service="Ecommerce Website Redesign" />
             </div>
 
@@ -812,7 +812,7 @@ export default function EcommerceRedesignAUPage() {
           items={FAQ_ITEMS}
           heading="Ecommerce redesign questions Australian store owners ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ SOURCES → references ═══ */}
@@ -837,8 +837,7 @@ export default function EcommerceRedesignAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>See your redesigned store on your own products first</h2>
               <p>
-                Send your name and work email, then attach your brief if you have one. The founder replies within 24
-                hours to book a short call about your store, your systems and the right scope.
+                Send your name and work email, then attach your brief if you have one. The founder replies within one business day to book a short call about your store, your systems and the right scope.
               </p>
             </div>
             <div className="ctas">

@@ -916,7 +916,7 @@ export default function SmallBusinessSeoAUPage() {
           items={FAQ_ITEMS}
           heading="Small business SEO questions Australian owners actually ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light) ═══ */}
@@ -926,7 +926,7 @@ export default function SmallBusinessSeoAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>Find out what your business should buy first</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to book a short call about your
+                Send your name and work email. The founder replies within one business day to book a short call about your
                 website, your Google Business Profile and your competitors, and tells you honestly whether SEO is worth
                 paying for right now. No spam, no obligation.
               </p>

@@ -298,7 +298,7 @@ export default function SalesOrderAutomationUKPage() {
                     source="uk_sales_order_automation_hero"
                     service="Sales Order Automation AI Agents"
                     submitLabel="See a demo on my data"
-                    trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                    trustText="Working software on your own data before you sign. Founder replies within one business day."
                   />
                 </div>
               </div>
@@ -839,7 +839,7 @@ export default function SalesOrderAutomationUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -875,7 +875,7 @@ export default function SalesOrderAutomationUKPage() {
             <span className="eyebrow">Next step</span>
             <h2>A sales order automation demo on your own purchase orders</h2>
             <p className="mt-4">
-              Send your name and work email. The founder replies within 24 hours to book a short call about your ERP,
+              Send your name and work email. The founder replies within one business day to book a short call about your ERP,
               your trade accounts and how orders reach you today. Then we run a demo over a sample of your past orders,
               before you sign anything.
             </p>

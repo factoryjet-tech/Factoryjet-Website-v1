@@ -582,7 +582,7 @@ export default function CrmAiAgentsPage() {
                 source="us_services_crm_ai_agents_hero"
                 service="CRM AI Agents"
                 submitLabel="See a demo on my data"
-                trustText="Working software on your own data before you sign. Bhavesh replies within 24 hours."
+                trustText="Working software on your own data before you sign. Bhavesh replies within one business day."
               />
               <p className="mt-3 max-w-[540px] font-fj-body text-[0.875rem] leading-[1.5] text-fj-neutral-600">
                 Have a brief or RFP? Attach it at step 2. We scope, price and sign each phase on its own.
@@ -820,7 +820,7 @@ export default function CrmAiAgentsPage() {
           headline="Get a CRM agent demo on your own records"
           sub="Send your brief or RFP. Tell us your CRM, the first job you want off your reps' plates and who approves changes. We reply with what we would build and a date for a demo on your records."
           label="See a demo on my data"
-          note="Bhavesh replies within 24 hours."
+          note="Bhavesh replies within one business day."
         />
 
         {/* ── 8. HOUSE TERMS ───────────────────────────────────────────────── */}

@@ -263,7 +263,7 @@ export const post: BlogPost = {
 
       <div className="bg-orange-50 border border-orange-200 rounded-lg p-6 my-8">
         <h2 className="text-xl font-bold mb-3">Bring us one recurring task</h2>
-        <p className="mb-3">Send a sample input with names removed and tell us which system your team checks today. We will tell you which steps need a model, which need fixed rules and which need a person to approve. Bhavesh, the founder, usually replies within 2 to 3 hours.</p>
+        <p className="mb-3">Send a sample input with names removed and tell us which system your team checks today. We will tell you which steps need a model, which need fixed rules and which need a person to approve. Bhavesh, the founder, replies within one business day.</p>
         <a href="/contact" className="text-[#B23E13] underline font-semibold">Scope an AI workflow</a>
       </div>
 

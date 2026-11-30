@@ -639,7 +639,7 @@ export default function WealthManagementAiAgentsPage() {
                     source="services_wealth_management_ai_agents_hero"
                     service="Wealth Management AI Agents"
                     submitLabel="See a demo on my data"
-                    trustText="See the agent on your own records before signing. The founder answers within 24 hours."
+                    trustText="See the agent on your own records before signing. The founder answers within one business day."
                   />
                 </div>
 

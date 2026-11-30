@@ -498,7 +498,7 @@ export default function SeattleEcommercePage() {
                   formId="seattle-ecom-hero-form"
                   secondaryHref="#sea-ecom-districts"
                   secondaryLabel="Explore Seattle Corridors ↓"
-                  trustText="Founder usually replies within 2 to 3 hours. You see a working draft of your store before you sign."
+                  trustText="Founder replies within one business day. You see a working draft of your store before you sign."
                 />
               </div>
 

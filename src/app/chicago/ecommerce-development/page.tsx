@@ -519,7 +519,7 @@ export default function ChicagoEcommercePage() {
                   formId="chicago-ecom-hero-form"
                   secondaryHref="#chi-ecom-districts"
                   secondaryLabel="Explore Chicago Corridors ↓"
-                  trustText="Founder usually replies within 2 to 3 hours. You see a working draft of your store before you sign."
+                  trustText="Founder replies within one business day. You see a working draft of your store before you sign."
                 />
               </div>
 

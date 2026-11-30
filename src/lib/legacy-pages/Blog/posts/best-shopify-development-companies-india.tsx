@@ -397,7 +397,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         The columns run firm, where it works, the Shopify status its page states, and the work it lists. On a phone, swipe the table sideways.
       </p>
-      <div className="overflow-x-auto mb-8 not-prose">
+      <div className="overflow-x-auto mb-8 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -444,6 +444,10 @@ export const post: BlogPost = {
         <a href="/shopify-development" className="text-[#B23E13] underline">factoryjet.com/shopify-development</a>{' '}and{' '}
         <a href="/ecommerce-development" className="text-[#B23E13] underline">factoryjet.com/ecommerce-development</a>.
       </p>
+      <div className="mt-4 mb-2 not-prose">
+        <p className="mb-3">Want FactoryJet to build it? See a working draft on your own store before you sign.</p>
+        <a href="/shopify-development" className="text-[#B23E13] underline font-semibold">Get a Shopify build plan</a>
+      </div>
 
       {GROUPS.map((g) => (
         <div key={g.key}>
@@ -503,7 +507,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         These are Shopify&rsquo;s own India plan prices from its <a href="https://www.shopify.com/in/pricing" className="text-[#B23E13] underline" rel="noopener" target="_blank">pricing page</a>, read on 24 November 2026. They cover the platform only. Shopify offers a free 3-day trial, then ₹20 a month for the first 3 months.
       </p>
-      <div className="overflow-x-auto mb-4 not-prose">
+      <div className="overflow-x-auto mb-4 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">

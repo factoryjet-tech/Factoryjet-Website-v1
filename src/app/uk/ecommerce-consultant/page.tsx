@@ -121,7 +121,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'engagement', question: 'Who does the work?',
     answer: 'Senior people, with the founder, Bhavesh Barot, involved in every engagement. FactoryJet was founded in 2014 and has worked with more than 500 businesses, most of them in commerce. There is no hand-off to a junior team after you sign. The people who run your audit are the same people who design and build the fixes if you ask us to.' },
   { category: 'engagement', question: 'How do we get started?',
-    answer: 'Send your name and work email through the form on this page. The founder replies within 24 hours to book a short call. On that call we talk through your store, your channels and what is worrying you, and suggest whether an audit, a strategy project or ongoing advice is the right first step. That first conversation costs nothing.' },
+    answer: 'Send your name and work email through the form on this page. The founder replies within one business day to book a short call. On that call we talk through your store, your channels and what is worrying you, and suggest whether an audit, a strategy project or ongoing advice is the right first step. That first conversation costs nothing.' },
 
   // ── Platforms, SEO & UK rules ──
   { category: 'uk', question: 'Should we move from WooCommerce or Magento to Shopify?',
@@ -934,7 +934,7 @@ export default function EcommerceConsultantUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -969,7 +969,7 @@ export default function EcommerceConsultantUKPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>Find out what to fix first in your online store</h2>
             <p className="mt-4">
-              Send your name and work email. The founder replies within 24 hours to book a short call about your
+              Send your name and work email. The founder replies within one business day to book a short call about your
               store, your channels and what is worrying you, and whether an ecommerce audit is the right first step.
               No spam, no obligation.
             </p>

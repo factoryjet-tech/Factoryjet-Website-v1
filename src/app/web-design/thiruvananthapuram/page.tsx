@@ -438,7 +438,7 @@ const howToSchema = {
       '@type': 'HowToStep',
       position: 3,
       name: 'Days 3–4 | Wireframes and design',
-      text: 'A preview link shows the home page and inner pages. Changes you ask for come back within 24 hours.',
+      text: 'A preview link shows the home page and inner pages. Changes you ask for come back within one business day.',
     },
     {
       '@type': 'HowToStep',

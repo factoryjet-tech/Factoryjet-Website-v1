@@ -527,32 +527,32 @@ export default function AiAutomationIndiaPage() {
                 We connect the tools your team already uses, add AI to the steps that need reading or judging, and run
                 each workflow on your own records before you sign.
               </p>
-              <ul className="mt-6 space-y-2 font-fj-body text-[0.9375rem] text-fj-neutral-600">
-                <li>
-                  Rated 5.0 on{' '}
-                  <a className={LINK} href="https://clutch.co/profile/factoryjet-private" rel="noopener">
-                    Clutch from 4 reviews
-                  </a>{' '}
-                  and 5.0 on{' '}
-                  <a className={LINK} href="https://www.goodfirms.co/company/factoryjet-private-limited" rel="noopener">
-                    GoodFirms from 5 reviews
-                  </a>
-                </li>
-                <li>One fixed price per phase, written down before work starts</li>
-                <li>Workflows live in your accounts, and you own the code</li>
-              </ul>
+              <p className="mt-7 font-fj-display text-[1.125rem] font-bold leading-snug text-fj-ink">
+                Name one slow, repeated task. We tell you if automation fits.
+              </p>
+              <HeroInlineForm
+                region="in"
+                source="ai_automation_in_hero"
+                service="AI Automation"
+                submitLabel="Book my free scoping call"
+              />
             </div>
             <div className="lg:col-span-5">
               <div className="rounded-2xl border border-fj-neutral-200 bg-white p-6 shadow-sm">
-                <p className="font-fj-display text-[1.25rem] font-bold leading-snug text-fj-ink">
-                  Name one slow, repeated task. We tell you if automation fits.
-                </p>
-                <HeroInlineForm
-                  region="in"
-                  source="ai_automation_in_hero"
-                  service="AI Automation"
-                  submitLabel="Book my free scoping call"
-                />
+                <ul className="space-y-3 font-fj-body text-[0.9375rem] text-fj-neutral-600">
+                  <li>
+                    Rated 5.0 on{' '}
+                    <a className={LINK} href="https://clutch.co/profile/factoryjet-private" rel="noopener">
+                      Clutch from 4 reviews
+                    </a>{' '}
+                    and 5.0 on{' '}
+                    <a className={LINK} href="https://www.goodfirms.co/company/factoryjet-private-limited" rel="noopener">
+                      GoodFirms from 5 reviews
+                    </a>
+                  </li>
+                  <li>One fixed price per phase, written down before work starts</li>
+                  <li>Workflows live in your accounts, and you own the code</li>
+                </ul>
               </div>
             </div>
           </div>

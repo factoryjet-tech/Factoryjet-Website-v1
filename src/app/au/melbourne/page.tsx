@@ -1025,7 +1025,7 @@ export default function MelbournePage() {
           items={FAQ_ITEMS}
           heading="Web design and SEO in Melbourne: questions buyers ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ SOURCES → references ═══ */}

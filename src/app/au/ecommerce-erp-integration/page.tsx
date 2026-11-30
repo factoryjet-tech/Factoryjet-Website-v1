@@ -410,7 +410,7 @@ export default function EcommerceErpIntegrationAUPage() {
                 region="au"
                 source="au_ecommerce_erp_integration_hero"
                 submitLabel="See a demo on my data"
-                trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                trustText="Working software on your own data before you sign. Founder replies within one business day."
                 service="Ecommerce ERP Integration"
               />
             </div>
@@ -901,7 +901,7 @@ export default function EcommerceErpIntegrationAUPage() {
           items={FAQ_ITEMS}
           heading="Ecommerce ERP integration questions Australian businesses ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ SOURCES → references ═══ */}
@@ -931,7 +931,7 @@ export default function EcommerceErpIntegrationAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>Get a store and a set of books that agree with each other</h2>
               <p>
-                Send your name and work email, or your brief. The founder replies within 24 hours to book a short call
+                Send your name and work email, or your brief. The founder replies within one business day to book a short call
                 about your store, your systems and the right route for the link. No spam, no obligation.
               </p>
               <div className="ctas">

@@ -279,7 +279,7 @@ export const post: BlogPost = {
       <h2 className="text-2xl md:text-3xl font-display font-bold text-gray-900 mt-12 mb-4">
         Side-by-Side Comparison
       </h2>
-      <div className="overflow-x-auto my-6 border border-gray-200 rounded-xl shadow-sm">
+      <div className="overflow-x-auto my-6 border border-gray-200 rounded-xl shadow-sm max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="min-w-full border-collapse bg-white text-sm">
           <thead className="bg-gray-900 text-white">
             <tr>

@@ -405,7 +405,7 @@ export default function EcommerceAiAgentsAUPage() {
                 source="au_ecommerce_ai_agents_hero"
                 service="Ecommerce AI Agents"
                 submitLabel="See a demo on my data"
-                trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                trustText="Working software on your own data before you sign. Founder replies within one business day."
               />
             </div>
 
@@ -940,7 +940,7 @@ export default function EcommerceAiAgentsAUPage() {
           items={FAQ_ITEMS}
           heading="Ecommerce AI agent questions Australian stores ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ SOURCES ═══ */}
@@ -968,7 +968,7 @@ export default function EcommerceAiAgentsAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>See an agent work on your own orders before you sign</h2>
               <p>
-                Send your name and work email, or your brief. The founder replies within 24 hours to book a short call about
+                Send your name and work email, or your brief. The founder replies within one business day to book a short call about
                 the job, your systems and the first phase.
               </p>
             </div>

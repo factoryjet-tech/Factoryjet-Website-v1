@@ -242,7 +242,7 @@ export const post: BlogPost = {
         We read each firm&rsquo;s own pages on 11 October 2026 and wrote down what it says it does, where it is based and which platforms it builds on. We did not review their work or speak to their clients. Nine are outside firms. The first is FactoryJet, and we have marked it so you can read that entry with that in mind.
       </p>
 
-      <div className="overflow-x-auto mb-8">
+      <div className="overflow-x-auto mb-8 max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="min-w-full border-collapse border border-gray-300">
           <thead className="bg-gray-800 text-white">
             <tr>
@@ -273,6 +273,12 @@ export const post: BlogPost = {
             <p className="mb-2"><strong>Best for:</strong> {f.bestFor}</p>
             <p className="text-sm text-gray-600">
               Source: <a href={f.source} className={link} target="_blank" rel="noopener noreferrer">{f.source.replace('https://', '')}</a>
+            {f.name === 'FactoryJet (that is us)' && (
+              <div className="mt-4 mb-2 not-prose">
+                <p className="mb-3">Want FactoryJet to build it? See a working draft on your own store before you sign.</p>
+                <a href="/uk/ecommerce-development" className={link}>Get an ecommerce build plan</a>
+              </div>
+            )}
             </p>
           </li>
         ))}
@@ -303,7 +309,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         These are the business sites on Google&rsquo;s first page for &quot;ecommerce agency uk&quot; in the United Kingdom when we checked on 24 September 2026 (DataForSEO), with the title Google showed for each. We list them so you can compare. The list leaves out directories and the whymatters.co.uk list, and we have not reviewed the services of firms not profiled above.
       </p>
-      <div className="overflow-x-auto mb-4">
+      <div className="overflow-x-auto mb-4 max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="min-w-full border-collapse border border-gray-300">
           <thead className="bg-gray-800 text-white">
             <tr>
@@ -333,7 +339,7 @@ export const post: BlogPost = {
       <p className="mb-4">Most SMBs choose their e-commerce platform backwards, picking a name they've heard instead of mapping their actual workflow. The right platform depends on three factors: catalogue complexity, team technical capacity, and whether you're selling B2C, B2B, or both. WooCommerce gives you complete control with no platform fee and no share of sales. You pay your payment provider: Stripe lists 1.5% plus 20p for standard UK cards. WooCommerce runs on WordPress, which makes it a strong choice for large catalogues that need buying guides and category landing pages. You'll need a developer for set-up and maintenance, but you own the entire codebase. Shopify handles hosting, security patches and PCI compliance for you, which matters for teams without technical staff. On Shopify&rsquo;s UK pricing page in October 2026, card rates ran from 2% plus 25p on Basic to 1.5% plus 25p on Advanced, and stores that use another payment provider pay an extra 2%, 1% or 0.6% transaction fee depending on plan. For low-margin products, work those fees out per order before you choose. Custom platforms become necessary when B2B requirements exceed what off-the-shelf solutions handle. GPSUK, a promotional products distributor in Staines, needed request-for-quote workflows, artwork upload with print preview, multi-tier trade pricing, and Net 30/60/90 payment terms for distribution partners. FactoryJet built their B2B commerce platform on a custom B2B e-commerce stack that manages the customer pipeline, online quote negotiation and trade accounts in one system. The decision framework is straightforward: WooCommerce for content-heavy B2C with technical support available, Shopify for B2C without technical staff, Shopify Plus or a custom platform for B2B workflows where off-the-shelf limits cause daily friction.</p>
       <p className="mb-4">➡ Learn more: <a href="/uk/ecommerce-development" className={link}>Ecommerce Development</a></p>
 
-      <div className="overflow-x-auto mb-4">
+      <div className="overflow-x-auto mb-4 max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="min-w-full border-collapse border border-gray-300">
           <thead className="bg-gray-800 text-white">
             <tr>
@@ -399,7 +405,7 @@ export const post: BlogPost = {
       <p className="mb-4">We are first on the list above, so here is how we work, in plain terms. We hold client calls in UK working hours, write in British English, and have served 500+ businesses since FactoryJet was founded in 2014.<ClutchRatingLink prefix=" " />. Before a contract, we show working software on your own data: for a Shopify store, that means a draft theme built inside your own store. Every build is then quoted as a fixed price in writing after a short scoping call, based on catalogue size and integration complexity, and any support you choose is quoted the same way. Belle Maison, a lighting and home decor retailer, needed one store for trade buyers and retail customers, with payments and delivery zones; it went live in 6 days on Commerceflo, not Shopify. GPSUK, a Staines promotional products distributor, needed a B2B platform with RFQ workflows, trade accounts, artwork upload and print preview for custom merchandise, which we built on a custom B2B stack. A store with a custom theme takes 3 to 5 weeks, a store with subscriptions, B2B pricing or a migration takes 5 to 8 weeks, and a headless or custom build takes 8 to 14 weeks. The speed comes from standard stacks, reusable components, and a team that has built stores for retail, wholesale and hybrid models.</p>
       <p className="mb-4">➡ Learn more: <a href="/uk/ecommerce-development" className={link}>Ecommerce Development</a>, <a href="/uk/shopify-plus" className={link}>Shopify Plus</a> or an <a href="/uk/ecommerce-consultant" className={link}>ecommerce consultant audit</a></p>
 
-      <div className="overflow-x-auto mb-8">
+      <div className="overflow-x-auto mb-8 max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="min-w-full border-collapse border border-gray-300">
           <thead className="bg-gray-800 text-white">
             <tr>

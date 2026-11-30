@@ -76,7 +76,7 @@ export function useLeadEnrichment() {
     if (!active) return;
     const { ctx } = active;
     const filled = [
-      ...(['phone', 'company', 'message', 'projectType', 'timeline', 'budget', 'role', 'foundVia'] as const).filter((k) => f[k].trim() !== ''),
+      ...(['phone', 'company', 'message', 'projectType', 'timeline', 'role', 'foundVia'] as const).filter((k) => f[k].trim() !== ''),
       ...(f.systems.length ? ['systems'] : []),
       ...(f.brief ? ['brief'] : []),
     ];
@@ -98,7 +98,8 @@ export function useLeadEnrichment() {
       projectType: f.projectType,
       systems: f.systems,
       timeline: f.timeline,
-      budget: f.budget,
+      // The budget bands left the modal on 2026-11-30; the server still accepts the field.
+      budget: '',
       role: f.role,
       foundVia: f.foundVia,
       brief: f.brief,

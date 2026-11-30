@@ -214,7 +214,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     answer: 'Flowtivity’s guide lists four to eight weeks for document processing agents and six to twelve weeks for multi-system workflows, and that matches the shape of this work. The time goes on three things: building the part number cross-reference from past orders, agreeing the price and credit rules, and testing on your real POs. We give you a timeline after the first mapping session, once we have seen your orders.',
     links: [{ href: SRC_FLOWTIVITY, label: 'Flowtivity, Australian AI agent pricing guide' }] },
   { category: 'build', question: 'Can we see it working on our own orders before we sign?',
-    answer: 'Yes. We show you working software on your own data before you sign. Send us a sample of purchase orders your customers have already emailed, with the sales orders your team keyed from them. A first version reads them, and we put its drafts beside your team’s orders so you can judge the gap yourself. The founder replies within 24 hours to set it up.' },
+    answer: 'Yes. We show you working software on your own data before you sign. Send us a sample of purchase orders your customers have already emailed, with the sales orders your team keyed from them. A first version reads them, and we put its drafts beside your team’s orders so you can judge the gap yourself. The founder replies within one business day to set it up.' },
   { category: 'build', question: 'Who owns the agent and the code?',
     answer: 'You do, from day one: the code, the repository, the written rules and the test orders. The AI and hosting can run in your own accounts at cost, with no markup from us. Defects are fixed inside the build price for a cover period agreed before work starts. Support after that is optional, each change is quoted and approved first, and there is no monthly minimum.' },
 ];
@@ -820,7 +820,7 @@ export default function SalesOrderAutomationAUPage() {
                 <p>
                   Send it as it is. The most useful briefs name your accounting or inventory system, any ERP, how orders
                   arrive (email, portal, EDI), a rough daily order count and the three customers whose orders cause the
-                  most rework. A PDF or Word document is fine. The founder reads it and replies within 24 hours with
+                  most rework. A PDF or Word document is fine. The founder reads it and replies within one business day with
                   questions or a scoping call.
                 </p>
                 <ModalCTAButton label="Send my brief" region="au" modalVariant="default" btnVariant="secondary-light" className="btn btn-primary" />
@@ -938,7 +938,7 @@ export default function SalesOrderAutomationAUPage() {
           items={FAQ_ITEMS}
           heading="Sales order automation questions Australian suppliers ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light) ═══ */}
@@ -948,7 +948,7 @@ export default function SalesOrderAutomationAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>See your own purchase orders turned into draft sales orders</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to arrange a demo on a sample of your
+                Send your name and work email. The founder replies within one business day to arrange a demo on a sample of your
                 emailed orders, in the system you already run. No spam, no obligation.
               </p>
             </div>

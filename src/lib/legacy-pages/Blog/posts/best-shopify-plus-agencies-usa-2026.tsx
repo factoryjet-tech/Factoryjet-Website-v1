@@ -597,7 +597,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         Scan this first. Find the rows that match what you sell and the systems you run, then read those profiles in full.
       </p>
-      <div className="overflow-x-auto mb-8 not-prose">
+      <div className="overflow-x-auto mb-8 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -640,7 +640,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         Shopify&rsquo;s <a href={TIER_GUIDE_URL} className={link} rel="noopener" target="_blank">Q4 2026 tiering guide</a> sets out how a partner moves up. Registered is the starting point. Every other tier is earned through commercial impact, which Shopify measures in three ways.
       </p>
-      <div className="overflow-x-auto mb-4 not-prose">
+      <div className="overflow-x-auto mb-4 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -671,7 +671,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         On 11 October 2026 we counted the firms at each tier in <a href={DIRECTORY_URL} className={link} rel="noopener" target="_blank">Shopify&rsquo;s partner directory</a>, with the location filter set to the United States. Shopify has since redesigned the directory, and on 29 November 2026 those filtered views no longer opened, so these counts are the October snapshot.
       </p>
-      <div className="overflow-x-auto mb-4 not-prose">
+      <div className="overflow-x-auto mb-4 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -740,6 +740,12 @@ export const post: BlogPost = {
                       </>
                     )}
                   </p>
+                  {f.name === 'FactoryJet (that is us)' && (
+                    <div className="mt-4 mb-2 not-prose">
+                      <p className="mb-3">Want FactoryJet to build it? See a working draft on your own store before you sign.</p>
+                      <a href="/services/shopify-plus-agency" className="inline-block rounded-lg bg-[#B23E13] px-5 py-3 font-semibold text-white">Get a Shopify Plus build plan</a>
+                    </div>
+                  )}
                 </div>
               );
             })}
@@ -801,7 +807,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         Most firms on this list quote after a call. On the pages we re-checked on 29 November 2026, three of the 13 other firms publish project figures and two more show budget bands on their enquiry forms. We copied them exactly. They are each firm&rsquo;s own figures. They are not FactoryJet prices or a market survey. Check the source before you rely on them, because firms change prices.
       </p>
-      <div className="overflow-x-auto mb-4 not-prose">
+      <div className="overflow-x-auto mb-4 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -849,7 +855,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         A business with a few price lists and standard terms may not need Plus. A business with many customer-specific price lists, deposits on large orders or a separate wholesale storefront usually does. Uncap makes the same point on its own page.
       </p>
-      <div className="overflow-x-auto mb-4 not-prose">
+      <div className="overflow-x-auto mb-4 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -877,7 +883,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         An agency builds on the plan. It helps to know what the plan itself gives you. These rows come from <a href={PLUS_HELP_URL} className={link} rel="noopener" target="_blank">Shopify&rsquo;s help page for the Plus plan</a>, read on 11 October 2026 and re-checked on 29 November 2026. Shopify notes that pricing can change.
       </p>
-      <div className="overflow-x-auto mb-4 not-prose">
+      <div className="overflow-x-auto mb-4 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">

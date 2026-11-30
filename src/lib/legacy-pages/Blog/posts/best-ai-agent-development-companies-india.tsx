@@ -429,6 +429,12 @@ export const post: BlogPost = {
                   {a.source.replace('https://', '')}
                 </a>
               </p>
+              {a.name.startsWith('FactoryJet') && (
+                <div className="my-5 not-prose">
+                  <p className="mb-3">Want FactoryJet to build it? See the agent working on your own data before you sign.</p>
+                  <a href="/ai-agent-development" className="inline-block font-semibold text-[#B23E13] underline">Get an AI agent build plan</a>
+                </div>
+              )}
             </section>
           ))}
         </div>

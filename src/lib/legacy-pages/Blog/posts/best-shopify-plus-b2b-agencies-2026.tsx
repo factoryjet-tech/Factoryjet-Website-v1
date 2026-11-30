@@ -494,7 +494,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">The 12 agencies at a glance</h2>
       <p className="mb-4">Find the rows that match your ERP and size, then read those profiles. &ldquo;Tier&rdquo; is from Shopify&rsquo;s partner directory unless the cell says otherwise.</p>
-      <div className="overflow-x-auto mb-8 not-prose">
+      <div className="overflow-x-auto mb-8 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -571,6 +571,12 @@ export const post: BlogPost = {
                 {' '}| <a href={x.href} className={link} {...ext}>{x.label}</a>
               </React.Fragment>
             ))}
+          {f.name === 'FactoryJet (that is us)' && (
+            <div className="mt-4 mb-2 not-prose">
+              <p className="mb-3">Want FactoryJet to build it? See a working draft on your own products and prices before you sign.</p>
+              <a href="/services/shopify-plus-b2b" className="inline-block rounded-lg bg-[#B23E13] px-5 py-3 font-semibold text-white">Get a Shopify Plus B2B build plan</a>
+            </div>
+          )}
           </p>
         </div>
       ))}
@@ -602,7 +608,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         Before you pay an agency, know what the platform already does. <a href={HELP_PLAN} className={link} {...ext}>Shopify&rsquo;s B2B features-by-plan page</a> says B2B runs on the Basic, Grow, Advanced and Plus plans, and not on Starter or Retail. This table comes from that page, read {READ_ON}.
       </p>
-      <div className="overflow-x-auto mb-4 not-prose">
+      <div className="overflow-x-auto mb-4 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -630,7 +636,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Where agencies add custom work</h2>
       <p className="mb-4">This is the part you are paying for. Each row is a common need that the native tools above do not cover in full.</p>
-      <div className="overflow-x-auto mb-6 not-prose">
+      <div className="overflow-x-auto mb-6 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -653,7 +659,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         These are published figures from guides and from firms on this list, re-checked {RECHECKED}. They are market ranges, not FactoryJet prices. The Shopify Plus plan fee is extra.
       </p>
-      <div className="overflow-x-auto mb-4 not-prose">
+      <div className="overflow-x-auto mb-4 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">

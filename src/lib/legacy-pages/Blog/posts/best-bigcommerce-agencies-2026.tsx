@@ -733,6 +733,12 @@ export const post: BlogPost = {
                     </>
                   )}
                 </p>
+                {f.name.startsWith('FactoryJet') && (
+                  <div className="mt-4">
+                    <p className="mb-3">Want FactoryJet to build it? See a working draft on your own store before you sign.</p>
+                    <a href="/bigcommerce-development" className="inline-block rounded-lg bg-[#B23E13] px-5 py-3 font-semibold text-white">Get a BigCommerce build plan</a>
+                  </div>
+                )}
               </div>
             ))}
             {g === 'B2B and wholesale' && (

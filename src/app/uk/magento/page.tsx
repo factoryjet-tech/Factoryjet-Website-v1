@@ -873,7 +873,7 @@ export default function MagentoUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -908,7 +908,7 @@ export default function MagentoUKPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>Find out what state your Magento store is really in</h2>
             <p className="mt-4">
-              Send your name and work email. The founder replies within 24 hours to arrange a free Magento health
+              Send your name and work email. The founder replies within one business day to arrange a free Magento health
               check: your version and support status, the extensions putting you at risk, and what to fix first.
               No spam, no obligation.
             </p>

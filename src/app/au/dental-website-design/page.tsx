@@ -1002,7 +1002,7 @@ export default function DentalWebsiteDesignAUPage() {
           items={FAQ_ITEMS}
           heading="Dental website design and dental SEO questions Australian practices ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light, US finalcta) ═══ */}
@@ -1012,7 +1012,7 @@ export default function DentalWebsiteDesignAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>A dental website that books patients and follows the rules</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to book a short call about your
+                Send your name and work email. The founder replies within one business day to book a short call about your
                 practice, your locations, the software you book into, and what your website should fix first. No spam, no
                 obligation.
               </p>

@@ -424,7 +424,7 @@ function FormModal({ isOpen, onClose, cityName }) {
             {step>1&&<button onClick={()=>{setErrors({});setStep(step-1);}} className="fj-btn" style={{flex:"0 0 auto",padding:"12px 22px",border:"1.5px solid var(--border)",background:"#fff",color:"var(--gray)",fontSize:14,boxShadow:"none"}}>← Back</button>}
             <button onClick={()=>{if(validate(step)){step<3?setStep(step+1):(async()=>{try{await submitLead({name:form.fullName,email:form.email,phone:form.phone,company:form.companyName,service:form.service,message:form.message,region:"us",source:"legacy_city_"+cityName,collection:"contactus"});}catch(e){/* server-first capture; ignore */}setDone(true);})();}}} className={`fj-btn ${step<3?"fj-btn-blue":"fj-btn-primary"}`} style={{flex:1,fontSize:15}}>{step<3?<>Continue <Arr s={14}/></>:<>Submit Request <Arr s={14}/></>}</button>
           </div>
-          <p style={{fontSize:11,color:"var(--gray-light)",textAlign:"center",margin:"14px 0 0"}}>🔒 Secure & encrypted. We respond within 24 hours.</p>
+          <p style={{fontSize:11,color:"var(--gray-light)",textAlign:"center",margin:"14px 0 0"}}>🔒 Secure & encrypted. We respond within one business day.</p>
         </div>
       </div>
     </div>
@@ -623,7 +623,7 @@ function LandingPage({ cityKey }) {
               <button onClick={openForm} className="fj-btn fj-btn-primary" style={{fontSize:16,padding:"16px 32px"}}>Get Your Free E-Commerce Audit <Arr s={18}/></button>
               <a href="https://wa.me/message/your-whatsapp-link" target="_blank" rel="noopener noreferrer" className="fj-btn fj-btn-wa"><WA/> Chat on WhatsApp</a>
             </div>
-            <p style={{fontSize:12,color:"rgba(255,255,255,.35)",marginTop:20}}>🔒 Your information is secure. We respond within 24 hours.</p>
+            <p style={{fontSize:12,color:"rgba(255,255,255,.35)",marginTop:20}}>🔒 Your information is secure. We respond within one business day.</p>
             <div className="fj-trust-row">{["500+ Projects","98% Satisfaction","3-Week Launch","30 Days Free Support"].map((b,i)=><div key={i} style={{display:"flex",alignItems:"center",gap:5,fontSize:12,color:"rgba(255,255,255,.5)",fontWeight:500}}><Check s={14} c="rgba(255,255,255,.5)"/> {b}</div>)}</div>
           </div>
         </section>

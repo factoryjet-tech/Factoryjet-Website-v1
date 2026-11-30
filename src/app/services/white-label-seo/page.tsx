@@ -382,7 +382,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     category: 'working',
     question: 'How do we start working together?',
     answer:
-      'Send a short brief through the form on this page and choose "Hire FactoryJet". Tell us your agency, the client\'s website and what the client has asked for. The founder replies within 24 hours, usually with a question first, then a written quote.',
+      'Send a short brief through the form on this page and choose "Hire FactoryJet". Tell us your agency, the client\'s website and what the client has asked for. The founder replies within one business day, usually with a question first, then a written quote.',
   },
 ];
 
@@ -674,7 +674,7 @@ export default function WhiteLabelSeoPage() {
                     source="services_white_label_seo_hero"
                     service="White Label SEO"
                     submitLabel="Send a client brief"
-                    trustText="Agencies outsourcing client SEO: choose Hire FactoryJet. Founder replies within 24 hours."
+                    trustText="Agencies outsourcing client SEO: choose Hire FactoryJet. Founder replies within one business day."
                   />
                 </div>
                 <div className="mt-5">

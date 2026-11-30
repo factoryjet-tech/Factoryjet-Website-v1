@@ -52,7 +52,7 @@ const SupportSection: React.FC = () => {
           <div className="bg-white p-6 md:p-8 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
             <CreditCard className="w-8 h-8 text-jetBlue mb-4" />
             <h3 className="text-lg font-bold text-slate-900 mb-2">Billing Questions</h3>
-            <p className="text-sm text-slate-600 mb-4">Response Time: 24 business hours</p>
+            <p className="text-sm text-slate-600 mb-4">Response time: one business day</p>
             <a href="mailto:connect@factoryjet.com" className="text-jetBlue font-semibold hover:underline">connect@factoryjet.com</a>
           </div>
 

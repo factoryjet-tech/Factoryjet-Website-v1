@@ -565,6 +565,15 @@ export default function EcommerceAuditPage() {
                   <span className="hidden sm:inline">&middot;</span>
                   <span>Real human, not a checker tool</span>
                 </div>
+
+                <p className="mt-4 max-w-2xl font-fj-body text-sm leading-relaxed text-fj-neutral-600">
+                  Checking we are real? FactoryJet is a registered company, FactoryJet Private Limited, founded in
+                  2014. Stores we built include <Link href="/case-studies/shopholistico-shopify-store" className="font-semibold text-[#B23E13] underline underline-offset-2">Shopholistico</Link> and{' '}
+                  <Link href="/case-studies/sow-easy-distributor-portal" className="font-semibold text-[#B23E13] underline underline-offset-2">Sow Easy</Link>.
+                  Founder <Link href="/author/bhavesh-barot" className="font-semibold text-[#B23E13] underline underline-offset-2">Bhavesh Barot</Link> runs
+                  every audit call. The audit is free. If you hire us for the fixes, each phase gets a fixed price, quoted in
+                  writing after a short call.
+                </p>
               </div>
 
               <div className="lg:col-span-5">

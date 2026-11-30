@@ -337,7 +337,7 @@ export default function ShopifyPlusB2BUKPage() {
                     source="uk_shopify_plus_b2b_hero"
                     service="Shopify Plus B2B"
                     submitLabel="See a draft of my trade store"
-                    trustText="Working software on your own data before you sign. Bhavesh replies within 24 hours."
+                    trustText="Working software on your own data before you sign. Bhavesh replies within one business day."
                   />
                 </div>
               </div>
@@ -864,7 +864,7 @@ export default function ShopifyPlusB2BUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Bhavesh replies within 24 hours.</p>
+                  <p>Bhavesh replies within one business day.</p>
                 </div>
               </aside>
 
@@ -920,7 +920,7 @@ export default function ShopifyPlusB2BUKPage() {
             <span className="eyebrow">Next step</span>
             <h2>See one of your trade accounts ordering on Shopify</h2>
             <p className="mt-4">
-              Send your name, work email and, if you have it, a price list or brief. Bhavesh replies within 24 hours.
+              Send your name, work email and, if you have it, a price list or brief. Bhavesh replies within one business day.
               We build a draft with one real account and tell you plainly whether you need Plus.
             </p>
             <div className="mt-8" style={{ display: 'flex', justifyContent: 'flex-start', gap: 12, flexWrap: 'wrap' }}>

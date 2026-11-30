@@ -1,5 +1,6 @@
 import { Fragment } from 'react';
 import HeroInlineForm from '@/components/HeroInlineForm';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import { WEB_DESIGN_FAQ_CATEGORIES, WEB_DESIGN_FAQS } from './WebDesignHubFaqs';
 import './AiAgentDevelopmentSections.css';
 import './WebDesignHubSections.css';
@@ -83,6 +84,8 @@ export default function WebDesignHubSections() {
               <h1>Website Design and Development That <span className="hero-emphasis">Gets Found by Google and AI</span></h1>
               <p className="lead">FactoryJet is a web design company for B2B and service businesses. One team handles custom website design, website development, and redesigns on WordPress, Webflow, Framer, or Next.js. Every site loads fast on a phone, is structured so Google, ChatGPT, and other AI assistants can read it, and stays supported after launch. You own the site, the code, and every account.</p>
               <HeroInlineForm source="web_design_hub_inline" region="us" submitLabel="Get a website audit" />
+              <p className="hero-proof">Fixed price per phase, quoted in writing after a short call.</p>
+              <p className="hero-proof">Recent site: <a href="/case-studies/impulse-branding-migration">Impulse Branding Solutions</a>, a new website and search presence for a signage and fit-out firm<ClutchRatingLink /></p>
               <p className="hero-alt">Already have a site that needs work? See <a href="/services/website-redesign">website redesign services</a>.</p>
             </div>
 

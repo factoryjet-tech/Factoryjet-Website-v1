@@ -373,7 +373,7 @@ export default function ProcurementSupplyChainAgentPage() {
                   approving to your buyers.
                 </p>
                 <HeroInlineForm source="us_procurement_agent_hero" region="us" submitLabel="See a demo on my data"
-            trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+            trustText="Working software on your own data before you sign. Founder replies within one business day."
           />
               </div>
               <div className="pp-stage" role="img" aria-label="A purchase order line showing the ERP promised date, the date extracted from a supplier acknowledgement, and the variance flagged for buyer approval.">

@@ -263,7 +263,7 @@ export default function Pricing() {
             }}
           >
             Every engagement is scoped to your project and quoted in writing
-            before work starts. Free quote within 24 hours, no commitment.
+            before work starts. We reply within one business day. No commitment.
           </p>
         </div>
 

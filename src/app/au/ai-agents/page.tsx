@@ -1098,7 +1098,7 @@ export default function AiAgentsAUPage() {
           items={FAQ_ITEMS}
           heading="AI agents and automation: questions Australian business owners ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light, US finalcta) ═══ */}
@@ -1108,7 +1108,7 @@ export default function AiAgentsAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>See which job an AI agent could take off your team’s plate</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to book a short call about your
+                Send your name and work email. The founder replies within one business day to book a short call about your
                 systems, the task you want to automate, and whether an AI agent is the right answer. No spam, no
                 obligation.
               </p>

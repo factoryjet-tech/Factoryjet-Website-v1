@@ -452,7 +452,7 @@ export const post: BlogPost = {
         Find your software in the &ldquo;Connects to&rdquo; column first. Then read those profiles in full.
       </p>
       <p className="md:hidden text-sm text-gray-600 mb-2 not-prose">Swipe sideways to see every column.</p>
-      <div role="region" tabIndex={0} aria-labelledby="fj-au-receptionist-shortlist" className="fj-au-receptionist-table overflow-x-auto mb-8 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div role="region" tabIndex={0} aria-labelledby="fj-au-receptionist-shortlist" className="fj-au-receptionist-table overflow-x-auto mb-8 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: 720 }}>
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -505,6 +505,12 @@ export const post: BlogPost = {
           <p className="text-sm text-gray-600">
             Source: <a href={p.source} className="text-[#B23E13] underline" rel="noopener" target={p.source.startsWith('https://factoryjet.com') ? undefined : '_blank'}>{p.source.replace('https://', '')}</a>
           </p>
+          {p.name.startsWith('FactoryJet') && (
+            <div className="my-5 not-prose">
+              <p className="mb-3">Want FactoryJet to build it? See the receptionist working with your own business details before you sign.</p>
+              <a href="/au/ai-receptionist" className="inline-block bg-[#B23E13] text-white px-5 py-2 rounded font-semibold hover:bg-[#9A3510] transition-colors">Get an AI receptionist build plan</a>
+            </div>
+          )}
           {p.name === 'Voxworks' && (
             <figure className="my-8 not-prose">
               <picture>
@@ -543,7 +549,7 @@ export const post: BlogPost = {
         Twelve of the 14 products publish prices. We copied them exactly on 21 October 2026 (Tradies Line AI on 16 November 2026), sorted by entry price. Tradies Line AI sorts by its A$97 Starter plan, because its Free plan includes 5 test calls in total and does not answer real customer calls. These are each product&rsquo;s own list prices, not FactoryJet prices. Sophiie and HealthEngine Helen quote after a demo.
       </p>
       <p className="md:hidden text-sm text-gray-600 mb-2 not-prose">Swipe sideways to see every column.</p>
-      <div role="region" tabIndex={0} aria-labelledby="fj-au-receptionist-prices" className="fj-au-receptionist-table overflow-x-auto mb-4 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div role="region" tabIndex={0} aria-labelledby="fj-au-receptionist-prices" className="fj-au-receptionist-table overflow-x-auto mb-4 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: 820 }}>
           <thead>
             <tr className="bg-gray-800 text-white">

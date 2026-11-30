@@ -163,7 +163,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     answer: 'Defects in what we built are fixed inside the build price for a cover period we agree before work starts. After that, support is optional. Each change is quoted, you approve it, and then we do it, with no monthly minimum. The engineers who built the store answer the tickets, and every change goes into a written log so you can see what was done and why.',
     links: [{ href: '/au/shopify-maintenance-services', label: 'Shopify maintenance and support in Australia' }] },
   { category: 'after', question: 'Can we see working software before we sign a Shopify Plus build?',
-    answer: 'Yes. For a store project we build a draft of your store on your own products, or a working Function or B2B flow on your own data, before you sign the build. You see how it handles your catalogue and your trade rules with your own eyes. The founder replies to every enquiry within 24 hours, and the first scoping call is free.' },
+    answer: 'Yes. For a store project we build a draft of your store on your own products, or a working Function or B2B flow on your own data, before you sign the build. You see how it handles your catalogue and your trade rules with your own eyes. The founder replies to every enquiry within one business day, and the first scoping call is free.' },
   { category: 'after', question: 'Can we start a Shopify Plus project by sending an RFP?',
     answer: 'Yes. Use the form at the top of this page, which asks only for your name and work email. If you already have a written brief or an RFP, send it with your enquiry and we will answer it point by point, including the parts we would scope differently. The founder, Bhavesh Barot, books a short call, and you leave it knowing the phases, the order of work and what each phase needs from your team.' },
 ];
@@ -371,7 +371,7 @@ export default function ShopifyPlusAUPage() {
                 source="au_shopify_plus_hero"
                 service="Shopify Plus"
                 submitLabel="See a draft of my store"
-                trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                trustText="Working software on your own data before you sign. Founder replies within one business day."
               />
             </div>
 
@@ -872,7 +872,7 @@ export default function ShopifyPlusAUPage() {
           items={FAQ_ITEMS}
           heading="Shopify Plus questions Australian brands ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ SOURCES → references ═══ */}
@@ -900,7 +900,7 @@ export default function ShopifyPlusAUPage() {
               <h2>See your store on Shopify Plus before you sign anything</h2>
               <p>
                 Send us your name, your work email and, if you have one, your brief or RFP. Bhavesh answers each enquiry
-                himself within 24 hours and sets up a call on your catalogue, your trade customers and your systems.
+                himself within one business day and sets up a call on your catalogue, your trade customers and your systems.
               </p>
             </div>
             <div className="ctas">

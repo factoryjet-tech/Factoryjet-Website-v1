@@ -4,8 +4,9 @@
  * LeadFormInline — canonical low-friction inline lead form (v3 standard).
  *
  * The single embedded form used across the site (e.g. the /contact page).
- * Mirrors ContactFormModal v3: only Name + Email required; phone, company,
- * message and service are optional; no budget/timeline gate; invisible
+ * Mirrors ContactFormModal v3: intent, name, email and website required (see the
+ * 13 Nov note below); phone, company, message and service are optional (phone and
+ * company are required with requireContactDetails); no budget/timeline gate; invisible
  * Cloudflare Turnstile (interaction-only, non-blocking) + honeypot for spam.
  * All GA4/GTM events match the modal so the conversion funnel stays unified.
  *
@@ -20,6 +21,7 @@ import { Send, CheckCircle, Loader2 } from 'lucide-react';
 import { markLeadSubmitted, submitLead, isWebsiteLike, LEAD_INTENT_OPTIONS, type LeadIntent } from '@/utils/submitLead';
 import { keepTrappedLead, keepVendorLead, VENDOR_CONFIRMATION } from '@/utils/trappedLead';
 import { useTurnstile } from '@/components/lead/useTurnstile';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import {
   trackFormStart,
   trackFormSubmit,
@@ -61,6 +63,9 @@ export interface LeadFormInlineProps {
    * required, and shows them right after name and email.
    */
   requireContactDetails?: boolean;
+  /** Append the Clutch rating link to the note under the button. Off by default,
+   *  since some pages already show a Clutch link beside this form. */
+  showClutch?: boolean;
 }
 
 const LeadFormInline: React.FC<LeadFormInlineProps> = ({
@@ -68,9 +73,10 @@ const LeadFormInline: React.FC<LeadFormInlineProps> = ({
   source = 'inline_form',
   region = 'in',
   heading = "Tell us about your project",
-  subheading = "A few details to start. We reply within 24 hours.",
+  subheading,
   headingAlign = 'center',
   requireContactDetails = false,
+  showClutch = false,
 }) => {
   const [intent, setIntent] = useState<LeadIntent | ''>('');
   const [name, setName] = useState('');
@@ -246,7 +252,7 @@ const LeadFormInline: React.FC<LeadFormInlineProps> = ({
         </div>
         <h3 className="text-2xl font-bold text-slate-900 mb-3">Request sent!</h3>
         <p className="text-slate-600 max-w-md mx-auto">
-          We&apos;ve received your details and will get back to you within 24 hours.
+          We&apos;ve received your details. Bhavesh, our founder, replies within one business day with next steps and, after a short call, a fixed price in writing.
         </p>
       </div>
     );
@@ -256,7 +262,7 @@ const LeadFormInline: React.FC<LeadFormInlineProps> = ({
     <div className="bg-white rounded-2xl shadow-xl border border-slate-100 p-6 sm:p-8 md:p-6 lg:p-10">
       <div className={`${headingAlign === 'left' ? 'text-left' : 'text-center'} mb-8`}>
         <h2 className="font-fj-display text-2xl sm:text-3xl font-bold text-slate-900">{heading}</h2>
-        <p className="text-slate-500 mt-2">{subheading}</p>
+        <p className="text-slate-500 mt-2">{subheading ?? `${requireContactDetails ? 'Six' : 'Four'} required fields, the rest is optional. We reply within one business day.`}</p>
       </div>
 
       <form onSubmit={handleSubmit} onFocus={onFirstInteraction} noValidate className="space-y-5">
@@ -353,7 +359,7 @@ const LeadFormInline: React.FC<LeadFormInlineProps> = ({
             Anything we should know? <span className="text-slate-500 font-normal">(optional)</span>
           </label>
           <textarea name="message" value={message} onChange={(e) => setMessage(e.target.value)} rows={4}
-            placeholder="A sentence about your project, timeline, or goals…"
+            placeholder="Example: We sell on Shopify and use QuickBooks. We want orders to sync without retyping."
             className={`${inputCls} resize-none`} />
         </div>
 
@@ -372,7 +378,7 @@ const LeadFormInline: React.FC<LeadFormInlineProps> = ({
           className="w-full bg-[#B23E13] hover:bg-[#d44d1f] text-white font-bold text-base py-3.5 rounded-xl shadow-lg transition-all disabled:opacity-60 disabled:cursor-not-allowed flex items-center justify-center gap-2">
           {isSubmitting ? (<><Loader2 className="w-5 h-5 animate-spin" />Sending…</>) : (<>Send request <Send className="w-5 h-5" /></>)}
         </button>
-        <p className="text-center text-xs text-slate-500">We reply within 24 hours. No spam, no obligation.</p>
+        <p className="text-center text-xs text-slate-500">We reply within one business day. No spam, no obligation.{showClutch && <ClutchRatingLink />}</p>
       </form>
     </div>
   );

@@ -237,7 +237,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'working',
     question: 'Can we send a written brief or tender document before a call?',
     answer:
-      'Yes. Name the systems involved, with versions and editions (Sage 200 or Intacct, Business Central online or on-premises), rough monthly volumes, who approves changes, and any procurement or security questionnaire. Email the file to connect@factoryjet.com, or use the Send my brief button on this page. Bhavesh replies within 24 hours with questions or a call slot.',
+      'Yes. Name the systems involved, with versions and editions (Sage 200 or Intacct, Business Central online or on-premises), rough monthly volumes, who approves changes, and any procurement or security questionnaire. Email the file to connect@factoryjet.com, or use the Send my brief button on this page. Bhavesh replies within one business day with questions or a call slot.',
   },
   {
     category: 'working',
@@ -439,7 +439,7 @@ export default function AiIntegrationServicesUKPage() {
                   <HeroInlineForm region="uk" source="uk_ai_integration_services_hero" service="AI Integration Services" submitLabel="See a demo on my data" />
                 </div>
                 <p style={{ fontSize: 13, marginTop: 10, maxWidth: 560 }}>
-                  Working software on your own data before you sign. Founder replies within 24 hours.
+                  Working software on your own data before you sign. Founder replies within one business day.
                 </p>
               </div>
 
@@ -895,7 +895,7 @@ export default function AiIntegrationServicesUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Send my brief" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Bhavesh replies within 24 hours.</p>
+                  <p>Bhavesh replies within one business day.</p>
                 </div>
               </aside>
 
@@ -930,7 +930,7 @@ export default function AiIntegrationServicesUKPage() {
             <span className="eyebrow">Next step</span>
             <h2 style={{ fontFamily: T.fd, fontWeight: 800, fontSize: 'clamp(1.5rem,3vw,2.25rem)', lineHeight: 1.15, letterSpacing: '-0.03em', color: '#fff', marginTop: 8 }}>Stop retyping between Sage, your ERP and your order system</h2>
             <p className="mt-4">
-              Send your name and work email, or your brief. Bhavesh replies within 24 hours to set up a short
+              Send your name and work email, or your brief. Bhavesh replies within one business day to set up a short
               call about your systems and the job you want AI to take on. You leave the call knowing whether it fits,
               and what the first phase would include.
             </p>

@@ -22,7 +22,7 @@ export interface GetFreeQuoteCTAProps {
 
 export default function GetFreeQuoteCTA({
   headline = 'Get Your Free Project Quote',
-  sub = 'Tell us what you need, we\'ll send a timeline, scope, and fixed-price estimate within 24 hours. No commitment. No agency jargon.',
+  sub = 'Tell us what you need. We reply within one business day with next steps and, after a short call, a fixed price in writing. No commitment.',
 }: GetFreeQuoteCTAProps) {
   return (
     <section

@@ -123,6 +123,8 @@ export const post: BlogPost = {
       <p className="mb-4">Ecommerce is our core and SEO for stores is a large part of it, so this is home ground.</p>
       <p className="mb-4">What we add is current rather than historic: we treat citation in AI answer engines as a deliverable alongside Google rankings, tracking ChatGPT, Claude, Gemini and Perplexity separately, because we measure per-engine citation rather than assuming Google performance carries across. Most ecommerce SEO agencies are not yet reporting that at all. Month-to-month, founder on the account. Scope is on the <a href="/services/ecommerce-seo" className="text-orange-600 underline">ecommerce SEO service page</a>.</p>
       <p className="mb-4"><strong>Consider us if</strong> you want organic and AI visibility as one project on a small or mid-sized store. <strong>Look elsewhere if</strong> you have a very large catalogue. That is OuterBox, the top score in our test.</p>
+      <p className="mb-2">Want FactoryJet to do it? Get a written plan for your own store before you sign.</p>
+      <p className="mb-4 font-semibold"><a href="/services/ecommerce-seo" className="text-orange-600 underline">Get an ecommerce SEO plan</a></p>
 
       <h3 className="text-xl font-bold mt-6 mb-3">2. OuterBox, best for large catalogues</h3>
       <p className="mb-4">The clearest consensus pick we have recorded in this series: <strong>named in 10 of 12 AI engine answers</strong>. Founded 2004 with offices in Akron, Houston and Rochester, stating &quot;more than 300 digital marketing experts&quot; and &quot;2M+ Page #1 Google Rankings&quot; across &quot;1000+ Successful Client Partnerships&quot;. Clients include Lowe&apos;s, JEGS, Sur La Table, Matco Tools and Golfballs.com.</p>

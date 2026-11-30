@@ -96,7 +96,7 @@ export const post: BlogPost = {
       <p className="mb-4">The six companies below all offer WordPress work to Australian small businesses. We opened each company's own website on 26 September 2026 and recorded where it is based and what it says it does. We have not ranked them, because the right choice depends on your budget, how much custom work you need, and how much support you want after launch. For price, use the sourced ranges in the second table rather than any single quote, including ours. Both price guides are Australian and were read on the same day.</p>
       <p className="mb-4">➡ Learn more: <a href="/blog/website-cost-australia-2026" className={linkCls}>Website cost in Australia (2026 guide)</a></p>
 
-      <div className="overflow-x-auto mb-8">
+      <div className="overflow-x-auto mb-8 max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="min-w-full border-collapse border border-gray-300">
           <caption className="caption-bottom text-left text-xs text-gray-500 pt-2">Based on each company's own website, checked 26 September 2026. Listed in no particular order.</caption>
           <thead className="bg-gray-800 text-white">
@@ -140,8 +140,12 @@ export const post: BlogPost = {
           </tbody>
         </table>
       </div>
+      <div className="mt-4 mb-2 not-prose">
+        <p className="mb-3">Want FactoryJet to build it? See a working demo before you sign.</p>
+        <a href="/au/small-business-web-design" className={`${linkCls} font-semibold`}>Get a WordPress site plan</a>
+      </div>
 
-      <div className="overflow-x-auto mb-8">
+      <div className="overflow-x-auto mb-8 max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="min-w-full border-collapse border border-gray-300">
           <caption className="caption-bottom text-left text-xs text-gray-500 pt-2">Typical Australian market ranges, AUD, as published by each source. Checked 26 September 2026. Not FactoryJet prices.</caption>
           <thead className="bg-gray-800 text-white">

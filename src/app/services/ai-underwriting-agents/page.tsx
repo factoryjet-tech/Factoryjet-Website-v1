@@ -603,7 +603,7 @@ export default function AiUnderwritingAgentsPage() {
                     source="services_ai_underwriting_agents_hero"
                     service="AI Underwriting Agents"
                     submitLabel="See a demo on my files"
-                    trustText="See it work on your own loan files first. The founder replies within 24 hours."
+                    trustText="See it work on your own loan files first. The founder replies within one business day."
                   />
                 </div>
 

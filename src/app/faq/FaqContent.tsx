@@ -443,7 +443,7 @@ export default function FaqContent() {
         variant="dark"
         eyebrow="STILL HAVE QUESTIONS?"
         headline="Can't find what you're looking for?"
-        sub="Our team answers every inquiry within 4 business hours. Talk to the founder, no commitment required."
+        sub="Bhavesh, our founder, replies within one business day with next steps and, after a short call, a fixed price in writing. No commitment required."
         primaryCta={{ label: 'Talk to the Founder', href: '/contact' }}
         secondaryCta={{ label: 'Email Us', href: 'mailto:connect@factoryjet.com' }}
         objectionHandler="No commitment. No sales pitch. Just answers."

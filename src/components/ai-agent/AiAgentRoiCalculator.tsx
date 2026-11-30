@@ -16,7 +16,7 @@ import {
   Calendar,
 } from 'lucide-react';
 import { useContactModal } from '@/context/ContactModalContext';
-import { submitLead } from '@/utils/submitLead';
+import { submitCalculatorLead, CalculatorSubmitError } from '@/components/commerce/calculatorLead';
 
 interface AiAgentRoiCalculatorProps {
   className?: string;
@@ -99,6 +99,7 @@ export default function AiAgentRoiCalculator({
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
+  const [submitFailed, setSubmitFailed] = useState(false);
 
   const volumeSliderId = useId();
   const rateSliderId = useId();
@@ -158,6 +159,7 @@ export default function AiAgentRoiCalculator({
 
     setIsSubmitting(true);
     setErrorMsg('');
+    setSubmitFailed(false);
 
     try {
       if (typeof window !== 'undefined' && (window as unknown as { dataLayer?: Array<Record<string, unknown>> }).dataLayer) {
@@ -173,7 +175,7 @@ export default function AiAgentRoiCalculator({
         });
       }
 
-      await submitLead({
+      const saved = await submitCalculatorLead({
         name: fullName,
         email,
         company,
@@ -192,9 +194,10 @@ export default function AiAgentRoiCalculator({
         region: 'us',
       });
 
-      setIsSubmitted(true);
+      if (saved) setIsSubmitted(true);
+      else setSubmitFailed(true);
     } catch {
-      setIsSubmitted(true);
+      setSubmitFailed(true);
     } finally {
       setIsSubmitting(false);
     }
@@ -495,7 +498,7 @@ export default function AiAgentRoiCalculator({
                   Custom ROI Blueprint Requested!
                 </div>
                 <p className="text-xs text-[#46403B] mt-1 mb-4">
-                  We have mapped your <strong>{currentWf.label}</strong> workflow for <strong>{selectedSystem}</strong>. Founder Bhavesh Barot will review your numbers and email a detailed implementation breakdown within 24 hours.
+                  We have mapped your <strong>{currentWf.label}</strong> workflow for <strong>{selectedSystem}</strong>. Founder Bhavesh Barot will review your numbers and email a detailed implementation breakdown within one business day.
                 </p>
                 <button
                   type="button"
@@ -548,6 +551,7 @@ export default function AiAgentRoiCalculator({
                 {errorMsg && (
                   <p className="text-xs text-rose-600">{errorMsg}</p>
                 )}
+                {submitFailed && <CalculatorSubmitError className="text-xs text-rose-600" />}
 
                 <button
                   type="submit"

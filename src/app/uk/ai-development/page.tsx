@@ -813,7 +813,7 @@ export default function AiDevelopmentUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -848,7 +848,7 @@ export default function AiDevelopmentUKPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>Turn your AI idea into software your team uses every day</h2>
             <p className="mt-4">
-              Send your name and work email. The founder replies within 24 hours to book a short call about the job,
+              Send your name and work email. The founder replies within one business day to book a short call about the job,
               the systems involved, and whether a ready-made tool or a custom build is the right answer. No spam, no
               obligation.
             </p>

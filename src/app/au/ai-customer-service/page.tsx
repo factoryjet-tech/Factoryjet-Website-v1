@@ -1002,7 +1002,7 @@ export default function AiCustomerServiceAUPage() {
           items={FAQ_ITEMS}
           heading="AI customer service questions Australian businesses actually ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light, US finalcta) ═══ */}
@@ -1012,7 +1012,7 @@ export default function AiCustomerServiceAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>Faster answers for customers, fewer repeat tickets for your team</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to book a short call about your
+                Send your name and work email. The founder replies within one business day to book a short call about your
                 helpdesk, the questions customers ask most, and whether your helpdesk’s own AI or a custom AI customer
                 service agent is the right fit. No spam, no obligation.
               </p>

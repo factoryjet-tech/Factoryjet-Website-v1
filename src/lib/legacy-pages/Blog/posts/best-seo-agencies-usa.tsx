@@ -165,7 +165,7 @@ export const post: BlogPost = {
       </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">The 10 best SEO agencies in the USA, compared</h2>
-      <div className="overflow-x-auto mb-6">
+      <div className="overflow-x-auto mb-6 max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="min-w-full border-collapse border border-gray-300">
           <thead className="bg-gray-800 text-white">
             <tr>
@@ -260,7 +260,7 @@ export const post: BlogPost = {
         verify on the agencies&apos; own websites in July 2026. Everything below is what the agency publishes
         about itself. Nothing here is estimated, and where an agency says nothing, we say nothing.
       </p>
-      <div className="overflow-x-auto mb-6">
+      <div className="overflow-x-auto mb-6 max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="min-w-full border-collapse border border-gray-300">
           <thead className="bg-gray-800 text-white">
             <tr>
@@ -346,6 +346,10 @@ export const post: BlogPost = {
           See our SEO service.
         </a>
       </p>
+      <div className="mt-4 mb-2 not-prose">
+        <p className="mb-3">Want FactoryJet to do it? Get a written plan for your own site before you sign.</p>
+        <a href="/services/ai-seo" className="text-orange-600 underline font-semibold">Get an SEO plan</a>
+      </div>
 
       <h3 className="text-xl font-bold mt-6 mb-3">2. WebFX, best for enterprise scale</h3>
       <p className="mb-4">
@@ -480,7 +484,7 @@ export const post: BlogPost = {
         These two rank on page one across several of these searches, in both cases off roundup articles rather
         than service pages, so leaving them out would be dishonest.
       </p>
-      <div className="overflow-x-auto mb-6">
+      <div className="overflow-x-auto mb-6 max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="min-w-full border-collapse border border-gray-300">
           <thead className="bg-gray-800 text-white">
             <tr>

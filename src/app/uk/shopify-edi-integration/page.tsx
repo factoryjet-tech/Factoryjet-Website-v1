@@ -975,7 +975,7 @@ export default function ShopifyEdiIntegrationUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Ask the founder a question" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Bhavesh replies within 24 hours.</p>
+                  <p>Bhavesh replies within one business day.</p>
                 </div>
               </aside>
 
@@ -1011,7 +1011,7 @@ export default function ShopifyEdiIntegrationUKPage() {
             <span className="eyebrow">Next step</span>
             <h2>Take your next retailer order straight into Shopify</h2>
             <p className="mt-4">
-              Send your name and work email. Bhavesh replies within 24 hours to set up a short call about your
+              Send your name and work email. Bhavesh replies within one business day to set up a short call about your
               buyers, their EDI guides and the systems behind your store. You leave the call knowing which route fits
               and what the first phase covers.
             </p>

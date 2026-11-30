@@ -113,7 +113,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'results', question: 'Who does the work?',
     answer: 'A senior team, with the founder on every account. You are not handed to a junior running an automated citation tool. The person editing your Google Business Profile and reading your reviews is the person who can explain, in plain words, why your map pack position moved.' },
   { category: 'results', question: 'How do we get started?',
-    answer: 'Send your name and work email through the form on this page. The founder replies within 24 hours to book a short call. On that call we run a free local SEO audit: your profile, your citations, your map pack position, and whether AI assistants name you today.' },
+    answer: 'Send your name and work email through the form on this page. The founder replies within one business day to book a short call. On that call we run a free local SEO audit: your profile, your citations, your map pack position, and whether AI assistants name you today.' },
 ];
 
 /* ─── Named UK local SEO agencies (open self-disclosure, ItemList) ──── */
@@ -913,7 +913,7 @@ export default function LocalSeoUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -948,7 +948,7 @@ export default function LocalSeoUKPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>See where your business shows up locally, and in AI answers</h2>
             <p className="mt-4">
-              Send your name and work email. The founder replies within 24 hours with a free local SEO audit. Where
+              Send your name and work email. The founder replies within one business day with a free local SEO audit. Where
               you stand in the map pack today, the state of your Google Business Profile and citations, and whether
               AI assistants already name you. No spam, no obligation.
             </p>

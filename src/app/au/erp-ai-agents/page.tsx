@@ -386,7 +386,7 @@ export default function ErpAiAgentsAUPage() {
                 build AI agents that do that work inside Xero, MYOB, NetSuite and Odoo, and save every record as a draft
                 for your team to approve.
               </p>
-              <HeroInlineForm region="au" source="au_erp_ai_agents_hero" submitLabel="See a demo on my data" service="ERP AI Agents" trustText="Working software on your own data before you sign. Founder replies within 24 hours." />
+              <HeroInlineForm region="au" source="au_erp_ai_agents_hero" submitLabel="See a demo on my data" service="ERP AI Agents" trustText="Working software on your own data before you sign. Founder replies within one business day." />
             </div>
 
             <form
@@ -648,7 +648,7 @@ export default function ErpAiAgentsAUPage() {
             headline={'Send us one week of purchase orders or supplier bills'}
             sub={'We will run them through a first version of the agent and show you its drafts beside what your team entered. Tell us which systems you run.'}
             label={'See a demo on my data'}
-            note="The founder replies within 24 hours." 
+            note="The founder replies within one business day." 
           />
         </div>
 
@@ -681,7 +681,7 @@ export default function ErpAiAgentsAUPage() {
                   <li><span className="m">A system map with plan limits</span><span className="t">Written</span></li>
                   <li><span className="m">A demo on your documents</span><span className="t">Before you sign</span></li>
                   <li><span className="m">Scope and price per phase</span><span className="t">Fixed</span></li>
-                  <li><span className="m">Founder on every reply</span><span className="t">Within 24 hours</span></li>
+                  <li><span className="m">Founder on every reply</span><span className="t">Within one business day</span></li>
                 </ul>
               </div>
             </div>
@@ -902,7 +902,7 @@ export default function ErpAiAgentsAUPage() {
           items={FAQ_ITEMS}
           heading="ERP AI agents: questions Australian finance and operations teams ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ SOURCES ═══ */}
@@ -934,7 +934,7 @@ export default function ErpAiAgentsAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>See your own orders and bills drafted by an agent before you sign</h2>
               <p>
-                Send your name, work email and the systems you run. The founder replies within 24 hours to arrange a
+                Send your name, work email and the systems you run. The founder replies within one business day to arrange a
                 demo on a sample of your documents. No spam, no obligation.
               </p>
             </div>

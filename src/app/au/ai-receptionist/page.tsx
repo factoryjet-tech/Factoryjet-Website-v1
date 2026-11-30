@@ -1050,7 +1050,7 @@ export default function AiReceptionistAUPage() {
           items={FAQ_ITEMS}
           heading="AI receptionist questions Australian business owners actually ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light, US finalcta) ═══ */}
@@ -1060,7 +1060,7 @@ export default function AiReceptionistAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>Stop missing calls, without losing the personal touch</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to book a short call about the calls
+                Send your name and work email. The founder replies within one business day to book a short call about the calls
                 you get, the system you book into, and whether a custom AI receptionist or a simple app is the right fit.
                 No spam, no obligation.
               </p>

@@ -15,7 +15,7 @@ import {
   Layers,
 } from 'lucide-react';
 import { useContactModal } from '@/context/ContactModalContext';
-import { submitLead } from '@/utils/submitLead';
+import { submitCalculatorLead, CalculatorSubmitError } from '@/components/commerce/calculatorLead';
 
 interface B2bWholesaleCalculatorProps {
   className?: string;
@@ -92,6 +92,7 @@ export default function B2bWholesaleCalculator({
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
+  const [submitFailed, setSubmitFailed] = useState(false);
 
   const revenueSliderId = useId();
   const aovSliderId = useId();
@@ -178,6 +179,7 @@ export default function B2bWholesaleCalculator({
 
     setIsSubmitting(true);
     setErrorMsg('');
+    setSubmitFailed(false);
 
     try {
       if (typeof window !== 'undefined' && (window as unknown as { dataLayer?: Array<Record<string, unknown>> }).dataLayer) {
@@ -192,16 +194,17 @@ export default function B2bWholesaleCalculator({
         });
       }
 
-      await submitLead({
+      const saved = await submitCalculatorLead({
         name: fullName || 'B2B Calculator Lead',
         email,
         message: `B2B Wholesale Calculator Result:\nCompany: ${companyName || 'Not provided'}\nAnnual Wholesale Revenue: $${annualRevenue.toLocaleString()}\nAverage Order Value: $${aov.toLocaleString()}\nActive Accounts: ${activeAccounts}\nOrder Method: ${selectedMethod}\nEstimated Annual Labor Savings: $${annualLaborSavings.toLocaleString()}\nProjected Annual Revenue Lift: $${annualRevenueLift.toLocaleString()}\nProjected 3-Year Total Impact: $${totalThreeYearImpact.toLocaleString()}`,
         source,
       });
 
-      setIsSubmitted(true);
+      if (saved) setIsSubmitted(true);
+      else setSubmitFailed(true);
     } catch {
-      setErrorMsg('Failed to send details. Please contact us directly.');
+      setSubmitFailed(true);
     } finally {
       setIsSubmitting(false);
     }
@@ -547,7 +550,7 @@ export default function B2bWholesaleCalculator({
                 Wholesale ROI Breakdown Sent
               </div>
               <p style={{ fontSize: '12.5px', color: '#047857', margin: '4px 0 12px 0' }}>
-                Our architecture team will email your customized B2B scope blueprint shortly.
+                Our architecture team will email your customized B2B scope blueprint within one business day.
               </p>
               <button
                 type="button"
@@ -633,6 +636,7 @@ export default function B2bWholesaleCalculator({
               {errorMsg && (
                 <div style={{ color: '#DC2626', fontSize: '12px' }}>{errorMsg}</div>
               )}
+              {submitFailed && <CalculatorSubmitError style={{ color: '#DC2626', fontSize: '12px', margin: 0 }} />}
             </form>
           )}
         </div>

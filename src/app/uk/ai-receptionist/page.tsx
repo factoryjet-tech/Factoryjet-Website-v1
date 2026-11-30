@@ -863,7 +863,7 @@ export default function AiReceptionistUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -898,7 +898,7 @@ export default function AiReceptionistUKPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>Stop missing calls, without losing the personal touch</h2>
             <p className="mt-4">
-              Send your name and work email. The founder replies within 24 hours to book a short call about the calls
+              Send your name and work email. The founder replies within one business day to book a short call about the calls
               you get, the systems you book into, and whether a custom AI receptionist or a simple app is the right
               fit. No spam, no obligation.
             </p>

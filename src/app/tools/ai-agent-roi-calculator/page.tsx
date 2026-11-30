@@ -189,7 +189,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     category: 'usage',
     question: 'What happens after I submit the calculator form on this page?',
     answer:
-      'Submitting the form sends your name, email, company, and calculated workflow numbers directly to founder Bhavesh Barot, not a sales queue. You see an on-screen confirmation immediately, and Bhavesh personally reviews your inputs and emails a detailed implementation breakdown within 24 hours, along with a link to book a 30-minute discovery call if you want to talk through the numbers live.',
+      'Submitting the form sends your name, email, company, and calculated workflow numbers directly to founder Bhavesh Barot, not a sales queue. You see an on-screen confirmation immediately, and Bhavesh personally reviews your inputs and emails a detailed implementation breakdown within one business day, along with a link to book a 30-minute discovery call if you want to talk through the numbers live.',
   },
   {
     category: 'usage',

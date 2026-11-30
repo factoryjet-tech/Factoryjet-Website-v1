@@ -140,7 +140,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   { category: 'working', question: 'How do you handle peak season for Australian stores?',
     answer: 'We plan backwards from your biggest dates: EOFY sales in June, Black Friday on 27 November 2026, Christmas posting cut-offs for Australia Post and StarTrack, and Boxing Day. A few weeks before each one we test discounts, checkout, Afterpay and Zip, shipping rates and integrations with real test orders, then hold theme and app releases until the peak passes, unless something is broken.' },
   { category: 'working', question: 'What should our brief or RFP include?',
-    answer: 'The most useful brief lists your store URL, Shopify plan, installed apps, connected systems such as Xero, MYOB, Cin7 or a 3PL, what has broken in the last six months, and your peak trading dates. An RFP (a formal request for proposal) works too, sent as it is. Send your name and work email through the form on this page, then attach the brief on the next step. The founder replies within 24 hours.' },
+    answer: 'The most useful brief lists your store URL, Shopify plan, installed apps, connected systems such as Xero, MYOB, Cin7 or a 3PL, what has broken in the last six months, and your peak trading dates. An RFP (a formal request for proposal) works too, sent as it is. Send your name and work email through the form on this page, then attach the brief on the next step. The founder replies within one business day.' },
   { category: 'working', question: 'Do we own everything if we stop working with you?',
     answer: 'Yes. The store, theme code, custom apps and documentation are yours, and the code we write lives in version control you can access. There is no monthly minimum and no lock-in. If you move to another agency or hire in-house, we hand over the change log, the app list with costs and the integration notes, then remove our collaborator access.' },
 ];
@@ -318,7 +318,7 @@ export default function ShopifyMaintenanceAUPage() {
                 third-party logistics warehouse), Afterpay and Zip sit at checkout, and Australia Post or Sendle print
                 the labels. Then an app update breaks the cart, or a sync stops on a Friday night. We keep those
                 pieces working and test every change before it goes live. When something breaks, the founder replies
-                within 24 hours.
+                within one business day.
               </p>
               <HeroInlineForm region="au" source="au_shopify_maintenance_hero" submitLabel="Book my Shopify store review" />
             </div>
@@ -497,7 +497,7 @@ export default function ShopifyMaintenanceAUPage() {
                   <tr><th scope="row">Xero, MYOB or Cin7 sync stopped</th><td>No</td><td>Connector app only</td><td className="fj">Yes, end to end</td></tr>
                   <tr><th scope="row">Old Scripts or script tags stopped working</th><td>Points you to Functions</td><td>If they update the app</td><td className="fj">Yes, rebuilt and tested</td></tr>
                   <tr><th scope="row">Afterpay, Zip or shipping rates wrong at checkout</th><td>Shopify Payments side only</td><td>Their app only</td><td className="fj">Yes, with real test orders</td></tr>
-                  <tr><th scope="row">Reaching a person</th><td>Phone on Plus, Retail and POS Pro</td><td>Varies</td><td className="fj">The founder replies within 24 hours</td></tr>
+                  <tr><th scope="row">Reaching a person</th><td>Phone on Plus, Retail and POS Pro</td><td>Varies</td><td className="fj">The founder replies within one business day</td></tr>
                 </tbody>
               </table>
             </div>
@@ -600,7 +600,7 @@ export default function ShopifyMaintenanceAUPage() {
             headline={'Not sure what state your Shopify store is in?'}
             sub={'Approve a collaborator request and tell us what broke recently. The founder will come back with a written list of what is urgent, what is fragile and what is fine, with a fixed price for the urgent work.'}
             label={'Book my Shopify store review'}
-            note={'The founder replies within 24 hours.'}
+            note={'The founder replies within one business day.'}
           />
         </div>
 
@@ -814,7 +814,7 @@ export default function ShopifyMaintenanceAUPage() {
           items={FAQ_ITEMS}
           heading="Shopify maintenance and support questions Australian store owners ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ SOURCES → references ═══ */}
@@ -845,7 +845,7 @@ export default function ShopifyMaintenanceAUPage() {
               <h2>Get a Shopify store someone is looking after before it breaks</h2>
               <p>
                 Book a store review and leave your name and work email in the form that opens. The founder replies
-                within 24 hours to book a short call about your store, the systems behind it and the support model
+                within one business day to book a short call about your store, the systems behind it and the support model
                 that fits. No obligation.
               </p>
             </div>

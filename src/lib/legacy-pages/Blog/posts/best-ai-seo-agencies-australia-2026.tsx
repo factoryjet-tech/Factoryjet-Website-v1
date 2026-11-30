@@ -438,6 +438,17 @@ export const post: BlogPost = {
           <p className="text-sm text-gray-600">
             Source: <a href={f.source} className="text-[#B23E13] underline" rel="noopener" target={f.source.startsWith('https://factoryjet.com') ? undefined : '_blank'}>{f.source.replace('https://', '')}</a>
           </p>
+          {f.name.startsWith('FactoryJet') && (
+            <div className="mt-4">
+              <p className="mb-3">Want FactoryJet to do it? Get a written plan for your own site before you sign.</p>
+              <a
+                href="/au/ai-seo"
+                className="inline-block bg-[#B23E13] text-white px-5 py-2 rounded font-semibold hover:bg-[#9A3510] transition-colors"
+              >
+                Get an AI SEO plan
+              </a>
+            </div>
+          )}
           {f.name === 'Prosperity Media' && (
             <figure className="my-8 not-prose">
               <picture className="fj-ai-seo-photo">

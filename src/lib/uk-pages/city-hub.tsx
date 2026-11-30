@@ -323,7 +323,14 @@ export default function CityHubPage({ city }: CityHubPageProps) {
               </ul>
             </div>
             <div className="lg:pt-10">
-              <HeroInlineForm region="uk" />
+              <HeroInlineForm region="uk" source={`uk_city_${city.slug}_hero`} />
+              {/* 2026-11-30 (fixes 2 and 5): price terms and the Clutch rating beside the first form. */}
+              <p className="mt-3 font-fj-body text-[14px] font-semibold text-fj-ink">
+                Fixed price per phase, quoted in writing after a short call.
+              </p>
+              <p className="mt-1 font-fj-body text-[14px] text-fj-neutral-600">
+                <ClutchRatingLink prefix="" />
+              </p>
             </div>
           </div>
         </section>

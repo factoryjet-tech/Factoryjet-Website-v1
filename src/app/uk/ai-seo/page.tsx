@@ -115,7 +115,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'results', question: 'Which GEO agency is the best in the UK?',
     answer: 'It depends on what you need. On 21 October 2026 we re-checked ten UK agencies on their own sites for our list of the best AI SEO and GEO agencies in the UK. Impression and Passion Digital ran the deepest dedicated GEO practices we could verify, Screaming Frog had the most technical evidence, and Charle the clearest ecommerce GEO offer for Shopify brands. FactoryJet runs GEO and AEO as one programme for UK SMBs and ecommerce brands.' },
   { category: 'results', question: 'How do we get started?',
-    answer: 'Send your name and work email through the form on this page. The founder replies within 24 hours to book a short call, where we run a free AI visibility check on your business, show you where you appear in AI answers today, and map the gap. That first look is genuinely useful whether or not we end up working together.' },
+    answer: 'Send your name and work email through the form on this page. The founder replies within one business day to book a short call, where we run a free AI visibility check on your business, show you where you appear in AI answers today, and map the gap. That first look is genuinely useful whether or not we end up working together.' },
 ];
 
 /* ─── Named UK AI SEO / GEO agencies (open self-disclosure, ItemList) ─ */
@@ -805,7 +805,7 @@ export default function AiSeoUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -840,7 +840,7 @@ export default function AiSeoUKPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>See where your business shows up in AI answers</h2>
             <p className="mt-4">
-              Send your name and work email. The founder replies within 24 hours with a free AI visibility check:
+              Send your name and work email. The founder replies within one business day with a free AI visibility check:
               where ChatGPT, Gemini, and Google AI Overviews name you today, and where they name someone else. No
               spam, no obligation.
             </p>

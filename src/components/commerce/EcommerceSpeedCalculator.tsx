@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState, useMemo } from 'react';
-import { submitLead } from '@/utils/submitLead';
+import { submitCalculatorLead, CalculatorSubmitError } from '@/components/commerce/calculatorLead';
 import { ArrowRight, CheckCircle2, Zap, AlertTriangle, TrendingUp } from 'lucide-react';
 
 interface Props {
@@ -27,6 +27,7 @@ export default function EcommerceSpeedCalculator({
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
+  const [submitFailed, setSubmitFailed] = useState(false);
 
   // Calculation Logic (Based on Google & Walmart research: every 100ms improvement = +1% conversion lift up to 2.5x)
   const results = useMemo(() => {
@@ -65,9 +66,10 @@ export default function EcommerceSpeedCalculator({
 
     setIsSubmitting(true);
     setErrorMsg('');
+    setSubmitFailed(false);
 
     try {
-      await submitLead({
+      const saved = await submitCalculatorLead({
         name: fullName,
         email,
         company: storeUrl,
@@ -77,9 +79,10 @@ export default function EcommerceSpeedCalculator({
         region: 'us',
       });
 
-      setIsSubmitted(true);
+      if (saved) setIsSubmitted(true);
+      else setSubmitFailed(true);
     } catch {
-      setIsSubmitted(true);
+      setSubmitFailed(true);
     } finally {
       setIsSubmitting(false);
     }
@@ -263,7 +266,7 @@ export default function EcommerceSpeedCalculator({
                 <CheckCircle2 className="w-8 h-8 text-[#10B981] mx-auto mb-2" />
                 <h3 className="font-serif font-bold text-sm text-white">Audit Report Requested!</h3>
                 <p className="font-sans text-xs text-white/80 mt-1">
-                  We are preparing a technical Lighthouse &amp; CWV breakdown for your store. Bhavesh will reach out shortly.
+                  We are preparing a technical Lighthouse &amp; CWV breakdown for your store. Bhavesh will reply within one business day.
                 </p>
               </div>
             ) : (
@@ -307,6 +310,7 @@ export default function EcommerceSpeedCalculator({
                   />
                 </div>
                 {errorMsg && <p className="text-red-400 text-[11px]">{errorMsg}</p>}
+                {submitFailed && <CalculatorSubmitError className="text-red-300 text-[11px]" />}
                 <button
                   type="submit"
                   disabled={isSubmitting}

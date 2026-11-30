@@ -723,7 +723,7 @@ export default function BigCommerceB2BUKPage() {
           headline={'Send us one price list and ten SKUs. We send back a working trade portal.'}
           sub={'Tell us which system holds your prices and stock, and how your trade customers order today. Before you sign anything, we put ten of your SKUs and one customer’s prices into a BigCommerce draft, and your sales team tries it as a buyer.'}
           label={'See a draft of my trade portal'}
-          note={'The founder replies within 24 hours.'}
+          note={'The founder replies within one business day.'}
         />
 
         {/* ═══ 7. HOUSE TERMS ═══ */}
@@ -949,7 +949,7 @@ export default function BigCommerceB2BUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -988,7 +988,7 @@ export default function BigCommerceB2BUKPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>See your trade portal on BigCommerce before you sign</h2>
             <p className="mt-4">
-              Send your name and work email, and your brief if you have one. The founder replies within 24 hours to
+              Send your name and work email, and your brief if you have one. The founder replies within one business day to
               book a short call about your trade accounts, your ERP and the date you are working towards.
             </p>
             <div className="mt-8" style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>

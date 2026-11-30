@@ -396,7 +396,7 @@ export default function NetSuiteAiAgentsAUPage() {
                 source="au_netsuite_ai_agents_hero"
                 submitLabel="See a demo on my data"
                 service="NetSuite AI Agents"
-                trustText="Your own invoices, run through the agent before any contract. The founder replies within 24 hours."
+                trustText="Your own invoices, run through the agent before any contract. The founder replies within one business day."
               />
             </div>
 
@@ -792,7 +792,7 @@ export default function NetSuiteAiAgentsAUPage() {
           items={FAQ_ITEMS}
           heading="NetSuite AI agents: questions Australian finance and operations teams ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA ═══ */}
@@ -803,7 +803,7 @@ export default function NetSuiteAiAgentsAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>See a NetSuite agent draft your own supplier bills</h2>
               <p>
-                Leave a name and a work email. Within 24 hours the founder writes back to set up a call on your NetSuite
+                Leave a name and a work email. Within one business day the founder writes back to set up a call on your NetSuite
                 account, the first job worth handing over, and which documents the demo should run on.
               </p>
             </div>

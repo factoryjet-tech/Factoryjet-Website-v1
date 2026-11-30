@@ -695,7 +695,7 @@ export default function ManufacturingOperationsAgentPage() {
               region="us"
               source="services_ai_agent_development_manufacturing_operations_agent_hero"
               submitLabel="See a demo on my data"
-            trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+            trustText="Working software on your own data before you sign. Founder replies within one business day."
           />
           }
           trustItems={[

@@ -55,7 +55,7 @@ const Contact: React.FC = () => {
                                 <a href="mailto:connect@factoryjet.com" className="text-xl font-bold text-white tracking-tight hover:text-[#FF6B35] transition-colors">connect@factoryjet.com</a>
                             </div>
                             <div className="flex items-center gap-1.5 mt-1 text-xs text-gray-500">
-                                <Clock size={12} className="text-[#FF6B35]" /> Reply within 2 hours
+                                <Clock size={12} className="text-[#FF6B35]" /> Reply within one business day
                             </div>
                         </div>
                     </div>
@@ -112,7 +112,7 @@ const Contact: React.FC = () => {
                           region="in"
                           source="uae_contact"
                           heading="Get a free consultation"
-                          subheading="Four quick fields to start. We reply within 2 hours."
+                          subheading="Four quick fields to start. We reply within one business day."
                         />
                     </div>
                 </div>

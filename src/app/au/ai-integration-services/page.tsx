@@ -363,7 +363,7 @@ export default function AiIntegrationServicesAUPage() {
                 region="au"
                 source="au_ai_integration_services_hero"
                 submitLabel="See a demo on my data"
-                trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                trustText="Working software on your own data before you sign. Founder replies within one business day."
               />
             </div>
 
@@ -639,7 +639,7 @@ export default function AiIntegrationServicesAUPage() {
         <div className="au-midcta">
           <MidPageCTA
             headline={'Which system does your team re-key data into every day?'}
-            sub={'Tell us the job and the systems involved. The founder will reply within 24 hours and tell you whether AI suits it, which pattern fits, and what a demo on your own data would involve.'}
+            sub={'Tell us the job and the systems involved. The founder will reply within one business day and tell you whether AI suits it, which pattern fits, and what a demo on your own data would involve.'}
             label={'See a demo on my data'}
           />
         </div>
@@ -845,7 +845,7 @@ export default function AiIntegrationServicesAUPage() {
           items={FAQ_ITEMS}
           heading="AI integration questions Australian businesses ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ SOURCES → references ═══ */}
@@ -874,7 +874,7 @@ export default function AiIntegrationServicesAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>See AI working inside your own systems before you sign anything</h2>
               <p>
-                Send your name and work email, then attach your brief if you have one. Within 24 hours the founder
+                Send your name and work email, then attach your brief if you have one. Within one business day the founder
                 writes back to set up a call on your systems and the first job worth connecting. No spam, no obligation.
               </p>
             </div>

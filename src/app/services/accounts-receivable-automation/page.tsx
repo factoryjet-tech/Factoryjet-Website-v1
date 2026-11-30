@@ -1134,7 +1134,7 @@ export default function AccountsReceivableAutomationPage() {
                     source="services_accounts_receivable_automation_hero"
                     service="Accounts Receivable Automation"
                     submitLabel="See a demo on my data"
-                    trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                    trustText="Working software on your own data before you sign. Founder replies within one business day."
                   />
                 </div>
 
@@ -1391,7 +1391,7 @@ export default function AccountsReceivableAutomationPage() {
           headline="Tell us where your payments get stuck. We will say if your system already handles it."
           sub="Send your accounting system, how customers pay you and how remittances arrive. We reply with what the built-in tools cover, which AR product we would look at in your place, what we would build, and a fixed quote if there is work for us."
           label="Scope my AR agent"
-          note="Founder replies within 24 hours."
+          note="Founder replies within one business day."
         />
 
         {/* 6. WHAT STAYS WITH A PERSON + COLLECTION RULES */}

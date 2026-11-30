@@ -560,7 +560,7 @@ export default function AIMarketingAgentUSPage() {
         <Hero
         formSlot={<HeroInlineForm region="us" source="services_ai_agent_development_ai_marketing_agent_hero"
             submitLabel="See a demo on my data"
-            trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+            trustText="Working software on your own data before you sign. Founder replies within one business day."
           />}
           eyebrow="AI MARKETING AGENT · UNITED STATES"
           headline="AI That Plans, Writes and Sends Your Black Friday Campaign, While You Run Your Business"
@@ -778,7 +778,7 @@ export default function AIMarketingAgentUSPage() {
           headline="Tell us the campaign you want an agent to run"
           sub="Name the channel (email, SMS or CRM), the tools you use, such as Klaviyo or HubSpot, and what a person does by hand today. We will tell you what it takes to build, and whether a tool you already pay for covers it."
           label="Tell us the workflow"
-          note="Bhavesh, our founder, reads every enquiry and usually replies within 2 to 3 hours."
+          note="Bhavesh, our founder, reads every enquiry and replies within one business day."
         />
 
         {/* ── 7. TECH STACK (LIGHT, REVERSED) ──────────────────────────────── */}

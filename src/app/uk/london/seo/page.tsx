@@ -1345,7 +1345,7 @@ export default function LondonSeoPage() {
                         modalVariant="seo"
                         btnVariant="secondary-light"
                       />
-                      <p>Replies within 24 hours.</p>
+                      <p>Replies within one business day.</p>
                     </div>
                   </aside>
 

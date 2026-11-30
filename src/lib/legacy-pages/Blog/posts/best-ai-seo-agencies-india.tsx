@@ -226,12 +226,12 @@ export const post: BlogPost = {
 
       </section>
 
-      <section className="ig-matrix">
+      <section className="ig-matrix min-w-0 max-w-full">
       {/* 2026 Comparison Table */}
       <h2 id="india-agency-matrix-heading" className="text-2xl md:text-3xl font-display font-bold text-gray-900 mt-10 mb-4">
         Top 10 AI SEO Agencies in India: 2026 Comparison Matrix
       </h2>
-      <div tabIndex={0} role="region" aria-labelledby="india-agency-matrix-heading" className="ig-table-scroll overflow-x-auto my-6 border border-gray-200 rounded-xl shadow-sm">
+      <div tabIndex={0} role="region" aria-labelledby="india-agency-matrix-heading" className="ig-table-scroll w-full max-w-full overflow-x-auto my-6 border border-gray-200 rounded-xl shadow-sm" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="min-w-full border-collapse bg-white text-sm">
           <thead className="bg-gray-900 text-white">
             <tr>
@@ -484,6 +484,15 @@ export const post: BlogPost = {
           <span className="text-gray-300">|</span>
           <a href="/digital-marketing/bangalore" className="text-gray-600 hover:text-[#F05A28]">
             Bangalore Hub
+          </a>
+        </div>
+        <div className="mt-5">
+          <p className="text-gray-700 text-sm md:text-base mb-3">Want FactoryJet to do it? Get a written plan for your own site before you sign.</p>
+          <a
+            href="/ai-seo"
+            className="inline-flex items-center rounded-lg bg-[#B23E13] px-5 py-3 font-semibold text-white hover:bg-[#8F3210]"
+          >
+            Get an AI SEO plan
           </a>
         </div>
       </div>

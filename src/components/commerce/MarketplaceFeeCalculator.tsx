@@ -3,7 +3,7 @@
 import React, { useState, useId } from 'react';
 import { Package, Sparkles, CheckCircle2, ArrowRight, ShieldCheck, TrendingUp, DollarSign, Layers } from 'lucide-react';
 import { useContactModal } from '@/context/ContactModalContext';
-import { submitLead } from '@/utils/submitLead';
+import { submitCalculatorLead, CalculatorSubmitError } from '@/components/commerce/calculatorLead';
 
 interface MarketplaceFeeCalculatorProps {
   className?: string;
@@ -53,6 +53,7 @@ export default function MarketplaceFeeCalculator({
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
+  const [submitFailed, setSubmitFailed] = useState(false);
 
   const priceSliderId = useId();
   const cogsSliderId = useId();
@@ -107,9 +108,10 @@ export default function MarketplaceFeeCalculator({
 
     setIsSubmitting(true);
     setErrorMsg('');
+    setSubmitFailed(false);
 
     try {
-      await submitLead({
+      const saved = await submitCalculatorLead({
         name: fullName,
         email,
         company: storeUrl,
@@ -119,9 +121,10 @@ export default function MarketplaceFeeCalculator({
         region: 'us',
       });
 
-      setIsSubmitted(true);
+      if (saved) setIsSubmitted(true);
+      else setSubmitFailed(true);
     } catch {
-      setIsSubmitted(true);
+      setSubmitFailed(true);
     } finally {
       setIsSubmitting(false);
     }
@@ -335,6 +338,7 @@ export default function MarketplaceFeeCalculator({
                 />
               </div>
               {errorMsg && <p className="mt-2 text-xs text-red-600">{errorMsg}</p>}
+              {submitFailed && <CalculatorSubmitError className="mt-2 text-xs text-red-600" />}
               <button
                 type="submit"
                 disabled={isSubmitting}
@@ -348,7 +352,7 @@ export default function MarketplaceFeeCalculator({
               <CheckCircle2 className="mx-auto h-6 w-6 text-emerald-600" />
               <b className="mt-2 block text-sm font-semibold text-emerald-900">Profit Model Received</b>
               <p className="mt-1 text-xs text-emerald-700">
-                Bhavesh will review your channel unit economics and send a scoped multi-channel inventory architecture roadmap within 24 hours.
+                Bhavesh will review your channel unit economics and send a scoped multi-channel inventory architecture roadmap within one business day.
               </p>
             </div>
           )}

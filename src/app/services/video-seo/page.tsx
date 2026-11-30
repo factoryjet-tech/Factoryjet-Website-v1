@@ -664,7 +664,7 @@ export default function VideoSeoPage() {
                     source="services_video_seo_hero"
                     service="Video SEO"
                     submitLabel="Get a video SEO quote"
-                    trustText="Send your channel or a page with video. Founder replies within 24 hours."
+                    trustText="Send your channel or a page with video. Founder replies within one business day."
                   />
                 </div>
                 <div className="mt-5">

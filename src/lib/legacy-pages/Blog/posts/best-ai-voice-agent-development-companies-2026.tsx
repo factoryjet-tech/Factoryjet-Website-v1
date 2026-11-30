@@ -208,6 +208,12 @@ export const post: BlogPost = {
           <a href={c.url} className="voice-company-source text-[#B23E13] underline">Read {c.name}&apos;s voice agent page</a>
           </div>
           </div>
+          {c.name === 'FactoryJet' && (
+            <div className="mt-3">
+              <p className="mb-3">Want FactoryJet to build it? See the agent working on your own data before you sign.</p>
+              <a href="/services/ai-call-center-agents" className="inline-block bg-[#B23E13] text-white font-semibold rounded-md px-5 py-3 hover:opacity-90">Get a voice agent build plan</a>
+            </div>
+          )}
         </li>
       ))}
     </ol>
@@ -244,7 +250,7 @@ export const post: BlogPost = {
 
     <div className="bg-orange-50 border border-orange-200 rounded-lg p-6 my-8">
       <p className="text-xl font-bold mb-3">Send us your five most common call reasons</p>
-      <p className="mb-3">Tell us your phone system, your CRM and the calls your team gets most. We will tell you which ones a voice agent can take, whether the agent built into your phone platform would do the job, and what a custom build would need. Bhavesh, the founder, usually replies within 2 to 3 hours.</p>
+      <p className="mb-3">Tell us your phone system, your CRM and the calls your team gets most. We will tell you which ones a voice agent can take, whether the agent built into your phone platform would do the job, and what a custom build would need. Bhavesh, the founder, reads every request and replies within one business day.</p>
       <a href="/contact" className="inline-block bg-[#B23E13] text-white font-semibold rounded-md px-5 py-3 hover:opacity-90">Get a call flow review</a>
     </div>
 

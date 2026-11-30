@@ -455,7 +455,7 @@ export default function AccountsReceivableAutomationUKPage() {
                 </div>
 
                 <div className={styles.heroForm} style={{ maxWidth: 560 }}>
-                  <HeroInlineForm region="uk" source="uk_accounts_receivable_automation_hero" service="Accounts Receivable Automation" submitLabel="See a demo on my data" trustText="Bhavesh replies within 24 hours. No spam, no obligation." />
+                  <HeroInlineForm region="uk" source="uk_accounts_receivable_automation_hero" service="Accounts Receivable Automation" submitLabel="See a demo on my data" trustText="Bhavesh replies within one business day. No spam, no obligation." />
                 </div>
               </div>
 
@@ -973,7 +973,7 @@ export default function AccountsReceivableAutomationUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Ask the founder a question" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Bhavesh replies within 24 hours.</p>
+                  <p>Bhavesh replies within one business day.</p>
                 </div>
               </aside>
 
@@ -1009,7 +1009,7 @@ export default function AccountsReceivableAutomationUKPage() {
             <span className="eyebrow">Next step</span>
             <h2>Get paid on the terms you agreed</h2>
             <p className="mt-4">
-              Send your name and work email. Bhavesh replies within 24 hours to set up a short call about your
+              Send your name and work email. Bhavesh replies within one business day to set up a short call about your
               ledger and the remittances that eat your week. You leave knowing whether your ledger’s own reminders, a
               product, an outsourced team or a built agent is the right job.
             </p>

@@ -167,7 +167,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'Can we see the AI agent working on our own data before we commit?',
-    a: 'You should ask for it. FactoryJet shows working software on your own data before you sign, so you judge the agent on your real orders, tickets or invoices rather than a demo script. Each phase after that is scoped, priced and signed on its own, and the founder replies to enquiries within 24 hours.',
+    a: 'You should ask for it. FactoryJet shows working software on your own data before you sign, so you judge the agent on your real orders, tickets or invoices rather than a demo script. Each phase after that is scoped, priced and signed on its own, and the founder replies to enquiries within one business day.',
   },
 ];
 
@@ -547,7 +547,7 @@ export const post: BlogPost = {
         <p className="mb-4">
           Bring the workflow, the systems behind it and the controls your security team will ask for. In a short call
           with founder Bhavesh Barot we will map the integrations and the approval points with you. See a demo on your
-          own data before you sign. Founder replies within 24 hours.
+          own data before you sign. Founder replies within one business day.
         </p>
         <a
           href="/contact"
@@ -797,7 +797,7 @@ export const post: BlogPost = {
         <p className="text-[#4B5563] text-base leading-relaxed mb-6">
           Tell us the workflow, the systems and the controls your security team needs. We will map the integrations and
           approval points, show the agent working on your own records, and quote each phase as a fixed price in writing.
-          Founder replies within 24 hours.
+          Founder replies within one business day.
         </p>
         <div className="flex flex-wrap items-center gap-4">
           <a

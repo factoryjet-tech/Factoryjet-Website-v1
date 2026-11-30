@@ -11,6 +11,8 @@
 .webDesignHub .refs { grid-template-columns: repeat(4,minmax(0,1fr)); row-gap: 22px; }
 .webDesignHub .hero-alt { margin-top: 16px; font-size: 13px; color: var(--muted); }
 .webDesignHub .hero-alt a { color: var(--accent-text); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.webDesignHub .hero-proof { margin-top: 12px; font-size: 13.5px; line-height: 1.5; color: var(--ink); }
+.webDesignHub .hero-proof a { color: var(--accent-text); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .webDesignHub .tablenote { margin-top: 16px; font-size: 13px; color: var(--muted); }
 .webDesignHub .tablenote a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
 

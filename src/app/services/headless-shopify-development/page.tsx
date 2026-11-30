@@ -438,7 +438,7 @@ export default function HeadlessShopifyPage() {
               source="Headless Shopify Hero Lead"
               region="us"
               submitLabel="See a draft of my store"
-            trustText="A working draft built with your own products before you sign. Founder replies within 24 hours."
+            trustText="A working draft built with your own products before you sign. Founder replies within one business day."
           />
             <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', justifyContent: 'center' }}>
               <a

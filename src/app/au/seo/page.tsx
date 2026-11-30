@@ -1069,7 +1069,7 @@ export default function AuSeoPage() {
           items={FAQ_ITEMS}
           heading={`SEO services in Australia: ${FAQ_ITEMS.length} questions Australians ask`}
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ SOURCES → references (claims kept under each link) ═══ */}

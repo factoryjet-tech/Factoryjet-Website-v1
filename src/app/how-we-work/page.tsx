@@ -268,7 +268,7 @@ export default function HowWeWorkPage() {
                     region="us"
                     source="us_how_we_work_hero"
                     submitLabel="See a demo on my data"
-                    trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                    trustText="Working software on your own data before you sign. Founder replies within one business day."
                   />
                 </div>
 
@@ -357,7 +357,7 @@ export default function HowWeWorkPage() {
           headline="Send us the job and the systems it touches."
           sub="We reply with what we would build first and whether a ready-made tool already does it. If there is work for us, you get a working draft on your own data and a fixed price in writing."
           label="Talk to us"
-          note="Bhavesh replies within 24 hours."
+          note="Bhavesh replies within one business day."
         />
 
         {/* 5. SECURITY AND DATA HANDLING (5/7) */}

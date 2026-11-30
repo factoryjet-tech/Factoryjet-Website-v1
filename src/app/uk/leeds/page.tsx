@@ -12,6 +12,7 @@ import CityLinksUK from '@/components/v2/CityLinksUK'
 import WebDesignArchitectureBlueprint from '@/components/v2/WebDesignArchitectureBlueprint'
 import WebDesignValueCalculator from '@/components/v2/WebDesignValueCalculator'
 import HeroInlineForm from '@/components/HeroInlineForm'
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink'
 import UkFooter from '@/app/uk/sections/Footer'
 
 import {
@@ -290,6 +291,13 @@ export default function Page() {
             </div>
             <div className="lg:pt-8">
               <HeroInlineForm region="uk" source="uk_leeds_hero_inline" submitLabel="Get a free site review" />
+              {/* 2026-11-30 (fixes 2 and 5): price terms and the Clutch rating beside the first form. */}
+              <p className="mt-3 font-fj-body text-[14px] font-semibold text-fj-ink">
+                Fixed price per phase, quoted in writing after a short call.
+              </p>
+              <p className="mt-1 font-fj-body text-[14px] text-fj-neutral-600">
+                <ClutchRatingLink prefix="" />
+              </p>
             </div>
           </div>
         </section>

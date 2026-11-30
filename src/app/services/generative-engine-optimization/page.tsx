@@ -7,6 +7,7 @@ import SiteFooter from '@/components/v2/SiteFooter';
 import FAQ from '@/components/v2/FAQ';
 import FinalCTA from '@/components/v2/FinalCTA';
 import HeroInlineForm from '@/components/HeroInlineForm';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import ModalCTAButton from '@/components/v2/ModalCTAButton';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import Breadcrumbs, { type BreadcrumbItem } from '@/components/v2/Breadcrumbs';
@@ -502,6 +503,12 @@ export default function GenerativeEngineOptimizationPage() {
                   your buyers. Access first, then pages an AI can quote, then a mention number you can check.
                 </p>
                 <HeroInlineForm source="us_geo_hero" region="us" service="SEO & AI Search" submitLabel="Get an AI visibility audit" />
+                <p style={{ marginTop: '14px', fontSize: '14px', lineHeight: 1.55, color: 'var(--pp-body)', maxWidth: '52ch' }}>
+                  The audit comes first. The fixes get a fixed price per phase, quoted in writing after a short call.
+                  No retainer to start. Recent work:{' '}
+                  <Link href="/case-studies/yadav-entrance-automation-website-seo" style={{ color: '#B23E13', fontWeight: 600, textDecoration: 'underline', textUnderlineOffset: '3px' }}>Yadav Entrance Automation</Link>,
+                  a site search engines and AI can read<ClutchRatingLink />
+                </p>
               </div>
               <div style={{ borderRadius: '20px', overflow: 'hidden', border: '1px solid var(--pp-line)', boxShadow: '0 24px 48px -28px rgba(20,17,15,0.28)' }}>
                 <Image

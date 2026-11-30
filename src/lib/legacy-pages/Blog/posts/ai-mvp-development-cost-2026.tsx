@@ -572,7 +572,7 @@ export const post: BlogPost = {
         <p className="mb-4">
           Send us the one job your AI MVP must do and a small sample of real data. We will show it working on that
           data before you sign anything, then quote a fixed price in writing after a short scoping call. Founder
-          replies within 24 hours.
+          replies within one business day.
         </p>
         <a
           href="/contact"
@@ -891,7 +891,7 @@ export const post: BlogPost = {
         </h3>
         <p className="text-[#4B5563] text-base leading-relaxed mb-6">
           Tell us the one job and the systems behind it. We will show it working on a sample of your data, then quote
-          the first phase as a fixed price in writing after a short scoping call. Founder replies within 24 hours.
+          the first phase as a fixed price in writing after a short scoping call. Founder replies within one business day.
         </p>
         <div className="flex flex-wrap items-center gap-4">
           <a

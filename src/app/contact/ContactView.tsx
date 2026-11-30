@@ -6,7 +6,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
    below, so the two cannot drift. Each answer opens with a fact that stands on
    its own. No em dashes anywhere.
    Sources for the claims (checked 2026-10-12):
-   - 24-hour founder reply, free first call: already on this page and /thank-you.
+   - One-business-day founder reply (Bhavesh, 30 Nov 2026), free first call.
    - Fixed price in writing after a scoping call: approved wording, 2026-09-30.
    - Working software on the buyer's own data before signing: homepage FAQ Q42.
    - 7 days for sites of up to five pages, and the 3-5 / 5-8 / 8-14 week ranges:
@@ -14,7 +14,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 const FAQS: { q: string; a: string }[] = [
   {
     q: 'What happens after I send the form?',
-    a: 'Bhavesh Barot, the founder of FactoryJet, reads your request himself and replies within 24 hours, often the same day. The next step is a free call to scope the work. After that call you get a fixed price in writing. For a store or an AI agent, we show you working software built on your own data before you sign.',
+    a: 'Bhavesh Barot, the founder of FactoryJet, reads your request himself and replies within one business day. The next step is a free call to scope the work. After that call you get a fixed price in writing. For a store or an AI agent, we show you working software built on your own data before you sign.',
   },
   {
     q: 'Is the first call free?',
@@ -45,7 +45,7 @@ const FAQS: { q: string; a: string }[] = [
 /* Hero facts, rendered as a plain bulleted list. Until 2026-10-12 these were
    rounded bordered chips styled like the selectable service chips in the form
    beside them. Plain text is a tidy-up so nothing here looks like a control.
-   The 24-hour reply promise now sits in the form subheading, because on a
+   The reply promise now sits in the form subheading, because on a
    phone the form comes before this list. */
 const FACTS: string[] = [
   '500+ businesses served.',
@@ -120,7 +120,7 @@ export default function ContactView() {
               collectionName="contactpage"
               region="us"
               heading="Talk to the founder"
-              subheading="Bhavesh replies within 24 hours. Name and email will do."
+              subheading="Bhavesh replies within one business day. We need four things: what brings you here, your name, your email and your website. The rest is optional."
             />
           </div>
         </div>

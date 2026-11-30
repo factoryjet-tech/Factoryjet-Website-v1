@@ -113,7 +113,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'results', question: 'Who actually does the work?',
     answer: 'A senior team, with the founder on every account. You will not be handed to a junior after the sales call, and we do not subcontract the work to a content mill. That is deliberate: SEO that gets you ranked and quoted in AI answers takes judgement, not a template. When you email, the founder replies, and the person planning your strategy is the person doing it.' },
   { category: 'results', question: 'How do we get started?',
-    answer: 'Send your name and work email through the form on this page. The founder replies within 24 hours to book a short call, and runs a free SEO audit on your site: what is holding your rankings back, where you show up today, and where a competitor is ahead. That first look is genuinely useful whether or not we end up working together.' },
+    answer: 'Send your name and work email through the form on this page. The founder replies within one business day to book a short call, and runs a free SEO audit on your site: what is holding your rankings back, where you show up today, and where a competitor is ahead. That first look is genuinely useful whether or not we end up working together.' },
 ];
 
 /* ─── Named UK SEO agencies (open self-disclosure, ItemList) ────────── */
@@ -529,7 +529,7 @@ export default function SeoUKPage() {
                   <li><b>Evidence:</b> recommendations cite Google&apos;s own documentation where it exists, so you can check them.</li>
                   <li><b>Access:</b> read-only Search Console access for the audit. Write access only if and when you decide to proceed.</li>
                   <li><b>Change log:</b> every change to your site is listed, with the reason, so nothing happens quietly.</li>
-                  <li><b>Communication:</b> the founder replies within 24 hours, in plain language, without a ticket queue.</li>
+                  <li><b>Communication:</b> the founder replies within one business day, in plain language, without a ticket queue.</li>
                   <li><b>AI advice:</b> our approach to AI answers is built on Google&apos;s published guidance on generative AI features, not folklore.</li>
                 </ul>
               </div>
@@ -934,7 +934,7 @@ export default function SeoUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -1002,7 +1002,7 @@ export default function SeoUKPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>See where your business really ranks</h2>
             <p className="mt-4">
-              Send your name and work email. The founder replies within 24 hours with a free SEO audit: where you
+              Send your name and work email. The founder replies within one business day with a free SEO audit: where you
               rank in Google today, where you show up in AI answers, and where a competitor is ahead. No spam, no
               obligation.
             </p>

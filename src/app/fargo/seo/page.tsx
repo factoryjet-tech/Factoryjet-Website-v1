@@ -337,7 +337,7 @@ const FAQ_ITEMS = [
   {
     category: 'pricing',
     question: 'Who will I work with at FactoryJet?',
-    answer: 'Founder Bhavesh Barot replies to every new inquiry within 24 hours. FactoryJet was founded in 2014, has worked with more than 500 businesses, and delivers 97% of projects on time. We work remotely with US clients and schedule calls in US business hours, so a Fargo client gets the same calls and reports as a client anywhere else. We also do white-label work for agencies.',
+    answer: 'Founder Bhavesh Barot replies to every new inquiry within one business day. FactoryJet was founded in 2014, has worked with more than 500 businesses, and delivers 97% of projects on time. We work remotely with US clients and schedule calls in US business hours, so a Fargo client gets the same calls and reports as a client anywhere else. We also do white-label work for agencies.',
   },
 ];
 

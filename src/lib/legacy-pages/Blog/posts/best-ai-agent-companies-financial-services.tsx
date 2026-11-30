@@ -376,7 +376,7 @@ export const post: BlogPost = {
       <h2 className="text-2xl font-bold mt-10 mb-4">The nine companies at a glance</h2>
       <p className="mb-4">&ldquo;Where it works&rdquo; repeats each company&rsquo;s own address details.</p>
       <p className="md:hidden mb-2 text-sm text-gray-600 not-prose">Swipe sideways to see every column.</p>
-      <div className="mb-8 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div className="mb-8 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: 760 }}>
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -478,6 +478,12 @@ export const post: BlogPost = {
                       </>
                     )}
                   </p>
+                  {f.name.startsWith('FactoryJet') && (
+                    <div className="my-5 not-prose">
+                      <p className="mb-3">Want FactoryJet to build it? See the agent working on your own data before you sign.</p>
+                      <a href="/services/financial-services-ai-agents" className="inline-block rounded-lg bg-[#B23E13] px-5 py-3 font-semibold text-white">Get a financial services AI agent plan</a>
+                    </div>
+                  )}
                 </div>
               );
             })}
@@ -510,7 +516,7 @@ export const post: BlogPost = {
       <h2 className="text-2xl font-bold mt-10 mb-4">Platform, custom build or consultancy: how the three types usually differ</h2>
       <p className="mb-4">Typical patterns for each type of vendor, not facts about any one company above.</p>
       <p className="md:hidden mb-2 text-sm text-gray-600 not-prose">Swipe sideways to see every column.</p>
-      <div className="mb-8 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div className="mb-8 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: 720 }}>
           <thead>
             <tr className="bg-gray-800 text-white">

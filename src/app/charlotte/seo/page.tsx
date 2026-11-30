@@ -338,7 +338,7 @@ const FAQ_ITEMS = [
   {
     category: 'process',
     question: 'Who will I talk to if I hire FactoryJet for Charlotte SEO?',
-    answer: 'Founder Bhavesh Barot replies to messages within 24 hours. FactoryJet was founded in 2014 and has worked with 500+ businesses, with 97% on-time delivery. We work remotely with US clients and schedule calls in US business hours. We also do white-label SEO work for agencies. Every change is quoted and approved before work begins.',
+    answer: 'Founder Bhavesh Barot replies to messages within one business day. FactoryJet was founded in 2014 and has worked with 500+ businesses, with 97% on-time delivery. We work remotely with US clients and schedule calls in US business hours. We also do white-label SEO work for agencies. Every change is quoted and approved before work begins.',
   },
 ];
 

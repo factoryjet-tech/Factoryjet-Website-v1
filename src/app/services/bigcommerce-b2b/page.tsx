@@ -293,7 +293,7 @@ export default function BigCommerceB2BPage() {
                   source="us_bigcommerce_b2b_hero"
                   region="us"
                   submitLabel="See a draft of my store"
-                  trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                  trustText="Working software on your own data before you sign. Founder replies within one business day."
                 />
               </div>
 
@@ -580,7 +580,7 @@ export default function BigCommerceB2BPage() {
           headline="Send us one price list and one real quote request."
           sub="Tell us your ERP, your procurement systems and how your trade accounts order today. We reply with what the BigCommerce build would cover, phase by phase."
           label="Talk to the founder"
-          note="Working software on your own data before you sign. Founder replies within 24 hours."
+          note="Working software on your own data before you sign. Founder replies within one business day."
         />
 
         {/* ── Comparison Table ── */}

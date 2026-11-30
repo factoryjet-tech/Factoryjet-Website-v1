@@ -33,7 +33,7 @@ const Hero: React.FC = () => {
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-jetGreen opacity-75"></span>
             <span className="relative inline-flex rounded-full h-3 w-3 bg-jetGreen"></span>
           </div>
-          <span className="text-xs font-bold uppercase tracking-wider text-emerald-900">Guaranteed Response within 2 Business Hours</span>
+          <span className="text-xs font-bold uppercase tracking-wider text-emerald-900">We Reply Within One Business Day</span>
         </motion.div>
 
         <motion.h1 

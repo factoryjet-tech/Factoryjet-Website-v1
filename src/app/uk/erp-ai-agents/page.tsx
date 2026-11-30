@@ -581,7 +581,7 @@ export default function ErpAiAgentsUKPage() {
                 </div>
 
                 <div className="mt-6" style={{ maxWidth: 560 }}>
-                  <HeroInlineForm region="uk" source="uk_erp_ai_agents_hero" service="ERP AI Agents" submitLabel="See a demo on my data" trustText="Working software on your own data before you sign. Founder replies within 24 hours." />
+                  <HeroInlineForm region="uk" source="uk_erp_ai_agents_hero" service="ERP AI Agents" submitLabel="See a demo on my data" trustText="Working software on your own data before you sign. Founder replies within one business day." />
                 </div>
               </div>
 
@@ -844,7 +844,7 @@ export default function ErpAiAgentsUKPage() {
           headline={'Send three real documents. We show you the drafts.'}
           sub={'Pick the job your team retypes most: a quote request, a customer PO or a supplier bill. Tell us your ERP and edition. On a short call we say what the built-in assistant already covers, what a custom agent would add, and we quote phase one as a fixed price.'}
           label={'See a demo on my data'}
-          note={'Bhavesh replies within 24 hours.'}
+          note={'Bhavesh replies within one business day.'}
         />
 
         {/* 8. BUILT-IN OR CUSTOM */}
@@ -1129,7 +1129,7 @@ export default function ErpAiAgentsUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Ask the founder a question" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Bhavesh replies within 24 hours.</p>
+                  <p>Bhavesh replies within one business day.</p>
                 </div>
               </aside>
 
@@ -1164,7 +1164,7 @@ export default function ErpAiAgentsUKPage() {
             <span className="eyebrow">Next step</span>
             <h2>See your own quotes, orders or bills drafted inside your ERP</h2>
             <p className="mt-4">
-              Send your name and work email. Bhavesh replies within 24 hours to set up a short call about your ERP,
+              Send your name and work email. Bhavesh replies within one business day to set up a short call about your ERP,
               the job your team retypes most and who approves it today. You leave knowing whether your ERP’s own
               assistant covers it, or what a custom agent would add, and the fixed price of phase one.
             </p>

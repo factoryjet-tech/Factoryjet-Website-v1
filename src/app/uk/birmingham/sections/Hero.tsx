@@ -1,4 +1,5 @@
-import UkAuditButton from "@/app/uk/sections/UkAuditButton";
+import HeroInlineForm from "@/components/HeroInlineForm";
+import ClutchRatingLink from "@/components/v2/ClutchRatingLink";
 
 // 2026-08-25: this hero was #0A0F1C with a WebGL mesh gradient, a full-bleed image at 40%
 // overlay and a grain layer. Three problems. The brand rule is that the hero is never dark.
@@ -22,7 +23,7 @@ const LANDMARKS = [
 // fade-up that hid the LCP paragraph until ~1.7 s, CTA and trust-bar fade-ups,
 // skyline rise) is gone: everything paints in its final state with the HTML.
 // The scroll cue fade is a CSS scroll-driven animation (see the <style> below).
-// Only the review button hydrates, via the shared UK UkAuditButton island.
+// Only the inline lead form hydrates.
 export default function Hero() {
   return (
     <section
@@ -210,18 +211,23 @@ export default function Hero() {
               </p>
             </div>
 
-            {/* CTAs */}
+            {/* 2026-11-30 (fix 8): inline form near the top. The only inline form
+                used to sit at the foot of a very long phone page. Price terms and
+                the Clutch rating sit beside it (fixes 2 and 5). */}
+            <div className="max-w-[540px]">
+              <HeroInlineForm region="uk" source="uk_birmingham_hero" submitLabel="Get a free site review" />
+              <p className="mt-3 font-fj-body text-sm font-semibold" style={{ color: "#1A1A1A" }}>
+                Fixed price per phase, quoted in writing after a short call.
+              </p>
+              <p className="mt-1 font-fj-body text-sm" style={{ color: "#4A4A45" }}>
+                <ClutchRatingLink prefix="" />
+              </p>
+            </div>
+
+            {/* Secondary link */}
             <div
-              className="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4"
+              className="mt-5 flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4"
             >
-              <UkAuditButton
-                trackName="free_birmingham_site_review"
-                location="hero"
-                className="font-fj-body w-full sm:w-auto rounded-lg px-7 py-3.5 text-[16px] font-semibold text-white transition-transform duration-200 will-change-transform hover:-translate-y-0.5"
-                style={{ backgroundColor: "#B23E13", minHeight: 48 }}
-              >
-                Get a free Birmingham site review
-              </UkAuditButton>
               <a
                 href="#engagement"
                 className="font-fj-body w-full sm:w-auto rounded-lg border px-7 py-3.5 text-center text-[16px] font-semibold transition-colors duration-200 hover:bg-white"

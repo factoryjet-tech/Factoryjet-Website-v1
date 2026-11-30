@@ -512,7 +512,7 @@ export const post: BlogPost = {
       <h2 className="text-2xl font-bold mt-10 mb-4">The shortlist at a glance</h2>
       <p className="mb-4">Find the rows that match your store and the systems you run, then read those profiles in full.</p>
       <p className="md:hidden text-xs text-gray-500 mb-2">Swipe sideways to see every column.</p>
-      <div className="fj-migration-table-scroll overflow-x-auto mb-8 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div className="fj-migration-table-scroll overflow-x-auto mb-8 not-prose max-w-full" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: 640 }}>
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -556,7 +556,7 @@ export const post: BlogPost = {
         Many Magento owners start looking because of support dates. These rows come from <a href={ADOBE_LIFECYCLE_URL} className={link} rel="noopener" target="_blank">Adobe&rsquo;s Commerce lifecycle policy</a>, read on 23 October 2026. Adobe says each version gets three years of standard support from its release.
       </p>
       <p className="md:hidden text-xs text-gray-500 mb-2">Swipe sideways to see every column.</p>
-      <div className="fj-migration-table-scroll overflow-x-auto mb-4 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div className="fj-migration-table-scroll overflow-x-auto mb-4 not-prose max-w-full" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: 640 }}>
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -626,6 +626,12 @@ export const post: BlogPost = {
                       </>
                     )}
                   </p>
+                  {f.name === 'FactoryJet (that is us)' && (
+                    <div className="mt-4 mb-2 not-prose">
+                      <p className="mb-3">Want FactoryJet to move your store? See a working draft of the new store before you sign.</p>
+                      <a href="/replatforming/magento-to-shopify" className="inline-block rounded-lg bg-[#B23E13] px-5 py-3 font-semibold text-white">Get a Magento to Shopify Plus migration plan</a>
+                    </div>
+                  )}
                 </div>
               );
             })}
@@ -702,7 +708,7 @@ export const post: BlogPost = {
         Most firms quote after an audit or discovery call. On the pages we read on 23 October 2026, three of the 11 other firms publish a figure. We copied them exactly. They are each firm&rsquo;s own figures, not FactoryJet prices or a market survey.
       </p>
       <p className="md:hidden text-xs text-gray-500 mb-2">Swipe sideways to see every column.</p>
-      <div className="fj-migration-table-scroll overflow-x-auto mb-4 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div className="fj-migration-table-scroll overflow-x-auto mb-4 not-prose max-w-full" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: 640 }}>
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -736,7 +742,7 @@ export const post: BlogPost = {
         <a href={SHOPIFY_MIGRATE_URL} className={link} rel="noopener" target="_blank">Shopify&rsquo;s migration help page</a> sets the order: products, then customers, then historical orders. It lists apps as an option for products, customers, historical orders, gift cards and store credit, blogs and pages. Shopify&rsquo;s free <a href={STORE_MIGRATION_APP_URL} className={link} rel="noopener" target="_blank">Store Migration app</a>{' '}does not list Magento as a source. Magento stores move with a third-party tool such as <a href="https://www.shopping-cart-migration.com/shopping-cart-migration-options/1066-magento-to-shopify-migration" className={link} rel="noopener" target="_blank">Cart2Cart</a>,{' '}<a href="https://litextension.com/shopify-migration/magento-to-shopify-migration.html" className={link} rel="noopener" target="_blank">LitExtension</a>{' '}or <a href="https://matrixify.app/migrate-to-shopify/magento/" className={link} rel="noopener" target="_blank">Matrixify</a>, with scripts, or with a partner&rsquo;s own tools. Magento to Shopify product migration is usually the hardest part. Here is what the firms on this page say about each kind of data.
       </p>
       <p className="md:hidden text-xs text-gray-500 mb-2">Swipe sideways to see every column.</p>
-      <div className="fj-migration-table-scroll overflow-x-auto mb-4 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div className="fj-migration-table-scroll overflow-x-auto mb-4 not-prose max-w-full" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: 640 }}>
           <thead>
             <tr className="bg-gray-800 text-white">

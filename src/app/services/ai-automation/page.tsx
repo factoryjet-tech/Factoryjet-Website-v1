@@ -547,10 +547,10 @@ export default function UsAiAutomationPage() {
                     source="us_services_ai_automation_hero"
                     service="AI Automation"
                     submitLabel="See a demo on my data"
-                    trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                    trustText="Working software on your own data before you sign. Bhavesh, our founder, replies within one business day."
                   />
                   <p className="mt-3 max-w-xl font-fj-body text-sm leading-relaxed text-fj-neutral-600">
-                    Have a brief or a process doc? Attach it at step 2 and we scope each phase at a fixed price.
+                    Fixed price per phase, quoted in writing after a short call. Have a brief or a process doc? Attach it at step 2.
                   </p>
                 </div>
 
@@ -852,7 +852,7 @@ export default function UsAiAutomationPage() {
           headline="Tell us the one task you would automate first."
           sub="Send what starts it, which tools it touches and how often it happens. We reply with whether it needs AI at all, and what we would build."
           label="Talk to the founder"
-          note="Bhavesh replies within 24 hours."
+          note="Bhavesh replies within one business day."
         />
 
         {/* 9. WHAT IT COSTS IN THE MARKET */}

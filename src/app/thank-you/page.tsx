@@ -15,7 +15,7 @@ import ThankYouContent from './ThankYouContent'
  */
 export const metadata: Metadata = {
   title: 'Thank You | Your Request Reached FactoryJet',
-  description: 'Thanks for reaching out to FactoryJet. We review every request personally and reply within 24 hours.',
+  description: 'Thanks for reaching out to FactoryJet. We review every request personally and reply within one business day.',
   robots: {
     index: false,
     follow: true,

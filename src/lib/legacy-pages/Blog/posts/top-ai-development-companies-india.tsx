@@ -319,7 +319,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         Three columns: who, what its page says it does, and one detail it states.
       </p>
-      <div className="overflow-x-auto mb-8 not-prose">
+      <div className="overflow-x-auto mb-8 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -367,6 +367,12 @@ export const post: BlogPost = {
                   {a.source.replace('https://', '')}
                 </a>
               </p>
+              {a.name === 'FactoryJet' && (
+                <div className="mt-4 mb-2 not-prose">
+                  <p className="mb-3">Want FactoryJet to build it? See it working on your own data before you sign.</p>
+                  <a href="/ai-development" className="text-[#B23E13] underline font-semibold">Get an AI build plan</a>
+                </div>
+              )}
             </section>
           ))}
         </div>

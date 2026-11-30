@@ -940,7 +940,7 @@ export default function CrmAiAgentsAUPage() {
           items={FAQ_ITEMS}
           heading="CRM AI agents: questions Australian sales leaders ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ SOURCES → references ═══ */}
@@ -968,7 +968,7 @@ export default function CrmAiAgentsAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>See a CRM agent work on your own HubSpot or Salesforce records</h2>
               <p>
-                Send your name and work email, or your brief. The founder replies within 24 hours to book a short call
+                Send your name and work email, or your brief. The founder replies within one business day to book a short call
                 about your CRM, the first job and the systems around it, then sets up a demo on a masked sample of your
                 records.
               </p>

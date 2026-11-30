@@ -511,7 +511,7 @@ export default function AISchedulingAgentUSPage() {
         <Hero
           formSlot={<HeroInlineForm region="us" source="services_ai_agent_development_ai_scheduling_agent_hero"
             submitLabel="See a demo on my data"
-            trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+            trustText="Working software on your own data before you sign. Founder replies within one business day."
           />}
           eyebrow="AI SCHEDULING AGENT · USA."
           headline="AI That Books Demos, Showings, and Clinic Appointments by Text and Email, 24/7."
@@ -660,7 +660,7 @@ export default function AISchedulingAgentUSPage() {
           headline="Tell us how bookings work today"
           sub="Name the calendar or booking system you use, where requests come in (phone, web, email) and your rules for who can book what. We will tell you what it takes to build, and whether a tool you already pay for covers it."
           label="Tell us the workflow"
-          note="Bhavesh, our founder, reads every enquiry and usually replies within 2 to 3 hours."
+          note="Bhavesh, our founder, reads every enquiry and replies within one business day."
         />
 
         <ServiceExplanation

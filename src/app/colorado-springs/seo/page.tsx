@@ -333,12 +333,12 @@ const FAQ_ITEMS = [
   {
     category: 'process',
     question: 'Do I have to sign a long-term SEO contract?',
-    answer: 'No. FactoryJet has no long-term contract. Each change is quoted and approved before we start. Your Google Business Profile, pages, schema and content stay yours if you stop working with us. Founder Bhavesh Barot replies to new inquiries within 24 hours. FactoryJet was founded in 2014 and has worked with 500+ businesses, with 97% on-time delivery.',
+    answer: 'No. FactoryJet has no long-term contract. Each change is quoted and approved before we start. Your Google Business Profile, pages, schema and content stay yours if you stop working with us. Founder Bhavesh Barot replies to new inquiries within one business day. FactoryJet was founded in 2014 and has worked with 500+ businesses, with 97% on-time delivery.',
   },
   {
     category: 'process',
     question: 'Can local SEO work be done without meeting in person?',
-    answer: 'Yes. We work remotely with US clients and schedule calls in US business hours. You get video calls, shared documents and a written monthly report. Founder Bhavesh Barot replies within 24 hours. Local search work runs through your Google Business Profile, your site and online directories, so none of it needs a visit to your office.',
+    answer: 'Yes. We work remotely with US clients and schedule calls in US business hours. You get video calls, shared documents and a written monthly report. Founder Bhavesh Barot replies within one business day. Local search work runs through your Google Business Profile, your site and online directories, so none of it needs a visit to your office.',
   },
   {
     category: 'process',

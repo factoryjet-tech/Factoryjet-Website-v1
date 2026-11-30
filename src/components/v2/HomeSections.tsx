@@ -95,7 +95,7 @@ export default function HomeSections() {
                 formId="home-hero-form"
                 secondaryHref="#work"
                 secondaryLabel="See our work"
-                trustText="We reply within 24 hours. No sales pressure."
+                trustText="We reply within one business day. No sales pressure."
               />
               <aside className="hero-proof" aria-label="Selected FactoryJet clients and track record">
                 <p><strong>500+ businesses served</strong> across web, commerce and AI engagements.<ClutchRatingLink prefix=" " />.</p>
@@ -282,7 +282,7 @@ export default function HomeSections() {
             <div className="midband">
               <div>
                 <h3>Start With a Commerce Audit</h3>
-                <p>Send your store and the systems it should talk to. The founder replies within 24 hours.</p>
+                <p>Send your store and the systems it should talk to. The founder replies within one business day.</p>
               </div>
               <a className="btn btn-primary" href="#get-audit">Get a commerce audit</a>
             </div>
@@ -295,7 +295,7 @@ export default function HomeSections() {
             <div>
               <div className="eyebrow">Who You Work With</div>
               <h2>Bhavesh Barot, Founder</h2>
-              <p>FactoryJet has built websites, stores and software since 2014, for more than 500 businesses. Every enquiry goes to Bhavesh, who reads the brief and replies within 24 hours.</p>
+              <p>FactoryJet has built websites, stores and software since 2014, for more than 500 businesses. Every enquiry goes to Bhavesh, who reads the brief and replies within one business day.</p>
               <a className="founderlink" href="https://www.linkedin.com/in/bhavesh-ai-gtm-expert/" target="_blank" rel="noopener">Bhavesh on LinkedIn <span aria-hidden="true">↗</span></a>
             </div>
           </div>
@@ -344,7 +344,7 @@ export default function HomeSections() {
           <div className="wrap">
             <div>
               <h2>Tell Us What You Sell, and What It Should Connect To</h2>
-              <p>Send your store and your systems. The founder replies within 24 hours, and you get a fixed proposal for each phase before any work starts.</p>
+              <p>Send your store and your systems. The founder replies within one business day, and you get a fixed proposal for each phase before any work starts.</p>
             </div>
             <div className="finalcta-form" id="get-audit">
               <LeadFormInline
@@ -352,7 +352,7 @@ export default function HomeSections() {
                 region="us"
                 heading="Get a commerce audit"
                 headingAlign="left"
-                subheading="A few details so we can prepare. We reply within 24 hours."
+                subheading="A few details so we can prepare. We reply within one business day."
                 requireContactDetails
               />
             </div>

@@ -428,6 +428,12 @@ const renderFirms = (city: string): React.ReactNode =>
       <p className="text-sm text-gray-600">
         Source: <a href={c.source} className="text-[#B23E13] underline" rel="noopener" target={c.source.startsWith('https://factoryjet.com') ? undefined : '_blank'}>{c.source.replace('https://', '')}</a>
       </p>
+      {c.name.startsWith('FactoryJet') && (
+        <div className="my-5 not-prose">
+          <p className="mb-3">Want FactoryJet to do it? Get a written plan for your own business before you sign.</p>
+          <a href="/au/ai-consulting" className="inline-block rounded-lg bg-[#B23E13] px-5 py-3 font-semibold text-white">Get an AI consulting plan</a>
+        </div>
+      )}
     </section>
   ));
 

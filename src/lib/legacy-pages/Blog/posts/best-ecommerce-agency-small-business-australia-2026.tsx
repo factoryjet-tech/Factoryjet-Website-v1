@@ -256,6 +256,8 @@ export const post: BlogPost = {
       <p className="mb-4">For Sydney brands, our <a href="/au/sydney" className={linkCls}>Sydney page</a> covers ecommerce web development, Shopify Plus, migrations and B2B ordering.</p>
       <p className="mb-4"><strong>FactoryJet</strong> (that is us): our senior engineers work remotely in Australian business hours, so we fit buyers in Melbourne, Sydney or anywhere else in Australia. A registered Shopify Partner, strongest on Xero, MYOB and ERP integrations, migrations and B2B. We stay on to support the store after launch, and you own the code and every account. A Shopify build does not need anyone on site. What matters is live stores in your category and who answers when an app update breaks the cart.</p>
       <p className="mb-4">For how we build Shopify stores for Australian brands, see our <a href="/au/shopify-development" className={linkCls}>Shopify development service in Australia</a>. If your store already exists and the problem is rankings, our <a href="/au/ecommerce-seo" className={linkCls}>ecommerce and Shopify SEO service</a> covers collection pages, product data and migrations.</p>
+      <p className="mb-2">Want FactoryJet to build it? See a working draft on your own store before you sign.</p>
+      <p className="mb-4 font-semibold"><a href="/au/shopify-development" className={linkCls}>Get a Shopify build plan</a></p>
 
 
       <h2 className="text-2xl font-bold mt-8 mb-4">Maintenance and Security Requirements for Australian E-Commerce Sites</h2>

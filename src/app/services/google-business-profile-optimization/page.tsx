@@ -629,7 +629,7 @@ export default function GoogleBusinessProfileOptimizationPage() {
                     source="services_google_business_profile_optimization_hero"
                     service="Google Business Profile Optimization"
                     submitLabel="Audit my profile"
-                    trustText="Send your business name and city. The founder reviews your profile and replies within 24 hours."
+                    trustText="Send your business name and city. The founder reviews your profile and replies within one business day."
                   />
                 </div>
 

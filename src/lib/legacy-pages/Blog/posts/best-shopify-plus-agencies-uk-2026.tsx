@@ -587,7 +587,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         Scan this first. Find the rows that match your size, your sector and where you are, then read those profiles in full.
       </p>
-      <div className="overflow-x-auto mb-8 not-prose">
+      <div className="overflow-x-auto mb-8 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -655,6 +655,12 @@ export const post: BlogPost = {
               <p className="text-sm text-gray-600">
                 Source, read 11 October 2026: <a href={a.source} className="text-[#B23E13] underline" rel="noopener" target={a.source.startsWith('https://factoryjet.com') ? undefined : '_blank'}>{a.source.replace('https://', '')}</a>
               </p>
+              {a.name === 'FactoryJet (that is us)' && (
+                <div className="mt-4 mb-2 not-prose">
+                  <p className="mb-3">Want FactoryJet to build it? See a working draft on your own store before you sign.</p>
+                  <a href="/uk/shopify-plus" className="inline-block rounded-lg bg-[#B23E13] px-5 py-3 font-semibold text-white">Get a Shopify Plus build plan</a>
+                </div>
+              )}
               {a.name === 'Onstate' && (
                 <figure className="my-8 not-prose">
                   <img
@@ -718,7 +724,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         Buyers ask by city, so here is the same list by place. The right-hand column shows every Platinum and Premier Partner that Shopify&rsquo;s directory listed in that town on 11 October 2026, including firms we have not profiled.
       </p>
-      <div className="overflow-x-auto mb-4 not-prose">
+      <div className="overflow-x-auto mb-4 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -751,7 +757,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         This is every UK firm at the top two tiers in Shopify&rsquo;s directory on 11 October 2026, with the town each profile gives. Each name links to its directory profile, where you can read the reviews Shopify shows.
       </p>
-      <div className="overflow-x-auto mb-4 not-prose">
+      <div className="overflow-x-auto mb-4 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -784,7 +790,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         Most quote after a call. On the pages we read on 11 October 2026, four of the other 14 firms show some kind of price signal. These are each firm&rsquo;s own figures. They are not FactoryJet prices and they are not a market survey.
       </p>
-      <div className="overflow-x-auto mb-4 not-prose">
+      <div className="overflow-x-auto mb-4 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -819,7 +825,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         The agency question often hides a plan question. Here is Shopify&rsquo;s own comparison for the UK, copied on 11 October 2026 from its <a href="https://www.shopify.com/uk/pricing" className="text-[#B23E13] underline" rel="noopener" target="_blank">pricing page</a> and its <a href="https://www.shopify.com/uk/plus/pricing" className="text-[#B23E13] underline" rel="noopener" target="_blank">Plus pricing page</a>. Advanced is the plan directly below Plus.
       </p>
-      <div className="overflow-x-auto mb-4 not-prose">
+      <div className="overflow-x-auto mb-4 not-prose max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="bg-gray-800 text-white">

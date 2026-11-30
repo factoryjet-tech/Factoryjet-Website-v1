@@ -6,7 +6,8 @@
  * Changes from v2 (2026-05-30, conversion-recovery rebuild — form was at 91%
  * abandonment in GA4: 22 form_start → 2 form_submit):
  *   - 2 steps instead of 3. Step 1: service selection. Step 2: contact + submit.
- *   - Only Name + Email are required. Phone, Company, Message are OPTIONAL.
+ *   - Only Name + Email were required (13 Nov added intent and website, see below).
+ *     Phone, Company, Message are OPTIONAL.
  *   - Budget question removed entirely (qualify on the call).
  *   - No visible CAPTCHA / no blocked submit: Cloudflare Turnstile runs in
  *     `appearance: 'interaction-only'` mode (invisible unless a challenge is
@@ -529,7 +530,7 @@ const ContactFormModal: React.FC = () => {
           </label>
           <textarea
             id={`${formId}-message`} name="message" value={formData.message} onChange={handleInputChange}
-            placeholder="A sentence about your project, timeline, or goals…"
+            placeholder="Example: We sell on Shopify and use QuickBooks. We want orders to sync without retyping."
             rows={3}
             className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[#F05A28] focus:ring-2 focus:ring-orange-100 outline-none transition-all text-base resize-none"
           />
@@ -572,7 +573,7 @@ const ContactFormModal: React.FC = () => {
           )}
         </button>
       </div>
-      <p className="text-center text-xs text-slate-500">We reply within 24 hours. No spam, no obligation.</p>
+      <p className="text-center text-xs text-slate-500">We reply within one business day. No spam, no obligation.</p>
     </div>
   );
 
@@ -601,7 +602,7 @@ const ContactFormModal: React.FC = () => {
 
       <h3 className="text-2xl font-bold text-[#0A0F1C] mb-2">You&rsquo;re in!</h3>
       <p className="text-slate-500 text-sm mb-6 max-w-xs mx-auto">
-        Bhavesh reviews your request himself and replies within 24 hours, often the same day.
+        Bhavesh, our founder, reads your request himself and replies within one business day with next steps and, after a short call, a fixed price in writing.
       </p>
 
       {/* Divider */}

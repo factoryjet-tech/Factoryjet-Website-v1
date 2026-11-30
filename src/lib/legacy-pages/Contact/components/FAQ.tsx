@@ -5,7 +5,7 @@ import { AccordionItem } from '../data.types';
 
 // Group 1: General & First Steps
 const GENERAL_FAQS: AccordionItem[] = [
-  { question: "How quickly will I hear back after contacting you?", answer: "We take speed seriously. You'll hear back within 2 business hours for form submissions and emails. If you WhatsApp us during business hours, expect a reply within 30 minutes. Call us? We pick up immediately." },
+  { question: "How quickly will I hear back after contacting you?", answer: "Bhavesh, our founder, reads every form and email himself and replies within one business day with next steps and, after a short call, a fixed price in writing." },
   { question: "Is the initial consultation really free?", answer: "Yes, 100% free. It's a 30-minute discovery call with zero obligation. We want to see if we're a good fit for you, and vice versa. Even if we don't work together, you'll walk away with actionable advice." },
   { question: "What actually happens during the free consultation?", answer: "We cut the fluff. We discuss your business goals, current challenges, and technical needs. Then, we provide honest recommendations and outline potential solutions. No hard sales pitch, just consulting." },
   { question: "Will I be speaking with a salesperson?", answer: "Nope. You'll speak with an expert who actually understands the tech\u2014a developer, senior marketer, or digital consultant. We believe in expert-to-expert communication, not scripted sales calls." },

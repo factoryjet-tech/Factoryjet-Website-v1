@@ -919,7 +919,7 @@ export default function BrisbanePage() {
           items={FAQ_ITEMS}
           heading="Web design and SEO in Brisbane: questions businesses actually ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ SOURCES → references ═══ */}

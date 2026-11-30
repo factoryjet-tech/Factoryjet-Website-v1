@@ -142,7 +142,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   { category: 'agency', question: 'Which size of brand do you work with?',
     answer: 'Established Australian brands and distributors with a catalogue already selling elsewhere: on their own Shopify or WooCommerce store, through wholesale, or in retail. Typical buyers are adding Amazon.com.au as a channel, fixing an account that grew messy, or connecting Amazon to stock and accounting systems. Our first phase is usually an audit and a connected catalogue.' },
   { category: 'agency', question: 'How do we get started?',
-    answer: 'Use the form on this page with your name and work email, or attach a brief. Within 24 hours the founder, Bhavesh Barot, writes back to set up a call on your catalogue and your stack. Before you sign, we show you work on your own data, such as rewritten listings for a few top products or a stock feed running on a copy, so you can judge us on output.' },
+    answer: 'Use the form on this page with your name and work email, or attach a brief. Within one business day the founder, Bhavesh Barot, writes back to set up a call on your catalogue and your stack. Before you sign, we show you work on your own data, such as rewritten listings for a few top products or a stock feed running on a copy, so you can judge us on output.' },
 ];
 
 /* ─── JSON-LD ────────────────────────────────────────────────────── */
@@ -828,7 +828,7 @@ export default function AmazonAgencyAUPage() {
           items={FAQ_ITEMS}
           heading="Amazon Australia questions Australian brands ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ SOURCES → references ═══ */}
@@ -854,7 +854,7 @@ export default function AmazonAgencyAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>Make Amazon.com.au a channel your back office can see</h2>
               <p>
-                Leave your name and work email. Within 24 hours the founder writes back to arrange a call on your
+                Leave your name and work email. Within one business day the founder writes back to arrange a call on your
                 products and the systems you run. No spam, no obligation.
               </p>
             </div>

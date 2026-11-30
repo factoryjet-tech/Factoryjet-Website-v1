@@ -33,7 +33,7 @@ export default function ContactMethods() {
           Other ways to reach us
         </h2>
         <p className="mx-auto mt-2 max-w-xl text-center text-slate-500">
-          Use whichever is easiest for you. Bhavesh replies to every email within 24 hours.
+          Use whichever is easiest for you. Bhavesh replies to every email within one business day.
         </p>
 
         <div className="mt-9 grid grid-cols-1 gap-5 md:grid-cols-2">

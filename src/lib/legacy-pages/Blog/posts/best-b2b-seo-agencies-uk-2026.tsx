@@ -554,6 +554,14 @@ export const post: BlogPost = {
                   {a.source.replace('https://', '')}
                 </a>
               </p>
+              {a.name.startsWith('FactoryJet') && (
+                <div className="mt-4">
+                  <p className="mb-3">Want FactoryJet to do it? Get a written plan for your own site before you sign.</p>
+                  <a href="/uk/seo" className="inline-block bg-[#B23E13] text-white px-5 py-2 rounded font-semibold hover:bg-[#9A3510] transition-colors">
+                    Get a B2B SEO plan
+                  </a>
+                </div>
+              )}
               {a.name === 'Whitehat SEO' && (
                 <div className="bg-orange-50 border border-orange-200 p-5 rounded-lg my-8 not-prose">
                   <p className="font-semibold text-orange-900 mb-2">Our free audit checks your site against twelve points</p>

@@ -105,7 +105,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'access', question: 'Do you audit sites outside the UK?',
     answer: 'Yes, though this page is written for UK businesses. If you are trading into the UK from elsewhere, or out of the UK into other markets, say so on the first call, because the checks change: hreflang, currency and address signals, and which version of Google we test against all shift.' },
   { category: 'access', question: 'How quickly can you start?',
-    answer: 'Usually within a few days of the first call. The founder replies to enquiries within 24 hours to book that call, and for most sites we begin the technical, content, backlink, and AI-visibility checks straight after it. Larger sites and busier weeks stretch that a little, and we tell you the honest date rather than an optimistic one.' },
+    answer: 'Usually within a few days of the first call. The founder replies to enquiries within one business day to book that call, and for most sites we begin the technical, content, backlink, and AI-visibility checks straight after it. Larger sites and busier weeks stretch that a little, and we tell you the honest date rather than an optimistic one.' },
 
   // ── Results & working with us ──
   { category: 'results', question: 'Do I get a written report, or just a call?',
@@ -121,7 +121,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'results', question: 'Do you offer ongoing SEO after the audit?',
     answer: 'We can, if it makes sense for what the audit found. Some businesses only need the fixes done once and are set for a year. Others have gaps that take sustained content and authority work to close properly. We scope that separately and only after you have seen the findings, never as a condition of getting the audit itself.' },
   { category: 'results', question: 'How do we get started?',
-    answer: 'Send your name and work email through the form on this page. The founder replies within 24 hours to book the audit call, where we agree what to look at and, for most sites, run the technical, content, backlink, and AI-visibility checks straight away. You get the findings and a plain walkthrough call after that, with no obligation attached.' },
+    answer: 'Send your name and work email through the form on this page. The founder replies within one business day to book the audit call, where we agree what to look at and, for most sites, run the technical, content, backlink, and AI-visibility checks straight away. You get the findings and a plain walkthrough call after that, with no obligation attached.' },
 ];
 
 /* ─── Where the audit request comes from: every UK page that links here ── */
@@ -864,7 +864,7 @@ export default function SeoAuditUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -937,7 +937,7 @@ export default function SeoAuditUKPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>Find out what is actually holding your rankings back</h2>
             <p className="mt-4">
-              Send your name and work email. The founder replies within 24 hours to book your free SEO audit:
+              Send your name and work email. The founder replies within one business day to book your free SEO audit:
               technical health, content, backlinks, and whether ChatGPT, Gemini, and Google AI Overviews mention
               your business today. No obligation, and no automated report dump.
             </p>

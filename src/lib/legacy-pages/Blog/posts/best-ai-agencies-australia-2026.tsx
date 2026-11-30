@@ -452,6 +452,12 @@ export const post: BlogPost = {
           <p className="text-sm text-gray-600">
             Source: <a href={a.source} className="text-[#B23E13] underline" rel="noopener" target={a.source.startsWith('https://factoryjet.com') ? undefined : '_blank'}>{a.source.replace('https://', '')}</a>
           </p>
+          {a.name.startsWith('FactoryJet') && (
+            <div className="my-5 not-prose">
+              <p className="mb-3">Want FactoryJet to build it? See the agent working on your own data before you sign.</p>
+              <a href="/au/ai-agents" className="inline-block rounded-lg bg-[#B23E13] px-5 py-3 font-semibold text-white">Get an AI agent build plan</a>
+            </div>
+          )}
           {a.name === 'IOTAI' && (
             <figure className="my-8 not-prose">
               <img

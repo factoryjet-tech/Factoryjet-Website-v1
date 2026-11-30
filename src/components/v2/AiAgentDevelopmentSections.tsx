@@ -58,7 +58,7 @@ const SUMMARY = [
   { k: 'How it is priced', v: 'One fixed price per phase, in writing, paid at milestones. You decide on each next phase after seeing the last one work.' },
   { k: 'What you own', v: 'The code and the repository from day one. AI and hosting can run in your own accounts, at cost.' },
   { k: 'After launch', v: 'Defects fixed inside the build price for an agreed cover period. Support is optional, with no monthly minimum.' },
-  { k: 'Who you deal with', v: 'Bhavesh Barot, founder of FactoryJet. He replies within 24 hours.' },
+  { k: 'Who you deal with', v: 'Bhavesh Barot, founder of FactoryJet. He replies within one business day.' },
 ];
 
 const SUMMARY_MAILTO = `mailto:?subject=${encodeURIComponent('AI agent project: FactoryJet summary')}&body=${encodeURIComponent(
@@ -412,7 +412,7 @@ function TellUsTheWorkflow() {
             <li><strong style={{ color: 'var(--ink)' }}>Which systems does it touch?</strong> For example NetSuite, Shopify, HubSpot or Zendesk.</li>
             <li><strong style={{ color: 'var(--ink)' }}>How often does it happen, and who does it today?</strong> A rough weekly count is enough.</li>
           </ol>
-          <p style={{ marginTop: 18, fontSize: 14 }}>Bhavesh, our founder, reads every enquiry and usually replies within 2 to 3 hours.</p>
+          <p style={{ marginTop: 18, fontSize: 14 }}>Bhavesh, our founder, reads every enquiry and replies within one business day.</p>
         </div>
         <div className="finalcta-form">
           <HeroInlineForm
@@ -420,7 +420,7 @@ function TellUsTheWorkflow() {
             source="services_ai_agent_development_tell_us"
             service="AI Agent Development"
             submitLabel="See a demo on my data"
-            trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+            trustText="Working software on your own data before you sign. Founder replies within one business day."
           />
         </div>
       </div>
@@ -966,7 +966,7 @@ export default function AiAgentDevelopmentSections() {
           <div className="wrap">
             <div>
               <h2>Tell Us the Workflow, We'll Tell You the Truth</h2>
-              <p>Tell us the workflow you want an agent to run and the systems it touches. We&apos;ll tell you honestly whether that&apos;s a build, a buy, or something in between, before you spend anything. Bhavesh, our founder, reads every enquiry and usually replies within 2 to 3 hours.</p>
+              <p>Tell us the workflow you want an agent to run and the systems it touches. We&apos;ll tell you honestly whether that&apos;s a build, a buy, or something in between, before you spend anything. Bhavesh, our founder, reads every enquiry and replies within one business day.</p>
             </div>
             <div className="finalcta-form">
               <HeroInlineForm
@@ -974,7 +974,7 @@ export default function AiAgentDevelopmentSections() {
                 source="services_ai_agent_development_final"
                 service="AI Agent Development"
                 submitLabel="See a demo on my data"
-                trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                trustText="Working software on your own data before you sign. Founder replies within one business day."
               />
             </div>
           </div>

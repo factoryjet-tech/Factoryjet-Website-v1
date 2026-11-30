@@ -221,7 +221,7 @@ const ROADMAP_STEPS = [
     phase: 'Phase 04',
     title: 'Day 7: Launch and handover',
     desc: 'We point your domain at the new site, test every form on real phones and hand over the code. Later changes are quoted and approved one at a time.',
-    deliverables: ['Domain connected, forms tested', 'Code and logins handed to you', 'Founder reply within 24 hours'],
+    deliverables: ['Domain connected, forms tested', 'Code and logins handed to you', 'Founder reply within one business day'],
   },
 ];
 
@@ -295,7 +295,7 @@ const FAQ_ITEMS = [
   {
     category: 'process',
     question: 'What help do I get when my website launches?',
-    answer: 'On launch day we connect your domain, test every form on real phones and hand you the code and all logins. After that, founder Bhavesh Barot replies to questions within 24 hours. Any fix or new page is quoted and approved before work starts, so nothing gets billed by surprise. You own the code, so you are free to hand it to another developer at any point.',
+    answer: 'On launch day we connect your domain, test every form on real phones and hand you the code and all logins. After that, founder Bhavesh Barot replies to questions within one business day. Any fix or new page is quoted and approved before work starts, so nothing gets billed by surprise. You own the code, so you are free to hand it to another developer at any point.',
   },
   {
     category: 'process',
@@ -355,7 +355,7 @@ const FAQ_ITEMS = [
   {
     category: 'local',
     question: 'How do you work with Raleigh clients?',
-    answer: 'By video call and a shared draft. FactoryJet works remotely with US clients and schedules calls in US business hours. Founder Bhavesh Barot replies within 24 hours. Raleigh, Durham, Cary and Chapel Hill clients work with us the same way: a video scoping call, a clickable draft on a private link and written approvals for each change. FactoryJet was founded in 2014 and has worked with 500+ businesses, with 97% of projects delivered on time.',
+    answer: 'By video call and a shared draft. FactoryJet works remotely with US clients and schedules calls in US business hours. Founder Bhavesh Barot replies within one business day. Raleigh, Durham, Cary and Chapel Hill clients work with us the same way: a video scoping call, a clickable draft on a private link and written approvals for each change. FactoryJet was founded in 2014 and has worked with 500+ businesses, with 97% of projects delivered on time.',
   },
   {
     category: 'ai',

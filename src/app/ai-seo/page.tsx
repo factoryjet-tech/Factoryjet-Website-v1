@@ -666,7 +666,7 @@ export default function AiSeoIndiaPage() {
         <FAQ
           eyebrow="QUESTIONS, ANSWERED SIMPLY"
           headline="AI SEO FAQ for India: your questions about AI SEO, GEO and AEO, answered simply"
-          lead="If your question is not below, email connect@factoryjet.com and you will usually hear back the same day."
+          lead="If your question is not below, email connect@factoryjet.com and you will usually hear back within one business day."
           categories={FAQ_CATEGORIES}
           items={FAQ_ITEMS}
         />

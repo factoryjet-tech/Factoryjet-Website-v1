@@ -1264,7 +1264,7 @@ export default function EcommerceAiAgentsPage() {
                     source="services_ecommerce_ai_agents_hero"
                     service="Ecommerce AI Agents"
                     submitLabel="See a demo on my data"
-            trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+            trustText="Working software on your own data before you sign. Founder replies within one business day."
           />
                 </div>
 

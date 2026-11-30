@@ -571,7 +571,7 @@ export default function FinancialServicesAiAgentsPage() {
                     source="services_financial_services_ai_agents_hero"
                     service="Financial Services AI Agents"
                     submitLabel="See a demo on my data"
-                    trustText="See it run on your own data before any contract. The founder replies within 24 hours."
+                    trustText="See it run on your own data before any contract. The founder replies within one business day."
                   />
                 </div>
 

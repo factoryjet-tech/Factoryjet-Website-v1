@@ -274,8 +274,17 @@ export const post: BlogPost = {
       <h2 className="text-2xl font-bold mt-8 mb-4">The 12 best AI SEO agencies in the USA, reviewed</h2>
 
       <h3 className="text-xl font-bold mt-6 mb-3">1. FactoryJet: best for small and mid-sized US businesses (disclosure: this is us)</h3>
-      <p className="mb-4">FactoryJet was founded in 2014 and has served 500+ businesses.<ClutchRatingLink prefix=" " />. Our AI SEO retainer is month-to-month and covers ChatGPT, Perplexity, Claude, Gemini and Google AI Overviews, with citations per engine and Google rankings in every monthly report. Founder Bhavesh Barot reads every enquiry and usually replies within 2 to 3 hours. For online stores, we are a registered Shopify Partner.</p>
+      <p className="mb-4">FactoryJet was founded in 2014 and has served 500+ businesses.<ClutchRatingLink prefix=" " />. Our AI SEO retainer is month-to-month and covers ChatGPT, Perplexity, Claude, Gemini and Google AI Overviews, with citations per engine and Google rankings in every monthly report. Founder Bhavesh Barot reads every enquiry and replies within one business day. For online stores, we are a registered Shopify Partner.</p>
       <p className="mb-4"><strong>Where others beat us:</strong> authority and scale. We had 63 referring domains when we measured on 17 Aug 2026, and most of those are scraper sites we never earned. Our average Google position for ai seo agency was around 62 in September 2026. If you want a large account team and a long bench of public case studies, iPullRank, Seer Interactive or WebFX is a better fit. <a href="/services/ai-seo" className="text-[#B23E13] underline">See our AI SEO service.</a></p>
+      <p className="mb-3">Want FactoryJet to do it? Get a written plan for your own site before you sign.</p>
+      <p className="mb-4">
+        <a
+          href="/services/ai-seo"
+          className="inline-flex items-center rounded-lg bg-[#B23E13] px-6 py-3 font-semibold text-white hover:bg-[#8F3210]"
+        >
+          Get an AI SEO plan
+        </a>
+      </p>
 
       <h3 className="text-xl font-bold mt-6 mb-3">2. iPullRank: best for enterprise technical depth</h3>
       <p className="mb-4">iPullRank calls itself an enterprise and mid-market AI search agency. It was founded by Mike King, whom its site notes was named Search Engine Land&apos;s Marketer of the Year. Its services menu lists Relevance Engineering, generative engine optimization, AI search strategy, technical SEO and content engineering, and it publishes The AI Search Manual, a guide to how AI search picks sources. Its homepage carries a testimonial from an American Express digital strategy manager. It appears on four of the five page-one lists we read.</p>
@@ -435,7 +444,7 @@ export const post: BlogPost = {
         <p className="text-gray-700 text-base leading-relaxed mb-6">
           Our US AI SEO retainer covers ChatGPT, Perplexity, Claude, Gemini and Google AI
           Overviews, with citations per engine in every monthly report and no annual lock-in.
-          Founder Bhavesh Barot reads every enquiry and usually replies within 2 to 3 hours.
+          Founder Bhavesh Barot reads every enquiry and replies within one business day.
         </p>
         <div className="flex flex-wrap items-center gap-3">
           <a

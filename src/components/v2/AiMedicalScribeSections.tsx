@@ -239,7 +239,7 @@ export default function AiMedicalScribeSections() {
                 source="us_ai_medical_scribe_hero"
                 region="us"
                 submitLabel="See it draft one of my notes"
-                trustText="Demo on a sample or de-identified visit before you sign. Founder replies within 24 hours."
+                trustText="Demo on a sample or de-identified visit before you sign. Founder replies within one business day."
               />
               <p className="hero-alt">Need an AI that answers the phone and books visits? See <a href="/services/healthcare-ai-agents">healthcare AI agents</a>.</p>
             </div>

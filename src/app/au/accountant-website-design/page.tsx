@@ -949,7 +949,7 @@ export default function AccountantWebsiteDesignAUPage() {
           items={FAQ_ITEMS}
           heading="Accountant website and SEO questions Australian firms actually ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light) ═══ */}
@@ -959,7 +959,7 @@ export default function AccountantWebsiteDesignAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>A website your next client can check, trust and book from</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to book a short call about your
+                Send your name and work email. The founder replies within one business day to book a short call about your
                 firm, the clients you want more of, and whether you need a new site, better SEO or help with tax season
                 admin. No spam, no obligation.
               </p>

@@ -310,7 +310,7 @@ export default function B2BEcommercePage() {
                   buyers self-serve, your team stops re-keying orders.
                 </p>
                 <HeroInlineForm source="us_b2b_hero" region="us" submitLabel="See a draft of my store"
-            trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+            trustText="Working software on your own data before you sign. Founder replies within one business day."
           />
               </div>
               <div className="pp-stage" role="img" aria-label="A B2B storefront showing per-account price tiers, net terms, and a trade portal.">
@@ -659,7 +659,7 @@ export default function B2BEcommercePage() {
           headline="Ordering still living in emails and spreadsheets?"
           sub="Tell us your catalog size, ERP, and customer pricing rules. We will map how a unified portal replaces manual order entry."
           label="Talk to the founder"
-          note="Working software on your own data before you sign. Founder replies within 24 hours."
+          note="Working software on your own data before you sign. Founder replies within one business day."
         />
 
         {/* ── How to choose ── */}

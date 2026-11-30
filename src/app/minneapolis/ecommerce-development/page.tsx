@@ -497,7 +497,7 @@ export default function MinneapolisEcommercePage() {
                   formId="minneapolis-ecom-hero-form"
                   secondaryHref="#mpls-ecom-districts"
                   secondaryLabel="Explore Twin Cities Corridors ↓"
-                  trustText="Founder usually replies within 2 to 3 hours. You see a working draft of your store before you sign."
+                  trustText="Founder replies within one business day. You see a working draft of your store before you sign."
                 />
               </div>
 

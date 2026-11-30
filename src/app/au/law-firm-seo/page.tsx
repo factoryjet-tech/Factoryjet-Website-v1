@@ -1106,7 +1106,7 @@ export default function LawFirmSeoAUPage() {
           items={FAQ_ITEMS}
           heading="Law firm SEO questions Australian lawyers actually ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light) ═══ */}
@@ -1116,7 +1116,7 @@ export default function LawFirmSeoAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>More of the right enquiries, from pages your solicitors are proud to sign</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to book a short call about your
+                Send your name and work email. The founder replies within one business day to book a short call about your
                 practice areas, your offices and what your website is missing. No spam, no obligation.
               </p>
             </div>

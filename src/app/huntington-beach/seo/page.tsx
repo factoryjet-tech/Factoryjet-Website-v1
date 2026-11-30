@@ -322,7 +322,7 @@ const FAQ_ITEMS = [
   {
     category: 'hiring',
     question: 'Who is FactoryJet, and how do we work together?',
-    answer: 'FactoryJet was founded in 2014 and has worked with 500+ businesses, with 97% on-time delivery. We work remotely with US clients and schedule calls in US business hours. Founder Bhavesh Barot replies to new inquiries within 24 hours. We also do white-label work for agencies. You get one written plan, and you approve each change before it goes live.',
+    answer: 'FactoryJet was founded in 2014 and has worked with 500+ businesses, with 97% on-time delivery. We work remotely with US clients and schedule calls in US business hours. Founder Bhavesh Barot replies to new inquiries within one business day. We also do white-label work for agencies. You get one written plan, and you approve each change before it goes live.',
   },
   {
     category: 'ai',

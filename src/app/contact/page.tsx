@@ -8,7 +8,7 @@ import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 export const metadata: Metadata = {
   title: 'Contact FactoryJet | Ecommerce Development and AI Agents',
   description:
-    'Contact FactoryJet about an online store, an AI agent, a website or AI search. Send the form or book a free 30-minute call. Bhavesh replies within 24 hours.',
+    'Contact FactoryJet about an online store, an AI agent, a website or AI search. Send the form or book a free 30-minute call. Bhavesh replies within one business day.',
   authors: [{ name: 'FactoryJet' }],
   robots: {
     index: true,
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     siteName: 'FactoryJet',
     title: 'Contact FactoryJet | Ecommerce Development and AI Agents',
     description:
-      'Tell FactoryJet about your online store, AI agent, website or AI search project. Bhavesh Barot, the founder, replies within 24 hours.',
+      'Tell FactoryJet about your online store, AI agent, website or AI search project. Bhavesh Barot, the founder, replies within one business day.',
     url: 'https://factoryjet.com/contact',
     images: [
       {
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Contact FactoryJet | Ecommerce Development and AI Agents',
     description:
-      'Tell FactoryJet about your online store, AI agent, website or AI search project. Bhavesh replies within 24 hours.',
+      'Tell FactoryJet about your online store, AI agent, website or AI search project. Bhavesh replies within one business day.',
     images: ['https://factoryjet.com/og-default.png'],
   },
   alternates: {

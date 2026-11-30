@@ -702,7 +702,7 @@ export default function ShopifyHubSpotIntegrationPage() {
                     source="services_shopify_hubspot_integration_hero"
                     service="Shopify HubSpot Integration"
                     submitLabel="Scope my integration"
-                    trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                    trustText="Working software on your own data before you sign. Founder replies within one business day."
                   />
                 </div>
 
@@ -890,7 +890,7 @@ export default function ShopifyHubSpotIntegrationPage() {
           headline="Send us your brief or RFP. We will mark which gaps are real."
           sub="Tell us your Shopify plan, your HubSpot hubs and what your team needs to see. We reply with what the native app already covers, what needs building, and a fixed quote for that part only."
           label="Send my brief"
-          note="Upload a PDF or Word brief in the next step. Bhavesh replies within 24 hours."
+          note="Upload a PDF or Word brief in the next step. Bhavesh replies within one business day."
         />
 
         {/* 4b. MARKET COST RANGES. Sourced, never FactoryJet prices. */}

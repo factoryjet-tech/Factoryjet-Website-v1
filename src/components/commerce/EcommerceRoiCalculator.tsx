@@ -3,7 +3,7 @@
 import React, { useState, useId } from 'react';
 import { ShoppingBag, Sparkles, CheckCircle2, ArrowRight, ShieldCheck, TrendingUp, DollarSign, Layers, Gauge } from 'lucide-react';
 import { useContactModal } from '@/context/ContactModalContext';
-import { submitLead } from '@/utils/submitLead';
+import { submitCalculatorLead, CalculatorSubmitError } from '@/components/commerce/calculatorLead';
 
 interface EcommerceRoiCalculatorProps {
   className?: string;
@@ -63,6 +63,7 @@ export default function EcommerceRoiCalculator({
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
+  const [submitFailed, setSubmitFailed] = useState(false);
 
   const revenueSliderId = useId();
   const aovSliderId = useId();
@@ -100,6 +101,7 @@ export default function EcommerceRoiCalculator({
 
     setIsSubmitting(true);
     setErrorMsg('');
+    setSubmitFailed(false);
 
     try {
       if (typeof window !== 'undefined' && (window as unknown as { dataLayer?: Array<Record<string, unknown>> }).dataLayer) {
@@ -115,7 +117,7 @@ export default function EcommerceRoiCalculator({
         });
       }
 
-      await submitLead({
+      const saved = await submitCalculatorLead({
         name: fullName,
         email,
         company: storeUrl,
@@ -125,9 +127,10 @@ export default function EcommerceRoiCalculator({
         region: 'us',
       });
 
-      setIsSubmitted(true);
+      if (saved) setIsSubmitted(true);
+      else setSubmitFailed(true);
     } catch {
-      setIsSubmitted(true);
+      setSubmitFailed(true);
     } finally {
       setIsSubmitting(false);
     }
@@ -399,6 +402,7 @@ export default function EcommerceRoiCalculator({
                 />
 
                 {errorMsg && <div className="text-[11px] text-red-600">{errorMsg}</div>}
+                {submitFailed && <CalculatorSubmitError className="text-[11px] text-red-600" />}
 
                 <button
                   type="submit"

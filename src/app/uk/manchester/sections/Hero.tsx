@@ -1,5 +1,6 @@
 import Image from "next/image";
-import UkAuditButton from "@/app/uk/sections/UkAuditButton";
+import HeroInlineForm from "@/components/HeroInlineForm";
+import ClutchRatingLink from "@/components/v2/ClutchRatingLink";
 
 /*
  * Hero. Light by house rule: cream ground, ink type, image carried in a card on
@@ -13,15 +14,14 @@ import UkAuditButton from "@/app/uk/sections/UkAuditButton";
  */
 
 const TRUST = [
-  "Fixed-price milestones, no day rates",
-  "Reply within 4 business hours",
+  "No day rates",
   "You keep the code, content and data",
 ];
 
 export default function Hero() {
   // 2026-09-26 (perf): server component. The GSAP fade-up on the eyebrow, H1,
   // subhead (the LCP text), CTAs and trust bar was removed, so they paint in their
-  // final state with the HTML. Only the audit button hydrates, via UkAuditButton.
+  // final state with the HTML. Only the inline form hydrates.
 
   return (
     <section id="hero" className="bg-fj-cream pb-14 pt-8 md:pb-20 md:pt-10">
@@ -51,14 +51,18 @@ export default function Hero() {
               mentions that hold a position. You keep the code, the content and the data.
             </p>
 
-            <div className="mt-7 flex flex-wrap items-center gap-4">
-              <UkAuditButton
-                trackName="get_free_site_review"
-                location="manchester_hero"
-                className="rounded-full bg-[#F05A28] px-6 py-3 text-lg font-semibold text-white transition-opacity hover:opacity-90"
-              >
-                Get a free site review
-              </UkAuditButton>
+            {/* 2026-11-30 (fix 8): the only inline form used to sit at 95% of a
+                45,000 px phone page; the hero button opened a modal. The form now
+                sits here, in the first phone screens, with the price terms and the
+                Clutch rating beside it (fixes 2 and 5). */}
+            <div className="max-w-[540px]">
+              <HeroInlineForm region="uk" source="uk_manchester_hero" submitLabel="Get a free site review" />
+              <p className="mt-3 font-fj-body text-sm font-semibold text-fj-ink">
+                Fixed price per phase, quoted in writing after a short call.
+              </p>
+              <p className="mt-1 font-fj-body text-sm text-fj-neutral-600">
+                <ClutchRatingLink prefix="" />
+              </p>
             </div>
 
             <ul

@@ -555,7 +555,7 @@ export default function KoreanBeautyBrandsShopifyPage() {
                 region="us"
                 source="us_services_shopify_korean_beauty_hero"
                 submitLabel="See a draft of my store"
-                trustText="A working draft built with your own products before you sign. Founder replies within 24 hours."
+                trustText="A working draft built with your own products before you sign. Founder replies within one business day."
               />
             }
             eyebrow="SHOPIFY DEVELOPMENT · KOREAN BEAUTY BRANDS"
@@ -728,7 +728,7 @@ export default function KoreanBeautyBrandsShopifyPage() {
           headline="See your products in a US store before you sign"
           sub="Send us your best-selling products. We build a working draft of the US store with them, in English, with a US checkout, and walk you through it on a call."
           label="See a draft of my store"
-          note="Bhavesh, our founder, reads every request and replies within 24 hours."
+          note="Bhavesh, our founder, reads every request and replies within one business day."
         />
 
         {/* ── 5. AMAZON VS SHOPIFY ──────────────────────────────────────── */}

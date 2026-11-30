@@ -1325,7 +1325,7 @@ export default function SalesOrderAutomationAiAgentsPage() {
                     source="services_sales_order_automation_ai_agents_hero"
                     service="Sales and Purchase Order Automation"
                     submitLabel="See a demo on my data"
-            trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+            trustText="Working software on your own data before you sign. Founder replies within one business day."
           />
                 </div>
 

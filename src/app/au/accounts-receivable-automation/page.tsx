@@ -276,7 +276,7 @@ const JOB_ICONS = [
 
 /* How we build it. */
 const BUILD_STEPS: { n: string; t: string; d: string }[] = [
-  { n: '01', t: 'Read your brief', d: 'We read your brief or RFP (request for proposal), your aged receivables report and current reminder wording, and come back with questions within 24 hours.' },
+  { n: '01', t: 'Read your brief', d: 'We read your brief or RFP (request for proposal), your aged receivables report and current reminder wording, and come back with questions within one business day.' },
   { n: '02', t: 'Demo on your data', d: 'Before you sign, we run a first version over last quarter’s overdue invoices and replies, so you can compare its drafts with what your team actually sent.' },
   { n: '03', t: 'Agree the rules', d: 'With your credit controller we write the reminder schedule, tone per customer group, dispute triggers, matching tolerances and who owns each account.' },
   { n: '04', t: 'Fix price per phase', d: 'Each phase is scoped, priced in writing and signed on its own. The first is usually one entity, reminders and reply sorting.' },
@@ -346,7 +346,7 @@ export default function AccountsReceivableAutomationAUPage() {
                 on the accounts that need a call. We build and support it, and you own it.
               </p>
               <HeroInlineForm region="au" source="au_accounts_receivable_automation_hero" submitLabel="See a demo on my data"
-                trustText="Working software on your own data before you sign. Founder replies within 24 hours." />
+                trustText="Working software on your own data before you sign. Founder replies within one business day." />
             </div>
 
             <form
@@ -873,7 +873,7 @@ export default function AccountsReceivableAutomationAUPage() {
           items={FAQ_ITEMS}
           heading="Accounts receivable and debtor follow‑up questions Australian businesses ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light) ═══ */}
@@ -884,7 +884,7 @@ export default function AccountsReceivableAutomationAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>Fewer 90-day debtors, and disputes in the right hands</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to book a short call about your
+                Send your name and work email. The founder replies within one business day to book a short call about your
                 receivables, your Xero or MYOB setup and a demo on your own data. No spam, no obligation.
               </p>
             </div>

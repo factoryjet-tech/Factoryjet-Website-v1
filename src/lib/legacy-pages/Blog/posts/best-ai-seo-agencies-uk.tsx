@@ -358,6 +358,15 @@ export const post: BlogPost = {
         Digital or Impression fit better.{' '}
         <a href="/uk/ai-seo" className="text-orange-600 underline">See our AI SEO agency UK service</a>.
       </p>
+      <p className="mb-3">Want FactoryJet to do it? Get a written plan for your own site before you sign.</p>
+      <p className="mb-6">
+        <a
+          href="/uk/ai-seo"
+          className="inline-block bg-[#B23E13] text-white px-5 py-2 rounded font-semibold hover:bg-[#9A3510] transition-colors"
+        >
+          Get an AI SEO plan
+        </a>
+      </p>
 
       <h3 className="text-xl font-bold mt-6 mb-3">2. Screaming Frog: best technical evidence</h3>
       <p className="mb-4">

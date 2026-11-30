@@ -7,6 +7,7 @@ import Breadcrumbs, { type BreadcrumbItem } from '@/components/v2/Breadcrumbs';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import FAQ, { type FAQCategory, type FAQItem } from '@/components/v2/FAQ';
 import HeroInlineForm from '@/components/HeroInlineForm';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import ModalCTAButton from '@/components/v2/ModalCTAButton';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
@@ -716,8 +717,13 @@ export default function AiCustomerSupportAgentsPage() {
                 source="services_ai_customer_support_agents"
                 region="us"
                 submitLabel="See a demo on my data"
-            trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+            trustText="Working software on your own data before you sign. Bhavesh, our founder, replies within one business day."
           />
+              <p style={{ marginTop: '14px', fontSize: '14px', lineHeight: 1.55, color: 'var(--pp-body)', maxWidth: '56ch' }}>
+                Fixed price per phase, quoted in writing after a short call. Recent agent build:{' '}
+                <Link href="/case-studies/washington-law-group-accident-detection-agent" style={{ color: '#B23E13', fontWeight: 600, textDecoration: 'underline', textUnderlineOffset: '3px' }}>Washington Law Group</Link>,
+                an AI agent that finds serious commercial-vehicle crashes<ClutchRatingLink />
+              </p>
             </div>
 
             <div className="pp-hero-card">
@@ -1235,7 +1241,7 @@ export default function AiCustomerSupportAgentsPage() {
           headline="Not sure which ticket queue to automate first?"
           sub="Send us your current Zendesk or Gorgias ticket breakdown. We'll show you exactly which category clears fastest, and where a human should still sit."
           label="Get a support automation audit"
-          note="Bhavesh, our founder, reads every enquiry and usually replies within 2 to 3 hours."
+          note="Bhavesh, our founder, reads every enquiry and replies within one business day."
         />
 
         {/* COMPARISON MATRIX */}
@@ -1750,7 +1756,7 @@ export default function AiCustomerSupportAgentsPage() {
                 Schedule a 30-Minute Customer Support Automation Audit
               </h2>
               <p className="text-base text-[#46403B] max-w-2xl mx-auto mb-8">
-                Speak directly with founder Bhavesh Barot. We will audit your current help desk queues and look at your highest-volume ticket categories. Then we send a fixed-price proposal with real deflection milestones. Send a form instead and Bhavesh usually replies within 2 to 3 hours.
+                Speak directly with founder Bhavesh Barot. We will audit your current help desk queues and look at your highest-volume ticket categories. Then we send a fixed-price proposal with real deflection milestones. Send a form instead and Bhavesh replies within one business day.
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a

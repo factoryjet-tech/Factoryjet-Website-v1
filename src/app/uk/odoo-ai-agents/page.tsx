@@ -999,7 +999,7 @@ export default function OdooAiAgentsUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="See a demo on my data" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Bhavesh replies within 24 hours.</p>
+                  <p>Bhavesh replies within one business day.</p>
                 </div>
               </aside>
 
@@ -1034,7 +1034,7 @@ export default function OdooAiAgentsUKPage() {
             <span className="eyebrow">Next step</span>
             <h2>See your own Odoo orders and bills drafted before you sign</h2>
             <p className="mt-4">
-              Send your name and work email. Bhavesh replies within 24 hours to set up a short call about
+              Send your name and work email. Bhavesh replies within one business day to set up a short call about
               your Odoo, your UK set-up and the first job. You leave knowing whether Odoo’s own AI covers it or a
               custom agent is the better route.
             </p>

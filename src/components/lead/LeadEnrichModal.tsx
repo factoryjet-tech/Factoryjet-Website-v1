@@ -3,8 +3,10 @@
 /**
  * LeadEnrichModal — step 2 of the inline lead forms. Opens after name + email are
  * saved and asks what the project is (type, systems, timeline), a free-text
- * brief, an optional brief file, company, budget, role, how they found us and phone. Company size was
- * dropped on 2026-10-29 (Bhavesh: keep the form short); the server still accepts it.
+ * brief, an optional brief file, company, role, how they found us and phone. Company size was
+ * dropped on 2026-10-29 (Bhavesh: keep the form short). The "Rough budget (USD)" dollar bands were
+ * dropped on 2026-11-30 (Bhavesh: no budget bands in the form). The server still accepts both, so
+ * older open tabs keep working.
  * Every field is optional; the lead already exists. The option lists must match ENRICH_* in
  * functions/api/notify-lead.js (tests/notify-lead-enrich.test.mjs checks). Spec:
  * docs/superpowers/specs/2026-09-23-lead-enrichment-modal-design.md
@@ -17,6 +19,8 @@ import './LeadEnrichModal.css';
 export const PROJECT_TYPES = ['New online store', 'Store rebuild or migration', 'B2B or wholesale portal', 'ERP or inventory integration', 'AI agent', 'Other'];
 export const SYSTEMS = ['Shopify', 'WooCommerce', 'BigCommerce', 'Magento', 'QuickBooks', 'NetSuite', 'Odoo', 'Salesforce', 'Faire', 'Amazon', 'Other'];
 export const TIMELINES = ['As soon as possible', 'Within 3 months', '3 to 6 months', 'Just researching'];
+/** No longer shown (budget bands removed 2026-11-30). Kept only because
+ * tests/notify-lead-enrich.test.mjs checks it against ENRICH_BUDGETS on the server. */
 export const BUDGETS = ['Under $10,000', '$10,000 to $25,000', '$25,000 to $50,000', '$50,000 to $100,000', 'Over $100,000', 'Not sure yet'];
 export const ROLES = ['Founder or owner', 'C-level or VP', 'Director or head of a team', 'Manager', 'Engineer or IT', 'Other'];
 /** "How did you find us?" (founder, 13 Nov 2026). Here, not in step 1, so the hero stays short on a phone. */
@@ -38,7 +42,6 @@ export interface EnrichFields {
   projectType: string;
   systems: string[];
   timeline: string;
-  budget: string;
   role: string;
   foundVia: string;
   brief: BriefFile | null;
@@ -70,7 +73,6 @@ export default function LeadEnrichModal({ firstName, onSubmit, onSkip }: LeadEnr
   const [projectType, setProjectType] = useState('');
   const [systems, setSystems] = useState<string[]>([]);
   const [timeline, setTimeline] = useState('');
-  const [budget, setBudget] = useState('');
   const [role, setRole] = useState('');
   const [foundVia, setFoundVia] = useState('');
   const [brief, setBrief] = useState<BriefFile | null>(null);
@@ -116,7 +118,7 @@ export default function LeadEnrichModal({ firstName, onSubmit, onSkip }: LeadEnr
     if (sendingRef.current) return;
     sendingRef.current = true;
     setSending(true);
-    await onSubmit({ phone, company, message, projectType, systems, timeline, budget, role, foundVia, brief, honeypot });
+    await onSubmit({ phone, company, message, projectType, systems, timeline, role, foundVia, brief, honeypot });
   };
 
   const toggleSystem = (name: string) =>
@@ -174,7 +176,7 @@ export default function LeadEnrichModal({ firstName, onSubmit, onSkip }: LeadEnr
                 </label>
               ))}
             </div>
-            <span className="lem-help">Pick any that apply.</span>
+            <span className="lem-help">Optional. Pick any that apply.</span>
           </fieldset>
           <label className="lem-field">
             <span className="lem-label">When do you want to start?</span>
@@ -184,17 +186,10 @@ export default function LeadEnrichModal({ firstName, onSubmit, onSkip }: LeadEnr
             </select>
           </label>
           <label className="lem-field">
-            <span className="lem-label">Rough budget (USD)</span>
-            <select className="lem-input lem-select" value={budget} onChange={(e) => setBudget(e.target.value)}>
-              <option value="">Choose one</option>
-              {BUDGETS.map((b) => <option key={b} value={b}>{b}</option>)}
-            </select>
-          </label>
-          <label className="lem-field">
             <span className="lem-label">What do you need built, fixed, or figured out?</span>
             <textarea
               className="lem-textarea" rows={4} value={message}
-              placeholder="What it should do, what's broken or missing, and any deadline. Write as much as you like."
+              placeholder="Example: We sell on Shopify and use QuickBooks. We want orders to sync without retyping."
               onChange={(e) => { setMessage(e.target.value); grow(e.target); }}
             />
           </label>
@@ -239,7 +234,7 @@ export default function LeadEnrichModal({ firstName, onSubmit, onSkip }: LeadEnr
             <button type="button" className="lem-skip" onClick={skip}>Skip, just email me</button>
           </div>
         </form>
-        <p className="lem-trust">You&apos;ll hear back within 24 hours on business days. We never sell or share your details.</p>
+        <p className="lem-trust">Bhavesh replies within one business day with next steps and, after a short call, a fixed price in writing. We never sell or share your details.</p>
       </div>
     </div>,
     document.body,

@@ -4,8 +4,8 @@
  * ContactForm — /contact page form.
  *
  * Rebuilt 2026-05-30 to the v3 low-friction standard: this is now a thin
- * wrapper around the canonical <LeadFormInline>. Only Name + Email are
- * required; everything else is optional. Replaces the previous 4-step,
+ * wrapper around the canonical <LeadFormInline>. Since 13 Nov 2026 four fields
+ * are required (intent, name, email, website); everything else is optional. Replaces the previous 4-step,
  * ~12-field form that was driving heavy abandonment. Writes to the same
  * Firestore collection ('contactpage') so the existing lead pipeline is
  * unchanged.
@@ -21,7 +21,7 @@ const ContactForm: React.FC = () => (
         source="contact_page"
         collectionName="contactpage"
         heading="Get a custom proposal for your project"
-        subheading="Four quick fields to start. We reply within 2 business hours."
+        subheading="Four required fields: what brings you here, name, email and website. The rest is optional. We reply within one business day."
       />
     </div>
   </section>

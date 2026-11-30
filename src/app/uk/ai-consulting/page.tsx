@@ -125,7 +125,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'engagement', question: 'Who does the work?',
     answer: 'Senior engineers, with the founder, Bhavesh Barot, involved in every engagement. There is no handoff to a junior team after the contract is signed. The people who run your AI readiness assessment are the same people who design and build the system if you decide to go ahead, which means nothing gets lost between advice and delivery.' },
   { category: 'engagement', question: 'How do we get started?',
-    answer: 'Send your name and work email through the form on this page. The founder replies within 24 hours to book a short call. On that call we talk through your business, the problems you think AI might help with, and whether an AI readiness assessment or a focused use-case sprint is the right first step. That first conversation costs nothing.' },
+    answer: 'Send your name and work email through the form on this page. The founder replies within one business day to book a short call. On that call we talk through your business, the problems you think AI might help with, and whether an AI readiness assessment or a focused use-case sprint is the right first step. That first conversation costs nothing.' },
 
   // ── Data, governance & build ──
   { category: 'data', question: 'Do we need clean data before hiring an AI consultant?',
@@ -799,7 +799,7 @@ export default function AiConsultingUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -834,7 +834,7 @@ export default function AiConsultingUKPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>Find out where AI will actually pay off in your business</h2>
             <p className="mt-4">
-              Send your name and work email. The founder replies within 24 hours to book a short call about your
+              Send your name and work email. The founder replies within one business day to book a short call about your
               business, the use cases worth looking at, and whether an AI readiness assessment is the right first
               step. No spam, no obligation.
             </p>

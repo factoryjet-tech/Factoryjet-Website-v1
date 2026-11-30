@@ -983,7 +983,7 @@ export default function EcommerceErpIntegrationUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Ask the founder a question" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Bhavesh replies within 24 hours.</p>
+                  <p>Bhavesh replies within one business day.</p>
                 </div>
               </aside>
 
@@ -1019,7 +1019,7 @@ export default function EcommerceErpIntegrationUKPage() {
             <span className="eyebrow">Next step</span>
             <h2>Book a scoping call for your store to ERP link</h2>
             <p className="mt-4">
-              Leave a name and a work email. Within 24 hours Bhavesh replies to book a short call on your store, your
+              Leave a name and a work email. Within one business day Bhavesh replies to book a short call on your store, your
               ERP and the eight records between them. By the end you know whether the maker&rsquo;s connector will
               do, or which parts need custom work, and what each phase costs.
             </p>

@@ -892,7 +892,7 @@ export default function SmallBusinessWebDesignAUPage() {
           items={FAQ_ITEMS}
           heading="Small business web design questions Australian owners ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light) ═══ */}
@@ -902,7 +902,7 @@ export default function SmallBusinessWebDesignAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>A small business website that is clear, fast and yours</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to book a short call about your
+                Send your name and work email. The founder replies within one business day to book a short call about your
                 business, the pages you need and the right size of site, then sends a fixed quote. No spam, no
                 obligation.
               </p>

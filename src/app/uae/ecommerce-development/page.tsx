@@ -35,7 +35,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'start', question: "Can you build a store for B2B as well as DTC in the UAE?",
     answer: "Yes. B2B commerce needs things a DTC template does not have: company account pricing, bulk ordering, quote requests, and sometimes a login wall before customers see prices at all. We build that logic properly on Shopify Plus, Magento, or a custom stack, rather than bolting a password page onto a normal storefront and calling it B2B." },
   { category: 'start', question: "How do we get started?",
-    answer: "Send your name and work email through the form on this page. The founder replies within 24 hours to book a short call, where we look at your catalogue, your current store if you have one, and what platform actually fits a UAE audience. That first conversation is useful whether or not we end up working together." },
+    answer: "Send your name and work email through the form on this page. The founder replies within one business day to book a short call, where we look at your catalogue, your current store if you have one, and what platform actually fits a UAE audience. That first conversation is useful whether or not we end up working together." },
 
   // ── Platforms & tech ──
   { category: 'platforms', question: "What does a Shopify agency in Dubai actually do?",
@@ -714,7 +714,7 @@ export default function EcommerceDevelopmentUAEPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="in" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -749,7 +749,7 @@ export default function EcommerceDevelopmentUAEPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>Get a straight answer on your UAE ecommerce build</h2>
             <p className="mt-4">
-              Send your name and work email. The founder replies within 24 hours with a free store consult: what
+              Send your name and work email. The founder replies within one business day with a free store consult: what
               your build actually needs, which platform fits, and how to wire in Tabby and Tamara properly. No
               spam, no obligation.
             </p>

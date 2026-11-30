@@ -619,6 +619,12 @@ export const post: BlogPost = {
                       </>
                     )}
                   </p>
+                  {f.name.startsWith('FactoryJet') && (
+                    <div className="my-5 not-prose">
+                      <p className="mb-3">Want FactoryJet to build it? See the automation working on your own data before you sign.</p>
+                      <a href="/services/ai-automation" className="inline-block rounded-lg bg-[#B23E13] px-5 py-3 font-semibold text-white">Get an AI automation plan</a>
+                    </div>
+                  )}
                 </div>
               );
             })}

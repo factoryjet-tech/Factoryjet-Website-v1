@@ -163,7 +163,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'Can we see the agent work on our data before we commit?',
-    a: "With FactoryJet, yes. We show working software on your own data before you sign, so you judge the agent on your real emails, invoices or tickets rather than a sample. After a short scoping call, FactoryJet quotes a fixed price in writing, and each phase is scoped, priced and signed on its own. Founder Bhavesh Barot replies to enquiries within 24 hours.",
+    a: "With FactoryJet, yes. We show working software on your own data before you sign, so you judge the agent on your real emails, invoices or tickets rather than a sample. After a short scoping call, FactoryJet quotes a fixed price in writing, and each phase is scoped, priced and signed on its own. Founder Bhavesh Barot replies to enquiries within one business day.",
   },
 ];
 
@@ -441,7 +441,7 @@ export const post: BlogPost = {
         <p className="mb-4">
           Send us the one job you want an agent to do and a handful of real examples. We will show it working on your
           own data before you sign anything, and FactoryJet quotes a fixed price in writing after a short scoping call.
-          Founder replies within 24 hours.
+          Founder replies within one business day.
         </p>
         <a
           href="/contact"
@@ -734,7 +734,7 @@ export const post: BlogPost = {
         <p className="text-[#4B5563] text-base leading-relaxed mb-6">
           Tell us the job, the systems behind it and, if there was a first attempt, what happened. We will show the agent
           working on your own data before you commit, and FactoryJet quotes a fixed price in writing after a short
-          scoping call. Founder replies within 24 hours.
+          scoping call. Founder replies within one business day.
         </p>
         <div className="flex flex-wrap items-center gap-4">
           <a

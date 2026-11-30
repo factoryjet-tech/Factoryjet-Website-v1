@@ -10,7 +10,7 @@
  *
  * Pure function, no React, so the route, tests and scripts can all call it.
  * Claims used here are confirmed ones only: a fixed quote before work starts,
- * the founder's usual reply time, and a working demo before you sign (stores
+ * the founder's reply within one business day, and a working demo before you sign (stores
  * and AI agents only).
  */
 

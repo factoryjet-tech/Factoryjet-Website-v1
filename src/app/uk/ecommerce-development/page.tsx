@@ -115,7 +115,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'working', question: "Can I edit products and pages myself after launch?",
     answer: "Yes. We build on platforms with a proper admin, Shopify, WooCommerce, Magento, or a custom CMS, so you can add products, edit copy, and update pages yourself without calling us for every small change. We walk your team through it at handover, record the session, and write it up so it still makes sense three months later." },
   { category: 'working', question: "How do we get started?",
-    answer: "Send your name and work email through the form on this page. The founder replies within 24 hours to book a short call, where we look at your catalogue, your current store if you have one, and what platform actually fits. That first conversation is useful whether or not we end up working together." },
+    answer: "Send your name and work email through the form on this page. The founder replies within one business day to book a short call, where we look at your catalogue, your current store if you have one, and what platform actually fits. That first conversation is useful whether or not we end up working together." },
 ];
 
 /* ─── Named UK ecommerce agencies (homepages checked 2026-09-24, ItemList) ─ */
@@ -1109,7 +1109,7 @@ export default function EcommerceDevelopmentUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -1144,7 +1144,7 @@ export default function EcommerceDevelopmentUKPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>Get a straight answer on your ecommerce build</h2>
             <p className="mt-4">
-              Send your name and work email. The founder replies within 24 hours with a free store consult: what
+              Send your name and work email. The founder replies within one business day with a free store consult: what
               your build actually needs, which platform fits, how many weeks it should take, and what to watch for
               if you are migrating. No spam, no obligation.
             </p>

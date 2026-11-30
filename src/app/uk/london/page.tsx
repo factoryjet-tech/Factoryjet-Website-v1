@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import HeroInlineForm from '@/components/HeroInlineForm';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import Footer from '../sections/Footer';
 import ModalCTAButton from '@/components/v2/ModalCTAButton';
 import MotionFadeUp from '@/components/v2/MotionFadeUp';
@@ -554,6 +555,9 @@ export default function LondonHubPage() {
                 </div>
                 <div style={{ maxWidth: 540, marginTop: 24 }}>
                   <HeroInlineForm region="uk" source="uk_london_hub_hero" submitLabel="Get my free quote" />
+                  {/* 2026-11-30 (fixes 2 and 5): price terms and the Clutch rating beside the first form. */}
+                  <p style={{ marginTop: 12, fontSize: 14, fontWeight: 600 }}>Fixed price per phase, quoted in writing after a short call.</p>
+                  <p style={{ marginTop: 4, fontSize: 14 }}><ClutchRatingLink prefix="" /></p>
                 </div>
               </MotionFadeUp>
 

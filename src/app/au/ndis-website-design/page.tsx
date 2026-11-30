@@ -840,7 +840,7 @@ export default function NdisWebsiteDesignAUPage() {
           items={FAQ_ITEMS}
           heading="NDIS website design questions providers actually ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light) ═══ */}
@@ -850,7 +850,7 @@ export default function NdisWebsiteDesignAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>A website participants can use, with claims you can stand behind</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to book a short call about your
+                Send your name and work email. The founder replies within one business day to book a short call about your
                 supports, your service areas, your registration status and what your website needs. No spam, no obligation.
               </p>
             </div>

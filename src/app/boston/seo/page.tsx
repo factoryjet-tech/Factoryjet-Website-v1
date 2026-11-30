@@ -272,7 +272,7 @@ const FAQ_ITEMS = [
   {
     category: 'pricing',
     question: 'Do you lock clients into a long contract?',
-    answer: 'No. FactoryJet has no long-term contract. Each change is quoted and approved by you before we start it. You own your Google Business Profile, pages, schema markup and content, so all of it stays with you if you stop working with us. Founder Bhavesh Barot replies to every inquiry within 24 hours.',
+    answer: 'No. FactoryJet has no long-term contract. Each change is quoted and approved by you before we start it. You own your Google Business Profile, pages, schema markup and content, so all of it stays with you if you stop working with us. Founder Bhavesh Barot replies to every inquiry within one business day.',
   },
   {
     category: 'local',
@@ -342,7 +342,7 @@ const FAQ_ITEMS = [
   {
     category: 'process',
     question: 'Who will I talk to at FactoryJet?',
-    answer: 'Founder Bhavesh Barot replies to every inquiry within 24 hours, and you can ask for a call with him at any stage. FactoryJet was founded in 2014, has worked with 500+ businesses, and delivers 97% of work on time. We work remotely with US clients and schedule calls in US business hours. We also do white-label SEO work for agencies.',
+    answer: 'Founder Bhavesh Barot replies to every inquiry within one business day, and you can ask for a call with him at any stage. FactoryJet was founded in 2014, has worked with 500+ businesses, and delivers 97% of work on time. We work remotely with US clients and schedule calls in US business hours. We also do white-label SEO work for agencies.',
   },
 ];
 

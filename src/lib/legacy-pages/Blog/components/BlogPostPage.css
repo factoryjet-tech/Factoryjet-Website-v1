@@ -102,6 +102,9 @@
 .blog-post .blog-lead-heading { margin: 0; color: #14110F; font-size: clamp(22px, 2.4vw, 28px); line-height: 1.2; font-family: var(--font-plus-jakarta), system-ui, sans-serif; font-weight: 800; letter-spacing: -0.02em; }
 .blog-post .blog-lead-body { margin: 12px 0 0; max-width: 60ch; color: #46403B; font-size: 15px; line-height: 1.65; }
 .blog-post .blog-lead [data-hero-inline-form] { margin-top: 18px; }
+/* Proof beside the button (fix 2, 30 Nov 2026): confirmed figures plus the Clutch rating. */
+.blog-post .blog-lead-proof { margin: 10px 0 0; color: #46403B; font-size: 13px; line-height: 1.5; }
+.blog-post .blog-lead-proof a { color: #B23E13; }
 .blog-post .blog-lead-side { margin: 0; padding: 22px; }
 .blog-post .blog-lead-side .blog-lead-heading { font-size: 20px; }
 .blog-post .blog-lead-side .blog-lead-body { font-size: 14px; }

@@ -439,7 +439,7 @@ export const post: BlogPost = {
         <p className="mb-4">
           Send us one job you want an AI agent to do and a sample of the records it would read. We will show you
           working software on your own data before you sign, and FactoryJet quotes a fixed price in writing after a
-          short scoping call. Founder replies within 24 hours.
+          short scoping call. Founder replies within one business day.
         </p>
         <a
           href="/contact"
@@ -787,8 +787,7 @@ export const post: BlogPost = {
         </h3>
         <p className="text-[#4B5563] text-base leading-relaxed mb-6">
           Send one job and a sample of the records it would use. You see working software on your own data before you
-          sign, and FactoryJet quotes a fixed price in writing after a short scoping call. Founder replies within 24
-          hours.
+          sign, and FactoryJet quotes a fixed price in writing after a short scoping call. Founder replies within one business day.
         </p>
         <div className="flex flex-wrap items-center gap-4">
           <a

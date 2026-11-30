@@ -283,7 +283,7 @@ const TEAM_SUMMARY = [
   { k: 'How it is priced', v: 'One fixed price per phase, in writing, paid at milestones. A custom-theme store takes 3 to 5 weeks; subscriptions, B2B pricing or a migration 5 to 8; headless or custom 8 to 14.' },
   { k: 'What you own', v: 'The code, the theme and the repository from day one. Your store, apps and accounts stay in your name.' },
   { k: 'After launch', v: 'Defects fixed inside the build price for an agreed cover period. Support is optional, with no monthly minimum.' },
-  { k: 'Who you deal with', v: 'Bhavesh Barot, founder of FactoryJet. He replies within 24 hours.' },
+  { k: 'Who you deal with', v: 'Bhavesh Barot, founder of FactoryJet. He replies within one business day.' },
 ] as const;
 
 const TEAM_SUMMARY_MAILTO = `mailto:?subject=${encodeURIComponent('Ecommerce project: FactoryJet summary')}&body=${encodeURIComponent(
@@ -637,7 +637,7 @@ const FAQ_ITEMS = [
     category: 'trust',
     question: 'We have a written brief or RFP. How do you respond to it?',
     answer:
-      'Send it. Attach the brief or RFP as a PDF or Word file at step 2 of the form on this page, up to 5 MB. Bhavesh, our founder, reads it and replies within 24 hours with questions or a time for a scoping call. We answer each requirement in writing, split the work into phases and give one fixed price per phase. If a requirement is better met by an app you can buy, the response says so.',
+      'Send it. Attach the brief or RFP as a PDF or Word file at step 2 of the form on this page, up to 5 MB. Bhavesh, our founder, reads it and replies within one business day with questions or a time for a scoping call. We answer each requirement in writing, split the work into phases and give one fixed price per phase. If a requirement is better met by an app you can buy, the response says so.',
   },
   {
     category: 'trust',
@@ -755,7 +755,7 @@ export default function EcommerceDevelopmentPage() {
             <>
               <HeroInlineForm region="us" source="us_services_ecommerce_development_hero"
                 submitLabel="See a draft of my store"
-                trustText="A working draft built with your own products before you sign. Founder replies within 24 hours."
+                trustText="A working draft built with your own products before you sign. Founder replies within one business day."
               />
               <p className="mt-3 max-w-[540px] font-fj-body text-[0.9375rem] leading-relaxed text-fj-ink">
                 Have a brief or RFP? Attach it at step 2 and get a fixed price per phase in writing.
@@ -1044,7 +1044,7 @@ export default function EcommerceDevelopmentPage() {
           headline="Get a fixed price per phase and a launch date for your store"
           sub="Tell us what you sell, how many products you have and which platform you are on today. We reply with a platform recommendation, a fixed price per phase and a launch date. No hourly billing, no obligation."
           label="Get my store quote"
-          note="Bhavesh, our founder, reads every request and replies within 24 hours."
+          note="Bhavesh, our founder, reads every request and replies within one business day."
         />
         </div>
 

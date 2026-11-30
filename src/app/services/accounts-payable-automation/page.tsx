@@ -1269,7 +1269,7 @@ export default function AccountsPayableAutomationPage() {
                     source="services_accounts_payable_automation_hero"
                     service="Accounts Payable Automation"
                     submitLabel="See a demo on my data"
-            trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+            trustText="Working software on your own data before you sign. Founder replies within one business day."
           />
                 </div>
 

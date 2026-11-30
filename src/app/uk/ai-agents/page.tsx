@@ -133,7 +133,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; link?: { 
   { category: 'results', question: 'What if an agent turns out not to be the right answer?',
     answer: 'We tell you. Plenty of problems that look like automation problems are really a broken process, a missing integration, or software your team never finished setting up. If that is what the audit finds, we say so rather than selling you an agent. It costs us a project and saves you a bad build.' },
   { category: 'results', question: 'How do we get started?',
-    answer: 'Send your name and work email through the form on this page. The founder replies within 24 hours to book a short call, where we run a free automation audit on your business, show you which processes are worth automating first, and map what a build would involve. That first look costs nothing.' },
+    answer: 'Send your name and work email through the form on this page. The founder replies within one business day to book a short call, where we run a free automation audit on your business, show you which processes are worth automating first, and map what a build would involve. That first look costs nothing.' },
   { category: 'results', question: 'Should I hire an AI consultant or an AI agency first?',
     answer: 'If you do not yet know which process to automate, start with a consultant, or a readiness assessment, so you spend on the right thing. If you already know the process, go straight to an agency that builds. We do both: our AI consultancy for UK businesses runs the assessment, and the same team builds what it recommends, so nothing gets lost in a handover.' },
 ];
@@ -1073,7 +1073,7 @@ export default function AiAgentsUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -1110,7 +1110,7 @@ export default function AiAgentsUKPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>See what an agent could take off your plate</h2>
             <p className="mt-4">
-              Send your name and work email. The founder replies within 24 hours with a free automation audit:
+              Send your name and work email. The founder replies within one business day with a free automation audit:
               which processes are worth automating first, and what a build would actually involve. No spam, no
               obligation.
             </p>

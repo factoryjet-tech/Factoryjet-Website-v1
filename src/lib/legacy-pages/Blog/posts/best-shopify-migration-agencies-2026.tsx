@@ -488,7 +488,7 @@ export const post: BlogPost = {
         &ldquo;Shown&rdquo; means the firm&rsquo;s own site shows migration work or a service page for that source platform. &ldquo;Not shown&rdquo; means we did not find it on the pages we read; it does not prove the firm cannot do it. Of the 9 other firms, {countShown('woo')} show WooCommerce, {countShown('bc')} BigCommerce, {countShown('sfcc')} Salesforce Commerce Cloud and {countShown('magento')} Magento.
       </p>
       <p className="md:hidden text-xs text-gray-500 mb-2">Swipe sideways to see every column.</p>
-      <div className="overflow-x-auto mb-8 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div className="overflow-x-auto mb-8 not-prose max-w-full" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: 820 }}>
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -574,6 +574,12 @@ export const post: BlogPost = {
                 <a href={f.directory} className={link} rel="noopener" target="_blank">Shopify directory profile</a>
               </>
             )}
+          {f.name === 'FactoryJet (that is us)' && (
+            <div className="mt-4 mb-2 not-prose">
+              <p className="mb-3">Want FactoryJet to move your store? See a working draft of the new store before you sign.</p>
+              <a href="/services/shopify-migration-agency" className="inline-block rounded-lg bg-[#B23E13] px-5 py-3 font-semibold text-white">Get a Shopify migration plan</a>
+            </div>
+          )}
           </p>
         </section>
       ))}
@@ -591,7 +597,7 @@ export const post: BlogPost = {
         Shopify uses fixed path prefixes: /products/, /collections/, /pages/ and /blogs/. You cannot change them on any plan, so nearly every old URL changes. Here is how each source platform&rsquo;s URLs differ, from the firms&rsquo; own pages.
       </p>
       <p className="md:hidden text-xs text-gray-500 mb-2">Swipe sideways to see every column.</p>
-      <div className="overflow-x-auto mb-6 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div className="overflow-x-auto mb-6 not-prose max-w-full" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: 640 }}>
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -630,7 +636,7 @@ export const post: BlogPost = {
         These are figures firms publish on their own sites, copied on {READ_DATE}. They are not FactoryJet prices. Shopify&rsquo;s plan fee is billed on top: Solo Media Group quotes Shopify Plus at $2,300 a month on a three-year term or $2,500 on a one-year term.
       </p>
       <p className="md:hidden text-xs text-gray-500 mb-2">Swipe sideways to see every column.</p>
-      <div className="overflow-x-auto mb-4 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div className="overflow-x-auto mb-4 not-prose max-w-full" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: 720 }}>
           <thead>
             <tr className="bg-gray-800 text-white">

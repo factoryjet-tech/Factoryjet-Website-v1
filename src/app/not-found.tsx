@@ -71,7 +71,7 @@ export default function NotFound() {
               </Link>
             </div>
             <p className="mt-6 font-fj-body text-sm text-[#4A4A45]">
-              Bhavesh replies within 24 hours.
+              Bhavesh replies within one business day.
             </p>
           </div>
 

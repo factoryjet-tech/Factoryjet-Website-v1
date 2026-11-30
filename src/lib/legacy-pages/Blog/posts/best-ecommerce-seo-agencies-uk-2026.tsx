@@ -536,6 +536,14 @@ export const post: BlogPost = {
                   {a.source.replace('https://', '')}
                 </a>
               </p>
+              {a.name.startsWith('FactoryJet') && (
+                <div className="mt-4">
+                  <p className="mb-3">Want FactoryJet to do it? Get a written plan for your own store before you sign.</p>
+                  <a href="/uk/ecommerce-seo" className="inline-flex items-center rounded-full bg-[#B23E13] px-6 py-3 font-semibold text-white no-underline hover:opacity-90">
+                    Get an ecommerce SEO plan
+                  </a>
+                </div>
+              )}
               {a.name === 'Polaris Agency' && (
                 <figure className="my-8 not-prose uk-commerce-picture">
                   <picture>

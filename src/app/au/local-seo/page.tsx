@@ -929,7 +929,7 @@ export default function LocalSeoAUPage() {
           items={FAQ_ITEMS}
           heading="Local SEO questions Australian businesses actually ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light, US finalcta) ═══ */}
@@ -939,7 +939,7 @@ export default function LocalSeoAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>Show up when people nearby search for what you do</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to book a short call about your
+                Send your name and work email. The founder replies within one business day to book a short call about your
                 Business Profile, where you appear across your service area, and which fixes will bring the most
                 calls first. No spam, no obligation, no lock-in.
               </p>

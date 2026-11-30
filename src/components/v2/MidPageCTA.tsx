@@ -39,7 +39,7 @@ export default function MidPageCTA({
   sub,
   label = 'Talk to the founder',
   href = '/contact',
-  note = 'Bhavesh replies within 24 hours.',
+  note = 'Bhavesh replies within one business day.',
   headingAs: Heading = 'p',
 }: MidPageCTAProps) {
   return (

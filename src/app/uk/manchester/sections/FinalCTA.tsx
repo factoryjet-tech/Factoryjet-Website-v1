@@ -3,7 +3,7 @@ import LeadFormInline from "@/components/LeadFormInline";
 
 const TRUST_POINTS = [
   "Free quote, no obligation",
-  "Response within 4 business hours",
+  "Reply within one business day",
   "Fixed-price projects, no hidden fees",
   "90-day post-launch support included",
 ];
@@ -98,7 +98,7 @@ export default function FinalCTA() {
               region="uk"
               source="uk_manchester_final_cta"
               heading="Get your free Manchester quote"
-              subheading="Four quick fields to start. We reply within 4 business hours."
+              subheading="Bhavesh, our founder, reads every request and replies within one business day with next steps and, after a short call, a fixed price in writing."
             />
           </div>
 

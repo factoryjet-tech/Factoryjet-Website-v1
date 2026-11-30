@@ -1129,7 +1129,7 @@ export default function WebsitesForTradiesAUPage() {
           items={FAQ_ITEMS}
           heading="Questions Australian tradies ask about websites, SEO and getting more jobs"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light, US finalcta) ═══ */}
@@ -1139,7 +1139,7 @@ export default function WebsitesForTradiesAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>A website that wins the job before you pick up the phone</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to book a short call about your
+                Send your name and work email. The founder replies within one business day to book a short call about your
                 trade, the areas you cover, the software you use, and whether a new site, a few fixes or a simple DIY
                 builder is the right fit. No spam, no obligation.
               </p>

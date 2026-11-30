@@ -358,6 +358,10 @@ export default function ShopifyMigrationAUPage() {
                 you sign.
               </p>
               <HeroInlineForm region="au" source="au_shopify_migration_hero" submitLabel="See a draft of my store" />
+              <p style={{ marginTop: '14px', fontSize: '14px', lineHeight: 1.55, color: '#46403B', maxWidth: '56ch' }}>
+                Fixed price per phase, quoted in writing after a short call. You see a working draft on your own
+                data before you sign.
+              </p>
             </div>
 
             <form className="specpanel" aria-label="What every Shopify migration from FactoryJet includes">
@@ -805,7 +809,7 @@ export default function ShopifyMigrationAUPage() {
                 <div className="fact"><div className="sec">§01</div><p>
                   If you have already written a brief or an RFP, send it. Enter your name and work email in the form
                   at the top of this page, and the next step lets you attach a PDF or Word file up to 5 MB. The
-                  founder, Bhavesh Barot, replies within 24 hours.
+                  founder, Bhavesh Barot, replies within one business day.
                 </p></div>
                 <div className="fact"><div className="sec">§02</div><p>
                   No brief yet? These details let us scope a fixed price for the first phase on the first call: your
@@ -856,7 +860,7 @@ export default function ShopifyMigrationAUPage() {
           items={FAQ_ITEMS}
           heading="Shopify migration questions Australian merchants ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ SOURCES ═══ */}
@@ -896,8 +900,8 @@ export default function ShopifyMigrationAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>Move to Shopify with your sales and your rankings intact</h2>
               <p>
-                Send your name and work email, and attach your brief if you have one. The founder replies within 24
-                hours to book a short call about your platform and a fixed price for the first phase.
+                Send your name and work email, and attach your brief if you have one. The founder replies within one
+                business day to book a short call about your platform and a fixed price for the first phase.
               </p>
             </div>
             <div className="ctas">

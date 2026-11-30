@@ -908,7 +908,7 @@ export default function WebDesignUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -953,7 +953,7 @@ export default function WebDesignUKPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>Let us build a website that sells</h2>
             <p className="mt-4">
-              Tell us what you are working on. You will hear back from the founder within 24 hours with honest,
+              Tell us what you are working on. You will hear back from the founder within one business day with honest,
               specific next steps. No spam, no obligation.
             </p>
             <div className="mt-8" style={{ display: 'flex', justifyContent: 'center', gap: 12, flexWrap: 'wrap' }}>

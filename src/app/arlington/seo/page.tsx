@@ -333,7 +333,7 @@ const FAQ_ITEMS = [
   {
     category: 'process',
     question: 'Does an SEO company need to be in Arlington to rank my business?',
-    answer: 'No. Google ranks your business on your profile, reviews and pages, not on where your SEO firm sits. FactoryJet works remotely with US clients and schedules calls in US business hours. It needs accurate data about your market, which we pull for each client: search volumes, map pack review counts and who ranks today. Founder Bhavesh Barot replies to new inquiries within 24 hours. FactoryJet was founded in 2014 and has worked with 500+ businesses.',
+    answer: 'No. Google ranks your business on your profile, reviews and pages, not on where your SEO firm sits. FactoryJet works remotely with US clients and schedules calls in US business hours. It needs accurate data about your market, which we pull for each client: search volumes, map pack review counts and who ranks today. Founder Bhavesh Barot replies to new inquiries within one business day. FactoryJet was founded in 2014 and has worked with 500+ businesses.',
   },
   {
     category: 'process',

@@ -171,7 +171,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         Each row comes from the agency&apos;s own pages, read on 22 October 2026. Where a page did not state something, the table says so rather than filling the gap. Note that Thrive Internet Marketing Agency (Texas) and Thrive Design (Washington) are separate companies.
       </p>
-      <div className="overflow-x-auto mb-8">
+      <div className="overflow-x-auto mb-8 max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="min-w-full border-collapse border border-gray-300 text-sm">
           <thead className="bg-gray-800 text-white">
             <tr>
@@ -221,6 +221,10 @@ export const post: BlogPost = {
           </tbody>
         </table>
       </div>
+      <div className="mt-4 mb-2 not-prose">
+        <p className="mb-3">Want FactoryJet to build it? See a working demo before you sign.</p>
+        <a href="/services/web-design" className="inline-block bg-[#B23E13] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#9A3510] transition-colors">Get a website build plan</a>
+      </div>
       <p className="mb-4">
         For scale: <a href={SRC.clutchPricing} {...extLinkProps}>Clutch&apos;s web design pricing data</a>, updated 21 September 2026, puts the average reviewed project at $38,105, says most projects cost less than $10,000, and lists US web designers at $100 to $149 an hour. The average is pulled up by large builds, so read the &quot;most projects&quot; line as the small business reference point.
       </p>
@@ -257,7 +261,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         Google&apos;s PageSpeed Insights, powered by Lighthouse, scores Performance, Accessibility, Best Practices and SEO from 0 to 100, and reports Core Web Vitals from real Chrome users where enough data exists. The LCP threshold below is Google&apos;s; the score targets are the bar we suggest for a small business site.
       </p>
-      <div className="overflow-x-auto mb-8">
+      <div className="overflow-x-auto mb-8 max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="min-w-full border-collapse border border-gray-300">
           <thead className="bg-gray-800 text-white">
             <tr>

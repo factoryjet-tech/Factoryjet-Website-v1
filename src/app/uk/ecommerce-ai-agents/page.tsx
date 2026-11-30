@@ -312,7 +312,7 @@ export default function EcommerceAiAgentsUKPage() {
                     source="uk_ecommerce_ai_agents_hero"
                     service="Ecommerce AI Agents"
                     submitLabel="See a demo on my data"
-                    trustText="Working software on your own data before you sign. Bhavesh replies within 24 hours."
+                    trustText="Working software on your own data before you sign. Bhavesh replies within one business day."
                   />
                 </div>
               </div>
@@ -768,7 +768,7 @@ export default function EcommerceAiAgentsUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Bhavesh replies within 24 hours.</p>
+                  <p>Bhavesh replies within one business day.</p>
                 </div>
               </aside>
 
@@ -796,7 +796,7 @@ export default function EcommerceAiAgentsUKPage() {
             </div>
             <div className="md:hidden mt-6">
               <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-              <p style={srcNote}>Bhavesh replies within 24 hours.</p>
+              <p style={srcNote}>Bhavesh replies within one business day.</p>
             </div>
           </div>
         </section>
@@ -808,7 +808,7 @@ export default function EcommerceAiAgentsUKPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>See an agent work on your own orders before you sign</h2>
             <p className="mt-4">
-              Send your name and work email, or a brief. Bhavesh replies within 24 hours to agree one job and
+              Send your name and work email, or a brief. Bhavesh replies within one business day to agree one job and
               the systems it touches, then we run a first version on your real examples. No obligation.
             </p>
             <div className="mt-8" style={{ display: 'flex', justifyContent: 'flex-start', gap: 12, flexWrap: 'wrap' }}>

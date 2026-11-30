@@ -1197,7 +1197,7 @@ export default function AiDevelopmentAUPage() {
           items={FAQ_ITEMS}
           heading="AI development questions Australian business owners actually ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light, US finalcta) ═══ */}
@@ -1207,7 +1207,7 @@ export default function AiDevelopmentAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>Turn your AI idea into software your team uses every day</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to book a short call about the job,
+                Send your name and work email. The founder replies within one business day to book a short call about the job,
                 the systems involved, and whether a ready-made tool or a custom build is the right answer. No spam, no
                 obligation.
               </p>

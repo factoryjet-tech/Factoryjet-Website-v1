@@ -1052,7 +1052,7 @@ export default function WebsiteMaintenanceAUPage() {
           items={FAQ_ITEMS}
           heading="Website maintenance questions Australian business owners actually ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light, US finalcta) ═══ */}
@@ -1062,7 +1062,7 @@ export default function WebsiteMaintenanceAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>Hand over the updates, the backups and the worry</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to book a short call about your website,
+                Send your name and work email. The founder replies within one business day to book a short call about your website,
                 what it runs on, what state it is in, and which level of care fits. No spam, no obligation.
               </p>
             </div>

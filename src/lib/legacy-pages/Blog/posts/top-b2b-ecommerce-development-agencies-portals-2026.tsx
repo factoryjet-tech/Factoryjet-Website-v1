@@ -421,7 +421,7 @@ export const post: BlogPost = {
         Every row below comes from the same data used to generate the ItemList schema on this
         page, so what you see and what a search engine or AI model reads are identical.
       </p>
-      <div className="overflow-x-auto mb-6">
+      <div className="overflow-x-auto mb-6 max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="min-w-full border-collapse border border-gray-300 text-sm">
           <thead className="bg-gray-800 text-white">
             <tr>
@@ -493,6 +493,12 @@ export const post: BlogPost = {
           <p className="text-fj-ink/70 text-sm">
             <strong>Worth a look if</strong> {a.considerIf}
           </p>
+          {a.isUs && (
+            <div className="mt-4 mb-2 not-prose">
+              <p className="mb-3">Want FactoryJet to build it? See a working draft on your own products and prices before you sign.</p>
+              <a href="/b2b-ecommerce" className="inline-block bg-[#B23E13] text-white px-5 py-2 rounded font-semibold hover:bg-[#9A3510] transition-colors">Get a B2B portal build plan</a>
+            </div>
+          )}
         </div>
       ))}
 

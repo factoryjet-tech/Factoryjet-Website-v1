@@ -485,7 +485,7 @@ export const post: BlogPost = {
       <h2 className="text-2xl font-bold mt-10 mb-4">The shortlist at a glance</h2>
       <p className="mb-4">Find the rows that match the job you want done and the EHR you run, then read those profiles in full.</p>
       <p className="md:hidden mb-2 text-sm text-gray-600 not-prose">Swipe sideways to see every column.</p>
-      <div className="mb-8 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div className="mb-8 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: 720 }}>
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -568,6 +568,12 @@ export const post: BlogPost = {
                       </>
                     )}
                   </p>
+                  {f.name.startsWith('FactoryJet') && (
+                    <div className="my-5 not-prose">
+                      <p className="mb-3">Want FactoryJet to build it? See the agent working on your own data before you sign.</p>
+                      <a href="/services/healthcare-ai-agents" className="inline-block rounded-lg bg-[#B23E13] px-5 py-3 font-semibold text-white">Get a healthcare AI agent plan</a>
+                    </div>
+                  )}
                 </div>
               );
             })}
@@ -628,7 +634,7 @@ export const post: BlogPost = {
         Most healthcare AI companies quote after a demo. On the pages we read on 23 October 2026, three of the 12 other companies published a figure. We copied them exactly. They are each company&rsquo;s own figures, not FactoryJet prices.
       </p>
       <p className="md:hidden mb-2 text-sm text-gray-600 not-prose">Swipe sideways to see every column.</p>
-      <div className="mb-4 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div className="mb-4 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: 640 }}>
           <thead>
             <tr className="bg-gray-800 text-white">

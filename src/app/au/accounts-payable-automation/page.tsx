@@ -934,7 +934,7 @@ export default function AccountsPayableAutomationAUPage() {
           items={FAQ_ITEMS}
           heading="Accounts payable automation questions Australian businesses actually ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light) ═══ */}
@@ -944,7 +944,7 @@ export default function AccountsPayableAutomationAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>Fewer bills typed by hand, cleaner GST claims, approvals that do not stall</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to book a short call about your
+                Send your name and work email. The founder replies within one business day to book a short call about your
                 invoices, Xero or MYOB setup and approvals, and which route fits. No spam, no obligation.
               </p>
             </div>

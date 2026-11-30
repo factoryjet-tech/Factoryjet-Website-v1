@@ -504,7 +504,7 @@ export default function AtlantaEcommercePage() {
                   formId="atlanta-ecom-hero-form"
                   secondaryHref="#atl-ecom-districts"
                   secondaryLabel="Explore Atlanta Corridors ↓"
-                  trustText="Founder usually replies within 2 to 3 hours. You see a working draft of your store before you sign."
+                  trustText="Founder replies within one business day. You see a working draft of your store before you sign."
                 />
               </div>
 

@@ -374,7 +374,7 @@ export const post: BlogPost = {
         Find the rows that match your size and your state, then read those profiles in full.
       </p>
       <p className="md:hidden text-xs text-gray-600 mb-2 not-prose">Swipe sideways to see every column.</p>
-      <div className="mb-8 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div className="mb-8 not-prose max-w-full" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: 720 }}>
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -433,6 +433,12 @@ export const post: BlogPost = {
               </>
             )}
           </p>
+          {f.name === 'FactoryJet (that is us)' && (
+            <div className="mt-4 mb-2 not-prose">
+              <p className="mb-3">Want FactoryJet to do it? Get a written plan for your own site before you sign.</p>
+              <a href="/au/seo" className="inline-block bg-[#B23E13] text-white px-5 py-2 rounded font-semibold hover:bg-[#9A3510] transition-colors">Get an SEO plan</a>
+            </div>
+          )}
           {f.name === 'Digital Nomads HQ' && (
             <figure className="my-8 not-prose">
               <img
@@ -471,7 +477,7 @@ export const post: BlogPost = {
         Most Australian SEO agencies quote after a call. Three of the ten we profiled publish a price or a minimum on their own sites. We copied them exactly on 22 October 2026. These are each firm&rsquo;s own figures, not FactoryJet prices.
       </p>
       <p className="md:hidden text-xs text-gray-600 mb-2 not-prose">Swipe sideways to see every column.</p>
-      <div className="mb-4 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div className="mb-4 not-prose max-w-full" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: 600 }}>
           <thead>
             <tr className="bg-gray-800 text-white">

@@ -61,7 +61,7 @@ const ContactMethods: React.FC = () => {
                 <h4 className="text-lg font-bold text-slate-900">Email Us</h4>
               </div>
               <p className="text-slate-600 text-sm max-w-2xl">
-                Best for detailed inquiries and formal communication. We respond within 4 business hours.
+                Best for detailed inquiries and formal communication. We reply within one business day.
                 Include your name, company, and needs.
               </p>
             </div>

@@ -154,7 +154,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   { category: 'engagement', question: 'Who does the work?',
     answer: 'Senior engineers, with the founder, Bhavesh Barot, involved in every engagement. There is no handoff to a junior team after the contract is signed. The people who run your AI readiness assessment are the same people who design and build the system if you go ahead, so nothing gets lost between advice and delivery.' },
   { category: 'engagement', question: 'How do we get started?',
-    answer: 'Send your name and work email through the form on this page. The founder replies within 24 hours to book a short call. We talk through your business, the jobs you think AI might help with, and whether a readiness assessment, a use-case sprint or nothing at all is the right first step. That first conversation costs nothing.' },
+    answer: 'Send your name and work email through the form on this page. The founder replies within one business day to book a short call. We talk through your business, the jobs you think AI might help with, and whether a readiness assessment, a use-case sprint or nothing at all is the right first step. That first conversation costs nothing.' },
 
   // ── Privacy, data & build ──
   { category: 'data', question: 'Does the Privacy Act apply to our use of AI?',
@@ -1081,7 +1081,7 @@ export default function AiConsultingAUPage() {
           items={FAQ_ITEMS}
           heading="AI consulting questions Australian business owners actually ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light, US finalcta) ═══ */}
@@ -1091,7 +1091,7 @@ export default function AiConsultingAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>Find out where AI will actually pay off in your business</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to book a short call about your
+                Send your name and work email. The founder replies within one business day to book a short call about your
                 business, the use cases worth looking at, and whether an AI readiness assessment is the right first
                 step. No spam, no obligation.
               </p>

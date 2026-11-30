@@ -679,7 +679,7 @@ const FAQ_ITEMS = [
     category: 'process',
     question: 'What do we need to give you to get started?',
     answer:
-      'Provider bios and real headshots, the list of services you want to be found for, the insurance plans you accept, location details, your logo, and the names of the booking and forms tools your practice uses. One person with authority to approve pages keeps the project on schedule. Bhavesh Barot, our founder, reads every enquiry and usually replies within 2 to 3 hours.',
+      'Provider bios and real headshots, the list of services you want to be found for, the insurance plans you accept, location details, your logo, and the names of the booking and forms tools your practice uses. One person with authority to approve pages keeps the project on schedule. Bhavesh Barot, our founder, reads every enquiry and replies within one business day.',
   },
 ];
 
@@ -1033,7 +1033,7 @@ export default function MedicalWebsiteDesignPage() {
           headline="Want to know what your booking page sends to Google and Meta?"
           sub="Send us your practice website. We will list every third-party script that loads on your booking and contact pages, flag which forms collect patient details, and tell you what we would change."
           label="Get a free practice site review"
-          note="Bhavesh Barot, our founder, reads every enquiry and usually replies within 2 to 3 hours."
+          note="Bhavesh Barot, our founder, reads every enquiry and replies within one business day."
         />
         </div>
 

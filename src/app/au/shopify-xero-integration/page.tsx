@@ -172,7 +172,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   { category: 'working', question: 'What should our brief or RFP include?',
     answer: 'The systems you run (Shopify plan, Xero or MYOB, inventory system, 3PL), monthly order volume, every payment gateway, the sales channels and marketplaces, the number of entities, which products are GST-free, and what goes wrong at month end today. Name your bookkeeper or accountant too. A one-page brief is enough. The second step of the form on this page takes a PDF or Word file.' },
   { category: 'working', question: 'How do we get started?',
-    answer: 'Leave your name and work email in the form on this page. Within 24 hours Bhavesh Barot, the founder, writes back to set up a call. We look at one recent month of payouts against your Xero file, then show you the link working on a copy of your own data before you sign anything. We work with Australian businesses remotely and schedule calls in Australian business hours.' },
+    answer: 'Leave your name and work email in the form on this page. Within one business day Bhavesh Barot, the founder, writes back to set up a call. We look at one recent month of payouts against your Xero file, then show you the link working on a copy of your own data before you sign anything. We work with Australian businesses remotely and schedule calls in Australian business hours.' },
 ];
 
 /* Where Shopify and Xero disagree: the six problems the link exists to fix. */
@@ -391,7 +391,7 @@ export default function ShopifyXeroIntegrationAUPage() {
                   <span className="tag">Stock</span>
                 </label>
               </div>
-              <div className="specpanel-foot">RULE · Working software on your own data before you sign. Founder replies within 24 hours.</div>
+              <div className="specpanel-foot">RULE · Working software on your own data before you sign. Founder replies within one business day.</div>
             </form>
           </div>
         </section>
@@ -849,7 +849,7 @@ export default function ShopifyXeroIntegrationAUPage() {
           items={FAQ_ITEMS}
           heading="Shopify Xero integration questions Australian sellers ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ SOURCES → references ═══ */}
@@ -871,7 +871,7 @@ export default function ShopifyXeroIntegrationAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>Get your Shopify payouts reconciling in Xero</h2>
               <p>
-                Leave your name and work email. Within 24 hours the founder writes back to set up a call about your
+                Leave your name and work email. Within one business day the founder writes back to set up a call about your
                 gateways, channels and stock, then shows you the link working on your own data before you sign.
               </p>
             </div>

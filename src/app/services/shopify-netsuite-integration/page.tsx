@@ -734,7 +734,7 @@ export default function ShopifyNetSuiteIntegrationPage() {
                     source="services_shopify_netsuite_integration_hero"
                     service="Shopify NetSuite Integration"
                     submitLabel="See a demo on my data"
-                    trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                    trustText="Working software on your own data before you sign. Founder replies within one business day."
                   />
                 </div>
 

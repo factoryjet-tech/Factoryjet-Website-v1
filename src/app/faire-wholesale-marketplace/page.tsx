@@ -411,7 +411,7 @@ export default function FaireWholesaleMarketplacePage() {
                   (read 26 Nov 2026). Faire also charges a payment processing fee. FactoryJet connects Shopify or your ERP
                   to Faire so wholesale orders flow in on their own.
                 </p>
-                <HeroInlineForm source="us_faire_wholesale_hero" region="us" submitLabel="Get a Faire Wholesale Scope" trustText="Prefer a flat monthly scope for 6 months? We can quote that too. Founder replies within 24 hours." />
+                <HeroInlineForm source="us_faire_wholesale_hero" region="us" submitLabel="Get a Faire Wholesale Scope" trustText="Prefer a flat monthly scope for 6 months? We can quote that too. Founder replies within one business day." />
               </div>
 
               {/* Visual Hero Architecture Graphic */}

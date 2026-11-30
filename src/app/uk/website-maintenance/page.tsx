@@ -165,7 +165,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'working', question: 'Can you work alongside our in-house team or IT provider?',
     answer: 'Yes. Many UK businesses have a marketing team that edits content and an IT provider that runs email and laptops. We take the developer side: updates, code, integrations and fixes. We agree in writing who owns what, so a broken form or a failed Xero sync never falls between three parties. Calls run in UK business hours.' },
   { category: 'working', question: 'Can we send a brief or an RFP for website maintenance?',
-    answer: 'Please do. A written brief gets a more useful reply than a form. Include the site address, platform and host, the systems it connects to, who built it, what went wrong in the last year, and any supplier questionnaire or data processing agreement your procurement needs. The founder replies within 24 hours, and we answer every question in writing.' },
+    answer: 'Please do. A written brief gets a more useful reply than a form. Include the site address, platform and host, the systems it connects to, who built it, what went wrong in the last year, and any supplier questionnaire or data processing agreement your procurement needs. The founder replies within one business day, and we answer every question in writing.' },
 ];
 
 /* ─── JSON-LD. The Organization is defined once, sitewide; this page only
@@ -544,7 +544,7 @@ export default function WebsiteMaintenanceUKPage() {
           headline={'Find out what is out of date on your site before it breaks'}
           sub={'Send the address. We check versions, backups, security and speed from the outside, then send a short note listing the urgent items, the ones that can wait, and which of your integrations we would test first.'}
           label={'Get my free site check'}
-          note={'The founder replies within 24 hours.'}
+          note={'The founder replies within one business day.'}
         />
 
         {/* ═══ 7. COMPARISON TABLE ═══ */}
@@ -815,7 +815,7 @@ export default function WebsiteMaintenanceUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -850,7 +850,7 @@ export default function WebsiteMaintenanceUKPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>Find out what your website needs before something breaks</h2>
             <p className="mt-4">
-              Send your name, work email and site address. The founder replies within 24 hours with what we found
+              Send your name, work email and site address. The founder replies within one business day with what we found
               from the outside and what we would fix first. You keep every account, whatever you decide.
             </p>
             <div className="mt-8" style={{ display: 'flex', justifyContent: 'center', gap: 12, flexWrap: 'wrap' }}>

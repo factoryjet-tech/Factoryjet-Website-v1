@@ -591,7 +591,7 @@ export default function InternationalSeoPage() {
                     source="services_international_seo_hero"
                     service="International SEO"
                     submitLabel="Get an international audit"
-                    trustText="Fixed quote per phase, in writing. Founder replies within 24 hours."
+                    trustText="Fixed quote per phase, in writing. Founder replies within one business day."
                   />
                 </div>
                 <div className="mt-5">

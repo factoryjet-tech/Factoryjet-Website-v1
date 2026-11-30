@@ -260,7 +260,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   {
     question: 'How do we start?',
     answer:
-      'Use the form on this page or book a call with the founder. Name and email are enough to start. In the next step you can add the project type, the systems it touches, your timeline and a brief or RFP. Bhavesh replies within 24 hours.',
+      'Use the form on this page or book a call with the founder. Name and email are enough to start. In the next step you can add the project type, the systems it touches, your timeline and a brief or RFP. Bhavesh replies within one business day.',
   },
 ];
 
@@ -342,7 +342,9 @@ export default function USServicesHubPage() {
                   your systems, such as reading purchase orders.
                 </p>
 
-                <p className="mt-4 max-w-2xl font-fj-body text-lg leading-relaxed text-fj-ink">
+                {/* Hidden under 640px: the form note repeats it, and dropping it lifts the
+                    hero button into the first 390 px phone screen (was at 913 px). */}
+                <p className="mt-4 hidden max-w-2xl font-fj-body text-lg leading-relaxed text-fj-ink sm:block">
                   For a store or an AI agent, we show you working software built on your own data before you sign. The
                   price is fixed and in writing before work starts.
                 </p>
@@ -352,7 +354,7 @@ export default function USServicesHubPage() {
                     region="us"
                     source="us_services_hero"
                     submitLabel="See a demo on my data"
-                    trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                    trustText="Working software on your own data before you sign. Fixed price per phase, in writing after a short call. Bhavesh, our founder, replies within one business day."
                   />
                 </div>
 
@@ -549,7 +551,7 @@ export default function USServicesHubPage() {
           headline="Send us the job and the systems it touches."
           sub="We reply with what we would build first and whether a ready-made tool already does it. If there is work for us, you get a working draft on your own data and a fixed price in writing."
           label="Talk to the founder"
-          note="Bhavesh replies within 24 hours."
+          note="Bhavesh replies within one business day."
         />
 
         {/* 7. RECENT WORK */}

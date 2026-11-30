@@ -84,6 +84,10 @@ export const post: BlogPost = {
       <ol className="list-decimal pl-6 space-y-5 mb-8">
         <li>
           <strong><a href="/uk/web-design" className="text-blue-600 underline hover:text-blue-800 transition-colors">FactoryJet</a></strong>: ecommerce and AI services company that has served 500+ businesses since 2014, with 97% of projects delivered on time and a 4.9 average Google rating.<ClutchRatingLink prefix=" " />. Websites of up to 5 pages are delivered in 7 days. Every phase gets a fixed price, quoted in writing after a short scoping call, so you know the cost before work starts. You own the code, accounts and data, with no FactoryJet subscription or lock-in. FactoryJet is a registered Shopify Partner, so a site that later needs a shop does not need a new supplier.
+          <div className="mt-4 mb-2 not-prose">
+            <p className="mb-3">Want FactoryJet to build it? See a working demo before you sign.</p>
+            <a href="/uk/web-design" className="text-blue-600 underline hover:text-blue-800 transition-colors font-semibold">Get a website build plan</a>
+          </div>
         </li>
         <li>
           <strong><a href="https://www.red-website-design.co.uk/" className="text-blue-600 underline hover:text-blue-800 transition-colors" target="_blank" rel="noopener noreferrer">Red Website Design</a></strong> (Victoria House, Widnes): says it is &quot;particularly suitable for startups, sole traders and established small businesses&quot;. Building websites since 2011, it claims &quot;5000+ websites built&quot; and &quot;500+ positive reviews&quot;. It builds brochure, ecommerce and booking sites on WordPress and WooCommerce, and advertises &quot;Affordable website design from £399&quot;.
@@ -117,7 +121,7 @@ export const post: BlogPost = {
       <h2 className="text-2xl font-bold mt-8 mb-4">Comparison table: location, platforms, prices, delivery</h2>
       <p className="mb-4">Each row comes from the agency&apos;s own website on 29 Nov 2026. &quot;Not published&quot; means the site does not state it. We did not estimate any figure and we did not speed-test any agency&apos;s site.</p>
 
-      <div className="overflow-x-auto mb-8">
+      <div className="overflow-x-auto mb-8 max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="min-w-full border-collapse border border-gray-300">
           <thead className="bg-gray-800 text-white">
             <tr>
@@ -227,7 +231,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-8 mb-4">What a small business website costs in the UK in 2026</h2>
       <p className="mb-4">These are UK market ranges from two price guides we read on 29 Nov 2026. They are not FactoryJet prices. FactoryJet quotes a fixed price per phase in writing after a short scoping call.</p>
-      <div className="overflow-x-auto mb-6">
+      <div className="overflow-x-auto mb-6 max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="min-w-full border-collapse border border-gray-300">
           <thead className="bg-gray-800 text-white">
             <tr>

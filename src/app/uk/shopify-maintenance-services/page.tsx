@@ -128,7 +128,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'terms', question: 'Who owns the code and the store after you work on it?',
     answer: 'You do, from day one. Theme code, custom apps, integration code and documentation all belong to you, and stay in your Shopify account and your code repository. Hosting for any custom link can run in your own cloud account at cost, with no markup. If you end support, nothing is switched off and nothing needs to be handed back, because nothing was ever held by us.' },
   { category: 'terms', question: 'How fast do you respond when the store breaks?',
-    answer: 'Urgent faults go through a separate route, so a failed checkout never waits behind a banner change. Checkout, payment and order sync faults always come first. The exact response time for your store is written into the support terms during scoping, matched to the hours you trade. The founder replies to new enquiries within 24 hours.' },
+    answer: 'Urgent faults go through a separate route, so a failed checkout never waits behind a banner change. Checkout, payment and order sync faults always come first. The exact response time for your store is written into the support terms during scoping, matched to the hours you trade. The founder replies to new enquiries within one business day.' },
   { category: 'terms', question: 'What should we send before the first call?',
     answer: 'A short brief is enough. Tell us your Shopify plan, roughly how many orders you take a month, the apps you rely on, and the systems the store connects to: accounting, stock, warehouse, couriers and marketplaces. Add the last three things that broke and what you would build next if you had the time. If you already have an RFP or tender document, send that instead and we will answer it point by point.' },
 
@@ -303,7 +303,7 @@ export default function ShopifyMaintenanceServicesUKPage() {
                   <HeroInlineForm region="uk" source="uk_shopify_maintenance_hero" service="Shopify Maintenance" submitLabel="Scope my support plan" />
                 </div>
                 <p className="mt-4" style={{ maxWidth: 560, fontSize: 14, color: T.n400 }}>
-                  Each change quoted before work starts. Founder replies within 24 hours.
+                  Each change quoted before work starts. Founder replies within one business day.
                 </p>
               </div>
 
@@ -830,7 +830,7 @@ export default function ShopifyMaintenanceServicesUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Ask the founder a question" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -866,7 +866,7 @@ export default function ShopifyMaintenanceServicesUKPage() {
             <span className="eyebrow">Next step</span>
             <h2>Hand over the upkeep of your Shopify store before peak trading</h2>
             <p className="mt-4">
-              Send your name and work email. The founder replies within 24 hours to set up a short call about your
+              Send your name and work email. The founder replies within one business day to set up a short call about your
               apps and the systems your store feeds. You leave knowing what we would fix first and how the
               support would be quoted. No obligation.
             </p>

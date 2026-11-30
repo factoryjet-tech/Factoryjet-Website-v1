@@ -88,3 +88,18 @@
 @media (min-width: 1024px) {
   .blog-post #content.blog-prose :is(p, li):not(table *, [class*='profileFacts'], [class*='profileFacts'] *, #faqs *):not(:has(img, picture, svg, table)) { max-width: 54ch; }
 }
+
+/* ChatGPT landing fix 1 (30 Nov 2026): on phones the answer comes first.
+ * The hero form is hidden below 768px; a small jump button sits under the H1 and
+ * links to the same form placed after Key Takeaways (or the end of the text). */
+.blog-post .blog-hero-jump,
+.blog-post .blog-lead-phone { display: none; }
+@media (max-width: 767px) {
+  .blog-post .blog-hero-lead { display: none; }
+  .blog-post .blog-lead-phone { display: block; margin: 32px 0; padding: 16px; scroll-margin-top: 88px; }
+  .blog-post .blog-hero-jump {
+    display: inline-flex; align-items: center; gap: 8px; align-self: flex-start;
+    min-height: 44px; padding: 10px 18px; border-radius: 9999px;
+    background: #B23E13; color: #FFFFFF; font-weight: 600; font-size: 16px; text-decoration: none;
+  }
+}

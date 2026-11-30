@@ -450,32 +450,32 @@ export default function AiAgentDevelopmentIndiaPage() {
                 We build AI agents that take one job off your team: answering calls, replying on WhatsApp, reading
                 documents, following up leads. You watch the agent work on your own data before you sign anything.
               </p>
-              <ul className="mt-6 space-y-2 font-fj-body text-[0.9375rem] text-fj-neutral-600">
-                <li>
-                  Rated 5.0 on{' '}
-                  <a className={LINK} href="https://clutch.co/profile/factoryjet-private" rel="noopener">
-                    Clutch from 4 reviews
-                  </a>{' '}
-                  and 5.0 on{' '}
-                  <a className={LINK} href="https://www.goodfirms.co/company/factoryjet-private-limited" rel="noopener">
-                    GoodFirms from 5 reviews
-                  </a>
-                </li>
-                <li>One fixed price per phase, written down before work starts</li>
-                <li>You own the code from day one</li>
-              </ul>
+              <p className="mt-7 font-fj-display text-[1.125rem] font-bold leading-snug text-fj-ink">
+                Tell us the job. We tell you if an agent fits.
+              </p>
+              <HeroInlineForm
+                region="in"
+                source="ai_agent_development_in_hero"
+                service="AI Agent Development"
+                submitLabel="Get my free scoping call"
+              />
             </div>
             <div className="lg:col-span-5">
               <div className="rounded-2xl border border-fj-neutral-200 bg-white p-6 shadow-sm">
-                <p className="font-fj-display text-[1.25rem] font-bold leading-snug text-fj-ink">
-                  Tell us the job. We tell you if an agent fits.
-                </p>
-                <HeroInlineForm
-                  region="in"
-                  source="ai_agent_development_in_hero"
-                  service="AI Agent Development"
-                  submitLabel="Get my free scoping call"
-                />
+                <ul className="space-y-3 font-fj-body text-[0.9375rem] text-fj-neutral-600">
+                  <li>
+                    Rated 5.0 on{' '}
+                    <a className={LINK} href="https://clutch.co/profile/factoryjet-private" rel="noopener">
+                      Clutch from 4 reviews
+                    </a>{' '}
+                    and 5.0 on{' '}
+                    <a className={LINK} href="https://www.goodfirms.co/company/factoryjet-private-limited" rel="noopener">
+                      GoodFirms from 5 reviews
+                    </a>
+                  </li>
+                  <li>One fixed price per phase, written down before work starts</li>
+                  <li>You own the code from day one</li>
+                </ul>
               </div>
             </div>
           </div>

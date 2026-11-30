@@ -817,7 +817,7 @@ export default function ShopifyQuickBooksIntegrationPage() {
                     source="services_shopify_quickbooks_integration_hero"
                     service="Shopify QuickBooks Integration"
                     submitLabel="See a demo on my data"
-                    trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                    trustText="Working software on your own data before you sign. Founder replies within one business day."
                   />
                 </div>
 

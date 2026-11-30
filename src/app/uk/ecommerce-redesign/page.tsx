@@ -128,7 +128,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'working', question: 'What happens if something breaks after launch?',
     answer: 'Defects are fixed inside the build price for a cover period we agree before work starts. After that, support is optional: each change is quoted and approved before we do it, and there is no monthly minimum. You can book a one-off check before peak season and nothing else.' },
   { category: 'working', question: 'Who will I deal with day to day?',
-    answer: 'The founder, Bhavesh Barot, is involved in every project and replies to new enquiries within 24 hours. FactoryJet was founded in 2014 and has worked with more than 500 businesses, with 97% of projects delivered on time.' },
+    answer: 'The founder, Bhavesh Barot, is involved in every project and replies to new enquiries within one business day. FactoryJet was founded in 2014 and has worked with more than 500 businesses, with 97% of projects delivered on time.' },
 ];
 
 /* ─── Six signs listicle (rendered and reused in nothing else) ──────── */
@@ -291,7 +291,7 @@ export default function EcommerceRedesignUKPage() {
                 <div className="mt-6" style={{ maxWidth: 560 }}>
                   <HeroInlineForm region="uk" source="uk_ecommerce_redesign_hero"
                     submitLabel="See a draft of my store"
-                    trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                    trustText="Working software on your own data before you sign. Founder replies within one business day."
                     service="Ecommerce Website Redesign" />
                 </div>
               </div>
@@ -696,7 +696,7 @@ export default function EcommerceRedesignUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -753,7 +753,7 @@ export default function EcommerceRedesignUKPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>See your store redesigned on your own products</h2>
             <p className="mt-4">
-              Send your name, work email and store address. The founder replies within 24 hours with what we would
+              Send your name, work email and store address. The founder replies within one business day with what we would
               change first and how the draft theme would work. No spam, no obligation.
             </p>
             <div className="mt-8" style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>

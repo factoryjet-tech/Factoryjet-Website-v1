@@ -182,7 +182,7 @@ const ExitIntentLeadForm: React.FC<ExitIntentLeadFormProps> = ({
               <CheckCircle className="w-8 h-8 text-emerald-600" />
             </div>
             <h3 className="text-xl font-bold text-slate-900 mb-2">Request sent</h3>
-            <p className="text-sm text-slate-500">We&apos;ll get back to you within 24 hours.</p>
+            <p className="text-sm text-slate-500">Bhavesh, our founder, replies within one business day with what we would fix first.</p>
           </div>
         ) : (
           <div className="p-7 pt-6">
@@ -243,7 +243,7 @@ const ExitIntentLeadForm: React.FC<ExitIntentLeadFormProps> = ({
 
             <p className="flex items-center justify-center gap-1.5 text-center text-xs text-slate-500 mt-3.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-500" />
-              No cost, no obligation. Founder replies within 24 hours.
+              No cost, no obligation. We reply within one business day.
             </p>
 
             <div className="text-center mt-2.5">

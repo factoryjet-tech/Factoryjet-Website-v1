@@ -168,7 +168,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   { category: 'working', question: 'Who owns the portal and the code after launch?',
     answer: 'You do. The code, the repository and the admin accounts are in your name from day one, and platform and app fees are billed to your own accounts. Defects found after launch are fixed inside the build price for a cover period agreed before work starts. After that, support is optional: each change is quoted and approved before we do it, and there is no monthly minimum.' },
   { category: 'working', question: 'How do we get started?',
-    answer: 'Use the form at the top of this page with your name and work email. The next screen lets you upload your brief if you have one. Bhavesh Barot, the founder, answers within 24 hours and sets up a call about how your trade customers order and what software holds their prices. If the fit is right, we build a working draft with your own products and one of your price lists, so you can see the trade portal before you commit to the build.' },
+    answer: 'Use the form at the top of this page with your name and work email. The next screen lets you upload your brief if you have one. Bhavesh Barot, the founder, answers within one business day and sets up a call about how your trade customers order and what software holds their prices. If the fit is right, we build a working draft with your own products and one of your price lists, so you can see the trade portal before you commit to the build.' },
 ];
 
 /* ─── House terms, approved wording (2026-10-16), same as /b2b-ecommerce ── */
@@ -701,7 +701,7 @@ export default function B2bEcommerceAUPage() {
             headline={'Want to see your own price list in a working trade portal?'}
             sub={'Tell us how a trade customer orders from you today and which systems you run. The founder will then say which platform suits you, what the first phase covers, and what a draft built on your own products would show.'}
             label={'See a draft of my trade portal'}
-            note={'Founder replies within 24 hours.'}
+            note={'Founder replies within one business day.'}
           />
         </div>
 
@@ -916,7 +916,7 @@ export default function B2bEcommerceAUPage() {
           items={FAQ_ITEMS}
           heading="B2B ecommerce questions Australian wholesalers and manufacturers ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ SOURCES → references ═══ */}
@@ -948,7 +948,7 @@ export default function B2bEcommerceAUPage() {
               <h2>Get trade orders out of the inbox and into your books</h2>
               <p>
                 Tell us who your trade customers are and which systems hold their prices. Bhavesh Barot, the
-                founder, answers within 24 hours. If the fit is right, the next step is a draft portal loaded with
+                founder, answers within one business day. If the fit is right, the next step is a draft portal loaded with
                 your own products and one of your price lists.
               </p>
               <div className="ctas">

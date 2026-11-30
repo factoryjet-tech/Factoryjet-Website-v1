@@ -253,7 +253,7 @@ export default function CheckerTool() {
         <h3 className="avc-scan-h">You&rsquo;re in. Your report is on its way.</h3>
         <p className="avc-scan-sub">
           We&rsquo;ve got your details and we&rsquo;re finishing your AI visibility report for{' '}
-          <b>{form.website}</b>. It lands in your inbox shortly, and Bhavesh personally reviews every request within 24 hours.
+          <b>{form.website}</b>. It lands in your inbox shortly, and Bhavesh personally reviews every request within one business day.
         </p>
         <a href="/contact" className="avc-btn avc-btn--primary">Talk to us about fixing it</a>
       </div>

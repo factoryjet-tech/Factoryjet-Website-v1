@@ -519,7 +519,7 @@ export default function TampaEcommercePage() {
                   formId="tampa-ecom-hero-form"
                   secondaryHref="#tpa-ecom-districts"
                   secondaryLabel="Explore Tampa Corridors ↓"
-                  trustText="Founder usually replies within 2 to 3 hours. You see a working draft of your store before you sign."
+                  trustText="Founder replies within one business day. You see a working draft of your store before you sign."
                 />
               </div>
 

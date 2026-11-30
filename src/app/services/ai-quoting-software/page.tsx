@@ -180,7 +180,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   { category: 'fit', question: 'Is AI quoting worth it for a small team?', answer: 'It is worth it when quoting is the bottleneck: requests wait days for a reply, or one estimator holds all the pricing knowledge. Count how many quotes you send each week and how long each takes. If that time is a large share of someone’s week, the agent pays for itself sooner.' },
   { category: 'fit', question: 'Does AI quoting work for contractors and installers?', answer: 'Yes, when quotes are built from site details, specs and labor rates that follow rules. The agent reads the request and the attached specs, applies your rates and margins, and drafts the project quote for your estimator to check.' },
   { category: 'fit', question: 'What about AI estimating software for construction takeoff?', answer: 'Takeoff tools such as those that measure quantities from plans solve a different step: counting. A quoting agent prices what has been counted and turns it into a quote in your systems. Some teams use both, with the agent picking up the takeoff output.' },
-  { category: 'fit', question: 'How do we start?', answer: 'Use the form on this page or book a call with the founder. Name and email are enough to start. In the next step you can add the systems involved and attach a sample request or your current quote template. Bhavesh replies within 24 hours.' },
+  { category: 'fit', question: 'How do we start?', answer: 'Use the form on this page or book a call with the founder. Name and email are enough to start. In the next step you can add the systems involved and attach a sample request or your current quote template. Bhavesh replies within one business day.' },
 ];
 
 /* ── JSON-LD ─────────────────────────────────────────────────────────────── */
@@ -269,7 +269,7 @@ export default function AiQuotingSoftwarePage() {
                     source="us_services_ai_quoting_hero"
                     service="AI Quoting Agent"
                     submitLabel="See a demo on my data"
-                    trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                    trustText="Working software on your own data before you sign. Founder replies within one business day."
                   />
                 </div>
 
@@ -478,7 +478,7 @@ export default function AiQuotingSoftwarePage() {
           headline="Send us three past requests and the quotes you sent."
           sub="We run the agent on them and show you its drafts next to yours. If it is not close enough to be worth building, we say so."
           label="Talk to the founder"
-          note="Bhavesh replies within 24 hours."
+          note="Bhavesh replies within one business day."
         />
 
         {/* 8. PHASES */}

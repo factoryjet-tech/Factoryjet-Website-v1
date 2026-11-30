@@ -81,7 +81,7 @@ export const post: BlogPost = {
       <p className="mb-4">For a local business that is unusually good news, because <strong>the assets AI engines read are the same assets that win the map pack</strong>: your Google Business Profile, your reviews, and your citations across directories. Ten years of local SEO advice turns out to have been AI-visibility advice as well. If an agency pitches you AI search work that consists only of adding schema to your website, ask what they will do off it.</p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">The eight best local SEO companies in the USA, compared</h2>
-      <div className="overflow-x-auto mb-6">
+      <div className="overflow-x-auto mb-6 max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full text-sm border-collapse">
           <thead>
             <tr className="bg-gray-50">
@@ -110,6 +110,10 @@ export const post: BlogPost = {
       <p className="mb-4">We wrote this list and list ourselves first. The seven agencies below include larger teams: WebFX states 750 staff and thirty years, and Thrive states 160 experts and twenty.</p>
       <p className="mb-4">Where we genuinely compete is narrower. We treat local SEO and AI search visibility as one project rather than two line items, which matters more now that the engines read the same profile and review signals the map pack does. We work month-to-month, and on a small account the founder is actually on it. Scope and terms are on the <a href="/services/local-seo" className="text-orange-600 underline">local SEO service page</a>.</p>
       <p className="mb-4"><strong>Consider us if</strong> you are a small business and want both handled together without a lock-in. <strong>Look elsewhere if</strong> you need franchise-scale coverage or the largest team available. That is HigherVisibility or WebFX, both listed below.</p>
+      <div className="mt-4 mb-2 not-prose">
+        <p className="mb-3">Want FactoryJet to do it? Get a written plan for your own site before you sign.</p>
+        <a href="/services/local-seo" className="text-orange-600 underline font-semibold">Get a local SEO plan</a>
+      </div>
 
       <h3 className="text-xl font-bold mt-6 mb-3">2. Thrive Agency, best for multi-service work on short terms</h3>
       <p className="mb-4">Founded in 2005 in Arlington, Texas, with a stated &quot;160+ online marketing experts&quot; and operations across 25 cities. It reports a &quot;95% client retention rate&quot; and seven consecutive years on the Inc. 5000, with &quot;150+ Reviews&quot; on Google and &quot;100+ Reviews&quot; on Clutch, both at five stars.</p>

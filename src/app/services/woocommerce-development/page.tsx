@@ -793,7 +793,7 @@ export default function WoocommerceDevelopmentPage() {
           headline="Get a fixed quote for your WooCommerce store"
           sub="Tell us what you sell, what your store needs to do and whether you are on WooCommerce today. We reply with a scope, a fixed price and a launch date. No hourly billing, no obligation."
           label="Get my WooCommerce quote"
-          note="Bhavesh, our founder, reads every request and usually replies within 2 to 3 hours."
+          note="Bhavesh, our founder, reads every request and replies within one business day."
         />
 
         {/* -- 6. WHAT GOES WRONG (the page's only dark section) ------------------------------------------─-- */}

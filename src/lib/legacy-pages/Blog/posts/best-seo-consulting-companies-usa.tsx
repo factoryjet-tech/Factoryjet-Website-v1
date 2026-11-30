@@ -82,7 +82,7 @@ export const post: BlogPost = {
       <p className="mb-4"><strong>Disclosure, up front:</strong> FactoryJet is on this list, at number ten. Everything said about the other nine was fetched from their own websites on 7 September 2026 and is quoted or attributed. Nobody paid to appear.</p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">The ten compared</h2>
-      <div className="overflow-x-auto mb-6">
+      <div className="overflow-x-auto mb-6 max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full text-sm border-collapse">
           <thead>
             <tr className="bg-gray-50">
@@ -158,6 +158,10 @@ export const post: BlogPost = {
       <p className="mb-4">The narrow case where we are the right call is real, though, and it follows directly from the firm-versus-independent split at the top of this page. Most independents will not execute. Most enterprise firms are not built for a small budget. A small business that needs both the diagnosis and someone to actually do the work afterwards falls between the two, and that gap is where we work, month-to-month, with AI search visibility handled alongside classic SEO rather than sold separately. Scope is on the <a href="/services/seo-consulting" className="text-orange-600 underline">SEO consulting service page</a>.</p>
       <p className="mb-4"><strong>Consider us if</strong> you need the roadmap and the hands and you are not enterprise. <strong>Look elsewhere if</strong> you want a senior independent strategist. That is Aleyda Solis, Eli Schwartz or Kevin Indig, and we have ranked them above us for that reason.</p>
 
+      <div className="mt-4 mb-2 not-prose">
+        <p className="mb-3">Want FactoryJet to do it? Get a written plan for your own site before you sign.</p>
+        <a href="/services/seo-consulting" className="text-orange-600 underline font-semibold">Get an SEO consulting plan</a>
+      </div>
       <h2 className="text-2xl font-bold mt-8 mb-4">How to run your shortlist this week</h2>
       <ul className="list-disc pl-6 mb-4 space-y-2">
         <li><strong>Answer the capability-or-capacity question first.</strong> It halves the list immediately.</li>

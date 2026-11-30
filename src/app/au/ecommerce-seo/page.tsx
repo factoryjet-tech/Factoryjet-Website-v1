@@ -1093,7 +1093,7 @@ export default function EcommerceSeoAUPage() {
           items={FAQ_ITEMS}
           heading="Ecommerce SEO and Shopify SEO questions Australian store owners ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light, US finalcta) ═══ */}
@@ -1103,7 +1103,7 @@ export default function EcommerceSeoAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>Turn your collections and products into organic sales</h2>
               <p>
-                Send your name, work email and store URL. The founder replies within 24 hours to book a short call about
+                Send your name, work email and store URL. The founder replies within one business day to book a short call about
                 your platform, your categories and what is holding the store back, and whether you need an agency, a
                 one-off audit or just a few fixes. No spam, no obligation.
               </p>

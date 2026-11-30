@@ -488,7 +488,7 @@ export const post: BlogPost = {
       <h2 className="text-2xl font-bold mt-10 mb-4">The shortlist at a glance</h2>
       <p className="mb-4">Find the rows that match how you sell, then read those profiles in full. Fees are in the fee table further down.</p>
       <p className="md:hidden text-sm text-gray-600 mb-2">Swipe sideways to see every column.</p>
-      <div className="mb-8 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div className="mb-8 not-prose max-w-full" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: 560 }}>
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -574,6 +574,12 @@ export const post: BlogPost = {
                       </>
                     )}
                   </p>
+                  {f.name === 'FactoryJet (that is us)' && (
+                    <div className="mt-4 mb-2 not-prose">
+                      <p className="mb-3">Want FactoryJet to set it up? Start with a free audit of your products and channels.</p>
+                      <a href="/services/tiktok-shop-agency" className="inline-block rounded-lg bg-[#B23E13] px-5 py-3 font-semibold text-white">Get a TikTok Shop audit</a>
+                    </div>
+                  )}
                 </div>
               );
             })}
@@ -658,7 +664,7 @@ export const post: BlogPost = {
         On the pages we read on 23 October 2026, four of the 12 other agencies publish a fee. We copied them exactly. They are each agency&rsquo;s own figures, not FactoryJet prices.
       </p>
       <p className="md:hidden text-sm text-gray-600 mb-2">Swipe sideways to see every column.</p>
-      <div className="mb-4 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div className="mb-4 not-prose max-w-full" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: 600 }}>
           <thead>
             <tr className="bg-gray-800 text-white">
@@ -728,7 +734,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         These are the business sites on Google&rsquo;s first page for &ldquo;tiktok shop agency&rdquo; in the US when we checked on 23 October 2026 (DataForSEO), with the title Google showed for each. We list them so you can compare; we have not reviewed their services. TikTok&rsquo;s own pages, including its Marketing Partners directory, are left out.
       </p>
-      <div className="mb-4 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <div className="mb-4 not-prose max-w-full" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
         <table className="w-full border-collapse text-sm" style={{ width: '100%' }}>
           <thead>
             <tr className="bg-gray-800 text-white">

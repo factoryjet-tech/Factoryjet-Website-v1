@@ -460,7 +460,7 @@ export const post: BlogPost = {
         <p className="mb-4">
           Whichever route you lean towards, bring one real workflow and a sample of the data behind it. We will build a
           small working version on that data so you can judge the result, then quote the build as a fixed price in
-          writing. Founder replies within 24 hours.
+          writing. Founder replies within one business day.
         </p>
         <a
           href="/contact"
@@ -723,7 +723,7 @@ export const post: BlogPost = {
         <p className="text-[#4B5563] text-base leading-relaxed mb-6">
           Tell us the workflow, the systems behind it and who on your team will own it. We will show a working version on
           your own data, then quote the build as a fixed price in writing. You own the code from day one. Founder replies
-          within 24 hours.
+          within one business day.
         </p>
         <div className="flex flex-wrap items-center gap-4">
           <a

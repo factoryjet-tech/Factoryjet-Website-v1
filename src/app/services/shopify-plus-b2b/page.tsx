@@ -340,7 +340,7 @@ export default function ShopifyPlusB2BPage() {
                   source="us_shopify_plus_b2b_hero"
                   region="us"
                   submitLabel="See a draft of my store"
-                  trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                  trustText="Working software on your own data before you sign. Founder replies within one business day."
                 />
               </div>
 
@@ -698,7 +698,7 @@ export default function ShopifyPlusB2BPage() {
           headline="Send us one price list and one real wholesale order."
           sub="Tell us your ERP, how many trade accounts you have and how they order today. We reply with what the Shopify build would cover, phase by phase."
           label="Talk to the founder"
-          note="Working software on your own data before you sign. Founder replies within 24 hours."
+          note="Working software on your own data before you sign. Founder replies within one business day."
         />
 
         {/* ── Questions to ask any agency ── */}

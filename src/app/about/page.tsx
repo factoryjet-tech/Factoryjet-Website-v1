@@ -4,29 +4,30 @@ import { aboutAlternates } from '@/data/hreflangMap';
 import SiteHeader from '@/components/v2/SiteHeader';
 import SiteFooter from '@/components/v2/SiteFooter';
 import ModalCTAButton from '@/components/v2/ModalCTAButton';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
 
 export const metadata: Metadata = {
-  title: 'About FactoryJet | E-Commerce Agency for DTC & B2B Brands',
+  title: 'About FactoryJet | Ecommerce and AI Services Company',
   description:
-    'FactoryJet is an e-commerce development agency for DTC and B2B brands. We build omnichannel commerce on Shopify, Magento, WooCommerce and Commerceflo.',
+    'FactoryJet is an ecommerce and AI services company, founded in 2014 and registered as FactoryJet Private Limited. 500+ businesses served. Founder: Bhavesh Barot.',
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',
-    title: 'About FactoryJet | E-Commerce Agency for DTC & B2B Brands',
+    title: 'About FactoryJet | Ecommerce and AI Services Company',
     description:
-      'An e-commerce development agency that consults, designs, builds, and implements omnichannel commerce for DTC and B2B brands. Platform-agnostic. A decade-plus building commerce.',
+      'An ecommerce and AI services company for DTC and B2B brands: online stores, B2B portals, ERP links and AI agents. Founded 2014. 500+ businesses served.',
     url: 'https://factoryjet.com/about',
-    images: [{ url: 'https://factoryjet.com/og-default.png', width: 1200, height: 630, alt: 'FactoryJet, e-commerce development agency for DTC and B2B brands' }],
+    images: [{ url: 'https://factoryjet.com/og-default.png', width: 1200, height: 630, alt: 'FactoryJet, ecommerce and AI services company for DTC and B2B brands' }],
     locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'About FactoryJet | E-Commerce Agency for DTC & B2B Brands',
+    title: 'About FactoryJet | Ecommerce and AI Services Company',
     description:
-      'An e-commerce development agency for DTC and B2B brands. We build omnichannel commerce on Shopify, Magento, WooCommerce, or Commerceflo.',
+      'An ecommerce and AI services company for DTC and B2B brands. Founded 2014, registered as FactoryJet Private Limited, 500+ businesses served.',
     images: ['https://factoryjet.com/og-default.png'],
   },
   alternates: { canonical: 'https://factoryjet.com/about', languages: aboutAlternates },
@@ -45,7 +46,7 @@ const jsonLd = {
       '@id': 'https://factoryjet.com/about#webpage',
       url: 'https://factoryjet.com/about',
       // Freshness signal. Keep honest: bump when content actually changes.
-      dateModified: '2026-09-24',
+      dateModified: '2026-11-30',
       isPartOf: { '@type': 'WebSite', '@id': 'https://factoryjet.com/#website', url: 'https://factoryjet.com', name: 'FactoryJet' },
       publisher: { '@id': 'https://factoryjet.com/#organization' },
     },
@@ -59,6 +60,14 @@ const jsonLd = {
     },
   ],
 };
+
+/** Confirmed facts only (docs/reports/chatgpt-landing-2026-11-30/FIX-BRIEF.md). */
+const FACTS = [
+  { k: 'Founded', v: '2014' },
+  { k: 'Registered company', v: 'FactoryJet Private Limited' },
+  { k: 'Businesses served', v: '500+' },
+  { k: 'On-time delivery', v: '97% of projects' },
+];
 
 const WHAT_WE_DO = [
   { k: 'Consult', d: 'We map your channels, catalog, and B2B rules, then recommend the platform and architecture that fit, not the one we happen to prefer.' },
@@ -94,20 +103,65 @@ export default function AboutPage() {
       />
 
       <main className="bg-white font-fj-body text-[#14110F]">
-        {/* Hero */}
-        <section className="mx-auto max-w-[1180px] px-5 py-16 md:py-24">
+        {/* Hero. 49 of 50 AI answers that cite /about ask "what is FactoryJet / is it
+            legitimate?" (docs/reports/chatgpt-landing-2026-11-30). The first screen answers
+            that with checkable facts and a contact button. */}
+        <section className="mx-auto max-w-[1180px] px-5 py-12 md:py-20">
           <p className="font-fj-mono text-xs font-semibold uppercase tracking-[0.12em] text-[#B23E13]">About FactoryJet</p>
-          <h1 className="mt-3 max-w-[22ch] font-fj-display text-4xl font-extrabold leading-[1.07] tracking-tight md:text-5xl">
-            An e-commerce development agency for DTC and B2B brands.
+          <h1 className="mt-3 max-w-[24ch] font-fj-display text-4xl font-extrabold leading-[1.07] tracking-tight md:text-5xl">
+            An ecommerce and AI services company for DTC and B2B brands.
           </h1>
           <p className="mt-5 max-w-[640px] text-[17px] leading-relaxed text-[#46403B]">
-            FactoryJet consults, designs, develops, and implements omnichannel commerce. We build the storefront, the
-            B2B portal, and the unified layer underneath, so products, inventory, and orders stay in sync across every
-            channel you sell through. You own and operate what we build.
+            FactoryJet is an ecommerce and AI services company. We build online stores, B2B portals, the links to
+            your ERP, and AI agents that do one job inside your systems. You own everything we build.
           </p>
-          <p className="mt-4 max-w-[640px] text-[17px] leading-relaxed text-[#46403B]">
-            A decade-plus building commerce. Most of the brands we work with are US-based, across DTC and B2B.
-          </p>
+
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Link
+              href="/contact"
+              className="inline-flex items-center justify-center rounded-xl bg-[#B23E13] px-6 py-3.5 font-fj-body text-[15px] font-semibold text-white transition-transform hover:-translate-y-0.5"
+            >
+              Contact us
+            </Link>
+            <a
+              href={CALENDLY}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center rounded-xl border border-[#E7DED6] bg-white px-6 py-3.5 font-fj-body text-[15px] font-semibold text-[#14110F] transition-transform hover:-translate-y-0.5"
+            >
+              Talk to the founder
+            </a>
+          </div>
+
+          <dl className="mt-8 grid max-w-[900px] grid-cols-1 gap-x-8 gap-y-3 rounded-2xl border border-[#E7DED6] bg-[#FFF8F5] p-5 text-[15px] sm:grid-cols-2 md:p-6">
+            {FACTS.map((f) => (
+              <div key={f.k} className="flex flex-col gap-0.5">
+                <dt className="font-fj-mono text-[11px] font-semibold uppercase tracking-[0.1em] text-[#6E635A]">{f.k}</dt>
+                <dd className="text-[#14110F]">{f.v}</dd>
+              </div>
+            ))}
+            <div className="flex flex-col gap-0.5">
+              <dt className="font-fj-mono text-[11px] font-semibold uppercase tracking-[0.1em] text-[#6E635A]">Independent reviews</dt>
+              <dd className="text-[#14110F]">
+                <ClutchRatingLink prefix="" className="font-semibold text-[#B23E13] underline underline-offset-2" />
+              </dd>
+            </div>
+            <div className="flex flex-col gap-0.5">
+              <dt className="font-fj-mono text-[11px] font-semibold uppercase tracking-[0.1em] text-[#6E635A]">Founder</dt>
+              <dd className="text-[#14110F]">
+                <Link href="/author/bhavesh-barot" className="font-semibold text-[#B23E13] underline underline-offset-2">Bhavesh Barot</Link>
+              </dd>
+            </div>
+            <div className="flex flex-col gap-0.5 sm:col-span-2">
+              <dt className="font-fj-mono text-[11px] font-semibold uppercase tracking-[0.1em] text-[#6E635A]">Clients include</dt>
+              <dd className="text-[#14110F]">
+                Exaco,{' '}
+                <Link href="/case-studies/gpsuk-promotional-products" className="font-semibold text-[#B23E13] underline underline-offset-2">GPSUK (Commerceflo)</Link>,{' '}
+                <Link href="/case-studies/sow-easy-distributor-portal" className="font-semibold text-[#B23E13] underline underline-offset-2">Sow Easy</Link> and{' '}
+                <Link href="/case-studies/washington-law-group-accident-detection-agent" className="font-semibold text-[#B23E13] underline underline-offset-2">Washington Law Group</Link>
+              </dd>
+            </div>
+          </dl>
         </section>
 
         {/* What we do */}

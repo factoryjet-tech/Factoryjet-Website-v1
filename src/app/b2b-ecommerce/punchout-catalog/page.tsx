@@ -297,7 +297,7 @@ export default function PunchoutCatalogPage() {
                 </p>
                 <HeroInlineForm source="us_punchout_hero" region="us" submitLabel="Send my punchout brief"
                   service="Punchout Catalog Development"
-                  trustText="Working software on your own data before you sign. Bhavesh replies within 24 hours."
+                  trustText="Working software on your own data before you sign. Bhavesh replies within one business day."
                 />
               </div>
               <div className="pp-stage" role="img" aria-label="A punchout session: a buyer opens a supplier store from Coupa, sees contract prices, and returns the cart for approval.">

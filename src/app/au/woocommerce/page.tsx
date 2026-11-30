@@ -300,7 +300,7 @@ export default function WooCommerceAUPage() {
                 Australian businesses, from one broken sync to a full rebuild, and you own every line of code.
               </p>
               <HeroInlineForm region="au" source="au_woocommerce_hero" submitLabel="See a draft of my store"
-                trustText="Working software on your own data before you sign. Founder replies within 24 hours." />
+                trustText="Working software on your own data before you sign. Founder replies within one business day." />
             </div>
 
             <div className="specpanel" aria-label="How a WooCommerce project with FactoryJet works">
@@ -519,7 +519,7 @@ export default function WooCommerceAUPage() {
         <div className="au-midcta">
           <MidPageCTA
             headline={'Send your WooCommerce brief, or the RFP you already wrote'}
-            sub={'Attach the document, a plugin list, or three lines on what keeps breaking. The founder reads it, replies within 24 hours, and tells you what a first phase would cover.'}
+            sub={'Attach the document, a plugin list, or three lines on what keeps breaking. The founder reads it, replies within one business day, and tells you what a first phase would cover.'}
             label={'Send my WooCommerce brief'}
           />
         </div>
@@ -753,7 +753,7 @@ export default function WooCommerceAUPage() {
           items={FAQ_ITEMS}
           heading="WooCommerce developer questions Australian businesses ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ SOURCES → references ═══ */}
@@ -782,7 +782,7 @@ export default function WooCommerceAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>See a draft of your WooCommerce store before you sign anything</h2>
               <p>
-                Open the form and send your name, work email and a few lines on the store. Within 24 hours the
+                Open the form and send your name, work email and a few lines on the store. Within one business day the
                 founder writes back with times for a call on your store, the systems around it and what a first
                 phase would cover. No spam, no obligation.
               </p>

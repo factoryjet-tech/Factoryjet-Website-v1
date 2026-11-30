@@ -25,6 +25,7 @@ import {
 } from '@/utils/gtm';
 import { useLeadEnrichment } from '@/components/lead/useLeadEnrichment';
 import { useTurnstile } from '@/components/lead/useTurnstile';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -41,6 +42,9 @@ export interface HeroInlineFormProps {
   secondaryLabel?: string;
   /** Optional trust note shown below the submit row. */
   trustText?: string;
+  /** Append the Clutch rating link to the trust note. Off by default: about half the
+   *  pages that use this form already show a Clutch link near the hero. */
+  showClutch?: boolean;
   /** Service this form is about (e.g. 'AI Agent Development'), sent with the lead
    *  so it is labelled, not guessed from the URL. */
   service?: string;
@@ -54,6 +58,7 @@ const HeroInlineForm: React.FC<HeroInlineFormProps> = ({
   secondaryHref,
   secondaryLabel,
   trustText,
+  showClutch = false,
   service,
 }) => {
   const [name, setName] = useState('');
@@ -194,7 +199,8 @@ const HeroInlineForm: React.FC<HeroInlineFormProps> = ({
 
         <div className={`mt-2.5 flex gap-2 font-fj-body ${secondaryHref && secondaryLabel ? 'flex-col sm:flex-row sm:items-center sm:justify-between' : 'items-center'}`} style={{ fontSize: '12.5px', color: '#4a5a6b' }}>
           <span>
-            {trustText ?? <><b style={{ color: '#0F2138', fontWeight: 600 }}>Founder replies within 24 hours.</b> No spam, no obligation.</>}
+            {trustText ?? <><b style={{ color: '#0F2138', fontWeight: 600 }}>Bhavesh, our founder, replies within one business day</b> with next steps and, after a short call, a fixed price in writing.</>}
+            {showClutch && <ClutchRatingLink />}
           </span>
           {secondaryHref && secondaryLabel && (
             <a
@@ -210,7 +216,7 @@ const HeroInlineForm: React.FC<HeroInlineFormProps> = ({
         {/* Invisible Turnstile (interaction-only): no visible widget unless challenged. */}
         <div ref={turnstile.containerRef} className="empty:hidden" />
 
-        {sent && <p className="mt-2 font-fj-body text-[13px]" role="status" style={{ color: '#0F2138' }}>Request sent. We reply within 24 hours.</p>}
+        {sent && <p className="mt-2 font-fj-body text-[13px]" role="status" style={{ color: '#0F2138' }}>Request sent. We reply within one business day.</p>}
       </div>
     </form>
     {enrichment.modal}

@@ -665,7 +665,7 @@ export default function SeoCopywritingPage() {
                     source="services_seo_copywriting_hero"
                     service="SEO Copywriting"
                     submitLabel="Get pages written"
-                    trustText="Fixed quote per batch, in writing. Founder replies within 24 hours."
+                    trustText="Fixed quote per batch, in writing. Founder replies within one business day."
                   />
                 </div>
                 <div className="mt-5">

@@ -113,7 +113,7 @@ export default function UsFaqPage() {
         <FaqTopics
           eyebrow="FREQUENTLY ASKED QUESTIONS"
           headline="E-commerce development, omnichannel commerce, and working with FactoryJet."
-          lead="If your question is not below, send a short brief and answers usually come back inside 24 hours."
+          lead="If your question is not below, send a short brief. Bhavesh, our founder, replies within one business day."
           updated={{ iso: PAGE_MODIFIED, label: '22 October 2026' }}
           topics={FAQ_CATEGORIES}
           items={FAQ_ITEMS}

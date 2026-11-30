@@ -134,7 +134,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   { category: 'working', question: 'Can you run an ecommerce audit for a store in Perth or regional Queensland?',
     answer: 'Yes. We work with ecommerce businesses in every Australian state, using video workshops, shared screens, a shared project board and written reports, and we schedule calls in your business hours, including Perth time. The founder and the senior team stay on your project whichever city your warehouse is in.' },
   { category: 'working', question: 'How do we get started?',
-    answer: 'Send your name and work email through the form on this page. The founder, Bhavesh Barot, replies within 24 hours to book a short call. If you have a written brief or an RFP, send it with your reply. On the call we go through your channels, your systems and the decision in front of you, and you leave knowing the right first step, even if you choose another firm.' },
+    answer: 'Send your name and work email through the form on this page. The founder, Bhavesh Barot, replies within one business day to book a short call. If you have a written brief or an RFP, send it with your reply. On the call we go through your channels, your systems and the decision in front of you, and you leave knowing the right first step, even if you choose another firm.' },
 ];
 
 /* ─── Australian ecommerce consultancies (open self-disclosure, ItemList).
@@ -911,7 +911,7 @@ export default function EcommerceConsultantAUPage() {
           items={FAQ_ITEMS}
           heading="Ecommerce consultant questions Australian store owners ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ SOURCES → references ═══ */}
@@ -935,7 +935,7 @@ export default function EcommerceConsultantAUPage() {
                 <div className="eyebrow">Ready when you are</div>
                 <h2>Get a ranked fix list for your store, then see the first fix working on your data</h2>
                 <p>
-                  Send your name and work email. The founder replies within 24 hours to book a short call about your
+                  Send your name and work email. The founder replies within one business day to book a short call about your
                   channels, your systems and the decision in front of you. No obligation, and no monthly minimum if you
                   choose to work with us.
                 </p>

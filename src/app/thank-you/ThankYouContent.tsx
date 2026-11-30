@@ -100,7 +100,7 @@ export default function ThankYouContent() {
       </h1>
 
       <p className="mb-7 max-w-xl text-base leading-relaxed text-slate-500 sm:text-lg">
-        Bhavesh reads your request himself and replies within 24 hours, often the same day.
+        Bhavesh, our founder, reads your request himself and replies within one business day with next steps and, after a short call, a fixed price in writing.
         Want answers sooner? Pick a call time that works for you.
       </p>
 
@@ -125,7 +125,7 @@ export default function ThankYouContent() {
         </a>
       </div>
       <p className="mt-1.5 text-[13px] text-slate-500">
-        No commitment · We reply within 24 hours · No spam
+        No commitment · We reply within one business day · No spam
       </p>
 
       {/* What happens next */}
@@ -135,8 +135,8 @@ export default function ThankYouContent() {
       >
         {[
           { n: 1, h: 'We read your request', p: 'Bhavesh reviews every lead himself. No junior reps, no bots.' },
-          { n: 2, h: 'You hear back in 24h', p: 'A real reply with next steps and a few questions about your goals.' },
-          { n: 3, h: 'We scope and quote', p: 'A clear plan and timeline. Most sites ship in about 7 days.' },
+          { n: 2, h: 'You hear back in one business day', p: 'A real reply with next steps and a few questions about your goals.' },
+          { n: 3, h: 'We scope and quote', p: 'After a short call, a fixed price in writing and a clear plan. Most sites ship in about 7 days.' },
         ].map((s) => (
           <div key={s.n} className="rounded-2xl border border-slate-100 bg-white p-6">
             <div className="mb-3 flex h-8 w-8 items-center justify-center rounded-[9px] bg-[#FFF0EA] text-sm font-extrabold text-[#B23E13]">

@@ -178,7 +178,7 @@ const TERMS = [
   { k: 'What you own', v: 'The code, prompts, tool definitions, test set and any MCP server, in your own repository from day one. No license fee from us.' },
   { k: 'Claude usage', v: 'Can run on your own Anthropic, Bedrock, Google Cloud or Foundry account, billed at cost with no markup, or we manage it for you. Either way, we keep managing the servers, AI models, APIs and maintenance, so your team does not have to.' },
   { k: 'After launch', v: 'Defects fixed inside the build price for a cover period agreed before work starts. Support is optional, each change quoted and approved per request, no monthly minimum.' },
-  { k: 'Who you deal with', v: 'Bhavesh Barot, founder of FactoryJet. He replies within 24 hours.' },
+  { k: 'Who you deal with', v: 'Bhavesh Barot, founder of FactoryJet. He replies within one business day.' },
 ];
 
 const PROOF: { tag: string; title: string; body: ReactNode; href: string; label: string }[] = [
@@ -234,7 +234,7 @@ const FAQS: Faq[] = [
   { id: 'Q21', category: 'faq-cost', question: 'How much does it cost to build an AI agent on Claude?', answer: 'As a market reference, development firm ProductCrafters puts 2026 AI agent builds at about $5,000 to $180,000 or more. The number of systems the agent reads and writes moves the price far more than the choice of Claude, because connecting systems and testing edge cases is the same work on any model. Model choice changes your usage bill, which goes to your own account. FactoryJet quotes a fixed price in writing after one scoping call.', sources: [{ href: SRC.cost, label: 'ProductCrafters: AI agent development cost' }] },
   { id: 'Q22', category: 'faq-terms', question: 'Do we own the code and the prompts?', answer: 'Yes, from day one. The code lives in your own Git repository, along with the prompts, the tool definitions, the test set and any MCP server we write. There is no license fee from us. You can keep us on for support, hand the work to your own team or bring in another firm. Claude usage itself is between you and Anthropic or your cloud provider.' },
   { id: 'Q23', category: 'faq-terms', question: 'What happens after the agent goes live?', answer: 'Defects are fixed inside the build price for a cover period we agree before work starts. After that, support is optional: each change is quoted and approved before we start, with no monthly minimum. Agents drift when your prices, policies or data change, and Anthropic retires older models on a published schedule, so we can watch accuracy and move you to a newer model when one is due.', sources: [{ href: '/services/ai-agent-monitoring', label: 'AI agent monitoring and support', internal: true }] },
-  { id: 'Q24', category: 'faq-terms', question: 'Can we send you an RFP or a written brief?', answer: 'Yes, please do. Email it to connect@factoryjet.com, or attach it at the second step of the form on this page. A useful brief names the job, the systems it touches, a rough weekly volume and who checks the work today. Bhavesh, our founder, reads every brief and replies within 24 hours with questions or a time for a scoping call.' },
+  { id: 'Q24', category: 'faq-terms', question: 'Can we send you an RFP or a written brief?', answer: 'Yes, please do. Email it to connect@factoryjet.com, or attach it at the second step of the form on this page. A useful brief names the job, the systems it touches, a rough weekly volume and who checks the work today. Bhavesh, our founder, reads every brief and replies within one business day with questions or a time for a scoping call.' },
   { id: 'Q25', category: 'faq-terms', question: 'Do you build Claude agents for companies outside the US?', answer: 'Yes. We work with clients in the US, the UK, Australia and other countries. If your data has to stay in one region, we check which Claude endpoints your cloud offers there before we design the agent, because that can decide whether the agent runs on the Claude API or inside Bedrock, Google Cloud or Foundry.' },
 ];
 
@@ -366,7 +366,7 @@ export default function ClaudeAiAgentDevelopmentPage() {
                   source="services_claude_ai_agent_development_hero"
                   service="Claude AI Agent Development"
                   submitLabel="See a demo on my data"
-                  trustText="Working software on your own data before you sign. Founder replies within 24 hours."
+                  trustText="Working software on your own data before you sign. Founder replies within one business day."
                 />
               </div>
             </div>

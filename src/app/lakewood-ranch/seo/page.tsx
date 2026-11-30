@@ -216,7 +216,7 @@ const EVALUATION_CRITERIA = [
   },
   {
     label: 'Who answers when I have a question?',
-    factoryjet: 'Founder Bhavesh Barot replies within 24 hours. We work remotely with US clients and schedule calls in US business hours.',
+    factoryjet: 'Founder Bhavesh Barot replies within one business day. We work remotely with US clients and schedule calls in US business hours.',
     traditional: 'A support ticket queue and a new account manager every few months.',
   },
 ];
@@ -343,7 +343,7 @@ const FAQ_ITEMS = [
   {
     category: 'process',
     question: 'Who will I work with at FactoryJet?',
-    answer: 'Founder Bhavesh Barot replies within 24 hours. FactoryJet was founded in 2014, has worked with 500+ businesses and delivers 97% of work on time. We work remotely with US clients and schedule calls in US business hours. We also do white-label SEO work for agencies. Every change is quoted and approved before it starts.',
+    answer: 'Founder Bhavesh Barot replies within one business day. FactoryJet was founded in 2014, has worked with 500+ businesses and delivers 97% of work on time. We work remotely with US clients and schedule calls in US business hours. We also do white-label SEO work for agencies. Every change is quoted and approved before it starts.',
   },
 ];
 

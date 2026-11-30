@@ -112,7 +112,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'london', question: 'Who actually does the work on my project?',
     answer: 'Senior engineers and designers, not juniors handed the project after the sales call. The founder stays involved on every build, so the person who scopes your work is close to the person who delivers it. That is rare in the London agency market, where the pitch team and the delivery team are often strangers.' },
   { category: 'london', question: 'How do we get started, and what do you need from me?',
-    answer: 'Send your name and email through the form on this page. The founder replies within 24 hours to book a short call, where we scope the project and give you a fixed quote. To begin, that is all we need from you.' },
+    answer: 'Send your name and email through the form on this page. The founder replies within one business day to book a short call, where we scope the project and give you a fixed quote. To begin, that is all we need from you.' },
 
   { category: 'design', question: 'What makes a London website actually convert visitors into customers?',
     answer: 'Clear hierarchy, fast mobile load, trust signals placed where doubt appears, and one obvious next step per page. We design around the decision your customer is trying to make, which matters more in London because the alternative is one search away. We then prove what works with analytics after launch rather than guessing.' },
@@ -1062,7 +1062,7 @@ export default function LondonWebDesignPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -1128,7 +1128,7 @@ export default function LondonWebDesignPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>Let us build a London website that sells</h2>
             <p className="mt-4">
-              Tell us what you are working on. You will hear back from the founder within 24 hours with honest,
+              Tell us what you are working on. You will hear back from the founder within one business day with honest,
               specific next steps. No spam, no obligation.
             </p>
             <div className="mt-8" style={{ display: 'flex', justifyContent: 'center', gap: 12, flexWrap: 'wrap' }}>

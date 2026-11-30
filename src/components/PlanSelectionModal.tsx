@@ -153,7 +153,7 @@ const PlanSelectionModal: React.FC<PlanSelectionModalProps> = ({
                     Request Submitted!
                   </h4>
                   <p className="text-slate-600 mb-6">
-                    Our team will contact you within 2 hours with a custom proposal for the {selectedPlan} plan.
+                    Bhavesh, our founder, replies within one business day about the {selectedPlan} plan, with next steps and, after a short call, a fixed price in writing.
                   </p>
                   <button
                     onClick={handleClose}
@@ -254,7 +254,7 @@ const PlanSelectionModal: React.FC<PlanSelectionModalProps> = ({
                   </button>
 
                   <p className="text-xs text-slate-500 text-center">
-                    100% Secure. No spam. Response within 2 hours.
+                    100% Secure. No spam. We reply within one business day.
                   </p>
                 </form>
               )}

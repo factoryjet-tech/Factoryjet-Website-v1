@@ -5,6 +5,7 @@ import Link from 'next/link';
 import SiteHeader from '@/components/v2/SiteHeader';
 import SiteFooter from '@/components/v2/SiteFooter';
 import HeroInlineForm from '@/components/HeroInlineForm';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import FinalCTA from '@/components/v2/FinalCTA';
 import ModalCTAButton from '@/components/v2/ModalCTAButton';
@@ -757,6 +758,13 @@ export default function FaireAlternativesPage() {
                   <HeroInlineForm region="us" source="faire_alternatives_hero" service="E-commerce" submitLabel="Plan my wholesale portal" />
                 </div>
 
+                <p className="mt-4 max-w-2xl font-fj-body text-sm leading-relaxed text-fj-neutral-600">
+                  Fixed price per phase, quoted in writing after a short call. Where the project allows, you see a
+                  working draft on your own products before you sign. Recent wholesale build:{' '}
+                  <Link href="/case-studies/sow-easy-distributor-portal" className="font-semibold text-[#B23E13] underline underline-offset-2">Sow Easy</Link>,
+                  a trade store connected to Odoo<ClutchRatingLink className="font-semibold text-[#B23E13] underline underline-offset-2" />
+                </p>
+
                 <div className="mt-5">
                   <Link
                     href={CALENDLY}
@@ -933,7 +941,7 @@ export default function FaireAlternativesPage() {
                   We will tell you which of these fit what you sell.
                 </p>
                 <p className="mt-2 font-fj-body text-sm leading-relaxed text-fj-neutral-600">
-                  Bhavesh, our founder, replies within 24 hours. He covers what each marketplace asks of a new
+                  Bhavesh, our founder, replies within one business day. He covers what each marketplace asks of a new
                   brand, from its own published rules, and how to keep stock and orders in step with your own
                   store once you sell in more than one place.
                 </p>

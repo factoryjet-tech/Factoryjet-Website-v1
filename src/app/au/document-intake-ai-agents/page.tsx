@@ -464,7 +464,7 @@ export default function DocumentIntakeAiAgentsAUPage() {
                 Your team still retypes customer purchase orders, delivery dockets and credit applications from PDFs
                 and phone photos into Xero, MYOB, NetSuite, Cin7 Core or Unleashed. We build an AI intake agent that
                 reads each document, checks it against your own records and ABN Lookup, and files a draft for a person
-                to confirm. Working software on your own documents before you sign. Founder replies within 24 hours.
+                to confirm. Working software on your own documents before you sign. Founder replies within one business day.
               </p>
               <HeroInlineForm region="au" source="au_document_intake_ai_agents_hero" submitLabel="See a demo on my data" />
             </div>
@@ -1157,7 +1157,7 @@ export default function DocumentIntakeAiAgentsAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>See the agent read your own orders, dockets and forms</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to arrange a demo on a batch of your
+                Send your name and work email. The founder replies within one business day to arrange a demo on a batch of your
                 documents and a short call about the system they need to end up in. No spam, no obligation.
               </p>
             </div>

@@ -1,5 +1,5 @@
 import Image from "next/image";
-import UkAuditButton from "./UkAuditButton";
+import HeroInlineForm from "@/components/HeroInlineForm";
 import ClutchRatingLink from "@/components/v2/ClutchRatingLink";
 
 // ── Hero ─────────────────────────────────────────────────────────────────────
@@ -14,7 +14,7 @@ import ClutchRatingLink from "@/components/v2/ClutchRatingLink";
 // draw, H1 word stagger that rewrote the H1 innerHTML after hydration, CTA and
 // trust-bar fade-ups, skyline rise) is gone: everything paints in its final
 // state with the HTML. The scroll cue fade is CSS scroll-driven (see the
-// <style> below). Only the audit button hydrates, via ./UkAuditButton.
+// <style> below). Only the inline lead form hydrates.
 export default function Hero() {
   return (
     <section
@@ -133,23 +133,22 @@ export default function Hero() {
                 lineHeight: 1.5,
               }}
             >
-              Scoped in writing, quoted before work starts, delivered on
-              fixed-price milestones.
+              Fixed price per phase, quoted in writing after a short call.
             </p>
           </div>
 
-          {/* CTAs */}
+          {/* 2026-11-30 (fix 8): /uk had no inline form. The hero button opened a
+              generic "Let's Build Something Great" modal that started with a
+              service picker. A UK form now sits here, with the Clutch rating right
+              under it (fix 2). */}
+          <div className="max-w-[540px]">
+            <HeroInlineForm region="uk" source="uk_hub_hero" submitLabel="Get my free UK audit" />
+            <p className="font-fj-body mt-2 text-[13px] text-fj-neutral-600"><ClutchRatingLink prefix="" /></p>
+          </div>
+
           <div
-            className="mt-7 flex flex-col items-stretch gap-3 sm:flex-row sm:flex-wrap sm:items-center"
+            className="mt-5 flex flex-col items-stretch gap-3 sm:flex-row sm:flex-wrap sm:items-center"
           >
-            <UkAuditButton
-              trackName="get_your_free_digital_audit"
-              location="hero"
-              className="font-fj-body w-full rounded-2xl px-7 py-3.5 text-[15px] font-semibold text-white transition-transform duration-200 will-change-transform hover:-translate-y-0.5 sm:w-auto"
-              style={{ backgroundColor: "#B23E13", minHeight: 48 }}
-            >
-              Get your free UK digital audit
-            </UkAuditButton>
             <a
               href="/portfolio"
               className="font-fj-body w-full rounded-2xl border border-fj-neutral-200 bg-white px-7 py-3.5 text-center text-[15px] font-semibold text-fj-ink transition-colors duration-200 hover:border-fj-ink sm:w-auto"
@@ -185,7 +184,6 @@ export default function Hero() {
               </li>
             ))}
           </ul>
-          <p className="font-fj-body mt-2 text-[13px] text-fj-neutral-600"><ClutchRatingLink prefix="" /></p>
         </div>
 
         {/* Right column, 5 of 12 */}

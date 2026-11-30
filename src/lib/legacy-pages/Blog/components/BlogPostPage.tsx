@@ -99,6 +99,9 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({
     : scanPostContent(post.content).hasOwnMidCta
       ? post.content
       : withMidPageCTA(post.content, <BlogMidPageCTA offer={leadOffer} />);
+  const phoneLead = (
+    <BlogLeadCapture slug={post.slug} offer={leadOffer} id="blog-lead-form" className="blog-lead-phone" />
+  );
   return (
     <div className={`blog-post min-h-screen bg-[#FAFAF7] relative${post.slug === 'best-ai-seo-agencies-india' ? ' blog-india-guide' : ''}`}>
       <ReadingProgress />
@@ -154,6 +157,16 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({
             {post.title}
           </h1>
 
+          {/* Phones only (VisualQA.css): one small button that jumps to the full form,
+              which now sits after the short answer instead of filling the first screen.
+              ChatGPT landing fix 1, 30 Nov 2026. */}
+          <a href="#blog-lead-form" className="blog-hero-jump">
+            {leadOffer.button}
+            <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+              <path d="M5 2v6M2 5l3 3 3-3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </a>
+
           {(() => {
             const authorProfile = getAuthorByName(post.author);
             return (
@@ -181,6 +194,7 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({
               </Link>
             );
           })()}
+          {/* Tablet and desktop keep the form in the hero; hidden on phones in VisualQA.css. */}
           <div className="blog-hero-lead">
             <BlogLeadCapture slug={post.slug} offer={leadOffer} />
           </div>
@@ -222,10 +236,17 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({
                 </div>
               )}
 
+              {/* Phone copy of the hero form, right after the short answer (same
+                  `blog_<slug>` source; shown only below 768px in VisualQA.css). */}
+              {post.keyTakeaways && phoneLead}
+
               {/* Main Content Body */}
               <div id="content" className="blog-prose prose prose-slate prose-sm md:prose-base lg:prose-lg max-w-none prose-headings:font-display prose-headings:font-bold prose-headings:text-gray-900 prose-a:text-[#F05A28] prose-a:no-underline hover:prose-a:underline prose-img:rounded-xl prose-img:shadow-lg prose-p:leading-relaxed prose-li:text-gray-700">
                 {keyboardReadableTables(content)}
               </div>
+
+              {/* Posts without Key Takeaways get the phone form at the end of the text. */}
+              {!post.keyTakeaways && phoneLead}
 
 
               {/* AEO: FAQ Module */}

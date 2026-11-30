@@ -4,7 +4,8 @@
 // page's Perfect Page score. No mesh gradient, no glow, no particles.
 
 import Image from "next/image";
-import UkAuditButton from "@/app/uk/sections/UkAuditButton";
+import HeroInlineForm from "@/components/HeroInlineForm";
+import ClutchRatingLink from "@/components/v2/ClutchRatingLink";
 
 const TRUST: string[] = [
   "Liverpool City Region and Merseyside",
@@ -23,7 +24,7 @@ const ANSWER_POINTS: string[] = [
 export default function Hero() {
   // 2026-09-26 (perf): server component. The GSAP fade-up stagger on the intro
   // items (eyebrow, H1, subhead, CTAs) was removed, so the LCP text paints in its
-  // final state with the HTML. Only the audit button hydrates, via UkAuditButton.
+  // final state with the HTML. Only the inline lead form hydrates.
 
   return (
     <section
@@ -130,17 +131,23 @@ export default function Hero() {
               ))}
             </ul>
 
+            {/* 2026-11-30 (fix 8): inline form near the top. The only inline form
+                used to sit at the foot of a very long phone page. Price terms and
+                the Clutch rating sit beside it (fixes 2 and 5). */}
+            <div data-hero-item className="max-w-[540px]">
+              <HeroInlineForm region="uk" source="uk_liverpool_hero" submitLabel="Get a free site review" />
+              <p className="mt-3 font-fj-body text-sm font-semibold text-fj-ink">
+                Fixed price per phase, quoted in writing after a short call.
+              </p>
+              <p className="mt-1 font-fj-body text-sm text-fj-neutral-600">
+                <ClutchRatingLink prefix="" />
+              </p>
+            </div>
+
             <div
               data-hero-item
-              className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center"
+              className="mt-5 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center"
             >
-              <UkAuditButton
-                trackName="get_a_free_site_review"
-                location="hero"
-                className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-[#F05A28] px-7 py-3 text-lg font-semibold text-white transition-opacity hover:opacity-90"
-              >
-                Get a free site review
-              </UkAuditButton>
               <a
                 href="#what-you-get"
                 className="inline-flex min-h-[48px] items-center justify-center rounded-full border border-fj-neutral-200 bg-white px-7 py-3 font-fj-body text-[15px] font-semibold text-fj-ink transition-colors hover:border-[#B23E13]"

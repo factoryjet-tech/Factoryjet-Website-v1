@@ -251,7 +251,7 @@ const COMPARE_ROWS = [
     ],
   },
   {
-    feature: 'Replies quickly, usually the same day',
+    feature: 'Replies within one business day',
     values: [
       <CompareIcon key="fj" kind="yes" />,
       <CompareIcon key="ag" kind="partial" />,

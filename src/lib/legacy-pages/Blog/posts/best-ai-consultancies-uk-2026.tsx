@@ -693,6 +693,12 @@ export const post: BlogPost = {
                       </>
                     )}
                   </p>
+                  {f.name.startsWith('FactoryJet') && (
+                    <div className="my-5 not-prose">
+                      <p className="mb-3">Want FactoryJet to do it? Get a written plan for your own business before you sign.</p>
+                      <a href="/uk/ai-consulting" className="inline-block rounded-lg bg-[#B23E13] px-5 py-3 font-semibold text-white">Get an AI consulting plan</a>
+                    </div>
+                  )}
                 </div>
               );
             })}

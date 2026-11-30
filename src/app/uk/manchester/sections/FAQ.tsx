@@ -204,7 +204,7 @@ export default function FAQ() {
                 >
                   Reach out
                 </a>{" "}
-                and we&apos;ll get back to you shortly.
+                and we&apos;ll reply within one business day.
               </p>
             </div>
           </aside>

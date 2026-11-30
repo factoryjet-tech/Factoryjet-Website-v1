@@ -1009,7 +1009,7 @@ export default function NetsuiteVsQuickbooksPage() {
           headline="Scope your QuickBooks to NetSuite move from one field list"
           sub="List the stores, entities, warehouses and apps that touch QuickBooks today. We reply with what moves, what gets rebuilt and the order we would do it in."
           label="Get my move scoped"
-          note="Bhavesh replies within 24 hours."
+          note="Bhavesh replies within one business day."
         />
 
         {/* ── Cost ── */}

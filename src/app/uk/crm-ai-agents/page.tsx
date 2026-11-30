@@ -363,7 +363,7 @@ export default function CrmAiAgentsUKPage() {
                   <div className="scorecard-val" style={{ color: T.red, fontSize: 15 }}>Never</div>
                 </div>
                 <p style={{ fontSize: 13, marginTop: 12 }}>
-                  Working software on your own data before you sign. Founder replies within 24 hours.
+                  Working software on your own data before you sign. Founder replies within one business day.
                 </p>
               </div>
             </div>
@@ -611,7 +611,7 @@ export default function CrmAiAgentsUKPage() {
 
         <MidPageCTA
           headline={'Send the brief. See the agent on your own HubSpot or Salesforce records.'}
-          sub={'Tell us your CRM, the first job and who signs off. The founder replies within 24 hours, and the demo runs on a sample of your records before you sign anything.'}
+          sub={'Tell us your CRM, the first job and who signs off. The founder replies within one business day, and the demo runs on a sample of your records before you sign anything.'}
           label={'See a demo on my data'}
         />
 
@@ -863,7 +863,7 @@ export default function CrmAiAgentsUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -899,7 +899,7 @@ export default function CrmAiAgentsUKPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>See a CRM agent work on your own records</h2>
             <p className="mt-4">
-              Send your name, work email and the CRM you use. The founder replies within 24 hours to book a short
+              Send your name, work email and the CRM you use. The founder replies within one business day to book a short
               call, and the demo runs on a sample of your HubSpot or Salesforce data before you sign.
             </p>
             <div className="mt-8" style={{ display: 'flex', justifyContent: 'center', gap: 12, flexWrap: 'wrap' }}>

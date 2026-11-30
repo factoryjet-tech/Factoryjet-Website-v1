@@ -491,7 +491,7 @@ export default function RealEstateWebsiteDesignPage() {
         formSlot={<HeroInlineForm region="us" source="us_services_real_estate_website_design_hero" />}
         eyebrow="REAL ESTATE WEBSITE DESIGN"
         headline="Real Estate Websites That Rank Locally and Convert Visitors Into Leads"
-        lead="Custom agent, team, and brokerage websites with IDX integration and neighborhood pages, built to outrank generic templates on local search. Fixed price, scoped to your build. 7-day delivery. No ongoing platform fees."
+        lead="Custom agent, team, and brokerage websites with IDX integration and neighborhood pages, built to outrank generic templates on local search. Fixed price per phase, quoted in writing after a short call. 7-day delivery. No ongoing platform fees."
         secondaryCta={{ label: 'See Pricing', href: '#pricing' }}
         trustItems={['IDX integration included', '7-day delivery', 'No ongoing platform fees']}
         rightSlot={
@@ -621,7 +621,7 @@ export default function RealEstateWebsiteDesignPage() {
           headline="From Market Strategy to Live Site: 5 Stages"
           lead="Every real estate website FactoryJet builds starts with your market, not a template. Here's how a typical agent site comes together in 7 days."
           stages={journeyStages}
-          closingNote="5 STAGES · 7-DAY DELIVERY · IDX INTEGRATION INCLUDED · FREE QUOTE IN 24 HOURS"
+          closingNote="5 STAGES · 7-DAY DELIVERY · IDX INTEGRATION INCLUDED · REPLY IN ONE BUSINESS DAY"
         />
       </main>
 
@@ -688,10 +688,10 @@ export default function RealEstateWebsiteDesignPage() {
         variant="dark"
         eyebrow="START YOUR PROJECT"
         headline="Get a custom real estate website that ranks in your market, in 7 days"
-        sub="Tell us your market, your neighborhoods, and your IDX provider. We'll send a free quote within 24 hours. No sales call required."
+        sub="Tell us your market, your neighborhoods, and your IDX provider. We reply within one business day, and after a short call you get a fixed price in writing."
         primaryCta={{ label: 'Get a Free Quote', modal: true, region: 'us' }}
         secondaryCta={{ label: 'See All Pricing', href: '/pricing' }}
-        objectionHandler="7-day delivery. IDX integration included. No ongoing platform fees. Free quote in 24 hours."
+        objectionHandler="7-day delivery. IDX integration included. No ongoing platform fees. We reply within one business day."
       />
 
       <SiteFooter linkColumns={US_FOOTER_COLUMNS} />

@@ -137,7 +137,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'working', question: 'Do we have to sign a long contract?',
     answer: 'No. Each phase is scoped, priced and signed on its own, so you can stop after any of them. You own the listings, the data, any code and the accounts it runs in. Defects in what we build are fixed inside the build price for a cover period agreed before work starts. If you want us to keep running the account afterwards, that is optional, with no monthly minimum.' },
   { category: 'working', question: 'What should we send you to get a quote?',
-    answer: 'A short brief is ideal, or your existing RFP if you have one. Tell us which Amazon stores you sell on, roughly how many SKUs, whether you use FBA or FBM, your order hub and accounting system, and what is going wrong. A recent business report export from Seller Central helps. The founder replies within 24 hours, and we quote a fixed price per phase.' },
+    answer: 'A short brief is ideal, or your existing RFP if you have one. Tell us which Amazon stores you sell on, roughly how many SKUs, whether you use FBA or FBM, your order hub and accounting system, and what is going wrong. A recent business report export from Seller Central helps. The founder replies within one business day, and we quote a fixed price per phase.' },
   { category: 'working', question: 'Can we see some work before we commit?',
     answer: 'Yes. Before you sign, we rewrite a few of your real listings, or show a working order sync on a sample of your own data, so you can judge the work rather than a slide deck. It costs you nothing, and it shows quickly whether we understand your catalogue and your systems.' },
 ];
@@ -298,7 +298,7 @@ export default function AmazonAgencyUKPage() {
                 <div className="mt-6" style={{ maxWidth: 560 }}>
                   <HeroInlineForm region="uk" source="uk_amazon_agency_hero" submitLabel="See my listings draft" />
                   <p style={{ fontSize: 13, color: T.n400, marginTop: 10 }}>
-                    Working examples on your own listings before you sign. Founder replies within 24 hours.
+                    Working examples on your own listings before you sign. Founder replies within one business day.
                   </p>
                 </div>
               </div>
@@ -545,7 +545,7 @@ export default function AmazonAgencyUKPage() {
           headline={'One settlement export shows where your Amazon hours go'}
           sub={'Send us one recent settlement export and tell us which order hub and accounting system you run. On a short call we show where the hours go and what a fixed-price first phase would cover.'}
           label={'Book my Amazon review call'}
-          note="The founder replies within 24 hours."
+          note="The founder replies within one business day."
         />
 
         {/* ═══ 7. COMPARISON TABLE ═══ */}
@@ -643,7 +643,7 @@ export default function AmazonAgencyUKPage() {
                   <li>What is going wrong, in your own words</li>
                   <li>A recent Seller Central business report, if you can share one</li>
                 </ul>
-                <p style={{ fontSize: 13, color: T.n400, marginTop: 12 }}>The founder replies within 24 hours.</p>
+                <p style={{ fontSize: 13, color: T.n400, marginTop: 12 }}>The founder replies within one business day.</p>
               </div>
             </div>
           </div>
@@ -794,7 +794,7 @@ export default function AmazonAgencyUKPage() {
                 </nav>
                 <div className="faq-sidebar-cta">
                   <ModalCTAButton label="Still have a question? Ask the founder →" region="uk" modalVariant="default" btnVariant="secondary-light" />
-                  <p>Replies within 24 hours.</p>
+                  <p>Replies within one business day.</p>
                 </div>
               </aside>
 
@@ -849,7 +849,7 @@ export default function AmazonAgencyUKPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>Find out where your Amazon channel loses money</h2>
             <p className="mt-4">
-              Send your name and work email. The founder replies within 24 hours to book a short call about your
+              Send your name and work email. The founder replies within one business day to book a short call about your
               Amazon stores, your systems and what is going wrong, and we show you work on your own listings before
               you sign anything.
             </p>

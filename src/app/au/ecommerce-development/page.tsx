@@ -206,7 +206,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   { category: 'working', question: 'Can you also help with SEO and AI search after launch?',
     answer: 'Yes. Every store we build ships with clean URLs, product structured data and fast pages, which is the foundation for both. For ongoing work, our SEO service for Australian businesses handles rankings and content, and our AI SEO service focuses on getting your brand named in ChatGPT, Perplexity and Google AI Overviews. Nobody can guarantee a ranking or an AI mention, so we never promise one.' },
   { category: 'working', question: 'How do we get started?',
-    answer: 'Send your name and work email through the form on this page. The founder replies within 24 hours to book a short call, where we look at your catalogue, your current store if you have one, and which platform actually fits. That first conversation is useful whether or not we end up working together, and it costs nothing.' },
+    answer: 'Send your name and work email through the form on this page. The founder replies within one business day to book a short call, where we look at your catalogue, your current store if you have one, and which platform actually fits. That first conversation is useful whether or not we end up working together, and it costs nothing.' },
 ];
 
 /* ─── Named Australian ecommerce agencies (open self-disclosure, ItemList).
@@ -1267,7 +1267,7 @@ export default function EcommerceDevelopmentAUPage() {
           items={FAQ_ITEMS}
           heading="Ecommerce agency questions Australian business owners ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light, US finalcta) ═══ */}
@@ -1277,7 +1277,7 @@ export default function EcommerceDevelopmentAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>Build an online store that sells, and a team that stays</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to book a short call about your
+                Send your name and work email. The founder replies within one business day to book a short call about your
                 catalogue, your platform and what a realistic timeline looks like. No spam, no obligation.
               </p>
             </div>

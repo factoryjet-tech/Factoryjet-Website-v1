@@ -920,7 +920,7 @@ export default function RealEstateWebsitesAUPage() {
           items={FAQ_ITEMS}
           heading="Real estate website and SEO questions Australian agents actually ask"
           askLabel="Still have a question? Ask the founder →"
-          askNote="Replies within 24 hours."
+          askNote="Replies within one business day."
         />
 
         {/* ═══ FINAL CTA (light) ═══ */}
@@ -930,7 +930,7 @@ export default function RealEstateWebsitesAUPage() {
               <div className="eyebrow">Ready when you are</div>
               <h2>A website that wins appraisals, with listings that look after themselves</h2>
               <p>
-                Send your name and work email. The founder replies within 24 hours to book a short call about your CRM,
+                Send your name and work email. The founder replies within one business day to book a short call about your CRM,
                 your suburbs and your current site. No spam, no obligation.
               </p>
             </div>
