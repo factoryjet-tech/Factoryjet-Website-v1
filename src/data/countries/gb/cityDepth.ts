@@ -1116,7 +1116,7 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
         },
         {
           q: 'Can you build an ecommerce website for a Nottingham retailer?',
-          a: 'Yes. For a Nottingham retailer that usually means a Shopify or WooCommerce store with product data imported cleanly, card payments, delivery and collection rules, and product pages set up for search before launch. Whito listed UK ecommerce sites at £5,000 to £20,000 or more (read 30 November 2026). For Sow Easy, a UK client, we built a WooCommerce store connected to Odoo.'
+          a: 'Yes. For a Nottingham retailer that usually means a Shopify or WooCommerce store with product data imported cleanly, card payments, delivery and collection rules, and product pages set up for search before launch. Whito listed UK ecommerce sites at £5,000 to £20,000 or more (read 30 November 2026). For GPSUK, a UK promotional products distributor, we built a B2B ecommerce store with a distributor portal, where trade buyers log in, see their own prices and reorder.'
         },
         {
           q: 'Do you build accessible websites for Nottingham healthcare and education?',

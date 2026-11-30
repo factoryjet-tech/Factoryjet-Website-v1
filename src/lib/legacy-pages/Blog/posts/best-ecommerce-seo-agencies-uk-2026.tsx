@@ -39,7 +39,7 @@ const FIRMS: Firm[] = [
     url: 'https://factoryjet.com/uk/ecommerce-seo',
     source: 'https://factoryjet.com/uk/ecommerce-seo',
     group: 'commerce',
-    based: 'Works remotely with UK clients and schedules calls in UK business hours',
+    based: 'Works with clients across the UK and schedules calls in UK business hours',
     type: 'Ecommerce build and SEO team; 500+ businesses served since 2014',
     platforms: 'Shopify and Shopify Plus, WooCommerce, Magento (Adobe Commerce) and BigCommerce',
     clients: 'DTF (Shopify), Mannik (WooCommerce), Sow Easy (WooCommerce) and GPSUK (Commerceflo)',

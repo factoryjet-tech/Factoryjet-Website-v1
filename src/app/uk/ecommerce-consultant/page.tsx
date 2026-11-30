@@ -854,7 +854,7 @@ export default function EcommerceConsultantUKPage() {
                 <div className="stack mt-6">
                   <p>
                     Plenty of people search for an ecommerce consultant in London, expecting to need someone nearby.
-                    For this work you do not. We run ecommerce consulting remotely, with video calls, shared screens and
+                    For this work you do not. We run ecommerce consulting with video calls, shared screens and
                     written reports, for brands in London, Manchester, Birmingham, Leeds, Bristol, Scotland and
                     everywhere between.
                   </p>

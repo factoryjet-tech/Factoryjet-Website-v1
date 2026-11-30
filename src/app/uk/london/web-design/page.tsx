@@ -991,7 +991,7 @@ export default function LondonWebDesignPage() {
                 <h3>Probably not a fit</h3>
                 <ul className="no-list mt-4">
                   <li>You want the cheapest possible site. A template builder will genuinely serve you better</li>
-                  <li>You want an agency to sit in your office in Zone 1 every week. We work remotely by design</li>
+                  <li>You want an agency to sit in your office in Zone 1 every week. We run projects on video calls and shared boards</li>
                   <li>You want a full brand identity built from nothing. That is a brand designer&apos;s job, not ours</li>
                   <li>You need ongoing monthly SEO more than you need a new site. Fix the ranking work first</li>
                   <li>Nobody on your side can free up a few hours a week for reviews and content</li>

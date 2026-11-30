@@ -832,14 +832,30 @@ export default function HeadlessShopifyDevelopmentUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 760 }}>
               <span className="eyebrow">Related work, labelled by platform</span>
-              <h2>Commerce we have built: UK trade stores and a US Shopify store</h2>
+              <h2>Commerce we have built: a headless storefront, UK trade stores and a US Shopify store</h2>
               <p className="lead mt-4">
-                The two UK projects below are not Shopify builds. Both show trade buyers ordering at their own prices,
-                one on Commerceflo and one on WooCommerce reading stock and prices from Odoo. Our Shopify example is
-                a US store on a custom theme, not a headless build.
+                Our headless example is Belle Maison: a Next.js front end reading a commerce API, the same pattern as a
+                Next.js storefront on Shopify, with Commerceflo as the back end instead of Shopify. The two UK projects
+                below are trade stores, also not Shopify builds. Our Shopify example is a US store on a custom theme.
               </p>
             </div>
-            <ul className="col-2 mt-8">
+            {/* Belle Maison: naming approved by Bhavesh 2026-11-30. Stack read from the client repo package.json
+                30 Nov 2026: Next.js 15 storefront backed by the CommerceFlo storefront API. Not Shopify. */}
+            <div className="card mt-8">
+              <h3>Headless build: Belle Maison (Next.js on Commerceflo)</h3>
+              <p className="mt-4">
+                Belle Maison sells artificial plants, home decor and LED lighting to trade and retail buyers. Its
+                storefront is a separate Next.js 15 app that reads products, trade price tiers and quotes from the
+                Commerceflo API, so the design and page speed are not tied to the back end. Swap that API for
+                Shopify&rsquo;s Storefront API and you have a headless Shopify store.
+              </p>
+              <p className="mt-4">
+                <a href="https://bellemaison.in/" target="_blank" rel="noopener noreferrer" style={inlineLink}>See the live store</a>
+                {' '}or{' '}
+                <a href="/case-studies/belle-maison-ecommerce-success" style={inlineLink}>read the Belle Maison case study</a>
+              </p>
+            </div>
+            <ul className="col-2 mt-6">
               <li className="card">
                 <h3>GPSUK</h3>
                 <p className="mt-4">A trade storefront on Commerceflo, where UK business buyers log in, see their own account prices and reorder promotional products. Live, with SEO and AI search work continuing.</p>

@@ -44,7 +44,7 @@ const FIRMS: Firm[] = [
     url: 'https://factoryjet.com/uk/ai-consulting',
     source: 'https://factoryjet.com/uk/ai-consulting',
     group: 'Us',
-    based: 'Works remotely with UK clients, over video calls in UK working hours',
+    based: 'Works with clients across the UK, over video calls in UK working hours',
     type: 'AI consulting that leads into a build: AI agents and AI inside ecommerce and operations',
     clients: 'Small and mid-size businesses; 500+ businesses served since 2014',
     what: 'We advise and then build. We map one process, check the data and the UK GDPR position, tell you whether to buy a tool or build one, and then design, build and support the AI agent or integration if a build is the right call. Our strongest ground is where AI meets online stores, B2B ordering, finance and operations. The founder is involved in every project, we can host on UK or EU cloud, and you own what we build.',
@@ -435,7 +435,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: "What is the best nearshore generative AI consulting firm for a UK company?",
-    a: "Nearshore means a team in a nearby country and a similar time zone, which for a UK buyer usually means Europe. Helium42 works from London and Hamminkeln in Germany. Winder.AI says the engineers its founder works with most are in London and Italy. FactoryJet works remotely with UK clients and holds calls in UK working hours.",
+    a: "Nearshore means a team in a nearby country and a similar time zone, which for a UK buyer usually means Europe. Helium42 works from London and Hamminkeln in Germany. Winder.AI says the engineers its founder works with most are in London and Italy. FactoryJet works with clients across the UK and holds calls in UK working hours.",
   },
   {
     q: "I run a creative agency in Bristol. Who can train my team to use AI in real client workflows?",
@@ -536,7 +536,7 @@ export const post: BlogPost = {
     "Every fact below was read on each firm's own website, on 9 October 2026, or 16 November 2026 for Vantage Growth Partners and 18 November 2026 for HoursBack. Nobody paid to be listed, and the order is not a ranking.",
     'Nine of the 15 other firms publish prices. A first step runs from £2,999 for a workshop (AI Expert UK) to £10,000 for an audit (OpenKit), and Vantage Growth Partners charges from £297 a month. Most figures exclude VAT.',
     'Nine of the 16 list a London location on their own sites. The London table gives each address and its source.',
-    'FactoryJet is on this list. We work remotely with UK clients, and we advise and then build.',
+    'FactoryJet is on this list. We work with clients across the UK, and we advise and then build.',
   ],
   faqs: FAQS,
   content: (
@@ -628,7 +628,7 @@ export const post: BlogPost = {
             {FIRMS.map((f) => (
               <tr key={f.name} className={f.group === 'Us' ? 'bg-orange-50' : 'odd:bg-white even:bg-gray-50'}>
                 <td className="p-3 border border-gray-200 font-semibold align-top">{f.name}</td>
-                <td className="p-3 border border-gray-200 align-top">{f.group === 'Us' ? 'Ecommerce and operations, remote' : f.group}</td>
+                <td className="p-3 border border-gray-200 align-top">{f.group === 'Us' ? 'Ecommerce and operations' : f.group}</td>
                 <td className="p-3 border border-gray-200 align-top">{f.type}</td>
                 <td className="p-3 border border-gray-200 align-top">{f.based}</td>
                 <td className="p-3 border border-gray-200 align-top">
@@ -855,7 +855,7 @@ export const post: BlogPost = {
               <th className="p-3 text-left border border-gray-700"></th>
               <th className="p-3 text-left border border-gray-700">UK specialist consultancy</th>
               <th className="p-3 text-left border border-gray-700">Big Four or global firm</th>
-              <th className="p-3 text-left border border-gray-700 bg-[#B23E13]">Remote specialist (e.g. FactoryJet)</th>
+              <th className="p-3 text-left border border-gray-700 bg-[#B23E13]">Founder-led specialist (e.g. FactoryJet)</th>
             </tr>
           </thead>
           <tbody>

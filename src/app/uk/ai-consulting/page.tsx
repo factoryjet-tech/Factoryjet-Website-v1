@@ -107,7 +107,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   { category: 'choosing', question: 'How do I find a good AI consultant near me?',
     answer: 'Location matters less than you think, because most AI consulting work is done over video with shared documents. Look instead for three things: examples of systems they have actually put live, a clear view on when not to use AI, and a named senior person who will do the work. Ask to speak to the person who would run your assessment before you sign.' },
   { category: 'choosing', question: 'Do you work with businesses in London?',
-    answer: 'Yes. We work with businesses in London and across the rest of the UK, including Manchester, Birmingham, Leeds and Scotland. The work is run remotely, with regular video calls, shared workshops and written outputs. AI consulting and engineering do not need anyone on-site, so a firm outside London gets the same senior team and the same depth of work.' },
+    answer: 'Yes. We work with businesses in London and across the rest of the UK, including Manchester, Birmingham, Leeds and Scotland. The work runs on regular video calls, shared workshops and written outputs. AI consulting and engineering do not need anyone on-site, so a firm outside London gets the same senior team and the same depth of work.' },
   { category: 'choosing', question: 'Are you tied to one AI vendor?',
     answer: 'No. We do not resell any AI platform, so we have no reason to push one. We recommend Microsoft Copilot, ChatGPT Enterprise, Claude, or a custom build depending on what your team already uses, where your data lives, and what the job needs. Often the right answer is an off-the-shelf tool set up properly, not a build.' },
   { category: 'choosing', question: 'Will you tell us not to use AI?',
@@ -676,7 +676,7 @@ export default function AiConsultingUKPage() {
                   <p>
                     A lot of people search for an AI consultancy in London, or type &ldquo;AI consulting near
                     me&rdquo;, expecting to need someone down the road. For this kind of work you do not. We run
-                    engagements remotely, with video workshops, shared process maps and written reports, for
+                    engagements with video workshops, shared process maps and written reports, for
                     businesses in London, Manchester, Birmingham, Leeds, Bristol, Scotland and everywhere between.
                   </p>
                   <p>

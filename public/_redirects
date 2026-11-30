@@ -140,15 +140,11 @@
 # Old: /services/web-design/[city]  →  New: /web-design/[city]
 # NOTE (2026-07-01): bare /services/web-design redirect removed — US web-design
 # service page now lives at /services/web-design (US-as-root migration).
-/services/web-design/ahmedabad /web-design/ahmedabad 301
-/services/web-design/bangalore /web-design/bangalore 301
-/services/web-design/chennai /web-design/chennai 301
-/services/web-design/delhi /web-design/delhi 301
-/services/web-design/hyderabad /web-design/hyderabad 301
-/services/web-design/madurai /web-design/madurai 301
-/services/web-design/mumbai /web-design/mumbai 301
-/services/web-design/pune /web-design/pune 301
-/services/web-design/surat /web-design/surat 301
+# COLLAPSED 2026-11-30: 9 explicit /services/web-design/{india-city} rules became
+# one placeholder (saves ~420 bytes). Safe because src/app/services/web-design has
+# no sub-routes, and the new-york and cleveland rules above it still win (top-most
+# rule applies). Every Indian city root under /web-design/ is a live page.
+/services/web-design/:city /web-design/:city 301
 
 # NOTE: /ecommerce-development URL migration was reverted 2026-05-18.
 # /services/ecommerce-development is the US ecommerce hub (geo mirror sends Indian visitors
@@ -257,13 +253,12 @@
 # Migrated 6 real client case studies from legacy /case/ family to v2 /case-studies/.
 # Old /case/{slug} URLs 301 to new /case-studies/{slug} URLs to preserve Google equity.
 # See audit-current-state/26_case_study_mockup_and_repositioning_2026-05-28.md
-/case/belle-maison-ecommerce-success /case-studies/belle-maison-ecommerce-success 301
-/case/impulse-branding-migration /case-studies/impulse-branding-migration 301
-/case/formative-concepts-bim /case-studies/formative-concepts-bim 301
-/case/grofresh-manufacturing-erp /case-studies/grofresh-manufacturing-erp 301
 /case/fliying-pixel-agency /case-studies/flying-pixel-agency 301
 /case-studies/fliying-pixel-agency /case-studies/flying-pixel-agency 301
-/case/rukman-transport-logistics /case-studies/rukman-transport-logistics 301
+# COLLAPSED 2026-11-30: 5 same-slug /case/{slug} rules became /case/:slug (saves
+# ~300 bytes). The misspelt fliying-pixel rule above stays explicit and wins.
+# Old /case/{unknown} URLs now land on /case-studies/{unknown} instead of the index.
+/case/:slug /case-studies/:slug 301
 /case /case-studies 301
 
 # ── MOCK CASE STUDIES DELETION (2026-05-27 evening) ──────────────────────────

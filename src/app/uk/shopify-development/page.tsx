@@ -610,7 +610,7 @@ export default function ShopifyDevelopmentPage() {
         <div className="stack">
           <p>Shopify is the platform many UK online shops run on, and the default themes are competent. Competent is the problem. A stock Dawn install is built to work for a candle shop, a bike shop and a band&#8217;s merchandise page at the same time, so it argues for none of them. A custom theme from a Shopify development partner is what buys you a store that argues for your products.</p>
           <div className="pull-quote">The theme is your best salesperson. A generic one works against you.</div>
-          <p>We design in Figma first, get every page signed off, and only then write Liquid. Fixing a layout in a design file takes an afternoon. Fixing it in week three of engineering takes a week. We work with UK brands in London, Manchester, Birmingham, Leeds, Nottingham, Edinburgh and Glasgow, mostly remotely with calls in UK hours.</p>
+          <p>We design in Figma first, get every page signed off, and only then write Liquid. Fixing a layout in a design file takes an afternoon. Fixing it in week three of engineering takes a week. We work with UK brands in London, Manchester, Birmingham, Leeds, Nottingham, Edinburgh and Glasgow, with calls in UK hours.</p>
 
           <h3 style={{ fontSize: '15px', marginTop: '8px', marginBottom: '10px' }}>Four ways UK brands start with us</h3>
           <ol className="spec-list">

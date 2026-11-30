@@ -148,7 +148,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'working', question: 'Do we own the website and integrations you build?',
     answer: 'Yes. The theme, custom code, integrations and documentation are yours, and the platform account is in your name. We are not a platform you rent. If you move the work in-house or to another agency, it keeps running. We would rather keep you because the support is good than because you are locked in. That is the opposite of agencies that disappear after launch.' },
   { category: 'working', question: 'Do you work with businesses across the UK?',
-    answer: 'Yes. We work with manufacturers, wholesalers and distributors across England, Scotland, Wales and Northern Ireland. Projects run remotely with video workshops, shared plans and a staging site you can test. Where it helps, we spend time understanding how your warehouse and sales office really handle an order, because that shapes the build more than any design choice.' },
+    answer: 'Yes. We work with manufacturers, wholesalers and distributors across England, Scotland, Wales and Northern Ireland. Projects run with video workshops, shared plans and a staging site you can test. Where it helps, we spend time understanding how your warehouse and sales office really handle an order, because that shapes the build more than any design choice.' },
 ];
 
 /* ─── Named UK B2B ecommerce agencies (open self-disclosure, ItemList). Each

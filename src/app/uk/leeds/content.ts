@@ -396,8 +396,8 @@ export const FAQS: Faq[] = [
     a: 'No, and neither can anyone else. Google is clear that there are no secrets that will automatically rank a site first. What we can commit to is the work itself: what gets done, when it gets done, and what we expect it to move. If an agency offers you a guaranteed position, ask them what happens contractually when it does not happen.',
   },
   {
-    q: 'Do I need a local SEO agency in Leeds, or can a remote team do it?',
-    a: 'A remote team can do it, and FactoryJet works remotely. For the work itself, location does not matter. Nobody needs to be in the room to fix a canonical tag. What matters is whether the team understands your market and replies when you need them. Where local knowledge does help is area pages and local link building, because knowing that Wetherby and Morley are different markets stops you writing one page for both.',
+    q: 'Do I need a local SEO agency in Leeds?',
+    a: 'No. For the work itself, where the agency sits does not matter. Nobody needs to be in the room to fix a canonical tag. What matters is whether the team understands your market and replies when you need them. Where local knowledge does help is area pages and local link building, because knowing that Wetherby and Morley are different markets stops you writing one page for both.',
   },
   {
     q: 'We already show up on Google Maps. Do we still need SEO?',

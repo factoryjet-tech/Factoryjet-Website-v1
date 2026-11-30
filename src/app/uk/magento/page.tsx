@@ -110,7 +110,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'hosting', question: 'Which Magento hosting is best?',
     answer: 'The best Magento hosting is the one set up for Magento specifically, with a support team that knows the platform. Generic web hosts often struggle with its memory, caching and search needs. Ask any host whether they support your Magento version, offer staging and Varnish, and will help during an upgrade. Those answers tell you more than a price list.' },
   { category: 'hosting', question: 'Where can I find Magento support in the UK?',
-    answer: 'From a Magento agency that offers an ongoing support retainer, not just build projects. Good Magento support covers security patching, monitoring, bug fixes, small improvements and a named team who already know your store. We run Magento support and maintenance for UK merchants remotely, with the same senior developers on your account every month.' },
+    answer: 'From a Magento agency that offers an ongoing support retainer, not just build projects. Good Magento support covers security patching, monitoring, bug fixes, small improvements and a named team who already know your store. We run Magento support and maintenance for UK merchants with the same senior developers on your account every month.' },
   { category: 'hosting', question: 'Which Magento versions are still supported?',
     answer: 'On Adobe’s lifecycle page, read on 21 October 2026, 2.4.7, 2.4.8 and 2.4.9 have standard support. The next to lose it is 2.4.7, on 31 May 2027. For Adobe Commerce, 2.4.6 is in extended support until 31 August 2027, and 2.4.4 and 2.4.5 get only limited security fixes until 31 May 2027. Anything older gets nothing, so a support plan starts with an upgrade date.' },
   { category: 'hosting', question: 'What does Magento support in the UK include?',
@@ -140,7 +140,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'agency', question: 'Are you an Adobe partner?',
     answer: 'We do not claim Adobe partner status. We are an independent Magento and Adobe Commerce agency: a team of senior ecommerce engineers who support, upgrade and integrate Magento Open Source and Adobe Commerce stores. If a formal Adobe partnership is a requirement for your procurement, we will say so upfront rather than waste your time. Many merchants care more about who actually does the work.' },
   { category: 'agency', question: 'Do you work outside London?',
-    answer: 'Yes. We work with merchants across the UK, from London and the South East to Manchester, Birmingham, Leeds and Scotland. Magento support, upgrades and integrations are done remotely, with regular video calls and a shared ticket board. You get the same senior Magento developers wherever you are, and nobody has to visit your office to patch a server.' },
+    answer: 'Yes. We work with merchants across the UK, from London and the South East to Manchester, Birmingham, Leeds and Scotland. Magento support, upgrades and integrations run on regular video calls and a shared ticket board. You get the same senior Magento developers wherever you are, and nobody has to visit your office to patch a server.' },
   { category: 'agency', question: 'Can you take over a Magento store another agency built?',
     answer: 'Yes, and it is most of what we do. We start with a health check: code review, extension audit, version and hosting check, and a list of risks in priority order. Then we take over support once access and documentation are handed across. If the previous agency has gone quiet, we can usually recover access through your hosting account.' },
 
@@ -749,7 +749,7 @@ export default function MagentoUKPage() {
         <section className="sec-lg dot-grid">
           <div className="wrap">
             <span className="eyebrow">Magento agency London and UK-wide</span>
-            <h2 style={{ maxWidth: 780 }}>Looking for a Magento agency in London? We work remotely across the UK</h2>
+            <h2 style={{ maxWidth: 780 }}>Looking for a Magento agency in London? We work with merchants across the UK</h2>
             <div className="mt-8" style={{ maxWidth: 780 }}>
               <div>
                 <div className="stack">

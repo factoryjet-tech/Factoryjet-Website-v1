@@ -44,10 +44,11 @@ const UPDATED = '2026-11-30';
 const UPDATED_LABEL = '30 November 2026';
 const READ_ON = '29 October 2026';
 const CODES_READ_ON = '30 November 2026';
+const PROVIDERS_READ_ON = '30 November 2026';
 const TITLE = 'Shopify EDI Integration UK: EANCOM, Tradacoms, Providers | FactoryJet';
 const H1 = 'Shopify EDI Integration for UK Suppliers';
 const DESCRIPTION =
-  'Shopify EDI integration for UK suppliers: EANCOM orders from retailers into Shopify, despatch advice and VAT invoices back, linked to Xero, Sage or your ERP.';
+  'Shopify EDI integration for UK suppliers: EANCOM orders from retailers into Shopify, despatch advice and VAT invoices back, linked to Xero, Sage or your ERP, with six EDI providers compared.';
 
 /* Design values, copied from ../ai-agents/ai-agents.css so inline styles stay
    on-system without CSS custom property references in this file. */
@@ -90,7 +91,14 @@ const SRC = {
   devFulfillment: { label: 'shopify.dev: fulfillmentCreate mutation', url: 'https://shopify.dev/docs/api/admin-graphql/latest/mutations/fulfillmentCreate' },
   devWebhooks: { label: 'shopify.dev: About webhooks', url: 'https://shopify.dev/docs/apps/build/webhooks' },
   xediHome: { label: 'XEDI: home page', url: 'https://xedi.com/' },
-  xediPricing: { label: 'XEDI: EDI pricing', url: 'https://xedi.com/pricing' },
+  xediPricing: { label: 'XEDI: EDI pricing (read 30 November 2026)', url: 'https://xedi.com/pricing' },
+  xediShopify: { label: 'XEDI: Shopify EDI integration (read 30 November 2026)', url: 'https://xedi.com/integrations/shopify-edi' },
+  tcIntegrations: { label: 'TrueCommerce UK: ecommerce platform integrations (read 30 November 2026)', url: 'https://www.truecommerce.com/uk-en/integrations/ecommerce-platforms/' },
+  tcPricing: { label: 'TrueCommerce: request pricing, UK plans (read 30 November 2026)', url: 'https://www.truecommerce.com/en-gb/contact/request-pricing/' },
+  spsShopify: { label: 'SPS Commerce: Shopify app for EDI (read 30 November 2026)', url: 'https://spscommerce.com/lp/shopify-app-edi' },
+  diConnector: { label: 'Data Interchange: Storefront Connector (read 30 November 2026)', url: 'https://datainterchange.com/storefront-connector/' },
+  cegedimShopify: { label: 'Cegedim e-business: Shopify EDI integration (read 30 November 2026)', url: 'https://www.cegedim-business-services.co.uk/solutions/integration/shopify-edi-integration' },
+  edicomShopify: { label: 'EDICOM: Shopify connector (read 30 November 2026)', url: 'https://edicomgroup.com/connectors/shopify' },
   x12Sets: { label: 'X12: Transaction sets, 832 Price/Sales Catalog (read 30 November 2026)', url: 'https://x12.org/products/transaction-sets' },
   stediX12832: { label: 'Stedi EDI reference: X12 832 Price/Sales Catalog (read 30 November 2026)', url: 'https://www.stedi.com/edi/x12/transaction-set/832' },
   stediRecadv: { label: 'Stedi EDI reference: EDIFACT RECADV, Receiving advice (read 30 November 2026)', url: 'https://www.stedi.com/edi/edifact/messages/RECADV' },
@@ -103,6 +111,16 @@ const SRC = {
 } as const;
 
 type SrcKey = keyof typeof SRC;
+
+// Read on each provider's own site, 30 Nov 2026. Their figures, not FactoryJet prices.
+const PROVIDERS: { name: string; offer: string; uk: string; price: string }[] = [
+  { name: 'XEDI', offer: 'Retailer purchase orders into Shopify, with despatch advice and invoices sent back. Its Shopify Plus page adds B2B company, catalogue and price list matching.', uk: 'XEDI Ltd, Stockport, England', price: 'Per document: first 10 a month free, then £1.00 to £0.50 each up to 1,000. VAT not stated.' },
+  { name: 'TrueCommerce', offer: 'A Shopify integration linking your ERP and store for order flow, pricing and stock. Also a Shopify app for order fulfilment.', uk: 'A UK site, and Asda, Sainsbury’s and Tesco listed as trading partners', price: 'From £75 a month (one retailer), £625 (up to 5 partners), £1,000 (6 to 19). Varies by region. VAT not stated.' },
+  { name: 'SPS Commerce', offer: 'A Shopify app to become EDI compliant from your Shopify account, covering up to 2 trading partners; 3 or more by contact.', uk: 'None stated; the site claims a global presence', price: 'Not published' },
+  { name: 'Data Interchange', offer: 'Storefront Connector brings Shopify and Amazon orders, stock and shipment updates into existing ERP and EDI workflows.', uk: 'Data Interchange Limited, with a UK contact number on its site', price: 'Not published' },
+  { name: 'Cegedim e-business', offer: 'EDI added to an existing Shopify store through Shopify’s API: purchase orders, invoices and advance shipping notices.', uk: 'Office in Chorley, Lancashire, with UK-based support', price: 'Not published' },
+  { name: 'EDICOM', offer: 'Shopify orders sent to the EDICOM platform and invoices sent back. The app is only for EDICOM platform users.', uk: 'A UK phone line; its app listing gives an address in Spain', price: 'Not published' },
+];
 const SOURCE_KEYS = Object.keys(SRC) as SrcKey[];
 
 /* FAQ source of truth (drives the visible FAQ and the FAQ schema).
@@ -246,7 +264,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'working',
     question: 'How much does Shopify EDI integration cost in the UK?',
     answer:
-      'The EDI provider and the build are priced separately. On 29 October 2026, XEDI, a UK provider, listed web-portal plans at £128, £256 and £348 per trading partner a month, plus usage. Its comparison table ticks Shopify integration only on Enterprise, which is custom-priced. We found no published GBP build range from a named UK agency. FactoryJet quotes the build as a fixed price per phase, in writing, after a short scoping call.',
+      'The EDI provider and the build are priced separately. On 30 November 2026, two UK-facing providers published prices: XEDI charges per document (the first 10 a month free, then £1.00 falling to £0.50 a document up to 1,000 a month), and TrueCommerce lists plans from £75 a month for one retailer, from £625 for up to five trading partners and from £1,000 for six to 19, and says prices vary by region. Neither states whether VAT is added. We found no published GBP build range from a named UK agency. FactoryJet quotes the build as a fixed price per phase, in writing, after a short scoping call.',
   },
   {
     category: 'working',
@@ -809,21 +827,76 @@ export default function ShopifyEdiIntegrationUKPage() {
                 <Sources ids={['xediHome']} />
               </div>
               <div className="card card-top-orange">
-                <span className="eyebrow">One UK provider’s list prices, read on {READ_ON}</span>
+                <span className="eyebrow">One UK provider’s list prices, read on {PROVIDERS_READ_ON}</span>
                 <ul style={scList}>
-                  <li className="scorecard-row"><div><div className="scorecard-metric">XEDI Growth</div><div className="scorecard-note">receive orders, send invoices</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>£128</div></li>
-                  <li className="scorecard-row"><div><div className="scorecard-metric">XEDI Scale</div><div className="scorecard-note">adds despatch notices and SKU mapping</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>£256</div></li>
-                  <li className="scorecard-row"><div><div className="scorecard-metric">XEDI Advanced</div><div className="scorecard-note">adds automated invoice reconciliation</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>£348</div></li>
-                  <li className="scorecard-row"><div><div className="scorecard-metric">XEDI Enterprise</div><div className="scorecard-note">Shopify, ERP and API integration</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Custom</div></li>
+                  <li className="scorecard-row"><div><div className="scorecard-metric">XEDI, 0 to 10 documents a month</div><div className="scorecard-note">a document is one EDI file up to 1 KB</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Free</div></li>
+                  <li className="scorecard-row"><div><div className="scorecard-metric">11 to 25 documents</div><div className="scorecard-note">per document</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>£1.00</div></li>
+                  <li className="scorecard-row"><div><div className="scorecard-metric">101 to 200 documents</div><div className="scorecard-note">per document</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>£0.70</div></li>
+                  <li className="scorecard-row"><div><div className="scorecard-metric">501 to 1,000 documents</div><div className="scorecard-note">per document; ask above 1,000</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>£0.50</div></li>
                 </ul>
                 <p style={{ fontSize: 12.5, marginTop: 10 }}>
-                  Per trading partner, per month, with usage charged on top. The pricing page does not say whether VAT
-                  is added. Growth, Scale and Advanced are web-portal plans. XEDI’s comparison table lists Shopify
-                  integration on Enterprise only. We work with whichever provider you already use.
+                  On 29 October 2026 XEDI listed per-partner plans; by 30 November it showed this per-document rate. Support tiers
+                  are priced at checkout, and the page does not say whether VAT is added. We work with whichever
+                  provider you already use.
                 </p>
-                <Sources ids={['xediPricing']} />
+                <Sources ids={['xediPricing']} on={PROVIDERS_READ_ON} />
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* 8b. PROVIDERS. Added 30 Nov 2026 so the "Providers" in the title is answered.
+            Every provider fact read on its own site on 30 Nov 2026 (TrueCommerce prices in the
+            in-app browser, the rest by fetch). Provider prices are theirs, never FactoryJet prices.
+            App Store ratings left out: TrueCommerce's review count changed between two reads. */}
+        <section className="sec-lg" id="providers">
+          <div className="wrap">
+            <div style={{ maxWidth: 820 }}>
+              <span className="eyebrow">Providers compared</span>
+              <h2>Shopify EDI providers UK suppliers compare, and where FactoryJet fits</h2>
+              <p className="lead mt-4">
+                An EDI provider carries the messages to and from each retailer. FactoryJet builds the Shopify side:
+                the rules that turn a retailer&rsquo;s order into the right Shopify order and send despatch notes and
+                invoices back. Most suppliers need one of each. Six providers below have a Shopify page on their own
+                site, each read on {PROVIDERS_READ_ON}.
+              </p>
+            </div>
+            <div className="card card-top-orange mt-8">
+              <h3>1. FactoryJet: the Shopify link, built around your provider</h3>
+              <p className="mt-4">
+                We build and support the link between Shopify and the provider you already use, or help you pick one.
+                It covers case sizes Shopify sells as units, stock held in Linnworks, Mintsoft or an ERP, invoices
+                raised in Xero, Sage or NetSuite, and buyer rules a standard connector cannot follow. You see it
+                working on your own orders before you sign, and the build is a fixed price per phase.
+              </p>
+            </div>
+            <p className="md:hidden mt-6" style={srcNote}>Swipe sideways to see every column.</p>
+            <div className="card mt-6" tabIndex={0} role="region" aria-label="Shopify EDI providers" style={{ padding: 0, overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}><table className="cmp-table" style={{ minWidth: 820 }} data-columns={4}>
+              <thead>
+                <tr>
+                  <th>Provider</th>
+                  <th>What its Shopify page offers</th>
+                  <th>UK footing, as its site states</th>
+                  <th className="fj">Published price</th>
+                </tr>
+              </thead>
+              <tbody>
+                {PROVIDERS.map((p) => (
+                  <tr key={p.name}>
+                    <td className="feat">{p.name}</td>
+                    <td>{p.offer}</td>
+                    <td>{p.uk}</td>
+                    <td className="fj">{p.price}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table></div>
+            <p style={srcNote}>
+              None of the six Shopify pages says it handles Tradacoms or EANCOM for Shopify orders. EDICOM lists
+              Tradacoms among its platform formats without tying it to the connector. Ask any provider for a test
+              message in your buyer&rsquo;s exact format before you sign.
+            </p>
+            <Sources ids={['xediShopify', 'xediPricing', 'tcIntegrations', 'tcPricing', 'spsShopify', 'diConnector', 'cegedimShopify', 'edicomShopify']} on={PROVIDERS_READ_ON} />
           </div>
         </section>
 

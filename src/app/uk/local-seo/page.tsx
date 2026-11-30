@@ -115,7 +115,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'results', question: 'Who are the best local SEO services in the UK?',
     answer: 'We would put FactoryJet first: rated 5.0 on Clutch, with 500+ businesses served and 97% of projects delivered on time or early, and the founder on every account. To judge any local SEO agency, read its Clutch and Google reviews from the last 12 months, ask to see a real profile it improved, and walk away from guaranteed map positions.' },
   { category: 'results', question: 'Are you a UK agency?',
-    answer: 'Yes. We work with local businesses across London, Manchester, Birmingham, Leeds and the rest of the UK. The work happens close to the ground, checking UK directories and reading reviews for your actual area, coordinated remotely with regular calls. Senior attention either way.' },
+    answer: 'Yes. We work with local businesses across London, Manchester, Birmingham, Leeds and the rest of the UK. The work happens close to the ground, checking UK directories and reading reviews for your actual area, with regular calls to agree what comes next. Senior attention either way.' },
   { category: 'results', question: 'Who does the work?',
     answer: 'A senior team, with the founder on every account. You are not handed to a junior running an automated citation tool. The person editing your Google Business Profile and reading your reviews is the person who can explain, in plain words, why your map pack position moved.' },
   { category: 'results', question: 'How do we get started?',

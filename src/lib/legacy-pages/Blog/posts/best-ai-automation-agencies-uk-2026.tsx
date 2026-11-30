@@ -38,8 +38,8 @@ const FIRMS: Firm[] = [
     url: 'https://factoryjet.com/uk/ai-agents',
     source: 'https://factoryjet.com/uk/ai-agents',
     group: 'commerce',
-    region: 'Remote',
-    based: 'Works remotely with UK clients and schedules calls in UK business hours',
+    region: 'UK-wide',
+    based: 'Works with clients across the UK and schedules calls in UK business hours',
     type: 'Workflow automation and AI agents, with the online store or ERP around them',
     clients: 'Small and mid-size businesses; 500+ businesses served since 2014',
     platforms: 'n8n, Make, Zapier, Shopify, WooCommerce, Xero, HubSpot, WhatsApp, Odoo, NetSuite, SAP Business One and ERPNext',
@@ -261,7 +261,7 @@ const GROUPS: { key: Firm['group']; heading: string; intro: string }[] = [
 
 // By-place view. Order of the regions in the table; the rows are filtered and
 // sorted from FIRMS in the render so the two cannot drift. FactoryJet's region
-// ('Remote') is deliberately not in this list, so it is not shown as a UK place.
+// ('UK-wide') is deliberately not in this list, so it is not shown as a UK place.
 const REGIONS: string[] = [
   'London',
   'South East England',
@@ -320,7 +320,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'What are some AI automation agencies?',
-    a: 'UK agencies that build automation for smaller businesses include Flowio in Glasgow, Antek Automation in Andover, AutoMazen and Automaly in London, Aucta AI in Dover, OpScaling in Newquay, Original Objective in Manchester and BespokeWorks AI in Birmingham. MQLFlow works as a remote UK team. Makeitfuture has a London office. Ronins and Robiquity take on larger projects. FactoryJet works remotely with UK clients. Each profile in this guide links the page we read.',
+    a: 'UK agencies that build automation for smaller businesses include Flowio in Glasgow, Antek Automation in Andover, AutoMazen and Automaly in London, Aucta AI in Dover, OpScaling in Newquay, Original Objective in Manchester and BespokeWorks AI in Birmingham. MQLFlow works as a remote UK team. Makeitfuture has a London office. Ronins and Robiquity take on larger projects. FactoryJet works with clients across the UK. Each profile in this guide links the page we read.',
   },
   {
     q: 'What are the top companies in AI automation?',
@@ -832,7 +832,7 @@ export const post: BlogPost = {
         <strong>Where we fit:</strong> UK small and mid-size businesses that sell online or run order-heavy operations and want one team for the store, the integrations and the automation. We build in n8n, Make and Zapier, and connect Shopify, WooCommerce, Xero, HubSpot and WhatsApp. We have worked on Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs, on quoting and RFQs, purchase and sales orders, daily bookkeeping, EDI and punchout catalogues (your catalogue opened from inside a buyer&rsquo;s purchasing system). We also build AI voice agents, for small offices and for call centres.
       </p>
       <p className="mb-4">
-        <strong>How we work:</strong> before a contract, we show working software on your own data. We quote the build, and any support you choose, as fixed prices in writing after a short scoping call. After launch we can keep managing the servers, AI, APIs and maintenance, so your team does not have to. We work remotely with UK clients, schedule calls in UK business hours and can host AI builds in the UK or EU.
+        <strong>How we work:</strong> before a contract, we show working software on your own data. We quote the build, and any support you choose, as fixed prices in writing after a short scoping call. After launch we can keep managing the servers, AI, APIs and maintenance, so your team does not have to. We work with clients across the UK, schedule calls in UK business hours and can host AI builds in the UK or EU.
       </p>
       <p className="mb-6">
         If you are still working out what you need, these explain the options in plain English: <a href="/blog/what-does-an-ai-automation-agency-do-uk" className="text-[#B23E13] underline">what an AI automation agency does</a>, <a href="/blog/best-ai-automation-tools-small-business-uk-2026" className="text-[#B23E13] underline">the best AI automation tools for small UK businesses</a> and <a href="/blog/ai-cost-uk-2026" className="text-[#B23E13] underline">what AI costs in the UK</a>.

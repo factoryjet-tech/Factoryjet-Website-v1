@@ -59,7 +59,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'consultant', question: 'Can you work with our in-house team or existing agency?',
     answer: 'Yes, and it is common. Plenty of businesses already have a developer, a marketing manager, or an agency doing part of the job well. In that case the consultant role is to set the plan, review the work, and settle the technical decisions nobody else can. We write recommendations your own team can act on, with the reasoning attached, so you are not stuck depending on us to keep moving.' },
   { category: 'consultant', question: 'Do you work with businesses anywhere in the UK?',
-    answer: 'Yes. We consult for UK businesses wherever they are based, from London and Manchester to smaller towns with no local specialist at all. The work happens remotely with regular video reviews, so you get the same senior attention regardless of postcode. Where you sit only changes which local searches we target for you, never the standard of the work or how often you hear from us.' },
+    answer: 'Yes. We consult for UK businesses wherever they are based, from London and Manchester to smaller towns with no local specialist at all. The work runs with regular video reviews, so you get the same senior attention regardless of postcode. Where you sit only changes which local searches we target for you, never the standard of the work or how often you hear from us.' },
 
   // ── SEO basics ──
   { category: 'basics', question: 'What does an SEO agency actually do?',
@@ -101,7 +101,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'local', question: 'Can an online store rank in London local search?',
     answer: 'Not in the map results, unless it has a real address customers can visit. An online-only store wins London buyers through strong national category pages, product schema and being named in AI answers instead. Build a London page only if you serve London differently, such as same-day delivery. Our ecommerce SEO and local SEO pages cover both routes in detail.' },
   { category: 'local', question: 'Do you work outside London?',
-    answer: 'Yes. We are an SEO agency for UK businesses, working with companies across London, Manchester, Birmingham, Leeds, Bristol, and beyond. The work is handled remotely with regular video reviews, so a company anywhere in the UK gets the same senior team and the same standard. Where you are based does not change the quality of the work, only which local searches we target for you.' },
+    answer: 'Yes. We are an SEO agency for UK businesses, working with companies across London, Manchester, Birmingham, Leeds, Bristol, and beyond. The work runs with regular video reviews, so a company anywhere in the UK gets the same senior team and the same standard. Where you are based does not change the quality of the work, only which local searches we target for you.' },
   { category: 'local', question: 'Do you cover SEO in Manchester and other cities?',
     answer: 'We do. We run SEO for businesses in Manchester, Birmingham, Leeds, London, and across the UK, and we build local pages and Google Business Profiles for the areas each client serves. City-level SEO is mostly about local intent and proximity signals, so we target the exact searches your customers in that city use, wherever our team happens to sit.' },
 

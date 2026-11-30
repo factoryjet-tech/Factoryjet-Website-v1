@@ -34,8 +34,8 @@ const FIRMS: Firm[] = [
     url: 'https://factoryjet.com/uk/ai-agents',
     source: 'https://factoryjet.com/uk/ai-agents',
     group: 'commerce',
-    region: 'Remote',
-    based: 'Works remotely with UK clients and keeps UK working hours',
+    region: 'UK-wide',
+    based: 'Works with clients across the UK and keeps UK working hours',
     type: 'AI agents, AI receptionists and AI inside ecommerce and operations',
     clients: 'Small and mid-size businesses; 500+ businesses served since 2014',
     platforms: 'Shopify, WooCommerce, Xero, Sage, HubSpot, Odoo, NetSuite, SAP Business One, ERPNext, and OpenAI, Anthropic and Google models',
@@ -438,7 +438,7 @@ export const post: BlogPost = {
     "Every fact below was read on each firm's own website on 9 October 2026. None of them paid to be here, and the order is not a ranking.",
     'Six of the fourteen UK firms publish a project price on their own site (re-checked 29 November 2026). First steps run from a £250 diagnostic to a £10,000 audit, and build figures from £4,000 for a first agent to £20,000 to £80,000 for adding AI to an existing application.',
     'The ONS says AI use among UK businesses with 10 or more employees rose from around 12% to around 35% since late 2023.',
-    'FactoryJet is on this list. We work remotely with UK clients.',
+    'FactoryJet is on this list. We work with clients across the UK.',
   ],
   faqs: FAQS,
   content: (
@@ -644,7 +644,7 @@ export const post: BlogPost = {
           </thead>
           <tbody>
             {REGIONS.map((r) => (
-              <tr key={r.where} className={r.where === 'Remote' ? 'bg-orange-50' : 'odd:bg-white even:bg-gray-50'}>
+              <tr key={r.where} className={r.where === 'UK-wide' ? 'bg-orange-50' : 'odd:bg-white even:bg-gray-50'}>
                 <td className="p-3 border border-gray-200 font-semibold align-top">{r.where}</td>
                 <td className="p-3 border border-gray-200 align-top">{FIRMS.filter((a) => a.region === r.where).map((a) => a.name).join(', ')}</td>
                 <td className="p-3 border border-gray-200 align-top">{r.seen}</td>
@@ -755,7 +755,7 @@ export const post: BlogPost = {
         <figcaption className="text-sm text-gray-600 mt-2">Keep a person on the approve button for anything that sends money, changes stock or speaks to a customer, at least for the first months.</figcaption>
       </figure>
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">UK firm, remote team or large consultancy: an honest comparison</h2>
+      <h2 className="text-2xl font-bold mt-10 mb-4">Small UK firm, large consultancy or founder-led specialist: an honest comparison</h2>
       <div className="overflow-x-auto mb-8 not-prose">
         <table className="w-full border-collapse text-sm">
           <thead>
@@ -763,7 +763,7 @@ export const post: BlogPost = {
               <th className="p-3 text-left border border-gray-700"></th>
               <th className="p-3 text-left border border-gray-700">UK specialist firm</th>
               <th className="p-3 text-left border border-gray-700">Large consultancy</th>
-              <th className="p-3 text-left border border-gray-700 bg-[#B23E13]">Remote specialist (e.g. FactoryJet)</th>
+              <th className="p-3 text-left border border-gray-700 bg-[#B23E13]">Founder-led specialist (e.g. FactoryJet)</th>
             </tr>
           </thead>
           <tbody>

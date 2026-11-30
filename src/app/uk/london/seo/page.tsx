@@ -426,7 +426,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'local',
     question: 'Do you do SEO in North London, East London and other boroughs?',
     answer:
-      'Yes. We work remotely by video with businesses across London, including North London (Barnet, Islington, Camden), East London (Hackney, Tower Hamlets, Shoreditch), Kensington, Hammersmith, Brixton and Lambeth. We build one page per area only where that area has its own search demand and you actually serve it, never thirty spun variants, because Google treats those as doorway pages.',
+      'Yes. We work by video with businesses across London, including North London (Barnet, Islington, Camden), East London (Hackney, Tower Hamlets, Shoreditch), Kensington, Hammersmith, Brixton and Lambeth. We build one page per area only where that area has its own search demand and you actually serve it, never thirty spun variants, because Google treats those as doorway pages.',
   },
   {
     category: 'local',
@@ -540,7 +540,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'working',
     question: 'Are you a London SEO agency, and do you meet in person?',
     answer:
-      'We work with London businesses in every borough, remotely, with regular video reviews. That keeps cost out of your scope so more of the budget goes into work that moves rankings. For the wider picture of the websites, ecommerce and AI agents we build for London firms, see our main London page.',
+      'We work with London businesses in every borough, with regular video reviews. That keeps cost out of your scope so more of the budget goes into work that moves rankings. For the wider picture of the websites, ecommerce and AI agents we build for London firms, see our main London page.',
   },
   {
     category: 'working',
@@ -1228,7 +1228,7 @@ export default function LondonSeoPage() {
                   <p className="lead">
                     Pick an area to see how the plan changes. The right approach for a Shoreditch
                     startup is the wrong one for a City law firm, and we read that difference before
-                    writing a single line of content. Boroughs we work with remotely include North
+                    writing a single line of content. Boroughs we work with include North
                     London (Barnet, Islington), East London (Tower Hamlets, Hackney), Kensington,
                     Hammersmith, Brixton and Lambeth.
                   </p>
@@ -1444,7 +1444,7 @@ export default function LondonSeoPage() {
                 <div style={{ maxWidth: 780, marginTop: 12 }}>
                   <p className="lead">
                     We work with businesses in every London borough, from a City law firm to a
-                    Croydon clinic, remotely with regular video reviews. Local work and national
+                    Croydon clinic, with regular video reviews. Local work and national
                     organic run together, so you show up whichever way a buyer searches.
                   </p>
                 </div>

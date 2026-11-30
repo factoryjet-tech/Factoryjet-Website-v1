@@ -261,7 +261,7 @@ export const post: BlogPost = {
       </p>
       <p>
         We are FactoryJet, an AI services company that designs, builds and supports AI agents, automation and websites. We
-        work remotely with UK clients. We are one of the firms you
+        work with clients across the UK. We are one of the firms you
         might compare, so we have kept our own prices off this page on purpose. FactoryJet was founded in 2014 by Bhavesh
         Barot and has served more than 500 businesses.
       </p>

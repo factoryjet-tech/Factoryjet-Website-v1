@@ -1157,7 +1157,7 @@ export default function ShopifyMigrationUKPage() {
                     company has served 500+ businesses, with 97% of projects delivered on time or early. We design,
                     build, migrate and support Shopify and Shopify Plus stores. We also build and support
                     Magento and WooCommerce stores, so our advice on whether to move is not tied to one
-                    platform. We work remotely with brands across the UK and hold calls in UK business hours.
+                    platform. We work with brands across the UK and hold calls in UK business hours.
                   </p>
                 </div>
 

@@ -133,7 +133,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; link?: { 
   { category: 'results', question: 'Do you support it after launch?',
     answer: 'Yes. Every agent ships with monitoring, and we review performance with you on a regular basis after launch, not just at handover. Businesses and their tools both change, so an agent that is tuned once and left alone drifts. We keep it accurate as your process evolves.' },
   { category: 'results', question: 'Do you work with businesses outside London, in Manchester, Birmingham or Leeds?',
-    answer: 'Yes. We work with UK businesses across London, Manchester, Birmingham, Leeds, and everywhere between, all handled remotely with regular video calls. Automation and integration work does not require anyone on-site, so a company anywhere in the UK gets the same senior team and the same build quality.' },
+    answer: 'Yes. We work with UK businesses across London, Manchester, Birmingham, Leeds, and everywhere between, with regular video calls. Automation and integration work does not require anyone on-site, so a company anywhere in the UK gets the same senior team and the same build quality.' },
   { category: 'results', question: 'Who does the work?',
     answer: 'Senior engineers, with the founder involved on every build. We are not a sales team that hands your project to a junior team or a subcontractor once the contract is signed. The people who scope your automation audit are the same people who build and support the agent.' },
   { category: 'results', question: 'How is this different from a generic AI automation agency reselling templates?',

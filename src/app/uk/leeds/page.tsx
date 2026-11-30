@@ -316,7 +316,7 @@ export default function Page() {
               An SEO company in Leeds does three jobs: it repairs the technical faults that stop
               Google reading your site, it rewrites the pages closest to a sale so they answer
               the search that brought someone there, and it earns links and mentions from other
-              sites. FactoryJet does all three, remotely, for businesses across Leeds and West
+              sites. FactoryJet does all three for businesses across Leeds and West
               Yorkshire.
             </h2>
             <p className="mt-5 max-w-[74ch] font-fj-body text-[1rem] leading-[1.75] text-fj-neutral-600">
@@ -658,7 +658,7 @@ export default function Page() {
           <div className="mx-auto max-w-[1160px]">
             <h2 className={H2}>Areas and districts we work across</h2>
             <p className={LEAD}>
-              Delivery is remote, so where you sit changes nothing about cost or timeline. It
+              Where you sit changes nothing about cost or timeline. It
               does change your local search picture, because map results move with distance from
               the person searching.
             </p>

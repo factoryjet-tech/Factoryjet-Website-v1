@@ -113,7 +113,7 @@ const FAQ_ITEMS: { cat: FaqCat; question: string; answer: string }[] = [
   { cat: 'choosing', question: 'What should I ask an ecommerce SEO agency before signing?',
     answer: 'Six. Who does the work, and are they on this call? What is the notice period? Do you fix code yourselves or hand it back to our developer? How do you attribute revenue in GA4? What sort of site would a link come from? What would you refuse to do? The last one tells you most.' },
   { cat: 'choosing', question: 'Do you work with UK ecommerce brands outside London?',
-    answer: 'Yes. We work as an ecommerce SEO agency for London brands and for shops across the UK, including Manchester, Birmingham, Leeds, Bristol, Liverpool, Edinburgh, Glasgow and Nottingham. Ecommerce SEO is not local the way a plumber is. Your buyers search nationally, so we chase national buying searches, not city ones. Work runs remotely with a monthly call.' },
+    answer: 'Yes. We work as an ecommerce SEO agency for London brands and for shops across the UK, including Manchester, Birmingham, Leeds, Bristol, Liverpool, Edinburgh, Glasgow and Nottingham. Ecommerce SEO is not local the way a plumber is. Your buyers search nationally, so we chase national buying searches, not city ones. Work runs with a monthly call.' },
 
   // ── About the service ──
   { cat: 'service', question: 'What is included in FactoryJet ecommerce SEO services UK?',

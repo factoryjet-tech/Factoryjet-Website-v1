@@ -112,7 +112,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'agency', question: 'Is there a Shopify Plus agency in the UK?',
     answer: 'Yes, many. Names that show up often in UK searches include Charle, Imaginaire, Eastside Co and Swanky, and we list them on this page with a short note on each. FactoryJet also works with UK merchants. The right choice depends on whether you want a large accredited partner with a marketing arm, or a senior engineering team focused on build and support.' },
   { category: 'agency', question: 'Do you work with brands in London?',
-    answer: 'Yes. We work with brands across the UK, including London. Shopify Plus work is done remotely, with video calls, a shared ticket board and a staging store you can click through, so we serve brands across the UK, from London to Manchester, Birmingham, Leeds and Scotland.' },
+    answer: 'Yes. We work with brands across the UK, including London. Shopify Plus work runs on video calls, a shared ticket board and a staging store you can click through, so we serve brands across the UK, from London to Manchester, Birmingham, Leeds and Scotland.' },
   { category: 'agency', question: 'Can you take over a Shopify Plus store another agency built?',
     answer: 'Yes. We start with an audit: theme code, apps, checkout extensions, Shopify Functions, integrations and anything still relying on old Shopify Scripts. You get a ranked list of risks and quick wins. Then we take over support once access is handed across as a collaborator account. If the previous agency has gone quiet, the store owner can grant us access directly.' },
 

@@ -37,10 +37,8 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
       worked interest example labelled as our arithmetic.
    3. Nothing here says what an agent costs to run or maintain. Upkeep is
       described only as build and support quoted as fixed prices in writing.
-   4. Client proof: GPSUK (Commerceflo trade storefront) and Sow Easy
-      (WooCommerce plus Odoo, Odoo link still in build) per
-      src/data/case-studies/index.ts. Neither is presented as AR work or given
-      a result.
+   4. No client proof section: the GPSUK and Sow Easy cards were cut on
+      30 Nov 2026 at Bhavesh's request, as neither is AR work.
    5. No labour-replacement framing. The agent drafts, matches and flags. The
       client's people keep credit decisions, disputes, holds and write-offs.
    6. Legal and tax lines are planning notes, not advice, and say so.
@@ -791,39 +789,6 @@ export default function AccountsReceivableAutomationUKPage() {
           </div>
         </section>
 
-        {/* 10. PROOF */}
-        <section className="sec-lg dot-grid" id="proof">
-          <div className="wrap">
-            <div style={{ maxWidth: 820 }}>
-              <span className="eyebrow">Related UK work</span>
-              <h2>Related UK trade systems work</h2>
-              <p className="lead mt-4">
-                Credit control starts where the trade order is placed. Two UK clients, described as their case studies
-                describe them, with no results claimed.
-              </p>
-            </div>
-            <ul className="col-2 mt-10">
-              <li className="card">
-                <h3>GPSUK</h3>
-                <p className="mt-4">
-                  A UK promotional products supplier. We built its trade storefront on Commerceflo, where business
-                  buyers log in, see their own account prices and move from quote to order without retyping. Live,
-                  with SEO and AI search work continuing.
-                </p>
-                <p className="mt-4"><a href="/case-studies/gpsuk-promotional-products" style={inlineLink}>Read the GPSUK case study</a></p>
-              </li>
-              <li className="card">
-                <h3>Sow Easy</h3>
-                <p className="mt-4">
-                  A UK wholesale distributor that runs stock, pricing and product data in Odoo. We are building its
-                  WordPress WooCommerce trade store with Odoo as the source of stock, prices and SKUs. The Odoo link is
-                  still in build and being tested on staging.
-                </p>
-                <p className="mt-4"><a href="/case-studies/sow-easy-distributor-portal" style={inlineLink}>Read the Sow Easy case study</a></p>
-              </li>
-            </ul>
-          </div>
-        </section>
 
         {/* 11. TERMS */}
         <section className="sec-lg" id="terms">

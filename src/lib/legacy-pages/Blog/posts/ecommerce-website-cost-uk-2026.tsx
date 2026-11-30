@@ -249,7 +249,7 @@ export const post: BlogPost = {
       </p>
       <p>
         We are FactoryJet. We design, build, launch and support ecommerce stores on Shopify, Shopify Plus, WooCommerce and
-        Magento, and we work remotely with UK clients. We are one of the firms you might compare, so we have kept our own
+        Magento, and we work with clients across the UK. We are one of the firms you might compare, so we have kept our own
         prices off this page on purpose. FactoryJet is a registered Shopify Partner, was founded in 2014 by Bhavesh Barot
         and has served more than 500 businesses.
       </p>

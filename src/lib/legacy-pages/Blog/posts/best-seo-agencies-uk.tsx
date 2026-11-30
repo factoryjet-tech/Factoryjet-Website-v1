@@ -53,7 +53,7 @@ const AGENCIES: Agency[] = [
     url: 'https://factoryjet.com/uk/seo',
     sources: ['https://factoryjet.com/uk/seo'],
     group: 'us',
-    based: 'Works remotely with UK clients and schedules calls in UK business hours',
+    based: 'Works with clients across the UK and schedules calls in UK business hours',
     type: 'Founder-led SEO consultancy with its own developers; 500+ businesses served since 2014',
     ai: true,
     clients: 'No SEO client is named in this profile; ask us for a reference in your sector',

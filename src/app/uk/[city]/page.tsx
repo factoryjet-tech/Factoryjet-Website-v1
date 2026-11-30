@@ -18,8 +18,9 @@ export async function generateMetadata({
   if (!city) return {}
 
   const url = `https://factoryjet.com/uk/${city.slug}`
-  // Per-city overrides live in cityDepth.ts (only Cardiff today, SEO-led since
-  // 30 Nov 2026). Every other city falls through to the shared template strings.
+  // Per-city overrides live in cityDepth.ts. Since Wave 4 (30 Nov 2026) all 15
+  // template cities set copy.metaTitle; the fallback below only covers a city
+  // added later without its own copy block.
   const copy = getCityDepth(city.slug)?.copy
   const title =
     copy?.metaTitle ?? `Web Design & Digital Agency in ${city.name} | FactoryJet`

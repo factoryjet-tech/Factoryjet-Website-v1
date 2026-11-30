@@ -115,7 +115,7 @@ export const post: BlogPost = {
     },
     {
       q: 'What about AI SEO for businesses outside London, in Manchester, Leeds or Glasgow?',
-      a: 'AI engines answer local queries too, and the answer pool outside London is far thinner. The SEO Works runs offices in Sheffield, Leeds, Manchester and Birmingham. Impression is Nottingham-based with a Manchester office, and Rise at Seven lists Manchester first. FactoryJet serves the whole UK remotely, with city pages for Manchester, Glasgow, Cardiff and Brighton.',
+      a: 'AI engines answer local queries too, and the answer pool outside London is far thinner. The SEO Works runs offices in Sheffield, Leeds, Manchester and Birmingham. Impression is Nottingham-based with a Manchester office, and Rise at Seven lists Manchester first. FactoryJet serves the whole UK, with city pages for Manchester, Glasgow, Cardiff and Brighton.',
     },
     {
       q: 'What is the difference between an AI SEO agency and an AI SEO consultancy in the UK?',
@@ -123,7 +123,7 @@ export const post: BlogPost = {
     },
     {
       q: 'Is there a good AI SEO agency near me?',
-      a: 'Probably not in your town, and it matters less than you think. Only a handful of UK agencies sell AI search as a named service at all, and the work (robots.txt, schema, answer formatting, log-file analysis) is done remotely whatever the postcode. Search by sector instead of by distance, then judge the monthly report.',
+      a: 'Probably not in your town, and it matters less than you think. Only a handful of UK agencies sell AI search as a named service at all, and the work (robots.txt, schema, answer formatting, log-file analysis) is the same whatever the postcode. Search by sector instead of by distance, then judge the monthly report.',
     },
     {
       q: 'How do I choose between AI SEO companies in the UK?',
@@ -228,7 +228,7 @@ export const post: BlogPost = {
             <tr className="bg-white">
               <td className="p-3 border">1</td>
               <td className="p-3 border font-semibold">FactoryJet (us)</td>
-              <td className="p-3 border">Serving the UK remotely</td>
+              <td className="p-3 border">Serving the whole UK</td>
               <td className="p-3 border">GEO and AEO in one retainer; ChatGPT, Perplexity, Claude, Gemini and Google AI Overviews tracked monthly</td>
               <td className="p-3 border">SMBs and ecommerce, no long lock-in</td>
             </tr>
@@ -558,7 +558,7 @@ export const post: BlogPost = {
         <li><strong>North East England and Northern Ireland:</strong> no Newcastle or Belfast base either. The North East is the largest genuine gap in UK coverage.</li>
         <li><strong>Bristol, Liverpool, Southampton and the rest:</strong> served remotely. Local presence is not a service line any of the ten sell.</li>
         <li><strong>Why proximity is the wrong filter.</strong> The deliverables are robots.txt rules, schema, answer-first restructuring, log-file analysis and prompt tracking. None needs someone in your building, and a monthly report tells you more than a postcode.</li>
-        <li><strong>Where we fit:</strong> FactoryJet serves the UK remotely, with city pages for{' '}
+        <li><strong>Where we fit:</strong> FactoryJet serves the whole UK, with city pages for{' '}
           <a href="/uk/manchester" className="text-orange-600 underline">Manchester</a>,{' '}
           <a href="/uk/glasgow" className="text-orange-600 underline">Glasgow</a>,{' '}
           <a href="/uk/cardiff" className="text-orange-600 underline">Cardiff</a> and{' '}

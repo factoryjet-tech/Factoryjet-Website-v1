@@ -230,7 +230,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'f1', question: 'What services do you offer London businesses?',
     answer: 'Website design and development, ecommerce and Shopify builds, WordPress, AI agents and chatbots, and SEO including AI search. One senior team covers the whole build, from the first page to how it gets found on Google and in AI answers. Our London SEO page covers the search work in detail.' },
   { category: 'f1', question: 'Do you meet clients in person in London?',
-    answer: 'We run projects remotely with scheduled video calls, which most London clients prefer because it is faster and keeps cost out of the quote. If an in-person kickoff matters for your project, tell us at the start and we will discuss whether one can be arranged.' },
+    answer: 'We run projects on scheduled video calls, which most London clients prefer because it is faster and keeps cost out of the quote. If an in-person kickoff matters for your project, tell us at the start and we will discuss whether one can be arranged.' },
   { category: 'f1', question: 'Who actually does the work on my project?',
     answer: 'Senior designers and engineers, with the founder involved on every account. You are not handed to a junior after the sales call. If that changes at any point, we tell you before it happens rather than after.' },
   { category: 'f1', question: 'Why choose FactoryJet over a traditional London agency?',
@@ -274,7 +274,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
 
   // London specifics
   { category: 'f5', question: 'Which London areas and boroughs do you work with?',
-    answer: 'All of them: the City, Shoreditch, Soho, Camden, Islington, Hackney, Westminster, Canary Wharf, Mayfair, and Greater London out to Croydon and Richmond. We work remotely, so where you are in London never limits the work.' },
+    answer: 'All of them: the City, Shoreditch, Soho, Camden, Islington, Hackney, Westminster, Canary Wharf, Mayfair, and Greater London out to Croydon and Richmond. Where you are in London never limits the work.' },
   { category: 'f5', question: 'Which London industries do you work with most?',
     answer: 'Finance, law and professional services; tech and fintech; retail, hospitality and DTC brands; luxury and property; and media and creative firms. Each needs a different site: a law firm needs trust and named experts, a DTC brand needs a fast checkout, a creative studio needs its portfolio to load quickly.' },
   { category: 'f5', question: 'Why is it harder to stand out online in London?',
@@ -679,7 +679,7 @@ export default function LondonHubPage() {
               </div>
 
               <div className="grid3" style={{ marginTop: 32 }}>
-                <div className="card"><h3>A senior team, remote</h3><p>The founder is involved on every project. No junior handed your account after the sales call, and no Zone 1 office overhead loaded onto your invoice.</p></div>
+                <div className="card"><h3>A senior team on every project</h3><p>The founder is involved on every project. No junior handed your account after the sales call, and no Zone 1 office overhead loaded onto your invoice.</p></div>
                 <div className="card"><h3>Built for how London browses</h3><p>Most of London reads on a phone, on the move, on patchy signal. We build mobile-first and pass Core Web Vitals green, so you do not lose customers before the page loads.</p></div>
                 <div className="card"><h3>Found on Google and in AI</h3><p>Search is splitting between Google and AI assistants. We build for both, so a London customer finds you whether they search or ask ChatGPT.</p></div>
               </div>

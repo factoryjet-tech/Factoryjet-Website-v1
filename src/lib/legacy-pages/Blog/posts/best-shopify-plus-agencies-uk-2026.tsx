@@ -38,8 +38,8 @@ const FIRMS: Firm[] = [
     url: 'https://factoryjet.com/uk/shopify-plus',
     source: 'https://factoryjet.com/uk/shopify-plus',
     group: 'commerce',
-    region: 'Remote',
-    based: 'Works remotely with UK clients and schedules calls in UK business hours',
+    region: 'UK-wide',
+    based: 'Works with clients across the UK and schedules calls in UK business hours',
     type: 'Shopify and Shopify Plus builds, migrations, integrations and AI agents',
     clients: 'Small and mid-size businesses; 500+ businesses served since 2014',
     platforms: 'Shopify and Shopify Plus, WooCommerce, Xero, HubSpot, WhatsApp, EDI, punchout catalogues, Odoo, NetSuite, SAP Business One and ERPNext',
@@ -929,7 +929,7 @@ export const post: BlogPost = {
         We are FactoryJet. We have served 500+ businesses since 2014, most of that time in commerce: online stores, B2B ordering and the operations behind them.<ClutchRatingLink prefix=" " />. Our founder, Bhavesh Barot, is involved in every project. FactoryJet is a registered Shopify Partner. We design, build, migrate and support Shopify and Shopify Plus stores, and you own everything we build.
       </p>
       <p className="mb-4">
-        <strong>Where we fit:</strong> brands and B2B sellers that want one team for the store, the integrations (Xero, HubSpot, WhatsApp, EDI, punchout catalogues, and ERPs such as Odoo, NetSuite and SAP Business One) and AI agents in day-to-day operations. Before a contract, we show working software on your own data. We quote the build, and any support you choose, as fixed prices in writing after a short scoping call, and we stay on after launch. We work remotely with UK clients and schedule calls in UK business hours.
+        <strong>Where we fit:</strong> brands and B2B sellers that want one team for the store, the integrations (Xero, HubSpot, WhatsApp, EDI, punchout catalogues, and ERPs such as Odoo, NetSuite and SAP Business One) and AI agents in day-to-day operations. Before a contract, we show working software on your own data. We quote the build, and any support you choose, as fixed prices in writing after a short scoping call, and we stay on after launch. We work with clients across the UK and schedule calls in UK business hours.
       </p>
       <p className="mb-6">
         For more detail, read about <a href="/uk/shopify-plus" className="text-[#B23E13] underline">our Shopify Plus work for UK brands</a>, <a href="/uk/ecommerce-development" className="text-[#B23E13] underline">ecommerce development in the UK</a> and our <a href="/blog/magento-to-shopify-plus-migration-checklist-2026" className="text-[#B23E13] underline">Magento to Shopify Plus migration checklist</a>. If AI is on your list as well, see our guide to <a href="/blog/best-ai-agent-development-companies-uk-2026" className="text-[#B23E13] underline">AI agent development companies in the UK</a>.

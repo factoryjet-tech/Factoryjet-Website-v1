@@ -136,7 +136,7 @@ export const post: BlogPost = {
           <tbody>
             <tr>
               <td className="border p-3"><a href="/uk/web-design" className="text-blue-600 underline">FactoryJet</a></td>
-              <td className="border p-3">Works remotely with UK clients</td>
+              <td className="border p-3">Works with clients across the UK</td>
               <td className="border p-3">500+ businesses served since 2014</td>
               <td className="border p-3">Custom builds, Shopify (registered Shopify Partner)</td>
               <td className="border p-3">Fixed price per phase, quoted in writing after a short scoping call</td>
