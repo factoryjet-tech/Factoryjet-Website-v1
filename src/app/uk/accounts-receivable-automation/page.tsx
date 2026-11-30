@@ -48,12 +48,12 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
       FAQ renders. Never add a second list of questions. */
 
 const CANONICAL = 'https://factoryjet.com/uk/accounts-receivable-automation';
-const UPDATED = '2026-10-31';
+const UPDATED = '2026-11-30';
 const READ_ON = '29 October 2026';
-const TITLE = 'Accounts Receivable Automation UK: Credit Control Agent';
-const H1 = 'Accounts Receivable Automation UK: Credit Control That Chases on Time and Matches Every Remittance';
+const TITLE = 'Accounts Receivable Automation UK: Automated Credit Control';
+const H1 = 'Accounts Receivable Automation UK: Automated Credit Control That Chases on Time and Matches Every Remittance';
 const DESCRIPTION =
-  'Accounts receivable automation for UK credit control on Xero, Sage, QuickBooks, Business Central or Odoo: reminders, remittance matching, statutory interest.';
+  'Automated credit control for UK firms on Xero, Sage, QuickBooks, Business Central or Odoo. Reminders on your terms, remittance matching and late payment interest.';
 
 /* Design values, copied from ../ai-agents/ai-agents.css so inline styles stay
    on-system without CSS custom property references in this file. */
@@ -240,9 +240,9 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // What the agent does
   {
     category: 'agent',
-    question: 'What does an AI agent add to credit control?',
+    question: 'Can AI do accounts receivable?',
     answer:
-      'It reads, which reminder tools do not. It reads the customer’s reply and tags it: promise to pay, dispute, wrong PO number, or a request for a copy invoice with proof of delivery. It reads remittance advice and splits one bank receipt across the invoices it pays. It drafts the next message in your tone and works out statutory interest. Your credit controller approves anything that leaves the building.',
+      'Yes, for the reading and matching work. An agent sends reminders on your terms, reads each customer reply and tags it (promise to pay, dispute, wrong PO number, or a request for a copy invoice with proof of delivery), and reads remittance advice to split one bank receipt across the invoices it pays. Your credit controller keeps phone calls, payment plans, account stops and any legal step. The agent also drafts the next message in your tone and works out statutory interest. Nothing leaves the building until your controller approves it.',
   },
   {
     category: 'agent',
@@ -442,8 +442,8 @@ export default function AccountsReceivableAutomationUKPage() {
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
                   Your trade customers are on 30 or 60-day terms, and remittances arrive as PDFs that cover six
-                  invoices and short-pay one. FactoryJet builds a credit
-                  control agent on the ledger you already run (Xero, Sage 50 or 200, QuickBooks, Business Central,
+                  invoices and short-pay one. FactoryJet builds automated credit
+                  control as an agent on the ledger you already run (Xero, Sage 50 or 200, QuickBooks, Business Central,
                   NetSuite or Odoo) that chases on your terms, matches each payment and leaves every decision with your
                   team.
                 </p>

@@ -29,13 +29,13 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/shopify-maintenance-services';
 const UPDATED = '2026-10-29';
-const PAGE_MODIFIED = '2026-10-31';
-const MODIFIED_ON = '31 October 2026';
+const PAGE_MODIFIED = '2026-11-30';
+const MODIFIED_ON = '30 November 2026';
 const READ_ON = '29 October 2026';
-const TITLE = 'Shopify Maintenance and Support UK | FactoryJet';
-const H1 = 'Shopify Maintenance Services UK for Established Stores';
+const TITLE = 'Shopify & Shopify Plus Support and Maintenance UK | FactoryJet';
+const H1 = 'Shopify and Shopify Plus Support and Maintenance UK for Established Stores';
 const DESCRIPTION =
-  'Shopify maintenance for UK stores: theme and app upkeep, Xero, Sage and Linnworks links, Shopify deadlines and peak trading checks. No monthly minimum.';
+  'Shopify and Shopify Plus support and maintenance for UK stores: theme and app upkeep, the 2027 script-tag deadline, Xero, Sage and Linnworks links. Each change quoted first. No monthly minimum.';
 
 /* Design tokens, copied by value from ../ai-agents/ai-agents.css so inline
    styles stay on-system without CSS custom property references in this file. */
@@ -144,7 +144,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'uk', question: 'Do you support stores selling on Amazon.co.uk, eBay and OnBuy?',
     answer: 'Yes. Marketplace channels add listings, stock and order sync that must stay in step with Shopify, or you oversell. We can look after the connector apps and product data that link Shopify to Amazon.co.uk, eBay UK and OnBuy, plus courier label apps for Royal Mail, DPD and Evri, and payment set-ups with Shopify Payments, Klarna and Clearpay.' },
   { category: 'uk', question: 'Do you only maintain Shopify stores?',
-    answer: 'No. Shopify and Shopify Plus are the focus of this page, but the same team works on WooCommerce and Commerceflo stores. We are building Sow Easy’s WooCommerce trade store with Odoo as the master for stock and pricing, and we built GPSUK’s trade storefront on Commerceflo, where our SEO and AI search work continues. If your business runs more than one store platform, one team can look after all of them.' },
+    answer: 'No. Shopify and Shopify Plus are the focus of this page, but the same team works on WooCommerce and Commerceflo stores. Our named UK work on those platforms is build work, not maintenance contracts. We are building Sow Easy’s WooCommerce trade store with Odoo as the master for stock and pricing, and we built GPSUK’s trade storefront on Commerceflo, where our SEO and AI search work continues. If your business runs more than one store platform, one team can look after all of them.' },
 ];
 
 /* ─── Named UK Shopify support providers (open self-disclosure, ItemList).
@@ -167,7 +167,7 @@ const jsonLd = {
     {
       '@type': 'Service',
       '@id': `${CANONICAL}#service`,
-      name: 'Shopify Maintenance Services UK',
+      name: 'Shopify and Shopify Plus Support and Maintenance UK',
       serviceType: 'Shopify and Shopify Plus maintenance, support retainers, theme and app upkeep, integration maintenance',
       provider: { '@id': 'https://factoryjet.com/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
@@ -282,15 +282,16 @@ export default function ShopifyMaintenanceServicesUKPage() {
             <div className="col-6040">
               <div>
                 <div className="flex-wrap mb-6">
-                  <span className="chip"><span className="dot dot-orange" />Shopify Maintenance UK</span>
+                  <span className="chip"><span className="dot dot-orange" />Shopify Support and Maintenance UK</span>
                   <span className="chip">Shopify and Shopify Plus</span>
                   <span className="chip">No Monthly Minimum</span>
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  Your Shopify or Shopify Plus store takes real orders, runs a long list of apps and feeds Xero or Sage,
-                  Linnworks and your couriers. Whoever built it has moved on. FactoryJet looks after the theme, the apps,
-                  Shopify’s platform deadlines and the links behind the shop.
+                  FactoryJet provides Shopify and Shopify Plus support and maintenance for UK stores. Yours takes real
+                  orders, runs a long list of apps and feeds Xero or Sage, Linnworks and your couriers, and whoever
+                  built it has moved on. We look after the theme, the apps, Shopify’s platform deadlines and the links
+                  behind the shop. This page covers Shopify only.
                 </p>
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
@@ -483,7 +484,7 @@ export default function ShopifyMaintenanceServicesUKPage() {
               <div className="card card-top-orange">
                 <span className="eyebrow">Dates on our watch list</span>
                 <div className="scorecard-row"><div><div className="scorecard-metric">1 Oct 2026</div><div className="scorecard-note">apps can no longer create or update script tags</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Passed</div></div>
-                <div className="scorecard-row"><div><div className="scorecard-metric">27 Nov 2026</div><div className="scorecard-note">Black Friday; Cyber Monday is 30 Nov</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Peak</div></div>
+                <div className="scorecard-row"><div><div className="scorecard-metric">Dec 2026 to Jan 2027</div><div className="scorecard-note">Christmas delivery cut-offs, then January returns</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Peak</div></div>
                 <div className="scorecard-row"><div><div className="scorecard-metric">Every quarter</div><div className="scorecard-note">a new Shopify API version is released</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Rolling</div></div>
                 <div className="scorecard-row"><div><div className="scorecard-metric">1 Mar 2027</div><div className="scorecard-note">script tags stop loading on storefronts</div></div><div className="scorecard-val" style={{ color: T.green, fontSize: 14 }}>Plan now</div></div>
               </div>
@@ -742,8 +743,7 @@ export default function ShopifyMaintenanceServicesUKPage() {
                 <h2>UK Shopify support and maintenance providers worth knowing</h2>
                 <p className="lead mt-4">
                   To compare one Shopify support agency with another, start with these firms. Each appeared in UK
-                  Google results for Shopify support and maintenance searches on {READ_ON}. Charle was added on{' '}
-                  {MODIFIED_ON}. Each note is based on the
+                  Google results for Shopify support and maintenance searches on {READ_ON}. Charle was added on 31 October 2026. Each note is based on the
                   company’s own website, linked below. Talk to a few.
                 </p>
                 <ul className="stack mt-8">

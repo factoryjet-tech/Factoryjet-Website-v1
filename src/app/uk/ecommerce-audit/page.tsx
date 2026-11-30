@@ -36,12 +36,12 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/ecommerce-audit';
 const UPDATED = '2026-10-29';
-const MODIFIED = '2026-10-31';
+const MODIFIED = '2026-11-30';
 const READ_ON = '29 October 2026';
-const TITLE = 'Free Ecommerce Audit UK for Trading Stores | FactoryJet';
-const H1 = 'Free Ecommerce Audit UK: A Ranked Fix List From the Checkout to Xero';
+const TITLE = 'Free Ecommerce Website Audit UK: Checkout to Xero | FactoryJet';
+const H1 = 'Free Ecommerce Website Audit UK: A Ranked Fix List From the Checkout to Xero';
 const DESCRIPTION =
-  'Free ecommerce website audit for trading UK stores: checkout, CMA pricing, speed, marketplaces, stock, couriers and Xero or Sage links, ranked by value.';
+  'Free ecommerce website audit for UK stores that already trade. We trace real orders from phone checkout to Xero or Sage and rank every fix by value.';
 
 /* Design values, copied from ../ai-agents/ai-agents.css so inline styles stay
    on-system without CSS custom property references in this file. */
@@ -119,8 +119,8 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'Established UK businesses with a store that already takes orders every day: brands, retailers, wholesalers and manufacturers selling direct or to trade. It fits best when you sell on more than one channel, such as your own site plus Amazon.co.uk or eBay, with an accounting or ERP system behind it. If the store is not live yet, a launch plan is a better first step than an audit.' },
   { category: 'basics', question: 'How is this different from an SEO audit?',
     answer: 'An SEO audit asks whether search engines can find and rank your pages. An ecommerce audit asks whether the business behind those pages makes money on each order: checkout, pricing display, stock accuracy, courier costs, refunds and the books. Search is one section of ours. If search turns out to be your biggest gap, our UK SEO audit goes deeper on crawling, indexing and AI search visibility.' },
-  { category: 'basics', question: 'Can ChatGPT or an automated tool audit my store?',
-    answer: 'Either is a sensible first check. A crawler such as Screaming Frog and a speed test such as Google PageSpeed Insights will, between them, flag slow pages, missing tags and broken links in minutes, and ChatGPT can explain what those reports mean. Neither can place an order, see that a Klarna refund never reached Xero, or notice that staff retype Amazon orders into Sage every morning. Those gaps need a person who follows the order end to end.' },
+  { category: 'basics', question: 'Is there a free tool that can audit my ecommerce store?',
+    answer: 'Yes, for speed and search basics. Google PageSpeed Insights reports how a page performs on mobile and desktop, and Google Search Console, a free Google service, shows whether Google can crawl your pages and flags indexing problems. A crawler such as Screaming Frog adds missing tags and broken links, and ChatGPT can explain what those reports mean. None of them can place an order, see that a Klarna refund never reached Xero, or notice that staff retype Amazon orders into Sage every morning. Those gaps need a person who follows the order end to end.' },
 
   // ── What we check ──
   { category: 'scope', question: 'Which platforms do you audit?',
@@ -128,7 +128,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'scope', question: 'Why is my Shopify store running so slowly?',
     answer: 'Common causes are apps that each load their own scripts, oversized product images and a theme that renders too much before the first product appears. Google’s Web Vitals guidance says the main content should appear within 2.5 seconds and a tap should get a response within 200 milliseconds, measured at the 75th percentile. We name the scripts and images behind each miss.' },
   { category: 'scope', question: 'What does a Shopify store audit check?',
-    answer: 'A Shopify audit uses the same ten areas, plus checks that only apply on Shopify. We list every installed app and the scripts each one loads, test the theme on a phone, and follow Shopify Payments payouts into Xero or Sage. If you sell to trade buyers or to other countries, we check how prices and stock are set for each group. Each finding names the app, setting or theme file behind it.' },
+    answer: 'Our free Shopify store audit uses the same ten areas, plus checks that only apply on Shopify. We list every installed app and the scripts each one loads, test the theme on a phone, and follow Shopify Payments payouts into Xero or Sage. If you sell to trade buyers or to other countries, we check how prices and stock are set for each group. Each finding names the app, setting or theme file behind it.' },
   { category: 'scope', question: 'Do you check marketplaces such as Amazon.co.uk, eBay and OnBuy?',
     answer: 'Yes. We compare listings, prices and stock across your own store and Amazon.co.uk, eBay UK, OnBuy, ManoMano or the B&Q marketplace, wherever you sell. We look for oversells from slow stock syncs, fees that make one channel lose money once returns are counted, and marketplace sales reaching the books as one lump with no VAT split.' },
   { category: 'scope', question: 'Do you look at payments and refunds?',

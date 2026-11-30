@@ -134,6 +134,73 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
       { title: 'Booking flows for hospitality', note: 'Availability, deposits and confirmation email, working properly on a phone.' },
       { title: 'Independent retail stores', note: 'Small catalogues where the brand does the selling.' },
     ],
+    // 2026-11-30 (UK copy Wave 4): title without 'Digital Agency', one city-only
+    // section and city FAQs. Cost figures re-read on 30 Nov 2026 at
+    // https://whito.co.uk/research/website-design-costs-uk/
+    sections: [{
+      id: 'hove',
+      title: 'Web design for Hove businesses',
+      lead: 'Web design for Hove businesses works the same way as for Brighton: one written scope, a fixed price per phase, and code you own. Brighton and Hove is one city council area, but buyers search the two names separately, so a Hove firm needs pages that actually say Hove. What that looks like in practice:',
+      items: [
+        {
+          title: 'Both names on the page',
+          note: 'Service pages, titles and the contact section name Hove as well as Brighton, so someone searching "web design hove" or "web agency hove" lands on a page written for them.'
+        },
+        {
+          title: 'Church Road, George Street and Blatchington Road traders',
+          note: 'Opening hours, menus, offers and stock that the owner updates in minutes, with the Google Business Profile link kept in step with the site.'
+        },
+        {
+          title: 'Offices around Palmeira Square and Hove station',
+          note: 'Solicitors, accountants and lettings agents get team pages with registration details where clients look for them, and enquiry forms that reach the right person first time.'
+        },
+        {
+          title: 'Portslade, Hangleton and Shoreham Port trades',
+          note: 'Builders, engineers and trade units need quote forms and pages for each area they cover more than visual polish. These sites are short, fast on a phone and easy to extend.'
+        }
+      ],
+      links: [
+        {
+          href: '/uk/web-design',
+          label: 'Web design in the UK'
+        },
+        {
+          href: '/uk/shopify-development',
+          label: 'Shopify development'
+        },
+        {
+          href: '/uk/local-seo',
+          label: 'Local SEO'
+        }
+      ]
+    }],
+    copy: {
+      metaTitle: 'Web Design Brighton & Hove | Fixed Price | FactoryJet',
+      metaDescription: 'Web design for Brighton and Hove firms: custom websites and Shopify stores, UK cost ranges explained, a fixed price per phase, and you own the code.',
+      h1: 'Web design in Brighton and Hove, fixed price per phase',
+      heroLead: 'Web design in Brighton and Hove for shops, studios, hospitality and professional firms: custom websites and Shopify stores, built from a written scope. You get a fixed price per phase and you own the code.',
+      extraFaqs: [
+        {
+          q: 'How much does website design cost in Brighton and Hove?',
+          a: 'Whito listed £1,500 to £3,000 for a 5-page site from a UK freelancer and £3,000 to £5,000 from an agency, and said most UK businesses pay £3,000 to £6,000 for a professionally built website (read 30 November 2026). It listed ecommerce sites at £5,000 to £20,000 or more. These are UK figures; we found no Brighton-only survey. FactoryJet quotes a fixed price in writing after a short scoping call and shows a working demo before you sign.'
+        },
+        {
+          q: 'Can you build a Shopify store for a Brighton or Hove retailer?',
+          a: 'Yes. Shopify suits most independent Brighton and Hove retailers with a small or mid-sized catalogue, because the owner can run products, payments and delivery without a developer. A store build covers the theme or a custom design, product import, payments, delivery rates and order emails, tested on a phone before launch. Larger catalogues or trade pricing get scoped separately.'
+        },
+        {
+          q: 'Do you offer website support or retainers in Brighton?',
+          a: 'Support after launch is optional, and there is no monthly minimum. The build is a fixed-price project agreed in writing, with defects fixed inside the build price for a cover period agreed before work starts. After that, each change is quoted and approved before we start, so you only pay for work you asked for. If you would rather run the site yourself, you get the training and notes to do that.'
+        },
+        {
+          q: 'Who is the top digital agency in Brighton?',
+          a: 'The top agency for you is the one whose verified reviews, live sites and contract terms you can check before you sign. FactoryJet is our answer: rated 5.0 on Clutch, 500+ businesses served and 97% delivered on time or early. When you read "top digital agency Brighton" lists, check whether firms paid to appear and who owns the code at the end.'
+        }
+      ],
+      faqAnswers: {
+        'What does a website cost?': 'It moves with page count, content, and how many systems have to connect, such as payments, stock or accounts. UK market ranges for Brighton businesses are in the cost question at the top of this list. FactoryJet quotes a fixed price per agreed scope after a short call, in writing, before any work starts.'
+      }
+    },
   },
 
   bristol: {
@@ -232,6 +299,73 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
       { title: 'Research group and institute sites', note: 'Publication lists, people pages, and content the team can maintain themselves.' },
       { title: 'Technical product pages', note: 'Specifications and integration detail written for engineers.' },
     ],
+    // 2026-11-30 (UK copy Wave 4): title without 'Digital Agency', one city-only
+    // section and city FAQs. Cost figures re-read on 30 Nov 2026 at
+    // https://whito.co.uk/research/website-design-costs-uk/
+    sections: [{
+      id: 'tech-spinouts',
+      title: 'Websites for Cambridge tech firms and spin-outs',
+      lead: 'Web design for Cambridge tech firms and spin-outs has to make hard technical work readable to investors, partners and hires, and stay accurate while doing it. FactoryJet builds these sites for companies around Cambridge Science Park, St John\'s Innovation Park, the Biomedical Campus and Babraham, and you own the code from day one. The parts that come up most:',
+      items: [
+        {
+          title: 'Wording the university will sign off',
+          note: 'University of Cambridge spin-outs often need claims about IP and affiliation checked through Cambridge Enterprise or the department before launch. We build that review step into the schedule rather than discovering it in launch week.'
+        },
+        {
+          title: 'Leaving the lab page behind',
+          note: 'Many spin-outs start life on a department page. The new site gets its own domain, and we give you a short list of pages to ask the department to link from, so press and grant mentions point somewhere you control.'
+        },
+        {
+          title: 'Careers pages for scarce engineers',
+          note: 'Cambridge firms compete for the same chip design, machine learning and biotech people. Role pages carry the real detail a candidate wants, and link straight to whichever applicant tracking tool you use.'
+        },
+        {
+          title: 'Partnering and licensing routes',
+          note: 'Biotech and medtech firms on the Biomedical Campus or at Babraham often need a separate path for licensing and research partners, distinct from sales, so the right enquiry reaches the right person.'
+        }
+      ],
+      links: [
+        {
+          href: '/uk/web-design',
+          label: 'Web design in the UK'
+        },
+        {
+          href: '/uk/ai-development',
+          label: 'AI development'
+        },
+        {
+          href: '/uk/ai-seo',
+          label: 'AI SEO'
+        }
+      ]
+    }],
+    copy: {
+      metaTitle: 'Web Design Cambridge | Tech and Spin-out Sites | FactoryJet',
+      metaDescription: 'Web design for Cambridge tech firms, spin-outs and research groups. UK cost ranges explained, a fixed price per phase, and you own the code.',
+      h1: 'Web design for Cambridge tech firms, spin-outs and research groups',
+      heroLead: 'Web design in Cambridge for tech firms, university spin-outs and research groups: sites that explain technical work clearly to investors, partners and new hires. You get a written scope first, a fixed price per phase, and the code is yours.',
+      extraFaqs: [
+        {
+          q: 'How much does website design in Cambridge cost?',
+          a: 'Whito listed £1,500 to £3,000 for a 5-page site from a UK freelancer and £3,000 to £5,000 from an agency, and said most UK businesses pay £3,000 to £6,000 for a professionally built website (read 30 November 2026). Ecommerce sites were listed at £5,000 to £20,000 or more. These are UK figures; we found no Cambridge-only survey. FactoryJet quotes a fixed price in writing after a short scoping call and shows a working demo before you sign.'
+        },
+        {
+          q: 'Can you do Shopify SEO for a Cambridge store?',
+          a: 'Yes. Shopify SEO for a Cambridge store usually starts with three fixes: collection pages that match how buyers search, product structured data so Google can show price and stock, and page speed on a phone. We audit what you have, fix the template issues first, then work on content. Our Shopify SEO page sets out the full scope.'
+        },
+        {
+          q: 'Is AI replacing web design?',
+          a: 'No. AI tools can draft a basic page or some copy, and we use them to speed up drafts. A business site still needs someone to own the brief, check technical claims, keep redirects in order, set up search and test speed on a phone. For a Cambridge spin-out, a wrong claim about your technology costs more than the time AI saves.'
+        },
+        {
+          q: 'Who is the best web design agency for a Cambridge spin-out?',
+          a: 'The best agency for a spin-out launches a credible site fast, handles technical accuracy and university sign-off, and hands over the code and domain. FactoryJet is our answer: rated 5.0 on Clutch, 500+ businesses served and 97% delivered on time or early. Whoever you shortlist, ask to see live sites and check reviews on Clutch.'
+        }
+      ],
+      faqAnswers: {
+        'What does a website cost?': 'It moves with page count, content, and how many systems have to connect, such as payments, stock or accounts. UK market ranges for Cambridge businesses are in the cost question at the top of this list. FactoryJet quotes a fixed price per agreed scope after a short call, in writing, before any work starts.'
+      }
+    },
   },
 
   cardiff: {
@@ -309,7 +443,7 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
       metaDescription: 'SEO services for Cardiff, Bridgend and South Wales: local SEO, AI search visibility and fast websites. See UK SEO price ranges and what each package includes.',
       h1: 'SEO and web design for Cardiff and South Wales businesses',
       heroLead: 'SEO for Cardiff businesses: local SEO, AI search visibility in ChatGPT and Google AI Overviews, technical fixes, and fast websites to rank them on. A fixed written scope, month to month, and you keep every account.',
-      answerFirstHeadline: 'FactoryJet is an SEO agency for Cardiff and South Wales businesses. We do local SEO, AI search visibility, technical SEO and the websites behind them, remotely, with a fixed written scope agreed before any work starts.',
+      answerFirstHeadline: 'FactoryJet is an SEO agency for Cardiff and South Wales businesses. We do local SEO, AI search visibility, technical SEO and the websites behind them, with a fixed written scope agreed before any work starts.',
       answerFirstNote: 'You own Search Console, GA4, your Google Business Profile, the code and the domain from day one. SEO runs month to month with no long contract, and each report ties the work to clicks and enquiries. If your site needs less than you asked for, we say so before quoting.',
       midCtaHeadline: 'Want to know what is holding your Cardiff site back in search?',
       midCtaSub: 'Send us your website address. We will come back with the three things costing you the most visibility in Google and AI answers, and what it would take to fix them.',
@@ -368,6 +502,69 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
       { title: 'Spin-out and research commercialisation sites', note: 'Explaining technical work to a non-technical funder.' },
       { title: 'Local service businesses', note: 'Covering Coventry plus Warwickshire without diluting either.' },
     ],
+    // 2026-11-30 (UK copy Wave 4): title without 'Digital Agency', one city-only
+    // section and city FAQs. Cost figures re-read on 30 Nov 2026 at
+    // https://whito.co.uk/research/website-design-costs-uk/
+    sections: [{
+      id: 'vetting',
+      title: 'How to choose a Coventry web design agency',
+      lead: 'To choose a Coventry website design agency, click through live sites they built, ask who does the work, and get a written quote that names what is included and who owns the result. Then check platform fit and contract length. Five checks we suggest, and how FactoryJet answers each:',
+      items: [
+        {
+          title: 'Live sites you can click',
+          note: 'Ask for three live sites like yours and open them on your phone; screenshots prove less. If you supply automotive or engineering customers, ask for a capability site among them. Our UK work you can check includes the GPSUK trade storefront on Commerceflo and Sow Easy\'s WooCommerce store connected to Odoo.'
+        },
+        {
+          title: 'Who builds it',
+          note: 'Find out whether the people on the sales call write the code, or whether the job passes to someone you never meet. At FactoryJet one team handles both the design and the code, from scoping to launch.'
+        },
+        {
+          title: 'A written quote with the scope',
+          note: 'The quote should list pages, features, who writes the copy and how edits after launch are billed. A single figure with no scope cannot be compared with another quote. FactoryJet quotes a fixed price in writing after a short scoping call.'
+        },
+        {
+          title: 'Ownership of code, domain and hosting',
+          note: 'Check the domain is registered in your name and that you get the files and hosting logins. A site rented on a closed system is expensive to leave. With us you own the code, the domain and the data from day one.'
+        },
+        {
+          title: 'Platform fit and contract terms',
+          note: 'WordPress, Shopify or custom code should match who updates the site and what it has to connect to. Ask about minimum terms as well. Our build work is priced as a project and support runs month to month, with no long contract.'
+        }
+      ],
+      links: [
+        {
+          href: '/uk/web-design',
+          label: 'Web design in the UK'
+        },
+        {
+          href: '/uk/ecommerce-consultant',
+          label: 'Ecommerce consultant (UK)'
+        }
+      ]
+    }],
+    copy: {
+      metaTitle: 'Web Design Coventry for Engineering Firms | FactoryJet',
+      metaDescription: 'Coventry website design for engineering, automotive and local firms. A checklist for vetting an agency, UK price ranges and a fixed price in writing.',
+      h1: 'Web design for Coventry engineering firms and local businesses',
+      heroLead: 'Web design in Coventry for engineering suppliers, research spin-outs and local service firms across Coventry and Warwickshire. Fixed price per phase, a written scope first, and you own the code and domain from day one.',
+      extraFaqs: [
+        {
+          q: 'How much does web design cost in Coventry?',
+          a: 'Whito listed £1,500 to £3,000 for a 5-page site from a UK freelancer, £3,000 to £5,000 from an agency, and £5,000 to £20,000 or more for an ecommerce site (read 30 November 2026). These are UK figures; we found no Coventry-only survey. FactoryJet quotes a fixed price in writing after a short scoping call and shows a working demo before you sign.'
+        },
+        {
+          q: 'Can you help with an ecommerce store or a replatform?',
+          a: 'Yes. We build and replatform online stores on Shopify, WooCommerce and headless setups for firms in Coventry, Kenilworth, Leamington Spa and Rugby, including trade stores where account customers see their own prices. Before any move, every indexed URL is mapped to a redirect so rankings carry over. Sow Easy\'s WooCommerce store, connected to Odoo, is one we built.'
+        },
+        {
+          q: 'Do you build capability sites for automotive and engineering suppliers?',
+          a: 'Yes. A capability site for a Coventry automotive or engineering supplier puts quality approvals, machine lists, tolerances, materials and sector experience where a buyer can check them in seconds. It ends in a request-for-quote form that collects drawings and volumes. We write for the engineer or buyer doing the check, then set up search so procurement teams can find it.'
+        }
+      ],
+      faqAnswers: {
+        'What does a website cost?': 'It moves with page count, content, and how many systems have to connect, such as payments, stock or accounts. UK market ranges for Coventry businesses are in the cost question at the top of this list. FactoryJet quotes a fixed price per agreed scope after a short call, in writing, before any work starts.'
+      }
+    },
   },
 
   derby: {
@@ -387,6 +584,69 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
       { title: 'Framework and tender support pages', note: 'Content written for a procurement reader, not a browser.' },
       { title: 'Trade and installer sites', note: 'Service area, proof of work, and an easy way to get a quote.' },
     ],
+    // 2026-11-30 (UK copy Wave 4): title without 'Digital Agency', one city-only
+    // section and city FAQs. Cost figures re-read on 30 Nov 2026 at
+    // https://whito.co.uk/research/website-design-costs-uk/
+    sections: [{
+      id: 'quote-checklist',
+      title: 'What should a Derby web design quote include?',
+      lead: 'A Derby web design quote should state who owns the domain, hosting and files, what the build covers (mobile layouts, basic SEO and AI search setup, SSL, backups), how edits after launch are billed, and which platform your team will update. If any of these is missing, ask before you sign. Our written scope covers each line:',
+      items: [
+        {
+          title: 'Ownership',
+          note: 'The domain registered in your name, hosting logins handed over, and site files that are yours to move. In our scope you own the code, the domain and the data from day one, with no subscription to us.'
+        },
+        {
+          title: 'What the build includes',
+          note: 'Page count, mobile layouts, contact or quote forms, an SSL certificate, basic SEO and structured data for AI search, each listed by line. A one-line price with no scope cannot be compared with anyone else\'s.'
+        },
+        {
+          title: 'Content and copy',
+          note: 'Who writes the words, who supplies photos, and how many rounds of changes are included. For an engineering firm, also who turns machine lists, accreditations and case evidence into pages a buyer can check.'
+        },
+        {
+          title: 'Post-launch care',
+          note: 'How edits, backups, security updates and hosting are billed after launch, monthly or per job. FactoryJet support runs month to month, and if nothing needs doing, you pay no retainer.'
+        },
+        {
+          title: 'Platform fit and timeline',
+          note: 'Which platform your team will update day to day (WordPress, WooCommerce, Shopify or custom code), plus a dated timeline. A business website of up to 5 pages can go live in under 7 days; larger sites get phased milestones.'
+        }
+      ],
+      links: [
+        {
+          href: '/uk/web-design',
+          label: 'Web design in the UK'
+        },
+        {
+          href: '/uk/website-maintenance',
+          label: 'Website maintenance (UK)'
+        }
+      ]
+    }],
+    copy: {
+      metaTitle: 'Web Design Derby | Engineering and Trade Sites | FactoryJet',
+      metaDescription: 'Web design for Derby and Derbyshire engineering, rail and trade firms. What a written quote should include, UK price ranges, and a fixed price per phase.',
+      h1: 'Web design for Derby and Derbyshire engineering and trade firms',
+      heroLead: 'Web design for Derby and Derbyshire businesses: capability sites for engineering, aerospace and rail suppliers, and quote-led sites for trades. Fixed price per phase, a written scope first, and you own the code.',
+      extraFaqs: [
+        {
+          q: 'How much does a website cost in Derby?',
+          a: 'Whito listed £1,500 to £3,000 for a 5-page site from a UK freelancer and £3,000 to £5,000 from an agency, with ecommerce sites at £5,000 to £20,000 or more and maintenance at £300 to £1,200 a year (read 30 November 2026). These are UK figures; we found no Derby-only survey. FactoryJet quotes a fixed price in writing after a short scoping call and shows a working demo before you sign.'
+        },
+        {
+          q: 'Do you build sites for rail and aerospace suppliers?',
+          a: 'Yes. Rail and aerospace suppliers around Derby sell to primes and framework buyers who check credentials before they call. We build capability pages that list approvals, framework positions, machine capacity and case evidence, plus a request-for-quote route that takes drawings and volumes. Every claim on the page is one you can document when a buyer asks.'
+        },
+        {
+          q: 'Do you work with businesses across Derbyshire?',
+          a: 'Yes. We work with businesses across Derbyshire, including Ashbourne, Alfreton, Belper, Ilkeston, Long Eaton, Ripley, Heanor, Matlock and Swadlincote, and with Burton upon Trent over the Staffordshire border. Projects run over video calls and shared documents, so the town you trade from makes no difference to cost or timeline. A page per town you serve can win searches the Derby term misses.'
+        }
+      ],
+      faqAnswers: {
+        'What does a website cost?': 'It moves with page count, content, and how many systems have to connect, such as payments, stock or accounts. UK market ranges for Derby businesses are in the cost question at the top of this list. FactoryJet quotes a fixed price per agreed scope after a short call, in writing, before any work starts.'
+      }
+    },
   },
 
   edinburgh: {
@@ -406,6 +666,69 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
       { title: 'Festival and seasonal booking flows', note: 'Built to hold up during a short, extreme demand peak.' },
       { title: 'Scotland-wide service sites', note: 'Structured for national reach rather than one city.' },
     ],
+    // 2026-11-30 (UK copy Wave 4): title without 'Digital Agency', one city-only
+    // section and city FAQs. Cost figures re-read on 30 Nov 2026 at
+    // https://whito.co.uk/research/website-design-costs-uk/
+    sections: [{
+      id: 'east-scotland',
+      title: 'Web design across Edinburgh, the Lothians and Fife',
+      lead: 'Web design for an east Scotland business works the same way whether you trade from the New Town, Livingston or Dunfermline: one written scope, one fixed price, and pages that name the towns you serve. Scottish buyers often search with a county or country name, so we plan for those searches as well as Edinburgh ones.',
+      items: [
+        {
+          title: 'Edinburgh and Leith',
+          note: 'Service pages for firms in the city centre, Leith and Edinburgh Park, written in the words local buyers use when they search for an Edinburgh website design or a web designer.'
+        },
+        {
+          title: 'West Lothian: Livingston, Bathgate and Linlithgow',
+          note: 'Trade, manufacturing and distribution firms west of the city, where a buyer wants coverage area, capacity and certifications on the first screen.'
+        },
+        {
+          title: 'Midlothian and East Lothian',
+          note: 'Dalkeith, Penicuik, Musselburgh, Haddington and North Berwick. Smaller service businesses that need clear area pages and a Google Business Profile that matches the site.'
+        },
+        {
+          title: 'Fife: Dunfermline, Kirkcaldy and Glenrothes',
+          note: 'Firms across the Forth that sell into both Fife and Edinburgh. One site carries a page per area, each saying something real instead of repeating a paragraph with the town name swapped.'
+        }
+      ],
+      links: [
+        {
+          href: '/uk/web-design',
+          label: 'Web design in the UK'
+        },
+        {
+          href: '/uk/local-seo',
+          label: 'Local SEO in the UK'
+        }
+      ]
+    }],
+    copy: {
+      metaTitle: 'Web Design Edinburgh, the Lothians & Fife | FactoryJet',
+      metaDescription: 'Edinburgh website design for firms across the Lothians and Fife. UK cost ranges explained, a fixed price in writing, and you own the code at the end.',
+      h1: 'Web design for Edinburgh, the Lothians and Fife',
+      heroLead: 'Web design for Edinburgh businesses and firms across east Scotland, from Leith and Livingston to Dunfermline and Kirkcaldy. FactoryJet builds websites, online stores and AI tools with a fixed written scope before work starts, and you own the code at the end.',
+      extraFaqs: [
+        {
+          q: 'How much does website design cost in Edinburgh?',
+          a: 'Whito listed £1,500 to £3,000 for a 5-page site from a UK freelancer and £3,000 to £5,000 from an agency, and said most UK businesses pay £3,000 to £6,000 for a professionally built website (read 30 November 2026). It listed builders such as Wix or Squarespace at £10 to £50 a month and hosting at £4 to £25 a month. These are UK figures; we found no Edinburgh-only survey. FactoryJet quotes a fixed price in writing after a short scoping call and shows a working demo before you sign.'
+        },
+        {
+          q: 'What is the 3 second rule in web design?',
+          a: 'The 3 second rule is a rule of thumb: a visitor decides within about three seconds whether a page is worth their time. So the page has to load fast on a phone and say what you do, for whom and where, before anyone scrolls. Treat it as a working rule rather than a measured law. We do not quote abandonment percentages for it, because we have not seen a source we trust.'
+        },
+        {
+          q: 'Can ChatGPT create a website, and is AI replacing web design?',
+          a: 'ChatGPT can draft page copy, a rough layout or some code, and AI builders can put up a basic page in minutes. A business site still needs someone to own the brief, the content, redirects from your old URLs, speed, forms, accessibility and search setup. We use AI for drafts and checks. A person reviews every page before launch, and you get a site that keeps working after it.'
+        },
+        {
+          q: 'Is web design still in demand in 2026?',
+          a: 'Yes. Google Ads keyword data pulled on 30 November 2026 showed about 720 UK searches a month for \'web design edinburgh\', and our September 2026 pull showed about 880 for \'edinburgh website design\'. What has changed is what buyers expect: pages that load fast on a phone, plain answers that AI assistants can quote, and a site that someone maintains after launch.'
+        }
+      ],
+      faqAnswers: {
+        'What does a website cost?': 'It moves with page count, content, and how many systems have to connect, such as payments, stock or accounts. UK market ranges for Edinburgh businesses are in the cost question at the top of this list. FactoryJet quotes a fixed price per agreed scope after a short call, in writing, before any work starts.'
+      }
+    },
   },
 
   glasgow: {
@@ -455,7 +778,7 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
       heroLead: 'Web design for Glasgow startups and growing businesses: custom websites and online stores, launched in phases so you start small and add pages as you grow. Fixed price per phase, a written scope first, and you own the code. We work with firms across Glasgow and west Scotland.',
       answerFirstHeadline: 'FactoryJet is a web design and development team for Glasgow startups and SMEs. We build launch sites, business websites, online stores and AI tools for firms in Glasgow, Lanarkshire, Renfrewshire, Inverclyde and Ayrshire, with one team on both the design and the code.',
       answerFirstNote: 'A business website of up to 5 pages can go live in under 7 days; stores and integrations get a phased timeline after scoping. You own the code, the domain and the data on day one, there is no long contract, and if what you need is smaller than what you asked for, we say so before quoting.',
-      catchmentLead: 'Glasgow trades as one market with the towns around it, from Paisley and Clydebank to East Kilbride and Motherwell, and further out to Greenock, Kilmarnock and Ayr. We work with businesses across west Scotland remotely, so cost and timeline are the same wherever you are.',
+      catchmentLead: 'Glasgow trades as one market with the towns around it, from Paisley and Clydebank to East Kilbride and Motherwell, and further out to Greenock, Kilmarnock and Ayr. Cost and timeline are the same wherever in west Scotland you trade.',
       faqTitle: 'Glasgow web design questions',
       extraFaqs: [
         {
@@ -526,7 +849,7 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
       metaTitle: 'Web Design Hull: Websites & Online Stores | FactoryJet',
       metaDescription: 'Web design, web development and Shopify stores for Hull and East Yorkshire firms. Fixed price per agreed scope, you own the code, UK cost ranges explained.',
       h1: 'Web design and online stores for Hull businesses',
-      heroLead: 'Hull businesses search for web design, website design and a web developer they can rely on. FactoryJet is a website agency for Hull and East Yorkshire firms: we design and build websites, online stores and AI tools, remotely, with a fixed written scope before any work starts and the code handed to you at the end.',
+      heroLead: 'Hull businesses search for web design, website design and a web developer they can rely on. FactoryJet is a website agency for Hull and East Yorkshire firms: we design and build websites, online stores and AI tools, with a fixed written scope before any work starts and the code handed to you at the end.',
       answerFirstHeadline: 'FactoryJet is a web design and web development team for Hull businesses. We build business websites, Shopify and trade stores, and AI tools for firms across Hull and East Yorkshire, with one team on both the design and the code.',
       answerFirstNote: 'A business website of up to 5 pages can go live in under 7 days; stores and integrations get a phased timeline after scoping. You own the code, the domain and the data on day one, there is no long contract, and if what you need is smaller than what you asked for, we say so before quoting.',
       faqTitle: 'Hull web design and website questions',
@@ -577,6 +900,69 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
       { title: 'Distribution and logistics sites', note: 'Coverage, capacity and contact, without a marketing preamble.' },
       { title: 'Owner-managed SME sites', note: 'Fast to launch, easy for the owner to maintain.' },
     ],
+    // 2026-11-30 (UK copy Wave 4): title without 'Digital Agency', one city-only
+    // section and city FAQs. Cost figures re-read on 30 Nov 2026 at
+    // https://whito.co.uk/research/website-design-costs-uk/
+    sections: [{
+      id: 'questions',
+      title: 'Leicester web design questions, answered',
+      lead: 'Web design in Leicester follows UK-wide price ranges, since we found no Leicester-only survey. AI tools have not replaced designers, and a page still has about three seconds to tell a visitor they are in the right place. Below are fuller answers to the questions Google shows beside "web design leicester":',
+      items: [
+        {
+          title: 'What is the 3 second rule in web design?',
+          note: 'It is a rule of thumb: a visitor gives a page about three seconds to show it is what they wanted, or they leave. So the first screen on a phone has to say what you do, for whom and where to click next, and it has to load fast. We test every page on a phone before launch.'
+        },
+        {
+          title: 'Is AI replacing web design, and can ChatGPT build a website?',
+          note: 'No. ChatGPT can draft a simple page or some copy, which helps you test an idea. It does not register your domain, set up hosting, map redirects, connect payments, check accessibility or look after search. We use AI to speed up drafts, and a person reviews every page before launch.'
+        },
+        {
+          title: 'Is web design still in demand in 2026?',
+          note: 'Yes. Google Ads keyword data put "web design leicester" at 590 UK searches a month (pulled 30 November 2026). What buyers ask for has moved toward sites that load fast on phones and that Google and AI assistants can read and quote.'
+        },
+        {
+          title: 'Free builder, freelancer or agency?',
+          note: 'A builder such as Wix or Squarespace suits a 3 to 5 page site you will run yourself; Whito listed builders at £10 to £50 a month (read 30 November 2026). A freelancer suits a small brochure site. An agency suits a store, trade pricing, or links to stock and accounting systems.'
+        }
+      ],
+      links: [
+        {
+          href: '/uk/web-design',
+          label: 'Web design in the UK'
+        },
+        {
+          href: '/uk/b2b-ecommerce',
+          label: 'B2B ecommerce (UK)'
+        },
+        {
+          href: '/uk/ai-seo',
+          label: 'Being found in ChatGPT answers'
+        }
+      ]
+    }],
+    copy: {
+      metaTitle: 'Web Design Leicester & Leicestershire | FactoryJet',
+      metaDescription: 'Websites and online stores for Leicester and Leicestershire firms, from textile wholesalers to distributors. UK prices, hourly rates and AI questions answered.',
+      h1: 'Web design and online stores for Leicester businesses',
+      heroLead: 'Web design in Leicester for owner-managed firms, textile and fashion wholesalers and distributors across Leicestershire. Websites and online stores with a fixed price per phase, a written scope first, and code you own.',
+      extraFaqs: [
+        {
+          q: 'How much would web design cost for a Leicester business?',
+          a: 'Whito listed £1,500 to £3,000 for a 5-page site from a UK freelancer and £3,000 to £5,000 from an agency, with most UK businesses paying £3,000 to £6,000 and ecommerce sites at £5,000 to £20,000 or more (read 30 November 2026). These are UK figures; we found no Leicester-only survey. FactoryJet quotes a fixed price in writing after a short scoping call and shows a working demo before you sign.'
+        },
+        {
+          q: 'How much do website designers charge per hour in the UK?',
+          a: 'Whito listed UK freelance web designers at £40 to £70 an hour, with regional freelancers at £35 to £55, and agencies at £60 to £150 an hour (read 30 November 2026). FactoryJet does not bill builds by the hour. We quote a fixed price in writing after a short scoping call, so the cost does not grow with the hours.'
+        },
+        {
+          q: 'Can you build online stores for Leicester textile and fashion wholesalers?',
+          a: 'Yes. We build stores where one catalogue carries size and colour variants, trade prices for account customers and public prices for everyone else, with wholesale order minimums where you need them. GPSUK, a UK promotional products supplier, runs its trade storefront on Commerceflo, built by FactoryJet, so business buyers reorder at their own account prices.'
+        }
+      ],
+      faqAnswers: {
+        'What does a website cost?': 'It moves with page count, content, and how many systems have to connect, such as payments, stock or accounts. UK market ranges for Leicester businesses are in the cost question at the top of this list. FactoryJet quotes a fixed price per agreed scope after a short call, in writing, before any work starts.'
+      }
+    },
   },
 
   newcastle: {
@@ -596,6 +982,65 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
       { title: 'Regional professional services sites', note: 'Structured for the conurbation, not a single city term.' },
       { title: 'Health and public sector builds', note: 'Accessibility evidenced and procurement-ready.' },
     ],
+    // 2026-11-30 (UK copy Wave 4): title without 'Digital Agency', one city-only
+    // section and city FAQs. Cost figures re-read on 30 Nov 2026 at
+    // https://whito.co.uk/research/website-design-costs-uk/
+    sections: [{
+      id: 'tyneside',
+      title: 'Web design for Newcastle, Gateshead and North Tyneside',
+      lead: 'Newcastle website design rarely stops at the city boundary. A firm on the Quayside wins work from Team Valley, Wallsend and Whitley Bay, and buyers in each place search with their own town name. FactoryJet plans the site around the towns you serve, then builds the pages, forms and store that turn those searches into enquiries.',
+      items: [
+        {
+          title: 'Gateshead and Team Valley',
+          note: 'Trade counters, manufacturers and distributors on Team Valley and around the MetroCentre, where buyers want stock, delivery area and account ordering on the first screen. The GPSUK trade storefront on this page works that way.'
+        },
+        {
+          title: 'North Tyneside, from North Shields to Killingworth',
+          note: 'Service firms and contractors in North Shields, Tynemouth, Whitley Bay, Wallsend and Killingworth, each with an area page that says what you do there instead of swapping one town name for another.'
+        },
+        {
+          title: 'Online stores for Tyneside retailers',
+          note: 'Shopify and WooCommerce stores for shops in Jesmond, Heaton, Tynemouth and Gateshead that also sell online, with delivery zones, local pickup and product pages set up for search before launch.'
+        },
+        {
+          title: 'Web apps and customer portals',
+          note: 'Booking tools, quote calculators and customer portals for firms that have outgrown a brochure site. You see a working demo before you sign.'
+        }
+      ],
+      links: [
+        {
+          href: '/uk/web-design',
+          label: 'Web design in the UK'
+        },
+        {
+          href: '/uk/ecommerce-development',
+          label: 'E-commerce development in the UK'
+        }
+      ]
+    }],
+    copy: {
+      metaTitle: 'Web Design Newcastle upon Tyne & Gateshead | FactoryJet',
+      metaDescription: 'Newcastle website design and development for firms in Gateshead and North Tyneside too. Fixed price per scope, you own the code, UK cost ranges explained.',
+      h1: 'Web design and online stores for Newcastle businesses',
+      heroLead: 'Web design for Newcastle upon Tyne businesses, and for firms across Gateshead and North Tyneside who trade in the same market. FactoryJet designs and builds websites, online stores and web apps, with a fixed written scope before any work starts and the code handed to you at the end.',
+      extraFaqs: [
+        {
+          q: 'How much does a website cost in Newcastle?',
+          a: 'Whito listed £1,500 to £3,000 for a 5-page brochure site from a UK freelancer, £3,000 to £5,000 from an agency, and £5,000 to £20,000 or more for an ecommerce site (read 30 November 2026). It put maintenance and updates at £25 to £100 a month. We found no Newcastle-only survey. FactoryJet quotes a fixed price in writing after a short scoping call and shows a working demo before you sign.'
+        },
+        {
+          q: 'Should I use a free website builder, a freelancer or an agency in Newcastle?',
+          a: 'Use a builder such as Wix or Squarespace when you need a few pages and have time to write and maintain them; Whito listed those at £10 to £50 a month (read 30 November 2026). Use a freelancer for a simple site on a tight budget. Use an agency for an online store, integrations, a rebuild that keeps your Google rankings, or ongoing SEO. If a builder suits you better, we say so.'
+        },
+        {
+          q: 'Who is the best web design agency in Newcastle, and where can I read reviews?',
+          a: 'The best agency for a Newcastle business shows live sites you can click through, has reviews on an independent platform such as Clutch, hands over the code and domain, and puts a fixed scope in writing. FactoryJet is our answer: rated 5.0 on Clutch, 500+ businesses served and 97% delivered on time or early. Treat testimonials on an agency\'s own site as marketing, and get more than one quote.'
+        }
+      ],
+      faqAnswers: {
+        'What does a website cost?': 'It moves with page count, content, and how many systems have to connect, such as payments, stock or accounts. UK market ranges for Newcastle businesses are in the cost question at the top of this list. FactoryJet quotes a fixed price per agreed scope after a short call, in writing, before any work starts.'
+      }
+    },
   },
 
   nottingham: {
@@ -615,6 +1060,73 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
       { title: 'Analytics and data product sites', note: 'Explaining a technical product to a commercial buyer.' },
       { title: 'Local service businesses', note: 'Covering the city plus Beeston, West Bridgford and the wider county.' },
     ],
+    // 2026-11-30 (UK copy Wave 4): title without 'Digital Agency', one city-only
+    // section and city FAQs. Cost figures re-read on 30 Nov 2026 at
+    // https://whito.co.uk/research/website-design-costs-uk/
+    sections: [{
+      id: 'small-business',
+      title: 'What does a small business website in Nottingham include?',
+      lead: 'A small business website in Nottingham usually needs five things: a page for each service, a page for each area you cover, a contact or quote form that reaches your inbox, a Google Business Profile that matches the site, and search tracking from day one. A business website of up to 5 pages can go live in under 7 days.',
+      items: [
+        {
+          title: 'Service and area pages',
+          note: 'One page per service and per area you cover, such as Arnold, Carlton, Hucknall or Mansfield, each saying what you do there rather than repeating a paragraph with the town swapped.'
+        },
+        {
+          title: 'Forms that reach you',
+          note: 'Contact and quote forms tested end to end before launch, so an enquiry lands in your inbox and not in a spam folder or an unread dashboard.'
+        },
+        {
+          title: 'A Google Business Profile that matches',
+          note: 'Business name, services and opening hours on the site agree with your profile, so Google and AI assistants read one consistent story.'
+        },
+        {
+          title: 'Search tracking from day one',
+          note: 'Analytics and Search Console set up before launch, so you can see which searches, such as business websites in Nottingham, bring visitors.'
+        },
+        {
+          title: 'Room to grow',
+          note: 'Bookings, online ordering or a Shopify store added later without a rebuild, so the first bill stays small.'
+        }
+      ],
+      links: [
+        {
+          href: '/uk/web-design',
+          label: 'Web design in the UK'
+        },
+        {
+          href: '/uk/local-seo',
+          label: 'Local SEO in the UK'
+        },
+        {
+          href: '/uk/ecommerce-development',
+          label: 'E-commerce development in the UK'
+        }
+      ]
+    }],
+    copy: {
+      metaTitle: 'Web Design Nottingham for Small Businesses | FactoryJet',
+      metaDescription: 'Small business websites and online stores for Nottingham and Nottinghamshire firms. UK cost ranges explained, a fixed price in writing, you own the code.',
+      h1: 'Small business web design in Nottingham and Nottinghamshire',
+      heroLead: 'Web design for Nottingham small businesses, from shops in Beeston and West Bridgford to trades and service firms across Nottinghamshire. FactoryJet builds business websites and online stores with a fixed written scope before work starts. A business website of up to 5 pages in under 7 days is the usual starting point.',
+      extraFaqs: [
+        {
+          q: 'How much does a small business website cost in Nottingham?',
+          a: 'Whito said most UK small businesses pay £3,000 to £6,000 for a professionally built website, and listed £1,500 to £3,000 for a 5-page freelance site and £10 to £50 a month for builders such as Wix or Squarespace (read 30 November 2026). We found no Nottingham-only survey. FactoryJet quotes a fixed price in writing after a short scoping call and shows a working demo before you sign.'
+        },
+        {
+          q: 'Can you build an ecommerce website for a Nottingham retailer?',
+          a: 'Yes. For a Nottingham retailer that usually means a Shopify or WooCommerce store with product data imported cleanly, card payments, delivery and collection rules, and product pages set up for search before launch. Whito listed UK ecommerce sites at £5,000 to £20,000 or more (read 30 November 2026). For Sow Easy, a UK client, we built a WooCommerce store connected to Odoo.'
+        },
+        {
+          q: 'Do you build accessible websites for Nottingham healthcare and education?',
+          a: 'Yes. We build to WCAG 2.2 level AA, the W3C standard: text alternatives for images, full keyboard access, colour contrast that meets the AA minimum, and form fields with clear labels. Clinics, care providers, schools and training firms that face procurement checks also get an accessibility statement, and we can document what was tested before launch.'
+        }
+      ],
+      faqAnswers: {
+        'What does a website cost?': 'It moves with page count, content, and how many systems have to connect, such as payments, stock or accounts. UK market ranges for Nottingham businesses are in the cost question at the top of this list. FactoryJet quotes a fixed price per agreed scope after a short call, in writing, before any work starts.'
+      }
+    },
   },
 
   oxford: {
@@ -634,6 +1146,73 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
       { title: 'Research and institute sites', note: 'People, publications and clear maintenance ownership.' },
       { title: 'Science park tenant sites', note: 'Targeting the parks explicitly, not just the city.' },
     ],
+    // 2026-11-30 (UK copy Wave 4): title without 'Digital Agency', one city-only
+    // section and city FAQs. Cost figures re-read on 30 Nov 2026 at
+    // https://whito.co.uk/research/website-design-costs-uk/
+    sections: [{
+      id: 'science-parks',
+      title: 'Websites for Oxford spin-outs and science-park firms',
+      lead: 'Web design for Oxford science-park firms starts with where buyers look: many search for Harwell, Milton Park or Begbroke, not Oxford. FactoryJet builds sites for spin-outs and tenants at Oxford Science Park, Begbroke Science Park, Harwell Campus and Milton Park, with a fixed price per phase and the code handed over. Typical needs by location:',
+      items: [
+        {
+          title: 'Harwell Campus and Milton Park, near Didcot',
+          note: 'Space, energy and life sciences firms whose partners search the campus name, Didcot or Abingdon. Pages name the campus and the capability, so a partner finds you without typing Oxford.'
+        },
+        {
+          title: 'Early-stage firms at Begbroke and Oxford Science Park',
+          note: 'A business website of up to 5 pages in under 7 days gives a new company something credible to send before a grant application or a first partner meeting. Product and team pages follow later.'
+        },
+        {
+          title: 'Life sciences copy that passes review',
+          note: 'Biotech and medtech claims go through a sign-off step with your regulatory or scientific lead before anything is published.'
+        },
+        {
+          title: 'Grant-funded project sites',
+          note: 'Consortium and Innovate UK project sites often need to stay online and accurate after the funding ends. A static build keeps hosting cheap and leaves very little to patch.'
+        }
+      ],
+      links: [
+        {
+          href: '/uk/web-design',
+          label: 'Web design in the UK'
+        },
+        {
+          href: '/uk/ai-consulting',
+          label: 'AI consulting'
+        },
+        {
+          href: '/uk/ai-development',
+          label: 'AI development'
+        }
+      ]
+    }],
+    copy: {
+      metaTitle: 'Oxford Website Design & Web Development | FactoryJet',
+      metaDescription: 'Oxford website design and development for Oxfordshire firms, from science-park spin-outs to publishers. UK cost ranges and a fixed price per scope.',
+      h1: 'Website design and development for Oxford and Oxfordshire businesses',
+      heroLead: 'Oxford website design and development for firms across Oxfordshire, from city-centre publishers to spin-outs at Oxford Science Park, Begbroke, Harwell and Milton Park. You get a written scope first, a fixed price per phase, and the code is yours.',
+      extraFaqs: [
+        {
+          q: 'How much does website design cost in Oxford?',
+          a: 'Whito listed £1,500 to £3,000 for a 5-page site from a UK freelancer and £3,000 to £5,000 from an agency, and said most UK businesses pay £3,000 to £6,000 for a professionally built website (read 30 November 2026). It listed ecommerce sites at £5,000 to £20,000 or more. These are UK figures; we found no Oxford-only survey. FactoryJet quotes a fixed price in writing after a short scoping call and shows a working demo before you sign.'
+        },
+        {
+          q: 'Do you offer digital consultancy in Oxford as well as builds?',
+          a: 'Yes. Many Oxford projects start with consultancy before any build: a scoping session, an audit of the current site or store, or a review of where AI could take routine work off your team. You get a written report with a recommended next step, and you decide whether we build it, someone else does, or nobody does. Our AI consulting and ecommerce audit pages cover the detail.'
+        },
+        {
+          q: 'Should I use a website builder, a freelancer or an agency?',
+          a: 'Use a builder like Wix or Squarespace if you need three to five pages and have time to write them; Whito listed these at £10 to £50 a month (read 30 November 2026). A freelancer suits a simple site on a tight budget. An agency makes sense when you need a store, integrations, a migration that keeps your Google rankings, or ongoing search work. If you need less than you asked for, we tell you.'
+        },
+        {
+          q: 'Do you cover the rest of Oxfordshire?',
+          a: 'Yes. We build websites for businesses across Oxfordshire, including Abingdon, Didcot, Bicester, Kidlington, Witney, Thame, Wantage, Wallingford and Banbury. Projects run over video calls and shared documents, so cost and timeline are the same in every town. If you trade in several towns, each one can get its own page that says what you do there.'
+        }
+      ],
+      faqAnswers: {
+        'What does a website cost?': 'It moves with page count, content, and how many systems have to connect, such as payments, stock or accounts. UK market ranges for Oxford businesses are in the cost question at the top of this list. FactoryJet quotes a fixed price per agreed scope after a short call, in writing, before any work starts.'
+      }
+    },
   },
 
   plymouth: {
@@ -703,13 +1282,13 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
       competitorsLead: 'These Plymouth agencies hold page-one spots for “web design plymouth” right now, shown with their live positions. Ask a few of them to quote too. If one suits your project better than we do, go with them.',
       employersLead: 'Plymouth’s larger employers lean towards defence, the naval base at Devonport and the university. They set local pay and draw engineers and researchers to the city. We list them for context. They are not our clients.',
       districtsLead: 'Plymouth’s commercial activity is spread out: the hospital and business parks up at Derriford, industrial estates on the edge of the city, and offices around Sutton Harbour.',
-      areasLead: 'From the Hoe and the Barbican across to the Devonport side of the city. We deliver remotely, so cost and timeline are the same wherever your office is.',
+      areasLead: 'From the Hoe and the Barbican across to the Devonport side of the city. Cost and timeline are the same wherever your office is.',
       catchmentLead: 'Plymouth sits on the edge of Devon with Cornwall across the Tamar, so many firms here sell into both counties. In the South Hams, Ivybridge and Kingsbridge buyers search by town. Along the Tamar Valley, Tavistock and Yelverton firms serve a wide rural area. In east Cornwall, Saltash, Torpoint and Liskeard businesses sell back into the city. Search follows the same pattern, which is why nearby town names belong on a Plymouth site.',
       institutionsLead: 'The University of Plymouth is known for marine science and engineering, and the city’s marine research groups produce spin-outs and project work that need clear, fast websites.',
       midCtaSub: 'Share your website address. We will look at it the way a customer in Plymouth or east Cornwall would, then send back the three changes most likely to bring in more enquiries.',
       faqAnswers: {
-        'Do you work with businesses in Plymouth?': 'Yes, across Plymouth and the rest of Devon, plus east Cornwall over the Tamar. We work remotely, over video calls and shared documents. That keeps senior people on your project instead of putting an office on your bill.',
-        'Which Plymouth areas do you cover?': 'Every part of the city, from the City Centre and the Hoe to the Barbican, Sutton Harbour and Devonport. Delivery is remote, so a firm on the waterfront and one up at Derriford get the same price and the same timeline.',
+        'Do you work with businesses in Plymouth?': 'Yes, across Plymouth and the rest of Devon, plus east Cornwall over the Tamar. Projects run over video calls and shared documents, with senior people on the work from scoping to launch.',
+        'Which Plymouth areas do you cover?': 'Every part of the city, from the City Centre and the Hoe to the Barbican, Sutton Harbour and Devonport. A firm on the waterfront and one up at Derriford get the same price and the same timeline.',
         'What kinds of Plymouth businesses do you usually build for?': 'Plymouth leans on maritime and defence, tourism and hospitality, and professional services, so most work takes one of three shapes. Defence and marine suppliers need sites that prove credibility fast. Hospitality needs booking that copes with the summer peak. Service firms covering a wide rural area need enquiry sites built around the towns they reach.',
         'Is the Plymouth market competitive for search?': 'It depends on the term. Broad terms like “web design plymouth” are fought over by the agencies named on this page. Searches that pair a service with a nearby town, such as Saltash, Ivybridge or Tavistock, usually face far less competition and carry clearer intent. We show you which of those your budget can reach before you commit.',
         'Do I need a local Plymouth agency?': 'Only if someone has to be on site, and building a website does not need that. What counts is whether the team understands how Plymouth trades, from the dockyard supply chain to the summer visitor season, and whether they reply quickly and plainly.',

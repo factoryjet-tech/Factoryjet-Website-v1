@@ -18,14 +18,15 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
    2026-10-29): "intelligent document processing" 140, "document automation"
    90, "ai document processing" 30, "ai invoice processing" 30. The brand
    names UK finance teams already rent are far bigger: Dext 49,500, Hubdoc
-   22,200, AutoEntry 9,900. So the page names those products, gives their
-   list prices, and says when renting one is enough.
+   22,200, AutoEntry 9,900. Wave 4 (30 Nov 2026) moved supplier invoices and
+   the capture-tool price table to /uk/accounts-payable-automation; this page
+   names those tools in one short section and links there.
 
    Scope versus /uk/accounts-payable-automation: that page owns supplier
    invoice approval and payment. This page owns the reading step for every
-   inbound document type (delivery notes, customer purchase orders, credit
-   account applications, returns forms, supplier statements) and links to
-   the AP page for invoice approval.
+   non-invoice document type (delivery notes, customer purchase orders,
+   credit account applications, returns forms, supplier statements, mixed
+   PDFs) and links to the AP page for anything that is a supplier invoice.
 
    Truth rules for anyone editing this file.
    1. Every third-party fact (list prices, plan limits, ERP features, HMRC
@@ -44,14 +45,14 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
       FAQ renders. Never add a second list of questions. */
 
 const CANONICAL = 'https://factoryjet.com/uk/document-intake-ai-agents';
-const UPDATED = '2026-10-31';
-const UPDATED_LABEL = '31 October 2026';
+const UPDATED = '2026-11-30';
+const UPDATED_LABEL = '30 November 2026';
 const READ_ON = '29 October 2026';
 const IDP_READ_ON = '31 October 2026';
 const TITLE = 'Intelligent Document Processing UK: AI Agents | FactoryJet';
-const H1 = 'Document Intake AI Agents for UK Businesses: Invoices, Delivery Notes and Forms Read Into Xero, Sage or Your ERP';
+const H1 = 'Intelligent Document Processing for UK Businesses: AI Agents That Read Delivery Notes, POs and Forms Into Your ERP';
 const DESCRIPTION =
-  'Intelligent document processing for UK firms: AI agents read invoices, delivery notes, POs and forms, check them and file them in Xero, Sage or your ERP.';
+  'Intelligent document processing for UK firms. AI agents read delivery notes, purchase orders and forms, check them and file drafts in Xero, Sage or your ERP.';
 const IMG = '/images/us/document-intake-ai-agents';
 
 /* Design values, copied from ../ai-agents/ai-agents.css so inline styles stay
@@ -84,8 +85,6 @@ const SRC = {
   icoDuaa: { label: 'ICO: The Data (Use and Access) Act 2025, what it means for organisations', url: 'https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/the-data-use-and-access-act-2025-what-does-it-mean-for-organisations/' },
   euAiAct: { label: 'European Commission AI Act Service Desk: Article 2, Scope', url: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-2' },
   xeroPricing: { label: 'Xero UK: pricing plans (Hubdoc note)', url: 'https://www.xero.com/uk/pricing-plans/' },
-  dextPricing: { label: 'Dext UK: business pricing', url: 'https://dext.com/uk/business/pricing' },
-  autoentryPricing: { label: 'AutoEntry: pricing', url: 'https://www.autoentry.com/pricing' },
   odooDigitise: { label: 'Odoo 18 documentation: invoice digitization', url: 'https://www.odoo.com/documentation/18.0/applications/finance/accounting/vendor_bills/invoice_digitization.html' },
   bcCopilot: { label: 'Microsoft Learn: Business Central, map e-documents to purchase order lines with Copilot', url: 'https://learn.microsoft.com/en-us/dynamics365/business-central/map-edocuments-with-copilot' },
   azureLimits: { label: 'Microsoft Learn: Document Intelligence service quotas and limits', url: 'https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/service-limits' },
@@ -141,6 +140,18 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer:
       'The one that reads your own documents best, so test it on a sample. We compare model families such as OpenAI’s GPT, Anthropic’s Claude and Google’s Gemini, plus dedicated reading services, on your paper. Those services set hard limits worth knowing first. Microsoft’s Document Intelligence, on its Standard tier, takes PDFs and JPEG, PNG, BMP, TIFF and HEIF images up to 500 MB and analyses up to 2,000 pages in one request. We pick per document type after the test, and you can swap later.',
   },
+  {
+    category: 'basics',
+    question: 'Who are the top intelligent document processing vendors?',
+    answer:
+      'The names UK buyers shortlist most are Rossum, ABBYY Vantage, Nanonets, Amazon Textract, Google Document AI and Azure Document Intelligence. They license reading engines and leave the checks against your own records to you. Gartner publishes research on this market behind a paywall, and we do not repeat rankings we cannot source. The platform section above compares the six.',
+  },
+  {
+    category: 'basics',
+    question: 'Does this page cover supplier invoices?',
+    answer:
+      'Only in passing. Supplier invoices, their VAT checks, approvals and payment runs belong on our accounts payable automation page, which also compares Hubdoc, Dext and AutoEntry. This page covers the rest of the inbox: delivery notes, customer purchase orders, credit account forms, returns, supplier statements and mixed PDFs from a goods-in scanner. One agent can handle both if you need it to.',
+  },
   // Rent a tool or build
   {
     category: 'rent',
@@ -152,7 +163,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'rent',
     question: 'Do Dext and AutoEntry suit delivery notes, POs and forms?',
     answer:
-      'Not well. They suit receipts, supplier bills and statements going into Xero, Sage or QuickBooks, priced by the bookkeeping document: Dext from £24.17 a month billed annually, AutoEntry from £15.45 a month for 50 credits, both excluding VAT. A delivery note, customer PO or credit form has to be checked against something an accounts package does not hold, such as a purchase order and goods-in record in your ERP, a buyer’s price list or a credit limit. That is where a custom agent earns its build. So is a result that lands in two systems, say Sage 200 for the ledger and Linnworks for the return.',
+      'Not well. They suit receipts, supplier bills and statements going into Xero, Sage or QuickBooks, priced by the bookkeeping document. Our accounts payable automation page compares them for supplier invoices. A delivery note, customer PO or credit form has to be checked against something an accounts package does not hold, such as a purchase order and goods-in record in your ERP, a buyer’s price list or a credit limit. That is where a custom agent earns its build. So is a result that lands in two systems, say Sage 200 for the ledger and Linnworks for the return.',
   },
   {
     category: 'rent',
@@ -170,7 +181,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'rent',
     question: 'What does a document intake build cost in the UK?',
     answer:
-      'Two published UK figures. For a back-office agent that handles data entry and invoice processing, Fulminous (page updated 23 September 2026) gives £30,000 to £90,000 before VAT. LeverX’s guide of 4 October 2026 gives £10,000 to £30,000 for a single-workflow agent, naming document triage and data extraction among its examples, and does not say whether VAT is included. These are other firms’ ranges. FactoryJet quotes a fixed price in writing after a short scoping call.',
+      'Two published UK figures. For a back-office agent that handles data entry and invoice processing, Fulminous (page updated 23 September 2026) listed £30,000 to £90,000 before VAT (read 30 November 2026). LeverX’s guide of 4 October 2026 listed £10,000 to £30,000 for a single-workflow agent, naming document triage and data extraction among its examples, and does not say whether VAT is included (read 30 November 2026). These are other firms’ ranges. FactoryJet quotes a fixed price in writing after a short scoping call.',
   },
   // HMRC, UK GDPR and the EU
   {
@@ -232,7 +243,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'reading',
     question: 'Can it turn customer purchase orders into sales orders in Sage 200, Business Central or NetSuite?',
     answer:
-      'Yes, as drafts. The agent reads the buyer’s PO, finds the customer account, maps the buyer’s part numbers to your item codes, checks prices against that account’s price list and creates a draft sales order. Anything that does not match, such as an old price, a missing code or a delivery address you have never used, is shown to your sales office before the order is confirmed.',
+      'Yes, as drafts. The agent reads the buyer’s PO, finds the customer account, maps the buyer’s part numbers to your item codes, checks prices against that account’s price list and creates a draft sales order. Anything that does not match, such as an old price, a missing code or a delivery address you have never used, is shown to your sales office before the order is confirmed. Our sales order automation page covers this job in full.',
   },
   {
     category: 'reading',
@@ -271,12 +282,6 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
    propose on day one; each client changes it. No third-party fact here. */
 const DOCS: { doc: string; from: string; check: string; lands: string }[] = [
   {
-    doc: 'Supplier invoice',
-    from: 'PDF attachment to the accounts inbox',
-    check: 'Supplier, VAT number, purchase order and goods received',
-    lands: 'A draft bill in Xero, Sage 50, Sage Intacct, QuickBooks UK or NetSuite, with the image attached',
-  },
-  {
     doc: 'Delivery note or proof of delivery',
     from: 'Driver photo, goods-in scan, or a Royal Mail, DPD or Evri proof of delivery (POD)',
     check: 'Purchase order lines, quantities and any shortage noted in pen',
@@ -314,50 +319,6 @@ const DOCS: { doc: string; from: string; check: string; lands: string }[] = [
   },
 ];
 
-/* Rented products, with list prices read on 2026-10-29 (cards and ItemList). */
-const TOOLS: { name: string; maker: string; price: string; reads: string; suits: string; sources: SrcKey[] }[] = [
-  {
-    name: 'Hubdoc',
-    maker: 'Xero',
-    price: 'Included in Xero’s UK plans, on condition you stay connected to a Xero subscription',
-    reads: 'Xero’s pricing page lists smart document capture on its paid plans from Ignite upwards, and automated bill entry from Grow upwards.',
-    suits: 'Receipts and supplier bills going into one Xero organisation.',
-    sources: ['xeroPricing'],
-  },
-  {
-    name: 'Dext',
-    maker: 'Dext',
-    price: '£24.17 a month billed annually (£290 a year), excluding VAT, for 250 documents a month and 5 users',
-    reads: 'Document capture and data extraction, with line-item extraction, bank statements and supplier statements sold as add-ons.',
-    suits: 'Bookkeeping documents for an accountant or an in-house finance team.',
-    sources: ['dextPricing'],
-  },
-  {
-    name: 'AutoEntry',
-    maker: 'AutoEntry',
-    price: '£15.45 a month for 50 credits up to £518.25 for 2,500 credits, excluding VAT',
-    reads: 'Purchase and sales invoices (1 credit, 2 with line items), expenses, supplier statements (2 credits) and bank statements (3 credits a page).',
-    suits: 'Firms whose volume swings, who want to pay by the document.',
-    sources: ['autoentryPricing'],
-  },
-  {
-    name: 'Odoo invoice digitisation',
-    maker: 'Odoo',
-    price: 'Prepaid in-app credits, one credit per document; XML files use none',
-    reads: 'Mainly vendor bills and refunds, read with OCR and AI. Customer invoices can be set up too. The email alias takes PDF and XML only.',
-    suits: 'Odoo users whose paperwork is mostly supplier bills.',
-    sources: ['odooDigitise'],
-  },
-  {
-    name: 'Business Central Payables Agent',
-    maker: 'Microsoft',
-    price: 'Inside Business Central; check your licence with your Microsoft partner',
-    reads: 'Matches incoming purchase invoices with open purchase orders. It replaces the older Copilot line matching, which Microsoft says was validated in English only.',
-    suits: 'Business Central users matching supplier invoices to POs.',
-    sources: ['bcCopilot'],
-  },
-];
-
 /* Dedicated IDP platforms. Each fact read on the maker's own page on 2026-10-31. */
 const IDP: { name: string; maker: string; fact: string; sources: SrcKey[]; on?: string }[] = [
   {
@@ -365,6 +326,7 @@ const IDP: { name: string; maker: string; fact: string; sources: SrcKey[]; on?: 
     maker: 'Rossum',
     fact: 'Four plans: Starter, Business, Enterprise and Ultimate. Only Starter shows a price, starting at $18,000 a year; the others are quoted. Pricing is based on pages or documents processed.',
     sources: ['rossum'],
+    on: '30 November 2026',
   },
   {
     name: 'ABBYY Vantage',
@@ -377,6 +339,7 @@ const IDP: { name: string; maker: string; fact: string; sources: SrcKey[]; on?: 
     maker: 'Nanonets',
     fact: 'Priced per block run: $0.30 a run for data extraction, $0.10 for classification or validation, $0.02 for routing or export, with $50 of free credits to start.',
     sources: ['nanonets'],
+    on: '30 November 2026',
   },
   {
     name: 'Amazon Textract',
@@ -399,50 +362,6 @@ const IDP: { name: string; maker: string; fact: string; sources: SrcKey[]; on?: 
   },
 ];
 
-/* Comparison rows. Product cells restate the makers' own pages. */
-const COMPARE: { feat: string; hubdoc: string; dext: string; autoentry: string; erp: string; fj: string }[] = [
-  {
-    feat: 'List price',
-    hubdoc: 'Included with Xero',
-    dext: '£24.17 a month billed annually (£290 a year) ex VAT, 250 documents a month, 5 users',
-    autoentry: '£15.45 to £518.25 a month ex VAT, by credits',
-    erp: 'Odoo: prepaid credits. Business Central: inside the product',
-    fj: 'Fixed price, quoted in writing after a scoping call',
-  },
-  {
-    feat: 'Documents described',
-    hubdoc: 'Receipts and bills',
-    dext: 'Receipts, invoices, statements',
-    autoentry: 'Invoices, expenses, statements',
-    erp: 'Mainly supplier invoices',
-    fj: 'Any type in your sample, including delivery notes, POs and forms',
-  },
-  {
-    feat: 'Checked against',
-    hubdoc: 'Your Xero records',
-    dext: 'Your accounts package',
-    autoentry: 'Your accounts package',
-    erp: 'Open purchase orders in the ERP',
-    fj: 'Whatever holds the truth: ERP, warehouse management system (WMS), price lists, courier data',
-  },
-  {
-    feat: 'Where results go',
-    hubdoc: 'Xero',
-    dext: 'Accounts package',
-    autoentry: 'Accounts package',
-    erp: 'The same ERP',
-    fj: 'One or more systems, in the order your process needs',
-  },
-  {
-    feat: 'Who supports it',
-    hubdoc: 'Xero',
-    dext: 'Dext',
-    autoentry: 'AutoEntry',
-    erp: 'Odoo or your Microsoft partner',
-    fj: 'FactoryJet. You own the code',
-  },
-];
-
 /* Where intake breaks on UK paperwork. Our own build notes, no third-party fact. */
 const BREAKS: { t: string; d: string }[] = [
   { t: 'Quantities corrected in biro', d: 'A driver signs for 18 cartons, not 20, and writes it over the printed number. The agent reads the printed figure, sees ink over it and sends that line to goods-in instead of trusting either value.' },
@@ -462,7 +381,7 @@ const jsonLd = {
       '@type': 'Service',
       '@id': `${CANONICAL}#service`,
       name: 'Document Intake AI Agents UK',
-      serviceType: 'Intelligent document processing: design, build and support of document intake agents that read supplier invoices, delivery notes, customer purchase orders, statements and forms into UK accounting and ERP systems',
+      serviceType: 'Intelligent document processing: design, build and support of document intake agents that read delivery notes, customer purchase orders, statements, credit forms and returns into UK accounting and ERP systems',
       provider: { '@id': 'https://factoryjet.com/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
       url: CANONICAL,
@@ -504,16 +423,6 @@ const jsonLd = {
       breadcrumb: { '@id': `${CANONICAL}#breadcrumb` },
     },
     {
-      '@type': 'ItemList',
-      '@id': `${CANONICAL}#tools`,
-      name: 'Document capture tools UK finance teams already rent',
-      itemListElement: TOOLS.map((c, i) => ({
-        '@type': 'ListItem',
-        position: i + 1,
-        name: c.name,
-      })),
-    },
-    {
       '@type': 'FAQPage',
       '@id': `${CANONICAL}#faq`,
       mainEntity: FAQ_ITEMS.map((f) => ({
@@ -532,7 +441,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description:
-      'How UK companies get supplier invoices, delivery notes, customer POs and forms read into Xero, Sage, NetSuite or Odoo: what Dext, AutoEntry and Hubdoc cover, what HMRC asks, and when a custom agent is the better job.',
+      'Intelligent document processing for UK companies: delivery notes, customer POs, statements and forms read into Xero, Sage, NetSuite or Odoo, what HMRC asks, and when a custom agent beats a licensed IDP platform.',
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_GB',
@@ -581,14 +490,15 @@ export default function DocumentIntakeAiAgentsUKPage() {
               <div className={styles.heroCopy}>
                 <div className="flex-wrap mb-6">
                   <span className="chip"><span className="dot dot-orange" />Document Intake AI Agents UK</span>
-                  <span className="chip">Invoices, Delivery Notes, POs, Forms</span>
+                  <span className="chip">Delivery Notes, POs, Forms</span>
                   <span className="chip">Xero, Sage, NetSuite, Odoo</span>
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  Your accounts inbox and your goods-in scanner both feed people who retype the same paper into
-                  Xero, Sage 200, NetSuite, Business Central or Odoo. FactoryJet builds an agent that reads each
-                  document, checks it against your own records and files it, with a person reviewing anything it is
+                  Intelligent document processing for the paper that is not a supplier invoice. Your goods-in scanner
+                  and shared inboxes feed people who retype delivery notes, POs and forms into Xero, Sage 200,
+                  NetSuite, Business Central or Odoo. FactoryJet builds an agent that reads each document, checks it
+                  against your own records and files it, with a person reviewing anything it is
                   unsure of. You see it on your own documents before you sign, and you own what we build.
                 </p>
 
@@ -610,7 +520,7 @@ export default function DocumentIntakeAiAgentsUKPage() {
                 <div style={{ padding: '14px 12px 8px' }}>
                   <span className="eyebrow">What happens to each document</span>
                   <div className="scorecard-row">
-                    <div><div className="scorecard-metric">Named and split</div><div className="scorecard-note">invoice, delivery note, PO, form</div></div>
+                    <div><div className="scorecard-metric">Named and split</div><div className="scorecard-note">delivery note, PO, form, statement</div></div>
                     <div className="scorecard-val" style={{ fontSize: 15 }}>Sorted</div>
                   </div>
                   <div className="scorecard-row">
@@ -637,11 +547,11 @@ export default function DocumentIntakeAiAgentsUKPage() {
             <div className="def" style={{ maxWidth: 720 }} data-speakable="true">
               <span className="lab">What does a document intake agent do for a UK business?</span>
               <p>
-                It does intelligent document processing: it reads inbound paperwork the way a clerk would. Supplier invoices, delivery notes, customer
-                purchase orders, credit account forms and returns are picked up from an inbox or scanner, named,
-                read, checked against your ERP or accounts package and filed. HMRC accepts a scanned invoice in
-                place of the paper original when the stored image keeps every detail needed for VAT, unless you
-                need the paper for another purpose, so the agent keeps that image beside the record.
+                It does intelligent document processing: it reads inbound paperwork the way a clerk would. Delivery
+                notes, customer purchase orders, credit account forms, returns and supplier statements are picked up
+                from an inbox or scanner, named, read, checked against your ERP or accounts package and filed, with
+                the original image kept beside the record. Supplier invoices have their own{' '}
+                <a href="/uk/accounts-payable-automation" style={inlineLink}>accounts payable automation</a> page.
               </p>
             </div>
             <Sources ids={['govMtd']} />
@@ -687,11 +597,11 @@ export default function DocumentIntakeAiAgentsUKPage() {
         <section className="sec-lg dot-grid">
           <div className="wrap">
             <div style={{ maxWidth: 760 }}>
-              <span className="eyebrow">Seven kinds of paper</span>
+              <span className="eyebrow">Six kinds of paper</span>
               <h2>Intelligent document processing for UK paperwork: what an agent reads, checks and files</h2>
               <p className="lead mt-4">
-                The supplier invoice gets the attention, but it is one document in seven. Wholesalers, distributors
-                and multichannel brands handle all of these every week, and most of them are checked against
+                The supplier invoice gets the attention, and it has its own page. Wholesalers, distributors and
+                multichannel brands also handle all six of these every week, and most of them are checked against
                 something other than the accounts package.
               </p>
             </div>
@@ -827,60 +737,16 @@ export default function DocumentIntakeAiAgentsUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 760 }}>
               <span className="eyebrow">Rent first</span>
-              <h2>Five document capture tools UK finance teams already pay for, with list prices read on {READ_ON}</h2>
+              <h2>Hubdoc, Dext and AutoEntry: invoice capture tools, compared on our accounts payable page</h2>
               <p className="lead mt-4">
-                Dext, Hubdoc and AutoEntry are the names UK finance teams already know. If one of them, or the
-                reader inside your ERP, covers your paperwork, use it. We sell
-                none of them. For supplier invoices alone, our{' '}
+                Hubdoc, Dext and AutoEntry read receipts, supplier bills and statements into Xero, Sage or
+                QuickBooks. Odoo’s invoice digitisation and Business Central’s Payables Agent do the same job inside
+                the ERP. If one of them covers your supplier invoices, use it; we sell none of them. Their plans and
+                list prices sit on our{' '}
                 <a href="/uk/accounts-payable-automation" style={inlineLink}>UK accounts payable automation</a>{' '}
-                page goes further; this section is about everything else that lands in the inbox.
+                page. This page is about everything else that lands in the inbox.
               </p>
             </div>
-            <ul className="col-2 mt-10">
-              {TOOLS.map((c, i) => (
-                <li key={c.name} className="plat-card" style={i === TOOLS.length - 1 && TOOLS.length % 2 === 1 ? { gridColumn: '1 / -1' } : undefined}>
-                  <div className="plat-top">
-                    <h3 className="plat-name">{c.name}</h3>
-                    <span className="plat-pill">{c.maker}</span>
-                  </div>
-                  <p className="mt-2"><b>Price:</b> {c.price}</p>
-                  <p className="mt-2">{c.reads}</p>
-                  <p className="plat-best"><b>Suits:</b> {c.suits}</p>
-                  <Sources ids={c.sources} />
-                </li>
-              ))}
-            </ul>
-
-            <h3 className="mt-12" style={{ maxWidth: 820 }}>Hubdoc vs Dext vs AutoEntry vs your ERP vs a custom agent</h3>
-            <p className="md:hidden mt-6" style={srcNote}>Swipe sideways to see every column.</p>
-            <div className={`card mt-6 ${styles.tableBox}`} tabIndex={0} role="region" aria-label="Comparison table" style={{ padding: 0, overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}><table className="cmp-table" style={{ minWidth: 980 }} data-columns={6}>
-              <thead>
-                <tr>
-                  <th scope="col">&nbsp;</th>
-                  <th scope="col">Hubdoc</th>
-                  <th scope="col">Dext</th>
-                  <th scope="col">AutoEntry</th>
-                  <th scope="col">Odoo or Business Central</th>
-                  <th scope="col" className="fj">Custom agent built by FactoryJet</th>
-                </tr>
-              </thead>
-              <tbody>
-                {COMPARE.map((r) => (
-                  <tr key={r.feat}>
-                    <th scope="row" className="feat">{r.feat}</th>
-                    <td>{r.hubdoc}</td>
-                    <td>{r.dext}</td>
-                    <td>{r.autoentry}</td>
-                    <td>{r.erp}</td>
-                    <td className="fj">{r.fj}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table></div>
-            <p className="mt-6" style={{ maxWidth: 780 }}>
-              Prices and plan contents move. Open the maker’s page before you decide, and ask whether your
-              accountant already has a practice licence for one of these tools.
-            </p>
           </div>
         </section>
 
@@ -889,10 +755,11 @@ export default function DocumentIntakeAiAgentsUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 760 }}>
               <span className="eyebrow">Licensed IDP platforms</span>
-              <h2>Rossum, ABBYY, Nanonets, Textract and Document AI: when to license an IDP platform instead</h2>
+              <h2>Intelligent document processing software: Rossum, ABBYY, Nanonets, Textract and Document AI</h2>
               <p className="lead mt-4">
                 These are reading engines, sold to teams that wire them into their own systems. Each one leaves the
-                checks against your own records for you to build.
+                checks against your own records for you to build. Gartner covers this market in paid research, and
+                open source OCR libraries exist too, though you then host, test and maintain them yourself.
               </p>
             </div>
             <ul className="col-2 mt-10">
@@ -932,7 +799,7 @@ export default function DocumentIntakeAiAgentsUKPage() {
                 <h2>When a rented tool is enough, and when a custom intake agent is the better job</h2>
                 <div className="stack mt-6">
                   <p>
-                    The tools above were built for bookkeeping. They read a document and put it in the accounts
+                    Hubdoc, Dext and AutoEntry were built for bookkeeping. They read a document and put it in the accounts
                     package, and they do that well at a low monthly price. The question is what the document has to
                     agree with before it is filed.
                   </p>
@@ -999,7 +866,7 @@ export default function DocumentIntakeAiAgentsUKPage() {
             <div className="intake-proof">
               <div>
                 <span className="eyebrow">Related UK work</span>
-                <h2>Related UK systems work: GPSUK on Commerceflo and Sow Easy on WooCommerce with Odoo</h2>
+                <h2>Related UK systems work</h2>
                 <div className="stack mt-6">
                   <p>
                     <b>GPSUK</b> supplies promotional products to UK businesses. FactoryJet built its trade
@@ -1128,10 +995,10 @@ export default function DocumentIntakeAiAgentsUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 760 }}>
               <span className="eyebrow">Method</span>
-              <h2>Sources, read on 29 and 31 October 2026</h2>
+              <h2>Sources, read on 29 and 31 October and 30 November 2026</h2>
               <p className="lead mt-4">
                 Every price, plan limit, product feature and rule on this page was read on the pages below on that
-                day, and the IDP platform facts on {IDP_READ_ON}. Prices move,
+                day, and the IDP platform facts on {IDP_READ_ON}. The Fulminous, LeverX, Rossum and Nanonets figures were re-read on 30 November 2026. Prices move,
                 and HMRC, the ICO and the EU change their guidance, so open the linked page before you act on a figure.
               </p>
             </div>

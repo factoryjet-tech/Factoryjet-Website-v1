@@ -29,10 +29,10 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
       renders. Never add a second list of questions. */
 
 const CANONICAL = 'https://factoryjet.com/uk/headless-shopify-development';
-const UPDATED = '2026-10-31';
-const UPDATED_LABEL = '31 October 2026';
+const UPDATED = '2026-11-30';
+const UPDATED_LABEL = '30 November 2026';
 const READ_ON = '29 October 2026';
-const TITLE = 'Headless Shopify Development UK | FactoryJet';
+const TITLE = 'Headless Shopify Development UK | Hydrogen Agency | FactoryJet';
 const H1 = 'Headless Shopify Development for UK Brands';
 const DESCRIPTION =
   'Headless Shopify for UK retailers: Hydrogen or Next.js storefronts, Shopify checkout kept, Xero, Linnworks and couriers untouched. Fixed quote per phase.';
@@ -434,8 +434,8 @@ export default function HeadlessShopifyDevelopmentUKPage() {
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  Hydrogen or Next.js storefronts for UK brands that have outgrown their theme, on Shopify’s own
-                  checkout. Shopify keeps orders, so Xero or Sage, Linnworks or Mintsoft, and your Royal Mail, DPD and
+                  FactoryJet is a headless Shopify agency building Hydrogen or Next.js storefronts for UK brands that
+                  have outgrown their theme, on Shopify’s own checkout. Shopify keeps orders, so Xero or Sage, Linnworks or Mintsoft, and your Royal Mail, DPD and
                   Evri labels carry on untouched.
                 </p>
 

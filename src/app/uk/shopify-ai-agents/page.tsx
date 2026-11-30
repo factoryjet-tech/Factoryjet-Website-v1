@@ -38,8 +38,8 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
       boxes for "shopify sidekick" and "shopify ai" fed the basics FAQs. */
 
 const CANONICAL = 'https://factoryjet.com/uk/shopify-ai-agents';
-const UPDATED = '2026-10-31';
-const UPDATED_LABEL = '31 October 2026';
+const UPDATED = '2026-11-30';
+const UPDATED_LABEL = '30 November 2026';
 const READ_ON = '29 October 2026';
 const TITLE = 'Shopify AI Agents UK: Orders, Returns, Stock | FactoryJet';
 const H1 = 'Shopify AI Agents for UK Stores: Orders, Returns, Stock and Books';
@@ -84,8 +84,13 @@ const SRC = {
   aiActArt50: { label: 'European Commission AI Act Service Desk: Article 50, transparency', url: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50' },
   ecAiFramework: { label: 'European Commission: AI Act regulatory framework', url: 'https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai' },
   royalMailDev: { label: 'Royal Mail Developer Portal', url: 'https://developer.royalmail.net/' },
-  cloudswitched: { label: 'Cloudswitched: AI software development cost UK 2026', url: 'https://www.cloudswitched.com/blog/ai-software-development-cost-uk-2026' },
-  shopifyAgentic: { label: 'Shopify Help: Agentic storefronts', url: 'https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts' },
+  cloudswitched: { label: 'Cloudswitched: AI software development cost UK 2026 (read 30 November 2026)', url: 'https://www.cloudswitched.com/blog/ai-software-development-cost-uk-2026' },
+  shopifyAgentic: { label: 'Shopify Help: Agentic storefronts (read 30 November 2026)', url: 'https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts' },
+  /* The four entries below were read on 2026-11-30. */
+  shopifyAiTools: { label: 'Shopify Help: AI-powered tools, formerly the Shopify Magic page (read 30 November 2026)', url: 'https://help.shopify.com/en/manual/shopify-admin/productivity-tools/shopify-magic' },
+  shopifyBuilder: { label: 'Shopify: Ecommerce website builder (read 30 November 2026)', url: 'https://www.shopify.com/website/builder' },
+  shopifyAiStore: { label: 'Shopify Help: Setting up a store created with an AI tool (read 30 November 2026)', url: 'https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/setting-up-a-store-created-with-ai' },
+  shopifyDevAgents: { label: 'shopify.dev: Agentic commerce, Shop MCP and UCP (read 30 November 2026)', url: 'https://shopify.dev/docs/agents' },
   gorgiasApp: { label: 'Shopify App Store: Gorgias: AI Helpdesk & Chat', url: 'https://apps.shopify.com/helpdesk' },
   loopApp: { label: 'Shopify App Store: Loop Returns & Exchanges', url: 'https://apps.shopify.com/loop-returns' },
 } as const;
@@ -111,13 +116,6 @@ const AGENT_JOBS: { title: string; trigger: string; body: string; guard: string;
     systems: 'Shopify B2B, Outlook or Gmail, your ERP price list',
   },
   {
-    title: 'Returns and cancellations agent',
-    trigger: 'A customer asks to cancel, return or swap an item',
-    body: 'Finds the order, checks the delivery date against the 14-day cancellation window GOV.UK describes and against your own returns policy, and prepares the return with the right reason code. Clear cases wait for one click. Anything outside policy goes to a person with the policy line quoted beside the request.',
-    guard: 'Your finance team signs off any refund over the amount you set.',
-    systems: 'Shopify returns, your helpdesk, Stripe, Klarna or Clearpay orders',
-  },
-  {
     title: 'Stock and reorder agent',
     trigger: 'Stock falls below a level, or every morning at a time you pick',
     body: 'Compares Shopify stock by location with what Brightpearl, Linnworks or your warehouse system holds, plus open supplier orders. Where the counts disagree it says by how much and since when. It then drafts a reorder list grouped by supplier for your buyer to check.',
@@ -130,13 +128,6 @@ const AGENT_JOBS: { title: string; trigger: string; body: string; guard: string;
     body: 'Compares Shopify orders, refunds and payouts with what reached your ledger: Xero, Sage, QuickBooks UK, Business Central, NetSuite or Odoo. When a sale is missing or posted at the wrong VAT rate, it explains the gap in plain words and drafts the correction for your finance team to approve.',
     guard: 'Read-only on the ledger until a person approves a fix.',
     systems: 'Xero, Sage, QuickBooks UK, Business Central, NetSuite, Odoo',
-  },
-  {
-    title: 'Delivery query agent',
-    trigger: 'A where-is-my-parcel or change-of-address email arrives',
-    body: 'Looks up the latest Royal Mail, DPD or Evri tracking event for the parcel and writes the customer a draft answer in Zendesk, Gorgias or your shared inbox. A redirect request gets one extra check. If the courier already holds the parcel, the draft says so plainly instead of promising a new address, and your team decides what to offer.',
-    guard: 'Complaints and lost parcels go to a person with the order attached.',
-    systems: 'Royal Mail, DPD, Evri, Zendesk, Gorgias',
   },
 ];
 
@@ -196,9 +187,21 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   },
   {
     category: 'basics',
-    question: 'Is a Shopify AI agent the same as an AI chatbot for Shopify?',
+    question: 'Is a Shopify AI chatbot the same as a Shopify AI agent?',
     answer:
       'No. An AI chatbot for Shopify sits on your store and answers shoppers’ questions in a chat window. A Shopify AI agent works behind the scenes for your team. It starts when an order, email or timer fires, reads systems such as Linnworks or Xero, and prepares drafts, tags and corrections. One store can run both: the chatbot talks to customers, the agent clears the back office.',
+  },
+  {
+    category: 'basics',
+    question: 'Does Shopify have a built-in AI assistant or AI chatbot?',
+    answer:
+      'Yes, for merchants. Sidekick is Shopify’s AI assistant inside the admin, and Shopify says it is included with your plan. It writes product copy, edits orders, builds Flow workflows and summarises store data, and shows changes for your review first. The old Shopify Magic help link now opens Shopify’s AI-powered tools page, where content is generated through Sidekick. A custom agent fits when work starts from an email, order or timer and reaches Xero, Sage or Linnworks.',
+  },
+  {
+    category: 'basics',
+    question: 'Can ChatGPT or Shopify’s AI build my store?',
+    answer:
+      'It can draft one. Shopify’s website builder page says you can describe your business and generate store designs for free, and its help centre says ChatGPT, Claude, Gemini and Grok can create a store that starts on a four-month free trial, password protected until you choose a paid plan. A UK store still needs VAT, shipping, payments and system links set up properly; see our UK Shopify development page for that work.',
   },
   {
     category: 'basics',
@@ -271,7 +274,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'uk',
     question: 'Can it answer delivery questions for Royal Mail, DPD and Evri parcels?',
     answer:
-      'Yes. The delivery query agent finds the order, reads the tracking status and drafts a reply in Zendesk, Gorgias or your shared inbox with the facts filled in. Royal Mail’s developer portal describes APIs for generating postage and monitoring deliveries. Lost parcels and complaints go to a person. For agents that answer every kind of customer message, see our UK AI customer service page.',
+      'Yes. A delivery query agent finds the order, reads the tracking status and drafts a reply in Zendesk, Gorgias or your shared inbox with the facts filled in. Royal Mail’s developer portal describes APIs for generating postage and monitoring deliveries. Lost parcels and complaints go to a person. For agents that answer every kind of customer message, see our UK AI customer service page.',
   },
   // How the build works
   {
@@ -309,7 +312,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'working',
     question: 'How much does a Shopify AI agent cost to build in the UK?',
     answer:
-      'Cloudswitched, a London IT services firm, published UK ranges on 12 April 2026: £15,000 to £40,000 for what it calls a reactive agent, £35,000 to £80,000 for what it calls a task agent, and more for its reasoning and orchestrator tiers. Its page does not say whether VAT is included. FactoryJet quotes a fixed price per phase in writing after a short scoping call.',
+      'Published UK ranges start in the tens of thousands of pounds for a custom build. Cloudswitched listed £15,000 to £40,000 for what it calls a reactive agent and £35,000 to £80,000 for a task agent (read 30 November 2026), with higher reasoning and orchestrator tiers. Its page does not say whether VAT is included. FactoryJet quotes a fixed price in writing after a short scoping call and shows a working demo before you sign.',
   },
   {
     category: 'working',
@@ -572,7 +575,7 @@ export default function ShopifyAiAgentsUKPage() {
             <div className="shopify-visual-intro">
             <div style={{ maxWidth: 780 }}>
               <span className="eyebrow">What we build</span>
-              <h2>Six AI agents we build for UK Shopify stores</h2>
+              <h2>Four Shopify-specific AI agents we build for UK stores</h2>
               <p className="lead mt-4">
                 Each one starts from a single trigger, does one job and stops at a line your team draws. Start with
                 one, prove it on your own data, then add the next.
@@ -596,12 +599,17 @@ export default function ShopifyAiAgentsUKPage() {
               ))}
             </ol>
             <p className="mt-8" style={{ maxWidth: 820 }}>
+              Delivery replies and returns inside the 14-day cancellation window work the same on any store
+              platform, so those agents sit on our{' '}
+              <a href="/uk/ecommerce-ai-agents" style={inlineLink}>UK ecommerce AI agents page</a>.
+            </p>
+            <p className="mt-4" style={{ maxWidth: 820 }}>
               For agents outside Shopify, such as HubSpot, Microsoft 365 or an ERP on its own, see our{' '}
               <a href="/uk/ai-agents" style={inlineLink}>UK AI agent development page</a>. For agents that answer
               every kind of customer message, see{' '}
               <a href="/uk/ai-customer-service" style={inlineLink}>AI customer service for UK businesses</a>.
             </p>
-            <Sources ids={['govDistance', 'shopifyB2b', 'royalMailDev']} />
+            <Sources ids={['govDistance', 'shopifyB2b']} />
           </div>
         </section>
 
@@ -797,15 +805,47 @@ export default function ShopifyAiAgentsUKPage() {
             </p>
             <Sources ids={['shopifySidekick', 'shopifyFlow', 'gorgiasApp', 'loopApp']} />
 
+            <h3 className="mt-10" style={{ maxWidth: 780 }}>What does Shopify’s own AI do: Sidekick, Shopify Magic and the AI store builder?</h3>
+            <p className="mt-4" style={{ maxWidth: 820 }}>
+              Shopify’s built-in AI handles admin tasks and store content, and Shopify says Sidekick is included
+              with your plan. It writes product copy, edits orders, builds Flow workflows and summarises store data,
+              showing changes for your review first. It does not read your Linnworks counts, a trade buyer’s PDF or
+              your Xero ledger. That gap is where a custom agent fits.
+            </p>
+            <p className="mt-4" style={{ maxWidth: 820 }}>
+              Shopify Magic is the older name for the AI features in the Shopify admin. On 30 November 2026 the
+              old Shopify Magic help link opened Shopify’s “AI-powered tools” page instead, where text for product
+              descriptions, blog posts, store pages and Shopify Messaging emails is generated through Sidekick.
+              Shopify says many of these features cost nothing extra, but availability varies by plan, device and
+              language.
+            </p>
+            <p className="mt-4" style={{ maxWidth: 820 }}>
+              For a new store, Shopify’s website builder page says you can enter a description of your business to
+              generate store designs for free. Its help centre adds that a store created through an AI tool such as
+              ChatGPT, Claude, Gemini or Grok starts on a four-month free trial with the storefront password
+              protected, and needs a paid plan before customers can buy.
+            </p>
+            <Sources ids={['shopifySidekick', 'shopifyAiTools', 'shopifyBuilder', 'shopifyAiStore']} />
+
             <h3 className="mt-10" style={{ maxWidth: 780 }}>Agentic commerce on Shopify versus an operations agent</h3>
             <p className="mt-4" style={{ maxWidth: 820 }}>
               Agentic commerce means AI assistants that find and buy products for shoppers. Shopify’s help centre
               says its agentic storefronts let customers discover and buy your products in AI channels, and that
               the feature is active by default for eligible stores. It names ChatGPT, Google AI Mode and Gemini,
-              Microsoft Copilot and Meta surfaces. That work sits on the selling side. The agents on this page sit
-              on the operations side: they handle the orders, returns and stock checks those sales create.
+              Microsoft Copilot and Meta. Every AI channel needs your products to be eligible for Shopify Catalog,
+              and checkout runs through Shopify-powered agentic tools such as the Universal Commerce Protocol (UCP)
+              or WebMCP.
             </p>
-            <Sources ids={['shopifyAgentic']} />
+            <p className="mt-4" style={{ maxWidth: 820 }}>
+              On shopify.dev, Shopify points agent builders to Shop MCP, its hosted server for search, carts,
+              checkout, Shop Pay and orders. UCP is the open standard underneath, for agents that shop on a buyer’s
+              behalf. Shopify says completing checkout inside an agent built directly on UCP needs Shopify’s
+              permission; without it, the buyer finishes on your own checkout page. All of that sits on the selling
+              side. The agents on this page sit on the operations side: they handle the orders, returns and stock
+              checks those sales create. For the shopper side, see our{' '}
+              <a href="/agentic-commerce" style={inlineLink}>agentic commerce page</a>.
+            </p>
+            <Sources ids={['shopifyAgentic', 'shopifyDevAgents']} />
           </div>
         </section>
 
@@ -853,7 +893,7 @@ export default function ShopifyAiAgentsUKPage() {
             <div className="col-6040">
               <div>
                 <span className="eyebrow">Terms</span>
-                <h2>How we work, and what the UK market charges</h2>
+                <h2>How we work on a Shopify AI agent build</h2>
                 <ul className="scope-list num-list mt-6" style={{ maxWidth: 580 }}>
                   <li><b>A demo on your data before you sign.</b> Working software on your own store data, so you judge the agent on your cases.</li>
                   <li><b>A fixed price per phase.</b> Each phase is scoped, priced and signed on its own. You can stop after the first.</li>
@@ -867,16 +907,15 @@ export default function ShopifyAiAgentsUKPage() {
                 </div>
               </div>
               <div className="card card-top-orange">
-                <span className="eyebrow">Published UK market ranges</span>
+                <span className="eyebrow">UK market ranges</span>
                 <p className="mt-2" style={{ fontSize: 14 }}>
-                  Cloudswitched, a London-based IT services firm, published these build ranges for UK AI agents on
-                  12 April 2026. Its page does not say whether VAT is included.
+                  Published UK build ranges for AI agents, each with its source and read date, are kept in one place
+                  on our <a href="/uk/ecommerce-ai-agents" style={inlineLink}>UK ecommerce AI agents page</a>, so
+                  they stay current. The cost question in the FAQ below gives the headline figures.
                 </p>
-                <div className="scorecard-row"><div><div className="scorecard-metric">Tier 1: Reactive Agent</div><div className="scorecard-note">Cloudswitched’s label</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>£15,000 to £40,000</div></div>
-                <div className="scorecard-row"><div><div className="scorecard-metric">Tier 2: Task Agent</div><div className="scorecard-note">Cloudswitched’s label</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>£35,000 to £80,000</div></div>
-                <div className="scorecard-row"><div><div className="scorecard-metric">Tier 3: Reasoning Agent</div><div className="scorecard-note">Cloudswitched’s label</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>£70,000 to £150,000</div></div>
-                <p className="shopify-source-note" style={srcNote}>
-                  Source, read on {READ_ON}: <a href={SRC.cloudswitched.url} target="_blank" rel="noopener noreferrer" style={srcLink}>{SRC.cloudswitched.label}</a>. FactoryJet quotes a fixed price in writing after a short scoping call.
+                <p className="mt-4" style={{ fontSize: 14 }}>
+                  FactoryJet quotes a fixed price in writing after a short scoping call and shows a working demo
+                  before you sign.
                 </p>
               </div>
             </div>

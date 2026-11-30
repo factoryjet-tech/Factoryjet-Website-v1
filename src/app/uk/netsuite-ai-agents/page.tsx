@@ -43,11 +43,11 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/netsuite-ai-agents';
 const PUBLISHED = '2026-10-29';
-const UPDATED = '2026-10-31';
-const UPDATED_LABEL = '31 October 2026';
+const UPDATED = '2026-11-30';
+const UPDATED_LABEL = '30 November 2026';
 const AUTHOR_URL = 'https://factoryjet.com/author/bhavesh-barot';
 const READ_ON = '29 October 2026';
-const TITLE = 'NetSuite AI Agents UK: VAT, MTD and Approvals | FactoryJet';
+const TITLE = 'NetSuite AI Agents UK: Bills, Orders and VAT | FactoryJet';
 const H1 = 'NetSuite AI Agents for UK Companies';
 const DESCRIPTION =
   'AI agents inside Oracle NetSuite for UK subsidiaries and UK-led groups: bills, orders and quotes in pounds with VAT, built around MTD and approvals.';
@@ -256,7 +256,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   },
   {
     category: 'working',
-    question: 'Do we need a NetSuite partner to add an AI agent?',
+    question: 'Do we need a NetSuite partner in the UK to add an AI agent?',
     answer:
       'No. The agent works inside the NetSuite account you already have, under a role your administrator creates for it. If a NetSuite partner looks after your licences and set-up today, they keep doing that. They are welcome on the scoping call, so the agent’s role, SuiteApps and approval set-up fit what they already run.',
   },
@@ -608,7 +608,10 @@ export default function NetSuiteAiAgentsUKPage() {
             <p className="lead mt-8" style={{ maxWidth: 920 }}>
               If a US parent chose NetSuite and set it up around US habits, the UK team inherits a ledger where two
               of Oracle’s finance AI tools do not reach it. Changing systems rarely fixes that. One agent on one job,
-              built for how a UK finance team codes and approves bills, usually does.
+              built for how a UK finance team codes and approves bills, usually does. Making Tax Digital, UK GDPR
+              and the EU AI Act apply the same way to every ledger, so we cover them once on our{' '}
+              <a href="/uk/erp-ai-agents#uk-rules" style={inlineLink}>UK ERP AI agents hub</a>. This page keeps to
+              the NetSuite AI integration details.
             </p>
           </div>
         </section>
@@ -736,30 +739,13 @@ export default function NetSuiteAiAgentsUKPage() {
                 <h2>Where an agent sits in Making Tax Digital for VAT</h2>
                 <div className="stack mt-6">
                   <p>
-                    NetSuite already handles the HMRC end. Oracle says its Making Tax Digital for VAT feature keeps
-                    VAT records digitally, generates the VAT100 and submits it through HMRC’s VAT (MTD) API, and that
-                    it can also take a CSV of consolidated VAT records from NetSuite and other systems. It needs the
-                    International Tax Reports SuiteApp, and in a OneWorld account you set it up on the UK
-                    VAT-registered subsidiary.
-                  </p>
-                  <p>
-                    The agent works further back, where a document becomes a transaction. HMRC’s VAT Notice 700/22
-                    says that once data is in the software that keeps your electronic account, any further transfer
-                    must use digital links, and it lists API transfer and automated data transfer among the links it
-                    accepts. An agent that writes a vendor bill into NetSuite through its API keeps that chain
-                    digital. Keying a supplier invoice in by hand is also allowed: HMRC accepts manually entered
-                    purchase invoice data as the first record (Notice 700/22, Example 1). So MTD compliance does not
-                    depend on the agent. The agent cuts keying errors and drafts bills faster.
-                  </p>
-                  <p>
-                    One catch for testing. Oracle says the MTD feature does not run in sandbox accounts, because HMRC
-                    has no test environment for it. So we never test an agent by submitting a return. We test it by
-                    comparing the tax code and VAT amount on each transaction it drafted against what your team
-                    posted for the same document.
-                  </p>
-                  <p>
-                    Whether a given set-up meets the rules is your accountant’s call. We write down the data path, from
-                    the supplier’s PDF to the VAT100 box, so they can check it.
+                    NetSuite already handles the HMRC end: Oracle says its Making Tax Digital for VAT feature
+                    generates the VAT100 and submits it through HMRC’s VAT (MTD) API, using the International Tax
+                    Reports SuiteApp on the UK VAT-registered subsidiary. The agent works earlier, writing vendor
+                    bills through NetSuite’s API, and Oracle says the MTD feature does not run in sandbox accounts, so
+                    we test by comparing the agent’s tax codes and VAT amounts with what your team posted. HMRC’s
+                    digital-link rules, and what your accountant checks, are set out once on our{' '}
+                    <a href="/uk/erp-ai-agents#mtd" style={inlineLink}>UK ERP AI agents hub</a>.
                   </p>
                 </div>
                 <Sources ids={['nsMtd', 'nsMtdSetup', 'govNotice', 'govVatRecords']} />
@@ -826,20 +812,19 @@ export default function NetSuiteAiAgentsUKPage() {
                 <h3>UK GDPR: where the data goes</h3>
                 <p className="mt-4">
                   Oracle says NetSuite cannot control how data is handled once it leaves NetSuite for the AI
-                  provider. If supplier contacts or customer names go to a provider outside the UK, the ICO calls that
-                  a restricted transfer: it must be covered by UK adequacy regulations, appropriate safeguards or an
-                  exception, and the business that starts it is responsible. We map each field the agent sends
-                  before the build, for your data protection lead to sign off.
+                  provider. We map each field the agent sends before the build, for your data protection lead to sign
+                  off. The ICO’s restricted transfer rules are covered on our{' '}
+                  <a href="/uk/erp-ai-agents#uk-gdpr" style={inlineLink}>UK ERP AI agents hub</a>.
                 </p>
                 <Sources ids={['nsFaq', 'icoTransfers']} />
               </div>
               <div className="card">
                 <h3>EU AI Act: if you sell into the EU</h3>
                 <p className="mt-4">
-                  The European Commission says the AI Act became applicable on 2 August 2026, with exceptions, and
-                  that its transparency rules took effect in August 2026. Its example is a chatbot: people should be
-                  made aware they are talking to a machine. An agent that drafts vendor bills for your own staff is a
-                  different case from one that answers EU customers. Your counsel decides which applies.
+                  An agent that drafts vendor bills for your own staff is a different case from a chatbot that
+                  answers EU customers, and your counsel decides which rules apply. What the European Commission
+                  says about dates and transparency is on our{' '}
+                  <a href="/uk/erp-ai-agents#eu-ai-act" style={inlineLink}>UK ERP AI agents hub</a>.
                 </p>
                 <Sources ids={['ecAiAct']} />
               </div>
@@ -983,7 +968,7 @@ export default function NetSuiteAiAgentsUKPage() {
               <p className="lead mt-4">
                 Every Oracle feature, limit and requirement on this page was read on Oracle’s own help centre on
                 that day, and every tax and data rule on the HMRC, GOV.UK, ICO or European Commission page below.
-                The two Ask Oracle and NetSuite Next pages were added on {UPDATED_LABEL}. Oracle releases NetSuite
+                The two Ask Oracle and NetSuite Next pages were added on 31 October 2026. Oracle releases NetSuite
                 updates through the year, so open the linked page before you act on one.
               </p>
             </div>

@@ -40,10 +40,11 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
       FAQ renders. Never add a second list of questions. */
 
 const CANONICAL = 'https://factoryjet.com/uk/shopify-edi-integration';
-const UPDATED = '2026-10-31';
-const UPDATED_LABEL = '31 October 2026';
+const UPDATED = '2026-11-30';
+const UPDATED_LABEL = '30 November 2026';
 const READ_ON = '29 October 2026';
-const TITLE = 'Shopify EDI Integration UK: EANCOM & Tradacoms | FactoryJet';
+const CODES_READ_ON = '30 November 2026';
+const TITLE = 'Shopify EDI Integration UK: EANCOM, Tradacoms, Providers | FactoryJet';
 const H1 = 'Shopify EDI Integration for UK Suppliers';
 const DESCRIPTION =
   'Shopify EDI integration for UK suppliers: EANCOM orders from retailers into Shopify, despatch advice and VAT invoices back, linked to Xero, Sage or your ERP.';
@@ -90,6 +91,15 @@ const SRC = {
   devWebhooks: { label: 'shopify.dev: About webhooks', url: 'https://shopify.dev/docs/apps/build/webhooks' },
   xediHome: { label: 'XEDI: home page', url: 'https://xedi.com/' },
   xediPricing: { label: 'XEDI: EDI pricing', url: 'https://xedi.com/pricing' },
+  x12Sets: { label: 'X12: Transaction sets, 832 Price/Sales Catalog (read 30 November 2026)', url: 'https://x12.org/products/transaction-sets' },
+  stediX12832: { label: 'Stedi EDI reference: X12 832 Price/Sales Catalog (read 30 November 2026)', url: 'https://www.stedi.com/edi/x12/transaction-set/832' },
+  stediRecadv: { label: 'Stedi EDI reference: EDIFACT RECADV, Receiving advice (read 30 November 2026)', url: 'https://www.stedi.com/edi/edifact/messages/RECADV' },
+  stediOrdchg: { label: 'Stedi EDI reference: EDIFACT ORDCHG, Purchase order change request (read 30 November 2026)', url: 'https://www.stedi.com/edi/edifact/messages/ORDCHG' },
+  stediOrdrsp: { label: 'Stedi EDI reference: EDIFACT ORDRSP, Purchase order response (read 30 November 2026)', url: 'https://www.stedi.com/edi/edifact/messages/ORDRSP' },
+  devPriceList: { label: 'shopify.dev: PriceList object (read 30 November 2026)', url: 'https://shopify.dev/docs/api/admin-graphql/latest/objects/PriceList' },
+  devVariant: { label: 'shopify.dev: ProductVariant object (read 30 November 2026)', url: 'https://shopify.dev/docs/api/admin-graphql/latest/objects/ProductVariant' },
+  devDraftUpdate: { label: 'shopify.dev: draftOrderUpdate mutation (read 30 November 2026)', url: 'https://shopify.dev/docs/api/admin-graphql/latest/mutations/draftOrderUpdate' },
+  devOrderEdit: { label: 'shopify.dev: orderEditBegin mutation (read 30 November 2026)', url: 'https://shopify.dev/docs/api/admin-graphql/latest/mutations/orderEditBegin' },
 } as const;
 
 type SrcKey = keyof typeof SRC;
@@ -607,6 +617,69 @@ export default function ShopifyEdiIntegrationUKPage() {
           </div>
         </section>
 
+        {/* 5b. MESSAGE CODES: X12 832, RECADV, ORDCHG (added 2026-11-30 for the
+            message-code searches in GSC; definitions read on X12.org and the
+            Stedi EDI reference that day, Shopify objects on shopify.dev). */}
+        <section className="sec-lg" id="message-codes">
+          <div className="wrap">
+            <div style={{ maxWidth: 820 }}>
+              <span className="eyebrow">Message codes</span>
+              <h2>What do the X12 832, RECADV and ORDCHG messages mean for a Shopify supplier?</h2>
+              <p className="lead mt-4" data-speakable="true">
+                They cover three moments after the first order. The X12 832 carries your price and product catalogue to
+                the buyer. ORDCHG is the buyer asking to change an open purchase order. RECADV is the buyer reporting
+                what actually arrived at goods-in. Each one reads from or writes to a different Shopify record, so
+                each gets its own rule.
+              </p>
+            </div>
+            <ul className="stack mt-10" style={{ ...scList, maxWidth: 820 }}>
+              <li className="card">
+                <h3>X12 832: Price/Sales Catalog</h3>
+                <p className="mt-4">
+                  X12 describes the 832 as the transaction set for furnishing or requesting the price of goods or
+                  services in the form of a catalogue. It usually travels from supplier to buyer. A UK supplier meets it
+                  when a US retailer or marketplace asks for X12; UK buyers on EANCOM ask for the same content as a
+                  PRICAT message.
+                </p>
+                <p className="mt-4">
+                  <b>In Shopify:</b> the link builds it from your product variants, with each GTIN held as a variant
+                  barcode, and from the trade prices in the B2B price list attached to that buyer’s catalogue.
+                </p>
+              </li>
+              <li className="card">
+                <h3>ORDCHG: Purchase order change request</h3>
+                <p className="mt-4">
+                  The EDIFACT directory defines ORDCHG as a message from the buyer to the seller with details of the
+                  buyer’s request to change a purchase order: a new quantity, a removed line, a moved delivery date.
+                </p>
+                <p className="mt-4">
+                  <b>In Shopify:</b> if the order is still a draft, the link updates the draft order. If it is already a
+                  confirmed order, Shopify’s order editing does the work (begin an edit, change quantities or lines,
+                  commit). Once stock is picked, the change waits for a person. Your answer goes back as an ORDRSP,
+                  which responds to an order or to a change request.
+                </p>
+              </li>
+              <li className="card">
+                <h3>RECADV: Receiving advice</h3>
+                <p className="mt-4">
+                  The EDIFACT reference says RECADV reports the physical receipt of goods. It can confirm the delivery
+                  matched the despatch advice, or list differences in products, quantities or packages against the
+                  DESADV or the original order.
+                </p>
+                <p className="mt-4">
+                  <b>In Shopify:</b> there is no receiving record to post it to. The link compares it with the Shopify
+                  fulfilment and the DESADV you sent, then raises any shortage or damage to a named person. Any credit
+                  note is then raised in your accounts system, not discovered when a payment arrives short.
+                </p>
+              </li>
+            </ul>
+            <Sources
+              ids={['x12Sets', 'stediX12832', 'stediOrdchg', 'stediOrdrsp', 'stediRecadv', 'devVariant', 'devPriceList', 'devDraftUpdate', 'devOrderEdit']}
+              on={CODES_READ_ON}
+            />
+          </div>
+        </section>
+
         {/* 6. RECORD OWNERS AND LOCAL SYSTEMS */}
         <section className="sec-lg dot-grid">
           <div className="wrap">
@@ -942,7 +1015,8 @@ export default function ShopifyEdiIntegrationUKPage() {
               <h2>Sources, read on {READ_ON}</h2>
               <p className="lead mt-4">
                 Every standard, tax rule, platform feature and list price on this page was read on the pages below on
-                that day. Prices move and HMRC sets the tax rules, so open the linked page before you act on one.
+                that day. The message-code sources marked 30 November 2026 were read on that date. Prices move and HMRC
+                sets the tax rules, so open the linked page before you act on one.
               </p>
             </div>
             <ul className="col-2 mt-8 edi-sources" style={{ gap: 10 }}>

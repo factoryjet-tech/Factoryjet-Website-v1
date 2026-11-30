@@ -135,7 +135,7 @@ function buildCompetitorAnswer(city: CityData, market: CityMarket | undefined) {
     .slice(0, 3)
     .map((c) => c.domain)
 
-  const us = `FactoryJet builds websites, stores and AI agents for ${city.name} businesses remotely, and suits owners who want a fixed written scope and full ownership of the code.`
+  const us = `FactoryJet builds websites, stores and AI agents for ${city.name} businesses, and suits owners who want a fixed written scope and full ownership of the code.`
 
   if (named.length === 0) {
     return `${us} There is a real local market here, and plenty of agencies competing in it. Get more than one quote before you commit. If another team is the better fit for your project, that is a good outcome.`
@@ -154,9 +154,9 @@ function buildFaqs(city: CityData, market: CityMarket | undefined) {
   const areas = city.cityAreas
   return [
     { q: `Do you work with businesses in ${city.name}?`,
-      a: `Yes. We work with businesses across ${city.name} and the wider ${city.region} area, remotely. Most projects run over video calls and shared documents, which means you get senior people on the work rather than paying for an office you never visit.` },
+      a: `Yes. We work with businesses across ${city.name} and the wider ${city.region} area. Projects run over video calls and shared documents, with senior people on the work from scoping to launch.` },
     { q: `Which ${city.name} areas do you cover?`,
-      a: `All of them, including ${areas.slice(0, 3).join(', ')} and ${areas[areas.length - 1]}. Because delivery is remote, where you sit in the city makes no difference to cost or timeline.` },
+      a: `All of them, including ${areas.slice(0, 3).join(', ')} and ${areas[areas.length - 1]}. Where you sit in the city makes no difference to cost or timeline.` },
     { q: `What kinds of ${city.name} businesses do you usually build for?`,
       a: `${city.name}'s economy leans heavily on ${ind.slice(0, 3).join(', ').toLowerCase()}, and the work that fits those sectors is usually brochure sites and lead-generation sites for professional services, stores for retailers, and booking or enquiry flows for service businesses.` },
     { q: `Is the ${city.name} market competitive for search?`,
@@ -345,7 +345,7 @@ export default function CityHubPage({ city }: CityHubPageProps) {
                 {copy?.answerFirstHeadline ?? (
                   <>
                     FactoryJet builds the websites, stores, search visibility and AI agents {city.name} businesses
-                    run on, remotely, with a fixed written scope agreed before any work starts.
+                    run on, with a fixed written scope agreed before any work starts.
                   </>
                 )}
               </p>
@@ -717,7 +717,7 @@ export default function CityHubPage({ city }: CityHubPageProps) {
             <p className={LEAD}>
               {copy?.areasLead ?? (
                 <>
-                  Delivery is remote, so where you sit in the city changes nothing about cost or timeline.
+                  Where you sit in the city changes nothing about cost or timeline.
                 </>
               )}
             </p>
