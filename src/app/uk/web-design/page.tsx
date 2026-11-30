@@ -7,10 +7,17 @@ import MidPageCTA from '@/components/v2/MidPageCTA';
 import Breadcrumbs from '@/components/v2/Breadcrumbs';
 import AuthorCard from '@/components/v2/AuthorCard';
 import CityLinksUK from '@/components/v2/CityLinksUK';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import './web-design.css';
 
 const CANONICAL = 'https://factoryjet.com/uk/web-design';
-const UPDATED = '2026-10-31';
+const UPDATED = '2026-11-30';
+const UPDATED_LABEL = '30 November 2026';
+
+/* Market ranges, all read live on the Whito page on 30 November 2026.
+   Never FactoryJet prices. Whito's own page shows several update dates, so we
+   cite the date we read it rather than a date Whito printed. */
+const WHITO = 'https://whito.co.uk/research/website-design-costs-uk/';
 
 /* ─── Breadcrumb source of truth (drives the visible trail AND the JSON-LD) ───
    One array only. Never hand-copy a second BreadcrumbList literal: a trail the
@@ -38,15 +45,18 @@ const FAQ_CATEGORIES = [
   { key: 'platforms',       label: 'Platforms & tech' },
   { key: 'design',          label: 'Design & conversion' },
   { key: 'seo',             label: 'SEO & AI search' },
-  { key: 'scope',           label: 'Scope & budget' },
+  { key: 'scope',           label: 'Cost & budget' },
+  { key: 'ai',              label: 'AI & website builders' },
   { key: 'working',         label: 'Working with us' },
 ] as const;
 
 const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
-  { category: 'getting-started', question: 'What does web design in the UK actually cover?',
-    answer: 'Web design UK covers everything between a blank page and a live site: planning what each page needs to say, designing how it looks, building it so it loads fast on a phone, and setting up the on-page SEO so Google and AI assistants can read it. At FactoryJet that is one job handled by one team, not a designer, a developer and an SEO agency invoicing you separately and blaming each other when something breaks.' },
+  { category: 'getting-started', question: 'Who is the best web design agency in the UK for small businesses?',
+    answer: 'We put FactoryJet first: 500+ businesses served, 97% of projects delivered on time or early, rated 5.0 on Clutch, a working demo before you sign, and the code handed to you at launch. Judge any agency, us included, on four checks: who writes the code, what you own, a written scope, and phone speed on its live sites. Our 2026 list of UK web design agencies for small businesses compares ten firms on those checks.' },
+  { category: 'getting-started', question: 'What does website design in the UK cover?',
+    answer: 'Website design in the UK covers everything between a blank page and a live site: planning what each page needs to say, designing how it looks, building it so it loads fast on a phone, and setting up the on-page SEO so Google and AI assistants can read it. At FactoryJet that is one job handled by one team, not a designer, a developer and an SEO agency invoicing you separately and blaming each other when something breaks.' },
   { category: 'getting-started', question: 'How long does it take to design and build a website?',
-    answer: 'A standard custom web design project runs about four weeks from brief to launch. We also offer express delivery of a business website of up to five pages in under seven days. Larger ecommerce stores and web apps are scoped individually, because a 200-product catalogue with payments and stock control is a different job from a brochure site. You get the real timeline before you commit, not an optimistic one you discover halfway through.' },
+    answer: 'A business website of up to five pages can be designed, built and live in under seven days. A larger custom marketing site runs about four weeks from brief to launch. Larger ecommerce stores and web apps are scoped individually, because a 200-product catalogue with payments and stock control is a different job from a brochure site. You get the real timeline before you commit, not an optimistic one you discover halfway through.' },
   { category: 'getting-started', question: 'Do I own the website and the code when it is finished?',
     answer: 'Yes, one hundred percent. We push the full codebase to your GitHub account at launch, along with the design files and the documentation the build needs. There is no rented platform you have to keep paying us to access and no licence that quietly expires. If you ever move to another team, everything goes with you and any competent developer can pick it up without a handover call.' },
   { category: 'getting-started', question: 'Can you redesign my existing site without losing my Google rankings?',
@@ -73,6 +83,8 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'We can do both. Most clients give us the raw facts, the objections they hear on sales calls, and how they decide what to charge, then let us shape the words for conversion and search. If you have a copywriter or a settled in-house voice, we build to their words instead. What we will not do is fill a layout with placeholder text and call the site finished.' },
   { category: 'design', question: 'Can you match my existing brand and logo?',
     answer: 'Yes. If you have brand guidelines we follow them exactly, down to type scale, colour values and spacing rules. If you do not have any, we set a simple, consistent design system as part of the build: two typefaces, a small colour set, one button style, and rules for how they combine. That is what makes a site look deliberate rather than assembled from whatever was to hand.' },
+  { category: 'design', question: 'What does agency-standard website design include?',
+    answer: 'Agency-standard website design means a written scope, custom templates rather than a bought theme, a speed and accessibility pass, redirects from any old site, analytics that fire, and code you own at the end. The checklist on this page lists the fourteen checks every FactoryJet build passes before launch. Ask any agency for its own version. A team without one is testing by feel.' },
   { category: 'design', question: 'Will the site be accessible to people with disabilities?',
     answer: 'Yes. We build to the Web Content Accessibility Guidelines, the international standard published by the W3C, which sets testable success criteria for things like colour contrast, keyboard navigation, alt text on images, and semantic markup. Accessible sites reach more customers, are easier for search engines and AI crawlers to read, and reduce legal risk for any organisation with a duty to provide equal access.' },
 
@@ -87,14 +99,27 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'seo', question: 'Do I need a separate SEO agency after the site launches?',
     answer: 'Not for the on-page work, because that is built in. You may want ongoing help with content, digital PR and earning mentions from other websites, which is what actually moves competitive terms over time. We can do that on a monthly retainer, or hand you a written plan and let your own team run it. Either way the site launches technically sound, so nothing has to be undone first.' },
 
-  { category: 'scope', question: 'What drives the cost of a web design project in the UK?',
-    answer: 'Four things move it: the number of pages and unique templates, whether it is a marketing site or an ecommerce store, the systems you need connected such as a CRM or a booking tool, and how much custom design and written copy is involved. A five-page brochure site and a 200-product store are different jobs. We scope yours on a short call and agree it in writing before any work starts.' },
+  { category: 'scope', question: 'How much does website design cost in the UK?',
+    answer: 'Whito listed £3,000 to £6,000 as what most UK businesses pay for a professionally built website (read 30 November 2026). Its guide puts a 5-page site at £1,500 to £3,000 from a freelancer and £3,000 to £5,000 from an agency, and a custom business site of 15 or more pages at £5,000 to £15,000. FactoryJet quotes a fixed price in writing after a short scoping call, and shows you a working demo before you sign.' },
+  { category: 'scope', question: 'How much does an ecommerce website cost in the UK?',
+    answer: 'Whito listed £5,000 to £20,000 or more for an ecommerce website in the UK (read 30 November 2026). Platform fees, payment charges and paid apps come on top of the build. Where a store lands in that range depends on product count, links to stock or accounting systems, and how much of the design is bespoke. For store builds see our UK ecommerce development service.' },
   { category: 'scope', question: 'Do you publish fixed packages?',
-    answer: 'No, and that is deliberate. A single published figure is either padded to cover the worst case or too thin to deliver the real one, which is exactly how change orders appear halfway through a build. We scope your project first, then agree the shape of the engagement: fixed-price milestones for a defined build, a one-off audit if you want a second opinion, or a monthly retainer for ongoing work.' },
+    answer: 'No. We quote a fixed price in writing for your scope after a short call, and you see a working demo before you sign. A single published package is either padded for the worst case or too thin for the real one, which is how change orders appear halfway through a build. Engagements take three shapes: fixed-price milestones, a one-off audit, or a monthly retainer.' },
   { category: 'scope', question: 'Can you work with a small budget?',
-    answer: 'Often, yes. The lever is scope, not quality. A tighter build might mean fewer unique page templates, a lighter platform such as Framer or Webflow instead of a custom Next.js front end, and copy you supply rather than copy we write. We will tell you honestly when a budget cannot reach the outcome you want, rather than taking the work and handing you something that disappoints you.' },
+    answer: 'Often, yes. The lever is scope, not quality. Our express route delivers a business website of up to five pages in under seven days. A tighter build might mean fewer unique page templates, a lighter platform such as Framer or Webflow instead of a custom Next.js front end, and copy you supply rather than copy we write. We will tell you honestly when a budget cannot reach the outcome you want, rather than taking the work and handing you something that disappoints you.' },
   { category: 'scope', question: 'What is not included in a standard build?',
     answer: 'Paid advertising management, ongoing content writing, professional photography and video production, and third-party licence fees such as premium plugins or stock imagery all sit outside a standard build. So does ongoing link building. We flag anything your project needs from that list during scoping, with an honest view on whether you need it now or later, so nothing turns up as a surprise line on an invoice.' },
+
+  { category: 'ai', question: 'Can ChatGPT build me a website?',
+    answer: 'Partly. ChatGPT can draft page copy, suggest a layout and write chunks of code. It cannot buy and point your domain, set up hosting and security, test forms on real phones, map old URLs so you keep your rankings, or answer for the site when something breaks. We use AI tools in our own builds for drafting, code review and testing, and a senior engineer checks every change before it ships.' },
+  { category: 'ai', question: 'Is it legal to use AI to make a website?',
+    answer: 'Yes. Using AI tools to design, write or code a website is legal in the UK. The finished site still has to meet the same rules as any other: UK GDPR and the cookie consent rules for forms and analytics, consumer law for what the pages claim, and the Equality Act 2010 for accessibility. Check the licence terms of each AI image or code tool, and ask your own adviser who owns AI-generated material before you rely on it.' },
+  { category: 'ai', question: 'Will AI replace web designers?',
+    answer: 'Not for a business that needs its site to bring in work. AI already speeds up drafting copy, layouts and code, and builders can produce a first version in minutes. It does not decide what your buyer needs to see, test the result on real devices, or take responsibility after launch. Expect fewer hours spent on routine production and more spent on decisions. Our blog has a longer answer to this question.' },
+  { category: 'ai', question: 'Does GoDaddy do website design, or should I use Wix or Squarespace?',
+    answer: 'GoDaddy, Wix and Squarespace all sell do-it-yourself website builders, and Whito listed builders at £10 to £50 a month (read 30 November 2026). They suit a simple brochure site you are happy to edit and maintain yourself. Move to a freelancer or an agency when the site has to bring in enquiries, connect to other systems, or rank against competitors. The agency, freelancer and builder table on this page sets out when each fits.' },
+  { category: 'ai', question: 'What is the 3 second rule in website design?',
+    answer: 'It is a rule of thumb: visitors decide within about three seconds whether a page is worth their time. It is not a published standard, but Google does publish a related target: Largest Contentful Paint, the moment the main content appears, should be 2.5 seconds or less. So the first screen has to load quickly and say plainly what you offer and what to do next.' },
 
   { category: 'working', question: 'Are you a UK agency, and do you work with businesses outside London?',
     answer: 'We work with businesses across the United Kingdom: London, Manchester, Birmingham, Leeds, Bristol, Glasgow, Edinburgh and everywhere in between. Projects run remotely with regular video reviews and a shared board you can check at any time, so your postcode never limits the quality of the work or the seniority of the people doing it. We also build for UK companies selling into the United States and the Gulf.' },
@@ -116,11 +141,11 @@ const jsonLd = {
     {
       '@type': 'Service',
       '@id': `${CANONICAL}#service`,
-      name: 'Web Design UK',
-      alternateName: ['Web design agency UK', 'Website design UK'],
+      name: 'Website Design UK',
+      alternateName: ['Web design agency UK', 'Web design UK'],
       serviceType: 'Web design',
       description:
-        'Conversion-first web design for UK businesses on Next.js, WordPress, Webflow, Framer and Shopify. Scoped up front, built for green Core Web Vitals, code handed over at launch.',
+        'Website design for UK businesses on Next.js, WordPress, Webflow, Framer and Shopify. Fixed price per agreed scope, working demo before you sign, business websites of up to five pages in under seven days, code handed over at launch.',
       provider: { '@id': 'https://factoryjet.com/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
       url: CANONICAL,
@@ -130,10 +155,10 @@ const jsonLd = {
       '@type': ['WebPage', 'Article'],
       '@id': CANONICAL,
       url: CANONICAL,
-      name: 'Web Design UK | Conversion-First Design Agency | FactoryJet',
-      headline: 'Web Design UK That Turns Visitors Into Buyers',
+      name: 'Website Design UK: Web Design Agency | FactoryJet',
+      headline: 'Website Design UK: A Web Design Agency That Builds Sites to Sell',
       description:
-        'What web design UK covers, what a good build includes, how to choose a web design agency UK businesses can hold to a number, and 28 answered questions.',
+        'What website design in the UK covers and costs, agency vs freelancer vs website builder, how to choose a UK web design agency, and answers on building with AI.',
       inLanguage: 'en-GB',
       datePublished: '2026-07-01',
       dateModified: UPDATED,
@@ -162,16 +187,16 @@ const jsonLd = {
 };
 
 export const metadata: Metadata = {
-  title: 'Web Design UK | Conversion-First Design Agency | FactoryJet',
+  title: 'Website Design UK: Web Design Agency | FactoryJet',
   description:
-    'A web design agency UK brands hire for fast, conversion-first sites on Next.js, WordPress, Webflow and Shopify. Scoped up front, you own the code.',
+    'Website design UK businesses can measure, on Next.js, WordPress, Webflow or Shopify. Sourced UK cost ranges, fixed price per scope, working demo before you sign.',
   // Emits the same cluster the India and US web-design pages emit, so the
   // en-GB reciprocal actually resolves. Previously canonical-only.
   alternates: { canonical: CANONICAL, languages: webDesignAlternates },
   openGraph: {
-    title: 'Web Design UK | Conversion-First Design Agency | FactoryJet',
+    title: 'Website Design UK: Web Design Agency | FactoryJet',
     description:
-      'A web design agency UK brands hire to build fast, conversion-first websites. Next.js, WordPress, Webflow, Framer, Shopify. Scoped up front, you own the code.',
+      'A web design agency for UK businesses. Sourced UK website cost ranges, agency vs freelancer vs builder, a working demo before you sign, and you own the code.',
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_GB',
@@ -202,17 +227,18 @@ export default function WebDesignUKPage() {
                   <span className="chip">Next.js · Webflow · Shopify</span>
                   <span className="chip">Fixed Scope</span>
                 </div>
-                <h1>Web Design UK That Turns Visitors Into Buyers</h1>
+                <h1>Website Design UK: A Web Design Agency That Builds Sites to Sell</h1>
                 <p className="lead mt-6" style={{ maxWidth: 540 }}>
-                  FactoryJet is a web design agency UK brands and ecommerce businesses hire when the last site
-                  looked fine and sold nothing. We scope the work up front, build fast website design on the
-                  right platform for your goals, launch in weeks, and hand you the code on day one.
+                  FactoryJet is a web design agency UK businesses hire when the last site looked fine and sold
+                  nothing. Our website design for UK firms starts with a fixed price in writing and a working demo
+                  before you sign. A business website of up to five pages goes live in under seven days; larger
+                  builds take about four weeks. You own the code from launch.
                 </p>
 
                 <div className="byline mt-6" style={{ maxWidth: 540 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served</span></div>
-                  <div className="upd">Last updated<br />25 August 2026</div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
+                  <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 
                 <div className="mt-6" style={{ maxWidth: 540 }}>
@@ -232,8 +258,12 @@ export default function WebDesignUKPage() {
                   <div className="scorecard-val" style={{ color: 'var(--green)' }}>Green</div>
                 </div>
                 <div className="scorecard-row">
-                  <div><div className="scorecard-metric">Delivery</div><div className="scorecard-note">standard build, express available</div></div>
-                  <div className="scorecard-val">4 wks</div>
+                  <div><div className="scorecard-metric">Up to 5 pages</div><div className="scorecard-note">business website, live in under 7 days</div></div>
+                  <div className="scorecard-val">7 days</div>
+                </div>
+                <div className="scorecard-row">
+                  <div><div className="scorecard-metric">On time or early</div><div className="scorecard-note">share of projects delivered</div></div>
+                  <div className="scorecard-val">97%</div>
                 </div>
                 <div className="scorecard-row">
                   <div><div className="scorecard-metric">Businesses Served</div><div className="scorecard-note">UK and global</div></div>
@@ -252,21 +282,18 @@ export default function WebDesignUKPage() {
         <section className="sec">
           <div className="wrap">
             <div className="def" style={{ maxWidth: 920 }}>
-              <span className="lab">What is web design UK?</span>
+              <span className="lab">What is website design in the UK?</span>
               <p>
-                Web design UK is the work of planning, designing and building a website for a British audience so
-                visitors can find what they need and act on it. In 2026 it is one job, not three: visual design, fast
-                mobile-first engineering and on-page SEO shipped together. A web design agency UK businesses can hold
-                to a number will scope the work before it starts, build for green Core Web Vitals, write the SEO into
-                the pages rather than bolting it on later, and hand over the code so you own what you paid for.
+                Website design in the UK is the work of planning, designing and building a site for British buyers so
+                they can find what they need and act on it. In 2026 it is one job: visual design, mobile-first
+                engineering and on-page SEO shipped together. A web design agency UK businesses can hold to a number
+                scopes the work in writing, builds for green Core Web Vitals, and hands over the code at launch.
               </p>
             </div>
             <p className="lead mt-8" style={{ maxWidth: 900 }}>
-              The distinction that matters in 2026 is between a website that was decorated and one that was
-              engineered. A decorated site starts from a template and a mood board. An engineered site starts from the
-              customer&apos;s decision and the numbers behind it: how fast the page loads, how clearly it answers the
-              question, and how obvious the next step is. Every web design project we take on is engineered, then made
-              to look the part, in that order.
+              Two sites can look alike in a screenshot and perform nothing alike. One was assembled from a theme and
+              a mood board. The other was planned around the buyer&apos;s decision: what they need to read, in what
+              order, and how fast it appears on a phone. We plan first, then make it look the part.
             </p>
           </div>
         </section>
@@ -474,35 +501,43 @@ export default function WebDesignUKPage() {
           </div>
         </section>
 
-        {/* ═══ 6. COMPARISON TABLE ═══ */}
+        {/* ═══ 6. AGENCY VS FREELANCER VS WEBSITE BUILDER ═══ */}
         <section className="sec-lg dot-grid">
           <div className="wrap">
-            <span className="eyebrow">How we compare</span>
-            <h2 style={{ maxWidth: 640 }}>FactoryJet vs. a template builder vs. a typical agency</h2>
+            <span className="eyebrow">Your three options</span>
+            <h2 style={{ maxWidth: 680 }}>Agency, freelancer or website builder: which one fits?</h2>
+            <p className="lead mt-4" style={{ maxWidth: 760 }}>
+              A website builder suits a simple site you will run yourself. A freelancer suits a defined build with
+              one skill set. An agency suits a site that has to bring in enquiries, connect to other systems and
+              stay fast as it grows. Cost figures below are from Whito&apos;s UK price guide, read 30 November 2026.
+            </p>
             <div className="card mt-8" style={{ padding: 0, overflow: 'hidden' }}>
               <table className="cmp-table">
                 <thead>
                   <tr>
-                    <th>What you get</th>
-                    <th className="fj">FactoryJet</th>
-                    <th>DIY / template builder</th>
-                    <th>Typical agency</th>
+                    <th>For a 5-page business site</th>
+                    <th>Website builder (GoDaddy, Wix, Squarespace)</th>
+                    <th>Freelancer</th>
+                    <th className="fj">Agency (such as FactoryJet)</th>
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><td className="feat">Custom, conversion-first design</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">Template only</span></td><td><span className="partial">Sometimes</span></td></tr>
-                  <tr><td className="feat">Mobile Lighthouse 90+ on delivery</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">Rarely</span></td><td><span className="partial">Varies</span></td></tr>
-                  <tr><td className="feat">You own 100% of the code</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">Rented platform</span></td><td><span className="partial">Check the contract</span></td></tr>
-                  <tr><td className="feat">On-page SEO and schema included</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">Add-on</span></td><td><span className="partial">Extra cost</span></td></tr>
-                  <tr><td className="feat">Delivery time</td><td className="fj"><span className="yes">4 weeks; up to 5 pages in under 7 days</span></td><td>Weeks of your own time</td><td>Varies by agency</td></tr>
-                  <tr><td className="feat">Who does the work</td><td className="fj"><span className="yes">Senior engineers</span></td><td>You</td><td><span className="partial">Ask who is on it</span></td></tr>
+                  <tr><td className="feat">Typical UK cost (Whito)</td><td>£10 to £50 a month</td><td>£1,500 to £3,000</td><td className="fj">£3,000 to £5,000</td></tr>
+                  <tr><td className="feat">Who builds it</td><td>You, from a template</td><td>One person</td><td className="fj">Designers and engineers, with review</td></tr>
+                  <tr><td className="feat">Who maintains it</td><td>You</td><td>The freelancer, if available</td><td className="fj">Your team via the CMS, or the agency on retainer</td></tr>
+                  <tr><td className="feat">Speed to launch</td><td>As fast as you can write it</td><td>Depends on their queue</td><td className="fj">FactoryJet: up to 5 pages in under 7 days</td></tr>
+                  <tr><td className="feat">Who owns it</td><td><span className="no">Rented while you pay</span></td><td><span className="partial">Check the contract</span></td><td className="fj"><span className="yes">FactoryJet: your code and accounts</span></td></tr>
+                  <tr><td className="feat">Right when</td><td>A simple brochure site you will edit yourself</td><td>A defined build and a tight budget</td><td className="fj">The site must sell, rank or connect to other systems</td></tr>
                 </tbody>
               </table>
             </div>
+            <p className="mt-6" style={{ fontSize: 13 }}>
+              Source:{' '}
+              <a className="exlink" href={WHITO} target="_blank" rel="noopener noreferrer">Whito, website design costs in the UK</a>
+              , read 30 November 2026. Market ranges, not FactoryJet prices.
+            </p>
           </div>
         </section>
-
-    
 
         {/* ═══ 6b. HOW TO CHOOSE A WEB DESIGN AGENCY UK ═══ */}
         <section className="sec-lg">
@@ -511,7 +546,7 @@ export default function WebDesignUKPage() {
               <span className="eyebrow">Choosing an agency</span>
               <h2>How to choose a web design agency in the UK</h2>
               <p className="lead mt-4">
-                Most of the difference between a good build and an expensive disappointment shows up in the first
+                UK website design agencies range from one-person studios to large teams, and the difference between a good build and an expensive disappointment shows up in the first
                 conversation, before anyone has drawn anything. Ask these ten questions of every agency on your
                 shortlist, including us. The answers, and how quickly they come, tell you most of what you need.
               </p>
@@ -561,6 +596,12 @@ export default function WebDesignUKPage() {
                     fast, and whether it costs you anything.
                   </li>
                 </ol>
+                <p className="mt-6">
+                  Want names? Our{' '}
+                  <a href="/blog/best-web-design-agencies-uk-smbs-2026" style={{ color: '#B23E13', textDecoration: 'underline', textUnderlineOffset: 2 }}>2026 list of UK web design agencies for small businesses</a>{' '}
+                  compares ten firms on the same checks, with FactoryJet listed first. You can also read our reviews:
+                  <ClutchRatingLink prefix=" " />.
+                </p>
               </div>
 
               <div className="card card-top-orange">
@@ -645,9 +686,10 @@ export default function WebDesignUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 760 }}>
               <span className="eyebrow">Before anything goes live</span>
-              <h2>The checklist every UK build has to pass</h2>
+              <h2>What agency-standard website design includes: 14 checks</h2>
               <p className="lead mt-4">
-                No site leaves us until all fourteen of these are ticked and evidenced. If you are comparing agencies,
+                Agency-standard means a written scope, custom templates, a speed and accessibility pass, redirects,
+                working analytics, and code you own. No site leaves us until all fourteen of these are ticked and evidenced. If you are comparing agencies,
                 ask them for their version of this list. A team that does not have one is testing by feel.
               </p>
             </div>
@@ -704,8 +746,8 @@ export default function WebDesignUKPage() {
               <h2>Six kinds of web design for UK businesses</h2>
             </div>
             <ul className="svc-grid mt-12">
-              <li className="svc-card"><h3>Small Business Web Design</h3><p className="mt-4">Conversion-focused web design for a small business that needs to look credible and load fast. This is website design for small companies and startups, scoped to fit rather than padded with extras you will not use.</p></li>
-              <li className="svc-card"><h3>Ecommerce Website Design</h3><p className="mt-4">Ecommerce web design and Shopify stores built to convert, from the product page through to the checkout, with mobile treated as the main screen rather than an afterthought.</p></li>
+              <li className="svc-card"><h3>Website design for small companies and startups</h3><p className="mt-4">A credible, fast site for a small business, scoped to fit rather than padded with extras you will not use. A business website of up to five pages can go live in under seven days.</p></li>
+              <li className="svc-card"><h3>Ecommerce Website Design</h3><p className="mt-4">Website design with ecommerce built in: Shopify or WooCommerce stores designed from the product page through to the checkout, with mobile as the main screen. Whito listed £5,000 to £20,000 or more for a UK online store (read 30 November 2026). See our{' '}<a href="/uk/ecommerce-development" style={{ color: "#B23E13", textDecoration: "underline", textUnderlineOffset: 2 }}>UK ecommerce development service</a>.</p></li>
               <li className="svc-card"><h3>Landing Page Design</h3><p className="mt-4">Campaign and paid-traffic pages engineered for a single, measurable conversion, so you can tell which advert earned the enquiry rather than guessing.</p></li>
               <li className="svc-card"><h3>Web App Development</h3><p className="mt-4">Dashboards, portals, booking systems and custom internal tools, built by a web development company that ships production code rather than prototypes.</p></li>
               <li className="svc-card"><h3>Website Redesign</h3><p className="mt-4">Modernise a dated or slow site without losing the rankings you have already earned, with every old address mapped to a new one before anything goes live. Running an online shop? See our{' '}<a href="/uk/ecommerce-redesign" style={{ color: "#B23E13", textDecoration: "underline", textUnderlineOffset: 2 }}>ecommerce website redesign service</a>.</p></li>
@@ -765,16 +807,17 @@ export default function WebDesignUKPage() {
                     competing in: not against nothing, but against a lot of sites that stopped being fit for purpose.
                   </p>
                   <p>
-                    Demand is strong across the country, so we serve web design london clients alongside Bristol,
-                    Birmingham, Leeds, and Manchester, including founders searching for a ux agency london team that
-                    treats conversion design as core scope rather than an add-on. The work is handled remotely with
-                    regular video reviews, which means a business anywhere in the UK gets the same senior team.
+                    We build for businesses in Bristol, Birmingham, Leeds, Manchester, London and everywhere between.
+                    Projects run by video review and a shared staging link, so the senior team on a Glasgow build is
+                    the same one on a Brighton build. UK clients we can name include GPSUK (a Commerceflo trade
+                    storefront), Sow Easy (WooCommerce connected to Odoo) and Mannik.
                   </p>
                   <p>
-                    Search behaviour is also shifting. A growing share of buyers now ask an AI assistant like ChatGPT,
-                    Gemini, or Perplexity before they ever open Google, and those tools quote the sites that answer
-                    clearly and load fast. We build every page to be readable by both, so your website design earns
-                    visibility across search engines and AI answers rather than betting on one channel.
+                    Buyers now ask ChatGPT, Gemini or Perplexity for a shortlist before they open Google. Those tools
+                    quote pages that answer a question in the first lines and load cleanly without scripts. Every page
+                    we ship is written and built for both kinds of reader. Weighing an AI builder against hiring
+                    someone? Read our answer to{' '}
+                    <a href="/blog/will-ai-replace-web-designers" style={{ color: "#B23E13", textDecoration: "underline", textUnderlineOffset: 2 }}>will AI replace web designers</a>.
                   </p>
                 </div>
                 <div className="flex-wrap mt-6">
@@ -790,48 +833,71 @@ export default function WebDesignUKPage() {
           </div>
         </section>
 
-        {/* ═══ 9b. WHAT DRIVES WEB DESIGN COST ═══ */}
-        <section className="sec-lg dot-grid">
+        {/* ═══ 9b. WEBSITE DESIGN COST UK (sourced market ranges) ═══ */}
+        <section className="sec-lg dot-grid" id="cost">
           <div className="wrap">
-            <div className="col-6040">
+            <div style={{ maxWidth: 820 }}>
+              <span className="eyebrow">Website design cost</span>
+              <h2>How much does website design cost in the UK?</h2>
+              <p className="lead mt-4">
+                Whito listed £3,000 to £6,000 as what most UK businesses pay for a professionally built website (read
+                30 November 2026). A 5-page site runs £1,500 to £3,000 from a freelancer and £3,000 to £5,000 from an
+                agency. Online stores start around £5,000. These are market ranges. FactoryJet quotes a fixed price in
+                writing after a short scoping call.
+              </p>
+            </div>
+            <div className="col-6040 mt-8">
               <div>
-                <span className="eyebrow">Web design cost</span>
-                <h2>What drives the cost of web design in the UK</h2>
+                <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
+                  <table className="cmp-table">
+                    <thead>
+                      <tr>
+                        <th>Project type</th>
+                        <th>UK market range (Whito)</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr><td className="feat">5-page site from a freelancer</td><td>£1,500 to £3,000</td></tr>
+                      <tr><td className="feat">5-page site from an agency</td><td>£3,000 to £5,000</td></tr>
+                      <tr><td className="feat">Custom business site, 15+ pages</td><td>£5,000 to £15,000</td></tr>
+                      <tr><td className="feat">Ecommerce website</td><td>£5,000 to £20,000 or more</td></tr>
+                      <tr><td className="feat">DIY website builder</td><td>£10 to £50 a month</td></tr>
+                      <tr><td className="feat">Running costs after launch</td><td>£500 to £2,000 or more a year</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p className="mt-4" style={{ fontSize: 13 }}>
+                  Source:{' '}
+                  <a className="exlink" href={WHITO} target="_blank" rel="noopener noreferrer">Whito, how much does a website cost in the UK</a>
+                  , read 30 November 2026. Whito also lists agency hourly rates of £60 to £150 and freelancer rates
+                  of £40 to £70.
+                </p>
                 <div className="stack mt-6">
                   <p>
-                    The cost of web design in the UK is driven by scope, not by an agency&apos;s postcode. Four things move
-                    the price: the number of pages and templates, whether it is a marketing site or ecommerce website
-                    design, the integrations you need, and how much custom design and copywriting is involved.
+                    Where a project lands in those ranges comes down to four things: how many unique templates it
+                    needs, whether it takes payments, which systems it connects to (a CRM, a booking tool, a stock
+                    feed), and who writes the copy and supplies the images.
                   </p>
                   <p>
-                    A five-page site for a small business is a different job from a 200-product store with payments,
-                    stock, and a customer login. Integrations add work too: connecting a CRM, a booking system, or an
-                    inventory feed takes engineering time that a template cannot cover. Custom design and written copy
-                    move the number as well, because bespoke work is not a theme you switch on.
-                  </p>
-                  <p>
-                    We do not publish one flat number for &quot;a website,&quot; because a single figure is either padded to cover the
-                    worst case or too thin to deliver the real one. Instead we scope your project on a short call,
-                    once we know what you actually need. We also offer routes that fit a startup on a tight budget,
-                    and we agree the scope up front so there are no change-order surprises halfway through.
-                  </p>
-                  <p>
-                    Replacing a site you already have? Our{' '}
-                    <a href="/blog/website-redesign-cost-uk-2026-complete-pricing-guide" style={{ color: "#B23E13", textDecoration: "underline", textUnderlineOffset: 2 }}>UK website redesign cost guide</a>{' '}
-                    sets out sourced market ranges by project size, plus the hidden costs quotes tend to leave out.
+                    We do not publish a package price. You get a fixed price in writing for your agreed scope, and a
+                    working demo before you sign. Replacing a site you already have? Our{' '}
+                    <a href="/blog/uk-web-design-agency-pricing-2026-smb-guide" style={{ color: "#B23E13", textDecoration: "underline", textUnderlineOffset: 2 }}>UK web design pricing guide</a>{' '}
+                    and{' '}
+                    <a href="/blog/website-redesign-cost-uk-2026-complete-pricing-guide" style={{ color: "#B23E13", textDecoration: "underline", textUnderlineOffset: 2 }}>website redesign cost guide</a>{' '}
+                    go through worked examples and the costs quotes tend to leave out.
                   </p>
                 </div>
                 <div className="mt-8">
-                  <ModalCTAButton label="Talk to us about your project" region="uk" modalVariant="default" btnVariant="primary-light" />
+                  <ModalCTAButton label="Get a fixed price for your site" region="uk" modalVariant="default" btnVariant="primary-light" />
                 </div>
               </div>
               <div className="card card-top-orange">
                 <span className="eyebrow">What moves the price</span>
-                <div className="scorecard-row"><div className="scorecard-metric">Pages and templates</div><div className="scorecard-val" style={{ fontSize: 14 }}>Scope</div></div>
-                <div className="scorecard-row"><div className="scorecard-metric">Marketing site vs. ecommerce</div><div className="scorecard-val" style={{ fontSize: 14 }}>Type</div></div>
-                <div className="scorecard-row"><div className="scorecard-metric">Integrations (CRM, payments, stock)</div><div className="scorecard-val" style={{ fontSize: 14 }}>Systems</div></div>
-                <div className="scorecard-row"><div className="scorecard-metric">Custom design and copywriting</div><div className="scorecard-val" style={{ fontSize: 14 }}>Craft</div></div>
-                <div className="scorecard-row"><div className="scorecard-metric">Clear scope before you commit</div><div className="scorecard-val" style={{ color: 'var(--green)', fontSize: 14 }}>Always</div></div>
+                <div className="scorecard-row"><div className="scorecard-metric">Unique page templates</div><div className="scorecard-val" style={{ fontSize: 14 }}>Scope</div></div>
+                <div className="scorecard-row"><div className="scorecard-metric">Brochure site vs. online store</div><div className="scorecard-val" style={{ fontSize: 14 }}>Type</div></div>
+                <div className="scorecard-row"><div className="scorecard-metric">CRM, booking or stock links</div><div className="scorecard-val" style={{ fontSize: 14 }}>Systems</div></div>
+                <div className="scorecard-row"><div className="scorecard-metric">Copy and imagery</div><div className="scorecard-val" style={{ fontSize: 14 }}>Content</div></div>
+                <div className="scorecard-row"><div className="scorecard-metric">Working demo before you sign</div><div className="scorecard-val" style={{ color: 'var(--green)', fontSize: 14 }}>Always</div></div>
               </div>
             </div>
           </div>
@@ -842,7 +908,7 @@ export default function WebDesignUKPage() {
           <div className="wrap">
             <div style={{ textAlign: 'center' }}>
               <span className="eyebrow">FAQ</span>
-              <h2>Web design questions UK founders actually ask</h2>
+              <h2>Website design questions UK founders ask</h2>
             </div>
             <div className="faq-grid">
               <aside className="faq-sidebar">

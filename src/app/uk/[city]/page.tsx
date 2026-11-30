@@ -1,6 +1,7 @@
 import { dynamicCities, getCityBySlug } from '@/data/uk'
 import { notFound } from 'next/navigation'
 import CityHubPage from '@/lib/uk-pages/city-hub'
+import { getCityDepth } from '@/data/countries/gb/cityDepth'
 
 export async function generateStaticParams() {
   return dynamicCities.map(city => ({ city: city.slug }))
@@ -17,14 +18,14 @@ export async function generateMetadata({
   if (!city) return {}
 
   const url = `https://factoryjet.com/uk/${city.slug}`
+  // Per-city overrides live in cityDepth.ts (only Cardiff today, SEO-led since
+  // 30 Nov 2026). Every other city falls through to the shared template strings.
+  const copy = getCityDepth(city.slug)?.copy
   const title =
-    city.slug === 'cardiff'
-      ? 'Web Design & SEO Agency in Cardiff | FactoryJet'
-      : `Web Design & Digital Agency in ${city.name} | FactoryJet`
+    copy?.metaTitle ?? `Web Design & Digital Agency in ${city.name} | FactoryJet`
   const description =
-    city.slug === 'cardiff'
-      ? `FactoryJet serves Cardiff businesses with web design, SEO, AI search visibility, ecommerce, and AI agents. Fixed written scope, and you own the code. Free consultation.`
-      : `FactoryJet serves ${city.name} businesses with web design, AI websites, ecommerce, SEO, and AI agents. Fixed written scope, and you own the code. Free consultation.`
+    copy?.metaDescription ??
+    `FactoryJet serves ${city.name} businesses with web design, AI websites, ecommerce, SEO, and AI agents. Fixed written scope, and you own the code. Free consultation.`
 
   return {
     title,

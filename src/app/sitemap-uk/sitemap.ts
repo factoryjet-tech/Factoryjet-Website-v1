@@ -94,7 +94,6 @@ const NATIONAL_SERVICE_PAGE_SLUGS = [
   'sales-order-automation-ai-agents',
   'document-intake-ai-agents',
   'accounts-receivable-automation',
-  'ai-integration-services',
   'crm-ai-agents',
   'ai-automation',
   'headless-shopify-development',

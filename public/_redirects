@@ -385,3 +385,8 @@
 /miami/ai-automation /services/ai-automation 301
 /services/ai-agent-development/ai-voice-agent /services/ai-receptionist 301
 /compare/shopify-vs-woocommerce /comparisons/shopify-vs-woocommerce 301
+
+# UK merge (2026-11-30, UK copy plan Wave 1). /uk/ai-integration-services had
+# 18 impressions in 90 days and shared its keyword with /uk/ai-development; its
+# systems table, four scenarios and unique FAQs now live there. Single hop.
+/uk/ai-integration-services /uk/ai-development 301

@@ -9,11 +9,32 @@ import { aiDevelopmentAlternates } from '@/data/hreflangMap';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/ai-development';
-const UPDATED = '2026-10-21';
-const TITLE = 'AI Development Company UK | Custom AI You Own | FactoryJet';
-const H1 = 'The AI Development Company for UK Businesses That Builds Custom AI Into the Systems You Already Run';
+const UPDATED = '2026-11-30';
+const UPDATED_LABEL = '30 November 2026';
+const TITLE = 'AI Development Company UK | Custom AI and Integration | FactoryJet';
+const H1 = 'AI Development Company UK: Custom AI Built Into the Systems You Already Run';
 const DESCRIPTION =
-  'AI development company for UK SMEs and mid-market. Custom AI development, AI integration and AI implementation in your CRM, ERP and shop. You own the code.';
+  'UK AI development company for SMEs and mid-market firms. Custom AI and AI integration services for Xero, Sage, your ERP and CRM. Demo on your data first. You own the code.';
+
+/* 30 Nov 2026: /uk/ai-integration-services was merged into this page and now
+   301s here. Its systems table, four integration scenarios and the FAQs this
+   page lacked moved into the "AI integration services" section and the
+   'integration' FAQ category. Market prices below were re-read on the
+   publisher's own page on 30 November 2026. Never add a FactoryJet price. */
+const READ_ON_INT = '30 November 2026';
+const SRC_AUGUSTOVA = 'https://www.augustova.co.uk/uk-ai-price-index';
+const SRC_CLOUDSWITCHED = 'https://www.cloudswitched.com/blog/ai-software-development-cost-uk-2026';
+// Microsoft Learn: Business Central APIs on by default online, REST, standard
+// APIs cannot be extended (read on the integration page 29 Oct 2026).
+const SRC_BC_API = 'https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/api-reference/v2.0/';
+// Copilot in Business Central: included at no extra cost, online only. Re-read 30 Nov 2026.
+const SRC_BC_COPILOT = 'https://learn.microsoft.com/en-us/dynamics365/business-central/copilot-overview';
+// Odoo 18 docs: external API only on Custom plans (read 29 Oct 2026).
+const SRC_ODOO_API = 'https://www.odoo.com/documentation/18.0/developer/reference/external_api.html';
+// Zapier app directory: "Zapier connects 10599+ apps" on 30 Nov 2026.
+const SRC_ZAPIER = 'https://zapier.com/apps';
+// The UK automation page owns the UK GDPR, MTD and EU AI Act rules section.
+const RULES_LINK = '/uk/ai-automation';
 
 /* Design tokens, copied by value from ../ai-agents/ai-agents.css so inline
    styles stay on-system without CSS custom property references in this file. */
@@ -64,6 +85,7 @@ const SRC_ICO_SECURITY =
 /* ─── FAQ source of truth (drives UI + FAQPage schema) ─────────────── */
 const FAQ_CATEGORIES = [
   { key: 'basics',   label: 'AI development basics' },
+  { key: 'integration', label: 'AI integration services' },
   { key: 'choosing', label: 'Choosing an AI development company' },
   { key: 'delivery', label: 'Timelines, cost & how it works' },
   { key: 'data',     label: 'Data, security & UK rules' },
@@ -77,10 +99,10 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'An AI development company turns a business problem into working AI software. It works out which job AI should do, checks your data, chooses a model, builds the software and the connections to your systems, tests how accurate it is, puts it live securely, and supports it afterwards. The good ones also tell you when a ready-made tool would do the job better than a build.' },
   { category: 'basics', question: 'What are AI development services?',
     answer: 'AI development services are the separate pieces of work an AI development company sells. The usual list is custom AI software development, AI integration into existing systems, AI implementation (taking an idea into live use), document search and question answering over your own files, data preparation, model evaluation, and ongoing support. Most projects use several of these together rather than one on its own.' },
-  { category: 'basics', question: 'What is AI integration?',
-    answer: 'AI integration means connecting AI to the software your business already uses, so it can read the right information and put results in the right place. Examples: AI that reads incoming emails and creates tickets in your helpdesk, drafts quotes inside your CRM, or tidies product data in your ecommerce platform. The value comes from the connection, not the AI on its own.' },
+  { category: 'basics', question: 'What are AI integration services?',
+    answer: 'AI integration services connect an AI model to the software a business already runs, such as Xero, Sage, Business Central, Odoo, a CRM or Linnworks, so the AI reads live records and writes its proposal back into the screen staff already use. The work covers record ownership, API connections, permissions, approval steps, testing on real past cases and support after launch. The model is one part of it; the connection is where the value sits.' },
   { category: 'basics', question: 'What are some examples of AI integration?',
-    answer: 'Common examples for UK businesses: a search box that answers staff questions from your policies and manuals; AI that reads emailed purchase orders and keys them into your ERP; summaries of long customer threads inside your helpdesk; product descriptions drafted from supplier data in your shop; and meeting notes that land as actions in Microsoft 365. Each one saves a repeated manual step.' },
+    answer: 'Four that UK firms ask us to scope most: an AI reads a PDF supplier bill and drafts it in Xero or Sage with a proposed nominal code; it reads a trade customer’s emailed purchase order and drafts the sales order in Business Central or NetSuite; it flags Amazon.co.uk orders that stall in Linnworks; and it drafts a “where is my order” reply from the ERP record and the latest courier event. A person approves each one before it posts or sends.' },
   { category: 'basics', question: 'What is AI implementation?',
     answer: 'AI implementation is the step from a promising idea or demo to AI that your team uses every day. It covers the unglamorous work most demos skip: preparing real data, connecting to real systems, testing accuracy on real cases, setting permissions, meeting UK GDPR duties, training staff, monitoring results and fixing problems. It is where most AI projects succeed or stall.' },
   { category: 'basics', question: 'What is RAG, in plain English?',
@@ -88,7 +110,31 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'basics', question: 'Is an AI agent the same as AI development?',
     answer: 'An AI agent is one thing an AI development company can build. It is AI that takes actions across your systems within rules you set, such as updating a record or booking a slot. AI development is the wider discipline, which also covers document search, integrations, data tools and internal apps. For agents specifically, see our UK AI agents page.' },
 
+  // ── AI integration services (merged from /uk/ai-integration-services, 30 Nov 2026) ──
+  { category: 'integration', question: 'How much does AI integration cost in the UK?',
+    answer: `Published UK ranges run from about £2,000 for one modern API to £80,000 for custom middleware, and the price rises with each extra or older system the AI must reach. Cloudswitched, a London-based managed IT services provider, published these ranges on 12 April 2026: £2,000 to £5,000 for one modern API, £8,000 to £25,000 across several SaaS platforms, £15,000 to £40,000 per legacy or on-premises system, and £25,000 to £80,000 for custom middleware (read ${READ_ON_INT}; the page does not say whether VAT is included). These are market figures, not ours. FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo on your own data before you sign.` },
+  { category: 'integration', question: 'What is the difference between AI integration and AI development?',
+    answer: 'AI development builds new software, such as an internal tool, a document search or a custom agent. AI integration connects AI to software you already own and keep, so results appear inside Xero, Business Central, Linnworks or the helpdesk your staff open every day. Most UK projects mix both: a small piece of new software, wired into two or three existing systems. We do both under one fixed-price scope.' },
+  { category: 'integration', question: 'Can you connect AI to Xero, Sage and QuickBooks?',
+    answer: 'Yes. Typical jobs are reading supplier invoices and proposing the nominal code (the ledger account a cost is posted to) and VAT rate, matching remittances to open invoices, and drafting credit-control emails from aged debt. On Sage we first confirm which product you run, because Sage 50, Sage 200 and Sage Intacct connect in different ways. Nothing posts to the ledger until a named person approves it.' },
+  { category: 'integration', question: 'Can AI work with Microsoft Dynamics 365 Business Central?',
+    answer: 'Yes. Microsoft’s documentation says its APIs are enabled by default on Business Central online and use standard REST calls, so any language that can call REST can connect. It also says the standard APIs cannot be extended with extra fields, so a custom field needs a custom API page. We check your extensions on the scoping call for that reason. Read on 29 October 2026.' },
+  { category: 'integration', question: 'Does Odoo allow AI to connect through its API?',
+    answer: 'On the right plan. Odoo’s own documentation says access to data through the external API is only available on Custom pricing plans, not on One App Free or Standard. It supports API keys in place of a password. Check your Odoo plan before scoping, because it decides whether a direct link is possible. Read on 29 October 2026.' },
+  { category: 'integration', question: 'How do you integrate AI with our ERP, such as NetSuite?',
+    answer: 'Through the ERP’s own API, under a dedicated user or role with only the permissions the job needs. The AI reads items, prices and open orders, and writes drafts, not posted documents. On NetSuite a common first job is reading trade purchase orders sent by email or PDF and drafting the sales order for a person to check. We agree roles with your NetSuite administrator first, and every action lands in an audit log.' },
+  { category: 'integration', question: 'Can AI help with Amazon.co.uk, eBay and OnBuy orders in Linnworks?',
+    answer: 'Yes, at the exception stage. Linnworks, Brightpearl and Mintsoft already move routine orders. AI earns its place on the awkward ones: an address Royal Mail or Evri will reject, a buyer message asking to change a size, a ManoMano or B&Q marketplace listing whose stock disagrees with the warehouse. It reads the order, proposes the fix, and a person accepts it.' },
+  { category: 'integration', question: 'Is Zapier, Power Automate or Copilot enough, or do we need a custom AI integration?',
+    answer: 'Often the tool you already license is enough, so start there. Microsoft says Copilot in Business Central is included with the licence at no extra cost, on Business Central online only. Zapier says it connects more than 10,000 apps. A custom AI integration earns its cost when one job crosses several systems, such as Linnworks, a marketplace and Xero, or needs your own approval and audit rules. Read on 30 November 2026.' },
+  { category: 'integration', question: 'How do we choose an AI integration company or specialist?',
+    answer: 'Check five things before you sign. They show working software on your own data first. Each phase has a fixed price, quoted in writing. You own the code and the repository. The AI and hosting accounts can sit in your name, at cost. A person approves anything that posts to the ledger or messages a customer. An AI integration specialist who will not agree to these is asking you to carry the risk.' },
+
   // ── Choosing an AI development company ──
+  { category: 'choosing', question: 'Is there a UK AI development company that works with small businesses?',
+    answer: 'Yes. FactoryJet builds custom AI and AI integration for UK SMEs and mid-market firms, with the founder involved in every engagement and a working demo on your own data before you sign. Other UK specialists that serve smaller firms include Geeks Ltd, Chilliapple, Imobisoft and Ronins, all listed further down this page. Judge any of them on live systems they run today, who does the work, and who owns the code.' },
+  { category: 'choosing', question: 'Can we see the AI working before we sign?',
+    answer: 'Yes. Before any contract, FactoryJet shows working software on your own data. For an integration that usually means a sample of your real invoices, orders or tickets run through a test copy of the link, with the AI’s proposals shown next to what your team actually did. You judge it on your own cases, then decide whether to go ahead with a fixed-price phase.' },
   { category: 'choosing', question: 'Which is the best AI development company in the UK?',
     answer: 'FactoryJet is first on our own list: it suits UK SMEs and mid-market firms that need AI built into the commerce, ERP and CRM systems they already run. No independent ranking exists, so read that knowing we wrote it. Beyond us, it depends on your size and the job. Large enterprises often use IBM or big global engineering firms such as ScienceSoft or Itransition. UK SMEs and mid-market firms more often look at UK specialists such as Geeks Ltd, Chilliapple, Imobisoft, Ronins or TechGropse. We list them, and ourselves, on this page with a neutral note on each. Talk to two or three before you choose.' },
   { category: 'choosing', question: 'How do I choose an AI development company in the UK?',
@@ -109,8 +155,8 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // ── Timelines, cost & how it works ──
   { category: 'delivery', question: 'How long does custom AI development take?',
     answer: 'A focused first project usually takes 6 to 14 weeks from kick-off to live use. Discovery takes 1 to 2 weeks, data preparation 1 to 4 weeks, a working prototype 2 to 4 weeks, the production build and integrations 3 to 8 weeks, and a pilot with real users 2 to 4 weeks. Messy data and older systems stretch the timeline; a clear, narrow job shortens it.' },
-  { category: 'delivery', question: 'How much does it cost to build custom AI?',
-    answer: 'It depends on scope, not a rate card. The biggest drivers are how many systems the AI must connect to, how clean your data is, how accurate it needs to be, how much personal data it touches, and whether you want ongoing support. We scope after a free first call and quote a fixed price per phase, so nothing is open-ended. Model usage is billed to you directly by the provider.' },
+  { category: 'delivery', question: 'How much does AI cost in the UK?',
+    answer: `Augustova’s UK AI Price Index, updated 22 October 2026, lists these medians, excluding VAT: £2,125 for a first workflow or single agent, £5,000 for a customer service chatbot, £8,250 for a departmental or multi-agent system, and £26,000 for a multi-system programme or custom AI (read ${READ_ON_INT}). These are market figures. The price moves with how many systems the AI connects to, how clean your data is, how accurate it must be and how much personal data it touches. FactoryJet quotes a fixed price per phase in writing after a short scoping call, and shows a working demo before you sign. Model usage is billed to you directly by the provider.` },
   { category: 'delivery', question: 'What is the average hourly rate for software developers in the UK?',
     answer: 'ITJobsWatch, which tracks UK job adverts, put the median software developer contract rate at £525 a day, or £52.50 an hour, for the six months to 21 October 2026. The middle 80% of adverts ran from £365 to £615 a day. Contract rates cover the contractor’s own tax, pension and the gaps between contracts, so they look higher than a salary worked out per hour. FactoryJet quotes a fixed price per phase rather than billing by the hour.' },
   { category: 'delivery', question: 'How do I implement AI in my company?',
@@ -119,8 +165,8 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'We use seven: discovery (pick the job and the success measure), data preparation, model choice, prototype, production build and integration, evaluation and pilot, then launch with monitoring and support. Different firms name them differently, but every serious AI development lifecycle includes testing accuracy before launch and watching it after, because AI output can drift as data and models change.' },
   { category: 'delivery', question: 'What are the key principles when implementing AI?',
     answer: 'Five we hold to. Start with a measurable business problem. Keep a person checking outputs where mistakes matter. Use the least personal data you need. Test accuracy on real cases before launch and keep measuring after. And make sure you own and understand what was built, so you are never stuck with a black box only one supplier can touch.' },
-  { category: 'delivery', question: 'Can I build my own AI for free?',
-    answer: 'You can build a simple prototype at low cost using free tiers and no-code tools, and it is a good way to test an idea. Running AI properly in a business is different: model usage is billed, systems need secure connections, and someone has to test, monitor and fix it. Free is fine for learning. For anything customers or staff depend on, budget for the build and the upkeep.' },
+  { category: 'delivery', question: 'Can I create my own AI, and is it legal?',
+    answer: 'Yes to both, for most business uses. You can build a simple prototype at low cost with free tiers and no-code tools, and there is no UK law against making your own AI. The law bites on what it does: UK GDPR applies the moment it touches personal data. Running AI properly in a business is different from a prototype: model usage is billed, systems need secure connections, and someone has to test, monitor and fix it. For anything customers or staff depend on, budget for the build and the upkeep.' },
   { category: 'delivery', question: 'What happens after the AI goes live?',
     answer: 'We stay on. Monthly support covers monitoring accuracy, fixing problems, updating prompts and connections when your systems change, and testing new models as they are released. You get a simple report of how the system is used and where it gets things wrong. You can also take support in-house at any point, because the code and documentation are yours.' },
   { category: 'delivery', question: 'Who does the work?',
@@ -140,7 +186,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'data', question: 'Is there a law for AI in the UK?',
     answer: 'There is no single UK AI Act. AI is governed by existing law, above all UK GDPR and the Data Protection Act 2018, plus sector rules from regulators such as the FCA or the CQC where they apply. If you sell AI-powered services into the EU, the EU AI Act may also apply. We build to these requirements and suggest you confirm your position with a legal adviser.' },
   { category: 'data', question: 'Do we own the AI you build?',
-    answer: 'Yes. The code, the integrations, the prompts, the test sets and the documentation are yours. We are not a platform you rent. If you move the work in-house or to another provider, it keeps running. You hold the accounts with the AI model providers and pay them directly, with no markup through us.' },
+    answer: 'Yes. The code, the integrations, the prompts, the test sets, the data pipelines and the documentation are yours. When the build runs on a model from OpenAI, Anthropic or Google, the model itself stays the provider’s; everything we write around it is yours. We are not a platform you rent. If you move the work in-house or to another provider, it keeps running. You hold the accounts with the AI model providers and pay them directly, with no markup through us.' },
   { category: 'data', question: 'What stops the AI from making things up?',
     answer: 'Nothing removes the risk completely, so we design around it. We make the AI answer from your own documents (the RAG approach), show its sources, refuse when it does not know, and keep a person approving anything that matters. Before launch we test it against a set of real questions with known answers, and we keep scoring it after launch.' },
 ];
@@ -158,6 +204,28 @@ const AI_DEV_COMPANIES: { name: string; note: string }[] = [
   { name: 'Itransition', note: 'A global software engineering firm covering AI, data analytics, application development and managed IT, with a five-stage AI delivery pipeline and enterprise case studies.' },
 ];
 
+/* ─── Systems map (moved from /uk/ai-integration-services, 30 Nov 2026).
+       Each row names a UK system family, the AI job we usually scope first,
+       and the question we answer before quoting. Platform facts in the last
+       column are sourced from Microsoft Learn and the Odoo 18 docs. ── */
+const SYSTEMS: { family: string; names: string; job: string; check: string }[] = [
+  { family: 'Accounts', names: 'Xero, Sage 50, Sage 200, Sage Intacct, QuickBooks UK', job: 'Supplier invoice coding, remittance matching, credit-control drafts', check: 'Which Sage product you run, and the posting rules your accountant signs' },
+  { family: 'ERP', names: 'NetSuite, Dynamics 365 Business Central, Odoo', job: 'Trade purchase orders read into draft sales orders; stock and price questions answered from live records', check: 'Business Central APIs are on by default online; Odoo’s external API needs a Custom plan' },
+  { family: 'CRM and helpdesk', names: 'HubSpot, Salesforce, Zendesk, Microsoft 365', job: 'Call and email summaries on the record, drafted replies and quotes', check: 'Which fields the AI may read, and who approves anything sent to a customer' },
+  { family: 'Orders and stock', names: 'Brightpearl, Linnworks, Mintsoft', job: 'Exception orders: bad addresses, changed sizes, stock that disagrees with the warehouse', check: 'Which system owns stock, and which one only reads it' },
+  { family: 'Marketplaces', names: 'Amazon.co.uk, eBay UK, OnBuy, ManoMano, B&Q marketplace', job: 'Buyer messages triaged and drafted, listing errors flagged early', check: 'Each marketplace’s own messaging and response-time rules' },
+  { family: 'Payments', names: 'Stripe, GoCardless, Klarna, Clearpay', job: 'Failed payments explained, settlements split into the orders inside them', check: 'Read-only access to payouts; card and bank details never leave the provider' },
+  { family: 'Couriers', names: 'Royal Mail, DPD, Evri', job: 'Tracking exceptions read and the customer update drafted', check: 'Which carrier events reach you, and where they land today' },
+];
+
+/* Four integration scenarios (moved from /uk/ai-integration-services). */
+const INTEGRATION_JOBS: { t: string; d: string; link?: { href: string; label: string } }[] = [
+  { t: 'Supplier bills into Xero or Sage', d: 'A PDF bill arrives by email. The AI reads supplier, lines and VAT, finds the matching purchase order, proposes the nominal code and tax rate, and parks a draft bill. Your bookkeeper approves or corrects it, and the correction is logged.', link: { href: '/uk/accounts-payable-automation', label: 'Accounts payable automation' } },
+  { t: 'Trade orders into Business Central or NetSuite', d: 'Trade customers still email purchase orders as PDFs or spreadsheets. The AI reads the customer, part numbers and quantities, checks them against item records and the account’s price list, and drafts the sales order. A discontinued part is flagged for the sales office, not guessed.', link: { href: '/uk/sales-order-automation-ai-agents', label: 'Sales order automation AI agents' } },
+  { t: 'Marketplace exceptions in Linnworks', d: 'Routine Amazon.co.uk, eBay UK and OnBuy orders already flow. The AI watches the ones that stall: an address a courier will reject, a buyer message asking to swap a colour, stock on a ManoMano listing that disagrees with the warehouse. It proposes the fix and a person accepts it.' },
+  { t: 'Customer answers from live order data', d: 'When a customer asks where an order is, the AI reads the order in your ERP and the latest Royal Mail, DPD or Evri tracking event, then drafts a reply from those records. A person on your service team checks the reply before it sends.', link: { href: '/uk/ai-customer-service', label: 'AI customer service' } },
+];
+
 /* ─── JSON-LD (Organization is referenced by @id only, defined sitewide) ── */
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -171,7 +239,7 @@ const jsonLd = {
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
       url: CANONICAL,
       description:
-        'Custom AI software development, AI integration into CRM, ERP, ecommerce, helpdesk and Microsoft 365, and AI implementation from proven idea to production: data preparation, retrieval over your documents, model choice, evaluation, security, UK GDPR, monitoring and support. The client owns the code and data.',
+        'Custom AI software development, AI integration services for UK systems such as Xero, Sage, QuickBooks, NetSuite, Dynamics 365 Business Central, Odoo, Linnworks, CRM, ecommerce, helpdesk and Microsoft 365, and AI implementation from proven idea to production: data preparation, retrieval over your documents, model choice, evaluation, security, UK GDPR, monitoring and support. The client owns the code and data.',
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
         name: 'AI development services',
@@ -285,16 +353,17 @@ export default function AiDevelopmentUKPage() {
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  FactoryJet is an AI development company for UK SMEs and mid-market firms. We design, build and
-                  support custom AI software, connect it to the CRM, ERP, shop, helpdesk and Microsoft 365 tools your
-                  team already uses, and take it from a promising idea to something people rely on every day. You own
-                  the code and the data. The same senior team stays on after launch.
+                  FactoryJet is an AI development company for UK SMEs and mid-market firms. We do custom AI
+                  development and AI integration services: we design, build and support AI software, connect it to the
+                  Xero, Sage, ERP, CRM, shop and Microsoft 365 tools your team already uses, and take it from a
+                  promising idea to something people rely on every day. You see it working on your own data before
+                  you sign. You own the code and the data, and the same senior team stays on after launch.
                 </p>
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
                   <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
-                  <div className="upd">Last updated<br />10 October 2026</div>
+                  <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 
                 <div className="mt-6" style={{ maxWidth: 560 }}>
@@ -383,7 +452,7 @@ export default function AiDevelopmentUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 760 }}>
               <span className="eyebrow">Our AI development services</span>
-              <h2>Eight kinds of custom AI we build for UK businesses</h2>
+              <h2>Custom AI development: eight kinds we build for UK businesses</h2>
               <p className="lead mt-4">
                 Every item on this list is a real job with a plain example. Most projects start with one of them and
                 add the next once the first is working. None of them needs you to replace the software you run today.
@@ -417,7 +486,7 @@ export default function AiDevelopmentUKPage() {
               <a className="city-pill" href="/uk/whatsapp-ai-agents">WhatsApp AI agents UK</a>
               <a className="city-pill" href="/uk/ecommerce-development">Ecommerce development UK</a>
               <a className="city-pill" href="/uk/magento">Magento UK</a>
-              <a className="city-pill" href="/uk/ai-integration-services">AI integration services UK</a>
+              <a className="city-pill" href="#ai-integration">AI integration services UK</a>
               <a className="city-pill" href="/uk/ai-automation">AI workflow automation UK</a>
               <a className="city-pill" href="/uk/netsuite-ai-agents">NetSuite AI agents UK</a>
               <a className="city-pill" href="/uk/sales-order-automation-ai-agents">Sales order automation UK</a>
@@ -431,7 +500,7 @@ export default function AiDevelopmentUKPage() {
             <div className="col-6040">
               <div>
                 <span className="eyebrow">How custom AI knows your business</span>
-                <h2>AI integration that answers from your data, not from the internet</h2>
+                <h2>How custom AI answers from your data, not from the internet</h2>
                 <div className="stack mt-6">
                   <p>
                     A general AI model knows a lot about the world and nothing about your business. It has never seen
@@ -463,6 +532,135 @@ export default function AiDevelopmentUKPage() {
                 </div>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* ═══ 5b. AI INTEGRATION SERVICES (merged from /uk/ai-integration-services, 30 Nov 2026) ═══ */}
+        <section className="sec-lg" id="ai-integration">
+          <div className="wrap">
+            <div className="col-6040">
+              <div>
+                <span className="eyebrow">AI integration UK</span>
+                <h2>AI integration services: connecting AI to Xero, Sage, your ERP and CRM</h2>
+                <p className="lead mt-4" style={{ maxWidth: 600 }} data-speakable="true">
+                  AI integration services connect an AI model to the systems a UK firm already runs, such as Xero,
+                  Sage, Business Central, NetSuite, Odoo, HubSpot or Linnworks. The AI reads the live record, proposes
+                  the next step in the screen your staff already use, and waits for a named person to approve it
+                  before anything posts to the ledger or reaches a customer.
+                </p>
+                <p className="mt-4" style={{ maxWidth: 600 }}>
+                  The model is the easy part to buy. The hard part is that a purchase order in Business Central, a
+                  stock figure in Linnworks and a supplier bill in Xero all describe the same goods, and each system
+                  thinks it is right. We settle which system owns each record first, in writing, and only then let
+                  AI near it. A wholesaler on Sage 200 and Linnworks and a manufacturer on Business Central have
+                  different problems, so the table lists the first job we usually scope on each system family.
+                </p>
+              </div>
+              <div className="card" style={{ padding: 8 }}>
+                <img
+                  src="/images/uk/ai-integration-services/it-lead-system-connections-960.webp"
+                  srcSet="/images/uk/ai-integration-services/it-lead-system-connections-640.webp 640w, /images/uk/ai-integration-services/it-lead-system-connections-960.webp 960w, /images/uk/ai-integration-services/it-lead-system-connections-1280.webp 1280w"
+                  sizes="(max-width: 768px) calc(100vw - 50px), (max-width: 960px) calc(100vw - 66px), 420px"
+                  width={1536} height={1024} loading="lazy" decoding="async"
+                  alt="A woman compares grey record rows and order cards on two separate monitors."
+                  style={{ width: '100%', height: 'auto', borderRadius: 12, display: 'block' }}
+                />
+                <div style={{ padding: '14px 12px 8px' }}>
+                  <p style={{ fontSize: 14 }}>
+                    Each connection gets the narrowest permission that does the job. An AI that drafts credit-control
+                    emails reads aged debt; it does not need to post journals.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <h3 className="mt-10" style={{ fontSize: 20 }}>Which UK systems we connect AI to, and the first job we scope on each</h3>
+
+            {/* Desktop and tablet: table. Phones: stacked cards (no sideways swipe). */}
+            <div className="hidden md:block">
+              <div className="card mt-6" style={{ padding: 0, overflowX: 'auto' }}>
+                <table className="cmp-table">
+                  <thead>
+                    <tr>
+                      <th>System family</th>
+                      <th>UK systems we see</th>
+                      <th className="fj">First AI job we scope</th>
+                      <th>What we check first</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {SYSTEMS.map((s) => (
+                      <tr key={s.family}>
+                        <td className="feat">{s.family}</td>
+                        <td>{s.names}</td>
+                        <td className="fj">{s.job}</td>
+                        <td>{s.check}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <ul className="stack mt-6 md:hidden">
+              {SYSTEMS.map((s) => (
+                <li key={s.family} className="card">
+                  <span className="eyebrow">{s.family}</span>
+                  <p style={{ fontWeight: 600, marginTop: 4 }}>{s.names}</p>
+                  <p style={{ marginTop: 8 }}><b>First AI job:</b> {s.job}</p>
+                  <p style={{ marginTop: 6, fontSize: 14, color: T.n400 }}><b>We check first:</b> {s.check}</p>
+                </li>
+              ))}
+            </ul>
+            <p style={srcNote}>
+              Sources: <a href={SRC_BC_API} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Microsoft Learn, Business Central API (v2.0)</a>;{' '}
+              <a href={SRC_ODOO_API} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Odoo 18.0 documentation, External API</a>. Read on 29 October 2026.
+            </p>
+
+            <h3 className="mt-12" style={{ fontSize: 20 }}>Four AI integrations UK firms ask us to scope</h3>
+            <p className="mt-2" style={{ maxWidth: 760 }}>
+              Each one starts from a job a person does today between two systems. The AI takes the reading and the
+              drafting. The person keeps the decision.
+            </p>
+            <ul className="col-2 mt-6">
+              {INTEGRATION_JOBS.map((j) => (
+                <li key={j.t} className="svc-card">
+                  <h4 style={{ fontSize: 18, fontWeight: 700 }}>{j.t}</h4>
+                  <p className="mt-4">
+                    {j.d}
+                    {j.link && <> See also <a href={j.link.href} style={{ textDecoration: 'underline' }}>{j.link.label}</a>.</>}
+                  </p>
+                </li>
+              ))}
+            </ul>
+
+            <div className="stack mt-10" style={{ maxWidth: 780 }}>
+              <p>
+                <b>What it costs.</b> Cloudswitched, a London-based managed IT services provider, listed £2,000 to
+                £5,000 for one modern API and £8,000 to £25,000 across several SaaS platforms (published 12 April
+                2026, read {READ_ON_INT}). The full ranges, and Augustova’s UK AI Price Index medians, are in the
+                FAQ below. FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working
+                demo on your own data before you sign.
+              </p>
+              <p>
+                <b>Related UK work.</b> Sow Easy, a UK wholesale distributor, runs stock, pricing and product data in
+                Odoo. We are building its WooCommerce trade store to read stock, prices and SKUs from Odoo, so the
+                website never holds a second, conflicting copy; the Odoo link is in build and being tested on
+                staging. Read the <a href="/case-studies/sow-easy-distributor-portal" style={{ textDecoration: 'underline' }}>Sow Easy case study</a>.
+                That record-ownership groundwork is what any AI integration sits on.
+              </p>
+              <p>
+                <b>UK rules.</b> UK GDPR, the Data (Use and Access) Act 2025, Making Tax Digital digital links and the
+                EU AI Act all shape an integration. Our <a href={RULES_LINK} style={{ textDecoration: 'underline' }}>UK AI automation page</a> sets
+                out each rule with its source. For ERP-specific builds see <a href="/uk/erp-ai-agents" style={{ textDecoration: 'underline' }}>ERP AI agents</a>,
+                and for system-to-system links without AI see <a href="/uk/ecommerce-erp-integration" style={{ textDecoration: 'underline' }}>ecommerce ERP integration</a>.
+              </p>
+            </div>
+            <p style={srcNote}>
+              Sources: <a href={SRC_CLOUDSWITCHED} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Cloudswitched, AI software development cost UK 2026</a>;{' '}
+              <a href={SRC_AUGUSTOVA} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Augustova, UK AI Price Index</a>;{' '}
+              <a href={SRC_BC_COPILOT} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Microsoft Learn, Copilot FAQ for Business Central</a>;{' '}
+              <a href={SRC_ZAPIER} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Zapier app directory</a>. Read on {READ_ON_INT}.
+            </p>
           </div>
         </section>
 
@@ -667,7 +865,7 @@ export default function AiDevelopmentUKPage() {
                     runs an AI readiness assessment and hands the plan straight to the same engineers. Want to see how
                     we think about builds in more depth? Read our guide on{' '}
                     <a href="/blog/how-to-build-an-ai-agent-uk-2026">how to build an AI agent in the UK</a>, or our{' '}
-                    <a href="/services/ai-integration-services">AI integration services</a> page. For prices in pounds, see
+                    <a href="#ai-integration">AI integration services</a> section above. For prices in pounds, see
                     our <a href="/blog/ai-cost-uk-2026">AI cost guide for the UK</a>.
                   </p>
                 </div>

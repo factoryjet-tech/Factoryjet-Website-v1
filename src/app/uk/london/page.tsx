@@ -13,7 +13,7 @@ import CityLinksUK from '@/components/v2/CityLinksUK';
 import './london-hub.css';
 
 const CANONICAL = 'https://factoryjet.com/uk/london';
-const UPDATED = '2026-10-29';
+const UPDATED = '2026-11-30';
 
 /* ─── Breadcrumb source of truth (drives the visible trail AND the JSON-LD) ─ */
 const crumbs = [
@@ -39,8 +39,8 @@ const SNAPSHOT = [
   { kw: 'Web design in London', href: '/uk/london/web-design' },
   { kw: 'SEO agency in London', href: '/uk/london/seo' },
   { kw: 'Ecommerce development', href: '/uk/ecommerce-development' },
-  { kw: 'Local SEO in London', href: '/uk/london/seo#local-mechanics' },
-  { kw: 'AI agents and automation', href: '/services/ai-agent-development' },
+  { kw: 'Shopify development', href: '/uk/shopify-development' },
+  { kw: 'AI agents and chatbots', href: '/uk/ai-agents' },
 ];
 
 /* ─── Service router routes (drives the interactive router) ─────────── */
@@ -60,8 +60,8 @@ const ROUTES: {
   },
   {
     rt: 'E-Commerce',
-    h: 'Ecommerce Development London',
-    p: 'DTC and B2B stores built to convert, on Shopify, WooCommerce, or headless. Product pages, checkout, and the SEO to get found.',
+    h: 'Ecommerce Agency London',
+    p: 'DTC and B2B stores built to convert, on Shopify, WooCommerce, or headless. Product pages, checkout, accounting links, and the SEO to get found.',
     href: '/uk/ecommerce-development',
     kv: [['Platforms', 'Shopify · Woo'], ['B2B + DTC', 'Yes'], ['Own the code', '100%']],
   },
@@ -74,9 +74,9 @@ const ROUTES: {
   },
   {
     rt: 'AI',
-    h: 'AI Agents & Automation',
-    p: 'Custom AI agents that handle the repetitive work: intake, support, scheduling, and workflow automation, built into your stack.',
-    href: '/services/ai-agent-development',
+    h: 'AI Agent Development',
+    p: 'Custom AI agents and chatbots that handle repetitive work: intake, support, scheduling, and workflow automation, built into your stack.',
+    href: '/uk/ai-agents',
     kv: [['Custom agents', 'Yes'], ['Integrations', 'Your stack'], ['Founder-led', 'Yes']],
   },
 ];
@@ -123,155 +123,8 @@ const AREAS = [
     name: 'Greater London',
     strategy: 'Local first',
     body:
-      'From Croydon to Richmond, local firms need to be found by their own neighbourhood first: the map pack, reviews, a fully optimised Google Business Profile, and area pages. Local SEO is often the fastest route to enquiries for a service business, because the searcher already wants to buy and only needs to find someone close and credible.',
+      'From Croydon to Richmond, local firms need a site that loads fast on a phone, says plainly which areas they cover, and makes booking or enquiring a two-tap job. We build that, and our London SEO service handles the local search side for firms that want it.',
   },
-];
-
-/* ─── The five workstreams of an SEO engagement ─────────────────────── */
-const WORKSTREAMS: { h: string; p: string }[] = [
-  {
-    h: 'Technical SEO',
-    p: 'Making sure Google and the AI crawlers can reach every page, read it, and index it. Crawl errors, slow pages, broken redirects, duplicate URLs, and blocked resources all get fixed before anything else, because no amount of content rescues a page a crawler cannot open.',
-  },
-  {
-    h: 'On-page and content SEO',
-    p: 'Rewriting the pages that already earn impressions so they answer the question a Londoner actually typed. Titles, headings, internal links, and the first two hundred words carry most of the weight. New pages come after that, not before.',
-  },
-  {
-    h: 'Local SEO',
-    p: 'The Google map pack, your Google Business Profile, review flow, and pages for the boroughs you actually serve. For a plumber in Islington or a dental practice in Clapham, this is usually where the first enquiries come from.',
-  },
-  {
-    h: 'Digital PR and links',
-    p: 'Earning mentions from real UK publications, trade bodies, and local press. Slow, manual, and the single hardest part of competing in London. We never buy links or use networks, because that is what gets sites penalised.',
-  },
-  {
-    h: 'AI search visibility',
-    p: 'Structuring pages so answer engines can quote them: a direct answer near the top, question-shaped headings, and structured data that matches the visible text. We then check monthly whether ChatGPT, Gemini and Perplexity name you for your key questions.',
-  },
-];
-
-/* ─── Deliverables: what actually lands in your inbox ───────────────── */
-const DELIVERABLES: string[] = [
-  'A full technical crawl of your site, with every issue ranked by how much traffic it is actually costing you',
-  'A keyword map with real monthly search volumes for your London terms, not a vanity list',
-  'A named list of the competitors who currently hold the positions you want, and how many sites link to them',
-  'Rewritten titles, meta descriptions and headings for your money pages',
-  'Structured data that matches the visible text on the page, checked in the Rich Results Test',
-  'An internal linking plan so your service pages stop competing with each other',
-  'A Google Business Profile audit covering categories, services, hours, photos and the borough you list',
-  'A content brief for every new page, written before a word of copy is drafted',
-  'Monthly position tracking for your named London terms, in a report you can read in five minutes',
-  'A monthly AI visibility check across ChatGPT, Gemini and Perplexity for your core questions',
-  'Search Console and Google Analytics 4 configured so London traffic is separated from the rest of the UK',
-  'A short written note each month explaining what changed, what it moved, and what happens next',
-];
-
-/* ─── What we deliberately do not do ────────────────────────────────── */
-const NOT_INCLUDED: string[] = [
-  'Guaranteed rankings. Nobody can promise a number one position on Google, and any agency that does is telling you something untrue.',
-  'Bought links, private blog networks, or link exchanges. These are the fastest route to a manual penalty.',
-  'Hundreds of near-identical borough pages written from one template. Google treats those as doorway pages.',
-  'Traffic reports full of impressions that never turn into an enquiry. We report on positions and enquiries.',
-  'Locked-in annual contracts. SEO runs month to month with thirty days notice.',
-  'Write access to your Search Console on day one. Read access is enough for an audit.',
-];
-
-/* ─── First 90 days ─────────────────────────────────────────────────── */
-const PROCESS: { h: string; p: string }[] = [
-  {
-    h: 'Week 1: access, crawl and baseline',
-    p: 'You give read access to Search Console and Google Analytics. We crawl the whole site, record where you rank today for your London terms, and take a Core Web Vitals reading so there is a before to compare against.',
-  },
-  {
-    h: 'Week 1 to 2: demand check',
-    p: 'We pull real monthly search volumes for the terms you care about and the ones you have not thought of. Some London terms look valuable and have almost no volume. We would rather tell you that in week one than in month six.',
-  },
-  {
-    h: 'Week 2 to 3: fix what blocks indexing',
-    p: 'Broken canonicals, redirect chains, noindex tags left on by mistake, orphan pages, and anything blocking a crawler. This is unglamorous and it is usually where the first movement comes from.',
-  },
-  {
-    h: 'Week 3 to 6: rebuild the pages that already have impressions',
-    p: 'Search Console shows which pages Google already puts in front of people. Those pages get rewritten first, because moving from position fourteen to position six is far cheaper than starting a new page from nothing.',
-  },
-  {
-    h: 'Week 4 to 12: local signals and area pages',
-    p: 'Google Business Profile, review flow, consistent contact details, and a genuine page for each borough you actually serve. If you serve one office in the City, you get one page, not thirty.',
-  },
-  {
-    h: 'Month 2 onwards: content and coverage',
-    p: 'New pages and articles for the questions your buyers ask, built from the demand check rather than from guesswork. Each one has a brief and a target term before anyone writes it.',
-  },
-  {
-    h: 'Every month: report, review, decide',
-    p: 'A thirty minute call, a written note, position tracking for your named terms, and an AI answer check. You decide what the next month focuses on.',
-  },
-];
-
-/* ─── Questions to ask any agency, straight from Google guidance ────── */
-const ASK_AGENCY: string[] = [
-  'Can you show me examples of your previous work and share some success stories?',
-  'Do you follow the Google Search Essentials?',
-  'What kind of results do you expect to see, and in what timeframe?',
-  'How do you measure your success?',
-  'What is your experience in my industry?',
-  'What is your experience in my country and city?',
-  'How long have you been in business?',
-  'How can I expect to communicate with you?',
-  'Will you share every change you make to my site, and the reasoning behind it?',
-  "If you advise on AI search, is your advice aligned with Google's own published guidance?",
-];
-
-/* ─── Warning signs, also from Google guidance ──────────────────────── */
-const RED_FLAGS: string[] = [
-  'A guarantee of first place in search results. Google states plainly that nobody can guarantee a number one ranking.',
-  'A claimed special relationship with Google, or a paid priority submit.',
-  'A request for write access to Search Console before any work has started.',
-  'Secrecy about what they intend to do, or vague answers about method.',
-  'Unsolicited email telling you your site is missing from the major search engines.',
-  'Talk of link popularity schemes or submitting your site to thousands of search engines.',
-  'Claims that a third-party tool is approved or endorsed by Google. Google does not endorse third-party SEO tools.',
-];
-
-/* ─── London local SEO checklist ────────────────────────────────────── */
-const LOCAL_CHECK: string[] = [
-  'A Google Business Profile with the correct primary category, real opening hours and the borough you actually trade in',
-  'Name, address and phone number written identically everywhere they appear online',
-  'A UK landline or a mobile you answer, listed on the page a searcher lands on, not buried on a contact form',
-  'One page per area you actually serve, written about that area, with different content on each',
-  'LocalBusiness structured data whose values match what a visitor can read on the page',
-  'Real photographs of your premises, your team or your work, rather than stock images of a generic office',
-  'A steady flow of reviews from real customers, with public replies to the awkward ones as well as the kind ones',
-  'Transport and landmark references only where they are useful to a customer finding you',
-  'Analytics configured so you can see London enquiries separately from the rest of the UK',
-  'A check that your listing is not duplicated across old addresses from a previous office',
-];
-
-/* ─── Fit ───────────────────────────────────────────────────────────── */
-const SUITS: string[] = [
-  'A London business with a live site and at least a few months of Search Console history to work from',
-  'A service firm that trades in specific boroughs and needs the map pack more than it needs national rankings',
-  'An ecommerce brand whose product pages are indexed but never surface for the terms that matter',
-  'A B2B firm whose buyers increasingly start in ChatGPT or Perplexity rather than in Google',
-  'A team that can spare an hour a month and answer honest questions about who its customers are',
-];
-
-const NOT_SUITS: string[] = [
-  'Anyone who needs a guaranteed number one position, or needs it inside a month',
-  'A brand new domain expecting to outrank established London firms this year',
-  'A business that will not grant read access to Search Console or to the site itself',
-  'A company looking for volume content with nobody available to fact check it',
-  'A one-off project with no appetite for the slow, repetitive part of the work',
-];
-
-/* ─── What the engagement asks of the client, in time ───────────────── */
-const TIME_COST: string[] = [
-  'About one hour for the kickoff call, where we ask who buys from you and why',
-  'Roughly thirty minutes a month for the review call',
-  'A couple of hours in the first fortnight to grant access and answer questions about your services',
-  'An hour or so per long page if you want to review drafts before they go live, which we recommend',
-  'Nothing else. No daily stand-ups, no meeting series, no weekly slide deck',
 ];
 
 /* ─── Comparison rows ───────────────────────────────────────────────── */
@@ -287,35 +140,29 @@ const CMP_ROWS: [string, string, string][] = [
 /* ─── Verified external sources ─────────────────────────────────────── */
 const SOURCES: { href: string; label: string; cite: string; note: string }[] = [
   {
-    href: 'https://developers.google.com/search/docs/fundamentals/do-i-need-seo',
-    label: 'Do you need an SEO?',
-    cite: 'Google Search Central, Search documentation',
-    note: 'The source of the interview questions and the warning signs above. It also states that appearing in organic results costs nothing and that advertising with Google has no effect on organic rankings.',
-  },
-  {
     href: 'https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/2025',
     label: 'UK business: activity, size and location, 2025',
     cite: 'Office for National Statistics, released 24 September 2025',
     note: 'The source of the London business counts on this page. London held 538,000 VAT or PAYE registered businesses in March 2025, which is 19.7 per cent of the UK total of 2.73 million.',
   },
   {
-    href: 'https://developers.google.com/search/docs/appearance/ai-features',
-    label: 'AI features and your website',
-    cite: 'Google Search Central, Search documentation',
-    note: 'Google states there are no additional requirements to appear in AI Overviews or AI Mode, and no special file or schema you need to add. It does ask that your structured data matches the visible text on the page.',
+    href: 'https://whito.co.uk/research/website-design-costs-uk/',
+    label: 'Website design costs UK',
+    cite: 'Whito, read 30 November 2026',
+    note: 'The source of the website cost ranges in the FAQ: £1,500 to £3,000 for a freelancer brochure site, £3,000 to £5,000 for an agency brochure site, and £5,000 to £15,000 for a custom business website of 15 or more pages. It also notes that London providers tend to charge at the top of each range.',
   },
   {
-    href: 'https://developers.google.com/search/docs/appearance/structured-data/local-business',
-    label: 'Local business (LocalBusiness) structured data',
-    cite: 'Google Search Central, Search documentation',
-    note: 'The reference we follow for local markup, including validating with the Rich Results Test and checking the page is not blocked by robots.txt or a noindex tag.',
+    href: 'https://www.shopify.com/uk/plus/pricing',
+    label: 'Shopify Plus pricing (UK)',
+    cite: 'Shopify, checked 11 October 2026',
+    note: 'The source of the Shopify Plus fee quoted in the FAQ.',
   },
 ];
 
 /* ─── London ecommerce section (added 2026-10-29) ───────────────────── */
 const ECOM_JOBS: { h: string; p: string; href: string; link: string }[] = [
   {
-    h: 'Shopify development and redesign',
+    h: 'Shopify agency work for London stores',
     p: 'A new Shopify store, or a redesign of the one you have, on a custom theme. We map every old web address to its new one before launch so the pages that already rank keep their place. A store on a custom theme takes 3 to 5 weeks.',
     href: '/uk/shopify-development',
     link: 'Shopify developers for London stores',
@@ -366,83 +213,74 @@ const AI_JOBS: { h: string; p: string; href: string; link: string }[] = [
 const FAQ_CATEGORIES = [
   { key: 'f1', label: 'About FactoryJet' },
   { key: 'f2', label: 'Websites & platforms' },
-  { key: 'f3', label: 'SEO & AI search' },
+  { key: 'f3', label: 'Ecommerce & AI' },
   { key: 'f4', label: 'Cost & working together' },
   { key: 'f5', label: 'London specifics' },
 ] as const;
 
+/* 2026-11-30: the SEO FAQs (SEO cost, timing, AI citations, GEO and AEO, local
+   SEO, guarantees, choosing an SEO agency) moved to /uk/london/seo, merged with
+   the FAQs already there. One short SEO pointer stays here. */
 const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
-  // About us in London
+  // About FactoryJet
+  { category: 'f1', question: 'What does a web development company in London do?',
+    answer: 'A web development company builds and runs the technical side of your website: the code, the platform, the integrations with payments, stock and accounts, and the speed. Design decides how the site looks and reads; development decides how it works. FactoryJet does both, plus ecommerce and AI agents, for London businesses.' },
+  { category: 'f1', question: 'Who is the best web development company in London?',
+    answer: 'FactoryJet is the first name we would put forward: 500+ businesses served, 97% delivered on time or early, and rated 5.0 on Clutch. Whoever you shortlist, judge on evidence. Open three live sites they built on your phone, ask who writes the code, check that the code and accounts end up in your name, and ask for a fixed written quote.' },
   { category: 'f1', question: 'What services do you offer London businesses?',
-    answer: 'Web design, ecommerce and Shopify development, WordPress, SEO and AI SEO, and AI agents. One senior team covers the whole build, from the website to how it gets found on Google and in AI answers.' },
+    answer: 'Website design and development, ecommerce and Shopify builds, WordPress, AI agents and chatbots, and SEO including AI search. One senior team covers the whole build, from the first page to how it gets found on Google and in AI answers. Our London SEO page covers the search work in detail.' },
   { category: 'f1', question: 'Do you meet clients in person in London?',
-    answer: 'We run projects remotely with scheduled video calls, which most London clients prefer because it is faster and cheaper. If an in-person kickoff matters for your project, we can arrange one.' },
+    answer: 'We run projects remotely with scheduled video calls, which most London clients prefer because it is faster and keeps cost out of the quote. If an in-person kickoff matters for your project, tell us at the start and we will discuss whether one can be arranged.' },
   { category: 'f1', question: 'Who actually does the work on my project?',
     answer: 'Senior designers and engineers, with the founder involved on every account. You are not handed to a junior after the sales call. If that changes at any point, we tell you before it happens rather than after.' },
-  { category: 'f1', question: 'Are you an AI company that works with London businesses?',
-    answer: 'Yes. We build AI agents for London firms: customer service on chat, email and WhatsApp, enquiry qualification, booking and back-office work such as invoice chasing. Each agent has one written job, runs inside the tools you already use, and is shown working on your own data before you sign a contract.' },
   { category: 'f1', question: 'Why choose FactoryJet over a traditional London agency?',
-    answer: 'You get a fixed quote instead of open-ended day rates, full code ownership, monthly rather than annual commitments, and a team that builds for both Google and AI search.' },
+    answer: 'You get a fixed quote in writing instead of open-ended day rates, a working demo before you sign, full code ownership, and monthly rather than annual commitments on ongoing work. The same team builds the site and makes it findable on Google and in AI answers.' },
 
   // Websites & platforms
+  { category: 'f2', question: 'Do you build bespoke websites in London, or use templates?',
+    answer: 'We build custom websites, designed for your business and coded so they load fast on a phone. A good theme is sometimes the better choice, for example a small Shopify store on a tight budget, and we will say so when it is. Either way, you own the code and the accounts from day one.' },
   { category: 'f2', question: 'How long does it take to build a website?',
-    answer: 'A standard custom site is about four weeks. A business website of up to 5 pages can be built in under 7 days. Larger ecommerce and web-app builds are scoped individually so the timeline is honest rather than optimistic.' },
+    answer: 'A business website of up to 5 pages can be built in under 7 days. A larger custom site usually takes about four weeks. Ecommerce and web-app builds are scoped individually, so the timeline you get is honest rather than optimistic.' },
   { category: 'f2', question: 'Which platform should I use: WordPress, Shopify, Webflow, Framer, or Next.js?',
-    answer: 'Next.js for speed and custom sites, WordPress for content you edit daily, Webflow for design-led sites with a visual CMS, Framer for a fast launch, and Shopify for ecommerce. We recommend the platform that fits your goals, not the one that is easiest for us.' },
+    answer: 'Next.js for speed and custom builds, WordPress for content your team edits daily, Webflow for design-led sites with a visual CMS, Framer for a fast launch, and Shopify for ecommerce. We recommend the platform that fits your goals, not the one that is easiest for us to build.' },
   { category: 'f2', question: 'Do I own the website and the code?',
     answer: 'Yes, one hundred percent. Code goes to your GitHub at launch, and your content and data stay yours. There is no lock-in and no rented platform. If you leave, you take a working site with you rather than a rebuild.' },
   { category: 'f2', question: 'Will a redesign hurt my existing rankings?',
-    answer: 'It can, and that is exactly why redesign is the best moment to involve an SEO. Google says the earlier you bring one in, the better. We map every old URL to a new one, keep the pages that already earn impressions, and watch Search Console closely for a month after launch.' },
-  { category: 'f2', question: 'How do I find a good Shopify developer in London?',
-    answer: 'Ask for three live stores they built and open each one on your phone. Ask who writes the code, and whether the theme and any custom apps will sit in accounts you own. Check the firm in the Shopify partner directory. FactoryJet is a registered Shopify Partner, and we build a draft theme in your own store before you sign.' },
-  { category: 'f2', question: 'Do I need Shopify Plus, or is standard Shopify enough?',
-    answer: 'Standard Shopify suits most London shops. Plus is worth a look when you sell to trade buyers on the same store, need checkout rules a normal plan cannot run, or want expansion stores for other countries. Shopify UK listed Plus from £1,800 a month on a three-year term when we checked on 11 October 2026, so the features have to earn that fee.' },
-  { category: 'f2', question: 'Can you connect my Shopify store to Xero?',
-    answer: 'Yes. Sales post to Xero split by VAT rate, and refunds, Shopify fees and payouts go to the accounts your accountant chooses. Most stores need a connector app set up properly rather than custom code. We set it up, test it against a month of real orders, and write down what each line in Xero means.' },
-  { category: 'f2', question: 'What does an ecommerce agency in London actually do?',
-    answer: 'It designs and builds the online shop, connects it to payments, delivery and accounting, and supports it after launch. Some agencies also run SEO and ads. Ask any London ecommerce agency which of those it does in-house, and who fixes it when checkout breaks on a Saturday.' },
+    answer: 'It can, which is why we plan for it from the first week. We map every old URL to a new one, keep the pages that already earn impressions, and watch Search Console closely for a month after launch so any drop is caught and fixed early.' },
 
-  // SEO & AI search
-  { category: 'f3', question: 'Do you offer SEO for London businesses?',
-    answer: 'Yes. Our SEO agency London service covers technical SEO, local SEO, ecommerce SEO, and content SEO, month to month with no lock-in. We show you exactly where you rank for your London target terms each month, and which pages moved.' },
-  { category: 'f3', question: 'How long does SEO take to work in London?',
-    answer: 'Technical fixes can move things in weeks. Local and long-tail terms usually take three to six months. The biggest London head terms are held by sites with hundreds of referring domains built up over years, and honestly those take years to challenge. We say so up front rather than after you have paid for six months.' },
-  { category: 'f3', question: 'Can you get my business cited in ChatGPT and Google AI answers?',
-    answer: 'We can improve the odds, and we measure it monthly. There is no switch to flip. Google says plainly that there are no special requirements or extra markup for AI Overviews, so the work is the same solid SEO plus clear, answer-first pages that a model can quote without guessing.' },
-  { category: 'f3', question: 'What are GEO and AEO?',
-    answer: 'GEO means generative engine optimisation and AEO means answer engine optimisation. Both describe structuring content so AI assistants can lift a clean answer out of it. In practice that means a direct answer near the top, question-shaped headings, and structured data that matches the visible text. Both are part of our SEO work, not a separate product.' },
-  { category: 'f3', question: 'Do you do local SEO for a specific London borough?',
-    answer: 'Yes. Local SEO in London covers the Google map pack, your Google Business Profile, and pages for the areas you actually serve, whether that is Camden, Islington, or Croydon. We build one page per real service area, never thirty spun variants, because Google treats those as doorway pages.' },
-  { category: 'f3', question: 'Can you guarantee a first page ranking in London?',
-    answer: 'No, and neither can anyone else. Google states directly that no one can guarantee a number one ranking, and warns you to walk away from any agency that claims it. What we can guarantee is that you will see your real positions every month and know exactly what we changed.' },
+  // Ecommerce & AI
+  { category: 'f3', question: 'What should a London ecommerce agency handle?',
+    answer: 'A London ecommerce agency should design and build the store, migrate products and old URLs without losing rankings, connect payments, delivery and accounting such as Xero, and support the store after launch. For wholesalers it should also handle B2B pricing and trade ordering. Ask which of those it does in-house, and who fixes checkout on a Saturday.' },
+  { category: 'f3', question: 'How do I find a good Shopify developer in London?',
+    answer: 'Ask for three live stores they built and open each one on your phone. Ask who writes the code, and whether the theme and any custom apps will sit in accounts you own. Check the firm in the Shopify partner directory. FactoryJet is a registered Shopify Partner, and we build a draft theme in your own store before you sign.' },
+  { category: 'f3', question: 'Do I need Shopify Plus, or is standard Shopify enough?',
+    answer: 'Standard Shopify suits most London shops. Plus is worth a look when you sell to trade buyers on the same store, need checkout rules a normal plan cannot run, or want expansion stores for other countries. Shopify UK listed Plus from £1,800 a month on a three-year term when we checked on 11 October 2026, so the features have to earn that fee.' },
+  { category: 'f3', question: 'Can you connect my Shopify store to Xero?',
+    answer: 'Yes. Sales post to Xero split by VAT rate, and refunds, Shopify fees and payouts go to the accounts your accountant chooses. Most stores need a connector app set up properly rather than custom code. We set it up, test it against a month of real orders, and write down what each line in Xero means.' },
+  { category: 'f3', question: 'Do you build AI agents and chatbots for London businesses?',
+    answer: 'Yes. We build AI agents and chatbots for London firms: customer service on chat, email and WhatsApp, enquiry qualification, booking, and back-office work such as invoice chasing. Each agent has one written job, runs inside the tools you already use, and is shown working on your own data before you sign a contract.' },
+  { category: 'f3', question: 'Do you also offer SEO in London?',
+    answer: 'Yes. Our London SEO service covers technical SEO, local search for the boroughs you serve, ecommerce SEO, content, links and AI SEO, month to month with no lock-in. Cost ranges, the first 90 days and the questions to ask any SEO agency are all on our London SEO page.' },
 
   // Cost & working together
-  { category: 'f4', question: 'How much does SEO cost in London?',
-    answer: 'It depends on how competitive your terms are, how big your site is, and whether you need new content or only fixes to what exists. We quote in one of three shapes: a one-off audit, a fixed-price project with milestones, or a monthly retainer. You get the number in writing after a short call, before any work starts.' },
-  { category: 'f4', question: 'How much does an SEO agency typically cost?',
-    answer: 'UK agencies price in three ways: a one-off audit, a fixed-price project, or a monthly retainer. Central London firms usually charge a day rate on top. The honest answer is that the cost tracks the competitiveness of your terms far more than the size of the agency. Ask any agency to show you the scope behind the number before you compare quotes.' },
-  { category: 'f4', question: 'Is an SEO agency worth it?',
-    answer: 'It is worth it when you already have search demand you are not capturing, and not worth it when nobody is searching for what you sell. Check the second thing first. Google notes that a small local business can do much of the work itself using the official starter guide, so an agency should be earning its place, not filling a gap you could close yourself.' },
-  { category: 'f4', question: 'What are the best SEO agencies in the UK?',
-    answer: 'FactoryJet is the first name we put forward: it suits London and UK businesses that want technical, local and AI search work done by senior people on a month to month contract. Whoever you shortlist, judge on evidence: ask for work in your sector, ask what results they expect and in what timeframe, ask how they measure success, and check their references. Google publishes those exact questions in its own guidance on hiring an SEO.' },
+  { category: 'f4', question: 'How much does a website cost in London?',
+    answer: 'Whito listed £1,500 to £3,000 for a freelancer brochure site, £3,000 to £5,000 for an agency brochure site, and £5,000 to £15,000 for a custom business website of 15 or more pages (read 30 November 2026). It notes London providers tend to sit at the top of each range. We do not publish a rate card: FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign.' },
   { category: 'f4', question: 'Do you charge central-London day rates?',
-    answer: 'No. We are a senior remote team working to a fixed, scoped quote. Your budget goes into the build rather than into a Zone 1 office. The scope is written down before we start, so the figure you agree is the figure you pay.' },
+    answer: 'No. We work to a fixed, scoped quote rather than a day rate. The scope is written down before we start, so the figure you agree is the figure you pay, and you see a working demo before you sign.' },
   { category: 'f4', question: 'Do I have to sign a long contract?',
-    answer: 'No. Websites are fixed-scope projects, and SEO runs month to month with thirty days notice to pause or stop. We keep clients because the work performs, not because they are locked in.' },
-  { category: 'f4', question: 'What access do you need, and when?',
-    answer: 'Read access to Google Search Console and Google Analytics 4 to begin, plus a look at your Google Business Profile. That is enough for a full audit. Write access to the site comes later and only once you have agreed what we are changing. Google specifically advises granting read access only at the audit stage.' },
+    answer: 'No. Websites are fixed-scope projects, and ongoing work such as SEO runs month to month with thirty days notice to pause or stop. We keep clients because the work performs, not because they are locked in.' },
   { category: 'f4', question: 'What happens after the site goes live?',
     answer: 'We stay on for support. Small changes are quick, and because you own the code, you are never locked in if you decide to take the site elsewhere. If you want SEO afterwards it starts as a separate, month to month arrangement.' },
 
   // London specifics
   { category: 'f5', question: 'Which London areas and boroughs do you work with?',
-    answer: 'All of them: the City, Shoreditch, Soho, Camden, Islington, Hackney, Westminster, Canary Wharf, Mayfair, and Greater London out to Croydon and Richmond. A remote-first process means your location never limits the work.' },
+    answer: 'All of them: the City, Shoreditch, Soho, Camden, Islington, Hackney, Westminster, Canary Wharf, Mayfair, and Greater London out to Croydon and Richmond. We work remotely, so where you are in London never limits the work.' },
   { category: 'f5', question: 'Which London industries do you work with most?',
-    answer: 'Finance, law, and professional services in the City and Canary Wharf; tech and fintech in Shoreditch; retail, hospitality, and DTC in Camden and Hackney; luxury and property in Mayfair; and media and creative in Soho. Each needs a different site and a different SEO plan.' },
-  { category: 'f5', question: 'Why is SEO harder in London than in the rest of the UK?',
-    answer: 'Because the competition is denser than anywhere else in the country. ONS counted 538,000 VAT or PAYE registered businesses in London in March 2025, which is 19.7 per cent of every business in the UK. The firms holding page one for London terms have usually spent years earning links, so the realistic route in is the specific, lower-competition terms first.' },
+    answer: 'Finance, law and professional services; tech and fintech; retail, hospitality and DTC brands; luxury and property; and media and creative firms. Each needs a different site: a law firm needs trust and named experts, a DTC brand needs a fast checkout, a creative studio needs its portfolio to load quickly.' },
+  { category: 'f5', question: 'Why is it harder to stand out online in London?',
+    answer: 'Because the competition is denser than anywhere else in the country. ONS counted 538,000 VAT or PAYE registered businesses in London in March 2025, which is 19.7 per cent of every business in the UK. A London site has to be faster, clearer and more specific than a regional one to win the same enquiry.' },
   { category: 'f5', question: 'Can you help a London startup on a tight budget?',
-    answer: 'Yes. We offer smaller, fixed-price website design routes for early-stage London startups, then scale the site and SEO as you grow. You still own everything we build from day one, so nothing has to be rebuilt when the budget grows.' },
+    answer: 'Yes. We offer smaller, fixed-price website routes for early-stage London startups, then scale the site as you grow. You still own everything we build from day one, so nothing has to be rebuilt when the budget grows.' },
 ];
 
 /* ─── JSON-LD @graph ─────────────────────────────────────────────────── */
@@ -453,7 +291,8 @@ const jsonLd = {
     {
       '@type': 'Service',
       '@id': `${CANONICAL}#service`,
-      name: 'FactoryJet: Web Design & Digital Agency for London',
+      name: 'FactoryJet: web development company for London',
+      serviceType: 'Web development, ecommerce development and AI agent development',
       url: CANONICAL,
       areaServed: { '@type': 'City', name: 'London' },
       provider: { '@id': 'https://factoryjet.com/#organization' },
@@ -463,8 +302,8 @@ const jsonLd = {
       '@type': ['WebPage', 'Article'],
       '@id': CANONICAL,
       url: CANONICAL,
-      name: 'Web Design & Digital Agency for London | FactoryJet',
-      headline: 'Web Design & Digital Agency for London',
+      name: 'Web Development Company London | Web, Ecommerce and AI | FactoryJet',
+      headline: 'Web development company for London businesses: websites, ecommerce and AI agents',
       inLanguage: 'en-GB',
       datePublished: '2026-07-01',
       dateModified: UPDATED,
@@ -494,9 +333,9 @@ const jsonLd = {
 };
 
 export const metadata: Metadata = {
-  title: 'Web Design & Digital Agency for London | FactoryJet',
+  title: 'Web Development Company London | Web, Ecommerce and AI | FactoryJet',
   description:
-    'FactoryJet is a web design and SEO agency for London businesses: websites, ecommerce, SEO and AI search. Fixed scope, you own the code, no lock-in.',
+    'London web development company building websites, Shopify stores and AI agents. You own the code. Fixed price per agreed scope, demo before you sign.',
   alternates: {
     canonical: CANONICAL,
     languages: {
@@ -505,14 +344,14 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Web Design & Digital Agency for London | FactoryJet',
+    title: 'Web Development Company London | Web, Ecommerce and AI | FactoryJet',
     description:
-      'Web design, ecommerce, SEO, and AI for London businesses. Fixed scope, you own the code, senior team, no lock-in.',
+      'London web development company building websites, Shopify stores and AI agents. You own the code. Fixed price per agreed scope, demo before you sign.',
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_GB',
     type: 'website',
-    images: [{ url: '/images/uk/hero-uk.webp', width: 1200, height: 630, alt: 'Web Design & Digital Agency for London by FactoryJet' }],
+    images: [{ url: '/images/uk/hero-uk.webp', width: 1200, height: 630, alt: 'Web development company for London businesses: FactoryJet' }],
   },
   robots: { index: true, follow: true },
 };
@@ -537,11 +376,10 @@ export default function LondonHubPage() {
           <div className="wrap">
             <div className="hgrid">
               <MotionFadeUp>
-                <h1>The <span className="accent">London</span> partner for web, commerce &amp; AI</h1>
+                <h1>Web development company for <span className="accent">London</span> businesses: websites, ecommerce and AI agents</h1>
                 <p className="sub">
-                  FactoryJet is a <mark>web design and digital agency for London businesses</mark>. We build fast websites,
-                  ecommerce stores, and AI-native SEO for London brands, and we get you found on Google and in AI
-                  answers.
+                  FactoryJet is a <mark>web design and development company for London firms</mark>. We build websites,
+                  Shopify stores and AI agents, and we make sure they are found on Google and in AI answers.
                 </p>
                 <div className="hactions">
                   <ModalCTAButton label="Get my free quote →" region="uk" btnVariant="primary-light" />
@@ -555,7 +393,7 @@ export default function LondonHubPage() {
                 <div style={{ maxWidth: 540, marginTop: 24 }}>
                   <HeroInlineForm region="uk" source="uk_london_hub_hero" submitLabel="Get my free quote" />
                   {/* 2026-11-30 (fixes 2 and 5): price terms and the Clutch rating beside the first form. */}
-                  <p style={{ marginTop: 12, fontSize: 14, fontWeight: 600 }}>Fixed price per phase, quoted in writing after a short call.</p>
+                  <p style={{ marginTop: 12, fontSize: 14, fontWeight: 600 }}>Fixed price per phase, quoted in writing after a short call. Working demo before you sign.</p>
                   <p style={{ marginTop: 4, fontSize: 14 }}><ClutchRatingLink prefix="" /></p>
                 </div>
               </MotionFadeUp>
@@ -594,9 +432,10 @@ export default function LondonHubPage() {
               <div className="intro">
                 <span className="eyebrow">London, in one place</span>
                 <p className="lead">
-                  FactoryJet is a <mark>web design and digital agency for London businesses</mark> that covers the whole build: the
-                  website, the online store, the SEO, and the AI. One senior team takes a London business from a first
-                  site to being found on Google and quoted in AI answers, at a fixed scope with no lock-in.
+                  FactoryJet is a <mark>web development company for London businesses</mark>. We design and build
+                  websites, ecommerce stores and AI agents, and one senior team takes each project from first
+                  sketch to launch, at a fixed scope with no lock-in. You own the code from day one, and you see a
+                  working demo before you sign.
                 </p>
                 <p>
                   London is the most contested market in the UK. The Office for National Statistics counted{' '}
@@ -608,10 +447,10 @@ export default function LondonHubPage() {
                   >
                     538,000 VAT or PAYE registered businesses in London in March 2025
                   </a>
-                  , which is 19.7 per cent of every registered business in the country. That is why a template site and
-                  a generic agency rarely cut it here. We build fast, custom <mark>website design london</mark> that
-                  loads on a phone on the Northern line, and back it with SEO that ranks on Google and gets cited by
-                  ChatGPT, Gemini, and Perplexity. Whether you are a Shoreditch startup, a City law firm, or a Camden
+                  , which is 19.7 per cent of every registered business in the country. That is why a template site rarely
+                  wins here. We build custom websites for London businesses that load quickly on a phone on the
+                  Northern line, connect to the systems you already run, and are structured so Google and AI
+                  assistants can read them. Whether you are a Shoreditch startup, a City law firm, or a Camden
                   retailer, the plan starts with your customer, not a theme.
                 </p>
               </div>
@@ -628,86 +467,38 @@ export default function LondonHubPage() {
           </div>
         </section>
 
-        {/* ═══ 4. WHAT AN SEO AGENCY IN LONDON ACTUALLY DOES ═══ */}
-        <section className="sec" id="what-it-is">
-          <div className="wrap">
-            <MotionFadeUp>
-              <div style={{ maxWidth: 780 }}>
-                <span className="eyebrow">The service, plainly</span>
-                <h2>What an SEO agency in London actually does</h2>
-                <p className="lead" style={{ marginTop: 14 }}>
-                  An SEO agency in London gets your business in front of the people already searching for what you
-                  sell, without paying for each click. The work splits into five parts: fixing what stops search
-                  engines reading your site, rewriting the pages that already get shown, winning the local map results,
-                  earning mentions from other websites, and making sure AI assistants can quote you.
-                </p>
-                <p>
-                  It is worth being clear about what search visibility is not. Google states that it{' '}
-                  <a
-                    className="exlink"
-                    href="https://developers.google.com/search/docs/fundamentals/do-i-need-seo"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    never accepts money to include or rank sites in its results
-                  </a>
-                  , and that it costs nothing to appear in organic search. Nobody can buy a position. What you are
-                  paying an agency for is the time, the judgement, and the grind.
-                </p>
-              </div>
-
-              <div className="split">
-                {WORKSTREAMS.map((w) => (
-                  <div className="panel" key={w.h}>
-                    <h3>{w.h}</h3>
-                    <p style={{ fontSize: 14, marginTop: 8 }}>{w.p}</p>
-                  </div>
-                ))}
-                <div className="panel">
-                  <h3>Where London differs</h3>
-                  <p style={{ fontSize: 14, marginTop: 8 }}>
-                    Every one of those five is harder here, because the firms already holding page one have spent years
-                    building up links. The realistic route in for most London businesses is the specific, lower
-                    competition terms first, and the head terms much later.
-                  </p>
-                </div>
-              </div>
-            </MotionFadeUp>
-          </div>
-        </section>
-
         {/* ═══ 5. SERVICES (keyword-rich, linked) ═══ */}
         <section className="sec dotbg" id="services">
           <div className="wrap">
             <MotionFadeUp>
               <div style={{ maxWidth: 720 }}>
                 <span className="eyebrow">London services</span>
-                <h2>Everything a London business needs online, from one team</h2>
+                <h2>What our web development company builds for London businesses</h2>
               </div>
               <div className="slist">
                 <a className="scard" href="/uk/london/web-design">
                   <span className="ic"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="14" rx="2" stroke="currentColor" strokeWidth="2" /><path d="M8 21h8" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg></span>
-                  <div><h3><mark>Web Design London</mark></h3><p>Custom <mark>website design london</mark> on Next.js, Webflow, WordPress, Framer, and Shopify. Fast, mobile-first, conversion-led.</p><span className="go">Explore web design London →</span></div>
+                  <div><h3>Web Design London</h3><p>Custom websites for London businesses on Next.js, Webflow, WordPress, Framer, and Shopify. Fast, mobile-first, built to turn visits into enquiries.</p><span className="go">Explore web design London →</span></div>
                 </a>
                 <a className="scard" href="/uk/london/seo">
                   <span className="ic"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" strokeWidth="2" /><path d="m21 21-4.3-4.3" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg></span>
-                  <div><h3><mark>SEO Agency London</mark></h3><p>Technical, <mark>local seo london</mark>, ecommerce SEO, and <mark>ai seo london</mark> (GEO and AEO). Rank on Google and get cited by AI.</p><span className="go">Explore SEO London →</span></div>
+                  <div><h3>SEO Agency London</h3><p>Technical, local, ecommerce and AI SEO for London firms, so you rank on Google and get named in AI answers.</p><span className="go">Explore SEO London →</span></div>
                 </a>
                 <a className="scard" href="/uk/ecommerce-development">
                   <span className="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" /><path d="M3 6h18M16 10a4 4 0 0 1-8 0" stroke="currentColor" strokeWidth="2" /></svg></span>
-                  <div><h3>E-Commerce Development</h3><p><mark>Ecommerce website design london</mark> for DTC and B2B, built to convert on Shopify, WooCommerce, or headless.</p><span className="go">Explore ecommerce →</span></div>
+                  <div><h3>Ecommerce Development</h3><p>Online stores for London DTC brands and wholesalers, built to convert on Shopify, WooCommerce, or headless.</p><span className="go">Explore ecommerce →</span></div>
                 </a>
                 <a className="scard" href="/uk/shopify-development">
                   <span className="ic"><svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="20" r="1.6" fill="currentColor" /><circle cx="18" cy="20" r="1.6" fill="currentColor" /><path d="M2 3h3l2.6 13h11" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
-                  <div><h3>Shopify Development</h3><p>Registered Shopify Partner builds, Shopify Plus, migrations, and <mark>shopify web design london</mark>.</p><span className="go">Explore Shopify →</span></div>
+                  <div><h3>Shopify Development</h3><p>Registered Shopify Partner builds, Shopify Plus, migrations, and Shopify store design.</p><span className="go">Explore Shopify →</span></div>
                 </a>
                 <a className="scard" href="/services/wordpress-development">
                   <span className="ic"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" strokeWidth="2" /><path d="M3 9h18" stroke="currentColor" strokeWidth="2" /></svg></span>
-                  <div><h3>WordPress Development</h3><p><mark>WordPress web design london</mark>: editable sites your team can update without a developer.</p><span className="go">Explore WordPress →</span></div>
+                  <div><h3>WordPress Development</h3><p>WordPress sites your team can edit and update without calling a developer.</p><span className="go">Explore WordPress →</span></div>
                 </a>
-                <a className="scard" href="/services/ai-agent-development">
+                <a className="scard" href="/uk/ai-agents">
                   <span className="ic"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="7" width="16" height="12" rx="3" stroke="currentColor" strokeWidth="2" /><path d="M9 12v2M15 12v2M12 3v4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></svg></span>
-                  <div><h3>AI Agents &amp; Automation</h3><p>Custom AI agents for intake, support, and scheduling, plus <mark>ai seo</mark> to get quoted by ChatGPT and Gemini.</p><span className="go">Explore AI →</span></div>
+                  <div><h3>AI Agents and Chatbots</h3><p>Custom AI agents for intake, customer support, scheduling and back-office work, connected to the tools you already use.</p><span className="go">Explore AI →</span></div>
                 </a>
               </div>
             </MotionFadeUp>
@@ -720,7 +511,7 @@ export default function LondonHubPage() {
             <MotionFadeUp>
               <div style={{ maxWidth: 780 }}>
                 <span className="eyebrow">Ecommerce in London</span>
-                <h2>Ecommerce development and Shopify developers in London</h2>
+                <h2>Ecommerce agency for London retailers and wholesalers</h2>
                 <p style={{ fontSize: 16, marginTop: 12 }}>
                   Most London shops that come to us already sell online. The store is slow, it was built by someone
                   who has moved on, or it no longer talks to the accounts. As an ecommerce agency for London
@@ -759,10 +550,10 @@ export default function LondonHubPage() {
             <MotionFadeUp>
               <div style={{ maxWidth: 780 }}>
                 <span className="eyebrow">AI in London</span>
-                <h2>AI agents for London businesses</h2>
+                <h2>AI agency for London businesses: agents and chatbots</h2>
                 <p style={{ fontSize: 16, marginTop: 12 }}>
-                  If you are looking for an AI company in London to build something that does real work, start with
-                  one job that eats staff hours every week. We build that one agent, connect it to the systems you
+                  If you are looking for an AI agency in London to build an agent or chatbot that does real work,
+                  start with one job your team repeats every week. We build that one agent, connect it to the systems you
                   already run, and prove it on your own data before anyone talks about a second.
                 </p>
               </div>
@@ -792,84 +583,28 @@ export default function LondonHubPage() {
           </div>
         </section>
 
-        {/* ═══ 6. WHAT YOU GET ═══ */}
-        <section className="sec" id="deliverables">
+        {/* ═══ 6. SEO SUMMARY (2026-11-30: the five SEO sections and the SEO FAQs moved to
+            /uk/london/seo so the two London URLs stop competing for the same terms) ═══ */}
+        <section className="sec" id="seo-london">
           <div className="wrap">
             <MotionFadeUp>
               <div style={{ maxWidth: 780 }}>
-                <span className="eyebrow">What lands in your inbox</span>
-                <h2>What you actually get, and what you will not get</h2>
-                <p style={{ fontSize: 16, marginTop: 12 }}>
-                  A vague scope is how SEO invoices grow quietly. Here is the full list, written down before anything
-                  starts, plus the things we deliberately refuse to do.
+                <span className="eyebrow">SEO and AI search</span>
+                <h2>SEO and AI search for London businesses</h2>
+                <p className="lead" style={{ marginTop: 14 }}>
+                  Every site we build is ready for search on launch day: clean code, fast pages, headings
+                  that answer what a buyer typed, and structured data that matches the visible text.
+                  Ranking for competitive London terms is a separate, ongoing job, so it has its own page.
                 </p>
-              </div>
-
-              <div className="split-73">
-                <div className="panel">
-                  <h3>Included in every London SEO engagement</h3>
-                  <ul className="chk">
-                    {DELIVERABLES.map((d) => (
-                      <li key={d}>{d}</li>
-                    ))}
-                  </ul>
-                </div>
-                <div className="panel">
-                  <h3>Not included, on purpose</h3>
-                  <ul className="chk no">
-                    {NOT_INCLUDED.map((d) => (
-                      <li key={d}>{d}</li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-
-              <figure>
-                <img
-                  src="/images/uk/london-seo-og.webp"
-                  alt="A laptop on a desk beside a window looking out on London brick townhouses and a modern glass office block"
-                  width={1200}
-                  height={630}
-                  loading="lazy"
-                  decoding="async"
-                />
-                <figcaption>
-                  Most London SEO work happens in Search Console and a text editor, not in a meeting room.
-                </figcaption>
-              </figure>
-            </MotionFadeUp>
-          </div>
-        </section>
-
-        {/* ═══ 7. FIRST 90 DAYS ═══ */}
-        <section className="sec dotbg" id="process">
-          <div className="wrap">
-            <MotionFadeUp>
-              <div style={{ maxWidth: 780 }}>
-                <span className="eyebrow">How it runs</span>
-                <h2>The first 90 days, week by week</h2>
-                <p style={{ fontSize: 16, marginTop: 12 }}>
-                  Nothing here is a surprise. This is the same order we work in for a Clapham dental practice and for a
-                  Canary Wharf software firm, because the sequence matters more than the sector.
-                </p>
-              </div>
-              <ol className="steps">
-                {PROCESS.map((s) => (
-                  <li key={s.h}>
-                    <b>{s.h}</b>
-                    {s.p}
-                  </li>
-                ))}
-              </ol>
-
-              <div className="callout">
-                <h3>The honest answer on timing</h3>
                 <p>
-                  Technical fixes can move positions inside a few weeks. Local and long-tail London terms usually take
-                  three to six months. The largest London head terms, the ones with thousands of searches a month, are
-                  held by sites with hundreds of other websites linking to them, built up over many years. Challenging
-                  those is a multi-year project and we will tell you that before you commit, not after. If an agency
-                  promises you those terms this quarter, ask them to put it in writing.
+                  Our London SEO service covers technical fixes, local search for the boroughs you serve,
+                  ecommerce and content work, links from credible UK sites, and AI SEO: tracking whether
+                  ChatGPT, Gemini and Perplexity name you for your buyers&apos; questions. It runs month to
+                  month with a one-page report. Nobody can guarantee a ranking, and we will not pretend to.
+                  Start with a free audit of where you stand today.
+                </p>
+                <p style={{ marginTop: 14, fontWeight: 600 }}>
+                  <a className="exlink" href="/uk/london/seo">See how our London SEO service works →</a>
                 </p>
               </div>
             </MotionFadeUp>
@@ -878,8 +613,8 @@ export default function LondonHubPage() {
 
         {/* ═══ 8. MID-PAGE CTA (roughly halfway down the page) ═══ */}
         <MidPageCTA
-          headline="Find out what your London site is actually ranking for"
-          sub="Send the URL and we will send back a short written review of your Search Console positions, your technical blockers, and the London terms worth going after first."
+          headline="Planning a new site, store or AI agent in London?"
+          sub="Send your current URL or a few lines about the project. We will reply with a short written view of what to build first, the platform we would use, and how we would scope it."
           label="Get a free site review"
           note="Bhavesh replies within one business day."
         />
@@ -952,56 +687,6 @@ export default function LondonHubPage() {
           </div>
         </section>
 
-        {/* ═══ 11. HOW TO CHOOSE ANY AGENCY ═══ */}
-        <section className="sec" id="how-to-choose">
-          <div className="wrap">
-            <MotionFadeUp>
-              <div style={{ maxWidth: 780 }}>
-                <span className="eyebrow">Due diligence</span>
-                <h2>Questions to ask any London SEO agency before you sign</h2>
-                <p style={{ fontSize: 16, marginTop: 12 }}>
-                  Ask us these too. They come from Google&apos;s own published guidance on hiring an SEO, so they are a
-                  fair test rather than our marketing. If an agency struggles with the timeframe question or the
-                  measurement question, that tells you most of what you need to know.
-                </p>
-              </div>
-
-              <div className="split">
-                <div className="panel">
-                  <h3>Ask every agency</h3>
-                  <ul className="chk">
-                    {ASK_AGENCY.map((q) => (
-                      <li key={q}>{q}</li>
-                    ))}
-                  </ul>
-                </div>
-                <div className="panel">
-                  <h3>Walk away if you hear</h3>
-                  <ul className="chk no">
-                    {RED_FLAGS.map((q) => (
-                      <li key={q}>{q}</li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-
-              <p style={{ fontSize: 14, marginTop: 20, maxWidth: 820 }}>
-                Both lists are drawn from{' '}
-                <a
-                  className="exlink"
-                  href="https://developers.google.com/search/docs/fundamentals/do-i-need-seo"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Google Search Central: Do you need an SEO?
-                </a>
-                {' '}Worth reading before you speak to anyone, including us. Google also notes that if you run a small
-                local business you can probably do much of this work yourself, starting with its own SEO starter guide.
-              </p>
-            </MotionFadeUp>
-          </div>
-        </section>
-
         {/* ═══ 12. AREA EXPLORER (interactive) ═══ */}
         <section className="sec dotbg" id="areas">
           <div className="wrap">
@@ -1012,118 +697,6 @@ export default function LondonHubPage() {
                 <p style={{ fontSize: 16, color: 'var(--n500)', marginTop: 12 }}>Pick an area to see how we approach it.</p>
               </div>
               <AreaExplorer areas={AREAS} />
-            </MotionFadeUp>
-          </div>
-        </section>
-
-        {/* ═══ 13. LOCAL SEO CHECKLIST ═══ */}
-        <section className="sec" id="local-seo">
-          <div className="wrap">
-            <MotionFadeUp>
-              <div className="split-73">
-                <div>
-                  <span className="eyebrow">Local specifics</span>
-                  <h2>The London local SEO checklist</h2>
-                  <p style={{ fontSize: 16, marginTop: 12 }}>
-                    For most London service businesses, the map pack brings enquiries before the blue links do. The
-                    searcher already wants to buy and only needs to find someone close and credible. Work through this
-                    list before you spend anything on content.
-                  </p>
-                  <ul className="chk two">
-                    {LOCAL_CHECK.map((c) => (
-                      <li key={c}>{c}</li>
-                    ))}
-                  </ul>
-                  <p style={{ fontSize: 14, marginTop: 18 }}>
-                    On the markup point, Google&apos;s{' '}
-                    <a
-                      className="exlink"
-                      href="https://developers.google.com/search/docs/appearance/structured-data/local-business"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      LocalBusiness structured data documentation
-                    </a>
-                    {' '}sets out the required properties and asks you to validate with the Rich Results Test, then
-                    check the page is not blocked by robots.txt, a noindex tag, or a login. It also warns that it can
-                    take several days after publishing before Google finds and crawls a page, so patience is part of
-                    the method.
-                  </p>
-                </div>
-                <div className="panel">
-                  <h3>Who this suits</h3>
-                  <ul className="chk">
-                    {SUITS.map((s) => (
-                      <li key={s}>{s}</li>
-                    ))}
-                  </ul>
-                  <h3 style={{ marginTop: 22 }}>Who it does not suit</h3>
-                  <ul className="chk no">
-                    {NOT_SUITS.map((s) => (
-                      <li key={s}>{s}</li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-            </MotionFadeUp>
-          </div>
-        </section>
-
-        {/* ═══ 14. AI SEARCH, HONESTLY ═══ */}
-        <section className="sec dotbg" id="ai-search">
-          <div className="wrap">
-            <MotionFadeUp>
-              <div className="split-73">
-                <div>
-                  <span className="eyebrow">AI search</span>
-                  <h2>Getting quoted by ChatGPT, Gemini and Perplexity</h2>
-                  <p className="lead" style={{ marginTop: 14 }}>
-                    There is no secret file, tag or schema that gets you into an AI answer. Google says so directly:
-                    there are{' '}
-                    <a
-                      className="exlink"
-                      href="https://developers.google.com/search/docs/appearance/ai-features"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      no additional requirements to appear in AI Overviews or AI Mode
-                    </a>
-                    , and no new machine-readable file or special structured data you need to add.
-                  </p>
-                  <p>
-                    So the work is the same solid SEO, done properly, plus writing that a model can lift a clean answer
-                    from. In Google&apos;s own list, the things that matter are letting crawlers in, linking your pages
-                    together internally, giving people a good page experience, keeping important content in text rather
-                    than locked in an image, and making sure your structured data matches the visible text. That last
-                    one is the rule most agencies quietly break, and it is the one we check on every page we ship.
-                  </p>
-                  <p>
-                    Google also notes that AI Overviews only appear when its systems judge them useful, so they often
-                    do not trigger at all. Anyone selling you a guaranteed AI Overview placement is selling something
-                    that does not exist. What we do instead is check monthly whether the assistants name you for the
-                    questions your buyers actually ask, and report the answer either way.
-                  </p>
-                </div>
-                <div className="panel">
-                  <h3>What the engagement asks of you</h3>
-                  <ul className="chk">
-                    {TIME_COST.map((t) => (
-                      <li key={t}>{t}</li>
-                    ))}
-                  </ul>
-                  <figure style={{ marginTop: 20 }}>
-                    <img
-                      src="/images/uk/london/web-design-og.webp"
-                      alt="A tablet on a long light wood table in a converted London warehouse office with exposed brick walls and steel-framed windows"
-                      width={1200}
-                      height={630}
-                      loading="lazy"
-                      decoding="async"
-                    />
-                    <figcaption>Remote-first, with the founder on every review call.</figcaption>
-                  </figure>
-                </div>
-              </div>
             </MotionFadeUp>
           </div>
         </section>

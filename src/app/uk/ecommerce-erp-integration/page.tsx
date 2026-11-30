@@ -935,7 +935,7 @@ export default function EcommerceErpIntegrationUKPage() {
               pages for <a href="/uk/netsuite-ai-agents" style={inlineLink}>NetSuite AI agents</a> and{' '}
               <a href="/uk/odoo-ai-agents" style={inlineLink}>Odoo AI agents</a>. For links between AI models and
               the rest of your software, see{' '}
-              <a href="/uk/ai-integration-services" style={inlineLink}>AI integration services</a>.
+              <a href="/uk/ai-development#ai-integration" style={inlineLink}>AI integration services</a>.
             </p>
           </div>
         </section>

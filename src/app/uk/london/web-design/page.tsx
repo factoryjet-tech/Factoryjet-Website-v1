@@ -6,11 +6,12 @@ import AuthorCard from '@/components/v2/AuthorCard';
 import Breadcrumbs from '@/components/v2/Breadcrumbs';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import CityLinksUK from '@/components/v2/CityLinksUK';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import './london-web-design.css';
 
 const CANONICAL = 'https://factoryjet.com/uk/london/web-design';
-const UPDATED = '2026-08-25';
-const UPDATED_LABEL = '25 August 2026';
+const UPDATED = '2026-11-30';
+const UPDATED_LABEL = '30 November 2026';
 
 /* Local style tokens. Mirrors the custom properties in london-web-design.css so
    inline styles never reference a CSS variable name from TSX. */
@@ -44,7 +45,9 @@ const breadcrumbSchema = {
   })),
 };
 
-/* ─── Cited sources. Every URL fetch-verified on 25 August 2026 (HTTP 200). ── */
+/* ─── Cited sources. bpe, cwv, wcag, psbar fetch-verified 25 August 2026;
+   whito and spotdev re-read live on 30 November 2026. Market ranges only,
+   never FactoryJet prices. ── */
 const SOURCES = [
   {
     id: 'bpe',
@@ -74,7 +77,23 @@ const SOURCES = [
     url: 'https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps',
     used: 'UK public sector websites must meet WCAG 2.2 level AA and publish an accessibility statement. The rules have applied since 23 September 2018.',
   },
+  {
+    id: 'spotdev',
+    title: 'What is the average cost of website design in the UK?',
+    publisher: 'SpotDev',
+    url: 'https://www.spotdev.co.uk/blog/what-is-the-average-cost-of-website-design-in-the-uk',
+    used: 'Some London agencies quote £6,000 to £20,000 or more for a small brochure site, and London carries a 20 to 40 per cent premium over regional pricing. Read 30 November 2026.',
+  },
+  {
+    id: 'whito',
+    title: 'How much does a website cost in the UK? Web design prices',
+    publisher: 'Whito',
+    url: 'https://whito.co.uk/research/website-design-costs-uk/',
+    used: 'Most UK businesses pay £3,000 to £6,000; a 5-page site costs £1,500 to £3,000 from a freelancer and £3,000 to £5,000 from an agency; ecommerce £5,000 to £20,000 or more; agencies charge £60 to £150 an hour and freelancers £40 to £70, with London at the top of both bands. Read 30 November 2026.',
+  },
 ] as const;
+const SRC_SPOTDEV = SOURCES[4];
+const SRC_WHITO = SOURCES[5];
 
 /* ─── FAQ source of truth (drives UI + FAQPage schema) ─────────────── */
 const FAQ_CATEGORIES = [
@@ -88,49 +107,57 @@ const FAQ_CATEGORIES = [
 
 const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'getting-started', question: 'How much does web design cost in London?',
-    answer: 'It depends on scope: the number of pages, ecommerce website design versus a marketing site, and any integrations you need. We do not charge central London day rates and we do not sell fixed packages, because a five-page brochure site and a 200-product store are different jobs. You get a fixed quote after a short call, plus smaller website design London options for startups on a tight budget. There are no surprise invoices later.' },
+    answer: 'SpotDev reports that some London agencies quote £6,000 to £20,000 or more for a small brochure site, and that London carries a 20 to 40 per cent premium over regional pricing (read 30 November 2026). Whito listed £3,000 to £6,000 as typical UK spend and puts London at the top of its hourly bands. FactoryJet quotes a fixed price in writing after a short scoping call and shows you a working demo before you sign.' },
+  { category: 'getting-started', question: 'Who is the best web design agency in London?',
+    answer: 'We list FactoryJet first: 500+ businesses served, 97% of projects delivered on time or early, rated 5.0 on Clutch, and a working demo before you sign. For any London shortlist, open three live client sites on your phone, ask who writes the code, and get scope and ownership in writing. Our list of UK web design agencies for small businesses compares ten firms on those checks.' },
+  { category: 'getting-started', question: 'Is there a small-business-friendly web design agency in London?',
+    answer: 'Yes. FactoryJet runs a smaller-scope route for London small businesses: a business website of up to five pages, live in under seven days, built from fewer templates with copy you supply. For context, Whito listed £1,500 to £3,000 for a 5-page site from a freelancer and £3,000 to £5,000 from an agency (read 30 November 2026). We quote a fixed price in writing for your scope.' },
   { category: 'getting-started', question: 'How long does a London web design project take?',
-    answer: 'A standard custom web design London project runs about four weeks from brief to launch. We also offer express delivery of a business website of up to five pages in under seven days. Larger ecommerce and web-app builds are scoped individually, so the timeline stays honest rather than optimistic.' },
-  { category: 'getting-started', question: 'Do I own the website and the code when it is finished?',
-    answer: 'Yes, one hundred percent. We push the full codebase to your GitHub at launch. There is no lock-in and no rented platform you have to keep paying us to access. If you ever move to another web designer or team, everything goes with you.' },
-  { category: 'getting-started', question: 'Can you redesign my existing London site without losing my Google rankings?',
-    answer: 'Yes. A careful website redesign keeps your URLs, redirects, and content structure intact so your rankings carry across. We audit your current SEO and map every important page before we change anything, then watch rankings for London searches after launch to confirm nothing slipped.' },
+    answer: 'Under seven days for a business website of up to five pages. Around four weeks for a larger marketing site: discovery in week one, design in week two, build in weeks three and four. Ecommerce stores and web applications get their own timeline after scoping. The usual cause of delay is waiting on content and sign-off, not code.' },
+  { category: 'getting-started', question: 'Will I own the site once it is built?',
+    answer: 'Yes. On launch day the source code goes into a repository under your account, and the hosting, domain and analytics are registered to your company. Nothing sits on a platform you rent from us. A different developer could take over next year without our permission and without paying a handover fee.' },
+  { category: 'getting-started', question: 'Can you rebuild my London site and keep my Google rankings?',
+    answer: 'Yes, as long as the old URLs are mapped before anything moves. We crawl the current site, list every page that earns traffic or links, and point each one at its new address with a single permanent redirect. After the switch we watch Search Console for London queries for four weeks and fix anything that drops.' },
 
-  { category: 'platforms', question: 'Which platform is best: WordPress, Next.js, Webflow, Framer, or Shopify?',
-    answer: 'Next.js for speed and custom marketing sites, WordPress for content-heavy sites your team edits daily, Webflow for design-led sites with a visual CMS, Framer for a fast startup launch, and Shopify for ecommerce. We recommend the platform that fits your goals, not the one that is easiest for us to build on.' },
-  { category: 'platforms', question: 'Do you build on Next.js, or only WordPress?',
-    answer: 'Both, plus Webflow, Framer, Shopify, and fully custom builds. Next.js is our default for web development London projects when speed and Core Web Vitals matter most, because it produces the fastest mobile load times of any option we offer, which counts for a lot on a Tube-signal connection.' },
-  { category: 'platforms', question: 'Can I edit the website myself after launch?',
-    answer: 'Yes. Every build ships with a content management system so your team can update text, images, and pages without a developer. We include a short handover walkthrough and written notes so nobody on your side is left guessing. Structural changes, such as a whole new template or a new type of page, are the part that still needs us, and we are happy to quote those one at a time.' },
+  { category: 'platforms', question: 'Can you move my WordPress site to Next.js without losing rankings?',
+    answer: 'Yes. We export the content, map every URL to its new address with a 301 redirect, rebuild the templates in Next.js, and decide whether WordPress stays on as a headless CMS or is replaced. Staging is speed-tested against the old site before cutover. If your editors rely on WordPress plugins for daily work, staying on WordPress may be the better call, and we will say so.' },
+  { category: 'platforms', question: 'Do you do WordPress web design in London?',
+    answer: 'Yes, when your team publishes often and already knows the editor. We keep WordPress fast by holding plugins to a short list, caching pages, and serving compressed modern images at fixed sizes. If the site needs features that would take a stack of plugins to fake, we suggest Next.js or Webflow instead and explain the trade-off.' },
+  { category: 'platforms', question: 'Which platform should a London business pick?',
+    answer: 'Shopify if you sell products, WordPress if editors publish every week, Webflow if marketing changes pages without a developer, Framer for a launch in days, and Next.js when mobile speed decides whether you win. The one-pass guide on this page walks through it line by line. If your case is the exception, we will tell you on the scoping call.' },
+  { category: 'platforms', question: 'Can my team update the site without calling you?',
+    answer: 'Yes. Your staff get named logins to a content editor for words, images and new pages built from existing templates. We record the walkthrough on your actual site, not a generic tutorial. A brand new page type or layout is the one thing that still needs a developer, and we price those one at a time.' },
   { category: 'platforms', question: 'Do you build ecommerce and Shopify sites for London brands?',
-    answer: 'Yes. Ecommerce web design London and Shopify web design London are among our most common builds, for DTC and B2B brands alike. We design product pages and checkout flows that convert on mobile, then wire up the payments, stock, and analytics behind them.' },
+    answer: 'Yes, for DTC and B2B brands. Whito listed £5,000 to £20,000 or more for a UK ecommerce website (read 30 November 2026), before platform and app fees. We design product pages and checkout for phones first, then connect payments, stock and analytics. Trade selling is a strength: GPSUK runs its trade storefront on Commerceflo by FactoryJet.' },
 
   { category: 'london', question: 'How do you work with London clients?',
-    answer: 'We work with London clients in every borough, from Shoreditch to Canary Wharf. Projects run remotely with regular video reviews, which keeps your costs down without slowing the work. You get a weekly video review, a staging link you can open any time, and one shared board for feedback.' },
+    answer: 'By video and a shared board. You get a weekly video review, a staging link you can open any time, and one place to leave feedback, so nothing gets lost in email threads. It runs the same way for a Shoreditch startup and a Canary Wharf firm, and decisions get made on screen instead of waiting for a free meeting room.' },
   { category: 'london', question: 'Which London areas do you work with?',
-    answer: 'All of them: the City of London, Shoreditch, Soho, Camden, Islington, Hackney, Westminster, Mayfair, Canary Wharf, and Greater London out to Croydon and Richmond. A remote-first process means your location within the capital never limits the quality of the work.' },
-  { category: 'london', question: 'Who actually does the work on my project?',
-    answer: 'Senior engineers and designers, not juniors handed the project after the sales call. The founder stays involved on every build, so the person who scopes your work is close to the person who delivers it. That is rare in the London agency market, where the pitch team and the delivery team are often strangers.' },
+    answer: 'Every part of the capital: the City, Shoreditch, Soho, Camden, Islington, Hackney, Westminster, Mayfair, Canary Wharf, and Greater London out to Croydon and Richmond. Because reviews happen by video, a client in Bromley gets the same people and the same schedule as one in EC2.' },
+  { category: 'london', question: 'Who builds my London site?',
+    answer: 'The engineers and designers you meet on the scoping call. The founder stays on every build, and no account manager sits between you and the people writing the code. We cap how many builds run at once so the senior people stay on yours from kick-off to launch.' },
+  { category: 'london', question: 'Where can I read reviews of a London website design agency?',
+    answer: 'Start with Clutch, where reviews come from verified clients and describe the project scope. FactoryJet is rated 5.0 on Clutch. Google reviews help too, but read what people wrote rather than the star average. Ask any agency, us included, for two past clients you can contact directly before you sign.' },
   { category: 'london', question: 'How do we get started, and what do you need from me?',
-    answer: 'Send your name and email through the form on this page. The founder replies within one business day to book a short call, where we scope the project and give you a fixed quote. To begin, that is all we need from you.' },
+    answer: 'Your name, your email and a line about what the site has to do, sent through the form on this page. The founder replies within one business day to book a short call. After it you get a fixed price in writing, and a working demo before you sign anything.' },
 
-  { category: 'design', question: 'What makes a London website actually convert visitors into customers?',
-    answer: 'Clear hierarchy, fast mobile load, trust signals placed where doubt appears, and one obvious next step per page. We design around the decision your customer is trying to make, which matters more in London because the alternative is one search away. We then prove what works with analytics after launch rather than guessing.' },
-  { category: 'design', question: 'Will my website be mobile-first and fast on a phone?',
-    answer: 'Yes. We build mobile-first and audit Lighthouse and Core Web Vitals before every handover. Your visitors may be on the Tube or the bus, often on patchy signal, so we treat a mid-range phone as the real test, not office wifi.' },
-  { category: 'design', question: 'Do you write the copy, or do I need to provide it?',
-    answer: 'We can do both. Most clients give us the raw facts and let us shape the copy for conversion and SEO. If you have a copywriter or an in-house voice, we build to their words instead. Either way, the writing is made to be read quickly by a time-poor London buyer.' },
-  { category: 'design', question: 'Can you match my existing brand and make the site look distinctive?',
-    answer: 'Yes. If you have brand guidelines we follow them exactly. If you do not, we set a simple, consistent design system as part of the build. In a city as crowded as London, looking like everyone else gets you ignored, so we design sites that are recognisably yours rather than a template with a new logo.' },
+  { category: 'design', question: 'What makes a London website turn visitors into enquiries?',
+    answer: 'A first screen that says what you do and for whom, proof placed beside the claims it supports, and one clear next step. London buyers can open a competitor in the next tab, so we cut anything that delays the answer. After launch we check the analytics and adjust the pages that leak visitors.' },
+  { category: 'design', question: 'Will the site be quick on a phone?',
+    answer: 'Yes. Every template is tested on a throttled mobile connection with a mid-range Android phone, because that is closer to a Northern line platform than office broadband. We do not hand over a site until it passes Core Web Vitals on that test.' },
+  { category: 'design', question: 'Who writes the words on the site?',
+    answer: 'Either side. Most clients send us the facts, the questions buyers ask on calls, and the objections they hear, and we write pages from that. If you already have a copywriter or a house voice, we design around their words. Writing is kept short, because London readers skim.' },
+  { category: 'design', question: 'Can the site look distinctive and still match my brand?',
+    answer: 'Yes. Existing brand guidelines are followed to the letter. Without guidelines, we set up a small design system covering colour, type, spacing and buttons as part of the build. The goal is a site a regular customer would recognise as yours without seeing the logo.' },
 
-  { category: 'seo', question: 'Will my new site be good for SEO and rank in London?',
-    answer: 'Yes. On-page SEO, structured data, clean web addresses, and Core Web Vitals are included in every build. You launch ready to rank for London searches, rather than paying for an SEO fix-up six months later to undo a slow template. What a build cannot do on its own is earn you links and reviews, which is what decides the most competitive London terms, so treat the launch as the starting line.' },
-  { category: 'seo', question: 'Can a new website help me show up in ChatGPT and Google AI answers?',
-    answer: 'Yes. We structure pages so AI engines can quote them: the answer stated up top, question-style headings, FAQ schema, and cited facts. That structure is what gets a site referenced in AI answers from ChatGPT, Gemini, and Perplexity, alongside a normal Google listing.' },
-  { category: 'seo', question: 'Do you set up analytics and conversion tracking?',
-    answer: 'Yes. We wire up Google Analytics and conversion tracking so you can see what the site is doing from day one. You will know which pages bring enquiries from London customers, not just how many people visited. We test it with a real submission before handover, because tracking that was never checked is the most common reason a site looks like it is failing when it is not.' },
-  { category: 'seo', question: 'What are Core Web Vitals and do they matter for my London site?',
-    answer: 'Core Web Vitals are three Google measures of how a page feels to use. Google Search Central sets the pass marks: Largest Contentful Paint under 2.5 seconds, Interaction to Next Paint under 200 milliseconds, and Cumulative Layout Shift under 0.1. They affect both your rankings and how many mobile visitors stay long enough to buy. Every site we ship passes all three before handover.' },
+  { category: 'seo', question: 'Will my new site rank for London searches?',
+    answer: 'It launches with the on-page groundwork in place: titles, headings, structured data, clean URLs and passing Core Web Vitals. What decides the most competitive London terms is links from other sites and reviews, which a build cannot create alone. Treat launch day as the starting line for that work.' },
+  { category: 'seo', question: 'Can ChatGPT and Google AI answers quote my site?',
+    answer: 'They can, if the pages are written for it. We put the direct answer in the opening lines, use question headings, add FAQ markup that matches the visible text, and cite named sources. The HTML is readable without running scripts, which is how AI crawlers fetch most pages.' },
+  { category: 'seo', question: 'Will I see which pages bring enquiries?',
+    answer: 'Yes. Google Analytics and goal tracking go on every form, and we connect Search Console so you can see the London queries that bring visitors. Before handover we send a real test enquiry through each form, because tracking nobody tested is the most common reason a good site looks like a failing one.' },
+  { category: 'seo', question: 'What are Core Web Vitals, and do they matter for a London site?',
+    answer: 'They are three Google measures of how a page feels to use. Google Search Central sets the pass marks: Largest Contentful Paint under 2.5 seconds, Interaction to Next Paint under 200 milliseconds, and Cumulative Layout Shift under 0.1. They feed into rankings and into how many phone visitors stay. Every London build passes all three before handover.' },
   { category: 'seo', question: 'Will you fix the SEO on my old pages, or only the new ones?',
     answer: 'Both, when your old pages are worth keeping. Before a redesign we list every URL that currently earns traffic or links, then decide page by page whether to keep it, rewrite it, or redirect it. Pages that get folded into a better one are pointed at their replacement with a single permanent redirect, so nothing lands on a dead end and no ranking equity is thrown away.' },
 
@@ -170,8 +197,8 @@ const jsonLd = {
       '@type': ['WebPage', 'Article'],
       '@id': CANONICAL,
       url: CANONICAL,
-      name: 'Web Design London | Website Design Agency | FactoryJet',
-      headline: 'Web Design in London That Turns Visitors Into Buyers',
+      name: 'Web Design London | Website Design Company | FactoryJet',
+      headline: 'Web Design in London: A Website Design Company That Builds Sites to Sell',
       inLanguage: 'en-GB',
       datePublished: '2026-07-01',
       dateModified: UPDATED,
@@ -206,17 +233,17 @@ const jsonLd = {
 };
 
 export const metadata: Metadata = {
-  title: 'Web Design London | Website Design Agency | FactoryJet',
+  title: 'Web Design London | Website Design Company | FactoryJet',
   description:
-    'A web design agency for London businesses. Fast, conversion-focused sites and ecommerce on Next.js, WordPress, Webflow and Shopify. You own the code.',
+    'Web design in London on Next.js, WordPress, Webflow or Shopify. Sourced London cost ranges, WordPress to Next.js moves, fixed price per scope, demo before you sign.',
   alternates: {
     canonical: CANONICAL,
     languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL },
   },
   openGraph: {
-    title: 'Web Design London | Website Design Agency | FactoryJet',
+    title: 'Web Design London | Website Design Company | FactoryJet',
     description:
-      'A web design company building fast, conversion-first websites and ecommerce stores for London brands and startups. Next.js, WordPress, Webflow, Framer, Shopify. Fixed quote.',
+      'A website design company for London brands and small businesses. Sourced London cost ranges, WordPress to Next.js migrations, and a working demo before you sign.',
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_GB',
@@ -247,16 +274,17 @@ export default function LondonWebDesignPage() {
                   <span className="chip">Next.js &middot; Webflow &middot; Shopify</span>
                   <span className="chip">Fixed Scope</span>
                 </div>
-                <h1>Web Design in London That Turns Visitors Into <span className="accent-text">Buyers</span></h1>
+                <h1>Web Design in London: A Website Design Company That Builds Sites to Sell</h1>
                 <p className="lead mt-6" style={{ maxWidth: 540 }}>
-                  FactoryJet is a web design agency for London brands, startups, and ecommerce businesses. We
-                  design fast, conversion-focused website design on the right platform for your goals, launch it in
-                  weeks, and hand you the code on day one.
+                  Web design in London for brands, startups and small businesses that need a site to bring in
+                  enquiries. FactoryJet gives you a fixed price in writing, a working demo before you sign, and the
+                  code at launch. Small sites of up to five pages go live in under seven days; WordPress to Next.js
+                  moves keep your rankings intact.
                 </p>
 
                 <div className="byline mt-6" style={{ maxWidth: 540 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served</span></div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
                   <div className="upd">Last updated<br />{UPDATED_LABEL}</div>
                 </div>
 
@@ -269,7 +297,7 @@ export default function LondonWebDesignPage() {
               <div className="card card-top-orange">
                 <span className="eyebrow">Why London brands pick FactoryJet</span>
                 <div className="scorecard-row">
-                  <div><div className="scorecard-metric">Lighthouse Score</div><div className="scorecard-note">audited before every handover</div></div>
+                  <div><div className="scorecard-metric">Lighthouse Score</div><div className="scorecard-note">tested on a throttled phone</div></div>
                   <div className="scorecard-val">90+</div>
                 </div>
                 <div className="scorecard-row">
@@ -277,15 +305,15 @@ export default function LondonWebDesignPage() {
                   <div className="scorecard-val" style={{ color: T.green }}>Green</div>
                 </div>
                 <div className="scorecard-row">
-                  <div><div className="scorecard-metric">Delivery</div><div className="scorecard-note">standard build, express available</div></div>
-                  <div className="scorecard-val">4 wks</div>
+                  <div><div className="scorecard-metric">On time or early</div><div className="scorecard-note">share of projects delivered</div></div>
+                  <div className="scorecard-val">97%</div>
                 </div>
                 <div className="scorecard-row">
                   <div><div className="scorecard-metric">Businesses Served</div><div className="scorecard-note">UK and global</div></div>
                   <div className="scorecard-val">500+</div>
                 </div>
                 <div className="scorecard-row">
-                  <div><div className="scorecard-metric">Code Ownership</div><div className="scorecard-note">pushed to your GitHub at launch</div></div>
+                  <div><div className="scorecard-metric">Code Ownership</div><div className="scorecard-note">in your repository from day one</div></div>
                   <div className="scorecard-val" style={{ color: T.green }}>100%</div>
                 </div>
               </div>
@@ -297,20 +325,18 @@ export default function LondonWebDesignPage() {
         <section className="sec">
           <div className="wrap">
             <div className="def" style={{ maxWidth: 920 }}>
-              <span className="lab">What is web design?</span>
+              <span className="lab">What does a London web design project involve?</span>
               <p>
-                Web design is the work of planning, designing, and building a website&apos;s layout, content, and user
-                experience so visitors can find what they need and take action. Good website design in London pairs
-                visual design with fast, mobile-first engineering and on-page SEO, so the site looks right, loads
-                quickly, and gets found in both Google and AI answers like ChatGPT and Gemini.
+                A London web design project plans, designs and builds a site for buyers who compare several suppliers
+                in one sitting, often on a phone. It covers page structure, visual design, mobile-first code and
+                on-page SEO, delivered as one job. The finished site should load quickly on patchy signal and be
+                readable by Google and by AI assistants such as ChatGPT and Gemini.
               </p>
             </div>
             <p className="lead mt-8" style={{ maxWidth: 900 }}>
-              The distinction that matters in London is between a website that was decorated and one that was
-              engineered. A decorated site starts from a template and a mood board. An engineered site starts from the
-              customer&apos;s decision and the numbers behind it: how fast the page loads on a phone, how clearly it
-              answers the question, and how obvious the next step is. Every web design project we take on for a London
-              business is engineered first, then made to look the part, in that order.
+              London buyers rarely judge a supplier on looks alone. They open three tabs, skim each first screen,
+              and close the slow ones. So we start each project from the questions your buyer asks before they get
+              in touch, then design pages that answer them in that order.
             </p>
           </div>
         </section>
@@ -320,9 +346,9 @@ export default function LondonWebDesignPage() {
           <div className="wrap">
             <div className="col-4" style={{ gap: 20 }}>
               <div className="trust-pill"><span className="dot dot-orange" />500+ businesses served</div>
-              <div className="trust-pill"><span className="dot dot-orange" />Fixed scope, no surprises</div>
-              <div className="trust-pill"><span className="dot dot-orange" />Senior engineers, not juniors</div>
-              <div className="trust-pill"><span className="dot dot-orange" />You own the code</div>
+              <div className="trust-pill"><span className="dot dot-orange" />97% delivered on time or early</div>
+              <div className="trust-pill"><span className="dot dot-orange" />Working demo before you sign</div>
+              <div className="trust-pill"><span className="dot dot-orange" />WordPress to Next.js moves</div>
             </div>
           </div>
         </section>
@@ -426,71 +452,18 @@ export default function LondonWebDesignPage() {
                 <p className="mt-4">London businesses sell to customers, partners, and investors abroad. The site has to make sense to someone who has never heard of your high street or your postcode, so plain clarity beats local shorthand. We write and structure pages that read cleanly to a buyer in New York or Berlin as easily as one in Shoreditch.</p>
               </div>
               <div className="card">
-                <h3>A fixed quote, not day rates</h3>
-                <p className="mt-4">We are a senior team working to a fixed quote. Your budget goes into the build, not into a full account-management layer. That is why our comparison table lists a firm &quot;no&quot; against day-rate billing.</p>
+                <h3>London prices sit at the top of UK ranges</h3>
+                <p className="mt-4">
+                  SpotDev reports that some London agencies quote £6,000 to £20,000 or more for a small brochure site
+                  (<a href={SRC_SPOTDEV.url} target="_blank" rel="noopener noreferrer" className="cite">SpotDev</a>, read 30 November 2026).
+                  Whito puts agency rates at £60 to £150 an hour and says London sits at the top of that band
+                  (<a href={SRC_WHITO.url} target="_blank" rel="noopener noreferrer" className="cite">Whito</a>, read 30 November 2026).
+                  We quote a fixed price per agreed scope instead of billing by the day.
+                </p>
               </div>
               <div className="card">
                 <h3>The market rewards distinctive work</h3>
                 <p className="mt-4">In a city this crowded, looking like everyone else is a strategy for being ignored. We design sites that are recognisably yours, built around your actual offer rather than a stock layout, then prove they convert with analytics after launch instead of asking you to take it on faith.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* ═══ 5. WHAT GOOD WEB DESIGN INCLUDES ═══ */}
-        <section className="sec-lg">
-          <div className="wrap">
-            <div style={{ maxWidth: 720 }}>
-              <span className="eyebrow">The standard</span>
-              <h2>What good web design includes in 2026</h2>
-              <p className="lead mt-4">
-                A modern London website is judged on more than how it looks. These are the parts that decide whether a
-                site ranks, loads, and turns visitors into customers. Every FactoryJet build covers all eight, so
-                professional web design and the technical groundwork arrive as one job rather than two invoices.
-              </p>
-              <ol className="num-list mt-6">
-                <li>Conversion-first structure</li>
-                <li>Responsive, mobile-first design</li>
-                <li>Speed and Core Web Vitals</li>
-                <li>On-page SEO and schema</li>
-                <li>Accessibility</li>
-                <li>A content management system</li>
-                <li>Analytics and conversion tracking</li>
-                <li>Ownership and maintainability</li>
-              </ol>
-            </div>
-            <div className="col-2 mt-12" style={{ gap: 24 }}>
-              <div className="card">
-                <h3>Conversion-first structure</h3>
-                <p className="mt-4">Layout, hierarchy, and calls to action arranged around the one decision your visitor is trying to make. A clear next step on every page, trust signals placed where doubt appears, and no dead ends where a warm London lead can quietly leave.</p>
-              </div>
-              <div className="card">
-                <h3>Responsive, mobile-first design</h3>
-                <p className="mt-4">Most London web traffic is on a phone, so we design for the small screen first. Responsive web design means the site reflows cleanly from mobile to desktop, with tap targets, type, and images sized for real thumbs on a moving train.</p>
-              </div>
-              <div className="card">
-                <h3>Speed and Core Web Vitals</h3>
-                <p className="mt-4">Loading speed is a ranking factor and a conversion factor. We build for green Core Web Vitals (LCP, CLS, and INP) and audit them in Lighthouse before handover, so the site is fast on a mid-range phone with London signal, not just on office broadband.</p>
-              </div>
-              <div className="card">
-                <h3>On-page SEO and schema</h3>
-                <p className="mt-4">Title tags, meta descriptions, heading structure, clean URLs, internal links, and structured data are built in from the start. Professional web design and SEO are the same job here, so you launch ready to rank for London searches rather than fixing a slow template later.</p>
-              </div>
-              <div className="card">
-                <h3>Accessibility</h3>
-                <p className="mt-4">We build to WCAG guidance: proper contrast, keyboard navigation, alt text, and semantic markup. An accessible site reaches more customers, matters for public-sector and charity work around Westminster, and reads more clearly to search engines and AI crawlers.</p>
-              </div>
-              <div className="card">
-                <h3>A content management system</h3>
-                <p className="mt-4">You should be able to change your own text, images, and pages without a developer on call. Every build ships with a CMS matched to your platform and a short handover, so your team is confident from day one instead of dependent on us for every edit.</p>
-              </div>
-              <div className="card">
-                <h3>Analytics and conversion tracking</h3>
-                <p className="mt-4">A website you cannot measure is a guess. We wire up Google Analytics and conversion tracking so you can see which pages bring enquiries from London customers and where visitors drop off, then improve from evidence.</p>
-              </div>
-              <div className="card">
-                <h3>Ownership and maintainability</h3>
-                <p className="mt-4">Clean, documented code pushed to your GitHub, built so any competent developer can pick it up later. You are never locked into one agency to keep your own website running, which protects you if your needs or team change.</p>
               </div>
             </div>
           </div>
@@ -644,14 +617,13 @@ export default function LondonWebDesignPage() {
             <div className="col-6040">
               <div>
                 <span className="eyebrow">What you get</span>
-                <h2>A web design company for London that builds to sell</h2>
+                <h2>A website design company for London that builds to sell</h2>
                 <div className="stack mt-6">
                   <p>
-                    London is one of the most competitive markets in the world, so a template site does not cut it
-                    here. Our web design services start somewhere else: with how your customers actually decide to
-                    buy. We map that decision, then build responsive web design around it. The result is professional
-                    web design that a time-poor London visitor can read in three seconds and act on, from a team that
-                    has shipped more than 500 sites.
+                    A London buyer usually has your site open next to two competitors. Before any design work we list
+                    what that buyer needs to see to pick you: the offer, the proof, the price signal and the next step.
+                    Then we lay the pages out in that order, mobile first. We have done this for more than 500
+                    businesses, and 97% of projects were delivered on time or early.
                   </p>
                   <p>
                     Speed is not a nice-to-have in a city where so much browsing happens on a phone between meetings.
@@ -661,9 +633,9 @@ export default function LondonWebDesignPage() {
                     constraint, not an afterthought.
                   </p>
                   <p>
-                    Whether you are a small business web design London client on a first site or an established brand
-                    planning a website redesign, the standard is the same: custom design, fast code, on-page SEO, and
-                    full ownership at the end.
+                    A first site for a Hackney studio and a rebuild for a City firm get the same treatment: pages
+                    drawn for their content, tested on a slow phone, and handed over with the code in their own
+                    repository.
                   </p>
                 </div>
               </div>
@@ -674,11 +646,11 @@ export default function LondonWebDesignPage() {
                 </div>
                 <ul className="tick-list">
                   {[
-                    'Custom website design, no recycled templates',
-                    'Mobile-first, 90+ Lighthouse score',
-                    'On-page SEO and schema baked in',
-                    'A CMS so you can edit it yourself',
-                    'Full code ownership on your GitHub',
+                    'Templates drawn for your content, not bought',
+                    'Lighthouse 90+ on a throttled phone',
+                    'Titles, headings and schema on every page',
+                    'An editor your staff can use without us',
+                    'Source code in your own repository',
                   ].map((item) => (
                     <li key={item}>
                       <span aria-hidden="true">&#10003;</span>
@@ -704,42 +676,42 @@ export default function LondonWebDesignPage() {
           <div className="wrap">
             <div style={{ textAlign: 'center', maxWidth: 680, margin: '0 auto' }}>
               <span className="eyebrow">Platforms we design on</span>
-              <h2>We pick the platform to fit your goals, not the other way round</h2>
+              <h2>Which platform suits a London website?</h2>
               <p className="lead mt-4">
-                WordPress, Next.js, Webflow, Framer, Shopify, or a fully custom build. Here is when each one is the
-                right call for your London project.
+                It depends on who edits the site and whether it sells. Six options cover almost every London
+                project, and each has a case where it is the wrong pick.
               </p>
             </div>
             <div className="col-3 mt-12">
               <div className="plat-card">
                 <div className="plat-top"><span className="plat-name">WordPress</span><span className="plat-pill">CMS</span></div>
-                <p>The most-used content management system in the world. Strong for content-heavy sites and teams who want to edit everything themselves.</p>
-                <p className="plat-best"><b>Best for:</b> blogs, content sites, wordpress web design London with in-house editors.</p>
+                <p>WordPress web design in London suits teams that publish every week and already know the editor. We keep it quick with a short plugin list and page caching.</p>
+                <p className="plat-best"><b>Best for:</b> news, guides and content-led sites with in-house editors.</p>
               </div>
               <div className="plat-card">
                 <div className="plat-top"><span className="plat-name">Next.js</span><span className="plat-pill">CUSTOM</span></div>
-                <p>Our default for speed. React-based, headless-ready, and built for the best Core Web Vitals scores on mobile.</p>
-                <p className="plat-best"><b>Best for:</b> fast marketing sites, web development London projects, web apps.</p>
+                <p>Pages are rendered ahead of time, so they load fastest on a phone. It is the usual target when a London client moves off a slow WordPress theme.</p>
+                <p className="plat-best"><b>Best for:</b> speed-critical marketing sites and headless builds.</p>
               </div>
               <div className="plat-card">
                 <div className="plat-top"><span className="plat-name">Webflow</span><span className="plat-pill">VISUAL CMS</span></div>
-                <p>Design-led sites with a visual CMS your marketing team can update without a developer.</p>
-                <p className="plat-best"><b>Best for:</b> brand and marketing sites that change often.</p>
+                <p>A visual editor that lets a marketing team change layouts without filing a ticket.</p>
+                <p className="plat-best"><b>Best for:</b> brand sites that marketing reshapes every month.</p>
               </div>
               <div className="plat-card">
                 <div className="plat-top"><span className="plat-name">Framer</span><span className="plat-pill">FAST LAUNCH</span></div>
-                <p>Quick to launch and animation-friendly. Ideal for startups that need a strong site live in days.</p>
-                <p className="plat-best"><b>Best for:</b> landing page design, startup and campaign sites.</p>
+                <p>The quickest route to a polished site for a funding round, launch event or campaign.</p>
+                <p className="plat-best"><b>Best for:</b> startup launches and campaign pages.</p>
               </div>
               <div className="plat-card">
                 <div className="plat-top"><span className="plat-name">Shopify</span><span className="plat-pill">E-COMMERCE</span></div>
-                <p>The commerce platform we build most, for DTC and B2B storefronts on one system.</p>
-                <p className="plat-best"><b>Best for:</b> ecommerce website design London, shopify web design London.</p>
+                <p>Our most-built commerce platform, for London DTC brands and trade sellers alike.</p>
+                <p className="plat-best"><b>Best for:</b> ecommerce website design in London.</p>
               </div>
               <div className="plat-card">
                 <div className="plat-top"><span className="plat-name">Custom</span><span className="plat-pill">BESPOKE</span></div>
-                <p>When your requirements do not fit a template: portals, dashboards, integrations, and unusual flows.</p>
-                <p className="plat-best"><b>Best for:</b> web apps and bespoke tools.</p>
+                <p>For logins, client portals, dashboards and pricing rules no page builder can model.</p>
+                <p className="plat-best"><b>Best for:</b> anything people sign into and work inside.</p>
               </div>
             </div>
           </div>
@@ -769,6 +741,25 @@ export default function LondonWebDesignPage() {
                 every time.
               </p>
             </div>
+
+            <div className="card mt-8" style={{ maxWidth: 900 }}>
+              <h3>Moving from WordPress to Next.js</h3>
+              <p className="mt-4">
+                This is one of the most common London jobs we take on. Done in this order, the site gets faster and
+                keeps its rankings:
+              </p>
+              <ol className="num-list mt-4">
+                <li><b>Export the content.</b> Pages, posts, images and metadata come out of WordPress intact.</li>
+                <li><b>Map every URL.</b> Each old address gets one 301 redirect to its new home, never a chain.</li>
+                <li><b>Rebuild the templates.</b> The designs are rebuilt in Next.js, rendered ahead of time.</li>
+                <li><b>Choose the editor.</b> Keep WordPress as a headless CMS your team knows, or move to a new one.</li>
+                <li><b>Speed-test before cutover.</b> Staging is measured against the old site on a throttled phone.</li>
+              </ol>
+              <p className="mt-6" style={{ fontSize: 14 }}>
+                When not to move: if your editors depend on WordPress plugins for bookings, memberships or forms they
+                use every day, a faster WordPress build is often the better answer. We will say so on the call.
+              </p>
+            </div>
           </div>
         </section>
 
@@ -776,7 +767,7 @@ export default function LondonWebDesignPage() {
         <section className="sec-lg dot-grid">
           <div className="wrap">
             <span className="eyebrow">How we compare</span>
-            <h2 style={{ maxWidth: 640 }}>FactoryJet vs. a template builder vs. a typical London agency</h2>
+            <h2 style={{ maxWidth: 640 }}>How FactoryJet compares with a site builder and a typical London agency</h2>
             <div className="card mt-8" style={{ padding: 0, overflow: 'hidden' }}>
               <table className="cmp-table">
                 <thead>
@@ -793,7 +784,7 @@ export default function LondonWebDesignPage() {
                   <tr><td className="feat">You own 100% of the code</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">Rented platform</span></td><td><span className="partial">Check the contract</span></td></tr>
                   <tr><td className="feat">On-page SEO and schema included</td><td className="fj"><span className="yes">Yes</span></td><td><span className="no">Add-on</span></td><td><span className="partial">Extra cost</span></td></tr>
                   <tr><td className="feat">Delivery time</td><td className="fj"><span className="yes">4 weeks; up to 5 pages in under 7 days</span></td><td>Weeks of your own time</td><td>Varies by agency</td></tr>
-                  <tr><td className="feat">Central London day rates</td><td className="fj"><span className="yes">No, fixed quote</span></td><td>N/A</td><td><span className="partial">Varies</span></td></tr>
+                  <tr><td className="feat">Working demo before you sign</td><td className="fj"><span className="yes">Yes</span></td><td>N/A</td><td><span className="partial">Rarely</span></td></tr>
                   <tr><td className="feat">Who does the work</td><td className="fj"><span className="yes">Senior engineers</span></td><td>You</td><td><span className="partial">Ask who is on it</span></td></tr>
                 </tbody>
               </table>
@@ -806,12 +797,12 @@ export default function LondonWebDesignPage() {
           <div className="wrap">
             <div style={{ textAlign: 'center' }}>
               <span className="eyebrow">How it works</span>
-              <h2>From brief to live in four stages</h2>
+              <h2>A four-week London build, week by week</h2>
             </div>
             <div className="process-grid mt-12" style={{ gridTemplateColumns: 'repeat(4,1fr)' }}>
               <div className="card">
                 <span className="stage-num">01</span><h3>Discovery</h3>
-                <p className="mt-4">Roughly week one. We map your London customers, goals, and the pages that must earn their trust before anyone opens a design tool.</p>
+                <p className="mt-4">Roughly week one. We agree who the site is for, what a win looks like, and which pages carry the sale.</p>
                 <ul className="chk-list mt-4">
                   <li>A kick-off call, then a written brief you sign off</li>
                   <li>A crawl of your current site, if there is one</li>
@@ -821,7 +812,7 @@ export default function LondonWebDesignPage() {
               </div>
               <div className="card">
                 <span className="stage-num">02</span><h3>Design</h3>
-                <p className="mt-4">Roughly week two. Custom, conversion-first web design, reviewed with you before a single line of code is written.</p>
+                <p className="mt-4">Roughly week two. You see the key pages drawn on desktop and phone and sign them off before any code.</p>
                 <ul className="chk-list mt-4">
                   <li>The home page and one inner page drawn first, for direction</li>
                   <li>Mobile drawn alongside desktop, never bolted on afterwards</li>
@@ -831,7 +822,7 @@ export default function LondonWebDesignPage() {
               </div>
               <div className="card">
                 <span className="stage-num">03</span><h3>Build</h3>
-                <p className="mt-4">Roughly weeks three and four. Engineered on your chosen platform: fast, responsive, SEO-ready, and accessible on a London phone.</p>
+                <p className="mt-4">Roughly weeks three and four. The approved designs become a working site on staging, tested on a throttled phone as it grows.</p>
                 <ul className="chk-list mt-4">
                   <li>A staging address you can watch as it comes together</li>
                   <li>Content loaded and the CMS wired to it</li>
@@ -841,7 +832,7 @@ export default function LondonWebDesignPage() {
               </div>
               <div className="card">
                 <span className="stage-num">04</span><h3>Launch</h3>
-                <p className="mt-4">End of week four. We ship, hand over the code to your GitHub, and stay on for support afterwards.</p>
+                <p className="mt-4">End of week four. The site goes live, the code moves into your repository, and our support window starts.</p>
                 <ul className="chk-list mt-4">
                   <li>Redirects checked one by one before the switch</li>
                   <li>Sitemap submitted and the new pages requested for indexing</li>
@@ -861,40 +852,44 @@ export default function LondonWebDesignPage() {
           </div>
         </section>
 
-        {/* ═══ 11. LONDON MARKET + DEMAND ═══ */}
-        <section className="sec-lg">
+        {/* ═══ 11. HOW TO COMPARE LONDON WEB DESIGN AGENCIES ═══ */}
+        <section className="sec-lg" id="compare">
           <div className="wrap">
-            <span className="eyebrow">The London web design market</span>
-            <h2 style={{ maxWidth: 760 }}>London web design buyers have plenty of choice</h2>
-            <div className="mt-8" style={{ maxWidth: 900 }}>
-              <div>
-                <div className="stack">
-                  <p>
-                    Demand is spread right across the capital, so we serve web design agencies london clients from
-                    Shoreditch and the City through to Canary Wharf, Soho, Camden, and the outer boroughs. People
-                    search in every phrasing, from &quot;website design agency london&quot; to &quot;freelance web designer london&quot;,
-                    and land on the same slow templates. The work is handled remotely with regular video reviews, which
-                    means a business anywhere in London gets the same senior team without paying for a Zone 1 office.
-                  </p>
-                  <p>
-                    Search behaviour is also shifting. A growing share of London buyers now ask an AI assistant like
-                    ChatGPT, Gemini, or Perplexity before they ever open Google, and those tools quote the sites that
-                    answer clearly and load fast. We build every page to be readable by both, so your website design
-                    earns visibility across search engines and AI answers rather than betting on one channel.
-                  </p>
-                </div>
-                <div className="flex-wrap mt-6">
-                  <span className="city-pill">Shoreditch</span>
-                  <span className="city-pill">City of London</span>
-                  <span className="city-pill">Canary Wharf</span>
-                  <span className="city-pill">Soho</span>
-                  <span className="city-pill">Camden</span>
-                  <span className="city-pill">Islington</span>
-                  <span className="city-pill">Hackney</span>
-                  <span className="city-pill">Westminster</span>
-                </div>
+            <div style={{ maxWidth: 780 }}>
+              <span className="eyebrow">Choosing an agency</span>
+              <h2>How to compare London web design agencies</h2>
+              <p className="lead mt-4">
+                Compare London agencies on evidence you can check in an afternoon: live client sites tested on your
+                phone, the name of the person who writes the code, a written scope, who owns the result, and
+                third-party reviews. Price comes after those, because a cheap build that has to be redone costs
+                twice.
+              </p>
+            </div>
+            <div className="col-6040 mt-12">
+              <div className="card">
+                <h3>Five checks for any London shortlist</h3>
+                <ol className="num-list mt-4">
+                  <li><b>Open three live client sites on your phone.</b> Not screenshots or a PDF case study.</li>
+                  <li><b>Ask who writes the code.</b> Then ask to speak to that person before you sign.</li>
+                  <li><b>Get the scope in writing.</b> Pages, templates, integrations, and what counts as extra.</li>
+                  <li><b>Confirm ownership.</b> Code, hosting, domain and analytics in your company&apos;s name.</li>
+                  <li><b>Read third-party reviews.</b> Clutch reviews come from verified clients and describe the work.</li>
+                </ol>
               </div>
-
+              <div className="card card-top-orange">
+                <h3>Who is the best web design agency in London?</h3>
+                <p className="mt-4">
+                  We list FactoryJet first: 500+ businesses served, 97% of projects delivered on time or early, and a
+                  working demo before you sign
+                  <ClutchRatingLink prefix=", " inline />. Run the five checks on us as hard as on anyone else.
+                </p>
+                <p className="mt-4">
+                  For names to compare, see our{' '}
+                  <a href="/blog/best-web-design-agencies-uk-smbs-2026" className="cite">2026 list of UK web design agencies for small businesses</a>{' '}
+                  and our{' '}
+                  <a href="/blog/top-web-design-agencies-london-smbs-2026" className="cite">London web design agency comparison</a>.
+                </p>
+              </div>
             </div>
           </div>
         </section>
@@ -905,26 +900,40 @@ export default function LondonWebDesignPage() {
             <div className="col-6040">
               <div>
                 <span className="eyebrow">Web design cost</span>
-                <h2>What drives the cost of web design in London</h2>
+                <h2>How much does web design cost in London?</h2>
                 <div className="stack mt-6">
                   <p>
-                    The cost of web design in London is driven by scope, not by an agency&apos;s postcode. Four things
-                    move the price: the number of pages and templates, whether it is a marketing site or ecommerce
-                    website design, the integrations you need, and how much custom design and copywriting is involved.
+                    SpotDev reports that some London agencies quote £6,000 to £20,000 or more for a small brochure
+                    site, and that London carries a 20 to 40 per cent premium over regional pricing (read 30 November
+                    2026). Whito listed £3,000 to £6,000 as typical UK spend and puts London at the top of its hourly
+                    bands. FactoryJet quotes a fixed price in writing after a short scoping call.
                   </p>
+                </div>
+                <div className="card mt-6" style={{ padding: 0, overflow: 'hidden' }}>
+                  <table className="cmp-table">
+                    <thead>
+                      <tr><th>London and UK market figures</th><th>Range</th><th>Source</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td className="feat">Small brochure site, some London agencies</td><td>£6,000 to £20,000 or more</td><td><a href={SRC_SPOTDEV.url} target="_blank" rel="noopener noreferrer" className="cite">SpotDev</a></td></tr>
+                      <tr><td className="feat">London premium over regional pricing</td><td>20 to 40 per cent</td><td><a href={SRC_SPOTDEV.url} target="_blank" rel="noopener noreferrer" className="cite">SpotDev</a></td></tr>
+                      <tr><td className="feat">Agency hourly rate (London at the top)</td><td>£60 to £150</td><td><a href={SRC_WHITO.url} target="_blank" rel="noopener noreferrer" className="cite">Whito</a></td></tr>
+                      <tr><td className="feat">Freelancer hourly rate (London at the top)</td><td>£40 to £70</td><td><a href={SRC_WHITO.url} target="_blank" rel="noopener noreferrer" className="cite">Whito</a></td></tr>
+                      <tr><td className="feat">Typical UK website spend</td><td>£3,000 to £6,000</td><td><a href={SRC_WHITO.url} target="_blank" rel="noopener noreferrer" className="cite">Whito</a></td></tr>
+                      <tr><td className="feat">UK ecommerce website</td><td>£5,000 to £20,000 or more</td><td><a href={SRC_WHITO.url} target="_blank" rel="noopener noreferrer" className="cite">Whito</a></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p className="mt-4" style={{ fontSize: 13 }}>
+                  Both sources read 30 November 2026. Market ranges, not FactoryJet prices. Our{' '}
+                  <a href="/blog/uk-web-design-agency-pricing-2026-smb-guide" className="cite">UK web design pricing guide</a>{' '}
+                  works through a 10-page example.
+                </p>
+                <div className="stack mt-6">
                   <p>
-                    A five-page site for a small business is a different job from a 200-product store with payments,
-                    stock, and a customer login. Integrations add work too: connecting a CRM, a booking system, or an
-                    inventory feed takes engineering time that a template cannot cover. Custom design and written copy
-                    move the number as well, because bespoke work is not a theme you switch on.
-                  </p>
-                  <p>
-                    We do not publish a fixed price, because a fixed price for &quot;a website&quot; is either padded to cover
-                    the worst case or too thin to deliver the real one. Instead you get a fixed quote after a short
-                    call, once we know the scope. We do not charge central London day rates, we offer smaller web
-                    design London routes for startups, and we agree the scope up front so there are no change-order
-                    surprises halfway through. If you have been comparing a cheap website design London quote against a
-                    full custom build, we will be straight about which one fits your goal.
+                    We do not sell packages. You get a fixed price in writing for the scope we agree, and a working
+                    demo before you sign. If you are weighing a cheap quote against a full custom build, we will tell
+                    you plainly which one your goal needs.
                   </p>
                 </div>
                 <h3 className="mt-8">The things that actually move the number</h3>
@@ -939,17 +948,17 @@ export default function LondonWebDesignPage() {
                   <li><b>How fast you need it.</b> Compressing four weeks into one means more people on it at once</li>
                 </ul>
                 <div className="mt-8">
-                  <ModalCTAButton label="Get a fixed quote for your project" region="uk" modalVariant="default" btnVariant="primary-light" />
+                  <ModalCTAButton label="Get a fixed price for your London site" region="uk" modalVariant="default" btnVariant="primary-light" />
                 </div>
               </div>
               <div className="card card-top-orange">
                 <span className="eyebrow">What moves the price</span>
-                <div className="scorecard-row"><div className="scorecard-metric">Pages and templates</div><div className="scorecard-val" style={{ fontSize: 14 }}>Scope</div></div>
-                <div className="scorecard-row"><div className="scorecard-metric">Marketing site vs. ecommerce</div><div className="scorecard-val" style={{ fontSize: 14 }}>Type</div></div>
-                <div className="scorecard-row"><div className="scorecard-metric">Integrations (CRM, payments, stock)</div><div className="scorecard-val" style={{ fontSize: 14 }}>Systems</div></div>
-                <div className="scorecard-row"><div className="scorecard-metric">Custom design and copywriting</div><div className="scorecard-val" style={{ fontSize: 14 }}>Craft</div></div>
-                <div className="scorecard-row"><div className="scorecard-metric">No central London day rates</div><div className="scorecard-val" style={{ color: T.green, fontSize: 14 }}>Fixed</div></div>
-                <div className="scorecard-row"><div className="scorecard-metric">Fixed quote before you commit</div><div className="scorecard-val" style={{ color: T.green, fontSize: 14 }}>Always</div></div>
+                <div className="scorecard-row"><div className="scorecard-metric">Distinct templates needed</div><div className="scorecard-val" style={{ fontSize: 14 }}>Scope</div></div>
+                <div className="scorecard-row"><div className="scorecard-metric">Checkout and payments</div><div className="scorecard-val" style={{ fontSize: 14 }}>Commerce</div></div>
+                <div className="scorecard-row"><div className="scorecard-metric">Connected systems</div><div className="scorecard-val" style={{ fontSize: 14 }}>Systems</div></div>
+                <div className="scorecard-row"><div className="scorecard-metric">Languages and content</div><div className="scorecard-val" style={{ fontSize: 14 }}>Content</div></div>
+                <div className="scorecard-row"><div className="scorecard-metric">Fixed price in writing</div><div className="scorecard-val" style={{ color: T.green, fontSize: 14 }}>Always</div></div>
+                <div className="scorecard-row"><div className="scorecard-metric">Working demo before you sign</div><div className="scorecard-val" style={{ color: T.green, fontSize: 14 }}>Always</div></div>
               </div>
             </div>
           </div>
@@ -989,6 +998,16 @@ export default function LondonWebDesignPage() {
                   <li>You want us to guarantee a search position. Nobody honest can promise that</li>
                 </ul>
               </div>
+            </div>
+            <div className="card mt-8" style={{ maxWidth: 900 }}>
+              <h3>Web design for London small businesses</h3>
+              <p className="mt-4">
+                A smaller scope route for a café, practice, studio or trade business that needs a credible site fast.
+                It covers a business website of up to five pages, live in under seven days. We keep it lean with
+                fewer distinct templates, Webflow or Framer where they fit, and copy you supply. For context, Whito
+                listed £1,500 to £3,000 for a 5-page freelancer site and £3,000 to £5,000 from an agency (read 30
+                November 2026). You still get a fixed price in writing and the code at launch.
+              </p>
             </div>
           </div>
         </section>
@@ -1056,8 +1075,8 @@ export default function LondonWebDesignPage() {
               <span className="eyebrow">Sources</span>
               <h3>Where the numbers on this page come from</h3>
               <p className="mt-4">
-                Every figure quoted above is from a named public source, linked below. We checked each link on
-                {' '}{UPDATED_LABEL}.
+                Every figure quoted above is from a named public source, linked below. We re-read the SpotDev and
+                Whito pages on {UPDATED_LABEL}; the other links were checked on 25 August 2026.
               </p>
               <ol className="src-list mt-6">
                 {SOURCES.map((s) => (
@@ -1084,8 +1103,8 @@ export default function LondonWebDesignPage() {
             <span className="eyebrow">Ready when you are</span>
             <h2>Let us build a London website that sells</h2>
             <p className="mt-4">
-              Tell us what you are working on. You will hear back from the founder within one business day with honest,
-              specific next steps. No spam, no obligation.
+              Send a line about your London site and what it needs to do. Bhavesh replies within one business day to
+              book a short scoping call, and you get a fixed price in writing afterwards.
             </p>
             <div className="mt-8" style={{ display: 'flex', justifyContent: 'center', gap: 12, flexWrap: 'wrap' }}>
               <ModalCTAButton label="Get my free quote" region="uk" modalVariant="default" btnVariant="primary-light" />

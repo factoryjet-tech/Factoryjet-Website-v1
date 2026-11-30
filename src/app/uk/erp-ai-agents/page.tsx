@@ -756,7 +756,7 @@ export default function ErpAiAgentsUKPage() {
               When the quote request or order starts as a deal in your CRM, see{' '}
               <a href="/uk/crm-ai-agents" style={inlineLink}>CRM AI agents in the UK</a>. To connect an AI model
               to the other systems around your ERP, see{' '}
-              <a href="/uk/ai-integration-services" style={inlineLink}>AI integration services in the UK</a>.
+              <a href="/uk/ai-development#ai-integration" style={inlineLink}>AI integration services in the UK</a>.
             </p>
           </div>
         </section>

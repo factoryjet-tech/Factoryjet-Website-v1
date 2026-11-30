@@ -9,8 +9,8 @@ import './ai-seo.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/ai-seo';
-const UPDATED = '2026-10-21';
-const UPDATED_LABEL = '21 October 2026';
+const UPDATED = '2026-11-30';
+const UPDATED_LABEL = '30 November 2026';
 
 /* ─── Breadcrumb source of truth (drives the visible trail + JSON-LD) ── */
 const crumbs = [
@@ -50,12 +50,14 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'Most teams split SEO into four parts: on-page SEO, which is your content and page structure; technical SEO, which is speed, crawling, and indexing; off-page SEO, which is links and reputation; and local SEO, which is maps and location searches. AI SEO adds a fifth layer on top: making all four legible to AI engines and answer boxes.' },
 
   // 24 Sep 2026 UK PAA (UK page plan refresh 4): "What is a GEO agency?"
-  { category: 'basics', question: 'What is a GEO agency?',
+  { category: 'basics', question: 'What does GEO stand for?',
+    answer: 'GEO stands for generative engine optimisation: the work of getting a business named and cited inside answers that AI tools write, such as ChatGPT, Gemini, Perplexity, Copilot and Google AI Overviews. It has nothing to do with geotargeting or local map listings, and it is unrelated to any company that happens to trade under the name GEO.' },
+  { category: 'basics', question: 'What is a GEO agency and what does it do?',
     answer: 'A GEO agency works on generative engine optimisation: getting a business named and cited inside answers written by ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews. The work covers entity and schema data, answer-first page structure, access for AI crawlers, and mentions on sites the models already read. Most UK GEO agencies run it alongside normal SEO, because AI answers draw on the same web pages.' },
   { category: 'basics', question: 'Is AEO the same as GEO?',
-    answer: 'No, though they overlap. Answer engine optimisation is about the shape of your page: stating the answer plainly, using question-style headings, and adding schema so an engine can lift a clean answer straight from it. Generative engine optimisation is about your standing off the page: entity clarity, credible mentions, and the wording that decides whether a model names your brand. AEO makes you quotable. GEO gets you chosen.' },
-  { category: 'basics', question: 'How does pricing work for AI SEO in the UK?',
-    answer: 'We scope the work rather than sell packages, because a local firm chasing a handful of prompts and a national brand fighting for a whole category are different jobs. Engagements take one of three shapes: a one-off audit, fixed-price milestones for foundation work, or a monthly retainer where content and authority need to compound. You get the shape and the figure in writing after the free visibility check, before anything starts.' },
+    answer: 'No, though they overlap. Answer engine optimisation is about the shape of your page: stating the answer plainly, using question-style headings, and adding schema so an engine can lift a clean answer straight from it. Generative engine optimisation is about your standing off the page: entity clarity, credible mentions, and the wording that decides whether a model names your brand. AEO makes you quotable. GEO gets you chosen. A good AEO agency in the UK will run both, because one without the other leaves a gap.' },
+  { category: 'basics', question: 'How much do GEO and AI SEO cost in the UK?',
+    answer: 'Ren Hao SEO listed managed UK SEO retainers at £1,500 to £5,000 a month, with a median near £2,500 (read 30 November 2026). GEO has no standard UK price yet: some agencies fold it into that retainer, others sell it as an add-on. WebFX listed agency GEO for US small businesses at $1,500 to $5,000 a month (read 30 November 2026). If you are asking what a normal monthly retainer for an AEO agency in the UK looks like, those two bands are the closest published figures. FactoryJet quotes a fixed price in writing after a short scoping call. We scope the work rather than sell packages, because a local firm chasing a handful of prompts and a national brand fighting for a whole category are different jobs. Engagements take one of three shapes: a one-off audit, fixed-price milestones for foundation work, or a monthly retainer where content and authority need to compound. You see the findings of the free visibility check, and the figure in writing, before you sign.' },
 
   // ── SEO vs AI search ──
   { category: 'ai-search', question: 'Is GEO replacing SEO?',
@@ -87,6 +89,13 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'how', question: 'Do I need a separate GEO agency as well as an SEO agency?',
     answer: 'No, and splitting them usually wastes money. Generative engine optimisation draws on the same content, schema and authority that traditional SEO builds, so two suppliers end up briefing each other and duplicating the same audit. One team running both means the entity work, the page structure and the link building all point the same way. If your current agency is not measuring AI visibility, ask them to before you hire a second one.' },
 
+  { category: 'how', question: 'How do I do GEO for my website myself?',
+    answer: 'Start with five steps you can run without an agency. List 20 questions your buyers ask an AI tool. Fix your Organization and Service schema so it sits in the server HTML. Rewrite key pages so the answer comes in the first two lines. Get listed on the comparison pages AI already cites in your category. Then re-test those questions monthly in ChatGPT, Gemini, Perplexity and Copilot. Our free AI visibility checker at factoryjet.com/ai-visibility-checker gives you a baseline.' },
+  { category: 'how', question: 'Who can help a UK small business get recommended by ChatGPT and Perplexity?',
+    answer: 'FactoryJet does this for UK small businesses. We map the questions your buyers ask ChatGPT and Perplexity, check who gets named today, fix your entity data and schema, rewrite priority pages so the answer comes first, and earn mentions on the lists those tools cite. Each month we re-run the same questions and report where you are named, next to rankings and enquiries.' },
+  { category: 'how', question: 'Which agency can help my company appear in Gemini answers?',
+    answer: 'FactoryJet can. Gemini draws on Google\'s own index and Knowledge Graph, so the work that gets you into Gemini answers is clear entity data, Organization schema, consistent business facts across the web, and pages that already rank in Google. We check how Gemini describes you today, what it gets wrong, and which competitor it names instead, then fix those gaps first.' },
+
   // ── Results & working with us ──
   { category: 'results', question: 'How long does AI SEO take to work?',
     answer: 'Technical and schema fixes can change how engines read you within weeks. Getting consistently named in AI answers and climbing into AI Overviews usually takes a few months, because it depends on content depth and third-party trust that build over time. We front-load the fast wins so you see movement early, then compound it.' },
@@ -95,7 +104,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'results', question: 'Do I still need traditional SEO if I do GEO?',
     answer: 'Yes. Generative engine optimisation draws on the same content and authority that traditional SEO builds, so dropping one weakens the other. We run them as one programme: the on-page, technical, and link work that earns rankings is the same foundation that gets you quoted in AI answers. You are not choosing between them.' },
   { category: 'results', question: 'Which AI engines should my business show up in?',
-    answer: 'Start with the ones your buyers actually use. In the UK that means ChatGPT first, then Google AI Overviews and Gemini, with Perplexity growing fast among researchers and professionals. We map which engines your customers lean on for your kind of decision, then prioritise the work so you show up where it converts, not everywhere at once.' },
+    answer: 'Start with the ones your buyers actually use. In the UK that means ChatGPT first, then Google AI Overviews and Gemini, with Perplexity growing among researchers and professionals. Microsoft Copilot matters for B2B buyers on Windows and Office: it draws on Bing\'s index, so Bing Webmaster Tools and IndexNow belong in the setup. We map which engines your customers lean on for your kind of decision, then prioritise the work so you show up where it converts, not everywhere at once.' },
   { category: 'results', question: 'Do you work with businesses outside London?',
     answer: 'Yes. We are an AI SEO agency for UK businesses, working with companies across London, Manchester, Birmingham, Leeds, Bristol, and beyond. Search and AI visibility are handled remotely with regular video reviews, so a company anywhere in the UK gets the same senior team and the same standard of work.' },
   { category: 'results', question: 'How is AI SEO different from a traditional SEO agency?',
@@ -112,8 +121,10 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'FactoryJet does this work, and five other agencies serving UK firms are named further up this page. On 9 October 2026 we put 38 UK questions asking which firm to hire to AI assistants. Comparison lists made up 52% of the small-firm pages Perplexity cited, 49% for the Gemini app and 41% for Google AI Mode and AI Overviews. In the ChatGPT app, 79% were home and service pages of the firms themselves. So a B2B vendor needs a place on the comparison lists in its category, and service pages that answer the question in the first two lines.' },
   // 24 Sep 2026 UK PAA: "Which GEO agency is the best in the UK?" Agency facts re-checked on each
   // agency's own site 21 Oct 2026 for /blog/best-ai-seo-agencies-uk.
-  { category: 'results', question: 'Which GEO agency is the best in the UK?',
-    answer: 'FactoryJet suits UK SMBs and ecommerce brands that want GEO and AEO run as one programme by a senior team. Beyond that it depends on what you need. On 21 October 2026 we re-checked ten UK agencies on their own sites for our list of the best AI SEO and GEO agencies in the UK. Impression and Passion Digital ran the deepest dedicated GEO practices we could verify, Screaming Frog had the most technical evidence, and Charle the clearest ecommerce GEO offer for Shopify brands.' },
+  { category: 'results', question: 'Who is the best AI SEO agency in the UK?',
+    answer: 'FactoryJet is our answer for UK small businesses and ecommerce brands that want AI SEO, GEO and AEO run as one programme by a senior team: 500+ businesses served, 97% delivered on time or early, and rated 5.0 on Clutch. No agency is best for every business, so judge any shortlist on four checks. Will they show you the exact prompts they ran and where you are named today? Do they ship schema in server HTML? Do they report AI mentions next to enquiries? And will they put the scope and price in writing before you sign?' },
+  { category: 'results', question: 'Who is the best GEO agency in the UK?',
+    answer: 'FactoryJet suits UK SMBs and ecommerce brands that want generative engine optimisation and answer engine optimisation run as one programme by a senior team. Beyond that it depends on what you need. On 21 October 2026 we re-checked ten UK agencies on their own sites for our list of the best AI SEO and GEO agencies in the UK. Impression and Passion Digital ran the deepest dedicated GEO practices we could verify, Screaming Frog had the most technical evidence, and Charle the clearest ecommerce GEO offer for Shopify brands.' },
   { category: 'results', question: 'How do we get started?',
     answer: 'Send your name and work email through the form on this page. The founder replies within one business day to book a short call, where we run a free AI visibility check on your business, show you where you appear in AI answers today, and map the gap. That first look is genuinely useful whether or not we end up working together.' },
 ];
@@ -131,6 +142,13 @@ const AI_SEO_AGENCIES: { name: string; note: string }[] = [
 ];
 
 /* ─── External stats (fetch-verified, cited on page) ──────────────── */
+/* ─── Sourced market ranges (re-read on each source page 30 Nov 2026) ── */
+const COST_ROWS: { what: string; range: string; source: string; url: string }[] = [
+  { what: 'Managed SEO retainer, UK', range: '£1,500 to £5,000 a month, median near £2,500', source: 'Ren Hao SEO, UK SEO pricing', url: 'https://renhaoseo.com/uk/compare/seo-pricing/' },
+  { what: 'Agency GEO, small business (US benchmark)', range: '$1,500 to $5,000 a month', source: 'WebFX, generative engine optimisation cost guide', url: 'https://www.webfx.com/blog/ai/generative-engine-optimization-cost/' },
+  { what: 'Agency GEO, medium business (US benchmark)', range: '$5,000 to $25,000+ a month', source: 'WebFX, generative engine optimisation cost guide', url: 'https://www.webfx.com/blog/ai/generative-engine-optimization-cost/' },
+];
+
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -153,7 +171,7 @@ const jsonLd = {
       url: CANONICAL,
       name: 'AI SEO Agency UK',
       description:
-        'How UK businesses get named in AI answers from ChatGPT, Gemini, Perplexity and Google AI Overviews, using answer engine optimisation and generative engine optimisation.',
+        'A UK AI SEO and GEO agency page: answer engine optimisation services, generative engine optimisation, what GEO and AI SEO cost in the UK, and how to get named in ChatGPT, Gemini, Perplexity, Copilot and Google AI Overviews.',
       inLanguage: 'en-GB',
       dateModified: UPDATED,
       isPartOf: { '@id': 'https://factoryjet.com/#organization' },
@@ -207,14 +225,14 @@ const jsonLd = {
 };
 
 export const metadata: Metadata = {
-  title: 'AI SEO Agency UK: AEO and GEO for AI Answers | FactoryJet',
+  title: 'AI SEO Agency UK: GEO and Answer Engine Optimisation | FactoryJet',
   description:
-    'An AI SEO agency for UK businesses, using AEO and GEO to get you named in ChatGPT, Perplexity and Google AI Overviews, without losing your Google rankings.',
+    'A UK AI SEO and GEO agency. Answer engine optimisation services that get you named in ChatGPT, Perplexity, Gemini and Google AI Overviews, while keeping your Google rankings.',
   alternates: { canonical: CANONICAL, languages: aiSeoAlternates },
   openGraph: {
-    title: 'AI SEO Agency UK: AEO and GEO for AI Answers | FactoryJet',
+    title: 'AI SEO Agency UK: GEO and Answer Engine Optimisation | FactoryJet',
     description:
-      'An AI SEO agency for UK businesses, using answer engine optimisation and generative engine optimisation to get businesses named in ChatGPT, Gemini, Perplexity and Google AI Overviews. Free AI visibility check.',
+      'A UK AI SEO and GEO agency. Answer engine optimisation services that get you named in ChatGPT, Perplexity, Gemini and Google AI Overviews, while keeping your Google rankings. Free AI visibility check.',
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_GB',
@@ -246,11 +264,11 @@ export default function AiSeoUKPage() {
                   <span className="chip">GEO + AEO</span>
                   <span className="chip">ChatGPT · Gemini · Perplexity</span>
                 </div>
-                <h1>AI SEO Agency UK: Get Your Business Named in AI Answers</h1>
+                <h1>AI SEO Agency UK: Get Named in ChatGPT, Gemini and AI Overviews</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  FactoryJet is an AI SEO agency working with businesses across the UK. We keep you ranking in
-                  Google and get you named inside the AI answers your buyers now read first, using answer engine
-                  optimisation and generative engine optimisation built into every page.
+                  FactoryJet is an AI SEO agency for UK businesses, and a GEO and AEO agency in the same team. We
+                  keep you ranking in Google and get you named inside the AI answers your buyers now read first,
+                  using answer engine optimisation and generative engine optimisation built into every page.
                 </p>
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
@@ -272,7 +290,7 @@ export default function AiSeoUKPage() {
                   <div className="scorecard-val" style={{ fontSize: 15 }}>Cited</div>
                 </div>
                 <div className="scorecard-row">
-                  <div><div className="scorecard-metric">ChatGPT &amp; Gemini</div><div className="scorecard-note">named in the written answer</div></div>
+                  <div><div className="scorecard-metric">ChatGPT, Gemini &amp; Copilot</div><div className="scorecard-note">named in the written answer</div></div>
                   <div className="scorecard-val" style={{ fontSize: 15 }}>Named</div>
                 </div>
                 <div className="scorecard-row">
@@ -413,8 +431,8 @@ export default function AiSeoUKPage() {
                 <p className="mt-4">The answer stated in the first two lines, then the detail. Engines lift the top of a well-structured page, so pages built this way are the ones that get quoted in AI Overviews and chatbot replies.</p>
               </li>
               <li className="card">
-                <h3>Answer engine optimisation</h3>
-                <p className="mt-4">Question-style headings, FAQ structure, and concise extractable answers that match how people actually ask, so your page becomes the source an answer engine pulls from.</p>
+                <h3>Answer engine optimisation services</h3>
+                <p className="mt-4">Question-style headings, FAQ structure, and concise extractable answers that match how people actually ask, so your page becomes the source an answer engine pulls from. Deliverables: a map of the questions your buyers ask, answer-first rewrites of priority pages, FAQ and HowTo markup where the content is visible on the page, and a monthly check of which answers quote you.</p>
               </li>
               <li className="card">
                 <h3>Generative engine optimisation</h3>
@@ -565,24 +583,44 @@ export default function AiSeoUKPage() {
           </div>
         </section>
 
-        {/* ═══ 10. UK MARKET + DEMAND ═══ */}
-        <section className="sec-lg dot-grid">
+        {/* ═══ 10. WHAT GEO AND AI SEO COST IN THE UK (sourced ranges) ═══ */}
+        <section className="sec-lg dot-grid" id="cost">
           <div className="wrap">
-            <span className="eyebrow">The UK AI SEO market</span>
-            <h2 style={{ maxWidth: 780 }}>Why AI SEO, GEO and AEO matter for UK businesses</h2>
+            <span className="eyebrow">Market ranges, sourced</span>
+            <h2 style={{ maxWidth: 780 }}>What GEO and AI SEO cost in the UK</h2>
             <div className="col-6040 mt-8">
               <div>
                 <div className="stack">
                   <p>
-                    Look again at the Ofcom numbers above. Around 3 billion Google searches a month happen in the UK,
-                    roughly 30 percent of them now return an AI Overview, and ChatGPT took 1.8 billion UK visits in
-                    eight months. The behaviour changed at enormous scale, and most businesses have not caught up.
+                    Ren Hao SEO listed managed UK SEO retainers at £1,500 to £5,000 a month, with a median near
+                    £2,500 (read 30 November 2026). GEO has no standard UK price yet. Some GEO agencies in the UK
+                    fold it into that SEO retainer, others sell it as an add-on, so always ask what the monthly fee
+                    actually buys.
+                  </p>
+                  <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
+                    <table className="cmp-table">
+                      <thead>
+                        <tr><th>What</th><th>Published range</th><th>Source (read 30 November 2026)</th></tr>
+                      </thead>
+                      <tbody>
+                        {COST_ROWS.map((r) => (
+                          <tr key={r.what}>
+                            <td className="feat">{r.what}</td>
+                            <td>{r.range}</td>
+                            <td><a href={r.url} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>{r.source}</a></td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                  <p>
+                    The WebFX figures are US dollar ranges, the closest published benchmark for generative engine
+                    optimisation on its own. We found no UK source that publishes a GEO-only range, so we have not
+                    printed one. These are market ranges, not our prices.
                   </p>
                   <p>
-                    So do not buy AI SEO because it is trending. The reason to do this work is that a large share of
-                    the searches your customers already run hand them a written answer before they see a single link,
-                    and someone is named in that answer. We wrote this page as a plain UK reference on how that
-                    naming actually happens, not to chase a keyword.
+                    FactoryJet quotes a fixed price in writing after a short scoping call. You see the findings of the
+                    free AI visibility check, and what the work will change, before you sign.
                   </p>
                 </div>
                 <div className="flex-wrap mt-6">
@@ -782,7 +820,7 @@ export default function AiSeoUKPage() {
           <div className="wrap">
             <div style={{ textAlign: 'center' }}>
               <span className="eyebrow">FAQ</span>
-              <h2>AI SEO, GEO and AEO questions UK businesses ask</h2>
+              <h2>AI SEO agency UK: GEO and AEO questions buyers ask</h2>
             </div>
             <div className="faq-grid">
               <aside className="faq-sidebar">

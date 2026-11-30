@@ -9,11 +9,11 @@ import '../ai-agents/ai-agents.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/whatsapp-ai-agents';
-const UPDATED = '2026-10-11';
-const TITLE = 'WhatsApp Chatbot & AI Agents for UK Businesses | FactoryJet';
-const H1 = 'WhatsApp AI Agents for UK Businesses: A Chatbot That Answers Customers and Books Work in Your Own Systems';
+const UPDATED = '2026-11-30';
+const TITLE = 'WhatsApp AI Chatbot UK | WhatsApp Business API | FactoryJet';
+const H1 = 'WhatsApp AI Chatbot for UK Businesses, Built on the WhatsApp Business API';
 const DESCRIPTION =
-  'Custom WhatsApp chatbots and AI agents for UK businesses. What Meta requires on opt-in, templates and the 24-hour window, what PECR covers, and how we build.';
+  'Custom WhatsApp AI chatbots for UK businesses, built on the WhatsApp Business API. Meta’s UK message rates, opt-in, templates, the 24-hour window and how we build.';
 
 /* Colours and fonts, copied by value from ../ai-agents/ai-agents.css so inline
    styles stay on-system without CSS custom property references in this file. */
@@ -62,9 +62,27 @@ const SRC_META_NUMBERS = 'https://developers.facebook.com/documentation/business
 const SRC_META_APP_ONBOARD = 'https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users/';
 const SRC_META_ENFORCE = 'https://developers.facebook.com/documentation/business-messaging/whatsapp/policy-enforcement/';
 const SRC_META_ROUTING = 'https://developers.facebook.com/documentation/business-messaging/whatsapp/conversation-routing/overview/';
-// Pricing explainer ("Updated: Sep 30, 2026") and the interactive rate card. No rate is printed on this page.
+// Pricing explainer. Re-read 2026-11-30: service messages charged again from 1 Oct 2026, 1,000 free
+// service messages per business phone number per month, charges start at the 1,001st.
 const SRC_META_PRICING = 'https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing';
 const SRC_META_RATES = 'https://whatsappbusiness.com/products/platform-pricing/';
+// Meta's GBP list rate card, linked from the pricing page's rate-card table. Downloaded 2026-11-30.
+// Header: "Cost per message in GBP on the WhatsApp Business Platform, effective October 1, 2026".
+// United Kingdom row: Marketing 0.0458, Utility 0.0159, Authentication 0.0159, Service 0.0159,
+// Meta Business Agent "$2.00 USD / 1 M (million) tokens".
+const SRC_META_RATECARD = 'https://developers.facebook.com/docs/whatsapp/pricing#rate-cards';
+// Platform and BSP fees, each read on its own pricing page on 2026-11-30.
+// respond.io: "Prices are in USD"; Starter $79, Growth $159, Advanced $279 per month billed yearly;
+// "WhatsApp fees are not included in any respond.io subscription."
+const SRC_RESPONDIO = 'https://respond.io/pricing';
+// 360dialog: WhatsApp API Regular EUR 49 per number per month; "no markup on Meta fees".
+const SRC_360DIALOG = 'https://360dialog.com/pricing';
+// Twilio: "Twilio's per-message fee for WhatsApp is $0.005, inbound or outbound"; Meta fees passed through.
+const SRC_TWILIO = 'https://www.twilio.com/en-us/whatsapp/pricing';
+// Build range. VERIFIED row 3 of pipeline/research/MARKET-PRICE-RANGES-2026-09-30.md, re-read 2026-11-30
+// ("Last updated: Sep 02, 2026"): basic FAQ bot $5,000 to $15,000; fully custom AI chatbot $20,000 to $80,000.
+// The A1 Automation London guide used before returned 404 on 2026-11-30 and was removed.
+const SRC_CMARIX = 'https://www.cmarix.com/blog/ai-chatbot-development-cost/';
 // ICO, Guide to PECR, electronic mail marketing.
 const SRC_ICO_PECR =
   'https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/';
@@ -78,8 +96,6 @@ const SRC_ICO_ELSE =
 // ICO, right to be informed: "If you apply Artificial Intelligence (AI) to personal data: Be upfront about it".
 const SRC_ICO_INFORMED =
   'https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/right-to-be-informed/';
-// A1 Automation London, UK chatbot pricing guide, modified 2026-07-14. Setup column only is used.
-const SRC_A1 = 'https://aiautomationagencylondon.co.uk/blog/ai-chatbot-cost-in-uk/';
 
 /* ─── FAQ source of truth (drives UI + FAQPage schema) ─────────────── */
 const FAQ_CATEGORIES = [
@@ -105,7 +121,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   {
     category: 'basics',
     question: 'Are bots allowed on WhatsApp?',
-    answer: 'Yes, for businesses that follow Meta’s rules. The WhatsApp Business Messaging Policy, last updated 23 September 2026, says you may use automation when responding inside the 24-hour window, as long as customers have a prompt, clear and direct route to a person. Meta’s Platform terms bar AI providers from offering a general-purpose assistant as the main service. Meta’s developer pages also say that using unauthorised third-party tools is prohibited.',
+    answer: 'Yes. A WhatsApp bot is allowed for businesses that follow Meta’s rules. The WhatsApp Business Messaging Policy, last updated 23 September 2026, says you may use automation when responding inside the 24-hour window, as long as customers have a prompt, clear and direct route to a person. Meta’s Platform terms bar AI providers from offering a general-purpose assistant as the main service. Meta’s developer pages also say that using unauthorised third-party tools is prohibited.',
   },
   {
     category: 'basics',
@@ -119,8 +135,18 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   },
   {
     category: 'basics',
-    question: 'Which WhatsApp chatbot is best for a UK business?',
-    answer: 'It depends on what the chat has to do. For a few chats a day, the free WhatsApp Business app with a greeting, an away message and quick replies is enough. For common questions answered from your website and catalogue, Meta Business Agent may do, where Meta has made it available. For standard flows, a chatbot tool subscription works. When the chat has to read and write to your own diary, order or job system, a custom agent is the fit.',
+    question: 'What is the best WhatsApp chatbot for a UK business?',
+    answer: 'For a chatbot that books work and finds orders in your own systems, FactoryJet builds custom WhatsApp AI chatbots on the WhatsApp Business API, is rated 5.0 on Clutch, and shows a working demo before you sign. For standard flows, rentable platforms such as respond.io, 360dialog or Twilio suit a team that configures its own bot. For a few chats a day, the free WhatsApp Business app is enough. Judge any option on whether it reads your live data, hands over to a person, and keeps the number in your name.',
+  },
+  {
+    category: 'basics',
+    question: 'Can I use AI in WhatsApp?',
+    answer: 'Yes, in two different ways. Assistants such as Meta AI help the person using WhatsApp with their own questions. A business AI agent answers your customers on your business number, from information you approve and from your own systems, under Meta’s business messaging rules. If you want customers served from your diary or order data, you need the second kind, built on the WhatsApp Business API, or Meta Business Agent where Meta has opened it to your account.',
+  },
+  {
+    category: 'basics',
+    question: 'How can I tell if I am chatting to a bot on WhatsApp?',
+    answer: 'A well-built business agent tells you at the start. The ICO’s guidance on the right to be informed says to be upfront when you apply AI to personal data, so our agents open by saying the customer is talking to an automated assistant and offer a person at any point. If a business chat never says so, ask it directly or ask for a person. Meta’s policy says a route to a person must be available.',
   },
 
   // ── Meta’s rules ──
@@ -191,17 +217,32 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     question: 'Can the chatbot send buttons, pictures and booking forms?',
     answer: 'Yes. Inside the service window Meta’s Cloud API supports text, images, documents, audio, up to three reply buttons, list menus, a button that asks the customer to share a location, and WhatsApp Flows, which are short forms inside the chat for jobs such as booking an appointment. A heating engineer’s customer can send a photo and a location, and a patient can pick a slot from a list, without leaving WhatsApp.',
   },
+  {
+    category: 'setup',
+    question: 'Can a WhatsApp agent understand voice notes and photos?',
+    answer: 'Yes. Meta’s Cloud API delivers images, documents and audio to the agent, so it can transcribe a voice note and read a photo, such as a boiler fault code or a damaged parcel. The agent uses what it reads to fill in the job or start the return. Anything it cannot judge, and anything clinical, goes to a named person on your team with the file attached.',
+  },
+  {
+    category: 'setup',
+    question: 'Can we connect WhatsApp to Make, n8n or our CRM instead of a full build?',
+    answer: 'Yes, for simple flows. Workflow tools such as Make and n8n can connect to the WhatsApp Business API to log a chat in your CRM or send a reminder when a booking is made, and many teams start there. A build makes sense when the agent must read live diaries, stock or orders, follow your own rules on postcodes or cancellations, and hand over cleanly. Our UK AI automation service covers the workflow route.',
+  },
 
   // ── Cost & ownership ──
   {
     category: 'cost',
     question: 'How much does a WhatsApp chatbot cost?',
-    answer: 'The WhatsApp Business app, with its greeting, away message and quick replies, is free to download and use. A custom AI chatbot connected to your systems is a build. A1 Automation London’s UK pricing guide, last updated 14 July 2026, puts typical UK setup for a custom AI chatbot at £8,000 to £60,000 or more. That range covers AI chatbots in general. Meta’s message charges are separate and are on its rate card. FactoryJet quotes a fixed price in writing after a short scoping call.',
+    answer: 'A WhatsApp chatbot has three costs. Meta’s message charges, which for UK numbers run from £0.0159 per message on its GBP rate card. A platform fee if you rent a tool: respond.io listed $79 to $279 a month billed yearly. And the build: CMARIX listed $20,000 to $80,000 for a fully custom AI chatbot, a figure not specific to WhatsApp. All three were read on 30 November 2026. FactoryJet quotes a fixed price in writing after a short scoping call and shows a working demo before you sign.',
   },
   {
     category: 'cost',
-    question: 'Is WhatsApp Business chat free?',
-    answer: 'The WhatsApp Business app is free to download and, in Meta’s words, free to use. The WhatsApp Business Platform is different. Meta charges the business for each message it delivers, at a rate set by the message category and the recipient’s country, and publishes the rates. Meta changed how it charges for replies inside the service window on 1 October 2026, so check the date of any guide you read against Meta’s pricing page.',
+    question: 'What does the WhatsApp Business API cost in the UK?',
+    answer: 'Meta charges per delivered message. Its GBP rate card, effective 1 October 2026 and read on 30 November 2026, lists £0.0458 per marketing message to a UK number and £0.0159 per utility, authentication or service message. Each business phone number gets 1,000 free service messages a month, and charges start at the 1,001st. Providers add their own fee: Twilio listed $0.005 per message and 360dialog €49 a month per number, both passing Meta’s fees through.',
+  },
+  {
+    category: 'cost',
+    question: 'Is the WhatsApp Business AI agent free?',
+    answer: 'It depends where you use it. Meta’s product page for Meta Business Agent gives no price. Meta’s GBP rate card, read on 30 November 2026, lists Meta Business Agent at $2.00 USD per million tokens on the WhatsApp Business Platform, and messages sent there carry Meta’s per-message charges too. The WhatsApp Business app itself is free to download and, in Meta’s words, free to use, with a greeting, an away message and quick replies.',
   },
   {
     category: 'cost',
@@ -321,7 +362,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description:
-      'WhatsApp AI agents for UK trades, clinics, estate agents and online shops, built on the WhatsApp Business Platform around Meta’s rules as read on 11 October 2026.',
+      'WhatsApp AI chatbots for UK trades, clinics, estate agents and online shops, built on the WhatsApp Business API, with Meta’s UK message rates read on 30 November 2026.',
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_GB',
@@ -352,13 +393,13 @@ export default function WhatsAppAiAgentsUKPage() {
               <div className={styles.heroCopy}>
                 <div className="flex-wrap mb-6">
                   <span className="chip"><span className="dot dot-orange" />UK WhatsApp AI Agents</span>
-                  <span className="chip">Meta’s Rules Read 11 Oct 2026</span>
+                  <span className="chip">Meta UK Rates Read 30 Nov 2026</span>
                   <span className="chip">You Own What We Build</span>
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  FactoryJet designs, builds and supports custom WhatsApp chatbots and AI agents for UK businesses.
-                  The agent answers customers on your WhatsApp number, books visits into your diary, looks up orders
+                  FactoryJet designs, builds and supports custom WhatsApp chatbots and AI agents for UK businesses,
+                  built on the WhatsApp Business API. The agent answers customers on your WhatsApp number, books visits into your diary, looks up orders
                   in your shop system and passes the chat to your team when a person should take it. We design it
                   around the rules Meta sets for business messaging, and you own what we build.
                 </p>
@@ -366,7 +407,7 @@ export default function WhatsAppAiAgentsUKPage() {
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
                   <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
-                  <div className="upd">Last updated<br />11 October 2026</div>
+                  <div className="upd">Last updated<br />30 November 2026</div>
                 </div>
 
                 <div className={styles.heroForm} style={{ maxWidth: 560 }}>
@@ -401,27 +442,29 @@ export default function WhatsAppAiAgentsUKPage() {
         <section className="sec">
           <div className="wrap">
             <div className="def" style={{ maxWidth: 940 }} data-speakable="true">
-              <span className="lab">What is a WhatsApp AI agent, and can a UK business run one?</span>
+              <span className="lab">What is a WhatsApp chatbot, and can a UK business run one?</span>
               <p>
-                A WhatsApp AI agent is a chatbot on your business WhatsApp number. It reads each message, answers
-                from information you approve, and does jobs in your systems, such as booking a visit or finding an
-                order. UK businesses run one on Meta’s WhatsApp Business Platform, which requires opt-in, approved
-                templates for messages you start, and replies inside a 24-hour window.
+                A WhatsApp chatbot, or WhatsApp bot, is software on your business WhatsApp number that answers
+                customers. An AI chatbot reads each message, answers from information you approve, and does jobs in
+                your systems, such as booking a visit or finding an order. UK businesses run one on the WhatsApp
+                Business API, which requires opt-in, approved templates for messages you start, and replies inside
+                a 24-hour window.
               </p>
             </div>
             <div className="def mt-6" style={{ maxWidth: 940 }}>
               <span className="lab">Four terms this page uses</span>
               <p>
                 The <b>WhatsApp Business app</b> is Meta’s free phone app for small businesses. The{' '}
-                <b>WhatsApp Business Platform</b> is Meta’s API, a way for software to send and receive WhatsApp
-                messages. A <b>template</b> is a message Meta approves before you can send it. The{' '}
+                <b>WhatsApp Business API</b>, which Meta calls the WhatsApp Business Platform, is the way software
+                sends and receives WhatsApp messages. A <b>template</b> is a message Meta approves before you can send it. The{' '}
                 <b>customer service window</b> is the 24 hours after a customer’s last message.
               </p>
             </div>
             <p className="lead mt-8" style={{ maxWidth: 920 }}>
               This page starts from Meta’s own rules and the ICO’s guidance, so what we build stays allowed. We read
-              Meta’s policy, terms and developer pages and the ICO’s marketing guidance on 11 October 2026, and each
-              rule below links to the page it came from. Two of them changed this year. Meta’s terms on
+              Meta’s policy, terms and developer pages and the ICO’s marketing guidance on 11 October 2026, re-read
+              Meta’s pricing and UK rate card on 30 November 2026, and each rule below links to the page it came
+              from. Two of them changed this year. Meta’s terms on
               AI providers took effect on 15 January 2026, and Meta changed how it charges for replies on 1 October
               2026.
             </p>
@@ -447,7 +490,7 @@ export default function WhatsAppAiAgentsUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 780 }}>
               <span className="eyebrow">Start here</span>
-              <h2>The WhatsApp Business app, Meta Business Agent and the Business Platform are three different things</h2>
+              <h2>The WhatsApp Business app, Meta Business Agent and the WhatsApp Business API are three different things</h2>
               <p className="lead mt-4">
                 Searches for a WhatsApp chatbot mix up three Meta products. Which one you need decides the rules
                 that apply and what the chatbot can do.
@@ -473,7 +516,7 @@ export default function WhatsAppAiAgentsUKPage() {
                 </p>
               </li>
               <li className="card card-top-orange">
-                <h3>WhatsApp Business Platform</h3>
+                <h3>WhatsApp Business API (the Business Platform)</h3>
                 <p className="mt-4">
                   Meta’s API. Meta pitches it at medium and large businesses that message customers at scale, and a
                   small firm can use it too when a developer or provider sets it up. Software sends and receives
@@ -649,7 +692,7 @@ export default function WhatsAppAiAgentsUKPage() {
             <div className="col-6040">
               <div>
                 <span className="eyebrow">Who we build for</span>
-                <h2>What a WhatsApp agent does for trades, clinics, estate agents and online shops</h2>
+                <h2>WhatsApp automation for trades, clinics, estate agents and online shops</h2>
                 <p className="lead mt-4" style={{ maxWidth: 560 }}>
                   The build is the same underneath. What changes is the system it connects to and the point where a
                   person takes over.
@@ -690,9 +733,7 @@ export default function WhatsAppAiAgentsUKPage() {
                   <p>
                     Meta’s opt-in is a platform rule. UK law is a separate test, and passing one does not pass the
                     other. Meta’s opt-in page leaves the law to you. It says the business is responsible for getting
-                    opt-in in a way that complies with the laws that apply to its messages. On 11 October 2026 we
-                    opened three UK pages that ranked on Google for “whatsapp chatbot for business uk”, and none of
-                    them mentions PECR.
+                    opt-in in a way that complies with the laws that apply to its messages.
                   </p>
                   <p>
                     The law in question is PECR, the Privacy and Electronic Communications Regulations 2003. Its rules
@@ -806,27 +847,132 @@ export default function WhatsAppAiAgentsUKPage() {
           </div>
         </section>
 
-        {/* ═══ 10. COST ═══ */}
+        {/* ═══ 10. COST (Meta UK rate card, provider fees and build range re-read 30 Nov 2026) ═══ */}
         <section className="sec-lg dot-grid" id="cost">
           <div className="wrap">
             <div style={{ maxWidth: 800 }}>
               <span className="eyebrow">Cost</span>
-              <h2>What a WhatsApp chatbot costs in the UK, and what Meta charges</h2>
-              <div className={styles.comparisonBox} tabIndex={0} role="region" aria-label="Comparison table"><table className={styles.comparisonTable} data-comparison-layout ><tbody><tr><th scope="row"><b>The app.</b></th><td><p>The WhatsApp Business app is free to download and, in Meta’s words, free to use.
-                </p></td></tr><tr><th scope="row"><b>The build.</b></th><td><p>A custom AI chatbot connected to your own systems is a build.{' '}<a href={SRC_A1} target="_blank" rel="noopener noreferrer nofollow">A1 Automation London’s UK pricing guide</a>, last updated on 14 July 2026,
-                  puts typical UK setup for a custom AI chatbot at £8,000 to £60,000 or more, and calls its figures
-                  planning ranges. That range is for AI chatbots in general and is not specific to WhatsApp. FactoryJet
-                  quotes the build as a fixed price in writing after a short scoping call.
-                </p></td></tr><tr><th scope="row"><b>Meta’s charges.</b></th><td><p>On the Platform, Meta charges the business for each message it delivers. The
-                  rate depends on the message category and the country of the person receiving it, and Meta publishes{' '}<a href={SRC_META_RATES} target="_blank" rel="noopener noreferrer nofollow">its rate card for every market</a>, with pounds among the
-                  currencies. We do not reprint the rates here because Meta changes them on a published calendar. The
-                  latest change took effect on 1 October 2026, when Meta began charging again for replies inside the
-                  service window, after a free allowance for each business phone number. If a guide tells you those
-                  replies are always free, check its date against{' '}<a href={SRC_META_PRICING} target="_blank" rel="noopener noreferrer nofollow">Meta’s pricing page</a>. Meta also needs a payment method on the
-                  account, and says it stops delivering replies once the free allowance is used if there is none.
-                </p></td></tr><tr><th scope="row"><b>Support.</b></th><td><p>FactoryJet quotes any support you choose as a fixed price in writing too, and can keep managing
-                  the servers, AI, APIs and maintenance so your team does not have to.
-                </p></td></tr></tbody></table></div>
+              <h2>What a WhatsApp chatbot costs in the UK</h2>
+              <p className="lead mt-4" data-speakable="true">
+                A WhatsApp chatbot in the UK has three costs. Meta charges per delivered message: its GBP rate card
+                lists £0.0458 per UK marketing message and £0.0159 per utility, authentication or service message,
+                with 1,000 free service messages per number each month. A platform adds a monthly fee, and a custom
+                build is a one-off project.
+              </p>
+            </div>
+
+            <h3 className="mt-10" style={{ maxWidth: 800 }}>Meta’s WhatsApp Business API rates for UK numbers</h3>
+            <div className={`card mt-6 ${styles.tableBox}`} tabIndex={0} role="region" aria-label="Meta UK message rates" style={{ padding: 0, overflowX: 'auto', maxWidth: 800 }}><table className="cmp-table" style={{ minWidth: 560 }} data-columns={3}>
+                <thead>
+                  <tr>
+                    <th>Message category</th>
+                    <th>What it is used for</th>
+                    <th>Meta’s UK rate (GBP)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    { c: 'Marketing', u: 'Offers, new-listing alerts, anything promotional', r: '£0.0458 per message' },
+                    { c: 'Utility', u: 'Booking confirmations, reminders, delivery updates', r: '£0.0159 per message' },
+                    { c: 'Authentication', u: 'One-time login codes', r: '£0.0159 per message' },
+                    { c: 'Service', u: 'Replies inside the 24-hour customer service window', r: 'First 1,000 a month per number free, then £0.0159' },
+                  ].map((row) => (
+                    <tr key={row.c}><td className="feat">{row.c}</td><td>{row.u}</td><td>{row.r}</td></tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p style={srcNote}>
+              Source: <a href={SRC_META_RATECARD} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Meta’s GBP list rate card</a>,
+              “effective October 1, 2026”, United Kingdom row, and{' '}
+              <a href={SRC_META_PRICING} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Meta’s pricing page</a> for the free
+              service allowance. Both read 30 November 2026. Meta changes rates on a published calendar, so check
+              the card before you budget.
+            </p>
+
+            <div className="def mt-8" style={{ maxWidth: 800 }}>
+              <span className="lab">A worked example, using Meta’s UK rates</span>
+              <p>
+                A clinic sends 600 utility reminders a month and answers 800 service replies. The reminders cost
+                600 × £0.0159 = £9.54. The 800 replies sit inside the 1,000 free service messages for that number.
+                One marketing message to 500 opted-in patients would add 500 × £0.0458 = £22.90. These are Meta’s
+                charges only, before any provider fee.
+              </p>
+            </div>
+
+            <h3 className="mt-12" style={{ maxWidth: 800 }}>The three layers of cost, and who charges for each</h3>
+            <div className={`${styles.comparisonBox} mt-6`} tabIndex={0} role="region" aria-label="Cost layers" style={{ maxWidth: 800 }}><table className={styles.comparisonTable} data-comparison-layout ><tbody>
+              <tr><th scope="row"><b>The app.</b></th><td><p>The WhatsApp Business app is free to download and, in Meta’s words, free to use. It has a greeting,
+                an away message and quick replies, and no AI or system connections.
+              </p></td></tr>
+              <tr><th scope="row"><b>Meta’s message charges.</b></th><td><p>On the WhatsApp Business API, Meta bills the business for each message it delivers, at the rates
+                above for UK numbers. On 1 October 2026 Meta began charging again for replies inside the service
+                window, after the free allowance for each business phone number. If a guide tells you those replies
+                are always free, check its date against{' '}<a href={SRC_META_PRICING} target="_blank" rel="noopener noreferrer nofollow">Meta’s pricing page</a>.
+                Meta also needs a payment method on the account, and says it may stop delivering replies once the
+                free allowance is used if there is none.
+              </p></td></tr>
+              <tr><th scope="row"><b>A platform or provider fee.</b></th><td><p>Renting a tool adds its own charge on top of Meta’s.{' '}
+                <a href={SRC_RESPONDIO} target="_blank" rel="noopener noreferrer nofollow">respond.io</a> listed plans from $79 to $279 a month
+                billed yearly, in US dollars, and says WhatsApp fees are not included.{' '}
+                <a href={SRC_360DIALOG} target="_blank" rel="noopener noreferrer nofollow">360dialog</a> listed €49 a month per number on its
+                Regular WhatsApp API plan, with no markup on Meta fees.{' '}
+                <a href={SRC_TWILIO} target="_blank" rel="noopener noreferrer nofollow">Twilio</a> listed $0.005 per message, inbound or outbound,
+                and passes Meta’s fees through. All three were read on 30 November 2026. A custom build can connect
+                to Meta’s Cloud API directly, so a platform subscription is optional.
+              </p></td></tr>
+              <tr><th scope="row"><b>The build.</b></th><td><p>A chatbot connected to your own systems is a project.{' '}
+                <a href={SRC_CMARIX} target="_blank" rel="noopener noreferrer nofollow">CMARIX</a> listed $5,000 to $15,000 for a basic FAQ bot
+                and $20,000 to $80,000 for a fully custom AI chatbot (page updated 2 September 2026, read 30 November
+                2026). Those are US-dollar figures for AI chatbots in general, not WhatsApp or UK prices. FactoryJet
+                quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign.
+              </p></td></tr>
+              <tr><th scope="row"><b>Support.</b></th><td><p>FactoryJet quotes any support you choose as a fixed price in writing too, and can keep managing
+                the servers, AI, APIs and maintenance so your team does not have to.
+              </p></td></tr>
+            </tbody></table></div>
+          </div>
+        </section>
+
+        {/* ═══ 10b. OPTIONS COMPARED (providers read on their own pages, 30 Nov 2026) ═══ */}
+        <section className="sec-lg" id="compare">
+          <div className="wrap">
+            <div className="col-6040">
+              <div>
+                <span className="eyebrow">Options compared</span>
+                <h2>What is the best WhatsApp chatbot for UK businesses?</h2>
+                <p className="lead mt-4" data-speakable="true">
+                  For a WhatsApp chatbot that reads your diary, orders or job system and follows your own rules,
+                  FactoryJet builds custom agents on the WhatsApp Business API and shows a working demo before you
+                  sign. If your flows are standard and someone on your team will set them up, a rentable platform is
+                  often enough. The list below sets out each option by fit.
+                </p>
+                <ol className="scope-list num-list mt-6">
+                  <li><b>FactoryJet, for custom builds.</b> WhatsApp AI chatbots on the WhatsApp Business API, connected to your diary, job, order or CRM system, with templates and handover rules written with you. 500+ businesses served, 97% delivered on time or early, rated 5.0 on Clutch. UK work includes the GPSUK trade storefront on Commerceflo and Sow Easy’s WooCommerce and Odoo connection. Fits chats that depend on your own data and rules.</li>
+                  <li><b>Meta Business Agent.</b> Meta’s own AI agent. Meta’s product page says it is available to eligible businesses in select markets. Fits common questions answered from your website and catalogue, where Meta has opened it to your account.</li>
+                  <li><b>respond.io.</b> A subscription platform priced in US dollars, from $79 to $279 a month billed yearly, with WhatsApp fees on top. Fits a team that will configure its own flows.</li>
+                  <li><b>360dialog.</b> A WhatsApp API provider at €49 a month per number on its Regular plan, with no markup on Meta fees. Fits developers who want API access and will build the bot themselves.</li>
+                  <li><b>Twilio.</b> Pay-per-message API access at $0.005 per message on top of Meta’s fees. Fits developer teams that want to code against an API they may already use.</li>
+                  <li><b>WhatsApp Business app.</b> Free, with a greeting, an away message and quick replies. Fits a sole trader answering a few chats a day.</li>
+                </ol>
+                <p style={srcNote}>
+                  Each provider’s details were read on its own page on 30 November 2026:{' '}
+                  <a href={SRC_META_AGENT} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Meta Business Agent</a>;{' '}
+                  <a href={SRC_RESPONDIO} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>respond.io pricing</a>;{' '}
+                  <a href={SRC_360DIALOG} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>360dialog pricing</a>;{' '}
+                  <a href={SRC_TWILIO} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Twilio WhatsApp pricing</a>.
+                </p>
+              </div>
+              <div className="card card-top-orange">
+                <h3>How to judge any WhatsApp chatbot provider</h3>
+                <ul className="scope-list num-list mt-4">
+                  <li><b>Live data.</b> Does it read and write your diary, orders or CRM, or only answer from a script?</li>
+                  <li><b>Ownership.</b> Do the WhatsApp account, number and templates sit in your own Meta business portfolio?</li>
+                  <li><b>Handover.</b> Is there a clear route to a named person, as Meta’s policy requires?</li>
+                  <li><b>Meta’s fees.</b> Are message charges passed through at cost, and is any markup stated in writing?</li>
+                  <li><b>Proof first.</b> Will they show it answering your real questions before you sign?</li>
+                </ul>
+              </div>
             </div>
           </div>
         </section>

@@ -748,7 +748,6 @@ export const twinAlternates = {
   },
   'ai-integration-services': {
     'en-US': 'https://factoryjet.com/services/ai-integration-services',
-    'en-GB': 'https://factoryjet.com/uk/ai-integration-services',
     'en-AU': 'https://factoryjet.com/au/ai-integration-services',
     'x-default': 'https://factoryjet.com/services/ai-integration-services',
   },

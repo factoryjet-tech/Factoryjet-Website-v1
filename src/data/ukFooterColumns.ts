@@ -79,7 +79,6 @@ export const UK_FOOTER_COLUMNS: ReadonlyArray<SiteFooterColumn> = [
       { label: 'Custom AI Agent Development', href: '/uk/ai-agents' },
       { label: 'AI Automation Agency',        href: '/uk/ai-automation' },
       { label: 'AI Chatbot Development',      href: '/services/ai-chatbot-development' },
-      { label: 'AI Integration Services',     href: '/uk/ai-integration-services' },
       { label: 'ERP AI Agents',               href: '/uk/erp-ai-agents' },
       { label: 'NetSuite AI Agents',          href: '/uk/netsuite-ai-agents' },
       { label: 'Odoo AI Agents',              href: '/uk/odoo-ai-agents' },
@@ -149,7 +148,7 @@ export const UK_FOOTER_FEATURED_COLUMNS: ReadonlyArray<SiteFooterColumn> = pickF
   ]],
   ['AI Agents & Automation', [
     '/uk/ai-consulting', '/uk/ai-development', '/uk/ai-agents',
-    '/uk/ai-automation', '/uk/ai-integration-services', '/uk/erp-ai-agents',
+    '/uk/ai-automation', '/uk/erp-ai-agents', '/uk/ai-receptionist',
   ]],
   ['Services & SEO', [
     '/uk/web-design', '/uk/website-maintenance', '/uk/seo',

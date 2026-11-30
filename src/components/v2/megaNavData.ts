@@ -331,7 +331,7 @@ const UK_NAV = localize({
     '/#hero': '/uk/ecommerce-audit',
     '/services/ai-consulting': '/uk/ai-consulting',
     '/services/ai-development': '/uk/ai-development',
-    '/services/ai-integration-services': '/uk/ai-integration-services',
+    '/services/ai-integration-services': '/uk/ai-development',
     '/services/ai-automation': '/uk/ai-automation',
     '/services/ai-receptionist': '/uk/ai-receptionist',
     '/services/ai-customer-support-agents': '/uk/ai-customer-service',

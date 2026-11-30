@@ -109,13 +109,6 @@ const UK_HUBS = [
   { label: 'SEO audit',             href: '/uk/seo-audit' },
 ]
 
-// FAQ questions (with the city name as {city}) whose per-city override is ignored.
-const OVERRIDE_BLOCKED = new Set([
-  'Do I need a local {city} agency?',
-  'How long does a website take to build?',
-  'What are AI agents in a business context?',
-])
-
 /** "a, b and c"  -  plain English, no Oxford comma before the final "and". */
 const listSentence = (items: string[]) =>
   items.length <= 1
@@ -218,16 +211,16 @@ export default function CityHubPage({ city }: CityHubPageProps) {
   const depth = getCityDepth(city.slug)
   const market = getCityMarket(city.slug)
   const copy = depth?.copy
-  // Per-city answer rewrites (only Plymouth today) are merged here, so the visible
-  // FAQ and the FAQPage schema below still read one array.
-  // 2026-11-30 (UK Wave 0): the Plymouth rewrites of these three answers still carry
-  // claims the template removed (a phone line, "a few weeks" against the 7-day
-  // offer, "frees up hours each week"), so the template answer wins until
-  // cityDepth.ts is corrected.
-  const faqs = buildFaqs(city, market).map((f) => ({
-    ...f,
-    a: (OVERRIDE_BLOCKED.has(f.q.replace(city.name, '{city}')) ? undefined : copy?.faqAnswers?.[f.q]) ?? f.a,
-  }))
+  // Per-city answer rewrites (Plymouth, Cardiff) and city-only questions (Cardiff)
+  // are merged here, so the visible FAQ and the FAQPage schema below still read
+  // one array. 2026-11-30 (UK Wave 1): the Plymouth answers were corrected at
+  // source in cityDepth.ts (no phone line, the 7-day rule for up to 5 pages, no
+  // labour-saving claim), so the Wave 0 block on three of them is gone.
+  const faqs = [
+    ...(copy?.extraFaqs ?? []),
+    ...buildFaqs(city, market).map((f) => ({ ...f, a: copy?.faqAnswers?.[f.q] ?? f.a })),
+  ]
+  const seo = depth?.seo
 
   const faqSchema = {
     '@context': 'https://schema.org',
@@ -246,8 +239,8 @@ export default function CityHubPage({ city }: CityHubPageProps) {
     '@type': 'WebPage',
     '@id': `https://factoryjet.com/uk/${city.slug}#webpage`,
     url: `https://factoryjet.com/uk/${city.slug}`,
-    name: `Web Design & Digital Agency ${city.name} | FactoryJet`,
-    description: `Websites, e-commerce, SEO and AI agents for ${city.name} businesses. A fixed written scope before work starts, and you own the code and the data.`,
+    name: copy?.metaTitle ?? `Web Design & Digital Agency ${city.name} | FactoryJet`,
+    description: copy?.metaDescription ?? `Websites, e-commerce, SEO and AI agents for ${city.name} businesses. A fixed written scope before work starts, and you own the code and the data.`,
     inLanguage: 'en-GB',
     datePublished: '2026-08-01',
     dateModified: UPDATED,
@@ -313,7 +306,7 @@ export default function CityHubPage({ city }: CityHubPageProps) {
                 {city.name}, {city.region}
               </p>
               <h1 className="mt-4 font-fj-display text-[2.5rem] font-bold leading-[1.08] tracking-[-0.03em] text-fj-ink md:text-[3.5rem]">
-                Web design and digital work for {city.name} businesses
+                {copy?.h1 ?? `Web design and digital work for ${city.name} businesses`}
               </h1>
               <p className="mt-6 max-w-[58ch] font-fj-body text-[1.0625rem] leading-[1.65] text-fj-neutral-600">
                 {copy?.heroLead ?? (
@@ -349,8 +342,12 @@ export default function CityHubPage({ city }: CityHubPageProps) {
         <section className="border-t border-fj-neutral-200 bg-white px-6 py-12 md:px-8 md:py-14">
             <div className="mx-auto max-w-[1160px]">
               <p className="max-w-[76ch] font-fj-display text-[1.25rem] font-medium leading-[1.55] tracking-[-0.01em] text-fj-ink md:text-[1.4rem]">
-                FactoryJet builds the websites, stores, search visibility and AI agents {city.name} businesses
-                run on, remotely, with a fixed written scope agreed before any work starts.
+                {copy?.answerFirstHeadline ?? (
+                  <>
+                    FactoryJet builds the websites, stores, search visibility and AI agents {city.name} businesses
+                    run on, remotely, with a fixed written scope agreed before any work starts.
+                  </>
+                )}
               </p>
               <p className="mt-5 max-w-[74ch] font-fj-body text-[1rem] leading-[1.75] text-fj-neutral-600">
                 {copy?.answerFirstNote ?? (
@@ -441,6 +438,71 @@ export default function CityHubPage({ city }: CityHubPageProps) {
           </div>
         </section>
 
+        {/* 0b. Search-led section, data-driven from cityDepth `seo` (Cardiff only
+            today, UK copy Wave 1, 30 Nov 2026). Sits directly under the proof block
+            because Google already shows this page for that service cluster. Cities
+            without `seo` render nothing here. */}
+        {seo && (
+          <section aria-labelledby="city-seo-title" className="bg-white px-6 py-16 md:px-8 md:py-20">
+            <div className="mx-auto max-w-[1160px]">
+              <h2 id="city-seo-title" className={H2}>{seo.includedTitle}</h2>
+              <p className={LEAD}>{seo.includedLead}</p>
+              <div className="mt-8 overflow-x-auto rounded-2xl border border-fj-neutral-200">
+                <table className="w-full min-w-[560px] border-collapse text-left">
+                  <thead className="bg-fj-cream">
+                    <tr>
+                      <th scope="col" className="px-5 py-3 font-fj-body text-[13px] font-semibold uppercase tracking-[0.08em] text-fj-neutral-600">What is included</th>
+                      <th scope="col" className="px-5 py-3 font-fj-body text-[13px] font-semibold uppercase tracking-[0.08em] text-fj-neutral-600">What it covers</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {seo.included.map((row) => (
+                      <tr key={row.item} className="border-t border-fj-neutral-200">
+                        <th scope="row" className="px-5 py-4 align-top font-fj-body text-[15px] font-semibold text-fj-ink">{row.item}</th>
+                        <td className="px-5 py-4 align-top font-fj-body text-[15px] leading-[1.6] text-fj-neutral-600">{row.covers}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+
+              <ul className="mt-12 grid gap-x-10 gap-y-9 md:grid-cols-2">
+                {seo.topics.map((t) => (
+                  <li key={t.title}>
+                    <h3 className="font-fj-display text-[1.125rem] font-semibold text-fj-ink">{t.title}</h3>
+                    <p className="mt-2 max-w-[56ch] font-fj-body text-[15px] leading-[1.65] text-fj-neutral-600">{t.body}</p>
+                    {t.link && (
+                      <Link
+                        href={t.link.href}
+                        className="mt-3 inline-flex items-center gap-1.5 font-fj-body text-[14.5px] font-semibold text-[#B23E13] transition-colors hover:text-[#F05A28]"
+                      >
+                        {t.link.label}
+                        <span aria-hidden="true">&rarr;</span>
+                      </Link>
+                    )}
+                  </li>
+                ))}
+              </ul>
+
+              <h2 className={`mt-16 ${H2}`}>{seo.chooseTitle}</h2>
+              <p className={LEAD}>{seo.chooseLead}</p>
+              <ol className="mt-8 grid gap-x-10 gap-y-6 md:grid-cols-2">
+                {seo.checks.map((c, i) => (
+                  <li key={c.title} className="border-t border-fj-neutral-200 pt-4">
+                    <h3 className="font-fj-display text-[1.0625rem] font-semibold text-fj-ink">
+                      {i + 1}. {c.title}
+                    </h3>
+                    <p className="mt-2 max-w-[56ch] font-fj-body text-[15px] leading-[1.65] text-fj-neutral-600">{c.note}</p>
+                  </li>
+                ))}
+              </ol>
+              <p className="mt-8 max-w-[74ch] font-fj-body text-[1rem] leading-[1.75] text-fj-neutral-600">
+                {seo.chooseClose} <ClutchRatingLink prefix="" />
+              </p>
+            </div>
+          </section>
+        )}
+
         {/* 2026-11-30 (UK Wave 0): removed the "What {city} businesses actually search
             for" volume table, the "Who else ranks" SERP list and the scraped People
             Also Ask list. Keyword research is internal, not buyer copy. */}
@@ -475,43 +537,6 @@ export default function CityHubPage({ city }: CityHubPageProps) {
             </ul>
           </div>
         </section>
-
-        {/* 2b. Cardiff only: SEO and AI search (Search Console gap, 24 Nov 2026) */}
-        {city.slug === 'cardiff' && (
-          <section aria-labelledby="cardiff-seo-title" className="border-t border-fj-neutral-200 bg-white px-6 py-16 md:px-8 md:py-20">
-            <div className="mx-auto max-w-[1160px]">
-              <h2 id="cardiff-seo-title" className={H2}>SEO and AI search for Cardiff businesses</h2>
-              <p className={LEAD}>
-                A Cardiff buyer now searches in two places: Google, and an AI assistant that answers
-                before any link is shown. We work on both for businesses in Cardiff, Bridgend and the
-                Vale of Glamorgan.
-              </p>
-              <ul className="mt-10 grid gap-x-10 gap-y-8 md:grid-cols-2">
-                <li>
-                  <h3 className="font-fj-display text-[1.125rem] font-semibold text-fj-ink">Local search</h3>
-                  <p className="mt-2 max-w-[52ch] font-fj-body text-[15px] leading-[1.65] text-fj-neutral-600">
-                    Google Business Profile, service pages written around how people in Cardiff, Penarth
-                    and Barry actually search, and technical fixes so those pages get crawled and indexed.
-                    The detail is on our <Link href="/uk/local-seo" className="underline underline-offset-2">local SEO page</Link>.
-                  </p>
-                </li>
-                <li>
-                  <h3 className="font-fj-display text-[1.125rem] font-semibold text-fj-ink">AI search visibility</h3>
-                  <p className="mt-2 max-w-[52ch] font-fj-body text-[15px] leading-[1.65] text-fj-neutral-600">
-                    We check which questions ChatGPT, Gemini and Perplexity answer for your sector and
-                    whether your business is named. Then we fix the pages and facts they pull from.
-                    More on our <Link href="/uk/ai-seo" className="underline underline-offset-2">AI SEO service</Link>.
-                  </p>
-                </li>
-              </ul>
-              <p className="mt-10 max-w-[74ch] font-fj-body text-[1rem] leading-[1.75] text-fj-neutral-600">
-                SEO and web design work best together, so we scope them against the same site. If you
-                already have a site, we start with an audit of what Google and the AI assistants can
-                currently find.
-              </p>
-            </div>
-          </section>
-        )}
 
         {/* 3. Project shapes that recur here */}
         {depth && (
@@ -590,9 +615,9 @@ export default function CityHubPage({ city }: CityHubPageProps) {
             between them, on all 15 city roots. A reader convinced by the local
             market sections above had to scroll to one extreme or the other. */}
         <MidPageCTA
-          headline={`Thinking about a new site for your ${city.name} business?`}
+          headline={copy?.midCtaHeadline ?? `Thinking about a new site for your ${city.name} business?`}
           sub={copy?.midCtaSub ?? `Send us your current URL. We will come back with the three things costing you the most enquiries in ${city.name}, and what it would take to fix them.`}
-          label={'Get a free site review'}
+          label={copy?.midCtaLabel ?? 'Get a free site review'}
         />
 
         {/* 7. Business districts */}
@@ -710,7 +735,7 @@ export default function CityHubPage({ city }: CityHubPageProps) {
         {/* 11. FAQ, 20 questions, marked up as a list for extraction */}
         <section className="border-t border-fj-neutral-200 bg-white px-6 py-16 md:px-8 md:py-20">
           <div className="mx-auto max-w-[860px]">
-            <h2 className={H2}>Questions from {city.name} businesses</h2>
+            <h2 className={H2}>{copy?.faqTitle ?? `Questions from ${city.name} businesses`}</h2>
             <ul className="mt-9">
               {faqs.map((f) => (
                 <li key={f.q}>

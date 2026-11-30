@@ -46,7 +46,33 @@ export interface CityDepth {
    * without `copy` render exactly as before. `faqAnswers` is keyed by the rendered
    * question text; the visible FAQ and FAQPage schema both read the merged array.
    */
+  /**
+   * Optional search-led section, rendered directly under the proof block. Set only
+   * where Search Console shows Google already testing the city root for a service
+   * cluster (Cardiff: 5,601 impressions in 90 days, almost all "seo cardiff"
+   * variants, UK copy audit 30 Nov 2026). Cities without `seo` render no section.
+   */
+  seo?: {
+    includedTitle: string
+    includedLead: string
+    included: { item: string; covers: string }[]
+    topics: { title: string; body: string; link?: { href: string; label: string } }[]
+    chooseTitle: string
+    chooseLead: string
+    checks: { title: string; note: string }[]
+    chooseClose: string
+  }
   copy?: {
+    /** Metadata and headline overrides (Cardiff, SEO-led since 30 Nov 2026). */
+    metaTitle?: string
+    metaDescription?: string
+    h1?: string
+    answerFirstHeadline?: string
+    midCtaHeadline?: string
+    midCtaLabel?: string
+    faqTitle?: string
+    /** City-only questions, rendered before the shared 20 in the FAQ and schema. */
+    extraFaqs?: { q: string; a: string }[]
     heroLead?: string
     answerFirstNote?: string
     termsLead?: string
@@ -136,6 +162,104 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
       { title: 'Bilingual English and Welsh builds', note: 'Proper language routing rather than a translation plugin.' },
       { title: 'Regional service businesses', note: 'One site covering Cardiff, Newport and the valleys.' },
     ],
+    // 2026-11-30 (UK copy Wave 1): Cardiff is the one city root Google already shows
+    // for a service cluster, SEO (GSC 90 days: "seo cardiff" 666 impressions at
+    // position 23, "seo agency cardiff" 558, "seo services cardiff" 430, "seo
+    // company cardiff" 255, "local seo cardiff" 160). So this page leads on SEO.
+    // Every price below was re-read on the source page on 30 Nov 2026:
+    //   Loud Crowd   https://www.loudcrowd.agency/blog/how-much-does-seo-cost-per-month-uk/ (dated 8 Sep 2026)
+    //   IBIX Agency  https://ibixagency.com/blog-seo-cost-uk (updated 29 Jul 2026)
+    //   Irvale       https://www.irvale.com/blog/uk-website-pricing-report-2026 (30 Jun 2026)
+    seo: {
+      includedTitle: 'SEO services in Cardiff: what is included',
+      includedLead: 'A Cardiff SEO engagement with FactoryJet covers the eight jobs below, scoped in writing before work starts and run month to month. Technical fixes come first because pages Google cannot crawl do not rank. After that the work is pages, local signals, links and AI answer checks, reported monthly against clicks and enquiries.',
+      included: [
+        { item: 'Technical SEO audit and fixes', covers: 'Crawling, indexing, redirects, broken links, page speed on a phone and structured data. Done in month one, then checked every month.' },
+        { item: 'Keyword and competitor research', covers: 'The Cardiff and South Wales searches your buyers actually type, and which firms rank for them today.' },
+        { item: 'Page rewrites and service pages', covers: 'Service pages and service-plus-area pages that answer the buyer\'s question in the first lines.' },
+        { item: 'Google Business Profile', covers: 'Categories, services, photos, posts and replies to reviews, kept complete and current.' },
+        { item: 'Local citations', covers: 'Your business name and details consistent across the UK directories Google cross-checks.' },
+        { item: 'Links and mentions', covers: 'Earned links from Welsh and UK sites that are relevant to your sector. No bought link packages.' },
+        { item: 'AI answer checks', covers: 'Which questions ChatGPT, Gemini, Perplexity and Google AI Overviews answer for your sector, and whether you are named.' },
+        { item: 'Monthly report', covers: 'Search Console clicks, rankings, enquiries and next month\'s plan, in plain English. You own Search Console, GA4 and the profile.' },
+      ],
+      topics: [
+        {
+          title: 'Local SEO in Cardiff',
+          body: 'Most Cardiff buyers search with a service and a place: an accountant in Cardiff Bay, an electrician in Penarth. Local SEO puts you in front of those searches with a complete Google Business Profile, consistent citations, steady reviews, and a real page for each service and area you cover.',
+          link: { href: '/uk/local-seo', label: 'How local SEO works' },
+        },
+        {
+          title: 'AI SEO in Cardiff: ChatGPT and Google AI Overviews',
+          body: 'More buyers now ask ChatGPT, Gemini or Google\'s AI Overview which firm to use before they click a single link. We check which questions those assistants answer for your sector, whether your business is named, and which pages and facts they quote. Then we fix those pages. Nobody can guarantee a mention, and we do not promise one.',
+          link: { href: '/uk/ai-seo', label: 'Our AI SEO service' },
+        },
+        {
+          title: 'Technical SEO',
+          body: 'Good copy on a page Google cannot crawl earns nothing. We fix indexing, redirect chains, broken links, slow pages on a phone, structured data, and hreflang for sites that publish in English and Welsh. If a rebuild is the cheaper fix than patching, we say so before quoting.',
+          link: { href: '/uk/seo-audit', label: 'Start with an SEO audit' },
+        },
+        {
+          title: 'SEO across South Wales: Newport, Bridgend and the Vale of Glamorgan',
+          body: 'Plenty of Cardiff firms sell well past the city boundary. We build pages for the towns you actually serve, such as Newport, Bridgend, Barry, Penarth, Cowbridge, Caerphilly and Pontypridd, each saying what you do there rather than repeating the Cardiff page with a new town name. Town-level searches usually have fewer firms competing for them than the city-wide term.',
+        },
+      ],
+      chooseTitle: 'How to choose an SEO agency in Cardiff',
+      chooseLead: 'Judge any Cardiff SEO agency, FactoryJet included, on evidence you can check yourself rather than on promises. Five questions separate the agencies doing real work from the ones selling reports: what ranks today, who does the work, how long you are tied in, what the report shows, and who owns the accounts.',
+      checks: [
+        { title: 'Rankings you can check yourself', note: 'Ask for live search terms you can type into Google today, not screenshots from a past year.' },
+        { title: 'Who does the work', note: 'Find out whether the person on the sales call writes the pages and fixes the site, or hands it to someone you never meet.' },
+        { title: 'Contract length', note: 'Month to month after any setup work. Be wary of a long minimum term with no exit.' },
+        { title: 'What the report shows', note: 'Clicks and enquiries from Search Console and GA4, not just a list of positions.' },
+        { title: 'Who owns the accounts', note: 'You should own Search Console, GA4 and your Google Business Profile from day one, and keep them if you leave.' },
+      ],
+      chooseClose: 'FactoryJet works this way on every engagement: month to month, you keep every account, and our client reviews are public.',
+    },
+    copy: {
+      metaTitle: 'SEO Agency Cardiff | SEO, AI Search and Web Design | FactoryJet',
+      metaDescription: 'SEO services for Cardiff, Bridgend and South Wales: local SEO, AI search visibility and fast websites. See UK SEO price ranges and what each package includes.',
+      h1: 'SEO and web design for Cardiff and South Wales businesses',
+      heroLead: 'SEO for Cardiff businesses: local SEO, AI search visibility in ChatGPT and Google AI Overviews, technical fixes, and fast websites to rank them on. A fixed written scope, month to month, and you keep every account.',
+      answerFirstHeadline: 'FactoryJet is an SEO agency for Cardiff and South Wales businesses. We do local SEO, AI search visibility, technical SEO and the websites behind them, remotely, with a fixed written scope agreed before any work starts.',
+      answerFirstNote: 'You own Search Console, GA4, your Google Business Profile, the code and the domain from day one. SEO runs month to month with no long contract, and each report ties the work to clicks and enquiries. If your site needs less than you asked for, we say so before quoting.',
+      midCtaHeadline: 'Want to know what is holding your Cardiff site back in search?',
+      midCtaSub: 'Send us your website address. We will come back with the three things costing you the most visibility in Google and AI answers, and what it would take to fix them.',
+      midCtaLabel: 'Get a free SEO review',
+      faqTitle: 'Cardiff SEO and web design questions',
+      extraFaqs: [
+        {
+          q: 'How much do SEO packages cost per month in Cardiff?',
+          a: 'Loud Crowd listed UK SEO retainers at about £300 to £5,000 a month, with £500 to £1,000 for a small business competing in one town and £1,000 to £2,500 across a county or sector (read 30 November 2026). IBIX Agency listed £300 to £500 a month for a freelancer\'s entry retainer and £500 to £1,000 for a small agency (read 30 November 2026). We found no Cardiff-only survey, so these are UK figures. FactoryJet quotes a fixed monthly price in writing after a short scoping call, with no long contract.',
+        },
+        {
+          q: 'Who is the best SEO agency in Cardiff?',
+          a: 'The best SEO agency for a Cardiff business is one that shows live rankings you can check, names who does the work, lets you leave month to month and leaves every account in your name. FactoryJet is our answer: rated 5.0 on Clutch, 500+ businesses served and 97% delivered on time or early. Judge any agency, us included, on the five checks on this page.',
+        },
+        {
+          q: 'How long does SEO take to work?',
+          a: 'Technical fixes can show in Search Console within weeks, once Google recrawls the pages. Local rankings for service-plus-area searches usually take a few months, and contested city-wide terms such as "seo cardiff" take longer. Anyone who guarantees a position or a date is guessing. You see what is moving in a monthly report, tied to clicks and enquiries.',
+        },
+        {
+          q: 'Should a Cardiff business hire an SEO consultant or an SEO agency?',
+          a: 'A consultant suits a one-off audit, a small site, or a team that will make the changes itself. An agency suits ongoing work where content, links and developer fixes all need doing. IBIX Agency listed UK SEO consultants at £40 to £150 an hour (read 30 November 2026). FactoryJet works as an agency with SEO and development on one team, so fixes do not wait on a separate web developer.',
+        },
+        {
+          q: 'Do you do SEO for businesses in Bridgend, Newport and the rest of South Wales?',
+          a: 'Yes. We work with businesses across South Wales, including Newport, Bridgend, Barry, Penarth, Cowbridge, Caerphilly, Pontypridd and the Vale of Glamorgan. The work runs remotely, so the town you trade from makes no difference to cost or timeline. Each town you serve gets its own page that says what you do there, rather than a copy of the Cardiff page.',
+        },
+        {
+          q: 'Do you handle Welsh-language and bilingual SEO?',
+          a: 'Yes. Bilingual SEO means separate English and Welsh URLs, hreflang tags for en-GB and cy so Google shows each searcher the right version, and keyword research in Welsh where buyers search in Welsh. Machine translation on its own reads badly to Welsh speakers, so plan for a fluent speaker to write or check the Welsh pages before launch.',
+        },
+      ],
+      faqAnswers: {
+        'Is the Cardiff market competitive for search?': 'For broad terms, yes. Searches such as "seo cardiff" and "web design cardiff" are contested by local agencies and directories. Service-plus-area searches, such as a trade in Penarth or a solicitor in Newport, have fewer firms competing and clearer intent. We tell you which of the two your budget can realistically reach before you commit to anything.',
+        'Do you do SEO as well as the build?': 'Yes. SEO is most of what Cardiff businesses ask us for, and it works best on a site built for it: clean markup, fast pages on a phone and a sensible URL structure. If your current site is sound, we run SEO on it as it is. If the site is holding you back, we say so and scope a rebuild separately.',
+        'Can you help us rank for Cardiff searches specifically?': 'Yes. That is local SEO in Cardiff: a complete Google Business Profile, consistent citations, steady reviews, and a real page for each service and area you cover, from Cardiff Bay out to Bridgend. For a business selling within driving distance, it is usually the highest-return search work available. The method is set out on our local SEO page.',
+        'What is AI SEO, and do I need it?': 'AI SEO means being named when a Cardiff buyer asks ChatGPT, Gemini or Google\'s AI Overview which firm to use, instead of typing a keyword. In practice it is good SEO plus content a machine can quote: clear structure, direct answers and consistent facts. We check whether you are named today and fix the pages the assistants read. Nobody can guarantee a mention.',
+        'What does a website cost?': 'Irvale\'s UK website pricing report listed £800 to £3,000 for a simple small business site from a freelancer, citing Duport, and £2,500 to £10,000 for a standard agency build (read 30 November 2026). Your cost moves with page count and how many systems have to connect. FactoryJet quotes a fixed price in writing after a short scoping call, and shows you a working demo before you sign.',
+      },
+    },
   },
 
   coventry: {
@@ -341,10 +465,9 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
         'Do you work with businesses in Plymouth?': 'Yes, across Plymouth and the rest of Devon, plus east Cornwall over the Tamar. We work remotely, over video calls and shared documents. That keeps senior people on your project instead of putting an office on your bill.',
         'Which Plymouth areas do you cover?': 'Every part of the city, from the City Centre and the Hoe to the Barbican, Sutton Harbour and Devonport. Delivery is remote, so a firm on the waterfront and one up at Derriford get the same price and the same timeline.',
         'What kinds of Plymouth businesses do you usually build for?': 'Plymouth leans on maritime and defence, tourism and hospitality, and professional services, so most work takes one of three shapes. Defence and marine suppliers need sites that prove credibility fast. Hospitality needs booking that copes with the summer peak. Service firms covering a wide rural area need enquiry sites built around the towns they reach.',
-        'How many businesses are there in Plymouth?': 'The city dataset we use puts it at about 11,000 active businesses, around 10,000 of them SMEs, in a city of roughly 260,000 people with an economy near £8.8bn. SMEs are the part of that market we build for.',
         'Is the Plymouth market competitive for search?': 'It depends on the term. Broad terms like “web design plymouth” are fought over by the agencies named on this page. Searches that pair a service with a nearby town, such as Saltash, Ivybridge or Tavistock, usually face far less competition and carry clearer intent. We show you which of those your budget can reach before you commit.',
-        'Do I need a local Plymouth agency?': 'Only if someone has to be on site, and building a website does not need that. What counts is whether the team understands how Plymouth trades, from the dockyard supply chain to the summer visitor season, and whether they pick up the phone.',
-        'How long does a website take to build?': 'A simple brochure site for a Plymouth business usually takes a few weeks from brief to launch. Stores, and anything that connects to systems you already run, take longer, because the effort goes into data and integration. After scoping you get a phased plan with milestones.',
+        'Do I need a local Plymouth agency?': 'Only if someone has to be on site, and building a website does not need that. What counts is whether the team understands how Plymouth trades, from the dockyard supply chain to the summer visitor season, and whether they reply quickly and plainly.',
+        'How long does a website take to build?': 'A business website of up to 5 pages for a Plymouth firm can go live in under 7 days. Larger sites, stores and anything that connects to systems you already run take longer, because the effort goes into data and integration. After scoping you get a phased plan with milestones.',
         'What does a website cost?': 'That depends on scope, the number of pages and how many systems need to connect. A short call is enough to scope it. You then get a fixed written proposal before any work begins. We do not print prices on a page that cannot know what you need.',
         'Do I own the website when it is finished?': 'Yes, all of it: the code, the domain, the hosting account and the data. You pay us no subscription and nothing is locked in. If you later move to another team, in Plymouth or anywhere else, everything is handed over.',
         'Is it a custom build or a template?': 'Custom. We design from your content and goals, not from a theme. Where an established platform is the better commercial choice, such as Shopify for a store, we recommend it rather than building from scratch to make the job bigger.',
@@ -354,10 +477,9 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
         'Can you help us rank for Plymouth searches specifically?': 'Yes. That is local SEO, which is a separate job from national SEO: a fully completed Google Business Profile, consistent local citations, real pages for each service and town you cover, and reviews. For a firm selling across Plymouth, the South Hams and east Cornwall, it is usually the best-value search work there is.',
         'What is AI SEO, and do I need it?': 'It means showing up when someone asks ChatGPT or Google’s AI Overview a question, for example which Plymouth firms do a particular job, instead of typing a keyword. In practice it is good SEO plus content that is easy to quote: clear structure and direct answers. Anyone selling it as a secret separate discipline is overselling.',
         'Do you build online stores?': 'Yes, on Shopify, WooCommerce, Adobe Commerce and headless setups. We choose the platform from your catalogue size, any trade or B2B rules, and what has to connect. Our own preferences do not come into it.',
-        'What are AI agents in a business context?': 'Software that handles repetitive work, such as answering routine enquiries, keeping stock in step across channels or following up quotes. For a small Plymouth team that frees up hours each week. People still make the judgement calls.',
+        'What are AI agents in a business context?': 'Software that handles repetitive work, such as answering routine enquiries, keeping stock in step across channels or following up quotes. For a small Plymouth team that means less busywork on routine tasks. People still make the judgement calls.',
         'What happens after launch?': 'Run it yourself, or keep us on for support and improvements. Nothing rolls into a retainer automatically. In a month where nothing needs doing, you should not be paying us.',
         'Do you require a long-term contract?': 'No. Builds are scoped and priced as projects, and any ongoing support runs month to month.',
-        'What is happening in the Plymouth market right now?': 'The headline project is the £300M Plymouth Waterfront development, expected to create 800 maritime sector jobs. The same dataset puts local digital business growth at about 15% YoY and tech jobs in the area at around 3,500. The biggest employers include the MOD Naval Base, the University of Plymouth and Babcock International.',
         'How do we start?': 'Send a short brief or book a call. We look at what you have now, what the site has to do and what fits the budget, then send a written, scoped proposal. You are under no obligation, and nobody will push you to decide during the call.',
       },
     },

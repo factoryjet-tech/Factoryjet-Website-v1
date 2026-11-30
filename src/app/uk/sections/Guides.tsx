@@ -212,7 +212,7 @@ const GROUPS: GuideGroup[] = [
         blurb: "Credit control on your Xero, Sage, QuickBooks, Business Central or Odoo ledger: reminders, remittance matching and Late Payment Act interest.",
       },
       {
-        href: "/uk/ai-integration-services",
+        href: "/uk/ai-development#ai-integration",
         label: "AI integration services",
         blurb: "AI connected to the Xero, Sage, Business Central, Odoo and Linnworks systems UK firms already run, with UK GDPR and MTD built in.",
       },

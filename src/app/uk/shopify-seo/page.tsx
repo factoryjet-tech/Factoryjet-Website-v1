@@ -6,11 +6,12 @@ import AuthorCard from '@/components/v2/AuthorCard';
 import CityLinksUK from '@/components/v2/CityLinksUK';
 import Breadcrumbs from '@/components/v2/Breadcrumbs';
 import MidPageCTA from '@/components/v2/MidPageCTA';
+import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import './shopify-seo.css';
 
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
 const CANONICAL = 'https://factoryjet.com/uk/shopify-seo';
-const UPDATED = '2026-10-31';
+const UPDATED = '2026-11-30';
 
 /* ─── Breadcrumb source of truth. ONE array feeds both the visible trail and the JSON-LD,
        so the two can never drift apart. Never hand-copy a second version of this. ─── */
@@ -62,11 +63,15 @@ const FAQ_ITEMS: { question: string; answer: string; cat: FaqCategory }[] = [
     question: 'Do Shopify variant URLs create duplicate pages?',
     answer: 'They can. Selecting a variant adds a query string such as ?variant=123456 to the product address. Every variant therefore has its own crawlable URL showing essentially the same product page with a different price or swatch selected. On a store where products carry many sizes and colours this multiplies quickly. We make sure variant URLs carry a canonical tag pointing at the clean product address, keep them out of the sitemap, and check Search Console to see how many have already been crawled before deciding whether anything more aggressive is needed.' },
   { cat: 'shopify',
-    question: 'Does Shopify native SEO cover what I need, or do I need help?',
-    answer: 'Shopify covers the basics well. You get editable page titles and meta descriptions, an automatic sitemap, a redirect manager, and alt text fields on product images. Shopify does not decide your canonical strategy for filtered and variant URLs, does not stop filter pages eating crawl capacity, does not write category text, does not add structured data beyond basic product markup, and does not make your theme fast. Those all sit in the theme code or in your content plan. Shopify native SEO is necessary and genuinely useful. It is not sufficient on a store with a large catalogue.' },
+    question: 'Is Shopify good for SEO, or do I need a Shopify SEO expert?',
+    answer: 'Yes, Shopify is good for SEO on most stores. It gives you fast hosting, editable page titles and meta descriptions, an automatic sitemap, a redirect manager and alt text fields on product images. It does not sort out duplicate product URLs, filter pages, where collection text sits or app weight, and that is where most of the technical work on a large catalogue lives. Shopify does not decide your canonical strategy for filtered and variant URLs, does not write category text, does not add structured data beyond basic product markup, and does not make your theme fast. Those sit in the theme code or in your content plan. Native Shopify SEO is necessary. On a store with a large catalogue it is not sufficient.' },
   { cat: 'shopify',
     question: 'Is Shopify Plus SEO different from standard Shopify SEO?',
     answer: 'The principles are identical but Plus removes some ceilings. Plus gives you deeper control of the checkout, more room in URL and redirect handling, and Shopify Markets for running several countries from one store. For UK Plus brands the work usually shifts towards scale problems: crawl capacity on catalogues in the tens of thousands of products, a separate business-to-business storefront that needs its own indexing rules, and hreflang if you sell outside the UK. Plus engagements are larger because the stores are larger, not because the method changes.' },
+
+  { cat: 'shopify',
+    question: 'How do you do SEO for a Shopify store selling in several countries?',
+    answer: 'With Shopify Markets you choose subfolders such as /en-ie or a separate domain per country, and Shopify adds hreflang tags automatically. The job is checking those tags point at real, indexable pages. Hreflang breaks most often when a market is switched off, a domain redirects, or a translation app writes its own tags alongside Shopify\'s. We also check that canonical tags on each market point at that market\'s own address rather than back to the UK page, that prices show in the right currency with VAT shown the way UK shoppers expect, and that Search Console is set up so you can see each country separately.' },
 
   // ── Technical deep dive ──
   { cat: 'technical',
@@ -97,6 +102,10 @@ const FAQ_ITEMS: { question: string; answer: string; cat: FaqCategory }[] = [
     question: 'Can you control what goes into the Shopify sitemap?',
     answer: 'Only indirectly, which surprises people. Shopify generates sitemap.xml automatically from your published products, collections, pages and blog posts, and you cannot hand-edit it. The way to keep something out is to change its status rather than the file: unpublish it, remove it from the sales channel, or apply a no-index instruction in the theme head for the templates concerned. Filter and variant URLs are not listed in the sitemap anyway, so those are handled with canonical tags and internal linking rather than sitemap edits.' },
 
+  { cat: 'technical',
+    question: 'Can you get my Shopify products recommended in ChatGPT and AI shopping answers?',
+    answer: 'Nobody can promise placement in ChatGPT, Gemini or Google\'s AI answers, and you should doubt anyone who does. What we can do is make your products easy for those systems to read and trust: Product structured data that matches your feed, accurate catalogue data in Shopify, collection intros that answer the buyer\'s question first, and real reviews shown on the page. As part of the work we run the questions your buyers ask through ChatGPT, Gemini and Perplexity and record whether your store or products appear, so you see a trend rather than one screenshot. The wider AI search work sits on our UK AI SEO service page.' },
+
   // ── Process and timeline ──
   { cat: 'process',
     question: 'What happens in the first month?',
@@ -116,6 +125,9 @@ const FAQ_ITEMS: { question: string; answer: string; cat: FaqCategory }[] = [
     question: 'How do FactoryJet Shopify SEO engagements work?',
     answer: 'Three shapes, depending on what you need. A one-off technical audit if you have a developer and want to know what to tell them. A fixed-price block of milestones if you have a defined list of problems and want them fixed and finished. Or a monthly retainer if you want continuing work across technical fixes, collection content and reporting. Every engagement starts with the audit, because scoping work on a Shopify store without reading its theme and its Search Console data is guesswork. Everything is month to month with no annual lock-in.' },
   { cat: 'engagement',
+    question: 'How much does a Shopify SEO agency or expert cost in the UK?',
+    answer: 'Published UK guides put ecommerce SEO at roughly £1,500 to £10,000 or more a month, with smaller stores at the low end. Ren Hao SEO listed ecommerce work at £1,500 to £8,000+ a month and one-off audits or migrations at £2,000 to £8,000 (read 30 November 2026). Gorilla Marketing listed £2,000 a month for smaller stores to £10,000+ for competitive retail brands (read 30 November 2026). Neither guide gives a Shopify-only figure, so treat these as ecommerce ranges. FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo, a real fix on a preview copy of your theme, before you sign. Be wary of anyone who asks for a share of your revenue instead of a fee.' },
+  { cat: 'engagement',
     question: 'Do you edit our Shopify theme yourselves?',
     answer: 'Yes, and this is the main practical difference between us and a general SEO agency. Most of the fixes on this page are Liquid template edits: moving a description above a grid, correcting a canonical tag, adding structured data, changing how an image loads. An agency without Shopify developers can only write those down and hope your developer implements them correctly. We work on a duplicate of your theme, show you the change on a preview link, and publish only once you have looked at it.' },
   { cat: 'engagement',
@@ -134,13 +146,29 @@ const FAQ_ITEMS: { question: string; answer: string; cat: FaqCategory }[] = [
     answer: 'Ecommerce SEO is the strategy: which categories to target, how to structure the site, what content earns links, how organic search fits alongside your paid channels. It applies whatever platform you are on. Shopify SEO is the platform layer underneath it: the specific technical behaviour of Shopify around duplicate addresses, filters, Liquid templates, apps and sitemaps. You need both. This page covers the Shopify layer in detail. Our ecommerce SEO page covers the strategy layer for stores on any platform, including Shopify.' },
 ];
 
-/* Retargeted 2026-08-25. The old title chased "shopify seo uk", which has no measurable
-   search volume. "Shopify agency UK" does, and unlike "ecommerce seo uk" it does not put this
-   page in competition with /uk/ecommerce-seo. The page's job is the Shopify platform layer:
-   collection architecture, filters, variant URLs, Liquid templates, app weight. */
-const TITLE = 'Shopify Agency UK | Technical Shopify SEO | FactoryJet';
+const SEO_AGENCIES: { name: string; note: string }[] = [
+  { name: 'FactoryJet', note: 'Shopify SEO with in-house developers who make the Liquid edits on a duplicate theme, monthly reports led by Search Console and organic revenue, and a fixed price in writing after a short scoping call.' },
+  { name: 'Charle Agency', note: 'A Shopify and Shopify Plus accredited agency; the summary listed technical SEO, international SEO with Shopify Markets, Core Web Vitals and digital PR.' },
+  { name: 'NOVOS', note: 'A UK ecommerce search agency for direct-to-consumer brands; the summary listed technical SEO, digital PR, migrations and AI visibility.' },
+  { name: 'Blink', note: 'Shopify SEO with a focus on collection and taxonomy work for large-catalogue stores.' },
+];
+
+const AGENCY_CHECKS: string[] = [
+  'On a call, ask them to open your theme and show where the canonical tag is printed. A Shopify SEO expert can find it in a minute.',
+  'Ask for a sample monthly report. Check whether it opens with Search Console clicks and organic revenue or with rank-tracker positions.',
+  'Read their reviews on a third-party site such as Clutch, and check the dates and the kind of project each review describes.',
+  'Ask who makes the Liquid edits, and whether changes go onto a duplicate theme with a preview link before anything is published.',
+  'Ask how they check AI answers in ChatGPT, Gemini and Perplexity, and what they will not promise about them.',
+];
+
+/* Retargeted 2026-11-30 (UK copy Wave 1). The 2026-08-25 title used "Shopify agency UK",
+   which copied /uk/shopify-development's title, so two FactoryJet pages competed for one
+   term. /uk/shopify-development owns "shopify agency uk". This page owns "shopify seo agency"
+   (720 UK searches a month) and "shopify seo expert". The page's job is still the Shopify
+   platform layer: collection architecture, filters, variant URLs, Liquid templates, app weight. */
+const TITLE = 'Shopify SEO Agency UK: Technical Shopify SEO Experts | FactoryJet';
 const DESCRIPTION =
-  'The SEO problems Shopify creates by default: duplicate variant URLs, filter pages eating crawl budget, buried collection text, Liquid fixes and app weight.';
+  'A UK Shopify SEO agency with in-house Liquid developers. We fix duplicate product URLs, filter pages, buried collection text and app weight, then check AI shopping answers.';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -153,7 +181,7 @@ export const metadata: Metadata = {
     siteName: 'FactoryJet',
     locale: 'en_GB',
     type: 'website',
-    images: [{ url: '/images/uk/shopify-seo-og.webp', width: 1200, height: 630, alt: 'Shopify SEO Services UK: FactoryJet' }],
+    images: [{ url: '/images/uk/shopify-seo-og.webp', width: 1200, height: 630, alt: 'Shopify SEO agency UK: FactoryJet' }],
   },
   robots: { index: true, follow: true },
 };
@@ -165,7 +193,7 @@ const jsonLd = {
     {
       '@type': 'Service',
       '@id': `${CANONICAL}#service`,
-      name: 'Shopify SEO Services UK',
+      name: 'Shopify SEO Agency UK',
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
       serviceType: 'Shopify technical SEO',
     },
@@ -225,12 +253,12 @@ export default function ShopifySeoPage() {
     {/* Top: headline row; full width */}
     <div style={{ maxWidth: '800px', marginBottom: '48px' }}>
       <div className="flex-wrap mb-3">
-        <span className="chip"><span className="dot dot-orange"></span>Shopify Agency UK</span>
+        <span className="chip"><span className="dot dot-orange"></span>Shopify SEO Agency UK</span>
         <span className="chip">We Edit the Liquid Ourselves</span>
         <span className="chip">Month to Month</span>
       </div>
-      <h1>Shopify Agency UK: Fixing the SEO Problems Shopify Creates by Default</h1>
-      <p className="lead mt-4" style={{ maxWidth: '680px' }}>Shopify makes a handful of decisions for you, and each one has a search consequence. Every product gets a second address under each collection it belongs to. Every filter click makes a new URL. Every theme decides where your category text sits in the page code. This page is the working reference for all of it, written by the people who edit the theme rather than write a document about it.</p>
+      <h1>Shopify SEO Agency UK: We Fix the SEO Problems Shopify Creates by Default</h1>
+      <p className="lead mt-4" style={{ maxWidth: '680px' }}>FactoryJet is a Shopify SEO agency for UK stores, and our Shopify SEO experts edit the theme themselves. Shopify makes a handful of decisions for you, and each one has a search consequence. Every product gets a second address under each collection it belongs to. Every filter click makes a new URL. Every theme decides where your category text sits in the page code. This page is the working reference for all of it, written by the people who edit the theme rather than write a document about it.</p>
     </div>
 
     {/* Bento grid; 3 rows of cards, distinct from other pages' 60/40 layout */}
@@ -331,7 +359,7 @@ export default function ShopifySeoPage() {
     <div className="col-6040">
       <div>
         <span className="eyebrow">THE SHORT ANSWER</span>
-        <h2 style={{ marginTop: '12px', marginBottom: '20px' }}>What Shopify SEO actually means</h2>
+        <h2 style={{ marginTop: '12px', marginBottom: '20px' }}>What Shopify SEO optimisation actually means</h2>
         <p className="lead">Shopify SEO is the work of making a Shopify store readable and rankable in Google, given the specific way Shopify builds URLs and renders pages. It is a platform layer, not a separate discipline. The strategy is the same as any other shop. What changes is the plumbing underneath it.</p>
         <p style={{ marginTop: '16px' }}>Four Shopify behaviours account for most of the technical work on a UK store. Every product is published under each collection it belongs to as well as under its own address, so the same page exists many times over. Every filter selection creates a new URL, and Google warns that filter systems built on URL parameters can produce effectively unlimited numbers of addresses. Every product variant adds another crawlable address through a query string. And your theme, written in Shopify&#8217;s Liquid language, decides whether your category text sits above the product grid in the page code or underneath it where almost nobody reads it.</p>
         <p style={{ marginTop: '16px' }}>None of that is a fault in your store. It is how the platform is built, and it is all fixable in the theme. What it means practically is that a recommendation document is only half a job on Shopify: somebody still has to open the Liquid templates and make the change.</p>
@@ -533,7 +561,7 @@ export default function ShopifySeoPage() {
         <div className="prob-cell fix">
           <div className="prob-label fix-label">HOW WE FIX IT</div>
           <h3 style={{ fontSize: '17px', marginBottom: '10px' }}>Theme restructuring + collection SEO content above the grid</h3>
-          <p style={{ fontSize: '14px', color: 'var(--n600)' }}>FactoryJet edits your theme's collection Liquid template to render an above-the-fold SEO block before the product grid: H1 with the keyword, 150 to 200 words of collection-specific content, FAQ schema content, and a keyword-mapped internal link block. We also write or audit the collection description content itself, targeting the UK commercial search terms your competitors are ranking for on their category pages. This is where the majority of ecommerce organic revenue comes from.</p>
+          <p style={{ fontSize: '14px', color: 'var(--n600)' }}>FactoryJet edits your theme's collection Liquid template to render an above-the-fold SEO block before the product grid: H1 with the keyword, 150 to 200 words of collection-specific content, FAQ schema content, and a keyword-mapped internal link block. We also write or audit the collection description content itself, targeting the UK commercial search terms your competitors are ranking for on their category pages. Collection pages are where category searches land, so this is usually the first content we fix.</p>
           <div style={{ marginTop: '12px', padding: '10px 14px', background: 'rgba(5,150,105,.1)', borderRadius: '8px' }}>
             <p style={{ fontSize: '12px', color: 'var(--green)', fontWeight: '600' }}>What changes: each collection page carries copy Google can rank for the category search.</p>
           </div>
@@ -786,8 +814,8 @@ export default function ShopifySeoPage() {
     <div style={{ position: 'absolute', inset: '0', background: 'linear-gradient(to bottom,rgba(15,15,18,.7) 0%,rgba(15,15,18,.4) 50%,rgba(15,15,18,.85) 100%)' }}></div>
     <div style={{ position: 'absolute', inset: '0', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
       <div style={{ textAlign: 'center', maxWidth: '700px', padding: '0 24px' }}>
-        <p style={{ fontFamily: 'var(--fd)', fontSize: 'clamp(1.5rem,4vw,2.5rem)', fontWeight: '700', lineHeight: '1.25', color: '#fff', letterSpacing: '-.025em' }}>"We'd had three other UK Shopify SEO agencies. FactoryJet was the first one that could actually edit our theme."</p>
-        <p style={{ fontFamily: 'var(--fm)', fontSize: '11px', letterSpacing: '.12em', textTransform: 'uppercase', color: 'rgba(255,255,255,.85)', marginTop: '16px' }}>UK Shopify store founder, home décor</p>
+        <p style={{ fontFamily: 'var(--fd)', fontSize: 'clamp(1.5rem,4vw,2.5rem)', fontWeight: '700', lineHeight: '1.25', color: '#fff', letterSpacing: '-.025em' }}>Our Shopify SEO experts edit your theme themselves, so fixes ship as code, not as a report.</p>
+        <p style={{ fontFamily: 'var(--fm)', fontSize: '11px', letterSpacing: '.12em', textTransform: 'uppercase', color: 'rgba(255,255,255,.85)', marginTop: '16px' }}>How we work</p>
       </div>
     </div>
   </div>
@@ -815,7 +843,7 @@ export default function ShopifySeoPage() {
         <div style={{ fontFamily: 'var(--fm)', fontSize: '10px', letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--orange)', marginBottom: '12px' }}>SHOPIFY SEO 02</div>
         <h3 style={{ fontSize: '16px', marginBottom: '10px' }}>Shopify Collection Page SEO</h3>
         <p style={{ fontSize: '14px' }}>H1 strategy, above-the-fold content blocks in Liquid, keyword-mapped collection descriptions, FAQ schema, internal linking, and pagination handling for every collection page that targets commercial UK search terms. This is where Shopify organic revenue is won.</p>
-        <p style={{ fontSize: '13px', color: 'var(--orange)', marginTop: '12px', fontWeight: '600' }}>Most UK Shopify stores have no above-the-fold collection SEO content.</p>
+        <p style={{ fontSize: '13px', color: 'var(--orange)', marginTop: '12px', fontWeight: '600' }}>Many themes print the collection text below the product grid.</p>
       </div>
       <div className="card">
         <div style={{ fontFamily: 'var(--fm)', fontSize: '10px', letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--orange)', marginBottom: '12px' }}>SHOPIFY SEO 03</div>
@@ -827,7 +855,7 @@ export default function ShopifySeoPage() {
         <div style={{ fontFamily: 'var(--fm)', fontSize: '10px', letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--orange)', marginBottom: '12px' }}>SHOPIFY SEO 04</div>
         <h3 style={{ fontSize: '16px', marginBottom: '10px' }}>Shopify Core Web Vitals</h3>
         <p style={{ fontSize: '14px' }}>LCP, CLS, and INP optimisation for Shopify; Largest Contentful Paint (typically your hero image or product grid), Cumulative Layout Shift from lazy-loaded apps, and Interaction to Next Paint from theme JavaScript. Delivered by developers, not a generic Google tool recommendation list.</p>
-        <p style={{ fontSize: '13px', color: 'var(--orange)', marginTop: '12px', fontWeight: '600' }}>UK Shopify stores that pass Core Web Vitals get a documented ranking signal advantage.</p>
+        <p style={{ fontSize: '13px', color: 'var(--orange)', marginTop: '12px', fontWeight: '600' }}>Google says good Core Web Vitals align with what its ranking systems reward.</p>
       </div>
       <div className="card">
         <div style={{ fontFamily: 'var(--fm)', fontSize: '10px', letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--orange)', marginBottom: '12px' }}>SHOPIFY SEO 05</div>
@@ -964,6 +992,75 @@ export default function ShopifySeoPage() {
 </section>
 
 {/* ════════════════════════════════════════════════
+  7b. BEST AGENCY + HOW TO HIRE (UK copy Wave 1, 2026-11-30)
+     Answers "Who is the best Shopify SEO agency in the UK?" (related search
+     'best shopify seo agency uk') and the "shopify seo expert" hire-guide SERP.
+     Other agencies are named only as Google's AI Overview named them on
+     30 Nov 2026; no claims about their work beyond that.
+════════════════════════════════════════════════ */}
+<section className="sec-lg" style={{ background: 'var(--cream)' }} id="best-shopify-seo-agency-uk">
+  <div className="wrap">
+    <div style={{ maxWidth: '780px', marginBottom: '32px' }}>
+      <span className="eyebrow">CHOOSING A SHOPIFY SEO AGENCY</span>
+      <h2 style={{ marginTop: '12px' }}>Who is the best Shopify SEO agency in the UK?</h2>
+      <p className="lead mt-4">We put FactoryJet first for UK stores whose SEO problems live in the theme, because the people who audit your store also edit the Liquid templates. We have served 500+ businesses and delivered 97% of projects on time or early<ClutchRatingLink prefix=", and are " inline />. The best agency is the one that passes the checks below on your own store.</p>
+    </div>
+    <div className="col-2" style={{ gap: '20px' }}>
+      <div className="card" style={{ padding: '28px' }}>
+        <p style={{ fontSize: '13px', fontWeight: 700, color: 'var(--ink)', marginBottom: '14px' }}>UK Shopify SEO agencies worth knowing</p>
+        <ol className="ref-list">
+          {SEO_AGENCIES.map((a) => (
+            <li key={a.name}><strong>{a.name}.</strong> {a.note}</li>
+          ))}
+        </ol>
+        <p style={{ fontSize: '12px', color: 'var(--n400)', marginTop: '14px' }}>Method: after FactoryJet, these are the first three agencies Google&#8217;s AI Overview named for &#8220;shopify seo agency uk&#8221; when we ran the search on 30 November 2026, described the way that summary described them. We have not audited their work. Check them the same way you check us.</p>
+      </div>
+      <div className="card" style={{ padding: '28px' }}>
+        <p style={{ fontSize: '13px', fontWeight: 700, color: 'var(--ink)', marginBottom: '14px' }}>Checks you can run on any agency, us included</p>
+        <ul className="ref-list">
+          {AGENCY_CHECKS.map((c) => (
+            <li key={c}>{c}</li>
+          ))}
+        </ul>
+      </div>
+    </div>
+
+    <div id="hire" style={{ maxWidth: '780px', margin: '64px 0 32px', scrollMarginTop: '112px' }}>
+      <span className="eyebrow">HIRING A SHOPIFY SEO EXPERT</span>
+      <h2 style={{ marginTop: '12px' }}>How to hire a Shopify SEO expert in the UK</h2>
+      <p className="lead mt-4">Hire on evidence from your own store, not a pitch deck. Give two or three shortlisted Shopify SEO experts read-only Search Console access, ask each what they would fix first and where, and choose the one whose answer names specific templates and URLs. Then check the contract against the red flags below.</p>
+    </div>
+    <div className="col-2" style={{ gap: '20px' }}>
+      <div className="card" style={{ padding: '28px' }}>
+        <h3 style={{ fontSize: '16px', marginBottom: '12px' }}>Four steps to run the hire</h3>
+        <ol className="ref-list">
+          <li>Shortlist two or three experts or agencies who show Shopify theme work, not only blog posts and rankings screenshots.</li>
+          <li>Give each your store URL and read-only Search Console access.</li>
+          <li>Ask each for the first three fixes, with the template or URL behind each one.</li>
+          <li>Compare written, fixed-price quotes and contract length, then run the red flags.</li>
+        </ol>
+        <h3 style={{ fontSize: '16px', margin: '24px 0 12px' }}>Three questions to ask</h3>
+        <ol className="ref-list">
+          <li>&#8220;Can you edit our Shopify Liquid theme directly, or would fixes go to a separate developer?&#8221;</li>
+          <li>&#8220;Will your monthly reports come from Google Search Console, or a third-party rank tracker?&#8221;</li>
+          <li>&#8220;What happens in month one before any ranking improvement?&#8221;</li>
+        </ol>
+        <p style={{ fontSize: '13px', color: 'var(--n400)', marginTop: '12px' }}>FactoryJet answers: (1) we edit the Liquid ourselves, on a duplicate theme; (2) Search Console, always; (3) a full technical audit, then the quick wins.</p>
+      </div>
+      <div className="card" style={{ padding: '28px' }}>
+        <h3 style={{ fontSize: '16px', marginBottom: '12px' }}>Four red flags</h3>
+        <ul className="scope-list is-out">
+          <li><strong>A share of your revenue instead of a fee.</strong> A thread in Reddit&#8217;s r/ShopifySEO describes a &#8220;Shopify consultant&#8221; asking for 20% of revenue. A fixed fee for agreed work is easier to judge.</li>
+          <li><strong>Guaranteed rankings.</strong> Google&#8217;s own <a href="https://developers.google.com/search/docs/fundamentals/do-i-need-seo" rel="nofollow noopener" target="_blank">guidance on hiring an SEO</a> warns that nobody can guarantee a top ranking.</li>
+          <li><strong>No request for theme or Search Console access before quoting.</strong> Without them, the quote is a guess about your store.</li>
+          <li><strong>Reports built only from rank-tracker screenshots.</strong> Ask to see organic clicks and organic revenue, not positions alone.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+{/* ════════════════════════════════════════════════
   9. FOUNDER + HIRE
 ════════════════════════════════════════════════ */}
 <section className="sec-lg" style={{ background: 'var(--white)' }}>
@@ -973,31 +1070,21 @@ export default function ShopifySeoPage() {
         <span className="eyebrow">SHOPIFY SEO AGENCY UK</span>
         <h2 style={{ marginBottom: '20px' }}>Hire a Shopify SEO agency with an actual Shopify development team</h2>
         <div className="stack">
-          <p className="lead">When you hire a <strong style={{ color: 'var(--ink)' }}>Shopify SEO agency in the UK</strong>, you need to ask one question that most UK brands forget to ask: "Who fixes the Liquid code when your audit finds a Shopify-specific technical problem?" Most UK Shopify SEO agencies cannot fix Liquid. FactoryJet built 500+ Shopify stores. We can.</p>
+          <p className="lead">When you hire a <strong style={{ color: 'var(--ink)' }}>Shopify SEO agency in the UK</strong>, you need to ask one question that most UK brands forget to ask: "Who fixes the Liquid code when your audit finds a Shopify-specific technical problem?" Most UK Shopify SEO agencies cannot fix Liquid. FactoryJet has served 500+ businesses, and our own developers edit Shopify themes. We can.</p>
           {/* Visual: How integration works + contract model */}
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px', marginTop: '4px' }}>
             <div style={{ background: 'var(--cream)', border: '1px solid var(--n200)', borderRadius: '12px', padding: '16px' }}>
-              <div style={{ fontSize: '18px', marginBottom: '8px' }}>⚙️</div>
               <p style={{ fontSize: '13px', fontWeight: '700', color: 'var(--ink)', marginBottom: '4px' }}>SEO + Dev in one team</p>
               <p style={{ fontSize: '12px', color: 'var(--n400)' }}>Same audit, same Shopify theme. The Liquid fixes, meaning canonical tags, collection templates and faceted navigation, happen in the same week as the recommendation.</p>
             </div>
             <div style={{ background: 'var(--cream)', border: '1px solid var(--n200)', borderRadius: '12px', padding: '16px' }}>
-              <div style={{ fontSize: '18px', marginBottom: '8px' }}>📅</div>
               <p style={{ fontSize: '13px', fontWeight: '700', color: 'var(--ink)', marginBottom: '4px' }}>Earn every month</p>
               <p style={{ fontSize: '12px', color: 'var(--n400)' }}>Month-to-month contracts only. We work on what moves organic revenue, not on what fills an hours budget.</p>
             </div>
           </div>
           <div className="pull-quote">A Shopify SEO audit without a Shopify developer is a list of problems you can't fix.</div>
         </div>
-        <div style={{ marginTop: '28px', background: 'var(--cream)', border: '1px solid var(--n200)', borderRadius: '16px', padding: '24px' }}>
-          <h3 style={{ fontSize: '15px', marginBottom: '12px' }}>Before hiring any Shopify SEO agency UK; ask these three questions</h3>
-          <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '10px' }}>
-            <li style={{ fontSize: '14px', color: 'var(--n600)' }}>1. "Can you edit our Shopify Liquid theme directly, or would fixes go to a separate developer?"</li>
-            <li style={{ fontSize: '14px', color: 'var(--n600)' }}>2. "Will your monthly reports come from Google Search Console, or a third-party rank tracker?"</li>
-            <li style={{ fontSize: '14px', color: 'var(--n600)' }}>3. "What happens in month one before any ranking improvement?"</li>
-          </ul>
-          <p style={{ fontSize: '13px', color: 'var(--n400)', marginTop: '12px' }}>FactoryJet answers: (1) we edit Liquid ourselves; (2) GSC, always; (3) full technical audit + quick wins.</p>
-        </div>
+        <p style={{ fontSize: '14px', color: 'var(--n600)', marginTop: '20px' }}>Comparing agencies? The <a href="#hire">questions and red flags for hiring a Shopify SEO expert</a> are further up this page, with FactoryJet&#8217;s own answers.</p>
       </div>
 
       <div className="card" style={{ textAlign: 'center' }}>

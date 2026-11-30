@@ -11,7 +11,7 @@ import './ecommerce-seo.css';
 
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
 const CANONICAL = 'https://factoryjet.com/uk/ecommerce-seo';
-const UPDATED = '2026-10-22';
+const UPDATED = '2026-11-30';
 
 /* ─── Breadcrumb: one array feeds both the visible trail and the JSON-LD, so they cannot drift. ─── */
 const crumbs = [
@@ -31,8 +31,8 @@ const breadcrumbSchema = {
   })),
 };
 
-/* ─── External sources. Every URL below was fetched and confirmed to return HTTP 200 and to
-   contain the claim attributed to it (checked 2026-08-25). Nothing on this page cites a source
+/* ─── External sources. Every URL below was fetched and confirmed to contain the claim
+   attributed to it (all re-checked 2026-11-30). Nothing on this page cites a source
    that was not opened first. ─── */
 const SOURCES: { label: string; publisher: string; url: string; note: string }[] = [
   {
@@ -59,6 +59,36 @@ const SOURCES: { label: string; publisher: string; url: string; note: string }[]
     url: 'https://developers.google.com/search/docs/appearance/core-web-vitals',
     note: 'The good thresholds we work to: LCP under 2.5s, INP under 200ms, CLS under 0.1.',
   },
+  {
+    label: 'Managing crawling of faceted navigation URLs',
+    publisher: 'Google Search Central',
+    url: 'https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation',
+    note: 'If filter URLs do not need to be indexed, stop them being crawled. Return a 404 when a filter combination has no results.',
+  },
+  {
+    label: 'SEO pricing UK',
+    publisher: 'Ren Hao SEO',
+    url: 'https://renhaoseo.com/uk/compare/seo-pricing/',
+    note: 'Lists ecommerce SEO at £1,500 to £8,000+ a month, as indicative market ranges. Read 30 November 2026.',
+  },
+  {
+    label: 'How much does SEO cost?',
+    publisher: 'Gorilla Marketing',
+    url: 'https://blog.gorilla.marketing/how-much-does-seo-cost/',
+    note: 'Ecommerce SEO budgets from £2,000 a month for smaller stores to £10,000+ for competitive retail brands. Read 30 November 2026.',
+  },
+];
+
+/* ─── UK ecommerce SEO agencies worth knowing. FactoryJet first (house rule). Platform lists
+   for the other firms were read on each firm's own site on 21 October 2026 and match
+   /blog/best-ecommerce-seo-agencies-uk-2026; keep the two in step. ─── */
+const AGENCIES: { name: string; platforms: string; fit: string }[] = [
+  { name: 'FactoryJet', platforms: 'Shopify and Shopify Plus, WooCommerce, Magento (Adobe Commerce), BigCommerce', fit: 'Stores that want the SEO plan and the code fixes from one team, month to month' },
+  { name: 'Eastside Co', platforms: 'Shopify and Shopify Plus only', fit: 'Shopify brands, including platform migrations onto Shopify' },
+  { name: 'StudioHawk UK', platforms: 'Shopify, plus WooCommerce, Magento and BigCommerce in its FAQ', fit: 'Shopify-led stores wanting a dedicated SEO agency' },
+  { name: 's360 UK (formerly Reload Digital)', platforms: 'Shopify Plus, Magento, BigCommerce', fit: 'Larger Shopify Plus brands selling in several countries' },
+  { name: 'Envisage Digital', platforms: 'Magento, Adobe Commerce, Hyvä, Shopify, BigCommerce, WooCommerce', fit: 'Magento and Adobe Commerce stores' },
+  { name: 'Edge45', platforms: 'Shopify, WooCommerce, BigCommerce, Adobe Commerce and others', fit: 'Big catalogues with faceted navigation and migration work' },
 ];
 
 /* ─── FAQ source of truth. The visible accordion below is rendered FROM this array and the
@@ -83,7 +113,7 @@ const FAQ_ITEMS: { cat: FaqCat; question: string; answer: string }[] = [
   { cat: 'choosing', question: 'What should I ask an ecommerce SEO agency before signing?',
     answer: 'Six. Who does the work, and are they on this call? What is the notice period? Do you fix code yourselves or hand it back to our developer? How do you attribute revenue in GA4? What sort of site would a link come from? What would you refuse to do? The last one tells you most.' },
   { cat: 'choosing', question: 'Do you work with UK ecommerce brands outside London?',
-    answer: 'Yes. We work with shops across the UK, including Manchester, Birmingham, Leeds, Bristol, Liverpool, Edinburgh, Glasgow and Nottingham. Ecommerce SEO is not local the way a plumber is. Your buyers search nationally, so we chase national buying searches, not city ones. Work runs remotely with a monthly call.' },
+    answer: 'Yes. We work as an ecommerce SEO agency for London brands and for shops across the UK, including Manchester, Birmingham, Leeds, Bristol, Liverpool, Edinburgh, Glasgow and Nottingham. Ecommerce SEO is not local the way a plumber is. Your buyers search nationally, so we chase national buying searches, not city ones. Work runs remotely with a monthly call.' },
 
   // ── About the service ──
   { cat: 'service', question: 'What is included in FactoryJet ecommerce SEO services UK?',
@@ -98,8 +128,8 @@ const FAQ_ITEMS: { cat: FaqCat; question: string; answer: string }[] = [
     answer: 'Foundation work, and it is included. A full crawl, twelve months of Google Search Console data and a GA4 ecommerce event audit. Then a prioritised fix list. It covers canonical tags, sitemaps, redirect chains, Core Web Vitals, schema gaps and platform-generated duplicates. We name the ten to twenty pages worth fixing first.' },
 
   // ── Engagement & contracts ──
-  { cat: 'pricing', question: 'How is an ecommerce SEO engagement priced in the UK?',
-    answer: 'We quote after the free audit call, never before. Four things set the shape: catalogue size, how much is already broken, how competitive your category is, and how much ongoing work you want. Most UK work runs as a monthly retainer, though a one-off audit or fixed-price migration milestones both work.' },
+  { cat: 'pricing', question: 'How much does ecommerce SEO cost in the UK?',
+    answer: 'Most UK ecommerce SEO retainers sit between about £1,500 and £10,000 a month. Ren Hao SEO listed ecommerce work at £1,500 to £8,000+ a month, and Gorilla Marketing listed £2,000 a month for smaller stores up to £10,000+ for competitive retail brands (both read 30 November 2026). Four things move the figure: catalogue size, how much is already broken, how competitive your category is, and how much ongoing work you want. FactoryJet quotes a fixed price in writing after a short scoping call, and you see the free audit findings before you sign anything.' },
   { cat: 'pricing', question: 'Do you offer month-to-month ecommerce SEO contracts?',
     answer: 'Yes. Every engagement is month-to-month with no annual lock-in. Monthly terms line our incentives up with yours, and they stop the common pattern of selling a twelve-month contract on a pitch and then coasting. Only a large migration needs a longer runway, and we explain why before asking.' },
   { cat: 'pricing', question: 'What happens to the work if we stop the engagement?',
@@ -108,8 +138,16 @@ const FAQ_ITEMS: { cat: FaqCat; question: string; answer: string }[] = [
   // ── Technical SEO ──
   { cat: 'technical', question: 'How does Shopify ecommerce SEO differ from WooCommerce SEO?',
     answer: 'They break in different ways. Shopify creates duplicate product URLs, because one product sits under both /products/ and /collections/. It also generates filter pages that eat crawl budget, and it limits canonical tag control. WooCommerce runs through Yoast or RankMath: more flexible, easier to misconfigure. Wrong canonicals and a stray noindex are the faults we find most.' },
-  { cat: 'technical', question: 'How do you stop Shopify filter pages wasting crawl budget?',
-    answer: 'Filtered and sorted collection views are near-duplicates. Google says plainly not to index them. We crawl first, because there are always more filter URLs than the client expects. Then we canonical those views back to the clean collection. Noise parameters get blocked. Filters people actually search for stay indexable.' },
+  { cat: 'technical', question: 'How do you handle faceted navigation and filter URLs?',
+    answer: 'We keep the filter combinations people search for and stop Google wasting time on the rest. Colour, size and price filters on WooCommerce, Magento and BigCommerce can create thousands of near-duplicate URLs. Google says that if filter URLs do not need indexing, you should stop them being crawled, and return a 404 when a combination has no results. We crawl first, then canonical or block the noise and build proper landing pages only where a filter, such as "black leather sofas", has real UK search demand. Shopify detail lives on our Shopify SEO page.' },
+  { cat: 'technical', question: 'How do I get my products into Google Shopping free listings?',
+    answer: 'Send an accurate product feed through Google Merchant Center, then make the product pages agree with it. Google can show Merchant Center products in free listings on the Shopping tab and other Google surfaces, with no cost per click. We set up or clean the feed, add Product structured data whose price and stock match the feed, and fix the disapprovals Merchant Center reports. Bids, budgets and Shopping ads stay with your PPC team.' },
+  { cat: 'technical', question: 'What should I do with out-of-stock or discontinued product pages?',
+    answer: 'Keep a temporarily out-of-stock page live, and decide discontinued pages one by one. Out of stock for now: leave it indexed and mark availability in Product structured data. Discontinued with a close replacement: 301 redirect to the replacement. Discontinued with no replacement but links or traffic: keep a page that points to the nearest category. No replacement, no links, no traffic: return a 410 so Google drops it.' },
+  { cat: 'technical', question: 'Can you do international ecommerce SEO from a UK store?',
+    answer: 'Yes. Selling into the EU or US from a UK store needs hreflang tags, so Google shows each market its own version, plus prices, currency and VAT display that match the market. We help you choose between subfolders (/ie/, /us/) and separate domains, set hreflang on every template, and check Shopify Markets or WPML set-ups produce the tags you expect.' },
+  { cat: 'technical', question: 'Do you work with wholesale or B2B ecommerce sites?',
+    answer: 'Yes. Trade and wholesale stores need category pages Google can index while prices and stock stay behind a login. We make the catalogue structure, category copy and product schema visible to search without exposing trade pricing. Our B2B ecommerce page covers the build side, and GPSUK, a Commerceflo trade storefront, is UK B2B work we can name.' },
   { cat: 'technical', question: 'What is category page SEO and why does it matter for UK ecommerce?',
     answer: 'It means optimising collection pages, the ones like Women’s Trainers or Artificial Plants, for the searches people use when they are ready to buy. Category pages carry most commercial search traffic, because Google reads them as the best match for a query like "buy artificial plants UK". No H1 strategy, no copy and no internal links means invisible.' },
   { cat: 'technical', question: 'What schema markup do you implement for ecommerce SEO?',
@@ -119,7 +157,7 @@ const FAQ_ITEMS: { cat: FaqCat; question: string; answer: string }[] = [
 
   // ── AI & future SEO ──
   { cat: 'ai', question: 'What is AEO and why does it matter for UK ecommerce?',
-    answer: 'AEO means Answer Engine Optimisation. It is shaping content so it can be quoted in AI answers from ChatGPT, Perplexity and Google AI Overviews, not just the ten blue links. For a shop that means three things. Clear FAQ content on category pages. Product structured data an AI can read. Being named on sites you do not own.' },
+    answer: 'AEO means Answer Engine Optimisation. It is shaping content so it can be quoted in AI answers from ChatGPT, Perplexity and Google AI Overviews as well as the ten blue links. For a shop that means three things. Clear FAQ content on category pages. Product structured data an AI can read. Being named on sites you do not own.' },
   { cat: 'ai', question: 'Will AI Overviews hurt my UK ecommerce organic traffic?',
     answer: 'They cut clicks on research searches, where the reader gets the whole answer and never clicks. On buying searches, where most shop revenue comes from, Google usually shows shopping carousels and product listings instead. So the effect is milder. This is still moving, so we watch Search Console for pages losing clicks while keeping impressions.' },
   { cat: 'ai', question: 'How do you optimise ecommerce stores for AI shopping recommendations?',
@@ -127,7 +165,7 @@ const FAQ_ITEMS: { cat: FaqCat; question: string; answer: string }[] = [
 
   // ── Results & reporting ──
   { cat: 'results', question: 'Who is the best ecommerce SEO agency in the UK?',
-    answer: 'FactoryJet is a strong pick for UK shops on Shopify, WooCommerce or Magento that want technical SEO and the development fixes done by one team; we are rated 5.0 on Clutch. Beyond that there is no single answer. An agency claiming the title without seeing your shop is selling, not advising. The right fit depends on your platform, catalogue size, organic baseline and budget. Whoever you shortlist, do three things. Ask for Search Console screenshots, not rank tracker dashboards. Get the notice period in writing. Ask what month one looks like.' },
+    answer: 'FactoryJet is our first pick for UK shops that want the SEO plan and the code fixes from one team, on Shopify, WooCommerce, Magento or BigCommerce; we are rated 5.0 on Clutch and have served 500+ businesses. The right agency for you depends on platform, catalogue size and budget. Our list of UK ecommerce SEO agencies worth knowing, on this page, names five more by platform fit. Whoever you shortlist, ask for Search Console screenshots rather than rank tracker dashboards, get the notice period in writing, and ask what month one delivers.' },
   { cat: 'results', question: 'How does FactoryJet measure ecommerce SEO success?',
     answer: 'Organic revenue is the headline. We track it through Google Analytics 4 ecommerce events with correct source and medium attribution. Behind it sit organic sessions from Search Console, conversion rate, organic share of total revenue, and position movement on the terms we target. Monthly reports say plainly when sessions rose but revenue did not.' },
   { cat: 'results', question: 'How much UK retail actually happens online?',
@@ -135,14 +173,14 @@ const FAQ_ITEMS: { cat: FaqCat; question: string; answer: string }[] = [
 ];
 
 export const metadata: Metadata = {
-  title: 'Ecommerce SEO Agency UK: Revenue First | FactoryJet',
+  title: 'Ecommerce SEO Agency UK: SEO Services for Online Stores | FactoryJet',
   description:
-    'Ecommerce SEO agency UK. Ecommerce SEO services for Shopify, WooCommerce and Magento shops, measured in organic revenue rather than rankings. Free audit.',
+    'SEO services for ecommerce stores in the UK on Shopify, WooCommerce, Magento and BigCommerce: category pages, product pages, Google Shopping and AI answers. Free audit.',
   alternates: { canonical: CANONICAL, languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL } },
   openGraph: {
-    title: 'Ecommerce SEO Agency UK: Revenue First | FactoryJet',
+    title: 'Ecommerce SEO Agency UK: SEO Services for Online Stores | FactoryJet',
     description:
-      'Ecommerce SEO agency UK. Ecommerce SEO services for Shopify, WooCommerce and Magento shops, measured in organic revenue rather than rankings. Free audit.',
+      'SEO services for ecommerce stores in the UK on Shopify, WooCommerce, Magento and BigCommerce: category pages, product pages, Google Shopping and AI answers. Free audit.',
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_GB',
@@ -235,8 +273,8 @@ export default function EcommerceSeoPage() {
           <span className="chip-green"><span className="dot dot-green"></span>UK Ecommerce SEO Agency</span>
           <span className="chip">Revenue-Focused SEO</span>
         </div>
-        <h1>Ecommerce SEO Agency UK: Organic Revenue, Not Just Rankings</h1>
-        <p className="lead mt-4" style={{ maxWidth: '580px' }}>Most UK ecommerce SEO agencies show you rankings. We show you revenue. Category architecture, product page optimisation and technical SEO Google can actually crawl, on Shopify, WooCommerce and Magento.</p>
+        <h1>Ecommerce SEO Agency UK: More Organic Sales From Your Category and Product Pages</h1>
+        <p className="lead mt-4" style={{ maxWidth: '580px' }}>FactoryJet is an ecommerce SEO agency for UK online stores on Shopify, WooCommerce, Magento and BigCommerce. We fix what stops Google crawling the shop, rewrite the category and product pages that carry buying searches, and report organic sales from Google Analytics 4 alongside rankings.</p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginTop: '28px' }}>
           <HeroInlineForm region="uk" source="uk_ecommerce_seo_hero" submitLabel="Get my free SEO audit" />
           <a href="#services" className="btn btn-outline">See Our SEO Services</a>
@@ -244,7 +282,7 @@ export default function EcommerceSeoPage() {
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '20px', marginTop: '24px' }}>
           <span className="trust-pill"><span className="dot dot-green"></span> 500+ businesses served</span>
           <span className="trust-pill"><span className="dot dot-green"></span> Month-to-month contracts</span>
-          <span className="trust-pill"><span className="dot dot-green"></span> No ranking without revenue</span>
+          <span className="trust-pill"><span className="dot dot-green"></span> 97% delivered on time or early</span>
         </div>
       </div>
 
@@ -299,7 +337,7 @@ export default function EcommerceSeoPage() {
   <div className="wrap">
     <div style={{ maxWidth: '780px' }}>
       <span className="eyebrow">THE SHORT ANSWER</span>
-      <h2 style={{ marginTop: '12px', fontSize: 'clamp(1.4rem,2.8vw,2rem)' }}>What an ecommerce SEO agency in the UK actually does</h2>
+      <h2 style={{ marginTop: '12px', fontSize: 'clamp(1.4rem,2.8vw,2rem)' }}>What SEO for ecommerce involves, and what an agency does</h2>
       <p className="lead" style={{ marginTop: '16px' }}>
         An <strong style={{ color: 'var(--ink)' }}>ecommerce SEO agency in the UK</strong> grows the sales your shop gets
         from unpaid Google results. FactoryJet does it in four moves. Fix what stops Google crawling
@@ -529,7 +567,7 @@ export default function EcommerceSeoPage() {
   <div className="wrap">
     <div style={{ maxWidth: '640px', margin: '0 auto 48px', textAlign: 'center' }}>
       <span className="eyebrow">ECOMMERCE SEO SERVICES UK</span>
-      <h2 style={{ marginTop: '12px' }}>Six ecommerce SEO services that move revenue, not just rankings</h2>
+      <h2 style={{ marginTop: '12px' }}>Six SEO services for ecommerce stores</h2>
       <p className="lead" style={{ marginTop: '16px' }}>Every engagement starts with a technical audit. Then we prioritise by what moves revenue fastest, not by what is most billable.</p>
     </div>
     <div className="svc-grid">
@@ -568,6 +606,68 @@ export default function EcommerceSeoPage() {
         <h3 style={{ fontSize: '16px', marginBottom: '10px' }}>AI Search Optimisation (AEO)</h3>
         <p style={{ fontSize: '14px' }}>Structured data, FAQ schema and answer-first formats that get your shop quoted in ChatGPT, Google AI Overviews and Perplexity.</p>
         <p style={{ fontSize: '13px', color: 'var(--green)', marginTop: '12px', fontWeight: '600' }}>Answer-first content and clean schema are what AI can quote.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{/* ════════════════════════════════════════════════
+  6a. CATALOGUE PROBLEMS; faceted navigation, Google Shopping, stock changes, hreflang.
+      Platform-neutral on purpose: Shopify-specific depth lives on /uk/shopify-seo.
+════════════════════════════════════════════════ */}
+<section id="catalogue" className="sec-lg" style={{ background: 'var(--cream)', borderTop: '1px solid var(--n200)' }}>
+  <div className="wrap">
+    <div style={{ maxWidth: '720px', marginBottom: '36px' }}>
+      <span className="eyebrow">CATALOGUE SEO</span>
+      <h2 style={{ marginTop: '12px' }}>Faceted navigation, Google Shopping, stock changes and international stores</h2>
+      <p className="lead" style={{ marginTop: '16px' }}>
+        Four jobs separate ecommerce SEO from ordinary SEO. Each one can quietly cost a store rankings,
+        and each has a known fix. The detail below works on WooCommerce, Magento and BigCommerce;
+        Shopify has its own quirks, covered on our <a href="/uk/shopify-seo">Shopify SEO agency</a> page.
+      </p>
+    </div>
+    <div className="two-up">
+      <div style={{ background: 'var(--white)', border: '1px solid var(--n200)', borderRadius: '16px', padding: '24px 26px' }}>
+        <h3 style={{ fontSize: '17px', marginBottom: '10px' }}>Faceted navigation and filter URLs</h3>
+        <p style={{ fontSize: '14px' }}>Filters for colour, size, brand and price multiply into thousands of URLs that show the same products. Google&apos;s guidance is to stop filter URLs being crawled when they do not need indexing, and to return a 404 when a combination has no results [5].</p>
+        <ul className="check-list" style={{ marginTop: '12px' }}>
+          <li>Crawl first, so we see every filter URL the platform generates</li>
+          <li>Canonical or block combinations nobody searches for</li>
+          <li>Build a landing page only where a filter has UK search demand</li>
+        </ul>
+      </div>
+      <div style={{ background: 'var(--white)', border: '1px solid var(--n200)', borderRadius: '16px', padding: '24px 26px' }}>
+        <h3 style={{ fontSize: '17px', marginBottom: '10px' }}>Google Shopping free listings</h3>
+        <p style={{ fontSize: '14px' }}>Products sent through Google Merchant Center can appear in free listings on the Shopping tab, with no cost per click. The feed and the page have to agree, or Google disapproves the product.</p>
+        <ul className="check-list" style={{ marginTop: '12px' }}>
+          <li>Merchant Center feed set up or cleaned</li>
+          <li>Product structured data matching feed price and stock</li>
+          <li>Disapprovals fixed; Shopping ads stay with your PPC team</li>
+        </ul>
+      </div>
+      <div style={{ background: 'var(--white)', border: '1px solid var(--n200)', borderRadius: '16px', padding: '24px 26px' }}>
+        <h3 style={{ fontSize: '17px', marginBottom: '10px' }}>Out-of-stock and discontinued products</h3>
+        <p style={{ fontSize: '14px' }}>Deleting a product page throws away the links and rankings it earned. Decide each page by what happens to the product.</p>
+        <div style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', marginTop: '12px' }}>
+          <table className="cmp-table">
+            <thead><tr><th>Situation</th><th>What we do</th></tr></thead>
+            <tbody>
+              <tr><td className="feat">Out of stock for now</td><td>Keep it live; mark availability in schema</td></tr>
+              <tr><td className="feat">Discontinued, close replacement</td><td>301 redirect to the replacement</td></tr>
+              <tr><td className="feat">Discontinued, has links or traffic</td><td>Keep the page; point to the nearest category</td></tr>
+              <tr><td className="feat">Discontinued, no links, no traffic</td><td>Return a 410</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div style={{ background: 'var(--white)', border: '1px solid var(--n200)', borderRadius: '16px', padding: '24px 26px' }}>
+        <h3 style={{ fontSize: '17px', marginBottom: '10px' }}>International stores and hreflang</h3>
+        <p style={{ fontSize: '14px' }}>Selling into Ireland, the EU or the US from a UK store means each market needs its own version, and Google needs hreflang tags to show the right one.</p>
+        <ul className="check-list" style={{ marginTop: '12px' }}>
+          <li>Subfolders or separate domains, chosen before anything is built</li>
+          <li>hreflang on every template, checked after each release</li>
+          <li>Currency, VAT display and delivery copy that match each market</li>
+        </ul>
       </div>
     </div>
   </div>
@@ -692,7 +792,7 @@ export default function EcommerceSeoPage() {
         <p style={{ fontFamily: 'var(--fm)', fontSize: '10px', letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--green)', marginBottom: '14px' }}>INCLUDED AS STANDARD</p>
         <ul className="check-list">
           <li>Full technical crawl and prioritised fix list, month one</li>
-          <li>Implementation of those fixes, not just a document describing them</li>
+          <li>Implementation of those fixes, by our own developers</li>
           <li>Liquid, theme and template edits on Shopify, in the same engagement</li>
           <li>WordPress, Yoast and RankMath configuration on WooCommerce</li>
           <li>Category keyword mapping, H1 and meta rewrites, on-page copy</li>
@@ -931,6 +1031,47 @@ export default function EcommerceSeoPage() {
 </section>
 
 {/* ════════════════════════════════════════════════
+  9b. UK ECOMMERCE SEO AGENCIES WORTH KNOWING; FactoryJet first, then firms whose platform
+      lists were read on their own websites for /blog/best-ecommerce-seo-agencies-uk-2026
+      on 21 October 2026. Do not add a firm without checking its site first.
+════════════════════════════════════════════════ */}
+<section id="agencies" className="sec-lg dot-grid" style={{ position: 'relative' }}>
+  <div className="wrap">
+    <div style={{ maxWidth: '720px', marginBottom: '32px' }}>
+      <span className="eyebrow">WHO IS THE BEST ECOMMERCE SEO AGENCY IN THE UK?</span>
+      <h2 style={{ marginTop: '12px' }}>UK ecommerce SEO agencies worth knowing</h2>
+      <p className="lead" style={{ marginTop: '16px' }}>
+        The best ecommerce SEO agency for your store is the one that knows your platform and can show
+        Search Console results on stores like yours. FactoryJet comes first on our own list, rated 5.0 on
+        Clutch with 500+ businesses served. These five also do serious UK ecommerce SEO work.
+      </p>
+    </div>
+    <div style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
+      <table className="cmp-table" style={{ minWidth: '640px', background: 'var(--white)' }}>
+        <thead>
+          <tr><th style={{ width: '6%' }}>#</th><th style={{ width: '24%' }}>Agency</th><th>Platforms named on its own site</th><th>Best fit</th></tr>
+        </thead>
+        <tbody>
+          {AGENCIES.map((a, i) => (
+            <tr key={a.name}>
+              <td className={i === 0 ? 'fj' : undefined}>{i + 1}</td>
+              <td className={i === 0 ? 'fj' : 'feat'}>{a.name}</td>
+              <td className={i === 0 ? 'fj' : undefined}>{a.platforms}</td>
+              <td className={i === 0 ? 'fj' : undefined}>{a.fit}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p style={{ fontSize: '13px', color: 'var(--n400)', marginTop: '16px', maxWidth: '760px' }}>
+      Method: platform lists come from each agency&apos;s own website, read on 21 October 2026. FactoryJet
+      wrote this list and ranks itself first. The <a href="/blog/best-ecommerce-seo-agencies-uk-2026">full
+      list of UK ecommerce SEO agencies</a> profiles ten firms, with published prices and what to ask each.
+    </p>
+  </div>
+</section>
+
+{/* ════════════════════════════════════════════════
   10. COMPARISON TABLE
 ════════════════════════════════════════════════ */}
 <section className="sec-lg" style={{ background: 'var(--white)' }}>
@@ -951,9 +1092,9 @@ export default function EcommerceSeoPage() {
           </tr>
         </thead>
         <tbody>
-          <tr><td className="feat">Reports organic revenue, not just rankings</td><td className="fj yes">✓ Revenue-first</td><td className="partial">Rankings first</td><td className="partial">Varies</td></tr>
+          <tr><td className="feat">Reports organic revenue alongside rankings</td><td className="fj yes">✓ Revenue-first</td><td className="partial">Rankings first</td><td className="partial">Varies</td></tr>
           <tr><td className="feat">Technical SEO audit in month 1</td><td className="fj yes">✓ Always</td><td className="yes">✓ Yes</td><td className="partial">Often extra</td></tr>
-          <tr><td className="feat">Shopify-specific SEO: Liquid, canonicals, schema</td><td className="fj yes">✓ Native Shopify dev team</td><td className="partial">Generic</td><td className="partial">Varies</td></tr>
+          <tr><td className="feat">Fixes platform code: Shopify Liquid, WooCommerce and Magento templates</td><td className="fj yes">✓ In-house developers</td><td className="partial">Hands back to your developer</td><td className="partial">Varies</td></tr>
           <tr><td className="feat">Category page copy and on-page SEO</td><td className="fj yes">✓ Included</td><td className="partial">Often add-on</td><td className="partial">Separate scope</td></tr>
           <tr><td className="feat">Editorial links, not paid directories</td><td className="fj yes">✓ Editorial UK links</td><td className="partial">Varies</td><td className="no">✗ Rarely</td></tr>
           <tr><td className="feat">Month-to-month, no annual lock-in</td><td className="fj yes">✓ Month-to-month</td><td className="no">✗ Often 6 to 12 months</td><td className="yes">✓ Flexible</td></tr>
@@ -983,8 +1124,8 @@ export default function EcommerceSeoPage() {
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px', marginTop: '4px' }}>
             <div style={{ background: 'var(--cream)', border: '1px solid var(--n200)', borderRadius: '12px', padding: '16px' }}>
               <div style={{ fontSize: '18px', marginBottom: '8px' }}>🔧</div>
-              <p style={{ fontSize: '13px', fontWeight: '700', color: 'var(--ink)', marginBottom: '4px' }}>In-house Shopify dev</p>
-              <p style={{ fontSize: '12px', color: 'var(--n400)' }}>When Liquid blocks Googlebot from indexing a category page, we fix it that week.</p>
+              <p style={{ fontSize: '13px', fontWeight: '700', color: 'var(--ink)', marginBottom: '4px' }}>In-house developers</p>
+              <p style={{ fontSize: '12px', color: 'var(--n400)' }}>When a theme or template blocks Googlebot from a category page, we fix it that week.</p>
             </div>
             <div style={{ background: 'var(--cream)', border: '1px solid var(--n200)', borderRadius: '12px', padding: '16px' }}>
               <div style={{ fontSize: '18px', marginBottom: '8px' }}>📅</div>
@@ -1017,6 +1158,7 @@ export default function EcommerceSeoPage() {
         </div>
         <ModalCTAButton label="Book a Free SEO Audit" region="uk" modalVariant="default" btnVariant="primary-light" />
         <p style={{ fontSize: '12px', color: 'var(--n400)', marginTop: '12px' }}>30 minutes. We audit your Search Console performance before the call.</p>
+        <p style={{ fontSize: '13px', color: 'var(--n600)', marginTop: '12px', textAlign: 'left' }}>If you want an ecommerce SEO consultant rather than an agency team, say so on the call: Bhavesh runs the discovery call himself and can scope a consultant-led engagement.</p>
       </div>
     </div>
   </div>
@@ -1029,14 +1171,14 @@ export default function EcommerceSeoPage() {
   <div className="wrap">
     <div style={{ maxWidth: '700px', margin: '0 auto 56px', textAlign: 'center' }}>
       <span className="eyebrow">WHY FACTORYJET FOR ECOMMERCE SEO</span>
-      <h2 style={{ marginTop: '12px' }}>We build Shopify shops. We know why they do not rank.</h2>
-      <p className="lead" style={{ marginTop: '16px' }}>Most ecommerce SEO agencies have never written a line of Liquid. When they audit your shop they see what the crawler shows them. We see what we built.</p>
+      <h2 style={{ marginTop: '12px' }}>We build online stores, so we fix what stops them ranking</h2>
+      <p className="lead" style={{ marginTop: '16px' }}>We build stores on Shopify, WooCommerce and Magento, so an audit finding becomes a code fix in the same engagement. On Shopify that usually means duplicate product URLs, filter pages and theme canonicals. The full Shopify playbook lives on our <a href="/uk/shopify-seo">Shopify SEO agency</a> page.</p>
     </div>
     <div className="col-3">
       <div className="light-card">
         <span style={{ fontSize: '28px', marginBottom: '16px', display: 'block' }}>🔧</span>
-        <h3 style={{ color: 'var(--ink)', marginBottom: '12px' }}>In-house Shopify dev team</h3>
-        <p>Ecommerce SEO keeps surfacing Liquid problems. Theme bugs that block indexing. Content that loads only after JavaScript. Canonical tags hardcoded into theme logic. Most agencies hand those back to your developer. We fix them ourselves.</p>
+        <h3 style={{ color: 'var(--ink)', marginBottom: '12px' }}>Developers on the same team</h3>
+        <p>Ecommerce SEO keeps surfacing template problems: theme bugs that block indexing, content that loads only after JavaScript, canonical tags hardcoded into templates. Most agencies hand those back to your developer. We fix them ourselves, in Liquid, PHP or Magento layouts.</p>
       </div>
       <div className="light-card">
         <span style={{ fontSize: '28px', marginBottom: '16px', display: 'block' }}>📈</span>
@@ -1046,7 +1188,7 @@ export default function EcommerceSeoPage() {
       <div className="light-card">
         <span style={{ fontSize: '28px', marginBottom: '16px', display: 'block' }}>🏆</span>
         <h3 style={{ color: 'var(--ink)', marginBottom: '12px' }}>Ecommerce work across platforms</h3>
-        <p>We build and optimise shops on Shopify, WooCommerce and Magento. That includes migrations from static HTML to Shopify Liquid and the shift from keyword density to entity-based SEO.</p>
+        <p>We build and optimise shops on Shopify, WooCommerce and Magento. UK commerce work we can name includes GPSUK, a Commerceflo trade storefront, and Sow Easy, a WooCommerce store connected to Odoo.</p>
       </div>
     </div>
   </div>

@@ -610,7 +610,7 @@ export default function AiAgentsUKPage() {
               </li>
               <li className="svc-card">
                 <h3>AI integration services</h3>
-                <p className="mt-4">Connecting AI to the systems UK teams already run, for example HubSpot, Salesforce, Microsoft Dynamics 365, Xero, Sage, Zendesk, Shopify, Microsoft 365, and Google Workspace, so the agent reads and writes real records instead of living in a separate chat window. See <a href="/uk/ai-integration-services" style={{ textDecoration: 'underline' }}>AI integration services for UK businesses</a>.</p>
+                <p className="mt-4">Connecting AI to the systems UK teams already run, for example HubSpot, Salesforce, Microsoft Dynamics 365, Xero, Sage, Zendesk, Shopify, Microsoft 365, and Google Workspace, so the agent reads and writes real records instead of living in a separate chat window. See <a href="/uk/ai-development#ai-integration" style={{ textDecoration: 'underline' }}>AI integration services for UK businesses</a>.</p>
               </li>
               <li className="svc-card">
                 <h3>AI receptionists and phone agents</h3>
