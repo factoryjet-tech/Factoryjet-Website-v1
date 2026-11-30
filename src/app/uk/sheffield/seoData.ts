@@ -5,8 +5,10 @@
 // BreadcrumbList JSON-LD in layout.tsx. Never hand-copy a second array: a trail
 // Google is told about but a human cannot see is a soft cloaking problem.
 //
-// Every URL in SOURCES was fetched and confirmed 200 on 2026-08-25, and the claim
-// attached to it was read off the fetched page, not assumed.
+// The ONS and Google URLs in SOURCES were fetched and confirmed 200 on 2026-08-25.
+// The three cost guides (Gorilla Marketing, LOCALiQ, Whito) were re-read live on
+// 2026-11-30 and every figure quoted from them was read off the fetched page.
+// Market ranges only: never put FactoryJet prices in this file.
 
 export const CANONICAL = 'https://factoryjet.com/uk/sheffield';
 
@@ -46,7 +48,29 @@ export const SOURCES = [
     href: 'https://developers.google.com/search/docs/appearance/structured-data/local-business',
     note: 'Documents the markup that tells Google a business its hours, departments and location details.',
   },
+  {
+    id: 'gorilla-seo-cost',
+    label: 'Gorilla Marketing, How much does SEO cost?',
+    href: 'https://blog.gorilla.marketing/how-much-does-seo-cost/',
+    note: 'Lists £500 to £3,000 a month for small and local businesses, and £500 to £2,000 a month for an experienced freelance SEO consultant. Read 30 November 2026.',
+  },
+  {
+    id: 'localiq-seo-cost',
+    label: 'LOCALiQ, How much does SEO cost in the UK?',
+    href: 'https://localiq.co.uk/blog/how-much-does-seo-cost-in-the-uk',
+    note: 'Lists £75 to £200 an hour for agencies and most experienced freelancers, and £500 to £5,000+ a month as a typical agency cost. Read 30 November 2026.',
+  },
+  {
+    id: 'whito-web-cost',
+    label: 'Whito, Website design costs in the UK',
+    href: 'https://whito.co.uk/research/website-design-costs-uk/',
+    note: 'Lists £3,000 to £6,000 as what most UK businesses pay for a professionally built website, and £5,000 to £20,000 or more for an online shop. Read 30 November 2026.',
+  },
 ] as const;
+
+export const GORILLA_SEO_COST = 'https://blog.gorilla.marketing/how-much-does-seo-cost/';
+export const LOCALIQ_SEO_COST = 'https://localiq.co.uk/blog/how-much-does-seo-cost-in-the-uk';
+export const WHITO_WEB_COST = 'https://whito.co.uk/research/website-design-costs-uk/';
 
 // ONS UK Business Counts, Sheffield (E08000019), 2025 reference year.
 // Queried from the Nomis API on 2026-08-25. Totals: 20,205 local units, of which

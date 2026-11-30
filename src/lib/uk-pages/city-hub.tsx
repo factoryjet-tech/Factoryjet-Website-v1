@@ -590,6 +590,45 @@ export default function CityHubPage({ city }: CityHubPageProps) {
           </section>
         )}
 
+        {/* 3c. Extra search-led sections, data-driven from cityDepth `sections`
+            (Glasgow, Southampton, Bristol today, UK copy Wave 3, 30 Nov 2026).
+            Cities without `sections` render nothing here. */}
+        {depth?.sections?.map((sec) => {
+          const ListTag = sec.ordered ? 'ol' : 'ul'
+          return (
+            <section key={sec.id} aria-labelledby={`city-${sec.id}-title`} className="border-t border-fj-neutral-200 bg-white px-6 py-16 md:px-8 md:py-20">
+              <div className="mx-auto max-w-[1160px]">
+                <h2 id={`city-${sec.id}-title`} className={H2}>{sec.title}</h2>
+                <p className={LEAD}>{sec.lead}</p>
+                <ListTag className="mt-10 grid gap-x-10 gap-y-8 md:grid-cols-2">
+                  {sec.items.map((it, i) => (
+                    <li key={it.title}>
+                      <h3 className="font-fj-display text-[1.125rem] font-semibold text-fj-ink">
+                        {sec.ordered ? `${i + 1}. ${it.title}` : it.title}
+                      </h3>
+                      <p className="mt-2 max-w-[54ch] font-fj-body text-[15px] leading-[1.65] text-fj-neutral-600">{it.note}</p>
+                    </li>
+                  ))}
+                </ListTag>
+                {sec.links && sec.links.length > 0 && (
+                  <div className="mt-8 flex flex-wrap gap-x-7 gap-y-3">
+                    {sec.links.map((l) => (
+                      <Link
+                        key={l.href}
+                        href={l.href}
+                        className="inline-flex items-center gap-1.5 font-fj-body text-[14.5px] font-semibold text-[#B23E13] transition-colors hover:text-[#F05A28]"
+                      >
+                        {l.label}
+                        <span aria-hidden="true">&rarr;</span>
+                      </Link>
+                    ))}
+                  </div>
+                )}
+              </div>
+            </section>
+          )
+        })}
+
         {/* 4. Services, six outbound in-content links to the national hubs */}
         <section className="px-6 py-16 md:px-8 md:py-20">
           <div className="mx-auto max-w-[1160px]">
@@ -692,7 +731,7 @@ export default function CityHubPage({ city }: CityHubPageProps) {
         {depth && (
           <section className="border-t border-fj-neutral-200 bg-white px-6 py-16 md:px-8 md:py-20">
             <div className="mx-auto max-w-[1160px]">
-              <h2 className={H2}>Towns and areas near {city.name} we also serve</h2>
+              <h2 className={H2}>{copy?.catchmentTitle ?? `Towns and areas near ${city.name} we also serve`}</h2>
               <p className={LEAD}>
                 {copy?.catchmentLead ?? (
                   <>

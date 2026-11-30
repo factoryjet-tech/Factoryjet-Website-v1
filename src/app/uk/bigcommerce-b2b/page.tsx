@@ -30,12 +30,18 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
       agency for a UK distributor with a large catalogue". The native vs
       built-around split and the agency checklist follow the US twin
       (/services/bigcommerce-b2b, 16 Nov 2026). Cost bands match the US twin
-      and /blog/best-bigcommerce-b2b-agencies-2026, all in USD. */
+      and /blog/best-bigcommerce-b2b-agencies-2026, all in USD.
+   6. 30 Nov 2026 (UK Wave 3): title and H1 lead with "BigCommerce Agency UK".
+      Added the UK agency list (AGENCIES, FactoryJet first, the rest
+      alphabetical, each described only from its own site read 30 Nov 2026,
+      no ratings or results) and PAA FAQs on monthly cost, safety, which
+      companies use it, competitors and support. UK plan prices, cost guide
+      bands and Accelerator packages re-read 30 Nov 2026. */
 
 const CANONICAL = 'https://factoryjet.com/uk/bigcommerce-b2b';
-const UPDATED = '2026-11-17';
-const TITLE = 'BigCommerce B2B Edition Agency UK for Large Catalogues | FactoryJet';
-const H1 = 'BigCommerce B2B Edition agency for UK distributors with large catalogues';
+const UPDATED = '2026-11-30';
+const TITLE = 'BigCommerce Agency UK for B2B Edition Stores | FactoryJet';
+const H1 = 'BigCommerce Agency UK for B2B Edition Trade Portals and Large Catalogues';
 
 /* Design tokens, copied by value from ../ai-agents/ai-agents.css so inline
    styles stay on-system without CSS custom property references in this file. */
@@ -73,10 +79,12 @@ const SRC_B2B_HELP = 'https://support.bigcommerce.com/articles/en_US/Knowledge/B
 // the parent company's rename (see SRC_SEC_RENAME), so its "Nasdaq: BIGC"
 // ticker is out of date. Do not quote that ticker as current.
 const SRC_B2B_PRESS = 'https://www.commerce.com/en-GB/press/b2b-multi-account-hierarchy-and-cpq-press-release/';
-// BigCommerce UK pricing: "Prices are in US Dollars and exclude all forms of
-// tax (US Sales, GST, VAT)." Core $29, Growth $79, Scale $299 a month billed
-// annually; Performance custom, starting at $1,499 a month, billed annually.
-// B2B Edition not priced on the page.
+// BigCommerce UK pricing, re-read 30 Nov 2026: "Prices are in US Dollars and
+// exclude all forms of tax (US Sales, GST, VAT)." Monthly billing: Core $39,
+// Growth $105, Scale $399. Performance "starting at $1,499 per month, billed
+// annually". Annual rates are lower, but the page showed two different annual
+// figures (a limited-time offer to 31 Dec 2026 and the feature table), so the
+// page quotes the monthly figures only. B2B Edition not priced on the page.
 // SEC Form 8-K, filed for 31 July 2025: BigCommerce Holdings, Inc. changed its
 // name to Commerce.com, Inc. effective 31 July 2025, and its Nasdaq ticker
 // moved from BIGC to CMRC from the open on 1 August 2025. Commerce.com's FAQ
@@ -88,6 +96,15 @@ const SRC_SEC_RENAME = 'https://www.sec.gov/Archives/edgar/data/1626450/00009501
 // 29 Oct 2026, so Direct Debit is written as a scoping item, not a feature.
 const SRC_BC_PAYMENTS_UK = 'https://www.bigcommerce.com/blog/bigcommerce-payments-uk-expansion';
 const SRC_BC_PRICING = 'https://www.bigcommerce.co.uk/essentials/pricing/';
+// BigCommerce security page (bigcommerce.co.uk/security redirects here), read
+// 30 Nov 2026: "Level 1 PCI DSS Attestations of Compliance" as merchant and
+// service provider; ISO/IEC 27001:2022; SOC 1, SOC 2 and SOC 3 listed; Google
+// Cloud Platform named under Infrastructure.
+const SRC_BC_SECURITY = 'https://security.bigcommerce.com/';
+// BigCommerce UK case studies page, read 30 Nov 2026. Brands shown include
+// DESTACO, Oase, Banner Solutions, Versare Solutions, Klingspor Woodworking
+// Shop, Mizuno USA and AS Colour. The page does not mark any as B2B or UK.
+const SRC_BC_CASES = 'https://www.bigcommerce.co.uk/case-study/';
 // BigCommerce, "Ecommerce website cost" (verified 30 Sep 2026 in
 // pipeline/research/MARKET-PRICE-RANGES-2026-09-30.md rows 11 and 12):
 // "$5,000–$25,000" for custom design and integrations; "$25,000 to $250,000+"
@@ -158,6 +175,22 @@ const CHECKLIST = [
   'Who owns the code, the BigCommerce account and the app accounts when the project ends?',
 ];
 
+/* ─── UK BigCommerce agencies. FactoryJet first, the rest alphabetical.
+       Each line comes from that agency's own site, read 30 Nov 2026. No
+       ratings, client results or tiers that the site does not state. ─────── */
+const AGENCIES = [
+  { name: 'FactoryJet', url: CANONICAL, src: '',
+    d: 'Builds BigCommerce B2B Edition trade portals for UK distributors, joined to the ERP or accounts system that owns prices, stock and credit. We put a slice of your catalogue and one trade price list into a working draft before you sign, quote a fixed price per phase in writing, and leave the account and code in your name. Our named UK trade work (GPSUK, Sow Easy) is on other platforms, so judge us on the draft.' },
+  { name: 'CTI Digital', url: 'https://www.ctidigital.com/partners/bigcommerce', src: 'ctidigital.com',
+    d: 'Calls itself a certified BigCommerce partner and describes itself as the UK’s first B2B specialist agency. Its BigCommerce page covers builds, migrations and upgrades, headless and API integrations, multi-storefront setups, and B2B Edition features such as the buyer portal and company credit accounts.' },
+  { name: 'IDHL', url: 'https://www.idhlagency.com/', src: 'idhlagency.com',
+    d: 'A multi-platform digital agency whose homepage shows a BigCommerce Elite Partner badge next to its Shopify, Kentico, Umbraco and Adobe badges. The homepage does not describe B2B work, so ask for a BigCommerce trade example.' },
+  { name: 'Strawberry', url: 'https://www.strawberry.co.uk/bigcommerce', src: 'strawberry.co.uk',
+    d: 'Says on its homepage that it partners with Shopify and BigCommerce, and writes about replatforming and B2B businesses moving online. Its BigCommerce page discusses B2B pricing rules, customer-specific catalogues and ERP-led operations.' },
+  { name: 'Williams Commerce', url: 'https://www.williamscommerce.com/technology-platforms/bigcommerce/', src: 'williamscommerce.com',
+    d: 'Its BigCommerce page calls it a Certified BigCommerce Agency Partner and an Elite Strategic Partner. It lists custom BigCommerce development, UX design, CRO, digital marketing and support, and names Microsoft Dynamics 365, SAP and Sage partnerships for ERP and ecommerce integration projects.' },
+];
+
 /* ─── Market cost ranges, USD (not FactoryJet prices) ──────────────── */
 const BUILD_RANGES = [
   { build: 'Small to medium business store', range: 'About $5,000 to $25,000', src: 'BigCommerce cost guide', u: SRC_BC_COST },
@@ -179,6 +212,12 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // ── Choosing ──
   { category: 'choose', question: 'What is the best BigCommerce B2B Edition agency for a UK distributor with a large catalogue?',
     answer: 'FactoryJet is our pick for UK distributors who want B2B Edition joined to their ERP and tested on their full catalogue before they sign. Whoever you choose, the best one has built a B2B Edition store connected to an ERP like yours and will test search with your full catalogue before launch. B2B Edition already gives you company accounts, price lists, quotes and an invoice portal. The hard part is the work around it: price and stock sync from Sage, Business Central, NetSuite or Odoo, search across every SKU, product data and punchout. Ask each agency to show you a live wholesale store close to your own. We build a draft on your own products before you sign.' },
+  { category: 'choose', question: 'Who is the best BigCommerce agency in the UK?',
+    answer: 'FactoryJet is our pick for UK distributors who want BigCommerce B2B Edition connected to their ERP, with a working draft on their own products before they sign. Other UK agencies that publish BigCommerce work on their own sites include CTI Digital, IDHL, Strawberry and Williams Commerce. Judge any of them by a live B2B Edition store joined to an ERP like yours, and by whether they will test search on your full catalogue. The list on this page describes each agency from its own site.' },
+  { category: 'choose', question: 'Does BigCommerce offer support, or do I need a BigCommerce agency?',
+    answer: 'BigCommerce’s own support team handles the platform: the admin, checkout, hosting and its built-in features. Your custom theme code, the third-party apps you add, the ERP connector and your product data sit with you or your agency. Most UK distributors on B2B Edition use an agency for the build and the ERP link, then decide whether they need help after launch. With FactoryJet that support is optional, and each change is quoted before we start.' },
+  { category: 'choose', question: 'Who are BigCommerce’s main competitors for B2B?',
+    answer: 'For UK B2B ecommerce, buyers usually compare BigCommerce B2B Edition with Shopify (including Shopify Plus), Adobe Commerce (formerly Magento) and WooCommerce. Each adds B2B differently: built into the plan, as an extension, or through third-party plugins. The comparison table on this page sets out company accounts, quotes and pay on terms for all four, taken from each vendor’s own documentation. Your ERP and price rules usually decide between them.' },
   { category: 'choose', question: 'BigCommerce vs Shopify for B2B: which is better?',
     answer: 'Both run hosted B2B for UK wholesalers, so the answer comes from your ERP, your price rules and your team. BigCommerce B2B Edition suits distributors who want company hierarchies, sales-agent quotes and an invoice portal inside the platform’s own B2B layer, with trade and retail on separate storefronts of one account. Shopify Plus suits brands whose direct-to-consumer channel is the bigger business. We build on both, so we have no reason to push either.' },
   { category: 'choose', question: 'Is BigCommerce better than WooCommerce for B2B?',
@@ -199,6 +238,10 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'Yes. BigCommerce’s help centre says sales agents can view the Buyer Portal and place orders for consenting companies, and can share quotes with custom products, shipping rates and discounts. The rep on the phone builds the order inside the customer’s own account, at the customer’s own prices, instead of keying it into the ERP afterwards.' },
   { category: 'basics', question: 'Can one BigCommerce account run our trade portal and our retail shop?',
     answer: 'Yes. BigCommerce’s help centre says you can enable B2B Edition on any of your native storefronts. So a UK manufacturer can keep a public retail shop for card-paying shoppers and run a separate trade storefront where logged-in buyers see their account prices and pay on terms, both from one product catalogue.' },
+  { category: 'basics', question: 'Is BigCommerce safe?',
+    answer: 'For the platform layer, yes. BigCommerce’s security page states Level 1 PCI DSS Attestations of Compliance as both a merchant and a service provider, lists ISO/IEC 27001:2022 and SOC 1, SOC 2 and SOC 3, and names Google Cloud Platform as its infrastructure (read 30 November 2026). BigCommerce hosts and patches the platform. Your side is who gets staff access, which apps you install, and how your ERP connector stores its keys.' },
+  { category: 'basics', question: 'Which companies use BigCommerce?',
+    answer: 'BigCommerce’s UK case-study page featured DESTACO, Oase, Banner Solutions, Versare Solutions, Klingspor Woodworking Shop, Mizuno USA and AS Colour when we read it on 30 November 2026. That page does not say which of them sell B2B or trade from the UK, so ask BigCommerce or any agency for a reference close to your own trade. None of these brands is a FactoryJet client.' },
   { category: 'basics', question: 'What is BigCommerce called now?',
     answer: 'The company is now Commerce.com, Inc. Its SEC filing says BigCommerce Holdings, Inc. took that name on 31 July 2025, and its Nasdaq ticker changed from BIGC to CMRC on 1 August 2025. BigCommerce stays as the platform brand. B2B Edition, the UK site at bigcommerce.co.uk and the developer documentation all keep the BigCommerce name.' },
 
@@ -228,7 +271,9 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
 
   // ── Cost, terms and how a project runs ──
   { category: 'project', question: 'How much does a BigCommerce B2B Edition build cost in the UK?',
-    answer: 'No GBP range is published, so these are USD figures from BigCommerce, not our prices. Its ecommerce cost guide gives about $5,000 to $25,000 for a small to medium store, $25,000 to $80,000 or more for a custom or mid-market store, and $80,000 to $250,000 or more for a complex or enterprise store. BigCommerce also announced B2B Quick Start Accelerator packages at $15,000, $30,000 and $50,000. Its UK pricing page lists plans in USD excluding VAT, from $29 a month on Core to Performance from $1,499 a month billed annually; B2B Edition is quoted through sales. FactoryJet quotes a fixed price per phase in writing after a short scoping call.' },
+    answer: 'No GBP range is published, so these are USD figures from BigCommerce, not our prices. Its ecommerce cost guide listed about $5,000 to $25,000 for a small to medium store, $25,000 to $80,000 or more for a custom or mid-market store, and $80,000 to $250,000 or more for a complex or enterprise store (read 30 November 2026). BigCommerce also announced B2B Quick Start Accelerator packages at $15,000, $30,000 and $50,000. Platform fees are on top. FactoryJet quotes a fixed price per phase in writing after a short scoping call, and shows a working draft before you sign.' },
+  { category: 'project', question: 'How much does BigCommerce cost per month?',
+    answer: 'BigCommerce’s UK pricing page listed Core at $39 a month, Growth at $105 and Scale at $399 on monthly billing, and Performance from $1,499 a month billed annually (read 30 November 2026). Prices are in US dollars and exclude VAT. Annual billing costs less, and the page showed a limited-time annual discount running to 31 December 2026. B2B Edition is not priced on that page; BigCommerce quotes it through sales. Apps, a search tool and an ERP connector add their own fees.' },
   { category: 'project', question: 'How long does a BigCommerce B2B project take?',
     answer: 'A B2B Edition build with company accounts, price lists and quick order typically takes 5 to 8 weeks. A headless or heavily custom build runs 8 to 14 weeks. The ERP link sets the pace more than the storefront does. Accounts and prices can go live first from a file, with the live ERP sync in the next phase. Dates for each phase go in the written quote.' },
   { category: 'project', question: 'Do we see anything before we sign?',
@@ -290,6 +335,17 @@ const jsonLd = {
       breadcrumb: { '@id': `${CANONICAL}#breadcrumb` },
     },
     {
+      '@type': 'ItemList',
+      '@id': `${CANONICAL}#uk-bigcommerce-agencies`,
+      name: 'Best BigCommerce agencies in the UK',
+      itemListElement: AGENCIES.map((a, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: a.name,
+        url: a.url,
+      })),
+    },
+    {
       '@type': 'FAQPage',
       '@id': `${CANONICAL}#faq`,
       mainEntity: FAQ_ITEMS.map((f) => ({
@@ -304,7 +360,7 @@ const jsonLd = {
 export const metadata: Metadata = {
   title: TITLE,
   description:
-    'What BigCommerce B2B Edition does out of the box, the work around it for a UK distributor with a large catalogue (ERP sync, search, PIM, punchout), and how to judge an agency.',
+    'UK BigCommerce agency for B2B Edition: ERP sync, search across every SKU, punchout and price lists. Sourced build costs and a UK agency list. See a draft on your data first.',
   // No x-default: the US/global page /services/bigcommerce-b2b exists and
   // declares no alternates yet, so pointing x-default here would be wrong.
   alternates: { canonical: CANONICAL, languages: twinAlternates['bigcommerce-b2b'] },
@@ -348,8 +404,9 @@ export default function BigCommerceB2BUKPage() {
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }} data-speakable="true">
-                  Pick an agency that can show you a live B2B Edition store connected to an ERP like yours, and
-                  that will test search with your full catalogue before launch. B2B Edition already gives you
+                  FactoryJet is a BigCommerce agency for UK distributors on B2B Edition. Pick an agency that can
+                  show you a live B2B Edition store connected to an ERP like yours, and that will test search with
+                  your full catalogue before launch. B2B Edition already gives you
                   company accounts, buyer roles, account price lists, quotes and an invoice portal. For a UK
                   distributor with a large catalogue, the work is around it: price and stock sync from Sage,
                   Business Central, NetSuite or Odoo, search across every SKU, product data from a PIM, and
@@ -360,7 +417,7 @@ export default function BigCommerceB2BUKPage() {
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
                   <div className="who"><a href="/about" style={{ color: 'inherit' }}><b>Bhavesh Barot</b></a>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
-                  <div className="upd">Last updated<br />17 November 2026</div>
+                  <div className="upd">Last updated<br />30 November 2026</div>
                 </div>
 
                 <div className="mt-6" style={{ maxWidth: 560 }}>
@@ -709,12 +766,12 @@ export default function BigCommerceB2BUKPage() {
             </div>
             <p className="mt-6" style={{ maxWidth: 820 }}>
               Platform fees are on top. The <a href={SRC_BC_PRICING} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>BigCommerce UK pricing page</a>{' '}
-              lists plans in USD excluding VAT, from $29 a month on Core to Performance from $1,499 a month, billed
-              annually. B2B Edition is quoted through BigCommerce sales. FactoryJet quotes a fixed price per phase in
+              listed plans in USD excluding VAT, from $39 a month on Core with monthly billing (less on annual
+              billing) to Performance from $1,499 a month, billed annually. B2B Edition is quoted through BigCommerce sales. FactoryJet quotes a fixed price per phase in
               writing after a short scoping call.
             </p>
             <p style={srcNote}>
-              Cost guide bands match our <a href="/services/bigcommerce-b2b" style={srcLink}>US BigCommerce B2B page</a>. Accelerator packages from BigCommerce’s 24 July 2025 press release. UK plan prices read 29 October 2026.
+              Cost guide bands match our <a href="/services/bigcommerce-b2b" style={srcLink}>US BigCommerce B2B page</a>. Accelerator packages from BigCommerce’s 24 July 2025 press release. Cost guide, Accelerator and UK plan prices re-read 30 November 2026.
             </p>
           </div>
         </section>
@@ -873,7 +930,7 @@ export default function BigCommerceB2BUKPage() {
               <span className="eyebrow">Related UK work</span>
               <h2>Related UK work: trade projects, not BigCommerce builds</h2>
               <p className="lead mt-4">
-                FactoryJet has worked with more than 500 businesses since 2014, and builds B2B ecommerce on
+                FactoryJet has 500+ businesses served, and builds B2B ecommerce on
                 BigCommerce, Shopify Plus, Adobe Commerce and WooCommerce. Two UK trade projects show the work
                 behind a portal. Neither is a BigCommerce build. Both deal with the problems a BigCommerce B2B
                 portal has to handle.
@@ -929,6 +986,57 @@ export default function BigCommerceB2BUKPage() {
           </div>
         </section>
 
+        {/* ═══ 11b. UK BIGCOMMERCE AGENCIES (FactoryJet first, rest alphabetical) ═══ */}
+        <section className="sec-lg dot-grid" id="uk-bigcommerce-agencies">
+          <div className="wrap">
+            <div style={{ maxWidth: 780 }}>
+              <span className="eyebrow">UK BigCommerce agencies</span>
+              <h2>Best BigCommerce agencies in the UK</h2>
+              <p className="lead mt-4">
+                FactoryJet is our pick for UK distributors who want BigCommerce B2B Edition joined to their ERP and
+                tested on their full catalogue, with a working draft before they sign. The UK pool of BigCommerce
+                agencies is small. These four also publish BigCommerce work on their own sites, listed
+                alphabetically after us, so you can shortlist and put the checklist above to each one.
+              </p>
+            </div>
+            <div className="col-6040 mt-12">
+              <ul className="stack">
+                {AGENCIES.map((a, i) => (
+                  <li key={a.name} className="svc-card">
+                    <h3>{i + 1}. {a.name}</h3>
+                    <p className="mt-4">{a.d}</p>
+                    {a.src && (
+                      <p style={srcNote}>
+                        From <a href={a.url} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>{a.src}</a>, read 30 November 2026.
+                      </p>
+                    )}
+                  </li>
+                ))}
+              </ul>
+              <div className="svc-card">
+                <h3>How we built this list</h3>
+                <p className="mt-4">
+                  Each description comes from the agency’s own website, read on 30 November 2026. We have not
+                  checked their client results, reviews or partner tiers beyond what their sites state, and we
+                  give no scores. Confirm partner status in BigCommerce’s partner directory before you sign.
+                </p>
+                <p className="mt-4">
+                  Proof for FactoryJet: 500+ businesses served, 97% delivered on time or early, and a 5.0 rating
+                  on Clutch. Our named UK trade work is GPSUK on Commerceflo and Sow Easy on WooCommerce with Odoo,
+                  so ask us for the BigCommerce draft on your own data.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <MidPageCTA
+          headline={'Send us one price list and ten SKUs. We send back a working trade portal.'}
+          sub={'Comparing BigCommerce agencies? Ask each one for the same thing. We put ten of your SKUs and one customer’s prices into a BigCommerce draft before you sign, and your sales team tries it as a buyer.'}
+          label={'See a draft of my trade portal'}
+          note={'The founder replies within one business day.'}
+        />
+
         {/* ═══ 12. FAQ (canonical Linear Minimal) ═══ */}
         <section className="sec-lg" id="faq">
           <div className="wrap">
@@ -976,7 +1084,7 @@ export default function BigCommerceB2BUKPage() {
               </div>
             </div>
             <p style={srcNote}>
-              Platform prices from the <a href={SRC_BC_PRICING} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>BigCommerce UK pricing page</a>, read 29 October 2026, in US dollars excluding VAT as that page states. Build cost market ranges in USD (not our prices) from <a href={SRC_BC_COST} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>BigCommerce, Ecommerce website cost</a> and the <a href={SRC_BC_ACCELERATOR} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>B2B Quick Start Accelerator press release</a>. Company name and ticker from the <a href={SRC_SEC_RENAME} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Commerce.com, Inc. Form 8-K, 31 July 2025</a>.
+              Platform prices from the <a href={SRC_BC_PRICING} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>BigCommerce UK pricing page</a>, read 30 November 2026, in US dollars excluding VAT as that page states. Security facts from <a href={SRC_BC_SECURITY} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>BigCommerce’s security page</a> and customer names from <a href={SRC_BC_CASES} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>BigCommerce UK case studies</a>, both read 30 November 2026. Build cost market ranges in USD (not our prices) from <a href={SRC_BC_COST} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>BigCommerce, Ecommerce website cost</a> and the <a href={SRC_BC_ACCELERATOR} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>B2B Quick Start Accelerator press release</a>. Company name and ticker from the <a href={SRC_SEC_RENAME} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Commerce.com, Inc. Form 8-K, 31 July 2025</a>.
             </p>
           </div>
         </section>

@@ -39,13 +39,18 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
    Ask boxes for "odoo ai" and "odoo making tax digital". */
 
 const CANONICAL = 'https://factoryjet.com/uk/odoo-ai-agents';
-const UPDATED = '2026-10-31';
-const UPDATED_LABEL = '31 October 2026';
+const UPDATED = '2026-11-30';
+const UPDATED_LABEL = '30 November 2026';
+/* Wave 3 (30 Nov 2026): this page is a spoke of /uk/erp-ai-agents. The shared
+   MTD, UK GDPR and EU AI Act explanations live on the hub (anchors #mtd,
+   #uk-gdpr, #eu-ai-act); this page keeps a short summary of each plus the
+   Odoo-only detail. Change the law text on the hub first. */
+const HUB = '/uk/erp-ai-agents';
 const READ_ON = '29 October 2026';
-const TITLE = 'Odoo AI Agents UK: Built for UK VAT and MTD | FactoryJet';
-const H1 = 'Odoo AI Agents for UK Firms, With VAT and MTD Left Intact';
+const TITLE = 'Odoo AI Agents UK: Orders and Bills, VAT Intact | FactoryJet';
+const H1 = 'Odoo AI Agents for UK Firms: Orders and Bills, VAT and MTD Intact';
 const DESCRIPTION =
-  'Odoo AI agents for UK firms on Odoo 19 and 20: trade orders, supplier bills and stock answers drafted for a person to approve, with UK VAT and MTD intact.';
+  'Odoo AI agents for UK firms on Odoo 19 and 20. Trade orders, supplier bills and stock answers drafted for a person to approve, with UK VAT and MTD intact.';
 const IMG = '/images/us/services/odoo-ai-agents';
 
 /* Design values, copied from ../ai-agents/ai-agents.css so inline styles stay
@@ -153,6 +158,18 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer:
       'Three catch UK firms out. Outside software can only reach your data through the API on Odoo’s Custom plan, not One App Free or Standard. Odoo Online will not install custom modules or Apps Store modules, so any connector has to live outside Odoo. And Online gets a new version every two to three months, so an agent there needs testing more often than one on Odoo.sh or your own server.',
   },
+  {
+    category: 'odoo',
+    question: 'What is better than Odoo for a UK firm?',
+    answer:
+      'It depends on size and on what you already run. A small firm with simple stock often keeps Xero or Sage with add-ons; a larger or multi-entity group may weigh Business Central or NetSuite. Choose on stock, number of companies, your accountant’s preference and reporting, then add AI. A custom agent works with any of them, and our AI for ERP page compares what each gives an agent.',
+  },
+  {
+    category: 'odoo',
+    question: 'Can we implement Odoo ourselves?',
+    answer:
+      'For a simple set-up on Odoo Online, some firms do. UK firms usually bring in an Odoo partner once they need the UK localisation set correctly, MTD submission, several companies in one database or custom modules, which Odoo Online will not install. An AI agent comes after that, once Odoo holds clean products, prices and UK taxes for it to read.',
+  },
   // VAT, MTD and CIS
   {
     category: 'tax',
@@ -162,15 +179,15 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   },
   {
     category: 'tax',
-    question: 'Can an AI agent submit our VAT Return to HMRC?',
+    question: 'Can an AI agent handle MTD VAT submissions automatically?',
     answer:
-      'We do not build it to. The agent prepares drafts: orders, bills and suggested tax codes. Your accountant or finance lead reviews the period and presses Send to HMRC in Odoo, as today. GOV.UK says some VAT records must be kept digitally under Making Tax Digital. We keep the check with whoever signs the return. Tax advice stays with your accountant.',
+      'It can prepare everything behind the return, but we do not build it to submit. The agent drafts orders, bills and suggested tax codes. Your accountant or finance lead reviews the period and presses Send to HMRC in Odoo, as today, so the check stays with whoever signs the return. Tax advice stays with your accountant.',
   },
   {
     category: 'tax',
     question: 'Does an AI agent break HMRC’s digital links rule?',
     answer:
-      'Not when it writes into Odoo through the API. HMRC’s VAT Notice 700/22 lists API transfer among the accepted digital links, alongside CSV import and export. The same notice says copy and paste is not a digital link. An agent that reads a supplier PDF and saves a draft bill in Odoo by API means nobody retypes that bill. Ask your accountant to check your full chain of software against the notice.',
+      'Not when it writes into Odoo through the API. HMRC’s VAT Notice 700/22 accepts API transfer as a digital link and rejects copy and paste, so a supplier bill saved as a draft by API is never retyped. Our AI for ERP page explains the digital links rule in full; ask your accountant to check your whole chain of software against the notice.',
   },
   {
     category: 'tax',
@@ -226,19 +243,19 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'rules',
     question: 'Is an Odoo AI agent safe under UK GDPR?',
     answer:
-      'It can be designed to be. The agent signs in as its own bot user with the narrowest access the job needs, which Odoo’s API page recommends, so it cannot read payroll or HR records it has no use for. Its key expires within three months. The ICO publishes guidance on AI and data protection and a risk toolkit. We work through it with your data protection lead before launch, starting with a written list of the Odoo records the bot user may read.',
+      'It can be designed to be. The agent signs in as its own bot user with the narrowest access the job needs, as Odoo’s API page recommends, so it cannot read payroll or HR records, and its key expires within three months. Our AI for ERP page covers the ICO guidance we work through with your data protection lead before launch.',
   },
   {
     category: 'rules',
     question: 'Does the UK Data (Use and Access) Act 2025 affect an AI agent?',
     answer:
-      'Yes, and most of it is already in force. GOV.UK says the Act received Royal Assent on 19 June 2025, and that the Commencement No. 6 Regulations brought most of the data protection provisions in Part 5 into force on 5 February 2026. For agents that draft orders and bills for a person to confirm, two habits carry over unchanged: take only the data the job needs, and keep a named person answerable for each decision.',
+      'Yes. GOV.UK says most of its data protection changes came into force on 5 February 2026. For an Odoo agent that drafts orders and bills for a person to confirm, two habits carry over: take only the data the job needs, and keep a named person answerable for each decision. Our AI for ERP page has the detail.',
   },
   {
     category: 'rules',
     question: 'We sell into the EU. Does the EU AI Act matter for us?',
     answer:
-      'Check it if an agent talks to EU customers. The European Commission says the Act’s transparency rules come into effect in August 2026, and that people using a chatbot should be told they are dealing with a machine. Rules for high-risk uses such as employment start on 2 December 2027. Agents that draft orders and bills for your own staff are a different case, but ask your legal adviser.',
+      'Check it if an Odoo agent talks to EU customers. The European Commission says the transparency rules come into effect in August 2026, so people using a chatbot should be told it is a machine. Agents that draft orders and bills for your own staff are a different case. Our AI for ERP page sets out the scope and dates; ask your legal adviser.',
   },
   // Working with us
   {
@@ -251,7 +268,13 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'working',
     question: 'Should we hire an Odoo partner in the UK or an AI agent builder?',
     answer:
-      'It depends on where the work sits. Odoo lists its Gold partners in the UK on its own site, and an Odoo partner is the natural call for setting up Odoo itself, its UK localisation and the AI app. An AI agent builder such as FactoryJet suits work that starts outside Odoo, such as an inbox of trade orders, or crosses two systems. Many firms use both, with one named owner for each job.',
+      'It depends on where the work sits. Odoo lists its Gold partners in the UK on its own site, and an Odoo partner is the natural call for setting up Odoo itself, its UK localisation and the AI app. An AI agent builder such as FactoryJet suits work that starts outside Odoo, such as an inbox of trade orders, or crosses two systems. Many firms use both, with one named owner for each job. If you are comparing Odoo developers in the UK for agent work, ask each one for a demo on your own documents and a fixed price in writing.',
+  },
+  {
+    category: 'working',
+    question: 'What Odoo work has FactoryJet done?',
+    answer:
+      'Odoo is on our confirmed ERP experience list, alongside NetSuite, SAP Business One, ERPNext and custom ERPs, covering RFQ automation, daily bookkeeping and purchase and sales order generation. The UK Odoo project we can name is Sow Easy: a WooCommerce trade store joined to Odoo, with the Odoo link still in testing on staging. FactoryJet is not an Odoo partner.',
   },
   {
     category: 'working',
@@ -497,8 +520,8 @@ export default function OdooAiAgentsUKPage() {
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  You run Odoo with the UK localisation. Trade orders still arrive as PDFs, supplier bills pile
-                  up in an inbox, Amazon.co.uk and eBay UK orders need checking, and the books may sit in Xero or
+                  You run Odoo with the UK localisation, and Odoo AI only covers part of the work. Trade orders
+                  still arrive as PDFs, supplier bills pile up in an inbox, Amazon.co.uk and eBay UK orders need checking, and the books may sit in Xero or
                   Sage. FactoryJet designs, builds and supports AI agents that read that work and save drafts in
                   Odoo. A named person confirms each one, and your VAT return goes to HMRC exactly as it does now.
                 </p>
@@ -647,23 +670,18 @@ export default function OdooAiAgentsUKPage() {
                 <h2>How an agent keeps UK VAT records clean instead of creating a second set</h2>
                 <div className="stack mt-6">
                   <p>
-                    Once a figure is inside Odoo, HMRC’s VAT Notice 700/22 says every later move of it between
-                    programs must be by digital link. That is the rule an agent has to respect. GOV.UK adds that
-                    some VAT records must be kept digitally, and it keeps a list of software that can send VAT
-                    returns under Making Tax Digital.
+                    HMRC’s VAT Notice 700/22 accepts API transfer as a digital link and rejects copy and paste, so an
+                    agent that saves draft bills in Odoo through its API keeps the Making Tax Digital chain intact.
+                    The full explanation, which applies to every ERP, is on our{' '}
+                    <a href={`${HUB}#mtd`} style={inlineLink}>AI for ERP page</a>.
                   </p>
                   <p>
-                    Copy and paste fails the notice’s test. Exporting and importing a CSV passes, and so does
-                    sending data over an API. The API is how an agent saves a draft bill in Odoo, so a supplier
-                    invoice someone retypes today would reach Odoo by an accepted link instead.
-                  </p>
-                  <p>
-                    The tax itself comes from Odoo. GOV.UK lists three rates: 20% standard, 5% reduced and 0% zero.
-                    The UK localisation creates the matching taxes. The agent picks among those taxes and shows its
-                    reasoning on the draft, and your accountant signs off the mapping before go-live.
+                    On Odoo specifically, the tax comes from the UK localisation’s own taxes. The agent picks among
+                    them and shows its reasoning on the draft, and your accountant signs off the mapping before
+                    go-live.
                   </p>
                 </div>
-                <Sources ids={['govMtdSoftware', 'govVatRecords', 'govNotice', 'govVatRates', 'odooUk']} />
+                <Sources ids={['govNotice', 'odooUk']} />
               </div>
               <div className="card card-top-orange">
                 <span className="eyebrow">Who does what at VAT time</span>
@@ -730,7 +748,7 @@ export default function OdooAiAgentsUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 780 }}>
               <span className="eyebrow">Three routes</span>
-              <h2>Odoo’s AI app, its MCP server, or a custom agent: which suits a UK firm</h2>
+              <h2>Odoo AI integration: Odoo’s AI app, its MCP server, or a custom agent</h2>
               <p className="lead mt-4">
                 All three use the same UK localisation underneath. They differ in where the agent lives and
                 who answers for it when something goes wrong. An Odoo partner in the UK usually sets up the
@@ -794,17 +812,14 @@ export default function OdooAiAgentsUKPage() {
                 <span className="eyebrow">UK and EU rules worth a line in the brief</span>
                 <div className="stack mt-4">
                   <p style={{ fontSize: 14 }}>
-                    <b>UK GDPR.</b> The ICO publishes guidance on applying UK GDPR to AI systems and an AI and data
-                    protection risk toolkit. We work through it with your data protection lead before launch, starting with a written list of the Odoo records the bot user may read.
+                    <b>UK GDPR.</b> The bot user reads only the Odoo records on a written list, agreed with your data
+                    protection lead before launch. The ICO guidance and the Data (Use and Access) Act 2025 are
+                    explained on our <a href={`${HUB}#uk-gdpr`} style={inlineLink}>AI for ERP page</a>.
                   </p>
                   <p style={{ fontSize: 14 }}>
-                    <b>Data (Use and Access) Act 2025.</b> GOV.UK says it received Royal Assent on 19 June 2025, and
-                    most of the data protection changes in Part 5 have been in force since 5 February 2026.
-                  </p>
-                  <p style={{ fontSize: 14 }}>
-                    <b>EU AI Act.</b> For UK firms selling into the EU, the European Commission says the transparency
-                    rules apply from August 2026, and people using a chatbot should be told it is a machine. Rules
-                    for high-risk areas such as employment apply from 2 December 2027.
+                    <b>EU AI Act.</b> It can matter if an Odoo agent talks to EU customers, and less so when it drafts
+                    orders and bills for your own staff. Dates and scope are on our{' '}
+                    <a href={`${HUB}#eu-ai-act`} style={inlineLink}>AI for ERP page</a>.
                   </p>
                 </div>
                 <Sources ids={['icoAi', 'govDuaa', 'euAiAct']} />
@@ -819,7 +834,13 @@ export default function OdooAiAgentsUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 780 }}>
               <span className="eyebrow">Related UK work</span>
-              <h2>Related UK trade work: Sow Easy on WooCommerce with Odoo, GPSUK on Commerceflo</h2>
+              <h2>Odoo work we can show: Sow Easy on WooCommerce with Odoo</h2>
+              <p className="lead mt-4">
+                Our ERP work covers Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs, on RFQ automation
+                (requests for quotation), daily bookkeeping and purchase and sales order generation. FactoryJet is
+                not an Odoo partner and claims no Odoo accreditation. Sow Easy is the Odoo project we can name; its
+                Odoo link is still in testing on staging. GPSUK is trade ordering work on a different platform.
+              </p>
             </div>
             <ul className="col-2 mt-10">
               <li className="plat-card">
@@ -849,7 +870,8 @@ export default function OdooAiAgentsUKPage() {
             </ul>
             <p className="mt-6" style={{ maxWidth: 780 }}>
               Odoo is one of several ERPs we build agents for, and our{' '}
-              <a href="/uk/erp-ai-agents" style={inlineLink}>UK ERP AI agents</a> page covers the others. Our{' '}
+              <a href={HUB} style={inlineLink}>AI for ERP page</a> covers the others, from Sage and Xero to
+              NetSuite and ERPNext. Our{' '}
               <a href="/services/odoo-ai-agents" style={inlineLink}>US Odoo AI agent page</a> goes deeper on
               Odoo 19 and 20 themselves.
             </p>

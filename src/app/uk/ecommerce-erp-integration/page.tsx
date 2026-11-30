@@ -9,7 +9,11 @@ import '../ai-agents/ai-agents.css';
 import './page.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
-/* /uk/ecommerce-erp-integration, built 2026-10-29.
+/* /uk/ecommerce-erp-integration, built 2026-10-29. Copy pass 2026-11-30
+   (UK Wave 3): Sage 50 card added beside Sage 200, Xero card cut to a pointer
+   at /uk/shopify-xero-integration, definition moved into the hero. Sage's
+   own Sage 50 Accounts page, both Zynk Sage 50 solution pages and Limely
+   were read on 2026-11-30 and carry that date in SRC.
 
    Truth rules for anyone editing this file.
    1. Every third-party fact (connector scope, API limits, VAT and Making Tax
@@ -34,13 +38,13 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
       integration" 30, "magento erp integration" 30, "shopify erp" 30. */
 
 const CANONICAL = 'https://factoryjet.com/uk/ecommerce-erp-integration';
-const UPDATED = '2026-10-31';
-const UPDATED_LABEL = '31 October 2026';
+const UPDATED = '2026-11-30';
+const UPDATED_LABEL = '30 November 2026';
 const READ_ON = '29 October 2026';
-const TITLE = 'Ecommerce ERP Integration UK: Sage, NetSuite | FactoryJet';
+const TITLE = 'Ecommerce ERP Integration UK: Sage 50, Sage 200 | FactoryJet';
 const H1 = 'Ecommerce ERP Integration for UK Stores and Wholesalers';
 const DESCRIPTION =
-  'Ecommerce ERP integration for UK firms: Shopify, BigCommerce, WooCommerce or Adobe Commerce linked to Sage, NetSuite, Business Central, Odoo or Brightpearl.';
+  'Connect Shopify, WooCommerce or BigCommerce to Sage 50, Sage 200, NetSuite, Business Central or Odoo: one owner per record, VAT per line, demo before you sign.';
 
 /* Design values, copied from ../ai-agents/ai-agents.css so inline styles stay
    on-system without CSS custom property references in this file. */
@@ -76,13 +80,15 @@ const SRC = {
   nsBigCommerce: { label: 'BigCommerce App Marketplace: NetSuite Connector by Oracle NetSuite', url: 'https://www.bigcommerce.com/apps/netsuite-connector-by-oracle-netsuite/' },
   odooShopify: { label: 'Odoo documentation: Shopify connector', url: 'https://www.odoo.com/documentation/19.0/applications/sales/sales/shopify_connector.html' },
   brightpearlShopify: { label: 'Brightpearl: Shopify integration', url: 'https://www.brightpearl.com/integrations/shopify' },
-  limelySage: { label: 'Limely (Chester): Sage 200 integration', url: 'https://www.limely.co.uk/integrations/sage-200' },
+  limelySage: { label: 'Limely (Chester): Sage 200 integration', url: 'https://www.limely.co.uk/integrations/sage-200', on: '30 November 2026' },
+  sage50: { label: 'Sage UK: Sage 50 Accounts', url: 'https://www.sage.com/en-gb/products/sage-50-accounts/', on: '30 November 2026' },
   shopifyLimits: { label: 'Shopify Dev: GraphQL Admin API rate limits', url: 'https://shopify.dev/docs/apps/build/apis/graphql-admin/rate-limits' },
   wooWebhooks: { label: 'WooCommerce: Webhooks', url: 'https://woocommerce.com/document/webhooks/' },
   linnworks: { label: 'Linnworks: integrations', url: 'https://www.linnworks.com/integrations/' },
   patchworks: { label: 'Patchworks: retail iPaaS', url: 'https://patchworks.io/', on: '31 October 2026' },
   celigo: { label: 'Celigo: integration platform', url: 'https://www.celigo.com/', on: '31 October 2026' },
-  zynkSage50: { label: 'Zynk documentation: Shopify and Sage 50 UK solution', url: 'https://docs.zynk.com/workflow/solutions/shopify/sage-50-uk/index.html', on: '31 October 2026' },
+  zynkSage50: { label: 'Zynk documentation: Shopify and Sage 50 UK solution', url: 'https://docs.zynk.com/workflow/solutions/shopify/sage-50-uk/index.html', on: '30 November 2026' },
+  zynkWooSage50: { label: 'Zynk documentation: WooCommerce and Sage 50 UK solution', url: 'https://docs.zynk.com/workflow/solutions/woocommerce/sage-50-uk/index.html', on: '30 November 2026' },
 } as const;
 
 type SrcKey = keyof typeof SRC;
@@ -148,9 +154,15 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   },
   {
     category: 'systems',
-    question: 'Can Sage 200 or Sage 50 connect to Shopify?',
+    question: 'Can Shopify integrate with Sage 50 or Sage 200?',
     answer:
-      'Yes, through a connector or a custom build. Limely, a Chester agency, describes Sage 200 integrations for Shopify and Magento 2 that carry orders, stock, trade accounts with credit limits, customer pricing and nominal codes. For Sage 50, Zynk’s Shopify and Sage 50 UK solution moves customers, products and sales orders into Sage 50, and stock levels back to Shopify. Your accountant or Sage partner sets which nominal code each line hits.',
+      'Yes, through a connector or a custom build. For Sage 50, Zynk’s Shopify and Sage 50 UK solution imports Shopify customers and sales orders into Sage 50, and sends stock levels, product prices and despatches back to Shopify. For Sage 200, Limely, a Chester agency, describes Shopify and Magento 2 integrations carrying orders, stock, trade accounts, pricing and nominal codes. Your accountant sets the nominal codes.',
+  },
+  {
+    category: 'systems',
+    question: 'Can I integrate Sage 50 with WooCommerce?',
+    answer:
+      'Yes. Zynk documents a WooCommerce and Sage 50 UK solution: WooCommerce orders go into Sage 50 as sales orders or invoices, with customers and products imported too. When orders go in as sales orders, stock levels and despatch updates flow back to WooCommerce. Before it goes live, your accountant agrees which nominal and VAT codes each kind of order line posts to.',
   },
   {
     category: 'systems',
@@ -267,7 +279,7 @@ const OWNERS: { record: string; owner: string; flow: string; note: string }[] = 
 
 /* Store and ERP pairs. Each cell restates the maker's or agency's own page,
    read on 2026-10-29. */
-const PAIRS: { erp: string; stores: string; maker: string; ready: string; watch: string; sources: SrcKey[] }[] = [
+const PAIRS: { erp: string; stores: string; maker: string; ready: string; watch?: string; link?: { href: string; label: string }; sources: SrcKey[] }[] = [
   {
     erp: 'Microsoft Dynamics 365 Business Central',
     stores: 'Shopify',
@@ -301,6 +313,14 @@ const PAIRS: { erp: string; stores: string; maker: string; ready: string; watch:
     sources: ['brightpearlShopify'],
   },
   {
+    erp: 'Sage 50',
+    stores: 'Shopify, WooCommerce',
+    maker: 'Connector firms such as Zynk',
+    ready: 'Sage calls the product Sage 50 Accounts: desktop accounting software with cloud connectivity. For a Shopify Sage integration, Zynk’s Shopify and Sage 50 UK solution imports customers and sales orders into Sage 50 and sends stock levels, product prices and despatches back to Shopify. Zynk documents a WooCommerce and Sage 50 UK solution too.',
+    watch: 'Limely describes Sage 50 as a desktop accounts package suited to small businesses. Once trade price lists, several warehouses or high order volume strain it, cost the move to Sage 200 or Business Central before building a bigger link.',
+    sources: ['sage50', 'zynkSage50', 'zynkWooSage50', 'limelySage'],
+  },
+  {
     erp: 'Sage 200',
     stores: 'Shopify, Magento 2',
     maker: 'Agencies and connector firms',
@@ -312,8 +332,8 @@ const PAIRS: { erp: string; stores: string; maker: string; ready: string; watch:
     erp: 'Xero (accounts only)',
     stores: 'Shopify, WooCommerce',
     maker: 'App makers',
-    ready: 'Free and paid connector apps for Shopify and WooCommerce. We compare them on our Shopify Xero integration page.',
-    watch: 'Xero holds the books. Stock and trade prices usually need a warehouse system or an ERP beside it.',
+    ready: 'Xero holds the books, not stock or trade prices, so it usually sits beside a warehouse system or an ERP. Connector apps and settlement handling are covered on a page of their own.',
+    link: { href: '/uk/shopify-xero-integration', label: 'Shopify Xero integration in the UK' },
     sources: [],
   },
 ];
@@ -443,8 +463,9 @@ export default function EcommerceErpIntegrationUKPage() {
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  Your store runs on Shopify, Shopify Plus, BigCommerce, WooCommerce or Adobe Commerce. Your stock,
-                  trade prices and ledger sit in Sage, NetSuite, Business Central, Odoo or Brightpearl. FactoryJet
+                  Ecommerce ERP integration links your online store to your ERP so stock, prices, orders and invoices
+                  move without retyping. Your store runs on Shopify, Shopify Plus, BigCommerce, WooCommerce or Adobe Commerce. Your stock,
+                  trade prices and ledger sit in Sage 50, Sage 200, NetSuite, Business Central, Odoo or Brightpearl. FactoryJet
                   builds the link so the two agree on stock, prices, orders and VAT, at a fixed price per phase,
                   and the code is yours.
                 </p>
@@ -606,9 +627,9 @@ export default function EcommerceErpIntegrationUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 800 }}>
               <span className="eyebrow">The systems</span>
-              <h2>Shopify ERP integration with Sage, NetSuite, Business Central, Odoo and Brightpearl</h2>
+              <h2>Shopify ERP integration with Sage 50, Sage 200, NetSuite, Business Central, Odoo and Brightpearl</h2>
               <p className="lead mt-4">
-                Each line below restates the maker&rsquo;s or agency&rsquo;s own page, read on {READ_ON}. &ldquo;Ready-made&rdquo;
+                Each line below restates the maker&rsquo;s or agency&rsquo;s own page, read on {READ_ON} or on the date in its source note. &ldquo;Ready-made&rdquo;
                 is what you get without custom code. &ldquo;Watch for&rdquo; is where we usually find the gap.
               </p>
             </div>
@@ -640,7 +661,8 @@ export default function EcommerceErpIntegrationUKPage() {
                     <h3 className="plat-name">{p.erp}</h3>
                   </div>
                   <p style={{ fontSize: 14, color: T.ink }}><b>Ready-made:</b> {p.ready}</p>
-                  <p className="plat-best"><b>Watch for:</b> {p.watch}</p>
+                  {p.watch && <p className="plat-best"><b>Watch for:</b> {p.watch}</p>}
+                  {p.link && <p className="plat-best"><a href={p.link.href} style={inlineLink}>{p.link.label}</a></p>}
                   <Sources ids={p.sources} />
                 </li>
               ))}
@@ -775,10 +797,11 @@ export default function EcommerceErpIntegrationUKPage() {
             <div className="col-6040">
               <div>
                 <span className="eyebrow">Connector or custom</span>
-                <h2>When a ready-made connector is enough, and when a custom link pays for itself</h2>
+                <h2>ERP connector or custom link: which one fits</h2>
                 <div className="stack mt-6">
                   <p>
-                    Start with what the ERP maker ships. If Business Central&rsquo;s Shopify Connector or Oracle&rsquo;s
+                    An ERP connector is enough when it follows every rule in your owner map; a custom link pays for
+                    itself when it cannot. Start with what the ERP maker ships. If Business Central&rsquo;s Shopify Connector or Oracle&rsquo;s
                     NetSuite app follows every rule in your owner map, we set it up, test it on your data and say so
                     early, before any custom quote.
                   </p>
@@ -805,9 +828,9 @@ export default function EcommerceErpIntegrationUKPage() {
                 </ul>
                 <Sources ids={['patchworks', 'celigo']} />
                 <p className="mt-6" style={{ maxWidth: 600 }}>
-                  <b>On Sage 50?</b> Third-party tools fill the gap. Zynk&rsquo;s documentation for its Shopify and Sage
-                  50 UK solution moves customers, products and sales orders into Sage 50, and sends stock levels back
-                  to Shopify.
+                  <b>On Sage 50?</b> Third-party connectors fill the gap. Zynk&rsquo;s Shopify and Sage 50 UK solution
+                  imports customers and sales orders into Sage 50, and sends stock levels, product prices and
+                  despatches back to Shopify. The Sage 50 card above sets out its limits.
                 </p>
                 <Sources ids={['zynkSage50']} />
               </div>
@@ -917,7 +940,7 @@ export default function EcommerceErpIntegrationUKPage() {
                   five details get you an owner map and a fixed price per phase in the reply.
                 </p>
                 <div className="scorecard-row"><div><div className="scorecard-metric">Store platform and plan</div><div className="scorecard-note">Shopify, Plus, BigCommerce, WooCommerce, Adobe Commerce</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>1</div></div>
-                <div className="scorecard-row"><div><div className="scorecard-metric">ERP and its version</div><div className="scorecard-note">Sage 200, NetSuite, Business Central, Odoo, Brightpearl</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>2</div></div>
+                <div className="scorecard-row"><div><div className="scorecard-metric">ERP and its version</div><div className="scorecard-note">Sage 50, Sage 200, NetSuite, Business Central, Odoo, Brightpearl</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>2</div></div>
                 <div className="scorecard-row"><div><div className="scorecard-metric">Tools in between</div><div className="scorecard-note">Linnworks, Mintsoft, a 3PL, marketplaces</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>3</div></div>
                 <div className="scorecard-row"><div><div className="scorecard-metric">Orders a month and SKU count</div><div className="scorecard-note">plus any trade price lists</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>4</div></div>
                 <div className="scorecard-row"><div><div className="scorecard-metric">Who signs off</div><div className="scorecard-note">finance lead, accountant, ERP partner</div></div><div className="scorecard-val" style={{ color: T.green, fontSize: 14 }}>5</div></div>

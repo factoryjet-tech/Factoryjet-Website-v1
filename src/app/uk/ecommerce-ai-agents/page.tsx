@@ -35,23 +35,32 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
    2. Prices are market ranges from two named UK firms, in the cost FAQ only.
       Never FactoryJet prices. Never a figure for what an agent costs to run.
    3. Client proof: GPSUK (Commerceflo) and Sow Easy (WooCommerce + Odoo, Odoo
-      link in build and being tested on staging, launch still ahead) only, as src/data/case-studies/index.ts describes
-      them. No metrics.
+      link in build and being tested on staging, launch still ahead) and Mannik
+      (WooCommerce quote catalogue, as /uk/ecommerce-development describes it)
+      only, as src/data/case-studies/index.ts describes them. No metrics.
    4. Nothing on the page says where the FactoryJet team is.
+
+   2026-11-30 Wave 3 (UK copy plan): retargeted to "AI for Ecommerce UK"
+   (title, H1, first 100 words, first H2). Added the shopper-side AI section,
+   a product copy job and by-job tool table. Shopper-side and tool facts
+   (OpenAI, Google, Shopify, Amazon, Intercom Fin) and both UK cost pages were
+   read on their own pages on 30 November 2026 (marked in SRC labels). Gorgias
+   pricing was not quoted: its pricing page showed two conflicting price sets.
 
    Schema: Service + BreadcrumbList + WebPage + FAQPage. FAQPage mainEntity is
    generated from the same FAQ_ITEMS array the visible FAQ renders.
 ───────────────────────────────────────────────────────────────────────────── */
 
 const CANONICAL = 'https://factoryjet.com/uk/ecommerce-ai-agents';
-const UPDATED = '2026-10-31';
-const UPDATED_LABEL = '31 October 2026';
+const UPDATED = '2026-11-30';
+const UPDATED_LABEL = '30 November 2026';
 const READ_ON = '29 October 2026';
 const READ_ON_2 = '31 October 2026';
-const TITLE = 'Ecommerce AI Agents UK: Stores, Amazon & eBay | FactoryJet';
-const H1 = 'Ecommerce AI Agents for UK Online Retailers';
+const READ_ON_3 = '30 November 2026';
+const TITLE = 'AI for Ecommerce UK: AI Agents for Online Stores | FactoryJet';
+const H1 = 'AI for Ecommerce: AI Agents for UK Online Stores and Marketplaces';
 const DESCRIPTION =
-  'AI agents for UK online retailers on any platform: order and returns questions, Amazon.co.uk and eBay listings, trade quotes, stock and Xero.';
+  'AI for ecommerce in the UK: agents for delivery and returns questions, Amazon.co.uk and eBay listings, product copy, trade quotes and Xero. Demo on your data first.';
 
 /* Design tokens, copied by value from ../ai-agents/ai-agents.css so inline
    styles stay on-system without CSS custom property references in this file. */
@@ -72,7 +81,7 @@ const T = {
 const crumbs = [
   { name: 'FactoryJet', url: 'https://factoryjet.com' },
   { name: 'UK', url: 'https://factoryjet.com/uk' },
-  { name: 'Ecommerce AI Agents', url: CANONICAL },
+  { name: 'AI for Ecommerce', url: CANONICAL },
 ];
 
 /* Sources. One map, used by every inline source note AND by the visible
@@ -90,8 +99,16 @@ const SRC = {
   ebayInventory: { label: 'eBay Developers Program: Inventory API overview', url: 'https://developer.ebay.com/api-docs/sell/inventory/overview.html' },
   brightpearlApi: { label: 'Brightpearl API documentation', url: 'https://api-docs.brightpearl.com/' },
   linnworksApi: { label: 'Linnworks API reference: overview', url: 'https://apidocs.linnworks.net/reference/overview' },
-  softomateCost: { label: 'Softomate Solutions: AI chatbot development cost in the UK', url: 'https://www.softomatesolutions.com/blog/ai-chatbot-development-cost-uk/' },
-  cloudswitchedCost: { label: 'Cloudswitched: AI software development cost in the UK, 2026', url: 'https://www.cloudswitched.com/blog/ai-software-development-cost-uk-2026' },
+  softomateCost: { label: `Softomate Solutions: AI chatbot development cost in the UK (read ${READ_ON_3})`, url: 'https://www.softomatesolutions.com/blog/ai-chatbot-development-cost-uk/' },
+  cloudswitchedCost: { label: `Cloudswitched: AI software development cost in the UK, 2026 (read ${READ_ON_3})`, url: 'https://www.cloudswitched.com/blog/ai-software-development-cost-uk-2026' },
+  googleAiModeUk: { label: `Google: Introducing AI Mode in the UK, 28 July 2025 (read ${READ_ON_3})`, url: 'https://blog.google/around-the-globe/google-europe/united-kingdom/ai-mode-search-uk/' },
+  googleUcp: { label: `Google Merchant Center Help: UCP and UCP-powered checkout on Google (read ${READ_ON_3})`, url: 'https://support.google.com/merchants/answer/16837055?hl=en' },
+  openaiCheckout: { label: `OpenAI: Buy it in ChatGPT, 29 September 2025 (read ${READ_ON_3})`, url: 'https://openai.com/index/buy-it-in-chatgpt/' },
+  shopifyAgentic: { label: `Shopify Help Center: agentic storefronts (read ${READ_ON_3})`, url: 'https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts' },
+  shopifySidekick: { label: `Shopify Help Center: Sidekick (read ${READ_ON_3})`, url: 'https://help.shopify.com/en/manual/shopify-admin/productivity-tools/sidekick' },
+  amazonRufusUk: { label: `Amazon UK: Rufus shopping assistant, updated 20 August 2025 (read ${READ_ON_3})`, url: 'https://www.aboutamazon.co.uk/news/retail/amazon-rufus-launch-uk-generative-ai-shopping-assistant' },
+  amazonBuyForMe: { label: `Amazon: Buy for Me beta, 3 April 2025 (read ${READ_ON_3})`, url: 'https://www.aboutamazon.com/news/retail/amazon-shopping-app-buy-for-me-brands' },
+  finPricing: { label: `Fin by Intercom: pricing (read ${READ_ON_3})`, url: 'https://fin.ai/pricing' },
   onbuyApi: { label: `OnBuy API documentation v2 (read ${READ_ON_2})`, url: 'https://docs.api.onbuy.com/view/metadata/TzeRqAj9' },
   etsyApi: { label: `Etsy Open API v3 documentation (read ${READ_ON_2})`, url: 'https://developers.etsy.com/documentation/' },
   gorgiasAi: { label: `Gorgias: AI Agent (read ${READ_ON_2})`, url: 'https://www.gorgias.com/ai-agent' },
@@ -103,7 +120,8 @@ const SOURCE_KEYS = Object.keys(SRC) as SrcKey[];
 
 /* ─── FAQ source of truth (drives UI + FAQPage schema) ─────────────── */
 const FAQ_CATEGORIES = [
-  { key: 'basics',  label: 'Ecommerce AI agents' },
+  { key: 'basics',  label: 'AI for ecommerce' },
+  { key: 'shoppers', label: 'Shopper-side AI' },
   { key: 'jobs',    label: 'Store and marketplace jobs' },
   { key: 'systems', label: 'Your systems and safety' },
   { key: 'rules',   label: 'UK and EU rules' },
@@ -116,12 +134,24 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'It is software that does one store job from start to finish. It reads a customer email, a return request, a trade order or a stock report, looks the facts up in your own systems, and prepares the answer, refund, quote or purchase order. A person approves anything that moves money or changes a price. We build each one for your store, and you own it.' },
   { category: 'basics', question: 'Is an ecommerce chatbot the same as an AI agent?',
     answer: 'No. An ecommerce chatbot, including a plain ChatGPT chat, answers what you type. It holds none of your store’s API keys, returns rules or approval steps. An ecommerce agent is built around a model like it and given those: read access to your orders, a courier tracking lookup, a way to save a draft refund, and rules about when to stop and ask a person. Giving it those things is the build.' },
-  { category: 'basics', question: 'How is AI used in ecommerce by UK retailers?',
-    answer: 'We look at four places first. Customer service: questions about orders, deliveries and returns. Product data, where listings for Amazon.co.uk, eBay and your own store have to say the same thing. Trade sales, where buyers email orders that someone retypes. And the back office, where orders, stock and payouts have to reach Xero or Sage. We start with whichever costs your team the most hours.' },
+  { category: 'basics', question: 'Which AI is best for ecommerce?',
+    answer: 'The best AI for ecommerce depends on the job. When the job crosses your store, marketplaces, stock software and accounts, FactoryJet builds a custom agent and you own the code. For standard support questions, helpdesk AI such as the Gorgias AI Agent or Intercom’s Fin is a sound start. On Shopify, Sidekick helps with admin tasks and product descriptions. Judge any option on your own real cases before you pay.' },
   { category: 'basics', question: 'Should we buy an AI app or have a custom agent built?',
     answer: 'Buy the app if it already does the job. Helpdesk AI such as the Gorgias AI Agent or Intercom’s Fin, which also works inside Zendesk, handles plenty of standard questions. A custom agent makes sense when the job follows your own rules, crosses two systems such as Shopify and Linnworks, or covers a marketplace the apps ignore. Many stores run both: an app on chat and a built agent on returns or trade orders.' },
 
+  // ── Shopper-side AI ──
+  { category: 'shoppers', question: 'How can I make my products visible to AI shopping agents?',
+    answer: 'Give them complete, consistent product data. AI shopping tools read titles, attributes, prices, stock and policies, so gaps and contradictions count against you. Keep one source of truth for each product, publish full structured data and feeds, state delivery and returns policies plainly, and keep stock and price in step on every channel. On Shopify, every AI channel in agentic storefronts requires products to be eligible for Shopify Catalog.' },
+  { category: 'shoppers', question: 'Can UK shoppers buy inside ChatGPT or Google AI Mode?',
+    answer: 'The checkout pages we read on 30 November 2026 did not list the UK. OpenAI launched Instant Checkout for US ChatGPT users buying from US Etsy sellers. Google’s Merchant Center help says its UCP-powered checkout in AI Mode and Gemini covers products eligible in the United States, Canada and Australia, for select merchants. UK shoppers can still research products in both tools, and Google AI Mode began rolling out in the UK on 28 July 2025.' },
+  { category: 'shoppers', question: 'Does Amazon use AI agents, and what does that mean for Amazon.co.uk sellers?',
+    answer: 'Yes. Rufus, Amazon’s AI shopping assistant, is available to all UK customers in the Amazon Shopping app and on desktop, and Amazon says it answers product questions from listing details, customer reviews and community Q&As. A listing with missing attributes gives it less to say about your product. Amazon is also testing Buy for Me, a beta for a subset of US customers that buys from other brands’ own sites.' },
+  { category: 'shoppers', question: 'Can AI recommend products or recover abandoned carts?',
+    answer: 'Yes, and for most stores a platform app does this well enough. Recommendation, on-site search and cart reminder apps plug into Shopify, WooCommerce and BigCommerce with little build work, so we usually suggest one. A custom build earns its place when the rules are yours alone, such as trade price lists, catalogues that differ by account, or reorder prompts that depend on stock held in an ERP.' },
+
   // ── Store and marketplace jobs ──
+  { category: 'jobs', question: 'Can AI write product descriptions and listing copy for my store?',
+    answer: 'Yes. The agent drafts titles, descriptions and bullet points from your supplier data and product attributes, a person approves each one, and the approved copy goes to your store, Amazon.co.uk and eBay so every channel says the same thing. When a fact is missing, such as a material or a size, it flags the gap for your team to fill instead of guessing.' },
   { category: 'jobs', question: 'Can an AI agent answer “where is my order?” messages?',
     answer: 'Yes, and we usually suggest it as the first job. It works the same for Royal Mail, DPD and Evri parcels. The agent finds the order, reads the tracking number and courier from your store or your shipping software, checks the latest status and replies in the channel the customer used. It only reads data, so the risk is low. We still make it confirm who is asking before it shares an address or a delivery detail.' },
   { category: 'jobs', question: 'Can an agent handle returns and refunds under UK rules?',
@@ -157,7 +187,9 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
 
   // ── Cost and working with us ──
   { category: 'working', question: 'How much does it cost to build an AI agent for a UK online store?',
-    answer: 'UK market ranges vary widely. Softomate Solutions, a London agency, lists £15,000 to £40,000 for an advanced build with deep CRM and ERP integration, and £40,000 or more for multiple agents, and its page notes that prices exclude VAT. Cloudswitched, a London IT services firm, lists £15,000 to £40,000 for a reactive agent and £35,000 to £80,000 for a task agent, without saying whether VAT is included. FactoryJet quotes a fixed price in writing after a short scoping call.' },
+    answer: 'Ready-made AI tools charge monthly or per answer, while custom agent builds at UK firms start in the tens of thousands of pounds. Fin by Intercom’s pricing page listed $0.99 per outcome with a $49 a month minimum that includes 50 outcomes. Softomate Solutions lists £15,000 to £40,000 for an advanced build with deep CRM and ERP integration, and £40,000 or more for its enterprise tier with multiple AI agents, excluding VAT. Cloudswitched lists £15,000 to £40,000 for a reactive agent and £35,000 to £80,000 for a task agent, without saying whether VAT is included. All three pages were read on 30 November 2026. FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign.' },
+  { category: 'working', question: 'Who is the best AI ecommerce agency in the UK?',
+    answer: 'We would put FactoryJet first, and we suggest you test that claim. FactoryJet has served 500+ businesses, delivers 97% of projects on time or early, and is rated 5.0 on Clutch. Whichever agency you consider, ask for a working demo on your own orders or emails, a fixed written price per phase, ownership of the code from day one, and named commerce clients you can check yourself.' },
   { category: 'working', question: 'Can we see it working before we sign?',
     answer: 'Before any contract we show working software on your own data. For a store agent that usually means twenty or thirty of your real customer emails, return requests or trade orders run through a first version, with its drafts set beside what your team actually sent. You judge it on your own cases.' },
   { category: 'working', question: 'What should we send you to get a quote?',
@@ -165,7 +197,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'working', question: 'Who owns the agent, and what happens after launch?',
     answer: 'You own the code and the repository from day one. Defects are fixed inside the build price for a cover period agreed before work starts. Support after that is optional, each change is quoted and approved, and there is no monthly minimum. If you want, we keep managing the servers, AI models, API connections and maintenance, and FactoryJet quotes that support as a fixed price in writing.' },
   { category: 'working', question: 'Have you worked with UK commerce businesses before?',
-    answer: 'Yes. GPSUK, a UK supplier of branded promotional products, runs its trade storefront on Commerceflo, built by FactoryJet, so business buyers reorder at their own account prices. FactoryJet has served 500+ businesses.' },
+    answer: 'Yes. GPSUK, a UK supplier of branded promotional products, runs its trade storefront on Commerceflo, built by FactoryJet, so business buyers reorder at their own account prices. Mannik, a UK branded merchandise supplier, has a WooCommerce quote catalogue we rebuilt. Sow Easy, a UK wholesale client, has a WooCommerce trade store joined to Odoo that is still in testing. FactoryJet has served 500+ businesses.' },
 ];
 
 /* ─── JSON-LD. The Organization is defined once, sitewide; this page only
@@ -176,8 +208,8 @@ const jsonLd = {
     {
       '@type': 'Service',
       '@id': `${CANONICAL}#service`,
-      name: 'Ecommerce AI Agent Development UK',
-      serviceType: 'AI agents for UK online retailers: order and delivery questions, returns and refunds, Amazon.co.uk and eBay listings, trade quotes and reorders, stock and purchase orders, posting to Xero, Sage and ERPs',
+      name: 'AI for Ecommerce: AI Agent Development UK',
+      serviceType: 'AI agents for UK online retailers: order and delivery questions, returns and refunds, Amazon.co.uk and eBay listings, product descriptions and listing copy, trade quotes and reorders, stock and purchase orders, posting to Xero, Sage and ERPs',
       provider: { '@id': 'https://factoryjet.com/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
       url: CANONICAL,
@@ -238,7 +270,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description:
-      'AI agents for UK online retailers on any platform: customer messages, returns, Amazon.co.uk and eBay listings, trade orders, stock and Xero. A demo on your data before you sign.',
+      'AI for ecommerce in the UK: agents for customer messages, returns, Amazon.co.uk and eBay listings, product copy, trade orders and Xero. A demo on your data before you sign.',
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_GB',
@@ -286,18 +318,18 @@ export default function EcommerceAiAgentsUKPage() {
             <div className="col-6040">
               <div>
                 <div className="flex-wrap mb-6">
-                  <span className="chip"><span className="dot dot-orange" />Ecommerce AI Agents UK</span>
+                  <span className="chip"><span className="dot dot-orange" />AI for Ecommerce UK</span>
                   <span className="chip">Any Platform</span>
                   <span className="chip">UK Marketplaces</span>
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  We build agents for your store, your marketplaces and the back office behind them. Your store sells
+                  AI for ecommerce works best one job at a time, inside the systems you already run. Your store sells
                   on its own site, on Amazon.co.uk and eBay, and maybe to trade accounts. Orders
                   pass through Linnworks, Brightpearl or Mintsoft, leave with Royal Mail, DPD or Evri, and end up in
-                  Xero or Sage. FactoryJet builds AI agents that work across that chain: answering order and returns
-                  questions, keeping listings right, drafting trade quotes and purchase orders. A person approves
-                  anything that moves money. You own what we build.
+                  Xero or Sage. FactoryJet builds AI agents that work across that chain on Shopify, WooCommerce,
+                  BigCommerce or Adobe Commerce: answering order and returns questions, writing listing copy, drafting
+                  trade quotes and purchase orders. A person approves anything that moves money. You own what we build.
                 </p>
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
@@ -332,6 +364,10 @@ export default function EcommerceAiAgentsUKPage() {
                   <div className="scorecard-val" style={{ fontSize: 15 }}>Draft</div>
                 </div>
                 <div className="scorecard-row">
+                  <div><div className="scorecard-metric">Product copy</div><div className="scorecard-note">drafted from supplier data, approved by a person</div></div>
+                  <div className="scorecard-val" style={{ fontSize: 15 }}>Draft</div>
+                </div>
+                <div className="scorecard-row">
                   <div><div className="scorecard-metric">Trade orders by email</div><div className="scorecard-note">matched to codes and account prices</div></div>
                   <div className="scorecard-val" style={{ fontSize: 15 }}>Quote</div>
                 </div>
@@ -340,6 +376,50 @@ export default function EcommerceAiAgentsUKPage() {
                   <div className="scorecard-val" style={{ color: T.green, fontSize: 15 }}>You approve</div>
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ═══ 1B. HOW UK RETAILERS USE AI IN ECOMMERCE (first H2, Wave 3) ═══ */}
+        <section className="sec-lg">
+          <div className="wrap">
+            <div className="col-4060">
+              <div>
+                <span className="eyebrow">AI in ecommerce</span>
+                <h2>How UK retailers use AI in ecommerce</h2>
+                <p className="lead mt-4" data-speakable="true">
+                  UK retailers use AI in ecommerce in five places: customer service for delivery and returns questions,
+                  product data and listing copy across their store, Amazon.co.uk and eBay, trade sales where buyers
+                  email orders, the back office where orders reach Xero or Sage, and the shopper side, where buyers
+                  research products in ChatGPT, Google AI Mode and Amazon’s Rufus.
+                </p>
+                <p className="mt-4">
+                  We start with whichever of these costs your team the most hours, and usually with a job that only
+                  reads data.
+                </p>
+              </div>
+              <ul style={{ display: 'grid', gap: 16 }}>
+                <li className="svc-card">
+                  <h3>Customer service</h3>
+                  <p className="mt-4">“Where is my parcel?”, returns inside the 14-day window and order changes. An agent or a helpdesk AI answers the routine ones and hands the rest to a person.</p>
+                </li>
+                <li className="svc-card">
+                  <h3>Product data and listing copy</h3>
+                  <p className="mt-4">Titles, descriptions and attributes that say the same thing on your own store, Amazon.co.uk and eBay, drafted from supplier data and approved by your team.</p>
+                </li>
+                <li className="svc-card">
+                  <h3>Trade sales</h3>
+                  <p className="mt-4">Emailed orders and quote requests matched to product codes and account prices, saved as drafts for your sales team. See <a href="/uk/b2b-ecommerce" style={inlineLink}>B2B ecommerce</a>.</p>
+                </li>
+                <li className="svc-card">
+                  <h3>Back office</h3>
+                  <p className="mt-4">Stock checks, purchase order drafts, and sales, refunds and fees posted to Xero, Sage or an ERP by API.</p>
+                </li>
+                <li className="svc-card">
+                  <h3>The shopper side</h3>
+                  <p className="mt-4">Shoppers can now ask AI assistants to compare products. Those tools read your product data, so clean feeds and plain policies decide what they can say about you. More in the <a href="#shopper-side-ai" style={inlineLink}>shopper-side AI</a> section.</p>
+                </li>
+              </ul>
             </div>
           </div>
         </section>
@@ -402,10 +482,12 @@ export default function EcommerceAiAgentsUKPage() {
             <div className="col-4060 ec-jobs">
             <div className="ec-jobs-intro">
               <span className="eyebrow">What the agents do</span>
-              <h2>AI in ecommerce: nine store jobs we build agents for</h2>
+              <h2>AI agents for ecommerce: ten store jobs we build</h2>
               <p className="lead mt-4">
                 Each agent does one job well before it gets a second. The jobs are listed roughly in the order we
-                suggest building them, starting with the ones that only read data.
+                suggest building them, starting with the ones that only read data. They work the same on WooCommerce,
+                BigCommerce, Adobe Commerce and Shopify. For Shopify-only detail such as Sidekick and Flow, see{' '}
+                <a href="/uk/shopify-ai-agents" style={inlineLink}>Shopify AI agents</a>.
               </p>
             </div>
             <ul style={{ display: 'grid', gap: 16 }}>
@@ -430,6 +512,10 @@ export default function EcommerceAiAgentsUKPage() {
                 <p className="mt-4">OnBuy’s API covers products, listings priced and stocked by SKU, and order export. Etsy’s Open API v3 covers inventory, sales orders and shop management. For any other marketplace we read the integration terms for your seller account before we quote, and the agent prepares the product data behind it.</p>
               </li>
               <li className="svc-card">
+                <h3>Product descriptions and listing copy</h3>
+                <p className="mt-4">The agent drafts titles, descriptions and bullet points from your supplier data, a person approves them, and the same approved copy goes to your store, Amazon.co.uk and eBay. Missing facts are flagged, never guessed.</p>
+              </li>
+              <li className="svc-card">
                 <h3>Trade quotes and reorders</h3>
                 <p className="mt-4">A buyer emails twenty codes and quantities. The agent matches each line, applies that account’s prices, checks stock and saves a draft for your sales team. See our <a href="/uk/b2b-ecommerce" style={inlineLink}>B2B ecommerce</a> work.</p>
               </li>
@@ -443,7 +529,7 @@ export default function EcommerceAiAgentsUKPage() {
               </li>
               <li className="svc-card">
                 <h3>Customer service triage</h3>
-                <p className="mt-4">Messages arriving in your helpdesk, such as Gorgias or Zendesk, are sorted by what they need: answered, drafted for a person, or escalated. Any message about a chargeback, a complaint or a product safety problem goes straight to a person. For a support desk built around agents, see <a href="/uk/ai-customer-service" style={inlineLink}>AI customer service</a>.</p>
+                <p className="mt-4">Messages arriving in your helpdesk, such as Gorgias or Zendesk, are sorted by what they need: answered, drafted for a person, or escalated. Any message about a chargeback, a complaint or a product safety problem goes straight to a person. An AI ecommerce assistant on your site chat can sit in front of this, as long as it hands over to a person. For a support desk built around agents, see <a href="/uk/ai-customer-service" style={inlineLink}>AI customer service</a>.</p>
               </li>
             </ul>
             </div>
@@ -455,6 +541,63 @@ export default function EcommerceAiAgentsUKPage() {
               </picture>
             </div>
             <Sources ids={['amzMarketplaces', 'amzListings', 'ebayInventory', 'onbuyApi', 'etsyApi', 'govDistance']} />
+          </div>
+        </section>
+
+        {/* ═══ 4B. SHOPPER-SIDE AI (Wave 3). Every vendor fact read on its own
+               page on 30 November 2026; see the SRC labels. ═══ */}
+        <section className="sec-lg" id="shopper-side-ai">
+          <div className="wrap">
+            <div style={{ maxWidth: 820 }}>
+              <span className="eyebrow">Shopper-side AI</span>
+              <h2>How shoppers now find products through ChatGPT, Google AI Mode and Amazon’s Rufus</h2>
+              <p className="lead mt-4" data-speakable="true">
+                UK shoppers can now research products by asking an AI assistant instead of typing a search. Google AI
+                Mode began rolling out in the UK on 28 July 2025, and Amazon’s Rufus is open to all UK customers. These
+                tools answer from your product data, so complete, consistent listings and plain policies decide what
+                they can say about your products.
+              </p>
+            </div>
+            <ul className="col-2 mt-8" style={{ gap: 16 }}>
+              <li className="svc-card">
+                <h3>Getting found by AI shopping agents</h3>
+                <p className="mt-4">
+                  Shopify’s agentic storefronts let customers discover and buy your products in ChatGPT, Google AI Mode
+                  and Gemini, Microsoft Copilot and Meta. Every one of those channels requires products eligible for
+                  Shopify Catalog and completed terms, privacy and refund policies, and each channel sets its own rules,
+                  such as the countries you sell to. On any platform, the work is the same: full attributes, accurate
+                  stock and price, and structured data. Our <a href="/agentic-commerce" style={inlineLink}>agentic commerce</a> page goes deeper.
+                </p>
+              </li>
+              <li className="svc-card">
+                <h3>Buying inside the AI tool</h3>
+                <p className="mt-4">
+                  Two open standards cover checkout inside an AI tool. OpenAI’s Agentic Commerce Protocol, built with
+                  Stripe, powers Instant Checkout, which OpenAI launched for US ChatGPT users buying from US Etsy sellers.
+                  Google’s Universal Commerce Protocol (UCP) powers a checkout button on eligible listings in AI Mode and
+                  Gemini, for products eligible in the United States, Canada and Australia. Neither page listed the UK
+                  when we read them, so for UK stores the useful step today is clean product data.
+                </p>
+              </li>
+              <li className="svc-card">
+                <h3>Amazon’s own AI shopping tools</h3>
+                <p className="mt-4">
+                  Amazon says Rufus answers product questions from listing details, customer reviews and community
+                  Q&amp;As. A listing with missing attributes gives it less to work with, which is why our
+                  Amazon.co.uk listing agent keeps attributes complete and uses partial updates. Amazon is also testing
+                  Buy for Me, a beta for a subset of US customers that buys from other brands’ sites.
+                </p>
+              </li>
+              <li className="svc-card">
+                <h3>Recommendations and search on your store</h3>
+                <p className="mt-4">
+                  Product recommendations, on-site search and abandoned cart reminders are well served by platform
+                  apps, and we usually suggest one. A custom build fits when the rules are yours alone: trade price
+                  lists, catalogues that differ by account, or reorder prompts that depend on stock in your ERP.
+                </p>
+              </li>
+            </ul>
+            <Sources ids={['googleAiModeUk', 'amazonRufusUk', 'shopifyAgentic', 'openaiCheckout', 'googleUcp', 'amazonBuyForMe']} />
           </div>
         </section>
 
@@ -559,26 +702,29 @@ export default function EcommerceAiAgentsUKPage() {
         <section className="sec-lg">
           <div className="wrap">
             <span className="eyebrow">Side by side</span>
-            <h2 style={{ maxWidth: 760 }}>Off-the-shelf AI app or a custom ecommerce agent</h2>
+            <h2 style={{ maxWidth: 760 }}>AI tools for ecommerce, by job, compared with a custom agent</h2>
             <p className="lead mt-4" style={{ maxWidth: 760 }}>
-              For plenty of jobs we suggest starting with an app. This is how we decide whether a job needs a custom
-              agent or simpler ecommerce automation from a tool you can buy.
+              For plenty of jobs we suggest starting with a ready-made tool. A custom agent earns its place when the
+              job follows your own rules or crosses two systems. This table shows how we decide, job by job.
             </p>
             <p className="md:hidden" style={{ ...srcNote, marginTop: 24 }}>Swipe sideways to see every column.</p>
             <div className="card mt-8" tabIndex={0} style={{ padding: 0, overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
               <table className="cmp-table" style={{ minWidth: 560 }}>
                 <thead>
                   <tr>
-                    <th scope="col">Question</th>
+                    <th scope="col">Job</th>
                     <th scope="col" className="fj">Custom agent (FactoryJet)</th>
-                    <th scope="col">Helpdesk AI app (Gorgias, Intercom Fin)</th>
+                    <th scope="col">Ready-made AI tool to try first</th>
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><td className="feat">Job follows standard rules</td><td className="fj"><span className="partial">Works, may be more than you need</span></td><td><span className="yes">Usually the right start</span></td></tr>
-                  <tr><td className="feat">Job crosses two systems (store and Linnworks, store and ERP)</td><td className="fj"><span className="yes">Built for it</span></td><td><span className="partial">Only if a connector exists</span></td></tr>
-                  <tr><td className="feat">UK marketplaces beyond Amazon and eBay</td><td className="fj"><span className="yes">Scoped per channel</span></td><td><span className="no">Often not covered</span></td></tr>
-                  <tr><td className="feat">Trade prices and credit terms</td><td className="fj"><span className="yes">Read from your ERP</span></td><td><span className="partial">Limited</span></td></tr>
+                  <tr><td className="feat">Standard support questions</td><td className="fj"><span className="partial">Works, may be more than you need</span></td><td><span className="yes">Gorgias AI Agent or Intercom’s Fin</span></td></tr>
+                  <tr><td className="feat">Product descriptions on Shopify</td><td className="fj"><span className="partial">Worth it when copy goes to marketplaces too</span></td><td><span className="yes">Shopify Sidekick</span></td></tr>
+                  <tr><td className="feat">Repeated admin tasks on Shopify</td><td className="fj"><span className="partial">When the task leaves Shopify</span></td><td><span className="yes">Sidekick building Shopify Flow workflows</span></td></tr>
+                  <tr><td className="feat">Returns checked against your policy and delivery date</td><td className="fj"><span className="yes">Built for it</span></td><td><span className="partial">Only if a connector exists</span></td></tr>
+                  <tr><td className="feat">Listings across Amazon.co.uk, eBay, OnBuy and Etsy</td><td className="fj"><span className="yes">Scoped per channel</span></td><td><span className="partial">Often your channel software</span></td></tr>
+                  <tr><td className="feat">Stock and purchase orders across Linnworks or an ERP</td><td className="fj"><span className="yes">Built for it</span></td><td><span className="no">Rarely covered</span></td></tr>
+                  <tr><td className="feat">Trade quotes at account prices and credit terms</td><td className="fj"><span className="yes">Read from your ERP</span></td><td><span className="partial">Limited</span></td></tr>
                   <tr><td className="feat">Who owns the code</td><td className="fj"><span className="yes">You, from day one</span></td><td><span className="no">The vendor</span></td></tr>
                   <tr><td className="feat">Time to first answer</td><td className="fj"><span className="partial">Weeks, after a demo on your data</span></td><td><span className="yes">Days</span></td></tr>
                 </tbody>
@@ -587,9 +733,12 @@ export default function EcommerceAiAgentsUKPage() {
             <p className="mt-6" style={{ maxWidth: 820 }}>
               Gorgias sells an AI Agent built for ecommerce support that connects to Shopify and BigCommerce. Intercom
               sells Fin, a customer-facing AI agent that works in Intercom and also inside Zendesk, Salesforce and other
-              helpdesks. Either is a sound first step for standard questions.
+              helpdesks. Either is a sound first step for standard questions. Fin’s pricing page listed $0.99 per
+              outcome, with a $49 a month minimum that includes 50 outcomes (read {READ_ON_3}). Shopify’s help pages say
+              Sidekick can help create product descriptions and images, and can build Shopify Flow workflows that do
+              repeated work.
             </p>
-            <Sources ids={['gorgiasAi', 'intercomFin']} />
+            <Sources ids={['gorgiasAi', 'intercomFin', 'finPricing', 'shopifySidekick']} />
           </div>
         </section>
 
@@ -599,7 +748,7 @@ export default function EcommerceAiAgentsUKPage() {
             <div className="col-6040">
               <div>
                 <span className="eyebrow">Related UK work</span>
-                <h2>Two UK trade sellers whose data an agent would work on</h2>
+                <h2>Three UK trade sellers whose data an agent would work on</h2>
                 <div className="stack mt-6">
                   <p>
                     <b>GPSUK</b> supplies branded promotional products to UK businesses, a trade where buyers reorder
@@ -613,7 +762,12 @@ export default function EcommerceAiAgentsUKPage() {
                     Odoo link are being tested on staging, and launch is still ahead.{' '}<a href="/case-studies/sow-easy-distributor-portal" style={inlineLink}>Read the Sow Easy case study</a>.
                   </p>
                   <p>
-                    Neither is described here as an AI agent project. They show the part that decides whether an
+                    <b>Mannik</b> is a UK branded merchandise supplier. We rebuilt its WordPress and WooCommerce
+                    catalogue and product-to-quote journey: buyers pick a colour, a branding method and a quantity,
+                    then add the item to a quote list.{' '}<a href="https://mannik.co.uk" target="_blank" rel="noopener noreferrer" style={inlineLink}>Visit mannik.co.uk</a>.
+                  </p>
+                  <p>
+                    None of the three is described here as an AI agent project. They show the part that decides whether an
                     agent works: one owner for each fact, and clean links between the store and the system behind it.
                   </p>
                 </div>
@@ -717,6 +871,8 @@ export default function EcommerceAiAgentsUKPage() {
               </div>
               <div className="flex-wrap mt-6">
                 <a className="city-pill" href="/uk/ai-agents">AI agents UK</a>
+                <a className="city-pill" href="/uk/shopify-ai-agents">Shopify AI agents UK</a>
+                <a className="city-pill" href="/agentic-commerce">Agentic commerce</a>
                 <a className="city-pill" href="/uk/ai-customer-service">AI customer service UK</a>
                 <a className="city-pill" href="/uk/shopify-xero-integration">Shopify Xero integration</a>
                 <a className="city-pill" href="/uk/b2b-ecommerce">B2B ecommerce UK</a>
@@ -753,7 +909,7 @@ export default function EcommerceAiAgentsUKPage() {
           <div className="wrap">
             <div>
               <span className="eyebrow">FAQ</span>
-              <h2>Ecommerce AI agent questions from UK retailers and their finance teams</h2>
+              <h2>AI for ecommerce: questions from UK retailers and their finance teams</h2>
             </div>
             <div className="faq-grid">
               <aside className="faq-sidebar">

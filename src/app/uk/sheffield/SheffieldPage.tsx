@@ -380,18 +380,16 @@ export default function SheffieldPage() {
                   className="relative z-10 font-clash text-[#0a0a0a] font-bold leading-[1.05] tracking-[-0.04em] mb-4"
                   style={{ fontSize: "clamp(40px, 4.8vw, 68px)", opacity: 1 }}
                 >
-                  SEO Agency Sheffield,{" "}
+                  SEO Agency and Web Design{" "}
                   <br />
-                  Backed by Websites{" "}
-                  <br />
-                  <span className="text-[#F05A28]">Built to Rank</span>
+                  for <span className="text-[#F05A28]">Sheffield Businesses</span>
                 </h1>
 
                 {/* Subheading */}
                 <p className="relative z-10 text-[18px] text-[#343A40] leading-[1.6] mb-4 max-w-[520px]">
-                  Local SEO, technical SEO and fast websites for Sheffield and South
-                  Yorkshire businesses. We do the search work, and we build the pages
-                  it runs on.
+                  Local SEO, technical fixes and fast websites for firms in Sheffield,
+                  Rotherham, Barnsley and Doncaster. One team does the search work and
+                  builds the site it runs on.
                 </p>
 
                 {/* Stat chips */}
@@ -490,8 +488,8 @@ export default function SheffieldPage() {
                   What an SEO agency in Sheffield actually does for you
                 </h2>
                 <p className="text-[17px] text-[#343A40] leading-[1.7] max-w-[640px] mb-4">
-                  An SEO agency gets your business found in Google without paying for
-                  ads. For a Sheffield business that means four bodies of work: fixing
+                  An SEO company in Sheffield gets your business found in Google without
+                  paying for ads. For a Sheffield business that means four bodies of work: fixing
                   the technical faults that stop search engines reading your site,
                   choosing the search terms your customers really type, building pages
                   and a Google Business Profile that answer those searches, and earning
@@ -635,7 +633,7 @@ export default function SheffieldPage() {
                     Every Sheffield project is fixed-price and scoped to your build. The main drivers are page count, design depth, and any integrations you need. You get one quote up front after a free discovery call, so you know the full cost before work starts. You see a demo before you sign.
                   </p>
                   <p className="text-[12px] text-[#5C6270] pt-3 border-t border-[#E9ECEF]">
-                    No hidden extras. No lock-in contracts. Everything included.
+                    No lock-in contracts. The quote lists exactly what is in scope.
                   </p>
                 </div>
               </div>
@@ -684,8 +682,9 @@ export default function SheffieldPage() {
                   Web Design &amp; Development
                 </h3>
                 <p className="text-[14px] text-[#5C6270] leading-[1.7] flex-1">
-                  Custom-designed websites built from scratch. Mobile-first, blazing fast,
-                  and SEO-optimised. Every site includes SSL, analytics, and Search Console setup.
+                  Custom websites on Shopify, WooCommerce, WordPress or Next.js, built
+                  mobile-first and tested against Core Web Vitals. Every site includes SSL,
+                  analytics and Search Console setup.
                 </p>
                 <div className="flex flex-wrap gap-2 mt-auto">
                   {["Mobile-first", "SEO-optimised", "SSL included"].map((t) => (
@@ -760,8 +759,8 @@ export default function SheffieldPage() {
                   Website Redesign
                 </h3>
                 <p className="text-[14px] text-[#5C6270] leading-[1.7] flex-1">
-                  Stuck with an outdated site costing you leads? We redesign with
-                  conversion in mind. Your content, dramatically improved results.
+                  An outdated site that has stopped bringing in work gets rebuilt around
+                  enquiries, with a redirect map so the rankings you earned come with you.
                 </p>
                 <div className="flex flex-wrap gap-2 mt-auto">
                   {["Conversion focus", "Content migration"].map((t) => (

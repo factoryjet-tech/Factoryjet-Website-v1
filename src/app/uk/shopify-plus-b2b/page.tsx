@@ -16,11 +16,12 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
       payment rule and HMRC VAT rule below was read on the publisher's own page
       on 29 October 2026. Each one links to that page through the SRC consts.
       Re-read the page before changing a figure, and update READ_ON.
-   2. No FactoryJet price. We looked for a published GBP range for a Shopify
-      Plus B2B build from a named UK agency on 29 October 2026 and found none we
-      could verify (the UK specialists we read publish no figures), so this page
-      gives cost drivers and Shopify's own list price only. Add a range only
-      with a named UK source and a link.
+   2. No FactoryJet price. On 30 November 2026 we re-read Shopify's plan
+      table and UK Plus pricing, Webdigita's migration cost table and
+      Imaginaire's Shopify B2B cost article. The cost section quotes only those
+      figures, each with its source and read date. No UK agency we read
+      publishes a range for a Shopify B2B build from scratch, so none is shown.
+      Add a range only with a named UK source and a link.
    3. Client proof: Sow Easy (WooCommerce plus Odoo, UK trade, Odoo link still
       in build) and GPSUK (Commerceflo). Neither is Shopify work and the copy
       says so. Never present them as Shopify builds.
@@ -32,13 +33,14 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/shopify-plus-b2b';
 const PUBLISHED = '2026-10-29';
-const UPDATED = '2026-10-31';
+const UPDATED = '2026-11-30';
 const READ_ON = '29 October 2026';
 const ALT_READ_ON = '31 October 2026';
-const TITLE = 'Shopify Plus B2B Agency UK | Net Terms, VAT | FactoryJet';
-const H1 = 'Shopify Plus B2B for UK Wholesalers: Trade Accounts, Price Lists, Net Terms and VAT Set Up Properly';
+const PLAN_READ_ON = '30 November 2026';
+const TITLE = 'Shopify B2B Agency UK: Wholesale, Net Terms, VAT | FactoryJet';
+const H1 = 'Shopify B2B for UK Wholesalers: Trade Accounts, Price Lists and Net Terms, on Any Plan or Plus';
 const DESCRIPTION =
-  'Shopify B2B for UK wholesalers and brands: trade accounts, price lists, net terms, VAT numbers and a link to your accounts system or ERP. Draft first.';
+  'Shopify B2B agency for UK wholesalers, on any plan or Plus: trade accounts, price lists, net 30 terms, VAT numbers and an ERP or Xero link. See a draft first.';
 
 /* Design tokens, copied by value from ../ai-agents/ai-agents.css so inline
    styles stay on-system without CSS custom property references in this file. */
@@ -59,18 +61,21 @@ const T = {
 const crumbs = [
   { name: 'FactoryJet', url: 'https://factoryjet.com' },
   { name: 'UK', url: 'https://factoryjet.com/uk' },
-  { name: 'Shopify Plus B2B', url: CANONICAL },
+  { name: 'Shopify B2B', url: CANONICAL },
 ];
 
-/* ─── External sources, each read on 2026-10-29 ─────────────────────── */
-// Shopify Help, "Shopify B2B features by plan": B2B on Basic, Grow, Advanced
-// and Plus; 3 B2B market catalogs on Basic/Grow/Advanced, unlimited on Plus;
+/* ─── External sources, each read on 2026-10-29 unless noted ────────── */
+// Shopify Help, "Shopify B2B features by plan", RE-READ 2026-11-30: B2B on
+// Basic, Grow, Advanced and Plus, not Starter or Retail; up to 3 active
+// catalog assignments across active B2B markets on Basic/Grow/Advanced,
+// counted per market (one catalog in 2 markets uses 2), unlimited on Plus;
 // direct company catalogs, deposits (companies and draft orders), partial
 // payments and payment requests per fulfillment are Plus only; companies,
 // locations, quantity rules, quantity price breaks, net terms, payment
 // reminders, vaulted cards, PO numbers, draft order to invoice, checkout to
-// draft, easy reorders, sales staff permissions, quick order list on all four.
-// Contextual checkout and storefront (Markets) on Advanced and Plus only.
+// draft, easy reorders, Trade theme and quick order list on all four.
+// Sales staff permissions: Grow, Advanced, Plus (NOT Basic). Contextual
+// storefront: Grow, Advanced, Plus. Contextual checkout: Advanced and Plus.
 const SRC_PLAN_FEATURES = 'https://help.shopify.com/en/manual/b2b/getting-started/plan-features';
 // Shopify Help, B2B overview: "Shopify B2B is available on the Basic, Grow,
 // Advanced, and Shopify Plus plans." Starter and Retail are not on that list.
@@ -88,8 +93,34 @@ const SRC_COMPANIES = 'https://help.shopify.com/en/manual/b2b/companies';
 // revenue and business model, which differs for B2B and D2C companies".
 const SRC_PLUS_PLAN = 'https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/shopify-plus-plan';
 // Shopify UK pricing: Plus "from £1,800/mo", "Starts at £1,800 GBP/mo" on the
-// monthly row. The page does not say whether prices include VAT.
+// monthly row. The page does not say whether prices include VAT. Re-read
+// 2026-11-30: same figure; Plus row lists "Unlimited B2B catalogs".
 const SRC_PLUS_PRICING = 'https://www.shopify.com/uk/plus/pricing';
+// Shopify Help, B2B draft orders, read 2026-11-30: a B2B draft order can be
+// sent as an invoice; "Submit all orders as drafts for review" gives a
+// company location a "Submit for approval" button at checkout. No native
+// request-for-quote form is described.
+const SRC_DRAFTS = 'https://help.shopify.com/en/manual/b2b/draft-orders';
+// Shopify B2B demo store page, read 2026-11-30: "Try out the buyer experience
+// for yourself, from storefront to checkout."
+const SRC_DEMO = 'https://www.shopify.com/b2b-demo-store';
+// Shopify Theme Store, Trade, read 2026-11-30: "Free", "Designed by Shopify",
+// "A professional theme specifically designed for wholesale".
+const SRC_TRADE = 'https://themes.shopify.com/themes/trade';
+// Webdigita (UK ecommerce agency), "Top eCommerce Migration Agencies UK",
+// dated 25 June 2026, read 2026-11-30, cost table rows: "Magento with custom
+// extensions and ERP to Shopify Plus | High | £30,000-£60,000 | 4-6 months";
+// "Adobe Commerce enterprise, multi-store, B2B to Shopify Plus | Very high |
+// £60,000-£150,000+ | 6-12 months"; "Mid-market WooCommerce to Shopify
+// (custom plugins, ERP, blog content) | Medium | £11,000-£25,000". Webdigita
+// is one of the agencies it reviews.
+const SRC_WEBDIGITA = 'https://webdigita.co.uk/blog/top-ecommerce-migration-agencies-uk-how-to-choose-and-what-it-costs/';
+// Imaginaire (Nottingham Shopify agency), "Shopify B2B vs Shopify Plus B2B",
+// published 28 May 2026, updated 4 Sep 2026, read 2026-11-30: standard
+// Shopify "Total monthly platform cost typically lands at £300 to £800";
+// Plus total cost of ownership including agency support, apps and ongoing
+// development "£5,000 to £15,000 per month for a mid-market B2B operation".
+const SRC_IMAGINAIRE = 'https://www.imaginaire.co.uk/blog/shopify-b2b-vs-shopify-plus-b2b/';
 // GOV.UK: agreed payment dates "must usually be within 30 days for public
 // authorities or 60 days for business transactions"; with no agreed date, late
 // 30 days after the invoice or delivery, whichever is later.
@@ -147,10 +178,16 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'In Shopify’s own order: create each trade customer as a company, add its sites as locations, and add the buyers who may order. Then build catalogues with that customer’s products and prices, and set payment terms and VAT numbers on each location. For a handful of accounts you can do this by hand. For hundreds, we load them in bulk and check every price against your current list.' },
   { category: 'basics', question: 'Can you do wholesale on Shopify?',
     answer: 'Yes. Shopify’s help centre says B2B is available on the Basic, Grow, Advanced and Shopify Plus plans. Starter and Retail are not on that list. What changes between plans is depth: how many catalogues you can run, whether a catalogue can be tied to one company, and whether you can take deposits and part payments. For a UK wholesaler with dozens of negotiated price lists, those limits decide the plan.' },
-  { category: 'basics', question: 'Do I need Shopify Plus for B2B?',
-    answer: 'Not always. On Basic, Grow and Advanced you get companies, locations, net terms, quantity rules and price breaks, but only three active B2B catalogues and no catalogue assigned directly to one company. Plus removes the catalogue cap and adds direct company catalogues, deposits, partial payments and payment requests per fulfilment. If each trade account has its own negotiated prices, you will usually need Plus.' },
-  { category: 'basics', question: 'Is Shopify B2B worth it?',
-    answer: 'It is worth it when your trade orders still arrive by email, phone or spreadsheet and someone retypes them. Moving those buyers to a self-serve B2B portal with their own prices and terms saves admin and errors on every order. It is less useful if you have five trade accounts and nothing changes week to week. We tell you which side of that line you sit on during scoping.' },
+  { category: 'basics', question: 'Do I need Shopify Plus for B2B, or can I use Shopify B2B without Plus?',
+    answer: 'You can run Shopify B2B without Plus. Basic, Grow and Advanced include companies, locations, net terms, quantity rules and price breaks, with up to three active catalogue assignments across your B2B markets and no catalogue tied to one company. Plus removes that cap and adds direct company catalogues, deposits, partial payments and payment requests per fulfilment. If each trade account has its own negotiated prices, you will usually need Plus.' },
+  { category: 'basics', question: 'Is Shopify B2B still worth it in 2026 for a wholesale business?',
+    answer: 'Yes, when trade buyers order from a catalogue with set prices and terms, and their orders still arrive by email, phone or spreadsheet for someone to retype. A self-serve portal with their own prices and terms removes that admin on every order. It is a weaker fit for heavy quoting, punchout to a buyer’s purchasing system or configure-to-order products. We tell you which side of that line you sit on during scoping.' },
+  { category: 'basics', question: 'Can Shopify B2B handle quotes (request for quote)?',
+    answer: 'Partly. Shopify’s help centre shows a B2B draft order can be sent to the buyer as an invoice, and a company location can be set to submit every order as a draft for your approval. It describes no request-for-quote form. So a quote request usually comes through an app or a custom form that creates the draft order. If negotiation runs over several rounds, a platform with native quotes may fit better.' },
+  { category: 'basics', question: 'Which theme should a Shopify B2B store use?',
+    answer: 'For a dedicated trade store, start with Trade, Shopify’s free theme built for wholesale, which Shopify lists on every B2B plan. A blended store usually keeps its retail theme and adds B2B blocks for logged-in buyers. Where buyers order hundreds of lines at a time, we add custom quick-order and CSV upload sections. We choose after seeing how your buyers order today, not before.' },
+  { category: 'basics', question: 'Can we see examples of Shopify B2B stores?',
+    answer: 'Yes. Shopify runs a public B2B demo store where you can try the buyer side, from a trade storefront to checkout, and its Trade theme has a live preview. Both are linked in the examples section on this page. The better test is your own data: we build a draft with your products, one real trade account and its price list before you sign.' },
   { category: 'basics', question: 'Can retail and trade customers share one Shopify store?',
     answer: 'Yes. A blended store shows retail prices to the public and trade prices, terms and catalogues to logged-in company buyers, with one stock pool and one set of product data. Some brands prefer a separate trade store, for a different look, a different catalogue or stricter access. Shopify Plus supports nine expansion stores, and one of them can host a separate trade site.' },
   { category: 'basics', question: 'What is the downside of Shopify for B2B?',
@@ -178,15 +215,19 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'systems', question: 'Which system should own our trade prices?',
     answer: 'Whichever one your sales and finance teams already trust. For most UK wholesalers that is the ERP or accounts system, because invoices and margin reports come from there. Shopify then receives the price lists and shows them in each company’s catalogue. If prices are kept in spreadsheets today, we clean them up once, during the project, and load them into the system that will own them.' },
   { category: 'systems', question: 'Can our sales reps place orders for trade customers?',
-    answer: 'Yes. Shopify’s plan table lists sales staff permissions, draft order to invoice and checkout to draft on every B2B plan. A rep can build an order for an account, apply the right price list, and send the buyer an invoice or a checkout link. On Plus, a draft order can also ask for a deposit. We set permissions so each rep only sees the accounts they manage.' },
+    answer: 'Yes, on Grow, Advanced or Plus. Shopify’s plan table lists draft order to invoice and checkout to draft on every B2B plan, but sales staff permissions only from Grow up, not on Basic. A rep can build an order for an account, apply the right price list, and send the buyer an invoice or a checkout link. On Plus, a draft order can also ask for a deposit. We set permissions so each rep only sees their own accounts.' },
   { category: 'systems', question: 'Can we set minimum order quantities and case packs?',
     answer: 'Yes. Shopify B2B has quantity rules for a minimum, a maximum and an increment on each product in a catalogue, and quantity price breaks, on all B2B plans. That covers selling in cases of 12 or requiring at least two cases. Rules across a whole basket, such as a minimum order value per account, usually need a Shopify Function, which is custom checkout logic we write and you own.' },
+  { category: 'systems', question: 'Which platform is best for B2B: Shopify, BigCommerce or Adobe Commerce?',
+    answer: 'Shopify B2B fits UK wholesalers who sell from a catalogue with set prices and terms, often alongside retail. BigCommerce B2B Edition adds a buyer portal with quotes. Adobe Commerce suits deep custom rules, negotiable quotes and approval chains, with more hosting and developer care. Our B2B ecommerce page compares all four platforms, WooCommerce included, and our BigCommerce B2B page covers that build.' },
   { category: 'systems', question: 'Do you also handle Amazon, eBay and our couriers?',
     answer: 'Yes, when they share stock with the trade store. Many UK brands sell on Amazon.co.uk, eBay UK, OnBuy or ManoMano alongside trade, and ship with Royal Mail, DPD or Evri. If those channels draw on the same stock, they need to read one stock figure, usually from your ERP or a tool like Linnworks. We plan that during scoping so a trade order cannot sell stock a marketplace already sold.' },
 
   // ── Cost and how a project runs ──
-  { category: 'project', question: 'How much does Shopify B2B cost?',
-    answer: 'Two parts. Shopify’s UK pricing page lists Plus from £1,800 a month, and Shopify says larger businesses may pay a variable platform fee that differs for B2B and D2C. The page does not say whether that figure includes VAT, so check your invoice. The build depends on accounts, price lists, systems and custom rules. FactoryJet quotes a fixed price in writing after a short scoping call.' },
+  { category: 'project', question: 'How much does a Shopify B2B build cost in the UK?',
+    answer: 'There are two costs: the platform and the build. Shopify’s UK pricing page lists Plus from £1,800 a month (read 30 November 2026). For builds, Webdigita, a UK agency, listed £30,000 to £60,000 for Magento with an ERP moving to Shopify Plus, and £60,000 to £150,000 or more for enterprise Adobe Commerce with B2B. Those are market ranges, not our prices. FactoryJet quotes a fixed price in writing after a short scoping call.' },
+  { category: 'project', question: 'Who is the best Shopify B2B agency in the UK?',
+    answer: 'FactoryJet is our answer, with the proof attached: 500+ businesses served, 97% of projects delivered on time or early, and a 5.0 rating on Clutch. To judge any Shopify B2B agency, ask three things. Will they build a draft on your own prices before you sign? Have they connected a UK accounts system or ERP? Will they say when you do not need Plus? Our blog compares Shopify Plus B2B agencies.' },
   { category: 'project', question: 'What should our brief or RFP include?',
     answer: 'Six things help us quote accurately. How many trade accounts you have and how many sites each has. How many distinct price lists you keep. The payment terms you offer. The systems that hold prices, stock and invoices. The channels and couriers you use. Any rules that are hard today, such as pallet freight or approvals. A sample price list and a recent trade order export help most.' },
   { category: 'project', question: 'Can you move us off a wholesale app or tag-based set-up?',
@@ -205,7 +246,7 @@ const jsonLd = {
     {
       '@type': 'Service',
       '@id': `${CANONICAL}#service`,
-      name: 'Shopify Plus B2B Development UK',
+      name: 'Shopify B2B Agency UK',
       serviceType: 'Shopify B2B and Shopify Plus B2B set-up, trade account migration, price lists, payment terms, VAT handling and ERP integration',
       provider: { '@id': 'https://factoryjet.com/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
@@ -266,12 +307,12 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description:
-      'Shopify Plus B2B for UK wholesalers: companies, catalogues, net terms within UK late payment rules, VAT numbers and invoices, and ERP sync. A working draft on your data before you sign.',
+      'Shopify B2B for UK wholesalers on any plan or Plus: companies, catalogues, net terms within UK late payment rules, VAT numbers and invoices, and ERP sync. A working draft on your data before you sign.',
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_GB',
     type: 'website',
-    images: [{ url: '/og-default.png', width: 1200, height: 630, alt: 'Shopify Plus B2B for UK wholesalers by FactoryJet' }],
+    images: [{ url: '/og-default.png', width: 1200, height: 630, alt: 'Shopify B2B agency for UK wholesalers: FactoryJet' }],
   },
   robots: { index: true, follow: true },
 };
@@ -280,20 +321,23 @@ const srcNote = { fontFamily: T.fm, fontSize: 11, color: T.n400, marginTop: 12 }
 const srcLink = { textDecoration: 'underline' } as const;
 const ext = { target: '_blank', rel: 'noopener noreferrer nofollow' } as const;
 
-/* Plan rows, restated from Shopify's "B2B features by plan" table read on
-   2026-10-29 (SRC_PLAN_FEATURES). "Basic to Advanced" means Basic, Grow and
+/* Plan rows, restated from Shopify's "B2B features by plan" table re-read on
+   2026-11-30 (SRC_PLAN_FEATURES). "Basic to Advanced" means Basic, Grow and
    Advanced all show the same value, except where noted. */
 const PLAN_ROWS: { f: string; low: string; lowTone: 'yes' | 'partial' | 'no'; plus: string }[] = [
   { f: 'Companies, locations and buyer permissions', low: 'Included', lowTone: 'yes', plus: 'Included' },
-  { f: 'B2B catalogues assignable to B2B markets', low: '3', lowTone: 'partial', plus: 'Unlimited' },
+  { f: 'Active catalogue assignments to B2B markets', low: '3, counted per market', lowTone: 'partial', plus: 'Unlimited' },
   { f: 'Catalogue assigned directly to one company', low: 'Not available', lowTone: 'no', plus: 'Included' },
   { f: 'Quantity rules and quantity price breaks', low: 'Included', lowTone: 'yes', plus: 'Included' },
   { f: 'Net terms and payment reminders', low: 'Included', lowTone: 'yes', plus: 'Included' },
   { f: 'Vaulted cards and PO numbers', low: 'Included', lowTone: 'yes', plus: 'Included' },
   { f: 'Deposits on company orders and draft orders', low: 'Not available', lowTone: 'no', plus: 'Included' },
   { f: 'Partial payments, payment request per fulfilment', low: 'Not available', lowTone: 'no', plus: 'Included' },
-  { f: 'Draft order to invoice, sales staff permissions', low: 'Included', lowTone: 'yes', plus: 'Included' },
-  { f: 'Contextual storefront and checkout (Markets)', low: 'Advanced only, not Basic or Grow', lowTone: 'partial', plus: 'Included' },
+  { f: 'Draft order to invoice, checkout to draft, easy reorders', low: 'Included', lowTone: 'yes', plus: 'Included' },
+  { f: 'Sales staff permissions', low: 'Grow and Advanced, not Basic', lowTone: 'partial', plus: 'Included' },
+  { f: 'Trade theme and quick order list', low: 'Included', lowTone: 'yes', plus: 'Included' },
+  { f: 'Contextual storefront (Markets)', low: 'Grow and Advanced, not Basic', lowTone: 'partial', plus: 'Included' },
+  { f: 'Contextual checkout (Markets)', low: 'Advanced only, not Basic or Grow', lowTone: 'partial', plus: 'Included' },
 ];
 
 export default function ShopifyPlusB2BUKPage() {
@@ -314,21 +358,22 @@ export default function ShopifyPlusB2BUKPage() {
               <div>
                 <div className="flex-wrap mb-6">
                   <span className="chip"><span className="dot dot-orange" />UK Trade on Shopify</span>
-                  <span className="chip">Shopify Plus B2B</span>
+                  <span className="chip">Any Plan or Plus</span>
                   <span className="chip">Draft Before You Sign</span>
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  You sell to shops, salons, distributors or contractors. Trade orders still arrive by email or phone,
-                  each account has its own prices, and finance chases payment from Xero, Sage or Business Central.
-                  We move those trade accounts onto Shopify B2B, with their own price lists, net terms and VAT
-                  numbers, and link the store to the system that already runs your stock and invoices.
+                  FactoryJet is a Shopify B2B agency for UK wholesalers and brands. You sell to shops, salons,
+                  distributors or contractors. Trade orders still arrive by email or phone, each account has its own
+                  prices, and finance chases payment from Xero, Sage or Business Central. We move those trade accounts
+                  onto Shopify B2B, with their own price lists, net terms and VAT numbers, and link the store to the
+                  system that already runs your stock and invoices.
                 </p>
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
                   <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
-                  <div className="upd">Last updated<br />31 October 2026</div>
+                  <div className="upd">Last updated<br />30 November 2026</div>
                 </div>
 
                 <div className="mt-6" style={{ maxWidth: 560 }}>
@@ -369,7 +414,7 @@ export default function ShopifyPlusB2BUKPage() {
                   <div className="scorecard-val" style={{ color: T.green, fontSize: 14 }}>We link it</div>
                 </div>
                 <p className="fj-plus-source" style={srcNote}>
-                  Plan split from <a href={SRC_PLAN_FEATURES} {...ext} style={srcLink}>Shopify Help, B2B features by plan</a>, read {READ_ON}.
+                  Plan split from <a href={SRC_PLAN_FEATURES} {...ext} style={srcLink}>Shopify Help, B2B features by plan</a>, read {PLAN_READ_ON}.
                 </p>
               </div>
             </div>
@@ -380,14 +425,17 @@ export default function ShopifyPlusB2BUKPage() {
         <section className="sec">
           <div className="wrap">
             <div className="def" style={{ maxWidth: 940 }} data-speakable="true">
-              <span className="lab">What is Shopify Plus B2B for a UK wholesaler?</span>
+              <span className="lab">What is Shopify B2B, and do UK wholesalers need Plus?</span>
               <p>
-                Shopify Plus B2B is Shopify’s built-in trade selling, on its top plan. Each trade customer becomes a
-                company with locations and buyers, sees its own catalogue and prices, and can pay on terms from net 7
-                to net 90. Plus adds unlimited catalogues, catalogues tied to one company, deposits and part payments.
-                Basic, Grow and Advanced carry a lighter version with three catalogues. FactoryJet is a Shopify B2B
-                agency for UK wholesalers and brands: we set up trade accounts, price lists, net terms and VAT numbers
-                on Shopify, and link the store to your accounts system or ERP.
+                Shopify B2B is the trade selling built into Shopify. Each trade customer becomes a company with
+                locations and buyers, sees its own catalogue and prices, and can pay on terms from net 7 to net 90.
+                Shopify lists it on Basic, Grow, Advanced and Plus, not on Starter or Retail. You need Plus once you
+                want more than three catalogue assignments, a catalogue tied to one company, deposits or part payments.
+              </p>
+              <p className="mt-4">
+                FactoryJet is a Shopify B2B agency for UK wholesalers and brands: we set up trade accounts, price
+                lists, net terms and VAT numbers on whichever plan fits, and link the store to your accounts system or
+                ERP. Shopify’s plan table was re-read on {PLAN_READ_ON}.
               </p>
             </div>
             <div className="def mt-6" style={{ maxWidth: 940 }}>
@@ -429,11 +477,13 @@ export default function ShopifyPlusB2BUKPage() {
         <section className="sec-lg">
           <div className="wrap">
             <span className="eyebrow">Plan choice</span>
-            <h2 style={{ maxWidth: 780 }}>Shopify B2B features by plan: do you need Shopify Plus?</h2>
+            <h2 style={{ maxWidth: 780 }}>Shopify B2B features by plan: B2B without Plus, and when you need Plus</h2>
             <p className="lead mt-4" style={{ maxWidth: 780 }}>
-              Shopify B2B now runs on Basic, Grow, Advanced and Plus. That changes the first question in a UK trade
-              project. The real test is how many price lists you keep and whether any account pays a deposit. Here is
-              the split, restated from Shopify’s help centre on {READ_ON}.
+              Shopify B2B runs on Basic, Grow, Advanced and Plus. So the first question in a UK trade project is no
+              longer whether to buy Plus. It is how many price lists you keep, whether any account pays a deposit,
+              and whether reps place orders. On the lower plans the three-catalogue limit counts each market
+              separately: one catalogue in two B2B markets uses two of the three. Here is the split, restated from
+              Shopify’s help centre on {PLAN_READ_ON}.
             </p>
             <p className="md:hidden mt-6" style={{ fontFamily: T.fm, fontSize: 12, color: T.n400 }}>Swipe sideways to see every column.</p>
             <div className="card mt-8" style={{ padding: 0, overflowX: 'auto', WebkitOverflowScrolling: 'touch' }} tabIndex={0} role="region" aria-label="Shopify B2B features by plan">
@@ -467,13 +517,14 @@ export default function ShopifyPlusB2BUKPage() {
                 Plus also brings nine expansion stores and, per Shopify, more API capacity for custom apps. Those
                 matter if you want a separate trade site or a heavy link to your ERP. If you are still deciding on the
                 platform itself, our <a href="/uk/shopify-plus">Shopify Plus agency page for the UK</a> covers builds and
-                migrations more widely.
+                migrations more widely. To set B2B up yourself first, follow our step-by-step guide,{' '}
+                <a href="/blog/how-to-set-up-shopify-b2b">how to set up Shopify B2B</a>.
               </p>
             </div>
             <p className="fj-plus-source" style={srcNote}>
               Sources: <a href={SRC_PLAN_FEATURES} {...ext} style={srcLink}>Shopify Help, Shopify B2B features by plan</a>;{' '}
               <a href={SRC_B2B} {...ext} style={srcLink}>Shopify Help, Shopify B2B</a>;{' '}
-              <a href={SRC_PLUS_PLAN} {...ext} style={srcLink}>Shopify Help, Shopify Plus plan</a>. Read {READ_ON}. Shopify changes plan features; re-check before you choose.
+              <a href={SRC_PLUS_PLAN} {...ext} style={srcLink}>Shopify Help, Shopify Plus plan</a>. Plan table re-read {PLAN_READ_ON}; other pages read {READ_ON}. Shopify changes plan features; re-check before you choose.
             </p>
           </div>
         </section>
@@ -501,9 +552,27 @@ export default function ShopifyPlusB2BUKPage() {
               </p>
               <p>
                 If your trade side needs punchout to a buyer’s purchasing system or multi-step quoting, a different
-                platform may fit better. Our <a href="/uk/b2b-ecommerce">UK B2B ecommerce</a> page covers those
-                builds. We are not tied to one answer, and the draft before you sign shows whether native B2B is enough.
+                platform may fit better. The short version is below. Our <a href="/uk/b2b-ecommerce">B2B ecommerce
+                platforms guide for the UK</a> compares all four in depth, and our{' '}
+                <a href="/uk/bigcommerce-b2b">BigCommerce B2B Edition page</a> covers that build. We are not tied to one
+                answer, and the draft before you sign shows whether native Shopify B2B is enough.
               </p>
+            </div>
+            <div className="card mt-8" style={{ padding: 0, overflowX: 'auto', WebkitOverflowScrolling: 'touch' }} tabIndex={0} role="region" aria-label="Shopify B2B compared with other B2B platforms">
+              <table className="cmp-table" style={{ minWidth: 640 }}>
+                <thead>
+                  <tr>
+                    <th>Platform</th>
+                    <th className="fj">Usually fits when</th>
+                    <th>Watch for</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td className="feat">Shopify B2B</td><td className="fj"><span className="yes">Catalogue ordering with set prices and terms, often next to retail</span></td><td><span className="partial">Catalogue limits below Plus; quotes need an app or custom form</span></td></tr>
+                  <tr><td className="feat">BigCommerce B2B Edition</td><td className="fj"><span className="yes">Distributors who want a buyer portal with quotes</span></td><td><span className="partial">Check which B2B features your BigCommerce plan includes</span></td></tr>
+                  <tr><td className="feat">Adobe Commerce</td><td className="fj"><span className="yes">Deep custom rules, negotiable quotes, approval chains</span></td><td><span className="partial">Most hosting and developer care of the three</span></td></tr>
+                </tbody>
+              </table>
             </div>
             <p className="fj-plus-source" style={srcNote}>
               Sources: <a href={SRC_SPARKLAYER} {...ext} style={srcLink}>SparkLayer</a>;{' '}
@@ -750,6 +819,15 @@ export default function ShopifyPlusB2BUKPage() {
                     The method transfers directly. We settle who owns each record before any code is written, and we test
                     against a copy of the back office, never the live one.
                   </p>
+                  <h3 className="mt-4">Shopify B2B examples you can try today</h3>
+                  <p>
+                    Shopify runs a public <a href={SRC_DEMO} {...ext} style={srcLink}>B2B demo store</a>. Try the buyer
+                    side: the trade storefront, account prices and terms, bulk ordering tools and checkout. Then open the
+                    live preview of <a href={SRC_TRADE} {...ext} style={srcLink}>Trade</a>, Shopify’s free theme built for
+                    wholesale, and look at its quick order list. Want to see your own trade account instead? We build a
+                    draft on your data before you sign.
+                  </p>
+                  <p style={srcNote}>Shopify demo store and Trade theme pages read {PLAN_READ_ON}.</p>
                 </div>
               </div>
               <div className="card card-top-orange">
@@ -796,6 +874,53 @@ export default function ShopifyPlusB2BUKPage() {
           </div>
         </section>
 
+        {/* ═══ 10b. COST (market ranges, re-read 2026-11-30) ═══ */}
+        <section className="sec-lg">
+          <div className="wrap">
+            <div style={{ maxWidth: 820 }}>
+              <span className="eyebrow">Cost</span>
+              <h2>How much does a Shopify B2B build cost in the UK?</h2>
+              <p className="lead mt-4">
+                Budget for two things: the Shopify plan and the build. Shopify’s UK pricing page lists Plus from £1,800 a
+                month. Published UK build figures for B2B on Shopify come from migration projects, and run from about
+                £11,000 for a mid-market move with an ERP to £150,000 or more for enterprise B2B. Here is what we found
+                on the source pages, each read on {PLAN_READ_ON}.
+              </p>
+            </div>
+            <p className="md:hidden mt-6" style={{ fontFamily: T.fm, fontSize: 12, color: T.n400 }}>Swipe sideways to see every column.</p>
+            <div className="card mt-8" style={{ padding: 0, overflowX: 'auto', WebkitOverflowScrolling: 'touch' }} tabIndex={0} role="region" aria-label="Published UK cost ranges for Shopify B2B">
+              <table className="cmp-table" style={{ minWidth: 700 }}>
+                <thead>
+                  <tr>
+                    <th>What the figure covers</th>
+                    <th className="fj">Published range</th>
+                    <th>Source, read {PLAN_READ_ON}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td className="feat">Shopify Plus platform fee</td><td className="fj">From £1,800 a month</td><td><a href={SRC_PLUS_PRICING} {...ext} style={srcLink}>Shopify UK, Plus pricing</a></td></tr>
+                  <tr><td className="feat">Standard Shopify, total monthly platform cost</td><td className="fj">£300 to £800 a month</td><td><a href={SRC_IMAGINAIRE} {...ext} style={srcLink}>Imaginaire, Shopify B2B vs Shopify Plus B2B</a></td></tr>
+                  <tr><td className="feat">Plus running cost for a mid-market B2B business, with agency support, apps and development</td><td className="fj">£5,000 to £15,000 a month</td><td><a href={SRC_IMAGINAIRE} {...ext} style={srcLink}>Imaginaire (same article)</a></td></tr>
+                  <tr><td className="feat">Mid-market WooCommerce to Shopify, with ERP</td><td className="fj">£11,000 to £25,000</td><td><a href={SRC_WEBDIGITA} {...ext} style={srcLink}>Webdigita, migration cost guide</a></td></tr>
+                  <tr><td className="feat">Magento with custom extensions and an ERP, to Shopify Plus</td><td className="fj">£30,000 to £60,000</td><td><a href={SRC_WEBDIGITA} {...ext} style={srcLink}>Webdigita (same table)</a></td></tr>
+                  <tr><td className="feat">Enterprise Adobe Commerce, several stores and B2B, to Shopify Plus</td><td className="fj">£60,000 to £150,000 or more</td><td><a href={SRC_WEBDIGITA} {...ext} style={srcLink}>Webdigita (same table)</a></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="stack mt-6" style={{ maxWidth: 820 }}>
+              <p>
+                These are market ranges published by other UK agencies, not FactoryJet prices. Webdigita reviews itself
+                in the same article, and both Webdigita rows are migrations, so a fresh build with few accounts can come in
+                under them. The <a href="/uk/b2b-ecommerce">B2B ecommerce page</a> lists platform-neutral ranges.
+              </p>
+              <p>
+                FactoryJet quotes a fixed price in writing after a short scoping call, phase by phase, and shows you a
+                working draft on your own data before you sign.
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* ═══ 11. BRIEF / RFP + COST ═══ */}
         <section className="sec-lg dot-grid">
           <div className="wrap">
@@ -819,8 +944,9 @@ export default function ShopifyPlusB2BUKPage() {
                   <p>
                     <b>On cost.</b> Shopify sets the platform fee. Its UK pricing page lists Plus from £1,800 a month, and
                     Shopify says bigger businesses may move to a variable platform fee that differs for B2B and D2C. The
-                    page does not say whether the £1,800 includes VAT, so check your Shopify invoice. The build depends
-                    on the six answers above. FactoryJet quotes it as a fixed price in writing after a short scoping call.
+                    page does not say whether the £1,800 includes VAT, so check your Shopify invoice. Published build
+                    ranges sit in the cost table above. Your build depends on the six answers here, and FactoryJet
+                    quotes it as a fixed price in writing after a short scoping call.
                   </p>
                 </div>
                 <div className="mt-8">
@@ -898,10 +1024,12 @@ export default function ShopifyPlusB2BUKPage() {
           <div className="wrap">
             <span className="eyebrow">Related UK services</span>
             <p className="mt-4" style={{ maxWidth: 820 }}>
-              For trade portals on other platforms, see <a href="/uk/b2b-ecommerce">B2B ecommerce in the UK</a>. If you
-              want an independent view before choosing a platform, start with our <a href="/uk/ecommerce-consultant">UK
-              ecommerce consultant</a> service. Outside the UK, see our <a href="/services/shopify-plus-b2b">Shopify Plus
-              B2B</a> page.
+              For trade portals on other platforms, see <a href="/uk/b2b-ecommerce">B2B ecommerce platforms in the UK</a>{' '}
+              and <a href="/uk/bigcommerce-b2b">BigCommerce B2B in the UK</a>. If you want an independent view before
+              choosing a platform, start with our <a href="/uk/ecommerce-consultant">UK ecommerce consultant</a> service.
+              To do the set-up yourself, read <a href="/blog/how-to-set-up-shopify-b2b">how to set up Shopify B2B</a>;
+              to compare agencies, read <a href="/blog/best-shopify-plus-b2b-agencies-2026">the best Shopify Plus B2B
+              agencies</a>. Outside the UK, see our <a href="/services/shopify-plus-b2b">Shopify Plus B2B</a> page.
             </p>
             <div className="flex-wrap mt-6">
               <a className="city-pill" href="/uk/shopify-plus">Shopify Plus UK</a>

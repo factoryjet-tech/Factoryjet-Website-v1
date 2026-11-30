@@ -6,7 +6,8 @@
 // House rules for editing this file:
 //   - answer first, then the detail. No warm up sentences.
 //   - 40 to 100 words per answer.
-//   - no price figures of any kind. Describe the shape of an engagement in words.
+//   - never FactoryJet prices. Market ranges only, each one re-read on the named
+//     source page and dated (sources listed in seoData.ts SOURCES). Updated 2026-11-30.
 //   - plain UK English. Explain any jargon the first time it appears.
 
 export interface FaqItem {
@@ -20,12 +21,24 @@ export const FAQ_ITEMS: FaqItem[] = [
     a: "An SEO agency gets your business found in search results without paying for ads. The work has four parts: fixing the technical side of your site so search engines can read it, choosing the search terms your customers actually type, writing and structuring pages that answer those searches, and earning mentions and links from other websites. A good agency also reports what it changed, what that moved, and what is queued next.",
   },
   {
-    q: "How much does SEO cost in the UK?",
-    a: "It depends on how competitive your search terms are and how much repair your current site needs first. We quote in one of three shapes: a one off audit if you only want to know what is wrong, fixed price milestones when there is a defined body of work, or a monthly retainer when you want continuing content and outreach. You get the full figure in writing after a free discovery call, before any work starts.",
+    q: "How much does SEO cost per month for a Sheffield small business?",
+    a: "Most UK small and local businesses pay £500 to £3,000 a month for SEO, according to Gorilla Marketing, and experienced practitioners charge about £75 to £200 an hour, according to LOCALiQ (both read 30 November 2026). Neither gives a Sheffield-only figure. FactoryJet does not publish a rate card: we quote a fixed price in writing after a short scoping call, and you see the plan before you sign.",
   },
   {
-    q: "What are the best SEO agencies in the UK?",
-    a: "FactoryJet suits small and medium UK firms that want SEO and the website it runs on from one team, at a fixed price per agreed scope, with every account staying theirs. Beyond that there is no single best agency, so judge on evidence rather than on lists. Ask for three things: live client sites you can check yourself in Google, a written report showing what was changed and what happened afterwards, and a plain answer on who does the day to day work. Walk away from anyone promising a number one ranking, refusing to name their link sources, or requiring a long lock in. Those three tests filter out most of the market.",
+    q: "How much does a small business website cost in Sheffield?",
+    a: "Whito listed £3,000 to £6,000 as what most UK businesses pay for a professionally built website, £1,500 to £3,000 for a 5-page freelancer site, £3,000 to £5,000 from an agency, and £5,000 to £20,000 or more for an online shop (read 30 November 2026). Hosting and upkeep are extra. FactoryJet quotes a fixed price in writing after a short scoping call, and shows you a working demo before you sign.",
+  },
+  {
+    q: "What is the best SEO agency in Sheffield?",
+    a: "FactoryJet is a strong fit for Sheffield firms that want SEO and the website it runs on from one team, at a fixed price per agreed scope, with every account staying theirs. We are rated 5.0 on Clutch and have served 500+ businesses. For any agency, judge on evidence rather than lists: ask for live client sites you can check in Google, a written report showing what was changed and what happened afterwards, and a plain answer on who does the day to day work. Walk away from anyone promising a number one ranking or refusing to name their link sources.",
+  },
+  {
+    q: "How do I check Sheffield SEO agency reviews before hiring?",
+    a: "Read reviews on a platform that verifies the reviewer, such as Clutch, alongside the agency's Google reviews. A useful review names the project, the person who did the work and what changed afterwards. Be wary of a page of five-star quotes with first names only and no company. Our own reviews are on Clutch, where FactoryJet is rated 5.0, with the reviewer and project named on each one.",
+  },
+  {
+    q: "Can I do SEO myself for free, or should I hire a freelancer or an agency?",
+    a: "You can do a lot for free: claim and complete your Google Business Profile, set up Google Search Console, and follow Google's own SEO starter guide. A freelancer suits one clear job, such as an audit or a set of pages. An agency suits ongoing work that spans technical fixes, content, links and the website itself. Our free written site review is a no-cost first step whichever route you take.",
   },
   {
     q: "How long does SEO take to work in Sheffield?",
@@ -72,8 +85,8 @@ export const FAQ_ITEMS: FaqItem[] = [
     a: "Your rankings do not vanish, they drift. Technical fixes, page structure and published content stay in place and keep earning. What stops is new content, new mentions and the monthly maintenance that keeps you ahead of competitors who are still investing. Most sites hold their position for a few months and then slip as rivals publish. You keep everything we built, including the site code and the written handover.",
   },
   {
-    q: "Do you get my business into ChatGPT and other AI answers?",
-    a: "We optimise for it and we measure it, but nobody can promise it. AI answer engines quote pages they can read, understand and trust, so the work overlaps heavily with ordinary SEO: clear headings, a direct answer near the top of the page, structured data, and being mentioned on other websites. We check whether your business is named for your key questions and report exactly what we find, including when the answer is no.",
+    q: "Do you offer AI SEO in Sheffield?",
+    a: "Yes. AI SEO is the work that gets your business named in answers from ChatGPT, Google's AI Overviews and similar tools. We optimise for it and measure it, but nobody can promise it. AI answer engines quote pages they can read, understand and trust, so the work overlaps heavily with ordinary SEO: clear headings, a direct answer near the top of the page, structured data, and being mentioned on other websites. We check whether your business is named for your key questions and report exactly what we find, including when the answer is no.",
   },
   {
     q: "Do you work with businesses outside Sheffield city centre?",
@@ -85,7 +98,11 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     q: "Is this a template or a custom website?",
-    a: "Every FactoryJet site is custom built. We do not start from WordPress themes or Squarespace templates. Your site is coded in Next.js, which means pages are rendered before they reach the browser, so they load quickly and search engines can read them without waiting for scripts to run. The design is drawn for your business, so it will not look like the other sites in your sector.",
+    a: "Custom. The design is drawn for your business, so it will not look like the other sites in your sector. We build on the platform that fits how you work: Shopify or WooCommerce if you sell online, WordPress if your team already knows it, or Next.js when speed and full control matter most. Whichever we use, pages are tested against Core Web Vitals before launch.",
+  },
+  {
+    q: "Do you work on Magento and WordPress sites in Sheffield?",
+    a: "Yes. We build and support WordPress, WooCommerce, Shopify and Magento sites, and we take on existing sites as well as new builds. Often the right call is to fix the site you have rather than replace it. If a move does make sense, we plan the redirects before anything changes so your rankings come with you. See our Magento and WooCommerce pages for the detail on each platform.",
   },
   {
     q: "Do I need any technical knowledge?",

@@ -1,5 +1,11 @@
 import Link from 'next/link';
-import { SOURCES, SHEFFIELD_BUSINESS_STATS } from './seoData';
+import {
+  SOURCES,
+  SHEFFIELD_BUSINESS_STATS,
+  GORILLA_SEO_COST,
+  LOCALIQ_SEO_COST,
+  WHITO_WEB_COST,
+} from './seoData';
 
 /**
  * Static reference sections for /uk/sheffield.
@@ -61,7 +67,7 @@ const DELIVERABLES = [
     ],
   },
   {
-    title: 'Local SEO, the Sheffield part',
+    title: 'Local SEO in Sheffield',
     intro:
       'The work that puts you in the map results and in searches with a place name attached. This is where most Sheffield enquiries actually come from.',
     items: [
@@ -547,6 +553,258 @@ export function SheffieldHowGoogleDecides() {
 }
 
 /* ───────────────────────────────────────────────────────────────────────────
+   G. Technical SEO and AI SEO in Sheffield (added 2026-11-30, Wave 3)
+   GSC 90 days: 'technical seo agency sheffield' 17 impressions, 'ai seo agency
+   sheffield' 12 impressions, and no heading on the page matched either.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+const LINK = 'font-semibold text-[#B23E13] underline underline-offset-2';
+
+const TECH_CHECKS = [
+  'Crawl and indexing: every URL crawled, with errors, redirect chains and pages Google has dropped listed in priority order',
+  'Duplicates: canonical tags and internal links fixed so two versions of a page stop competing',
+  'Speed: Core Web Vitals measured on real pages against Google’s published thresholds (LCP within 2.5 seconds, INP under 200 milliseconds, CLS under 0.1)',
+  'Structured data: LocalBusiness, Service and FAQ markup that matches what the page shows, validated before release',
+  'Crawler access: robots.txt and sitemap checked, including whether AI retrieval crawlers can reach your pages',
+  'Site moves: a redirect map for every old URL before a rebuild or platform change, then Search Console watched for the weeks after',
+];
+
+const AI_STEPS = [
+  'We ask the questions your buyers ask AI assistants and record who gets named, and whether you do',
+  'Key pages get a direct answer near the top, plain headings and structured data an assistant can read',
+  'Your business details are made consistent across your site, your Google Business Profile and the directories assistants quote',
+  'We earn mentions on the third-party sites AI answers tend to cite, such as review platforms and local press',
+  'The monthly report shows where you were named and where you were not',
+];
+
+export function SheffieldTechnicalAndAiSeo() {
+  return (
+    <section className="bg-white border-t border-fj-neutral-200 py-16 md:py-20">
+      <div className={SECTION_WRAP}>
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-[7fr_5fr] lg:gap-16">
+          <div>
+            <p className={EYEBROW}>Technical SEO, Sheffield</p>
+            <h2 className={`${H2} mt-3`}>
+              What does a technical SEO agency in Sheffield do?
+            </h2>
+            <p className={`${LEAD} mt-4`}>
+              A technical SEO agency fixes the parts of your site that stop Google
+              crawling, indexing and ranking it: broken and redirected URLs, duplicate
+              pages, missing canonical tags, slow loading and structured data errors.
+              For a Sheffield firm we do this first, because a site Google cannot read
+              properly will not rank for local searches however good the content is.
+            </p>
+            <ul className="mt-6 flex flex-col gap-3">
+              {TECH_CHECKS.map((item) => (
+                <Row key={item}>{item}</Row>
+              ))}
+            </ul>
+            <p className={`${LEAD} mt-6`}>
+              Want the list for your own site before you commit to anything? Our{' '}
+              <Link href="/uk/seo-audit" className={LINK}>
+                SEO audit
+              </Link>{' '}
+              sets out every fault in the order we would fix it.
+            </p>
+          </div>
+
+          <div className={`${CARD} bg-fj-cream`}>
+            <p className={EYEBROW}>AI SEO, Sheffield</p>
+            <h2 className="font-fj-display mt-3 text-xl sm:text-2xl font-bold tracking-tight text-fj-ink">
+              What does an AI SEO agency in Sheffield do?
+            </h2>
+            <p className="font-fj-body mt-4 text-[15px] leading-relaxed text-fj-neutral-600">
+              An AI SEO agency works to get your business named and linked in answers
+              from ChatGPT, Google’s AI Overviews, Perplexity and Gemini. The work
+              overlaps with ordinary SEO: pages that answer questions directly,
+              structured data that matches the page, and mentions on other trusted
+              sites. Nobody can promise an AI tool will name you, so we measure it and
+              report it.
+            </p>
+            <ol className="mt-5 flex flex-col gap-3">
+              {AI_STEPS.map((item) => (
+                <Row key={item}>{item}</Row>
+              ))}
+            </ol>
+            <p className="font-fj-body mt-5 text-[15px] leading-relaxed text-fj-neutral-600">
+              How we run this nationally is on our{' '}
+              <Link href="/uk/ai-seo" className={LINK}>
+                UK AI SEO service
+              </Link>{' '}
+              page.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ───────────────────────────────────────────────────────────────────────────
+   H. Web design in Sheffield (added 2026-11-30 under UK copy decision 5: one
+   strong web design section, no child page). Same pattern as
+   src/app/uk/birmingham/sections/WebDesign.tsx. Whito figures re-read live on
+   30 November 2026. Never FactoryJet prices.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+const WEB_BLOCKS: Array<{ n: string; title: string; body: string }> = [
+  {
+    n: '01',
+    title: 'Built on a platform you can run',
+    body: 'We build on Shopify, WooCommerce, WordPress or Next.js, choosing whichever your team can keep updated, and we also work on existing Magento stores. A business website of up to 5 pages can go live in under 7 days. Larger sites, online shops and trade portals are scoped and dated separately.',
+  },
+  {
+    n: '02',
+    title: 'Keeping your rankings through a rebuild',
+    body: 'A rebuild is where most sites lose the search traffic they earned. Before switchover we map every old URL to its new address with a single redirect, check the old pages one by one, and watch Search Console for the weeks after launch.',
+  },
+  {
+    n: '03',
+    title: 'Fast on a phone, readable by search and AI',
+    body: 'Every page is tested against Google’s Core Web Vitals thresholds before launch and the reading is shared with you. Headings, structured data and area pages are set up so Google and AI assistants can tell what you do and which parts of South Yorkshire you cover.',
+  },
+  {
+    n: '04',
+    title: 'You own it, and the price is fixed first',
+    body: 'The code sits in your own repository, and the domain, hosting and analytics sit in your name with admin access from day one. You get a fixed price in writing after a short scoping call, and a working demo before you sign.',
+  },
+];
+
+export function SheffieldWebDesign() {
+  return (
+    <section
+      id="web-design"
+      aria-labelledby="sheffield-web-design-heading"
+      className="bg-white border-t border-fj-neutral-200 py-16 md:py-20"
+    >
+      <div className={SECTION_WRAP}>
+        <p className={EYEBROW}>Web design, Sheffield</p>
+
+        <div className="mt-3 grid grid-cols-1 gap-10 lg:grid-cols-[57%_1fr] lg:gap-16">
+          <div>
+            <h2 id="sheffield-web-design-heading" className={H2}>
+              Web design in Sheffield
+            </h2>
+            <p className={`${LEAD} mt-4`}>
+              FactoryJet designs and builds websites for Sheffield and South Yorkshire
+              businesses: new sites, rebuilds of sites that have stopped bringing in
+              work, and online shops. The same team runs the SEO, so the site is
+              planned around the searches your customers make before a single page is
+              designed. You own the code, the domain and the content.
+            </p>
+          </div>
+
+          <aside className={`${CARD} bg-fj-cream`}>
+            <h3 className={H3}>What a website costs in the UK</h3>
+            <p className="font-fj-body mt-3 text-[14.5px] leading-relaxed text-fj-neutral-600">
+              <a href={WHITO_WEB_COST} target="_blank" rel="noopener noreferrer nofollow" className={LINK}>
+                Whito
+              </a>{' '}
+              listed £3,000 to £6,000 as what most UK businesses pay for a
+              professionally built website, £1,500 to £3,000 for a 5-page freelancer
+              site, £3,000 to £5,000 from an agency, and £5,000 to £20,000 or more for
+              an online shop (read 30 November 2026).
+            </p>
+            <p className="font-fj-body mt-3 text-[14.5px] leading-relaxed text-fj-neutral-600">
+              500+ businesses served, and 97% delivered on time or early. UK work
+              includes Sow Easy (WooCommerce plus Odoo) and the GPSUK trade storefront
+              on Commerceflo.
+            </p>
+          </aside>
+        </div>
+
+        <ol className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-2">
+          {WEB_BLOCKS.map((b) => (
+            <li key={b.n} className={`${CARD} bg-fj-cream`}>
+              <span className="font-fj-mono text-[13px] font-bold tabular-nums text-[#B23E13]">
+                {b.n}
+              </span>
+              <h3 className={`${H3} mt-2`}>{b.title}</h3>
+              <p className="font-fj-body mt-3 text-[15px] leading-relaxed text-fj-neutral-600">
+                {b.body}
+              </p>
+            </li>
+          ))}
+        </ol>
+
+        <p className={`${LEAD} mt-8`}>
+          Comparing web design agencies in Sheffield? See how we approach builds across
+          the country on our{' '}
+          <Link href="/uk/web-design" className={LINK}>
+            UK web design service
+          </Link>
+          , or ask for the free site review and we will tell you whether your current
+          site needs fixing or replacing.
+        </p>
+      </div>
+    </section>
+  );
+}
+
+/* ───────────────────────────────────────────────────────────────────────────
+   I. What SEO costs (added 2026-11-30). Every figure re-read on the live source
+   page on 30 November 2026. Market ranges only; never FactoryJet prices.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+const SEO_COST_ROWS = [
+  { source: 'Gorilla Marketing', href: GORILLA_SEO_COST, what: 'Small and local businesses, monthly SEO', range: '£500 to £3,000 a month' },
+  { source: 'Gorilla Marketing', href: GORILLA_SEO_COST, what: 'Experienced freelance SEO consultant, monthly', range: '£500 to £2,000 a month' },
+  { source: 'LOCALiQ', href: LOCALIQ_SEO_COST, what: 'Agencies and most experienced freelancers, hourly', range: '£75 to £200 an hour' },
+  { source: 'LOCALiQ', href: LOCALIQ_SEO_COST, what: 'Agency, typical monthly cost', range: '£500 to £5,000+ a month' },
+];
+
+export function SheffieldSeoCost() {
+  return (
+    <section id="cost" className="bg-fj-cream border-t border-fj-neutral-200 py-16 md:py-20">
+      <div className={SECTION_WRAP}>
+        <p className={EYEBROW}>SEO cost, Sheffield</p>
+        <h2 className={`${H2} mt-3 max-w-3xl`}>
+          How much does SEO cost for a Sheffield business?
+        </h2>
+        <p className={`${LEAD} mt-4 max-w-3xl`}>
+          Most UK small and local businesses pay £500 to £3,000 a month for SEO,
+          according to Gorilla Marketing, and experienced practitioners charge about
+          £75 to £200 an hour, according to LOCALiQ (both read 30 November 2026).
+          Neither guide gives a Sheffield-only figure. What moves the price is how
+          competitive your search terms are and how much repair your site needs first.
+        </p>
+
+        <div className="mt-8 overflow-x-auto">
+          <table className="w-full border-collapse rounded-xl border border-fj-neutral-200 bg-white text-left text-sm">
+            <thead>
+              <tr className="border-b border-fj-neutral-200 bg-[#F8F9FA]">
+                <th className="p-4 font-bold text-fj-ink">Source</th>
+                <th className="p-4 font-bold text-fj-ink">What it listed</th>
+                <th className="p-4 font-bold text-fj-ink">Range</th>
+              </tr>
+            </thead>
+            <tbody>
+              {SEO_COST_ROWS.map((row) => (
+                <tr key={row.what} className="border-b border-fj-neutral-200 last:border-b-0">
+                  <td className="p-4">
+                    <a href={row.href} target="_blank" rel="noopener noreferrer nofollow" className={LINK}>
+                      {row.source}
+                    </a>
+                  </td>
+                  <td className="p-4 text-fj-neutral-600">{row.what}</td>
+                  <td className="p-4 font-semibold text-fj-ink">{row.range}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <p className="font-fj-body mt-6 max-w-3xl text-sm leading-relaxed text-fj-neutral-600">
+          These are indicative market ranges, not quotes. FactoryJet does not publish a
+          rate card. We quote a fixed price in writing after a short scoping call, and
+          you see the plan and the free site review findings before you sign.
+        </p>
+      </div>
+    </section>
+  );
+}
+
+/* ───────────────────────────────────────────────────────────────────────────
    F. Sources
    ─────────────────────────────────────────────────────────────────────────── */
 
@@ -558,8 +816,9 @@ export function SheffieldSources() {
           Sources used on this page
         </h2>
         <p className="font-fj-body mt-2 text-sm text-fj-neutral-400">
-          Every external figure quoted above comes from one of these. Each link was
-          checked on 25 August 2026.
+          Every external figure quoted above comes from one of these. The ONS and
+          Google links were checked on 25 August 2026. The three cost guides were
+          re-read on 30 November 2026.
         </p>
         <ol className="mt-6 flex flex-col gap-4">
           {SOURCES.map((source, i) => (

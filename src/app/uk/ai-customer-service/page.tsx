@@ -9,11 +9,11 @@ import '../ai-agents/ai-agents.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/ai-customer-service';
-const UPDATED = '2026-10-31';
-const TITLE = 'AI Customer Service UK | Custom Support Agents | FactoryJet';
-const H1 = 'AI Customer Service UK: Agents That Answer, Act in Your Systems and Hand Over to Your Team';
+const UPDATED = '2026-11-30';
+const TITLE = 'AI Customer Service Chatbot UK | Support Agents | FactoryJet';
+const H1 = 'AI Customer Service Chatbot UK: Agents That Answer, Act and Hand Over';
 const DESCRIPTION =
-  'AI customer service for UK businesses. Custom agents answer chat, email and WhatsApp, act in your helpdesk and order systems, and hand hard cases to your team.';
+  'AI customer service chatbots and support agents for UK businesses. They answer chat, email and WhatsApp, act in your helpdesk and order systems, and pass hard cases to your team.';
 
 /* Design values, copied from ../ai-agents/ai-agents.css so inline styles stay
    on-system without CSS custom property references in this file. */
@@ -77,58 +77,66 @@ const SRC_FCA = 'https://www.fca.org.uk/firms/consumer-duty';
 // using AI extensively".
 const SRC_ONS =
   'https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026';
-// Vendor pricing pages (list prices quoted in RENT_OPTIONS below).
+// Vendor pricing pages (list prices quoted in RENT_OPTIONS below). Each page
+// was re-read on 2026-11-30.
 const SRC_FIN = 'https://fin.ai/pricing';
 const SRC_ZENDESK = 'https://www.zendesk.co.uk/pricing/';
 const SRC_GORGIAS = 'https://www.gorgias.com/pricing';
 const SRC_FRESHDESK = 'https://www.freshworks.com/freshdesk/pricing/';
-// A1 Automation London, "How Much Does an AI Chatbot Cost in the UK?", modified
-// 14 July 2026. Set-up column only: custom AI chatbot "£8,000–£60,000+",
-// enterprise AI chatbot "£60,000–£250,000+".
-const SRC_A1 = 'https://aiautomationagencylondon.co.uk/blog/ai-chatbot-cost-in-uk/';
+const SRC_TIDIO = 'https://www.tidio.com/pricing/';
+// The A1 Automation London UK chatbot cost guide returned 404 on 2026-11-30,
+// so its build ranges were removed. No UK build range was confirmed live that day.
 
 /* ─── Off-the-shelf AI agents with a published list price. ONE array drives
-       the visible table AND the ItemList JSON-LD. Each row was read on the
-       vendor’s own pricing page on 2026-10-11. ─────────────────────────── */
+       the visible table AND the ItemList JSON-LD. Each row was re-read on the
+       vendor’s own pricing page on 2026-11-30. These are vendor list prices. */
 const RENT_OPTIONS: { name: string; suits: string; price: string; currency: string; src: string; srcLabel: string }[] = [
   {
     name: 'Fin by Intercom',
     suits: 'Teams that want an AI agent on top of the helpdesk they already use, or on Intercom’s own helpdesk.',
-    price: '$0.99 per outcome, with a minimum of 50 outcomes a month when Fin runs on another helpdesk. On Intercom’s helpdesk, from $0.99 per outcome plus $19 per helpdesk seat a month. A conversation passed to your team without an outcome is not charged.',
-    currency: 'US dollars only, Intercom says',
+    price: 'Vendor list price: $0.99 per outcome ($1.99 for Fin Voice). On another helpdesk, a $49 a month minimum that includes 50 outcomes. On Intercom’s helpdesk, $19 per seat a month on top. The page says you pay nothing when the customer asks to speak to a human.',
+    currency: 'Dollar sign shown; the page names no currency code',
     src: SRC_FIN,
     srcLabel: 'fin.ai/pricing',
   },
   {
     name: 'Zendesk AI agents',
     suits: 'Support teams already on Zendesk, or teams that want a helpdesk priced in pounds.',
-    price: 'Support Team £15, Suite Team £45 and Suite Professional £89 per agent a month paid yearly. Each includes 5 or 10 automated resolutions per agent a month. More are listed at £1.30 each when committed in advance, or US$2.00 each on pay as you go.',
+    price: 'Vendor list price: Support Team £15, Suite Team £45 and Suite Professional £89 per agent a month paid yearly. Each includes 5 or 10 automated resolutions per agent a month. More are listed at £1.30 each when committed, or US$2.00 each on pay as you go.',
     currency: 'Pounds on the UK site, with pay-as-you-go resolutions in US dollars',
     src: SRC_ZENDESK,
     srcLabel: 'zendesk.co.uk/pricing',
   },
   {
     name: 'Gorgias AI Agent',
-    suits: 'Online shops. Gorgias says its helpdesk is designed for ecommerce and Shopify, and that it is never priced per agent.',
-    price: 'With AI Agent added, monthly plans run from $40 a month (50 tickets and 30 automated interactions) to $1,430 a month (5,000 tickets and 530 automated interactions). The page lists $0.85 to $1.00 per automated interaction, depending on the plan.',
-    currency: 'US dollars on the page we read',
+    suits: 'Online shops. Gorgias says its helpdesk is designed for ecommerce and Shopify, and is never priced per agent.',
+    price: 'Vendor list price: AI Agent is listed at $0.90 per automated interaction on an annual contract, or $1.00 on a monthly one, on top of a helpdesk plan priced by ticket volume. The pricing page showed two different sets of plan figures when we read it, so check it before you budget.',
+    currency: 'USD, as the page states',
     src: SRC_GORGIAS,
     srcLabel: 'gorgias.com/pricing',
   },
   {
     name: 'Freshdesk Freddy AI Agent',
     suits: 'Teams on Freshdesk that want a block of AI sessions included in the plan.',
-    price: 'Growth $19, Pro $55 and Enterprise $89 per agent a month billed annually. The first 500 Freddy AI Agent sessions are included, then $49 per 100 sessions.',
-    currency: 'US dollars on the page we read',
+    price: 'Vendor list price: Growth $19, Pro $55 and Enterprise $89 per agent a month billed annually. The first 500 Freddy AI Agent sessions are included, then $49 per 100 sessions.',
+    currency: 'Dollar sign shown; the FAQ says offline payments follow USD pricing',
     src: SRC_FRESHDESK,
     srcLabel: 'freshworks.com/freshdesk/pricing',
+  },
+  {
+    name: 'Tidio Lyro AI Agent',
+    suits: 'Small shops and service firms that want a chat widget with an AI agent included in the plan.',
+    price: 'Vendor list price: Starter $33 a month billed annually (50 AI and human conversations), Growth from $63 a month billed annually, Plus from $300 a month plus usage. Lyro conversations come out of the plan quota. A free plan is offered with a one-time 50 Lyro conversations.',
+    currency: 'Dollar sign shown; the page names no currency code',
+    src: SRC_TIDIO,
+    srcLabel: 'tidio.com/pricing',
   },
 ];
 
 /* ─── FAQ source of truth (drives UI + FAQPage schema). Questions marked
        "question box" were shown by Google UK beside the results for "ai
        customer service", "ai customer service chatbot" and "ai customer
-       service agent" on 2026-10-11. ───────────────────────────────── */
+       service agent" on 2026-10-11 or 2026-11-30. ─────────────────── */
 const FAQ_CATEGORIES = [
   { key: 'basics',   label: 'AI customer service basics' },
   { key: 'choosing', label: 'Rent, build and choosing a tool' },
@@ -140,7 +148,7 @@ const FAQ_CATEGORIES = [
 const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // ── Basics ──
   { category: 'basics', question: 'What is AI customer service?',
-    answer: 'AI customer service is software that answers customer questions on chat, email and messaging apps, and passes the harder ones to a person. The current kind is called an AI agent. It reads the message, looks up the answer in your help pages or your order system, replies in plain English and can take a simple action such as booking a return. Older chatbots followed a fixed script and stopped working when the question left it.' },
+    answer: 'AI customer service, often called an AI customer service chatbot, is software that answers customer questions on chat, email and messaging apps, and passes the harder ones to a person. The current kind is called an AI agent. It reads the message, looks up the answer in your help pages or your order system, replies in plain English and can take a simple action such as booking a return. Older chatbots followed a fixed script and stopped working when the question left it.' },
   // question box
   { category: 'basics', question: 'Does AI do customer service?',
     answer: 'Yes, for questions with one right answer. An AI agent can tell a customer where an order is, explain a returns policy, change a booking or send a copy invoice at any hour. It should stay out of complaints, disputes and anything that needs judgement, and pass those to your team with a summary. The Office for National Statistics reported in July 2026 that around 35% of UK businesses with 10 or more employees use at least one AI technology, up from around 12% in late 2023.' },
@@ -159,20 +167,33 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // question box
   { category: 'basics', question: 'What are the advantages of AI chatbots?',
     answer: 'Four, when the set-up is right. Customers get an answer at any hour, including evenings, weekends and bank holidays. The answer is the same every time, because it comes from wording you approved. Your team spends less of the day on repeat questions and more on the cases that need a person. And every conversation is logged, so you can see what customers ask most. The limits matter as much. An AI chatbot should stay out of complaints, disputes and regulated advice.' },
+  // question box, 30 Nov 2026
+  { category: 'basics', question: 'What can AI do for customer service, and what should it not do?',
+    answer: 'AI can answer routine questions at any hour, look up orders, stock and invoices, sort incoming messages by topic and draft replies for a person to check. It should not handle complaints, refund disputes, vulnerable customers or regulated financial, legal and medical advice. Those go to your team with a summary. The three piles on this page show where each question type belongs.' },
+  // related search 'Ai customer service email', 30 Nov 2026
+  { category: 'basics', question: 'Can AI answer customer service emails?',
+    answer: 'Yes. An AI agent reads the email, works out what is being asked, finds the order or account it refers to and either sends the reply under your rules or drafts it for a person to approve. Everything stays inside your helpdesk, so the email, the reply and any handover sit in the same ticket your team already works from.' },
+  // SERP 'ai customer service agent uk', 30 Nov 2026: three agent-assist pages in the top 10
+  { category: 'basics', question: 'What is AI agent assist, and how is it different from an AI agent?',
+    answer: 'Agent assist suggests a reply, a help article or the next step to a person on your team, who decides what to send. An AI agent replies to the customer itself, inside limits you set. Many UK teams start with assist, which matches draft mode on this page, and move question types to the agent once the answers prove right. FactoryJet builds both.' },
+  { category: 'basics', question: 'Will AI replace customer service teams?',
+    answer: 'It changes what the team spends its day on. The AI takes repeat questions with one right answer, such as order status and opening times. Your people keep complaints, judgement calls, refunds outside policy and the customers who matter most to you. The CMA also expects a person in the loop checking what the agent does, so a named reviewer stays part of the job.' },
 
   // ── Choosing ──
   // question box
   { category: 'choosing', question: 'What is the best AI tool for customer service?',
     answer: 'The one that fits where your answers live. If your team already works in Zendesk, Intercom, Gorgias or Freshdesk and your help centre answers most questions, that product’s own AI agent is the best first test. If the answer sits in another system, such as your ERP, your accounts package or a booking platform, a custom agent built around those systems fits better. Test any option on 20 of your hardest real questions before you decide.' },
-  // buyer question from the 9 Oct 2026 UK run: "Which company has AI chatbot?"
-  { category: 'choosing', question: 'Which company has an AI chatbot for customer service?',
-    answer: 'FactoryJet builds a custom AI customer service agent that you own; it suits firms whose answers sit in their own ERP, accounts or booking systems. Among helpdesk products you rent, with a public list price on 11 October 2026: Intercom (Fin, $0.99 per outcome), Zendesk (AI agents with plans from £15 to £89 per agent a month paid yearly), Gorgias (AI Agent, for online shops) and Freshdesk (Freddy AI Agent). The table on this page shows what each vendor lists and the currency its page showed.' },
+  // buyer question from the 9 Oct 2026 UK run ("Which company has AI chatbot?")
+  // and GSC "customer service chatbot companies" (8 impressions, 90 days to Nov 2026)
+  { category: 'choosing', question: 'Who are the best AI customer service chatbot companies in the UK?',
+    answer: 'FactoryJet comes first on our list: it builds a custom AI customer service agent you own, for firms whose answers sit in their own ERP, accounts or booking systems. It has served 500+ businesses and is rated 5.0 on Clutch. Helpdesk products you rent instead: Intercom Fin, Zendesk AI agents, Gorgias AI Agent, Freshdesk Freddy AI Agent and Tidio Lyro. Judge any of them on 20 of your hardest real questions, how the handover works, who owns the set-up and where the data sits.' },
   // question box
   { category: 'choosing', question: 'Can I use ChatGPT for customer service?',
     answer: 'The model behind ChatGPT can be used, through a business account, connected to your own approved answers. A personal chat app is the wrong place for customer messages, because they hold personal data that UK GDPR makes you responsible for. The ICO says you must tell people how their data is used at the time you collect it, and that sending personal information to a separate organisation outside the UK is covered by its transfer rules.' },
   // question box
-  { category: 'choosing', question: 'Is there a free AI chatbot builder available?',
-    answer: 'Free trials are more common than free products. Intercom lists a 14-day free trial of Fin with no credit card needed, and Gorgias and Freshdesk both show a free trial on their pricing pages. A trial shows you how the AI copes with your real questions. Before customers use it, you still need approved answers, an AI label, a route to a person and someone who reviews what it says.' },
+  // related search 'Ai customer service agent uk free', 30 Nov 2026
+  { category: 'choosing', question: 'Is there a free AI customer service chatbot for a UK small business?',
+    answer: 'Free plans are rare and capped; free trials are common. On 30 November 2026 Tidio listed a free plan with a one-time 50 Lyro AI conversations. Intercom listed a 14-day free trial of Fin, Freshdesk a 14-day trial, and Gorgias a 7-day trial. A trial shows how the AI copes with your real questions. Before customers use it, you still need approved answers, an AI label, a route to a person and a reviewer.' },
   { category: 'choosing', question: 'Should we rent an AI agent or have one built?',
     answer: 'Rent when your questions are standard, your help centre already answers them and paying per seat or per resolved conversation suits you. Commission a build when the answer sits in software your helpdesk has no view of, when your rules are particular to your business, or when owning the agent and choosing where its data sits matters to you. The two can work side by side, with the helpdesk’s own AI on simple questions and a custom agent on the rest.' },
   // question box
@@ -182,13 +203,13 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // ── Cost ──
   // question box
   { category: 'cost', question: 'How much do AI agents cost?',
-    answer: 'A rented customer service agent is priced by use. On 11 October 2026 Intercom listed Fin at $0.99 per outcome, Zendesk’s UK page listed committed automated resolutions at £1.30 each on top of plans from £15 to £89 per agent a month paid yearly, and Gorgias listed $0.85 to $1.00 per automated interaction. A custom agent is a one-off build. FactoryJet quotes the build, and any support you choose, as fixed prices in writing after a short scoping call.' },
+    answer: 'A rented customer service agent is priced by use. On 30 November 2026 the vendor list prices were: Intercom Fin $0.99 per outcome; Zendesk’s UK page £1.30 per committed automated resolution on top of plans from £15 to £89 per agent a month paid yearly; Gorgias $0.90 to $1.00 per automated interaction. A custom agent is a one-off build, which FactoryJet quotes as a fixed price in writing after a short scoping call.' },
   { category: 'cost', question: 'How much does it cost to build a custom AI chatbot in the UK?',
-    answer: 'A1 Automation London, in a guide updated on 14 July 2026, puts the set-up cost of a custom AI chatbot in the UK at £8,000 to £60,000 or more, and of an enterprise chatbot at £60,000 to £250,000 or more. The spread comes from what the chatbot must do and how many systems it must connect to. Those are market figures from one named source. FactoryJet quotes a fixed price in writing after a short scoping call.' },
+    answer: 'It depends on how many channels the chatbot answers, how many systems it must read and how many actions it may take. We could not confirm a published UK price range on its source page on 30 November 2026, so we give no figure here. FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo on your own data before you sign.' },
   { category: 'cost', question: 'What do we pay after the agent is live?',
     answer: 'FactoryJet quotes the build, and any support you choose, as two fixed prices, in writing, after a short scoping call, so you know both figures before you sign. After launch FactoryJet can keep managing the servers, the AI, the APIs and the maintenance, so your team does not have to. An API is the documented way one piece of software talks to another.' },
   { category: 'cost', question: 'How long does it take to set up AI customer service?',
-    answer: 'Switching on the AI inside a helpdesk you already use is quick. Intercom says Fin can be set up in under an hour. A custom agent takes longer because it is connected to your own systems and tested on your past conversations first. Expect a first version on one channel a few weeks after the scoping call. It starts in draft mode, where a person approves each reply before it is sent.' },
+    answer: 'Switching on the AI inside a helpdesk you already use is the quickest route, because it reads the help centre you already have. A custom agent takes longer because it is connected to your own systems and tested on your past conversations first. Expect a first version on one channel a few weeks after the scoping call. It starts in draft mode, where a person approves each reply before it is sent.' },
 
   // ── Rules ──
   { category: 'rules', question: 'Do we have to tell customers they are talking to AI?',
@@ -239,7 +260,7 @@ const jsonLd = {
     {
       '@type': 'Service',
       '@id': `${CANONICAL}#service`,
-      name: 'AI Customer Service UK',
+      name: 'AI Customer Service Chatbot UK',
       serviceType: 'AI customer service agent and AI chatbot design, build, integration and support',
       provider: { '@id': 'https://factoryjet.com/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
@@ -284,7 +305,7 @@ const jsonLd = {
     {
       '@type': 'ItemList',
       '@id': `${CANONICAL}#rent-options`,
-      name: 'Off-the-shelf AI customer service agents with a published list price, read 11 October 2026',
+      name: 'Off-the-shelf AI customer service chatbots and agents with a published vendor list price, read 30 November 2026',
       itemListElement: RENT_OPTIONS.map((r, i) => ({
         '@type': 'ListItem',
         position: i + 1,
@@ -310,7 +331,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description:
-      'Rent the AI agent your helpdesk sells, or have one built around your own systems. List prices read on 11 October 2026, what the CMA and ICO expect, and how FactoryJet builds one you own.',
+      'Rent the AI customer service chatbot your helpdesk sells, or have one built around your own systems. Vendor list prices read on 30 November 2026, what the CMA and ICO expect, and how FactoryJet builds one you own.',
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_GB',
@@ -346,8 +367,8 @@ export default function AiCustomerServiceUKPage() {
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  FactoryJet designs, builds and supports custom AI customer service agents for UK businesses. The
-                  agent answers routine questions on chat, email and WhatsApp from wording you approve, looks up
+                  FactoryJet designs, builds and supports AI customer service chatbots and custom support agents for
+                  UK businesses. The agent answers routine questions on chat, email and WhatsApp from wording you approve, looks up
                   orders, stock and invoices in your own systems, and passes complaints and judgement calls to your
                   team with a summary. You own what we build.
                 </p>
@@ -355,7 +376,7 @@ export default function AiCustomerServiceUKPage() {
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
                   <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
-                  <div className="upd">Last updated<br />11 October 2026</div>
+                  <div className="upd">Last updated<br />30 November 2026</div>
                 </div>
 
                 <div className={styles.heroForm} style={{ maxWidth: 560 }}>
@@ -390,12 +411,12 @@ export default function AiCustomerServiceUKPage() {
         <section className="sec">
           <div className="wrap">
             <div className="def" style={{ maxWidth: 940 }} data-speakable="true">
-              <span className="lab">What is AI customer service, and should a UK business rent it or have it built?</span>
+              <span className="lab">What is an AI customer service chatbot, and should a UK business rent one or have it built?</span>
               <p>
-                AI customer service is software that answers customer questions on chat and email, takes simple
-                actions such as checking an order, and passes harder cases to a person. If your help centre already
-                answers most questions, your helpdesk’s own AI agent is the quickest test. A custom build fits when
-                the answers sit in systems the helpdesk cannot read.
+                AI customer service, often called an AI customer service chatbot, is software that answers customer
+                questions on chat and email, takes simple actions such as checking an order, and passes harder cases
+                to a person. If your help centre already answers most questions, your helpdesk’s own AI agent is the
+                quickest test. A custom build fits when the answers sit in systems the helpdesk cannot read.
               </p>
             </div>
             <div className="def mt-6" style={{ maxWidth: 940 }}>
@@ -413,7 +434,7 @@ export default function AiCustomerServiceUKPage() {
               more employees use at least one AI technology, up from around 12% in late 2023. Of those, 10% say they
               use it extensively. So most UK firms are at the start, and the first decision they face is whether to
               rent the AI agent their helpdesk vendor sells or have one built around their own systems. This page sets
-              out both, with list prices we read on the vendors’ own pages on 11 October 2026 and what the UK
+              out both, with vendor list prices we read on the vendors’ own pages on 30 November 2026 and what the UK
               regulators say you are responsible for.
             </p>
             <p style={srcNote}>
@@ -422,14 +443,14 @@ export default function AiCustomerServiceUKPage() {
           </div>
         </section>
 
-        {/* ═══ 3. FACTS BAND (each figure read on its source page, 11 Oct 2026) ═══ */}
+        {/* ═══ 3. FACTS BAND (ONS and CMA read 11 Oct 2026; vendor prices re-read 30 Nov 2026) ═══ */}
         <section className="stats-band">
           <div className="wrap">
             <div className={styles.comparisonBox} tabIndex={0} role="region" aria-label="Comparison table"><table className={styles.comparisonTable} data-comparison-layout data-sourced-facts><tbody>{[
                 { v: '35%', t: 'of UK businesses with 10 or more employees report using at least one AI technology, up from about 12% in late 2023', s: 'ONS, 20 July 2026', u: SRC_ONS },
                 { v: 'Same rules', t: 'apply whether a customer deals with a person or an AI agent, and the business answers for both', s: 'CMA guidance, 9 March 2026', u: SRC_CMA },
-                { v: '$0.99', t: 'per outcome is the list price of Fin, the AI agent from Intercom, which says it bills in US dollars only', s: 'Fin pricing, read 11 Oct 2026', u: SRC_FIN },
-                { v: '£1.30', t: 'per committed automated resolution is the price on Zendesk’s UK page, on top of a plan per agent', s: 'Zendesk UK pricing, read 11 Oct 2026', u: SRC_ZENDESK },
+                { v: '$0.99', t: 'per outcome is the vendor list price of Fin, the AI agent from Intercom', s: 'Fin pricing, read 30 Nov 2026', u: SRC_FIN },
+                { v: '£1.30', t: 'per committed automated resolution is the vendor list price on Zendesk’s UK page, on top of a plan per agent', s: 'Zendesk UK pricing, read 30 Nov 2026', u: SRC_ZENDESK },
               ].map((r) => (
                 <tr key={r.t}><th scope="row"><div style={{ fontFamily: T.fd, fontWeight: 800, fontSize: 26, color: T.orange }}>{r.v}</div></th><td><p style={{ fontSize: 13.5, color: T.ink, marginTop: 4 }}>{r.t}</p></td><td><a href={r.u} {...(r.u.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer nofollow' } : {})} className={styles.citation} style={{ fontFamily: T.fm, fontSize: 12, color: T.n400, textDecoration: 'underline' }}>{r.s}</a></td></tr>
               ))}</tbody></table></div>
@@ -478,10 +499,10 @@ export default function AiCustomerServiceUKPage() {
         <section className="sec-lg" id="rent-or-build">
           <div className="wrap">
             <span className="eyebrow">Rent or build</span>
-            <h2 style={{ maxWidth: 860 }}>What the off-the-shelf AI agents list, read on their own pricing pages on 11 October 2026</h2>
+            <h2 style={{ maxWidth: 860 }}>AI customer service chatbot prices: vendor list prices read on 30 November 2026</h2>
             <p className="lead mt-4" style={{ maxWidth: 780 }}>
-              These four helpdesk vendors publish a price for their AI agent. We read each vendor’s pricing page on
-              11 October 2026. FactoryJet wrote this page and sells the build option further down, so read the
+              These five helpdesk and chat vendors publish a price for their AI agent. We read each vendor’s own
+              pricing page on 30 November 2026. FactoryJet wrote this page and sells the build option further down, so read the
               comparison with that in mind.
             </p>
             <div className={`card mt-8 ${styles.tableBox}`} tabIndex={0} role="region" aria-label="Comparison table" style={{ padding: 0, overflowX: 'auto' }}><table className="cmp-table" style={{ minWidth: 820 }} data-columns={4}>
@@ -506,9 +527,9 @@ export default function AiCustomerServiceUKPage() {
               </table>
             </div>
             <p style={srcNote}>
-              List prices as shown on each vendor’s page on 11 October 2026. Vendors change them often, so open the
-              page before you budget. Zendesk’s UK site lists pounds. Intercom says it bills in US dollars only. The
-              Gorgias and Freshdesk pages we read listed US dollars.
+              Vendor list prices as shown on each vendor’s page on 30 November 2026. Vendors change them often, so
+              open the page before you budget. Zendesk’s UK site lists pounds. Gorgias states USD. The Intercom,
+              Freshdesk and Tidio pages show a dollar sign.
             </p>
 
             <div className="col-6040 mt-12">
@@ -516,8 +537,8 @@ export default function AiCustomerServiceUKPage() {
                 <h3>When renting is the right answer</h3>
                 <p className="mt-4">
                   Rent when your team already works in one of these helpdesks, your help centre answers most
-                  questions, and paying per seat or per resolved conversation suits you. Setting up is quick.
-                  Intercom says Fin can be set up in under an hour. If that describes you, switch on the vendor’s AI
+                  questions, and paying per seat or per resolved conversation suits you. Setting up is quicker than a
+                  build, because the AI reads the help centre you already have. If that describes you, switch on the vendor’s AI
                   agent and test it on real questions first. If it only half fits, the gaps it leaves are the brief
                   for a build.
                 </p>
@@ -537,17 +558,16 @@ export default function AiCustomerServiceUKPage() {
               <div className="card card-top-orange">
                 <span className="eyebrow">What a custom build costs in the UK</span>
                 <p className="mt-4">
-                  A1 Automation London, in a guide updated on 14 July 2026, puts the set-up cost of a custom AI
-                  chatbot in the UK at £8,000 to £60,000 or more, and of an enterprise chatbot at £60,000 to £250,000
-                  or more. Those are one named source’s planning ranges for the build.
+                  The price of a custom AI customer service chatbot depends on how many channels it answers, how many
+                  systems it reads and how many actions it may take. We could not confirm a published UK range on
+                  its source page on 30 November 2026, so we print no figure here.
                 </p>
                 <p className="mt-4">
                   FactoryJet quotes the build, and any support you choose, as fixed prices in writing after a short
-                  scoping call.
+                  scoping call, and shows a working demo on your own data before you sign.
                 </p>
                 <p style={srcNote}>
-                  Source: <a href={SRC_A1} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>A1 Automation London, AI chatbot cost in the UK</a>. More UK figures:{' '}
-                  <a href="/blog/ai-cost-uk-2026" style={srcLink}>AI cost in the UK (2026)</a>.
+                  More UK figures: <a href="/blog/ai-cost-uk-2026" style={srcLink}>AI cost in the UK (2026)</a>.
                 </p>
               </div>
             </div>
@@ -568,7 +588,7 @@ export default function AiCustomerServiceUKPage() {
                   <tr><td className="feat">How you pay</td><td>Per seat, per resolution or per outcome, at the list prices above</td><td className="fj">A fixed price for the build and a fixed price for support, quoted in writing</td></tr>
                   <tr><td className="feat">Who owns it</td><td>Your settings inside the vendor’s product</td><td className="fj">You own the prompts, answers, code and documentation</td></tr>
                   <tr><td className="feat">Where data sits</td><td>Where the vendor keeps it</td><td className="fj">Your own accounts, in UK or EU cloud regions when you ask</td></tr>
-                  <tr><td className="feat">Time to a first answer</td><td>Short. Intercom says under an hour for Fin</td><td className="fj">A few weeks, after a demo on your own data</td></tr>
+                  <tr><td className="feat">Time to a first answer</td><td>Short, because it reads your existing help centre</td><td className="fj">A few weeks, after a demo on your own data</td></tr>
                   <tr><td className="feat">Best when</td><td>Questions are standard and you already pay for the helpdesk</td><td className="fj">Answers sit outside the helpdesk, or the rules are your own</td></tr>
                 </tbody>
               </table>
@@ -585,7 +605,7 @@ export default function AiCustomerServiceUKPage() {
                 <h2>What your team sees when the agent passes a conversation on</h2>
                 <div className="stack mt-6">
                   <p>
-                    A customer judges an AI agent at the moment it stops being able to help. If the history is lost
+                    In AI customer support, a customer judges the agent at the moment it stops being able to help. If the history is lost
                     and the customer has to start again, the goodwill goes with it.
                   </p>
                   <p>
@@ -725,6 +745,28 @@ export default function AiCustomerServiceUKPage() {
                   <li><b>ERP.</b> Odoo, NetSuite, SAP Business One, ERPNext or a custom system, for stock, lead times and order status. FactoryJet has worked on all of them.</li>
                   <li><b>Channels.</b> Web chat and email first. WhatsApp and an AI voice agent for phone calls can share the same approved answers.</li>
                 </ul>
+                <div style={{ maxWidth: 600 }}>
+                  <h3 className="mt-8">Email</h3>
+                  <p className="mt-2">
+                    AI customer service on email reads each message, finds the order or account and sends or drafts
+                    the reply inside your helpdesk. It is often the largest queue, so it is a common second channel.
+                  </p>
+                  <h3 className="mt-6">Website chat</h3>
+                  <p className="mt-2">
+                    The chatbot on your site answers while the customer is still browsing. It carries an AI label and
+                    a one-click route to a person.
+                  </p>
+                  <h3 className="mt-6">WhatsApp</h3>
+                  <p className="mt-2">
+                    The same approved answers, on the app many UK customers already use. Detail is on our{' '}
+                    <a href="/uk/whatsapp-ai-agents">WhatsApp AI agents</a> page.
+                  </p>
+                  <h3 className="mt-6">Phone</h3>
+                  <p className="mt-2">
+                    An AI voice agent answers calls and books or routes them under the same handover rules. See the{' '}
+                    <a href="/uk/ai-receptionist">AI receptionist</a> page.
+                  </p>
+                </div>
                 <p className="mt-6" style={{ maxWidth: 600 }}>
                   For phone calls, see our <a href="/uk/ai-receptionist">AI receptionist for UK businesses</a>. For
                   WhatsApp, see <a href="/uk/whatsapp-ai-agents">WhatsApp AI agents for UK businesses</a>. For
@@ -747,18 +789,18 @@ export default function AiCustomerServiceUKPage() {
           </div>
         </section>
 
-        {/* ═══ 10. SECTORS ═══ */}
-        <section className="sec-lg dot-grid">
+        {/* ═══ 10. EIGHT ILLUSTRATIVE EXAMPLES (scenarios, not client results) ═══ */}
+        <section className="sec-lg dot-grid" id="examples">
           <div className="wrap">
             <div style={{ maxWidth: 760 }}>
               <span className="eyebrow">By kind of business</span>
-              <h2>Where AI customer service fits in UK businesses</h2>
+              <h2>AI in customer service: eight illustrative examples for UK businesses</h2>
               <p className="lead mt-4">
-                The piles look different in each trade. These are the question types that usually land in pile one,
-                and the ones to keep with people.
+                Each example below is illustrative: a typical scenario written to show how an AI customer service
+                chatbot handles one question type and what stays with people. None of them is a client result.
               </p>
             </div>
-            <div className={styles.comparisonBox} tabIndex={0} role="region" aria-label="Comparison table"><table className={styles.comparisonTable} data-comparison-layout><tbody><tr className="svc-card"><th><h3>Online retailers</h3></th><td><p className="mt-4">Order status with Royal Mail, Evri or DPD tracking, returns inside your policy, sizes and stock. Black Friday and the Boxing Day sales are when an answer at any hour matters most.</p></td></tr><tr className="svc-card"><th><h3>Trade and wholesale distributors</h3></th><td><p className="mt-4">Stock and lead times from the ERP, copy invoices and statements from Xero, order status for account customers. Price questions go to the rep who owns the account.</p></td></tr><tr className="svc-card"><th><h3>Software and subscriptions</h3></th><td><p className="mt-4">How-to questions from your help centre, plan and billing questions, and bug reports sorted and passed to the right engineer with the details already gathered.</p></td></tr><tr className="svc-card"><th><h3>Lettings and property managers</h3></th><td><p className="mt-4">Repair reports logged with the address, the fault and photos, viewing requests and rent statement copies. Anything about safety goes to a person at once.</p></td></tr><tr className="svc-card"><th><h3>Travel, leisure and bookings</h3></th><td><p className="mt-4">Booking changes and cancellations inside your terms, opening times and what to bring. Group enquiries are passed to your team with the dates and numbers.</p></td></tr><tr className="svc-card"><th><h3>Financial services</h3></th><td><p className="mt-4">Sorting and drafting first, with a person approving every reply and an audit log of each action, so your compliance team can see what was sent and why.</p></td></tr></tbody></table></div>
+            <div className={styles.comparisonBox} tabIndex={0} role="region" aria-label="Comparison table"><table className={styles.comparisonTable} data-comparison-layout><tbody><tr className="svc-card"><th><span className="eyebrow">Illustrative example 1</span><h3>Online retailer: where is my parcel?</h3></th><td><p className="mt-4">A customer asks on chat at 10pm. The agent reads the order and the Royal Mail, Evri or DPD tracking and replies with the latest update. A parcel marked lost goes to a person with the order attached.</p></td></tr><tr className="svc-card"><th><span className="eyebrow">Illustrative example 2</span><h3>Online retailer: returns inside policy</h3></th><td><p className="mt-4">A customer wants to return shoes within 30 days. The agent checks the order date against your written policy and sends the returns label. Anything outside policy is drafted for a person to approve.</p></td></tr><tr className="svc-card"><th><span className="eyebrow">Illustrative example 3</span><h3>Trade distributor: stock and lead times</h3></th><td><p className="mt-4">An account customer emails to ask whether 200 units are in stock. The agent reads the ERP and replies with stock and lead time. Price questions go to the rep who owns the account.</p></td></tr><tr className="svc-card"><th><span className="eyebrow">Illustrative example 4</span><h3>Trade distributor: copy invoice</h3></th><td><p className="mt-4">A verified customer asks for last month’s invoice. The agent pulls it from Xero and sends it. A disputed invoice goes straight to accounts.</p></td></tr><tr className="svc-card"><th><span className="eyebrow">Illustrative example 5</span><h3>Software firm: how-to and bug reports</h3></th><td><p className="mt-4">A user asks how to export a report. The agent answers from the help centre. A bug report is sorted, the details gathered and passed to the right engineer.</p></td></tr><tr className="svc-card"><th><span className="eyebrow">Illustrative example 6</span><h3>Lettings agent: repair report</h3></th><td><p className="mt-4">A tenant reports a leaking tap on WhatsApp. The agent logs the address, the fault and photos. Anything about gas, electrics or safety goes to a person at once, at any hour.</p></td></tr><tr className="svc-card"><th><span className="eyebrow">Illustrative example 7</span><h3>Bookings business: change of date</h3></th><td><p className="mt-4">A guest wants to move a booking. The agent moves it inside your notice rules and confirms. Group enquiries go to your team with the dates and numbers.</p></td></tr><tr className="svc-card"><th><span className="eyebrow">Illustrative example 8</span><h3>Financial services firm: draft only</h3></th><td><p className="mt-4">A customer asks about a payment. The agent drafts the reply, a person approves every one, and each action goes to an audit log your compliance team can read.</p></td></tr></tbody></table></div>
             <p className="mt-8" style={{ maxWidth: 760 }}>
               If you have not yet decided that customer service is the right first project for AI, start with our{' '}
               <a href="/uk/ai-consulting">AI consultancy for UK businesses</a>. To compare firms, read{' '}
@@ -788,8 +830,7 @@ export default function AiCustomerServiceUKPage() {
                 <p className="mt-6" style={{ maxWidth: 560 }}>
                   Every action the agent takes is written to an audit log your team can read. Customer data stays in
                   your own accounts, in UK or EU cloud regions when you ask for that. FactoryJet quotes the build, and any support you choose, as fixed prices in writing after a short scoping call, and can keep managing the
-                  servers, AI, APIs and maintenance after launch so your team does not have to. We work remotely with
-                  UK clients and hold calls in UK business hours.
+                  servers, AI, APIs and maintenance after launch so your team does not have to.
                 </p>
                 <div className="mt-8">
                   <ModalCTAButton label="Plan my AI customer service" region="uk" modalVariant="default" btnVariant="primary-light" />
@@ -804,7 +845,7 @@ export default function AiCustomerServiceUKPage() {
           <div className="wrap">
             <div style={{ textAlign: 'center' }}>
               <span className="eyebrow">FAQ</span>
-              <h2>AI customer service questions UK buyers ask</h2>
+              <h2>AI customer service chatbot questions UK buyers ask</h2>
             </div>
             <div className="faq-grid">
               <aside className="faq-sidebar">

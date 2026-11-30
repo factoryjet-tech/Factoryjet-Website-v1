@@ -14,14 +14,17 @@ import {
   SheffieldLocalContext,
   SheffieldHowGoogleDecides,
   SheffieldSources,
+  SheffieldTechnicalAndAiSeo,
+  SheffieldWebDesign,
+  SheffieldSeoCost,
 } from './SheffieldSeoSections';
 
-const PAGE_MODIFIED = '2026-08-25';
+const PAGE_MODIFIED = '2026-11-30';
 
 export const metadata: Metadata = {
   title: 'SEO Agency Sheffield | Local SEO and Web Design | FactoryJet',
   description:
-    'Sheffield SEO agency for local search, technical SEO and fast websites. Map pack work, Sheffield area pages, monthly reporting and no lock-in contracts.',
+    'SEO agency and web design for Sheffield and South Yorkshire firms. Technical fixes, Google Business Profile, area pages and fast sites. Fixed price, demo first.',
   alternates: {
     canonical: CANONICAL,
     languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL },
@@ -106,11 +109,17 @@ export default function Page() {
 
         <SheffieldPage />
 
+        {/* ══ TECHNICAL SEO AND AI SEO, SHEFFIELD (2026-11-30) ══ */}
+        <SheffieldTechnicalAndAiSeo />
+
         {/* ══ WHAT THE ENGAGEMENT INCLUDES ══ */}
         <SheffieldDeliverables />
 
         {/* ══ HOW THE WORK RUNS, WEEK BY WEEK ══ */}
         <SheffieldProcess />
+
+        {/* ══ WEB DESIGN IN SHEFFIELD (2026-11-30, UK copy decision 5) ══ */}
+        <SheffieldWebDesign />
 
         {/* ══ MID-PAGE CTA, roughly halfway down the page ══ */}
         <MidPageCTA
@@ -119,6 +128,9 @@ export default function Page() {
           label="Get a free Sheffield site review"
           note="Written back within two working days."
         />
+
+        {/* ══ WHAT SEO COSTS, SOURCED MARKET RANGES (2026-11-30) ══ */}
+        <SheffieldSeoCost />
 
         {/* ══ SCOPE BOUNDARIES AND FIT ══ */}
         <SheffieldScope />
@@ -138,7 +150,7 @@ export default function Page() {
                 The Typical UK Agency Frustration vs FactoryJet Engineering Approach
               </h2>
               <p className="text-fj-neutral-600 mt-4 text-sm leading-relaxed">
-                Many regional agencies build on page builders, bill by the day and host the site themselves. FactoryJet builds in Next.js, measures every page against Google's Core Web Vitals thresholds before launch, and hands you the full codebase.
+                Many regional agencies build on page builders, bill by the day and host the site themselves. FactoryJet builds on Shopify, WooCommerce, WordPress or Next.js, measures every page against Google's Core Web Vitals thresholds before launch, and hands you the full codebase.
               </p>
             </div>
 
@@ -185,7 +197,7 @@ export default function Page() {
             <div className="bg-white border border-fj-neutral-200 rounded-xl p-6">
               <h3 className="text-base font-bold text-fj-ink mb-3">Standard engineering deliverables on every Sheffield build:</h3>
               <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs text-fj-neutral-600">
-                <li className="flex items-center gap-2"><span className="text-[#047857] font-bold">✓</span> Server-rendered Next.js 15 App Router</li>
+                <li className="flex items-center gap-2"><span className="text-[#047857] font-bold">✓</span> Platform chosen to fit: Shopify, WooCommerce, WordPress or Next.js</li>
                 <li className="flex items-center gap-2"><span className="text-[#047857] font-bold">✓</span> LocalBusiness Schema.org JSON-LD graph</li>
                 <li className="flex items-center gap-2"><span className="text-[#047857] font-bold">✓</span> Core Web Vitals verified before launch</li>
                 <li className="flex items-center gap-2"><span className="text-[#047857] font-bold">✓</span> Complete GitHub repository transfer</li>

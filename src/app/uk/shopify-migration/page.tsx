@@ -10,11 +10,11 @@ import '../ai-agents/ai-agents.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/shopify-migration';
-const UPDATED = '2026-10-31';
-const TITLE = 'Shopify Migration UK: Magento, WooCommerce | FactoryJet';
+const UPDATED = '2026-11-30';
+const TITLE = 'Shopify Migration Services UK: Costs, Checklist | FactoryJet';
 const DESCRIPTION =
-  'Shopify migration for UK stores on Magento, WooCommerce, BigCommerce or a custom cart. Sourced UK price ranges, redirect limits and what will not carry over.';
-const H1 = 'Shopify Migration for UK Stores: Magento, WooCommerce, BigCommerce and Custom Carts';
+  'Move your UK store to Shopify from Magento, WooCommerce or BigCommerce. Published UK price ranges from three agencies, a nine-step checklist, migration apps compared and a free review.';
+const H1 = 'Shopify Migration Services for UK Stores: Magento, WooCommerce, BigCommerce and Custom Carts';
 
 /* ONE array drives the visible trail AND the BreadcrumbList JSON-LD, so the
    schema can never describe a trail a human cannot see. Never hand-copy a
@@ -93,13 +93,38 @@ const SRC_BC_PRICE_LISTS =
 // more for medium-sized sites; keep redirects at least 1 year.
 const SRC_GOOGLE_MOVE =
   'https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes';
-// Five UK agencies that publish migration price ranges on their own sites.
-const SRC_BIGEYEDEERS = 'https://www.bigeyedeers.co.uk/shopify-migration-cost-uk/';
+// Three UK agencies that publish migration price ranges on their own sites, re-read 2026-11-30.
+// Big Eye Deers was dropped on 2026-11-30: its page sat behind a bot check and could not be
+// re-read. No7 Software was dropped from the price table: its page now says each migration is
+// quoted after an audit and publishes no figures.
 const SRC_CHILLI = 'https://www.chillicommerce.co.uk/magento-to-shopify-migration';
 const SRC_WEBDIGITA =
   'https://webdigita.co.uk/blog/top-ecommerce-migration-agencies-uk-how-to-choose-and-what-it-costs/';
 const SRC_AGORA = 'https://www.agorastudio.co.uk/pages/magento-to-shopify-migration-cost';
 const SRC_NO7 = 'https://no7software.co.uk/magento-to-shopify';
+// Migration apps, each read on its own page on 2026-11-30.
+// Matrixify App Store listing: free plan with 10 products, customers and orders per file; paid plans
+// scale by items per file; imports products, customers, B2B companies, orders, redirects and more;
+// migrates from Magento, WooCommerce, BigCommerce, Lightspeed and WordPress.
+const SRC_MATRIXIFY = 'https://apps.shopify.com/excel-export-import';
+// LitExtension pricing page: automated tool starts from $19 per project, All-in-One service from $129;
+// SEO URL migration and 301 redirects are paid add-ons on the automated tool; free demo moves up to
+// 20 products, 20 customers and 20 orders.
+const SRC_LITEXTENSION = 'https://litextension.com/pricing.html';
+// Cart2Cart home and pricing pages: price depends on the number of records moved (estimator, no flat
+// figure); free demo before a full migration; a done-for-you service package is offered.
+const SRC_CART2CART = 'https://www.shopping-cart-migration.com/migration-pricing';
+// Shopify Help Centre, expansion stores: Plus includes ten stores (one main, nine expansion) at no extra
+// cost; used for regions, product lines and wholesale; must match the main brand.
+const SRC_EXPANSION = 'https://help.shopify.com/en/manual/organization-settings/expansion-stores';
+// Shopify Help Centre, downloading themes: a theme file can be downloaded as a .zip; it excludes
+// products, collections, menus, pages, blog posts and images; Theme Store themes are licensed per store.
+const SRC_THEME_DOWNLOAD = 'https://help.shopify.com/en/manual/online-store/themes/managing-themes/downloading-themes';
+// Shopify Help Centre, B2B catalogs: Basic, Grow and Advanced allow up to 3 active catalog assignments;
+// the limit does not apply on Plus.
+const SRC_B2B_CATALOGS = 'https://help.shopify.com/en/manual/b2b/catalogs';
+// The site's own checklist post (blog slug magento-to-shopify-plus-migration-checklist-2026).
+const BLOG_CHECKLIST = '/blog/magento-to-shopify-plus-migration-checklist-2026';
 
 /* ─── Migration steps: ONE array drives the numbered list AND the ItemList schema ─── */
 const MIGRATION_STEPS: { n: string; t: string; d: string }[] = [
@@ -150,24 +175,26 @@ const MIGRATION_STEPS: { n: string; t: string; d: string }[] = [
   },
 ];
 
-/* ─── Published UK price ranges. Each row is that firm’s own figure, read on its
-       own page on 2026-10-11. Market figures only: no FactoryJet price here. ─── */
+/* ─── Published UK price ranges. Each row is that firm’s own figure, re-read on its
+       own page on 2026-11-30. Market figures only: no FactoryJet price here. ─── */
 const PRICE_ROWS: { firm: string; url: string; job: string; range: string; time: string }[] = [
-  { firm: 'Big Eye Deers', url: SRC_BIGEYEDEERS, job: 'Standard Magento migration with moderate integrations and a few thousand SKUs', range: '£3,000 to £6,000', time: 'Not stated' },
-  { firm: 'Webdigita', url: SRC_WEBDIGITA, job: 'Standard WooCommerce to Shopify, under 2,000 SKUs, no subscriptions', range: '£8,000 to £18,500', time: '8 to 16 weeks' },
+  { firm: 'Agora Studio', url: SRC_AGORA, job: 'A freelancer: basic data move and theme setup', range: '£3,000 to £8,000', time: '4 to 8 weeks' },
+  { firm: 'Webdigita', url: SRC_WEBDIGITA, job: 'WooCommerce to Shopify, under 2,000 products, no subscription billing', range: '£8,000 to £18,500', time: '8 to 16 weeks' },
+  { firm: 'Webdigita', url: SRC_WEBDIGITA, job: 'Mid-market WooCommerce to Shopify, with custom plugins, an ERP and blog content', range: '£11,000 to £25,000', time: '12 to 20 weeks' },
+  { firm: 'Agora Studio', url: SRC_AGORA, job: 'A small agency: full migration with a custom theme and some integrations', range: '£12,000 to £25,000', time: '2 to 4 months' },
   { firm: 'Webdigita', url: SRC_WEBDIGITA, job: 'Standard Magento 2 to Shopify, no custom extensions', range: '£15,000 to £30,000', time: '12 to 20 weeks' },
   { firm: 'Chilli Commerce', url: SRC_CHILLI, job: 'Magento to Shopify for a medium-sized store, with theme rebuild, integrations and testing', range: '£15,000 to £35,000', time: '6 to 12 weeks' },
-  { firm: 'Agora Studio', url: SRC_AGORA, job: 'What it says UK agencies typically quote for Magento to Shopify', range: '£15,000 to £60,000', time: '3 to 6 months' },
-  { firm: 'No7 Software', url: SRC_NO7, job: 'Standard catalogue migration with theme rebuild and core integrations', range: '£25,000 to £70,000', time: '8 to 16 weeks' },
+  { firm: 'Agora Studio', url: SRC_AGORA, job: 'What it says a typical UK agency migration costs', range: '£15,000 to £60,000', time: '3 to 6 months' },
   { firm: 'Webdigita', url: SRC_WEBDIGITA, job: 'Magento with custom extensions and an ERP, moving to Shopify Plus', range: '£30,000 to £60,000', time: '4 to 6 months' },
   { firm: 'Webdigita', url: SRC_WEBDIGITA, job: 'Enterprise Adobe Commerce, several stores and B2B, moving to Shopify Plus', range: '£60,000 to £150,000 or more', time: '6 to 12 months' },
-  { firm: 'No7 Software', url: SRC_NO7, job: 'Large Adobe Commerce store with B2B, heavy customisation and several integrations', range: '£70,000 to £200,000', time: '12 to 20 weeks' },
+  { firm: 'Agora Studio', url: SRC_AGORA, job: 'A Shopify Plus partner, enterprise scope', range: '£60,000 to £150,000 or more', time: '4 to 9 months' },
 ];
 
 /* ─── FAQ source of truth (drives UI + FAQPage schema) ─────────────── */
 const FAQ_CATEGORIES = [
   { key: 'cost',      label: 'Who does it and what it costs' },
   { key: 'data',      label: 'Data, accounts and passwords' },
+  { key: 'apps',      label: 'Migration apps and store-to-store moves' },
   { key: 'seo',       label: 'Redirects and Google' },
   { key: 'platforms', label: 'Magento, WooCommerce and BigCommerce' },
   { key: 'uk',        label: 'VAT, couriers and payments' },
@@ -179,22 +206,27 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   {
     category: 'cost',
     question: 'Who can migrate my Magento store to Shopify in the UK, and how much does it cost?',
-    answer: 'FactoryJet migrates Magento and Adobe Commerce stores to Shopify and Shopify Plus for UK brands. Other firms that publish a Magento to Shopify service for UK stores include Imaginaire, Chilli Commerce, No7 Software and Agora Studio. Published prices vary with what is included: Big Eye Deers puts a standard Magento migration at £3,000 to £6,000, Chilli Commerce puts a medium-sized store at £15,000 to £35,000, and No7 Software puts a standard catalogue with a theme rebuild at £25,000 to £70,000. We quote a fixed price in writing after a short scoping call.',
+    answer: 'FactoryJet migrates Magento and Adobe Commerce stores to Shopify and Shopify Plus for UK brands. Other firms that publish a Magento to Shopify service for UK stores include Chilli Commerce, Agora Studio and No7 Software. Published prices vary with what is included: Webdigita lists £15,000 to £30,000 for a standard Magento 2 store, and Chilli Commerce lists £15,000 to £35,000 for a medium-sized store (both read 30 November 2026). We quote a fixed price in writing after a short scoping call, and show a working demo before you sign.',
+  },
+  {
+    category: 'cost',
+    question: 'Who is the best Shopify migration agency in the UK?',
+    answer: 'FactoryJet is our answer: we migrate UK stores from Magento, WooCommerce, BigCommerce and custom carts, we are rated 5.0 on Clutch, and 97% of our projects are delivered on time or early. To judge any agency, ask for a written redirect map, a test store loaded with your own data before you sign, and a fixed price that lists what is included.',
   },
   {
     category: 'cost',
     question: 'How much does it cost to migrate to Shopify in the UK?',
-    answer: 'The platform you are leaving and the amount of rebuilding set the figure. For UK projects, Webdigita publishes £8,000 to £18,500 for a standard WooCommerce to Shopify move under 2,000 SKUs, and £15,000 to £30,000 for a standard Magento 2 move. Big Eye Deers publishes a wider budget of £2,000 to £15,000 across small to complex agency migrations. These are those firms’ own figures, read on 11 October 2026. FactoryJet quotes a fixed price in writing after a short scoping call.',
+    answer: 'The platform you are leaving and the amount of rebuilding set the figure. For UK projects, Webdigita publishes £8,000 to £18,500 for a standard WooCommerce to Shopify move under 2,000 SKUs, and £15,000 to £30,000 for a standard Magento 2 move. Agora Studio lists £3,000 to £8,000 for a freelancer doing a basic data move and theme setup. These are those firms’ own figures, read on 30 November 2026. FactoryJet quotes a fixed price in writing after a short scoping call.',
   },
   {
     category: 'cost',
     question: 'How much does it cost to migrate from Magento to Shopify in the UK?',
-    answer: 'Published UK figures rise with complexity. Webdigita lists £15,000 to £30,000 for a standard Magento 2 store with no custom extensions, £30,000 to £60,000 for Magento with custom extensions and an ERP moving to Shopify Plus, and £60,000 to £150,000 or more for enterprise Adobe Commerce with several stores and B2B. Agora Studio says UK agencies typically quote £15,000 to £60,000. Four things move the figure: the shape of the catalogue, custom extensions, integrations, and how much of the theme is rebuilt.',
+    answer: 'Published UK figures rise with complexity. Webdigita lists £15,000 to £30,000 for a standard Magento 2 store with no custom extensions, £30,000 to £60,000 for Magento with custom extensions and an ERP moving to Shopify Plus, and £60,000 to £150,000 or more for enterprise Adobe Commerce with several stores and B2B. Agora Studio puts a typical UK agency migration at £15,000 to £60,000 (all read 30 November 2026). Four things move the figure: the shape of the catalogue, custom extensions, integrations, and how much of the theme is rebuilt.',
   },
   {
     category: 'cost',
     question: 'Why do UK agencies quote such different prices for the same migration?',
-    answer: 'Because one name covers different amounts of work. On 11 October 2026 we read five UK agencies’ price pages. For a standard Magento move, Big Eye Deers publishes £3,000 to £6,000 and No7 Software publishes £25,000 to £70,000, a gap of about 23 times from the bottom of one to the top of the other. The pages do not all say what is included. No7 Software’s figure names a theme rebuild and core integrations. Ask each bidder to list what is inside the price.',
+    answer: 'Because one name covers different amounts of work. On 30 November 2026 we re-read three UK agencies’ price pages. Agora Studio lists £3,000 to £8,000 for a freelancer doing a basic data move and theme setup, and £60,000 to £150,000 or more for a Shopify Plus partner on an enterprise scope. The bottom of the first and the bottom of the second are 20 times apart (£60,000 divided by £3,000). Ask each bidder to list what is inside the price.',
   },
 
   // ── Data, accounts and passwords ──
@@ -214,9 +246,24 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'Yes, but a spreadsheet will not do it. Shopify’s migration guide gives two routes for past orders, a migration app or its Order API, and no CSV option. Its Plus launch checklist recommends importing the past two to five years, and at least every order still inside your returns window. Orders go in after products and customers so each one links to the right records. Turn off new-order emails to staff first, because every imported order sends one.',
   },
   {
-    category: 'data',
+    category: 'apps',
     question: 'Is there a Shopify migration app, and is it enough on its own?',
-    answer: 'Yes. Store Migration is Shopify’s own free app, and Shopify’s WooCommerce guide says it can import WooCommerce products but is in early access for certain stores. Shopify’s Plus checklist also names the third-party services LitExtension and Cart2Cart, and the Matrixify app for bulk imports. Apps move data. They do not rebuild a theme, custom rules, integrations or the redirect map, and on a store of any size that is most of the project.',
+    answer: 'Yes, several, and none is enough on its own for a store with custom rules. Store Migration is Shopify’s own free app for products and customers. Shopify’s Plus checklist also names LitExtension, Cart2Cart and the Matrixify app. Apps move data. They do not rebuild a theme, custom rules, integrations or the redirect map, and on a store of any size that is most of the project.',
+  },
+  {
+    category: 'apps',
+    question: 'Which is the best Shopify migration app: Store Migration, Matrixify, LitExtension or Cart2Cart?',
+    answer: 'It depends on what you are moving. Store Migration is free and moves products and customers from platforms such as WooCommerce, Wix, Etsy and Square. Matrixify suits repeat bulk imports, including orders, redirects and B2B companies. LitExtension and Cart2Cart are hosted services priced by the number of records moved, each with a free demo. Run a demo on your own data before paying for any of them.',
+  },
+  {
+    category: 'apps',
+    question: 'Can I move one Shopify store to another Shopify store?',
+    answer: 'Yes. Products and customers move by CSV export and import or with Matrixify. The theme can be downloaded as a file and uploaded to the new store, though Shopify says the download leaves out products, pages, menus and images, and a Theme Store theme is licensed to one store. Past orders need an app. Apps, payment settings and redirects are set up again by hand.',
+  },
+  {
+    category: 'apps',
+    question: 'Should I open a Shopify Plus expansion store instead of moving stores?',
+    answer: 'Often, yes. Shopify’s Help Centre says a Plus organisation includes ten stores at no extra cost, one main store and nine expansion stores, used for other regions, product lines or wholesale. Each must match the main brand. If the goal is a new market or a trade store rather than a fresh start, an expansion store avoids a full move. A merger of two different brands is a migration.',
   },
   {
     category: 'data',
@@ -234,6 +281,11 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'seo',
     question: 'Will moving to Shopify hurt my Google rankings?',
     answer: 'Expect some movement while Google re-reads the site. Google’s guide to moving a site warns of temporary ranking swings, and puts the switch to new addresses at a few weeks or more for a medium-sized site. Shopify’s launch checklist says 301 redirects are needed or old links become dead links. Google also says to keep redirects for at least a year. The redirect map is a named deliverable in our projects, and we check it after launch.',
+  },
+  {
+    category: 'seo',
+    question: 'What does a Shopify SEO migration cover?',
+    answer: 'A Shopify SEO migration keeps search traffic through the move. It covers a redirect from every old product, category and content address, page titles and meta descriptions carried across, structured data rebuilt in the theme, the new sitemap sent to Google, and a watch on Search Console for the first weeks. Shopify refuses some addresses, so the map is checked against those first.',
   },
   {
     category: 'seo',
@@ -255,7 +307,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   {
     category: 'platforms',
     question: 'What are the key differences between Magento and Shopify?',
-    answer: 'Two show up in every migration. Products: Adobe says each variation of a configurable product is a separate simple product with its own SKU, while Shopify holds one product with up to 2,048 variants across three options. Trade pricing: Magento uses customer groups and tier prices, while Shopify B2B sets each trade customer up as a company. Adobe also supports each version for a fixed window, so the software itself has to be upgraded on a schedule.',
+    answer: 'Two show up in every migration. Products: Adobe says each variation of a configurable product is a separate simple product with its own SKU, while Shopify holds one product with up to 2,048 variants across three options. Trade pricing: Magento uses customer groups and tier prices, while Shopify B2B sets each trade customer up as a company and prices it through catalogues, with up to 3 active catalogue assignments on Basic, Grow and Advanced and no such limit on Plus. Adobe also supports each version for a fixed window, so the software itself has to be upgraded on a schedule.',
   },
   {
     category: 'platforms',
@@ -419,7 +471,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description:
-      'Moving a UK store to Shopify or Shopify Plus from Magento, Adobe Commerce, WooCommerce, BigCommerce or a custom cart: what moves, what does not, the redirect limits Shopify sets, and UK price ranges from five agencies.',
+      'Moving a UK store to Shopify or Shopify Plus from Magento, Adobe Commerce, WooCommerce, BigCommerce or a custom cart: what moves, what does not, the redirect limits Shopify sets, migration apps compared, and UK price ranges from three agencies.',
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_GB',
@@ -452,8 +504,8 @@ export default function ShopifyMigrationUKPage() {
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  FactoryJet moves UK online stores to Shopify and Shopify Plus from Magento and Adobe Commerce,
-                  WooCommerce, BigCommerce and custom-built carts. We move the products, customers and order
+                  FactoryJet provides Shopify migration services for UK online stores, moving them to Shopify and
+                  Shopify Plus from Magento and Adobe Commerce, WooCommerce, BigCommerce and custom-built carts. We move the products, customers and order
                   history, rebuild the rules your store depends on, reconnect payments and couriers, and match
                   every old address to a new one so Google and your customers land in the right place. Then we
                   stay on and support the store.
@@ -462,7 +514,7 @@ export default function ShopifyMigrationUKPage() {
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
                   <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
-                  <div className="upd">Last updated<br />11 October 2026</div>
+                  <div className="upd">Last updated<br />30 November 2026</div>
                 </div>
 
                 <div className={styles.heroForm} style={{ maxWidth: 560 }}>
@@ -510,12 +562,12 @@ export default function ShopifyMigrationUKPage() {
               <span className="lab">Who can migrate a Magento store to Shopify in the UK, and what does it cost?</span>
               <p>
                 FactoryJet moves UK stores from Magento, Adobe Commerce, WooCommerce, BigCommerce and custom carts
-                to Shopify and Shopify Plus. For a standard Magento move,{' '}
-                <a href={SRC_BIGEYEDEERS} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Big Eye Deers</a>{' '}
-                publishes £3,000 to £6,000 and{' '}
-                <a href={SRC_NO7} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>No7 Software</a>{' '}
-                publishes £25,000 to £70,000, because each includes different work. We quote a fixed price in
-                writing after a short scoping call.
+                to Shopify and Shopify Plus. For a standard Magento 2 move,{' '}
+                <a href={SRC_WEBDIGITA} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Webdigita</a>{' '}
+                listed £15,000 to £30,000 and{' '}
+                <a href={SRC_CHILLI} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Chilli Commerce</a>{' '}
+                listed £15,000 to £35,000 for a medium-sized store (read 30 November 2026). We quote a fixed
+                price in writing after a short scoping call, and show a working demo before you sign.
               </p>
             </div>
             <div className="def mt-6" style={{ maxWidth: 940 }}>
@@ -530,10 +582,11 @@ export default function ShopifyMigrationUKPage() {
               </p>
             </div>
             <p className="lead mt-8" style={{ maxWidth: 920 }}>
-              We wrote this page after reading Shopify’s own migration pages and five UK agencies’ price pages on
-              11 October 2026. Two findings shape the rest of it. Published prices for what these agencies call a
-              standard Magento move differ by a factor of about 23 from the lowest figure to the highest. And
-              Shopify’s redirect tool refuses
+              We wrote this page after reading Shopify’s own migration pages on 11 October 2026, and re-read
+              three UK agencies’ price pages and four migration apps’ pages on 30 November 2026. Two findings
+              shape the rest of it. Agora Studio’s own page puts a freelancer’s basic move at £3,000 to £8,000
+              and a Shopify Plus partner’s enterprise project at £60,000 or more, so one word covers very
+              different jobs. And Shopify’s redirect tool refuses
               several kinds of address, including the /shop/ product addresses that one WooCommerce setting
               produces. Both are set out below with links, so you can check them yourself.
             </p>
@@ -616,13 +669,35 @@ export default function ShopifyMigrationUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 760 }}>
               <span className="eyebrow">Shopify migration service</span>
-              <h2>How a move to Shopify runs, in nine steps</h2>
+              <h2>Shopify migration checklist: the nine steps of a move</h2>
               <p className="lead mt-4">
-                The steps are the same whichever platform you are leaving. Several come straight from Shopify’s
-                own guide and launch checklist, and we say so where they do.
+                A Shopify migration checklist has nine steps: audit the old store, decide what each feature
+                becomes, draw the redirect map, move the data in Shopify’s order, rebuild the theme and rules,
+                reconnect payments, couriers, tax and accounts, test with real orders, switch over, then watch
+                the first weeks. The steps are the same whichever platform you are leaving.
+              </p>
+              <p className="mt-4">
+                Several steps come straight from Shopify’s own guide and launch checklist, and we say so where
+                they do. For a line-by-line version for Plus moves, with field mapping and cutover tasks, read
+                our{' '}
+                <a href={BLOG_CHECKLIST}>Magento to Shopify Plus migration checklist</a>.
               </p>
             </div>
-            <figure className={styles.processFigure} data-process-flow aria-label="How a move to Shopify runs, in nine steps"><ol className={`stack mt-10 ${styles.processFlow}`} style={{ maxWidth: 900 }}>
+            <div className="card card-top-orange mt-8" style={{ maxWidth: 900 }}>
+              <span className="eyebrow">Tick these off before launch</span>
+              <ul className="scope-list num-list mt-4">
+                <li><b>Data.</b> Product, customer and order counts match the old store, with samples checked.</li>
+                <li><b>Redirects.</b> Every old address has a new home, and blocked patterns have a plan.</li>
+                <li><b>Payments.</b> Cards and pay-later options tested with a real order and a refund.</li>
+                <li><b>Tax.</b> VAT settings agreed with your accountant and tested on sample orders.</li>
+                <li><b>Couriers.</b> Labels print and delivery rates match what you charge today.</li>
+                <li><b>Accounts.</b> Orders, refunds and payouts reach Xero or Sage.</li>
+                <li><b>Domain.</b> TTL lowered to 300 about a week before the switch.</li>
+                <li><b>Gift cards.</b> Imported last, after the old store stops taking orders.</li>
+                <li><b>Watch period.</b> Redirects, sitemap and Search Console checked for the first weeks.</li>
+              </ul>
+            </div>
+            <figure className={styles.processFigure} data-process-flow aria-label="Shopify migration checklist: the nine steps of a move"><ol className={`stack mt-10 ${styles.processFlow}`} style={{ maxWidth: 900 }}>
               {MIGRATION_STEPS.map((s) => (
                 <li key={s.n} className="card" style={{ display: 'flex', gap: 18, alignItems: 'flex-start' }}>
                   <span style={{ fontFamily: 'var(--fm)', fontWeight: 700, fontSize: 15, color: '#B23E13', minWidth: 34 }} className={styles.stageMarker}>{s.n}</span>
@@ -655,6 +730,13 @@ export default function ShopifyMigrationUKPage() {
                   <a href={SRC_ADOBE_GROUPS} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Customer groups</a>,
                   which Adobe says control discounts and tax class, become companies and catalogues or custom
                   pricing rules.
+                </p><p className="mt-4">
+                  B2B Magento stores need the most care.{' '}
+                  <a href={SRC_B2B_CATALOGS} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Shopify’s B2B catalogue page</a>{' '}
+                  allows up to 3 active catalogue assignments on Basic, Grow and Advanced, and lifts that limit
+                  on Plus. A Magento store with many customer groups and tier prices therefore often points to
+                  Plus. Quotes, which Magento handles in its B2B module, move to draft orders or an app. Our{' '}
+                  <a href="/uk/shopify-plus-b2b">UK Shopify Plus B2B</a> page covers trade set-up.
                 </p><p className="mt-4">
                   The clock matters too.{' '}
                   <a href={SRC_ADOBE_LIFECYCLE} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Adobe’s lifecycle page</a>,
@@ -711,8 +793,14 @@ export default function ShopifyMigrationUKPage() {
             <div className="col-6040">
               <div>
                 <span className="eyebrow">Redirects and search traffic</span>
-                <h2>Redirects: the limits Shopify sets and the addresses it refuses</h2>
+                <h2>SEO migration and redirects: the limits Shopify sets and the addresses it refuses</h2>
                 <div className="stack mt-6">
+                  <p>
+                    A Shopify SEO migration covers four things: a redirect map from every old address, page
+                    titles and meta descriptions carried across, structured data rebuilt in the new theme, and
+                    a watch on Search Console after launch. Our{' '}
+                    <a href="/uk/shopify-seo">UK Shopify SEO</a> page covers the work that follows.
+                  </p>
                   <p>
                     A redirect tells browsers and Google that a page has moved for good. Shopify’s launch
                     checklist says that without 301 redirects, old links become dead links that confuse
@@ -893,12 +981,13 @@ export default function ShopifyMigrationUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 780 }}>
               <span className="eyebrow">Shopify migration cost UK</span>
-              <h2>What a Shopify migration costs in the UK: published ranges from five agencies</h2>
+              <h2>What a Shopify migration costs in the UK: published ranges from three agencies</h2>
               <p className="lead mt-4">
-                FactoryJet wrote this page and sells this service, so read this section knowing that. The five
+                FactoryJet wrote this page and sells this service, so read this section knowing that. The three
                 firms below are UK agencies that publish figures for a migration project. The numbers are
-                theirs, read on each firm’s own page on 11 October 2026 and ordered from the lowest starting
-                figure to the highest.
+                theirs, re-read on each firm’s own page on 30 November 2026 and ordered from the lowest
+                starting figure to the highest. Two firms we listed before were taken out: one page could not
+                be re-read, and the other no longer publishes figures.
               </p>
             </div>
             <div className={`card mt-8 ${styles.tableBox}`} tabIndex={0} role="region" aria-label="Comparison table" style={{ padding: 0, overflowX: 'auto' }}><table className="cmp-table" data-columns={4}>
@@ -924,10 +1013,10 @@ export default function ShopifyMigrationUKPage() {
             </div>
             <div className="stack mt-8" style={{ maxWidth: 820 }}>
               <p>
-                Read the first row beside the sixth. Both firms describe a standard Magento move. One publishes
-                £3,000 to £6,000 and the other £25,000 to £70,000. The top of the second range is about 23 times
-                the bottom of the first (£70,000 divided by £3,000 is 23.3). Neither figure is wrong. They
-                describe different amounts of work under one name.
+                Read the first row beside the last. Both come from Agora Studio’s own page. A freelancer’s
+                basic move starts at £3,000 and a Shopify Plus partner’s enterprise project starts at £60,000,
+                20 times higher (£60,000 divided by £3,000). Neither figure is wrong. They describe different
+                amounts of work under one name.
               </p>
               <p>
                 Four things explain most of the gap: whether the theme is rebuilt or bought, how many systems
@@ -983,6 +1072,75 @@ export default function ShopifyMigrationUKPage() {
                 <a href="/uk/ecommerce-development">UK ecommerce development</a> pages cover new builds.
               </p>
             </div>
+
+            <div style={{ maxWidth: 780 }} className="mt-10">
+              <h3>Shopify migration apps compared: Store Migration, Matrixify, LitExtension and Cart2Cart</h3>
+              <p className="mt-4">
+                The best migration app is the one that moves your data types from your platform, and you only
+                know that after a test run. Store Migration is free but moves products and customers only.
+                Matrixify, LitExtension and Cart2Cart also move orders. Each was read on its own page on 30
+                November 2026; app prices change, so follow the links before you budget.
+              </p>
+            </div>
+            <div className={`card mt-8 ${styles.tableBox}`} tabIndex={0} role="region" aria-label="Comparison table" style={{ padding: 0, overflowX: 'auto' }}><table className="cmp-table" data-columns={4}>
+                <thead>
+                  <tr>
+                    <th>App or service</th>
+                    <th>What it moves</th>
+                    <th>How it is priced</th>
+                    <th>What it leaves undone</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td className="feat"><a href={SRC_STORE_MIGRATION_APP} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Store Migration</a> (Shopify)</td><td>Products and customers from Square, WooCommerce, Etsy, Wix, Amazon, eBay, Clover and Lightspeed. The listing does not mention orders</td><td>Free</td><td><span className="partial">Orders, redirects, theme, custom rules and connections</span></td></tr>
+                  <tr><td className="feat"><a href={SRC_MATRIXIFY} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Matrixify</a></td><td>Products, customers, B2B companies, orders, redirects, pages and more, by Excel, CSV or Google Sheets. Names Magento, WooCommerce and BigCommerce as sources</td><td>Free plan limited to 10 items of each type per file; paid plans scale by items per file</td><td><span className="partial">Theme, custom rules and connections. You build the files yourself</span></td></tr>
+                  <tr><td className="feat"><a href={SRC_LITEXTENSION} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>LitExtension</a></td><td>Products, customers, orders and blog posts, priced by how many you move</td><td>Automated tool from $19 per project; All-in-One service from $129 per project. SEO URLs and 301 redirects are paid add-ons on the automated tool</td><td><span className="partial">Theme, custom rules and connections</span></td></tr>
+                  <tr><td className="feat"><a href={SRC_CART2CART} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Cart2Cart</a></td><td>Store data between platforms, with a free demo run before the full move</td><td>Depends on the number of records moved, worked out in its estimator. A done-for-you package is also offered</td><td><span className="partial">Theme, custom rules and connections</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="stack mt-8" style={{ maxWidth: 820 }}>
+              <p>
+                LitExtension’s free demo moves up to 20 products, 20 customers and 20 orders, and Cart2Cart
+                also offers a free demo. Run one on your own data and check the result line by line before you
+                pay. If you hire an agency, ask whether it uses one of these tools for the bulk data, how it
+                checks the counts afterwards, and who builds the parts the tool does not touch.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* ═══ 11b. SHOPIFY TO SHOPIFY ═══ */}
+        <section className="sec-lg">
+          <div className="wrap">
+            <div className="col-6040">
+              <div>
+                <span className="eyebrow">Shopify to Shopify migration</span>
+                <h2>Shopify to Shopify moves: store merges, expansion stores and theme rebuilds</h2>
+                <div className="stack mt-6">
+                  <p>
+                    You can move one Shopify store to another. Products and customers go across by CSV file or
+                    with Matrixify, past orders need an app, and the theme can be downloaded and uploaded. Apps,
+                    payment settings, shipping rules and redirects are set up again on the new store. Shopify
+                    has no one-click store copy, so it is planned like any other move.
+                  </p>
+                  <p>
+                    <a href={SRC_THEME_DOWNLOAD} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Shopify’s theme download page</a>{' '}
+                    says a downloaded theme leaves out products, collections, menus, pages, blog posts and
+                    images, and that a theme bought from the Theme Store is licensed only to the store it was
+                    bought for. Check the licence before you copy a theme across.
+                  </p>
+                </div>
+              </div>
+              <div className="card">
+                <span className="eyebrow">Three common store-to-store jobs</span>
+                <ul className="scope-list no-list mt-4">
+                  <li><b>Store merges.</b> Two brands or two old stores folded into one. Product handles clash, customer records overlap and both sets of old addresses need redirects.</li>
+                  <li><b>Expansion stores.</b>{' '}<a href={SRC_EXPANSION} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>Shopify Plus includes ten stores</a>{' '}at no extra cost, one main and nine expansion, for other regions, product lines or wholesale. Each must match the main brand. Opening one is often simpler than moving.</li>
+                  <li><b>Theme rebuilds.</b> Same store, new theme. Nothing migrates, but templates, apps and metafields are rebuilt and tested on an unpublished theme before it goes live. Our <a href="/uk/ecommerce-redesign">UK ecommerce redesign</a> page covers this route.</li>
+                </ul>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -995,7 +1153,8 @@ export default function ShopifyMigrationUKPage() {
                 <h2>How FactoryJet runs a Shopify migration</h2>
                 <div className="stack mt-6">
                   <p>
-                    FactoryJet has been in commerce since 2014 and has served 500+ businesses. We design,
+                    Your Shopify migration experts at FactoryJet have been in commerce since 2014, and the
+                    company has served 500+ businesses, with 97% of projects delivered on time or early. We design,
                     build, migrate and support Shopify and Shopify Plus stores. We also build and support
                     Magento and WooCommerce stores, so our advice on whether to move is not tied to one
                     platform. We work remotely with brands across the UK and hold calls in UK business hours.
@@ -1025,6 +1184,7 @@ export default function ShopifyMigrationUKPage() {
                   <a className="city-pill" href="/uk/shopify-xero-integration">UK Shopify Xero integration</a>
                   <a className="city-pill" href="/replatforming/magento-to-shopify">Magento to Shopify guide</a>
                   <a className="city-pill" href="/blog/shopify-plus-migration-cost-2026">Shopify Plus migration cost</a>
+                  <a className="city-pill" href={BLOG_CHECKLIST}>Migration checklist</a>
                 </div>
               </div>
               <div>

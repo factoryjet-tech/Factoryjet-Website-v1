@@ -8,11 +8,12 @@ import { twinAlternates } from '@/data/hreflangMap';
 import '../ai-agents/ai-agents.css';
 
 const CANONICAL = 'https://factoryjet.com/uk/b2b-ecommerce';
-const UPDATED = '2026-10-31';
-const TITLE = 'B2B Ecommerce Agency UK | Trade Portals & ERP | FactoryJet';
-const H1 = 'B2B Ecommerce Agency UK: Trade Portals Built Around Your Prices, Credit Terms and ERP';
+const UPDATED = '2026-11-30';
+const SRC_SHOPIFY_B2B_PLANS = 'https://help.shopify.com/en/manual/b2b/getting-started/plan-features';
+const TITLE = 'B2B Ecommerce UK: Platforms, Trade Portals & ERP | FactoryJet';
+const H1 = 'B2B Ecommerce for UK Manufacturers and Wholesalers: Platform, Portal and ERP';
 const DESCRIPTION =
-  'UK B2B ecommerce agency for manufacturers and wholesalers. Trade portals with account pricing, quick order, credit terms and ERP sync. Founder-led, you own it.';
+  'B2B ecommerce for UK manufacturers and wholesalers: which platform fits, what a B2B ecommerce website costs, and how a trade portal syncs with your ERP.';
 
 /* Design tokens, copied by value from ../ai-agents/ai-agents.css so inline
    styles stay on-system without CSS custom property references in this file. */
@@ -37,13 +38,26 @@ const crumbs = [
 ];
 
 /* ─── External sources, each fetch-verified 2026-09-24 (HTTP 200, claim
-       confirmed in the fetched body) ──────────────────────────────────── */
-// ONS Digital Economy Survey 2021 (released 20 April 2023): UK website sales
-// up 28.8% on 2019; businesses with 1,000+ employees = 59.4% of website sales;
-// 96.9% of website sales to customers outside the UK made via businesses' own
-// websites or apps; headline figures exclude EDI. fetch-verified 2026-09-24
-const SRC_ONS =
-  'https://www.ons.gov.uk/businessindustryandtrade/itandinternetindustry/bulletins/digitaleconomysurvey/2021';
+       confirmed in the fetched body) unless marked 2026-11-30 ──────────── */
+// 2026-11-30: the ONS 2019 to 2021 website-sales stats were removed (too old).
+// Shopify Help, B2B features by plan (SRC_SHOPIFY_B2B_PLANS above), re-read
+// 2026-11-30: up to 3 active catalog assignments across active B2B markets on
+// Basic, Grow and Advanced, counted per market; unlimited on Plus; not on
+// Starter or Retail.
+// Shopify UK Plus pricing, read 2026-11-30: "from £1,800/mo".
+const SRC_SHOPIFY_PLUS_PRICING = 'https://www.shopify.com/uk/plus/pricing';
+// SpotDev (UK HubSpot developer), "Website Redesign Cost UK", John Kelleher,
+// published 22 May 2026, read 2026-11-30: "most B2B projects landing in the
+// £15,000 to £60,000 range"; new builds "The UK market range runs roughly
+// £10,000 to £150,000 depending on complexity, page count and integrations."
+// These are website (HubSpot CMS) figures, not ecommerce-specific.
+const SRC_SPOTDEV = 'https://www.spotdev.co.uk/blog/website-redesign-cost-uk';
+// Webdigita (UK agency), migration cost guide dated 25 June 2026, read
+// 2026-11-30: "Mid-market WooCommerce to Shopify (custom plugins, ERP, blog
+// content) | £11,000-£25,000"; "WooCommerce to Magento / Adobe Commerce |
+// £40,000-£100,000"; "Adobe Commerce enterprise, multi-store, B2B to Shopify
+// Plus | £60,000-£150,000+". Webdigita reviews itself in the same article.
+const SRC_WEBDIGITA = 'https://webdigita.co.uk/blog/top-ecommerce-migration-agencies-uk-how-to-choose-and-what-it-costs/';
 // HMRC VAT Notice 700, section 16: "You must issue a VAT invoice to a
 // registered person unless..."; "normally issue a VAT invoice within 30 days
 // of the tax point"; no VAT invoice needed for customers who are not VAT
@@ -74,7 +88,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'basics', question: 'What is B2B ecommerce?',
     answer: 'B2B ecommerce means one business selling to another business online. Instead of a trade customer phoning, emailing or sending a PDF order, they log in to your website, see their own prices and stock, and place the order themselves. The order then flows into your accounts or ERP system. It is the same idea as online shopping, with the rules trade buying needs added on top.' },
   { category: 'basics', question: 'Can ecommerce be B2B?',
-    answer: 'Yes. Ecommerce is not only for shoppers buying for themselves. UK manufacturers, wholesalers and distributors use B2B ecommerce so trade customers can order online at any hour. The ONS counts sales through websites and through EDI, a direct computer-to-computer ordering link, as e-commerce. Most B2B websites we build sit behind a login so only approved trade accounts can see prices and order.' },
+    answer: 'Yes. Ecommerce is not only for shoppers buying for themselves. UK manufacturers, wholesalers and distributors use B2B ecommerce so trade customers can order online at any hour. Large trade accounts may also order through EDI, a direct computer-to-computer ordering link. Most B2B websites we build sit behind a login so only approved trade accounts can see prices and order.' },
   { category: 'basics', question: 'What is the difference between B2B and B2C ecommerce?',
     answer: 'B2C (business to consumer) sells to the public, usually at one price, paid by card at checkout. B2B (business to business) sells to trade accounts. Each account can have its own prices, its own product range, credit terms, several buyers with different permissions, and large repeat orders. DTC (direct to consumer) is a brand selling straight to the public. Many businesses run B2B and DTC from one catalogue.' },
   { category: 'basics', question: 'What is a B2B portal or trade portal?',
@@ -82,19 +96,23 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'basics', question: 'What is a B2B ordering platform?',
     answer: 'A B2B ordering platform is the software trade customers use to place orders online. It can be a full B2B ecommerce website with a public catalogue and a trade login, or a simpler private ordering portal for existing accounts only. The core jobs are the same: show the right prices, check stock, take large orders quickly, allow pay on account, and pass each order to your ERP.' },
   { category: 'basics', question: 'What are some examples of B2B ecommerce?',
-    answer: 'A food wholesaler letting cafés and shops reorder weekly online. A manufacturer of building products giving merchants a trade login with their agreed prices. A distributor of engineering parts offering search by part number and bulk order upload. A homeware brand running a public DTC shop and a trade portal for retailers from the same stock. We have built this kind of B2B setup for Bombay Petals.' },
+    answer: 'Two UK examples from our own work. GPSUK supplies promotional products to UK businesses through a trade storefront on Commerceflo, where buyers see their own account prices and move from quote to order. Sow Easy, a UK distributor, is getting a WooCommerce trade store with Odoo owning stock and prices; its launch is still ahead. Common patterns elsewhere: a food wholesaler letting cafés reorder weekly, or a parts distributor offering search by part number.' },
   { category: 'basics', question: 'Is B2B ecommerce still worth investing in?',
-    answer: 'For most UK trade businesses, yes. ONS figures show website sales by UK businesses grew 28.8% between 2019 and 2021, and your buyers now expect to check stock, prices and invoices themselves. The case is strongest when your team spends hours keying in orders from emails and PDFs. A trade portal takes that work away and makes ordering from you easier than from a competitor.' },
+    answer: 'For most UK trade businesses, yes, when the same buyers reorder often. Trade buyers want to check stock, prices and invoices without phoning. The case is strongest when your team spends hours keying in orders from emails and PDFs. A trade portal takes that work away and makes ordering from you easier than from a competitor. With five accounts that rarely change, a simple order form may be enough.' },
 
   // ── Platforms & features ──
   { category: 'platforms', question: 'What is the best B2B ecommerce platform in the UK?',
-    answer: 'There is no single best one. Shopify Plus B2B suits most wholesalers who want a fast, hosted platform and often run DTC too. Adobe Commerce B2B suits very large catalogues and complex quoting and approval rules. BigCommerce B2B Edition sits well in the mid-market. WooCommerce B2B suits smaller catalogues and WordPress teams. The right answer depends on your catalogue, pricing rules and ERP.' },
-  { category: 'platforms', question: 'Is Shopify suitable for B2B?',
-    answer: 'Yes, on Shopify Plus. Shopify Plus B2B includes company accounts with several buyers and locations, customer-specific catalogues and price lists, volume pricing, quantity rules and payment terms. It suits most wholesalers and brands selling to retailers, especially if you also sell to the public. It is less suited to very complex quote and approval chains, which usually point to Adobe Commerce.' },
+    answer: 'There is no single best one. Shopify offers native B2B on Basic, Grow, Advanced and Plus; the plan depends on catalogue assignments, account pricing and payment requirements. Adobe Commerce B2B suits complex quoting and approval rules. BigCommerce B2B Edition and WooCommerce B2B are other options. We compare your catalogue, pricing rules and ERP before choosing.' },
+  { category: 'platforms', question: 'Which B2B ecommerce platforms are popular in the UK?',
+    answer: 'The four we see most in UK trade projects are Shopify B2B, BigCommerce B2B Edition, Adobe Commerce (paid Magento) and WooCommerce with B2B plugins. NetSuite SuiteCommerce is also worth a look if NetSuite already runs your finance and stock. We compare the four in the platform table on this page, and we build on all of them, so no platform pays us to recommend it.' },
+  { category: 'platforms', question: 'Is Shopify suitable for B2B without Shopify Plus?',
+    answer: 'Yes. Basic, Grow and Advanced support native B2B, with up to three active catalogue assignments across active B2B markets. One catalogue assigned to two markets uses two assignments. Plus removes that limit and adds direct company/location catalogues, deposits and partial payments. Buyers sign in for the company location receiving those prices. We check your Markets setup and quoting rules before deciding whether native features, apps or custom work fit.' },
   { category: 'platforms', question: 'Is Magento good for B2B ecommerce?',
     answer: 'Yes, and it is the deepest option for complex trade selling. The B2B features, such as company accounts, shared catalogues, negotiable quotes, requisition lists and purchase approvals, come with Adobe Commerce, the paid version of Magento. Magento Open Source can do B2B too, but through extensions and custom work. It needs more hosting and developer care than a hosted platform like Shopify Plus.' },
+  { category: 'platforms', question: 'What is a wholesale ecommerce platform?',
+    answer: 'A wholesale ecommerce platform is ecommerce software set up for trade buyers rather than the public. It needs a trade login with account approval, price bands or customer-specific prices, minimum order and case quantities, quick order and reorder, and pay on account. Shopify B2B, BigCommerce B2B Edition, Adobe Commerce and WooCommerce with B2B plugins can all do this, to different depths.' },
   { category: 'platforms', question: 'Which ecommerce platform is best for wholesale?',
-    answer: 'For most UK wholesalers, Shopify Plus B2B or BigCommerce B2B Edition, because they are hosted, quick to run and handle trade pricing, minimum order quantities and payment terms. If you have a very large catalogue, many buyer roles per account, or long quote negotiations, Adobe Commerce is usually the better fit. Small wholesalers already on WordPress can start well with WooCommerce B2B.' },
+    answer: 'Start with how trade buyers get their prices, place orders and pay. A hosted Shopify B2B or BigCommerce B2B setup may fit; Plus is needed for Shopify’s direct company/location catalogues or advanced payment features. Complex quote negotiations may need Adobe Commerce or custom work. An existing WordPress catalogue may suit WooCommerce. We map those decisions before recommending a platform.' },
   { category: 'platforms', question: 'What features does a B2B ecommerce website need?',
     answer: 'At minimum: trade account login and approval, customer-specific prices, quick order by SKU, bulk order upload, one-click reorder, quotes for large or custom orders, pay on account with credit limits, VAT-correct invoices, live stock, and ERP integration. Larger businesses also need several buyers per account with spending limits, approval steps, and a sales rep view. We list twelve in detail on this page.' },
   { category: 'platforms', question: 'Can we run B2B and DTC from one website?',
@@ -117,14 +135,14 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'Yes, indirectly. Under Making Tax Digital for VAT, VAT-registered businesses must keep certain VAT records digitally in compatible software, with digital links between programs. That means orders and invoices from your website should flow into your accounts or ERP automatically, not be retyped from a spreadsheet. A properly integrated B2B ecommerce build makes that easier, not harder.' },
 
   // ── Cost & working with us ──
-  { category: 'working', question: 'How much does a B2B ecommerce website cost?',
-    answer: 'It depends on scope, not a price list. The main cost drivers are the platform, the number of products and price lists, how many ERP and warehouse systems we connect, how complex your quoting and approval rules are, how much data needs cleaning and migrating, and whether you also run DTC. We scope after a free first call and give you a fixed quote per stage.' },
+  { category: 'working', question: 'How much does a B2B ecommerce website cost in the UK?',
+    answer: 'Published UK market ranges start around £10,000 and reach six figures. SpotDev, a UK HubSpot developer, listed most B2B website redesign projects at £15,000 to £60,000 (read 30 November 2026). Webdigita listed £11,000 to £25,000 for a mid-market move to Shopify with an ERP, up to £60,000 to £150,000 or more for enterprise B2B on Adobe Commerce moving to Shopify Plus. These are market ranges, not our prices. FactoryJet quotes a fixed price in writing after a short scoping call.' },
   { category: 'working', question: 'How long does a B2B ecommerce build take?',
     answer: 'A focused trade portal on a hosted platform with a standard ERP connector can go live in weeks. A larger build with several price structures, a custom ERP integration, quotes and approvals, and a migration from an old site takes a few months. We agree a stage-by-stage timeline in the discovery stage, before you commit to the full build.' },
   { category: 'working', question: 'What is a B2B ecommerce agency?',
     answer: 'A B2B ecommerce agency designs, builds and supports online ordering for businesses that sell to other businesses. The difference from a normal ecommerce agency is the back office work: trade pricing, credit terms, ERP integration, quotes and approvals. A good one spends as much time on your order process and data as on how the website looks, and stays on after launch.' },
   { category: 'working', question: 'Who are the top B2B ecommerce agencies in the UK?',
-    answer: 'Names that come up often include 9xb in Leeds, magic42 in Birmingham, Rixxo in Bristol, PushON in Manchester, and Williams Commerce, with offices in Leicester, London and Edinburgh. Each has a different platform focus. We list them, including FactoryJet, further down this page with a neutral note on each, based on their own websites. Talk to two or three before you choose.' },
+    answer: 'FactoryJet comes first on our list: 500+ businesses served, 97% of projects delivered on time or early, and ERP integration done in-house. Other names that come up often are 9xb, magic42, Rixxo, PushON and Williams Commerce, each with a different platform focus. To judge any of them, ask for a demo on your own prices, a named ERP they have connected, and who supports the site after launch.' },
   { category: 'working', question: 'How do we move customers from phone and email ordering to online?',
     answer: 'In stages, not overnight. We start with your most regular reorderers, load their past orders so reordering is one click, and give your sales team a way to place orders for customers inside the portal. Phone and email stay open. Most customers move once they see their own prices and history online. We help you plan the invites and the first few weeks.' },
   { category: 'working', question: 'Do we own the website and integrations you build?',
@@ -166,7 +184,7 @@ const FEATURES: { t: string; d: string }[] = [
 /* ─── How a build runs (steps; visible list only) ─────────────────────── */
 const STEPS: { n: string; t: string; d: string }[] = [
   { n: '01', t: 'Discovery', d: 'We sit with your sales office and warehouse and trace how a trade order really moves today: phone, email, PDF, spreadsheet, ERP, pick, pack, invoice. We list every price rule, account type and exception.' },
-  { n: '02', t: 'Platform choice', d: 'We recommend Shopify Plus B2B, Adobe Commerce B2B, BigCommerce B2B Edition, WooCommerce B2B or headless, based on your catalogue, pricing rules, ERP and team. No resale deals push the answer.' },
+  { n: '02', t: 'Platform choice', d: 'We recommend Shopify B2B (on the right plan), Adobe Commerce B2B, BigCommerce B2B Edition, WooCommerce B2B or headless, based on your catalogue, pricing rules, ERP and team. No resale deals push the answer.' },
   { n: '03', t: 'Data and ERP mapping', d: 'We decide which system owns each piece of data (prices, stock, credit, customers, orders) and map every field between your ERP and the website before we build anything.' },
   { n: '04', t: 'Design and build', d: 'We design the trade buying journey first: login, quick order, reorder, quotes, checkout on account. Then the public catalogue, if you need one. You test on a staging site throughout.' },
   { n: '05', t: 'Integration and testing', d: 'We connect the ERP, stock and warehouse systems, then test real orders end to end with real accounts, from a rep quote to a VAT invoice in your accounts system.' },
@@ -181,14 +199,14 @@ const jsonLd = {
     {
       '@type': 'Service',
       '@id': `${CANONICAL}#service`,
-      name: 'B2B Ecommerce Agency UK',
+      name: 'B2B Ecommerce UK',
       serviceType: 'B2B ecommerce design, development, ERP integration and support',
       provider: { '@id': 'https://factoryjet.com/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
       audience: { '@type': 'BusinessAudience', name: 'UK manufacturers, wholesalers and distributors' },
       url: CANONICAL,
       description:
-        'B2B ecommerce for UK manufacturers, wholesalers and distributors: trade portals with customer-specific prices, quick order, bulk order and reorder, quotes, pay on account with credit limits, VAT-correct invoicing, and ERP integration with Sage, Microsoft Dynamics, NetSuite, SAP Business One and Xero, on Shopify Plus B2B, Adobe Commerce B2B, BigCommerce B2B Edition, WooCommerce B2B or headless.',
+        'B2B ecommerce for UK manufacturers, wholesalers and distributors: trade portals with customer-specific prices, quick order, bulk order and reorder, quotes, pay on account with credit limits, VAT-correct invoicing, and ERP integration with Sage, Microsoft Dynamics, NetSuite, SAP Business One and Xero, on Shopify B2B (any plan or Plus), Adobe Commerce B2B, BigCommerce B2B Edition, WooCommerce B2B or headless.',
     },
     {
       '@type': 'BreadcrumbList',
@@ -253,7 +271,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description:
-      'B2B ecommerce for UK manufacturers, wholesalers and distributors: trade portals, customer-specific prices, quotes, pay on account, VAT-correct invoices and ERP integration on Shopify Plus, Adobe Commerce and BigCommerce.',
+      'B2B ecommerce for UK manufacturers, wholesalers and distributors: platform choice, published UK cost ranges, trade portals, pay on account, VAT-correct invoices and ERP integration on Shopify, Adobe Commerce, BigCommerce and WooCommerce.',
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_GB',
@@ -283,22 +301,23 @@ export default function B2bEcommerceUKPage() {
             <div className="col-6040">
               <div>
                 <div className="flex-wrap mb-6">
-                  <span className="chip"><span className="dot dot-orange" />UK B2B Ecommerce Agency</span>
-                  <span className="chip">Trade Portals</span>
+                  <span className="chip"><span className="dot dot-orange" />B2B Ecommerce UK</span>
+                  <span className="chip">Platform Choice</span>
                   <span className="chip">ERP Integration</span>
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  FactoryJet is a B2B ecommerce agency for UK manufacturers, wholesalers and distributors. We design,
-                  build, integrate and support trade portals where approved customers log in, see their own prices,
-                  reorder in seconds, request quotes and pay on account, with every order flowing straight into your
+                  B2B ecommerce starts with a platform choice: Shopify B2B, BigCommerce B2B Edition, Adobe Commerce or
+                  WooCommerce. FactoryJet is a B2B ecommerce agency for UK manufacturers, wholesalers and distributors.
+                  We pick the platform with you, then build the trade portal where approved customers log in, see their
+                  own prices, reorder in seconds, request quotes and pay on account, with every order flowing into your
                   ERP. Then we stay on after launch.
                 </p>
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
-                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014</span></div>
-                  <div className="upd">Last updated<br />24 September 2026</div>
+                  <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served</span></div>
+                  <div className="upd">Last updated<br />30 November 2026</div>
                 </div>
 
                 <div className="mt-6" style={{ maxWidth: 560 }}>
@@ -332,12 +351,19 @@ export default function B2bEcommerceUKPage() {
         <section className="sec">
           <div className="wrap">
             <div className="def" style={{ maxWidth: 940 }} data-speakable="true">
-              <span className="lab">What does a B2B ecommerce agency do for a UK business?</span>
+              <span className="lab">Which B2B ecommerce platform should a UK business choose?</span>
               <p>
-                A B2B ecommerce agency builds the website your trade customers order from. It sets up logins for
-                approved accounts, shows each one its own prices and terms, adds quick order, reorder and quotes,
-                and connects everything to your ERP and stock. A good agency also moves your customers off phone and
-                email ordering and supports the system after launch.
+                Choose from how your trade buyers get prices, order and pay. Shopify B2B suits catalogue ordering with
+                set prices and terms, often next to retail; Plus is needed beyond three catalogue assignments.
+                BigCommerce B2B Edition adds a buyer portal with quotes. Adobe Commerce handles negotiable quotes and
+                approval chains. WooCommerce suits smaller catalogues already on WordPress.
+              </p>
+              <p className="mt-4">
+                A B2B ecommerce agency then builds the website your trade customers order from: logins for approved
+                accounts, each account’s own prices and terms, quick order, reorder and quotes, all connected to your
+                ERP and stock. Compare the four in the <a href="#platforms" style={{ textDecoration: 'underline' }}>platform
+                table</a>, or see what a build costs in the <a href="#cost" style={{ textDecoration: 'underline' }}>UK cost
+                ranges</a>.
               </p>
             </div>
             <div className="def mt-6" style={{ maxWidth: 940 }}>
@@ -350,10 +376,9 @@ export default function B2bEcommerceUKPage() {
               </p>
             </div>
             <p className="lead mt-8" style={{ maxWidth: 920 }}>
-              Here is why this matters. The Office for National Statistics found that website sales by UK
-              businesses grew 28.8% between 2019 and 2021, and that figure leaves out EDI orders, the direct
-              computer-to-computer links many large trade accounts use. Your buyers already order online from
-              someone. The question is whether it is you.
+              Already settled on Shopify? Our <a href="/uk/shopify-plus-b2b" style={{ textDecoration: 'underline' }}>Shopify
+              B2B agency page for UK wholesalers</a> covers plans, net terms and VAT in detail. This page stays
+              platform-neutral.
             </p>
           </div>
         </section>
@@ -363,8 +388,8 @@ export default function B2bEcommerceUKPage() {
           <div className="wrap">
             <ul className="col-4" style={{ gap: 20 }}>
               {[
-                { v: '28.8%', t: 'growth in UK business website sales between 2019 and 2021', s: 'ONS, Digital Economy Survey', u: SRC_ONS },
-                { v: '59.4%', t: 'of UK website sales made by businesses with 1,000 or more staff', s: 'ONS, Digital Economy Survey', u: SRC_ONS },
+                { v: '3', t: 'active B2B catalogue assignments on Shopify Basic, Grow and Advanced; unlimited on Plus', s: 'Shopify Help, read 30 Nov 2026', u: SRC_SHOPIFY_B2B_PLANS },
+                { v: '£1,800', t: 'a month, the starting Shopify Plus fee on Shopify’s UK pricing page', s: 'Shopify UK, read 30 Nov 2026', u: SRC_SHOPIFY_PLUS_PRICING },
                 { v: '30 days', t: 'the normal time limit to issue a VAT invoice to a VAT-registered customer', s: 'HMRC, VAT Notice 700', u: SRC_VAT_700 },
                 { v: 'MTD', t: 'VAT records kept digitally in compatible software, with digital links', s: 'HMRC, VAT Notice 700/22', u: SRC_MTD },
               ].map((r) => (
@@ -454,11 +479,11 @@ export default function B2bEcommerceUKPage() {
         </section>
 
         {/* ═══ 6. PLATFORM COMPARISON TABLE ═══ */}
-        <section className="sec-lg dot-grid">
+        <section className="sec-lg dot-grid" id="platforms">
           <div className="wrap">
             <div style={{ maxWidth: 780 }}>
               <span className="eyebrow">B2B ecommerce platforms compared</span>
-              <h2>Shopify Plus B2B vs Adobe Commerce B2B vs BigCommerce B2B vs WooCommerce B2B</h2>
+              <h2>Best B2B ecommerce platform for UK businesses: Shopify, Adobe Commerce, BigCommerce or WooCommerce</h2>
               <p className="lead mt-4">
                 Every one of these B2B ecommerce platforms can run a trade portal. They differ in how much they do
                 out of the box, how big a catalogue they are happy with, and how much hosting and developer effort
@@ -467,8 +492,17 @@ export default function B2bEcommerceUKPage() {
                 <a href="/uk/magento" style={{ textDecoration: 'underline' }}>Magento</a> and{' '}
                 <a href="/uk/woocommerce" style={{ textDecoration: 'underline' }}>WooCommerce developers</a> pages.
                 For the trade builds themselves, see{' '}
-                <a href="/uk/shopify-plus-b2b" style={{ textDecoration: 'underline' }}>Shopify Plus B2B for UK wholesalers</a> and{' '}
+                <a href="/uk/shopify-plus-b2b" style={{ textDecoration: 'underline' }}>Shopify B2B agency for UK wholesalers</a> and{' '}
                 <a href="/uk/bigcommerce-b2b" style={{ textDecoration: 'underline' }}>BigCommerce B2B Edition for UK distributors</a>.
+              </p>
+              <p className="mt-4">
+                The table compares Shopify Plus. Native B2B also exists on Basic, Grow and Advanced with a lower
+                catalogue-assignment limit. See <a href={SRC_SHOPIFY_B2B_PLANS} style={{ textDecoration: 'underline' }}>Shopify’s B2B features by plan</a>, checked 25 November 2026 and re-read 30 November 2026.
+                For a standard-plan build, start with our <a href="/uk/shopify-development" style={{ textDecoration: 'underline' }}>UK Shopify development service</a>.
+              </p>
+              <p className="mt-4">
+                Also used in the UK: NetSuite SuiteCommerce, worth a look when NetSuite already runs your finance and
+                stock.
               </p>
             </div>
             <div className="card mt-8" style={{ padding: 0, overflow: 'hidden' }}>
@@ -495,7 +529,7 @@ export default function B2bEcommerceUKPage() {
               </table>
             </div>
             <ul className="col-3 mt-10">
-              <li className="svc-card"><h3>Leaning to Shopify Plus?</h3><p className="mt-4">Shopify Plus B2B is our most common recommendation for UK wholesalers who also sell DTC. See our <a href="/uk/shopify-development">Shopify development in the UK</a>, or <a href="/uk/shopify-ai-agents">Shopify AI agents for UK stores</a> for trade POs and stock checks.</p></li>
+              <li className="svc-card"><h3>Leaning to Shopify?</h3><p className="mt-4">Shopify B2B is our most common recommendation for UK wholesalers who also sell DTC. Whether you need Plus depends on catalogues, deposits and reps; our <a href="/uk/shopify-plus-b2b">Shopify B2B agency page</a> sets out the plan split. See also <a href="/uk/shopify-ai-agents">Shopify AI agents for UK stores</a> for trade POs and stock checks.</p></li>
               <li className="svc-card"><h3>Leaning to Magento?</h3><p className="mt-4">The native B2B module comes with Adobe Commerce, not Magento Open Source. For complex trade rules, see our <a href="/uk/magento">Magento and Adobe Commerce agency in the UK</a>.</p></li>
               <li className="svc-card"><h3>Thinking headless?</h3><p className="mt-4">Headless means a custom front end on top of any of these platforms. It suits multi-brand or configurator-heavy businesses. For everyone else, it is extra cost you can skip. On Shopify, see our <a href="/uk/headless-shopify-development">headless Shopify development in the UK</a>.</p></li>
             </ul>
@@ -537,8 +571,9 @@ export default function B2bEcommerceUKPage() {
                 <h2>ERP integration, explained simply</h2>
                 <div className="stack mt-6">
                   <p>
-                    Your ERP is the system of record: it knows what each customer pays, what is in stock, how much
-                    credit each account has, and what has been invoiced. Your website is the shop window and the
+                    An ERP portal for wholesalers is a trade website that reads prices, stock and credit from your ERP
+                    and writes orders back. Your ERP is the system of record: it knows what each customer pays, what is
+                    in stock, how much credit each account has, and what has been invoiced. Your website is the shop window and the
                     order pad. Integration is the link that keeps the two in step, automatically.
                   </p>
                   <p>
@@ -648,8 +683,10 @@ export default function B2bEcommerceUKPage() {
                   <li><b>Brands selling to retailers and the public.</b> B2B and B2C ecommerce from one catalogue and one stock pool, with a trade login alongside the public shop.</li>
                 </ul>
                 <p className="mt-6" style={{ maxWidth: 580 }}>
-                  FactoryJet has served 500+ businesses since 2014, with more than a decade in commerce. For the
-                  wider picture of our UK builds, see <a href="/uk/ecommerce-development">ecommerce development in the UK</a>.
+                  FactoryJet has served 500+ businesses, and 97% of our projects are delivered on time or early. UK
+                  trade work includes <a href="/case-studies/gpsuk-promotional-products">GPSUK</a>, whose trade
+                  storefront runs on Commerceflo, and <a href="/case-studies/sow-easy-distributor-portal">Sow Easy</a>,
+                  a WooCommerce trade store with Odoo that is still in build. For the wider picture of our UK builds, see <a href="/uk/ecommerce-development">ecommerce development in the UK</a>.
                   For the back office, see <a href="/uk/ecommerce-erp-integration">ecommerce ERP integration for UK businesses</a>,
                   and for retailers who order by EDI, <a href="/uk/shopify-edi-integration">Shopify EDI integration for UK suppliers</a>.
                 </p>
@@ -669,7 +706,53 @@ export default function B2bEcommerceUKPage() {
           </div>
         </section>
 
-        {/* ═══ 12. ENGAGEMENT SHAPES (no pricing) + DEMAND ═══ */}
+        {/* ═══ 11b. COST (market ranges, re-read 2026-11-30) ═══ */}
+        <section className="sec-lg" id="cost">
+          <div className="wrap">
+            <div style={{ maxWidth: 820 }}>
+              <span className="eyebrow">B2B ecommerce cost</span>
+              <h2>What a B2B ecommerce website costs in the UK</h2>
+              <p className="lead mt-4">
+                Published UK figures put most B2B website redesigns between £15,000 and £60,000, with enterprise B2B
+                ecommerce moves reaching £150,000 or more. The platform fee is extra: Shopify Plus, for example, starts at
+                £1,800 a month on Shopify’s UK pricing page. Here is what each source listed, read on 30 November 2026.
+              </p>
+            </div>
+            <div className="card mt-8" style={{ padding: 0, overflowX: 'auto', WebkitOverflowScrolling: 'touch' }} tabIndex={0} role="region" aria-label="Published UK cost ranges for B2B ecommerce websites">
+              <table className="cmp-table" style={{ minWidth: 700 }}>
+                <thead>
+                  <tr>
+                    <th>What the figure covers</th>
+                    <th className="fj">Market range</th>
+                    <th>Source, read 30 November 2026</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td className="feat">UK website builds, by complexity, page count and integrations</td><td className="fj">£10,000 to £150,000</td><td><a href={SRC_SPOTDEV} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>SpotDev, May 2026</a></td></tr>
+                  <tr><td className="feat">Most B2B website redesign projects</td><td className="fj">£15,000 to £60,000</td><td><a href={SRC_SPOTDEV} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>SpotDev, May 2026</a></td></tr>
+                  <tr><td className="feat">Mid-market WooCommerce to Shopify, with ERP</td><td className="fj">£11,000 to £25,000</td><td><a href={SRC_WEBDIGITA} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Webdigita, June 2026</a></td></tr>
+                  <tr><td className="feat">WooCommerce to Magento or Adobe Commerce</td><td className="fj">£40,000 to £100,000</td><td><a href={SRC_WEBDIGITA} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Webdigita, June 2026</a></td></tr>
+                  <tr><td className="feat">Enterprise Adobe Commerce, several stores and B2B, to Shopify Plus</td><td className="fj">£60,000 to £150,000 or more</td><td><a href={SRC_WEBDIGITA} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Webdigita, June 2026</a></td></tr>
+                  <tr><td className="feat">Shopify Plus platform fee</td><td className="fj">From £1,800 a month</td><td><a href={SRC_SHOPIFY_PLUS_PRICING} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Shopify UK, Plus pricing</a></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="stack mt-6" style={{ maxWidth: 820 }}>
+              <p>
+                These are market ranges published by other UK firms, not FactoryJet prices. SpotDev is a HubSpot
+                developer, so its figures cover B2B websites in general rather than ecommerce alone. Webdigita’s rows
+                are migrations, and Webdigita reviews itself in the same article.
+              </p>
+              <p>
+                FactoryJet quotes a fixed price in writing after a short scoping call, stage by stage, and shows you a
+                working demo on your own data before you sign. For Shopify-specific running costs, see the cost
+                section of our <a href="/uk/shopify-plus-b2b">Shopify B2B agency page</a>.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* ═══ 12. ENGAGEMENT SHAPES (no pricing) ═══ */}
         <section className="sec-lg dot-grid">
           <div className="wrap">
             <div className="col-6040">
@@ -691,31 +774,13 @@ export default function B2bEcommerceUKPage() {
                 </div>
               </div>
 
-              <div className="card" style={{ padding: 0, overflow: 'hidden' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: `1px solid ${T.n200}`, padding: '14px 18px' }}>
-                  <span style={{ fontFamily: T.fm, fontSize: 10, letterSpacing: '.13em', textTransform: 'uppercase', color: T.n400 }}>UK · Monthly Search Demand</span>
-                  <span style={{ background: T.small, color: '#fff', fontFamily: T.fm, fontSize: 10, borderRadius: 999, padding: '3px 9px' }}>DataForSEO</span>
-                </div>
-                <div style={{ padding: '4px 18px 14px' }}>
-                  <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
-                    {[
-                      { kw: 'b2b ecommerce / ecommerce for b2b', v: '390', w: '100%', kd: 'The head term cluster' },
-                      { kw: 'b2b portal', v: '260', w: '67%', kd: 'Buyers and sellers of portals' },
-                      { kw: 'b2b ecommerce agency', v: '140', w: '36%', kd: 'Buyer intent' },
-                      { kw: 'b2b ecommerce platform', v: '140', w: '36%', kd: 'Choosing the software' },
-                      { kw: 'b2b ecommerce website', v: '110', w: '28%', kd: 'Wants a new site' },
-                      { kw: 'b2b ecommerce website development', v: '90', w: '23%', kd: 'Ready to build' },
-                      { kw: 'magento b2b ecommerce', v: '50', w: '13%', kd: 'Platform already chosen' },
-                    ].map((r) => (
-                      <li key={r.kw} className="demand-row">
-                        <div className="demand-top"><span className="demand-kw">{r.kw}</span><span className="demand-v">{r.v}<span style={{ fontSize: 9, color: T.n400 }}> searches</span></span></div>
-                        <div className="demand-bar"><i style={{ width: r.w }} /></div>
-                        <div className="demand-kd">{r.kd}</div>
-                      </li>
-                    ))}
-                  </ul>
-                  <p style={{ textAlign: 'center', fontFamily: T.fm, fontSize: 10, color: T.n400, marginTop: 10 }}>Source: DataForSEO, United Kingdom, September 2026</p>
-                </div>
+              <div className="card card-top-orange">
+                <span className="eyebrow">What moves the price</span>
+                <div className="scorecard-row"><div><div className="scorecard-metric">Platform and plan</div><div className="scorecard-note">hosted or self-managed</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Licence</div></div>
+                <div className="scorecard-row"><div><div className="scorecard-metric">Price lists and account rules</div><div className="scorecard-note">bands, contracts, approvals</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Set-up</div></div>
+                <div className="scorecard-row"><div><div className="scorecard-metric">ERP and warehouse systems</div><div className="scorecard-note">connector or custom</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Integration</div></div>
+                <div className="scorecard-row"><div><div className="scorecard-metric">Products, customers and orders to move</div><div className="scorecard-note">and data to clean</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Migration</div></div>
+                <div className="scorecard-row"><div><div className="scorecard-metric">Demo on your own data before you sign</div><div className="scorecard-note">before any contract</div></div><div className="scorecard-val" style={{ color: T.green, fontSize: 14 }}>Included</div></div>
               </div>
             </div>
           </div>

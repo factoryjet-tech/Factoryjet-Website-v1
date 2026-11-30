@@ -5,7 +5,7 @@ import { CANONICAL, CRUMBS } from "./seoData";
 export const metadata: Metadata = {
   title: "SEO Agency Sheffield | Local SEO and Web Design | FactoryJet",
   description:
-    "Sheffield SEO agency for local search, technical SEO and fast websites. Map pack work, Sheffield area pages, monthly reporting and no lock-in contracts.",
+    "SEO agency and web design for Sheffield and South Yorkshire firms. Technical fixes, Google Business Profile, area pages and fast sites. Fixed price, demo first.",
   keywords: [
     "seo agency sheffield",
     "seo sheffield",
@@ -13,6 +13,8 @@ export const metadata: Metadata = {
     "seo company sheffield",
     "web design sheffield",
     "website design sheffield",
+    "technical seo agency sheffield",
+    "ai seo agency sheffield",
   ],
   alternates: {
     canonical: CANONICAL,

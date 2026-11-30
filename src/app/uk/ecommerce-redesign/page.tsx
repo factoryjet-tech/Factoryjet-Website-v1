@@ -11,9 +11,9 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/ecommerce-redesign';
 const PUBLISHED = '2026-10-29';
-const UPDATED = '2026-10-31';
-const TITLE = 'Ecommerce Website Redesign Services UK | FactoryJet';
-const H1 = 'Ecommerce Website Redesign for UK Stores That Already Sell';
+const UPDATED = '2026-11-30';
+const TITLE = 'Ecommerce Website Redesign UK: Process, Cost & SEO | FactoryJet';
+const H1 = 'Ecommerce Website Redesign for UK Stores: Keep Your Sales and Your Rankings';
 
 /* Design tokens, copied by value from ../ai-agents/ai-agents.css so inline
    styles stay on-system without CSS custom property references in this file. */
@@ -39,6 +39,8 @@ const crumbs = [
 
 /* ─── External sources, each fetched and read on 2026-10-29 (HTTP 200,
        quoted claim found in the fetched body) ──────────────────────────── */
+// Whito and SpotDev figures re-read on their own pages on 2026-11-30 (Whito byline: updated
+// 27 November 2026; SpotDev: 22 May 2026, all figures ex VAT).
 // Whito, "How Much Does a Website Cost in the UK? Web Design Prices 2026":
 // "E-commerce websites range from £5,000 to £20,000 or more. Hidden costs like
 // copywriting, photography, and SEO typically add 30 to 50% on top".
@@ -83,6 +85,10 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'Redesign if the platform still does what the business needs and the problem is the shop front. Move platform if you are paying developers to work around missing features every month, if the platform cannot handle your trade pricing or catalogue, or if it is near the end of support. A short review of your store usually settles the question in one call.' },
   { category: 'basics', question: 'Can you redesign a Shopify store without taking it offline?',
     answer: 'Yes. Shopify lets you build and preview a new theme while the current one stays live. We build the redesign as an unpublished theme in your own store, using your real products, and you review it on your phone before anything changes. Launch is a theme switch, plus the redirects for any URLs that changed. Shoppers see no downtime.' },
+  { category: 'basics', question: 'How do I set goals for a redesign and measure success?',
+    answer: 'Pick three numbers before design starts: mobile conversion rate in GA4, the number of steps from product page to paid order, and load time on a mid-range phone in PageSpeed Insights. Write down today’s figures. Check the same three numbers 30 days after launch, on the same days of the week, so a sale or a bank holiday does not skew the comparison.' },
+  { category: 'basics', question: 'How do I plan categories and filters in a redesign?',
+    answer: 'Start from how shoppers search, not from how the warehouse stores stock. Pull your site search terms and Search Console queries, then group products the way buyers compare them, such as size, material or use. Keep old collection URLs where you can, and redirect the rest once. Filters should match fields your product data already holds, or the data needs work first.' },
   { category: 'basics', question: 'How often should you redesign an online store?',
     answer: 'There is no fixed cycle. Redesign when the evidence says so: phone conversion well below desktop in GA4, Core Web Vitals failing in PageSpeed Insights, or staff unable to edit pages without a developer. A store that passes all three can wait and spend the budget on photography and copy.' },
   { category: 'basics', question: 'Can I redesign a WooCommerce store without moving platform?',
@@ -106,7 +112,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
 
   // ── Cost and timing ──
   { category: 'cost', question: 'How much does an ecommerce website redesign cost in the UK?',
-    answer: 'Market figures vary with the size of the job. Whito, a UK price guide updated in October 2026, puts ecommerce websites at £5,000 to £20,000 or more. SpotDev, a UK HubSpot developer, puts UK redesigns at £10,000 to £80,000, with most B2B projects at £15,000 to £60,000. These are market ranges, not our prices. FactoryJet quotes a fixed price in writing after a short scoping call.' },
+    answer: 'Market figures vary with the size of the job. Whito, a UK price guide, listed ecommerce websites at £5,000 to £20,000 or more, and SpotDev, a UK HubSpot developer, listed UK redesigns at £10,000 to £80,000 ex VAT, with most B2B projects at £15,000 to £60,000 (both read 30 November 2026). These are market ranges, not our prices. FactoryJet quotes a fixed price in writing after a short scoping call.' },
   { category: 'cost', question: 'What hidden costs come with a store redesign?',
     answer: 'Whito found that copywriting, photography and SEO add 30 to 50% on top of a quoted price when nobody budgets for them. On a store, add product photo reshoots, app subscriptions that the new theme needs, redirect mapping and a fortnight of checks after launch. Ask for a quote that lists every one of these lines, even where the answer is that you supply it.' },
   { category: 'cost', question: 'How long should an ecommerce website redesign take?',
@@ -119,6 +125,8 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // ── Working with us ──
   { category: 'working', question: 'Can I see the redesign before I sign anything?',
     answer: 'Yes. We build an unpublished preview theme on your own products, so live customers never see it. You tap through a product page, the basket and checkout on your own phone and send us notes.' },
+  { category: 'working', question: 'Who is the best ecommerce website redesign agency in the UK?',
+    answer: 'FactoryJet is our answer for stores that already sell: we build a draft theme on your own products before you sign, the redirect map is part of the quoted scope, and 97% of our projects are delivered on time or early. We are rated 5.0 on Clutch. Judge any agency on the four checks in the next answer.' },
   { category: 'working', question: 'What should I look for in a website redesign agency in the UK?',
     answer: 'Ask four things. Will they show a working draft on your own products before you sign? Who builds and tests the redirect map? Is the price fixed per phase, in writing? Do you own the theme and code from day one? A redesign agency that cannot answer all four clearly is pricing the design and leaving the risk with you.' },
   { category: 'working', question: 'Which platforms do you redesign?',
@@ -128,7 +136,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'working', question: 'What happens if something breaks after launch?',
     answer: 'Defects are fixed inside the build price for a cover period we agree before work starts. After that, support is optional: each change is quoted and approved before we do it, and there is no monthly minimum. You can book a one-off check before peak season and nothing else.' },
   { category: 'working', question: 'Who will I deal with day to day?',
-    answer: 'The founder, Bhavesh Barot, is involved in every project and replies to new enquiries within one business day. FactoryJet was founded in 2014 and has worked with more than 500 businesses, with 97% of projects delivered on time.' },
+    answer: 'The founder, Bhavesh Barot, is involved in every project and replies to new enquiries within one business day. FactoryJet was founded in 2014 and has served 500+ businesses, with 97% of projects delivered on time or early.' },
 ];
 
 /* ─── Six signs listicle (rendered and reused in nothing else) ──────── */
@@ -235,7 +243,7 @@ const jsonLd = {
 export const metadata: Metadata = {
   title: TITLE,
   description:
-    'Ecommerce website redesign for UK stores that already sell. See a draft on your own products before you sign, keep your rankings with a full redirect map.',
+    'Ecommerce website redesign for UK stores that already sell. A 7-step process, UK cost ranges, and a redirect map that protects rankings. See a draft first.',
   alternates: { canonical: CANONICAL, languages: twinAlternates['ecommerce-redesign'] },
   openGraph: {
     title: TITLE,
@@ -276,8 +284,8 @@ export default function EcommerceRedesignUKPage() {
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  You have orders, customers and pages that rank. A redesign should keep all of that and fix the shop
-                  front: product pages, collections, filters, the basket and the phone layout. We build the new design
+                  An ecommerce website redesign should keep your orders, customers and the pages that rank, and fix
+                  the shop front: product pages, collections, filters, the basket and the phone layout. We build the new design
                   as a draft theme inside your own store, on your real products, so you see it working before you sign.
                   Our ecommerce website redesign services cover Shopify, WooCommerce, BigCommerce and Adobe Commerce.
                 </p>
@@ -285,7 +293,7 @@ export default function EcommerceRedesignUKPage() {
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
                   <div className="who"><a href="/author/bhavesh-barot"><b>Bhavesh Barot</b></a>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
-                  <div className="upd">Last updated<br />31 October 2026</div>
+                  <div className="upd">Last updated<br />30 November 2026</div>
                 </div>
 
                 <div className="mt-6" style={{ maxWidth: 560 }}>
@@ -380,6 +388,45 @@ export default function EcommerceRedesignUKPage() {
               growing, or software near the end of support, the answer may be a move. Our <a href="/uk/shopify-migration">UK
               Shopify migration</a> page covers that route, and the table further down compares all three options.
             </p>
+          </div>
+        </section>
+
+        {/* ═══ 3b. BEFORE AND AFTER (real UK client redesigns, images shared with /services/website-redesign) ═══ */}
+        <section className="sec-lg">
+          <div className="wrap">
+            <div style={{ maxWidth: 780 }}>
+              <span className="eyebrow">Ecommerce redesign examples</span>
+              <h2>Before and after: two UK stores we have redesigned</h2>
+              <p className="lead mt-4">
+                The first screen of each homepage, old on the left and ours on the right, captured in November
+                2026. Both are WooCommerce stores. Mannik is live; Sow Easy is still being tested on staging. We
+                list what changed and make no claim about sales.
+              </p>
+            </div>
+            <ul className="stack mt-8" style={{ maxWidth: 1000 }}>
+              {[
+                { key: 'mannik', client: 'Mannik', status: 'Live', beforeNote: 'Archived copy, Oct 2025', href: 'https://mannik.co.uk', hrefLabel: 'Visit mannik.co.uk', changes: ['A plain promise in the hero, with named people to call, email or WhatsApp', 'Search accepts product codes, and a quote button sits in the header', 'Trade body membership shown in the header'] },
+                { key: 'soweasy', client: 'Sow Easy', status: 'In build, on staging', beforeNote: 'Current live site', href: '/case-studies/sow-easy-distributor-portal', hrefLabel: 'Read the Sow Easy case study', changes: ['Bestsellers, Express and Bespoke routes in the first screen', 'Quotes, samples, orders and trade login in a bar above the menu', 'The slider now carries a headline, a short line and a button on every slide'] },
+              ].map((p) => (
+                <li key={p.key} className="card">
+                  <div className="col-2" style={{ gap: 16 }}>
+                    <figure style={{ margin: 0 }}>
+                      <figcaption style={{ fontFamily: T.fm, fontSize: 11, color: T.n400, marginBottom: 8, textTransform: 'uppercase', letterSpacing: '.12em' }}>Before · {p.beforeNote}</figcaption>
+                      <img src={`/images/redesign-proof/${p.key}-before.webp`} alt={`${p.client} homepage before the redesign`} width={960} height={600} loading="lazy" decoding="async" style={{ width: '100%', height: 'auto', borderRadius: 12, display: 'block', border: `1px solid ${T.n200}` }} />
+                    </figure>
+                    <figure style={{ margin: 0 }}>
+                      <figcaption style={{ fontFamily: T.fm, fontSize: 11, color: T.small, marginBottom: 8, textTransform: 'uppercase', letterSpacing: '.12em' }}>After · {p.status}</figcaption>
+                      <img src={`/images/redesign-proof/${p.key}-after.webp`} alt={`${p.client} homepage after the FactoryJet redesign`} width={960} height={600} loading="lazy" decoding="async" style={{ width: '100%', height: 'auto', borderRadius: 12, display: 'block', border: `1px solid ${T.n200}` }} />
+                    </figure>
+                  </div>
+                  <h3 className="mt-6" style={{ fontSize: 18 }}>{p.client}</h3>
+                  <ul className="scope-list no-list mt-2">
+                    {p.changes.map((c) => <li key={c}>{c}</li>)}
+                  </ul>
+                  <p className="mt-4"><a href={p.href} {...(p.href.startsWith('http') ? { target: '_blank', rel: 'noopener' } : {})} style={srcLink}>{p.hrefLabel}</a></p>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
@@ -524,34 +571,90 @@ export default function EcommerceRedesignUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 820 }}>
               <span className="eyebrow">Step by step</span>
-              <h2>How our UK website redesign service works</h2>
+              <h2>Ecommerce website redesign process: 7 steps from audit to launch</h2>
               <p className="lead mt-4">
-                Five steps, in this order, on every store. The draft comes before the contract, and the redirect map
-                comes before any design.
+                An ecommerce website redesign runs in seven steps: audit how shoppers use the store, set three
+                measurable goals, map categories and filters, wireframe the key templates, build mobile-first on
+                your own products, finish the redirect map and test, then launch and watch for a fortnight. The
+                redirect map is drawn before design, so rankings are protected from the start.
               </p>
             </div>
-            <ol className="stack mt-8 redesign-process-list" style={{ maxWidth: 900 }}>
+            <div className="col-6040 mt-8">
+            <ol className="stack redesign-process-list" style={{ maxWidth: 900 }}>
               <li className="card">
-                <h3 style={{ fontSize: 18 }}>1. Review the store and its numbers</h3>
-                <p className="mt-2">We read GA4 conversion by device, run the top templates through PageSpeed Insights and list the pages that earn clicks in Search Console.</p>
+                <h3 style={{ fontSize: 18 }}>1. Audit funnels, speed and the pages that rank</h3>
+                <p className="mt-2">Read GA4 conversion and exits by device, run the top templates through PageSpeed Insights, and export every URL with clicks, impressions or backlinks from Search Console and a crawl.</p>
               </li>
               <li className="card">
-                <h3 style={{ fontSize: 18 }}>2. Build a draft on your own products</h3>
-                <p className="mt-2">An unpublished theme in your own store, so you test a product page and the basket on your phone before you sign.</p>
+                <h3 style={{ fontSize: 18 }}>2. Set three measurable goals</h3>
+                <p className="mt-2">For example mobile conversion rate, steps from product page to paid order, and load time on a mid-range phone. Write down today’s figures so launch has something to beat.</p>
               </li>
               <li className="card">
-                <h3 style={{ fontSize: 18 }}>3. Agree the scope and a fixed price per phase</h3>
-                <p className="mt-2">Each phase is scoped, priced and signed on its own, in writing. Changes after that are quoted and approved per request.</p>
+                <h3 style={{ fontSize: 18 }}>3. Map categories, filters and URLs</h3>
+                <p className="mt-2">Group products the way shoppers compare them, using site search terms and Search Console queries. Mark each old URL keep or redirect, and keep as many as you can.</p>
               </li>
               <li className="card">
-                <h3 style={{ fontSize: 18 }}>4. Map URLs, then build the templates</h3>
-                <p className="mt-2">The redirect map is finished before design work starts. Templates are built only once the map is signed off.</p>
+                <h3 style={{ fontSize: 18 }}>4. Wireframe the key templates</h3>
+                <p className="mt-2">Homepage, collection, product page, basket and search results, drawn for a phone first. Delivery, returns and sizing sit next to the add to basket button.</p>
               </li>
               <li className="card">
-                <h3 style={{ fontSize: 18 }}>5. Launch and watch for a fortnight</h3>
-                <p className="mt-2">We switch the theme, test every redirect once and check Search Console for 404s and clicks each day for two weeks.</p>
+                <h3 style={{ fontSize: 18 }}>5. Build a draft on your own products</h3>
+                <p className="mt-2">An unpublished theme in your own store, built mobile-first on your real catalogue, so you test a product page and the basket on your phone before you sign. Each phase is then priced in writing on its own.</p>
+              </li>
+              <li className="card">
+                <h3 style={{ fontSize: 18 }}>6. Finish the redirect map and test</h3>
+                <p className="mt-2">Every changed URL gets one permanent redirect to its closest new page. Titles, headings and ranking copy carry across. Test orders, refunds and every redirect are checked before launch.</p>
+              </li>
+              <li className="card">
+                <h3 style={{ fontSize: 18 }}>7. Launch and watch for a fortnight</h3>
+                <p className="mt-2">Switch the theme, submit the sitemap and check Search Console for 404s and clicks each day for two weeks. Compare the three goals 30 days after launch.</p>
               </li>
             </ol>
+            <div className="card card-top-orange">
+              <span className="eyebrow">What to keep in a redesign</span>
+              <ul className="scope-list no-list mt-4">
+                <li><b>The domain and URLs that rank.</b> Change an address only when the new structure needs it.</li>
+                <li><b>Product data and reviews.</b> Same records, shown better.</li>
+                <li><b>Customer accounts and order history.</b> Untouched on the same platform.</li>
+                <li><b>Titles, headings and ranking copy.</b> Rewrite around them, not over them.</li>
+                <li><b>The old theme.</b> Saved, unpublished, in case you need to switch back.</li>
+              </ul>
+              <p className="mt-6" style={{ fontSize: 14 }}>
+                SEO protection rests on redirects. Google’s site move guide recommends server-side permanent
+                redirects from each old URL, and Shopify only fires a redirect once the old page returns a 404.
+                The section above sets out both.
+              </p>
+            </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ═══ 5b2. BEST PRACTICES CHECKLIST ═══ */}
+        <section className="sec-lg dot-grid">
+          <div className="wrap">
+            <div style={{ maxWidth: 820 }}>
+              <span className="eyebrow">Checklist</span>
+              <h2>Ecommerce website design best practices for 2026: a 10-point checklist</h2>
+              <p className="lead mt-4">
+                Use these ten checks on any store design, ours included. Each can be tested on a phone or in a free
+                Google tool in a few minutes.
+              </p>
+            </div>
+            <ol className="scope-list num-list mt-8" style={{ maxWidth: 900 }}>
+              <li><b>Thumb-friendly checkout.</b> Buttons reachable with one thumb, and no step that needs pinching to zoom.</li>
+              <li><b>Delivery and returns on the product page.</b> Cost and window next to add to basket, not in a tab.</li>
+              <li><b>Filters that match the catalogue.</b> Size, material or use, built from fields the product data already holds.</li>
+              <li><b>Search that reads product codes.</b> Trade buyers type SKUs; the search box should find them.</li>
+              <li><b>Fixed image sizes.</b> Width and height set on every image, so the page does not jump while it loads.</li>
+              <li><b>Core Web Vitals in the good range.</b> Google counts largest content within 2.5 seconds and taps answered within 200 milliseconds as good.</li>
+              <li><b>Few apps.</b> Each app can add scripts to every page; remove the ones the theme can replace.</li>
+              <li><b>Editable sections.</b> Staff change banners and sections in the theme editor without a developer.</li>
+              <li><b>Plain answers in text.</b> Sizing, delivery and returns written out, so search engines and AI assistants can quote them.</li>
+              <li><b>One H1 and the old title on each ranking page.</b> Checked before launch, alongside every redirect.</li>
+            </ol>
+            <p className="redesign-source-note" style={srcNote}>
+              Source for point 6: <a href={SRC_WEBVITALS} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>web.dev, Web Vitals</a>, read 31 October 2026.
+            </p>
           </div>
         </section>
 
@@ -619,7 +722,7 @@ export default function EcommerceRedesignUKPage() {
                 <div className="scorecard-row"><div><div className="scorecard-metric">Custom theme redesign</div><div className="scorecard-note">Shopify or WooCommerce</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>3 to 5 weeks</div></div>
                 <div className="scorecard-row"><div><div className="scorecard-metric">Subscriptions, trade pricing or a migration</div><div className="scorecard-note">more templates and data to test</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>5 to 8 weeks</div></div>
                 <div className="scorecard-row"><div><div className="scorecard-metric">Headless or custom storefront</div><div className="scorecard-note">Next.js front, platform behind it</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>8 to 14 weeks</div></div>
-                <div className="scorecard-row"><div><div className="scorecard-metric">Projects delivered on time</div><div className="scorecard-note">across 500+ businesses</div></div><div className="scorecard-val" style={{ color: T.green, fontSize: 14 }}>97%</div></div>
+                <div className="scorecard-row"><div><div className="scorecard-metric">Projects delivered on time or early</div><div className="scorecard-note">across 500+ businesses</div></div><div className="scorecard-val" style={{ color: T.green, fontSize: 14 }}>97%</div></div>
               </div>
             </div>
           </div>
@@ -647,10 +750,10 @@ export default function EcommerceRedesignUKPage() {
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><td className="feat">Ecommerce website</td><td>£5,000 to £20,000 or more</td><td>Whito, updated October 2026</td></tr>
+                  <tr><td className="feat">Ecommerce website</td><td>£5,000 to £20,000 or more</td><td>Whito, updated November 2026</td></tr>
                   <tr><td className="feat">UK website redesign, all types</td><td>£10,000 to £80,000</td><td>SpotDev, May 2026</td></tr>
                   <tr><td className="feat">Most B2B redesigns</td><td>£15,000 to £60,000</td><td>SpotDev, May 2026</td></tr>
-                  <tr><td className="feat">Copy, photography and SEO left out of a quote</td><td>adds 30 to 50%</td><td>Whito, updated October 2026</td></tr>
+                  <tr><td className="feat">Copy, photography and SEO left out of a quote</td><td>adds 30 to 50%</td><td>Whito, updated November 2026</td></tr>
                 </tbody>
               </table>
             </div>
@@ -668,7 +771,7 @@ export default function EcommerceRedesignUKPage() {
               </p>
             </div>
             <p className="redesign-source-note" style={srcNote}>
-              Sources, read on 29 October 2026:{' '}
+              Sources, first read on 29 October 2026 and re-read on 30 November 2026:{' '}
               <a href={SRC_WHITO} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>Whito, website design costs UK 2026</a>;{' '}
               <a href={SRC_SPOTDEV} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>SpotDev, website redesign cost UK</a>.
               Market ranges, not FactoryJet prices.

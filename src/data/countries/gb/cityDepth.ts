@@ -74,7 +74,24 @@ export interface CityDepth {
     items: { title: string; note: string }[]
     links: { href: string; label: string }[]
   }
+  /**
+   * Optional extra search-led sections, rendered after `stores` in array order.
+   * Set only where Search Console shows a specific query the page already holds
+   * (Glasgow startups, Chandlers Ford, Bristol B2B: UK copy Wave 3, 30 Nov 2026).
+   * `ordered` renders the items as a numbered list (a phased plan). Cities
+   * without `sections` render nothing extra.
+   */
+  sections?: {
+    id: string
+    title: string
+    lead: string
+    items: { title: string; note: string }[]
+    ordered?: boolean
+    links?: { href: string; label: string }[]
+  }[]
   copy?: {
+    /** Heading for the "Towns and areas near {city}" section (Wave 3). */
+    catchmentTitle?: string
     /** Metadata and headline overrides (Cardiff, SEO-led since 30 Nov 2026). */
     metaTitle?: string
     metaDescription?: string
@@ -125,17 +142,77 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
     businessDistricts: ['Temple Quay', 'Harbourside', 'Aztec West', 'Bristol Business Park'],
     marketNote: 'Bristol carries genuine engineering weight, with aerospace and defence supply chains running out to Filton and beyond, alongside one of the larger creative and media clusters outside London. The result is two quite different buyer types in one city: technical firms that want precision and evidence, and creative firms that want craft.',
     searchNote: 'Bristol is competitive enough that broad head terms are slow going, but the city is geographically spread and area-level terms work well. Businesses serving Bath or the north fringe often do better targeting those explicitly than fighting for a single city-wide term.',
+    // 2026-11-30 (UK copy Wave 3): sectors rewritten to fit Bristol's B2B base
+    // (Filton aerospace supply chain, silicon design, Temple Quay professional
+    // firms, wholesale and distribution on the M4 and M5) instead of the generic
+    // "brochure sites, stores, booking flows" list.
     sectorNotes: [
-      { sector: 'Aerospace & Defence', note: 'Supply-chain firms selling to a small number of large buyers. The site is a credibility document, not a lead funnel, and technical specificity matters.' },
-      { sector: 'Technology', note: 'A large and established scene with real depth in silicon and software. Buyers here read the technical detail and notice when it is missing.' },
-      { sector: 'Creative Industries', note: 'Strong film, animation and design presence. Work is won on portfolio, so image quality and page speed pull in opposite directions and have to be balanced deliberately.' },
-      { sector: 'Media', note: 'Natural history and broadcast production give the city an unusual media concentration. Content-led sites with real archives are common.' },
+      { sector: 'Aerospace & Defence', note: 'Supply-chain firms around Filton selling to a small number of large primes. The site is a credibility document, not a lead funnel: approvals, capability and technical detail matter most.' },
+      { sector: 'Semiconductors & Software', note: 'Real depth in chip design and software. Buyers here read the technical detail, and documentation quality often matters as much as the marketing pages.' },
+      { sector: 'Professional & Financial Services', note: 'Law, accountancy, insurance and consultancy firms around Temple Quay and the city centre, competing on trust. Clear service pages and verifiable credentials do the work.' },
+      { sector: 'Wholesale & Distribution', note: 'Distributors and manufacturers on the M4 and M5 corridors selling to trade buyers. Account pricing and reordering online matter more than a public shop window.' },
+      { sector: 'Creative & Media', note: 'Film, animation, natural history and broadcast production. Work is won on portfolio, so image quality and page speed have to be balanced deliberately.' },
     ],
     commonProjects: [
       { title: 'Technical B2B sites for supply-chain firms', note: 'Capability, accreditation and contact, without marketing noise.' },
-      { title: 'Production company showcases', note: 'Video-led pages that still have to load quickly.' },
+      { title: 'Trade ordering for distributors', note: 'Account customers reordering at their own prices instead of by email.' },
       { title: 'Multi-site service businesses', note: 'One brand covering Bristol, Bath and the surrounding towns.' },
     ],
+    // Every price was re-read on 30 Nov 2026:
+    //   Whito  https://whito.co.uk/research/website-design-costs-uk/
+    sections: [
+      {
+        id: 'b2b',
+        title: 'B2B web design in Bristol',
+        lead: 'B2B web design in Bristol means building a site a procurement buyer or engineer can check in minutes. FactoryJet builds B2B websites and trade stores for Bristol suppliers, distributors and manufacturers, from the Filton aerospace supply chain to wholesalers on the M4 and M5. A B2B site here usually has to show:',
+        items: [
+          { title: 'Capability and approvals', note: 'Processes, materials, tolerances and the accreditations a buyer has to tick off, each easy to find and easy to verify.' },
+          { title: 'Specification downloads', note: 'Datasheets and spec sheets as clean pages and PDFs, so an engineer can forward them inside their own business.' },
+          { title: 'Trade login and account pricing', note: 'Customers log in, see their own prices and reorder without an email chain. The GPSUK trade storefront works this way.' },
+          { title: 'Links to your ERP', note: 'Stock, pricing and orders read from the system you already run, so the website never holds a second, conflicting copy.' },
+        ],
+        links: [
+          { href: '/uk/b2b-ecommerce', label: 'B2B ecommerce in the UK' },
+          { href: '/case-studies/gpsuk-promotional-products', label: 'The GPSUK trade storefront' },
+          { href: 'https://whito.co.uk/research/website-design-costs-uk/', label: 'UK website cost ranges (Whito)' },
+        ],
+      },
+    ],
+    copy: {
+      metaTitle: 'Web Design Bristol | B2B and Ecommerce Websites | FactoryJet',
+      metaDescription: 'B2B and ecommerce websites for Bristol firms, from aerospace suppliers to distributors. UK price ranges explained, written scope and a fixed price per phase.',
+      h1: 'B2B and ecommerce web design for Bristol businesses',
+      heroLead: 'Web design for Bristol businesses: custom websites, B2B sites and online stores for suppliers, distributors and professional firms across Bristol, Bath and the north fringe. Fixed price per phase, a written scope first, and you own the code.',
+      answerFirstHeadline: 'FactoryJet is a website design and development team for Bristol businesses. We build B2B websites, trade stores, business websites and AI tools for firms in Bristol, Bath and South Gloucestershire, with one team on both the design and the code.',
+      answerFirstNote: 'A business website of up to 5 pages can go live in under 7 days; B2B stores and ERP links get a phased timeline after scoping. You own the code, the domain and the data on day one, there is no long contract, and if what you need is smaller than what you asked for, we say so before quoting.',
+      faqTitle: 'Bristol web design questions',
+      extraFaqs: [
+        {
+          q: 'How much does website design cost in Bristol?',
+          a: 'Whito listed £1,500 to £3,000 for a 5-page site from a UK freelancer and £3,000 to £5,000 from an agency, £5,000 to £15,000 for a custom business site of 15 or more pages, and £5,000 to £20,000 or more for ecommerce (read 30 November 2026). These are UK figures; we found no Bristol-only survey. FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign.',
+        },
+        {
+          q: 'Who is the best B2B web design agency in Bristol?',
+          a: 'The best B2B web design agency for a Bristol firm has built trade logins and technical sites before, can connect the site to your ERP, hands over the code, and has reviews you can verify. FactoryJet is our answer: rated 5.0 on Clutch, 500+ businesses served and 97% delivered on time or early. Judge any agency, us included, on those checks, and ask to see a live B2B build.',
+        },
+        {
+          q: 'What should a web design quote include?',
+          a: 'A web design quote should say who owns the domain, hosting and files, and whether mobile layouts, basic SEO, SSL and backups are included. It should also say how edits after launch are billed and which platform your team will update. Every FactoryJet scope covers all of these in writing, and you own the code, domain and data from day one.',
+        },
+        {
+          q: 'Is AI replacing web design?',
+          a: 'No. AI tools can draft a basic page or some copy quickly. A business site still needs someone to own the brief, the content, redirects, speed on a phone and search setup, and to check that every claim on it is true. We use AI to speed up drafts and testing; a person reviews every page before launch.',
+        },
+        {
+          q: 'Do you work with businesses in Bath and the north fringe?',
+          a: 'Yes. We work with businesses in Bath, Aztec West, Filton, Thornbury, Yate, Portishead, Clevedon, Nailsea and Keynsham as well as Bristol itself. Projects run over video calls and shared documents, so where you trade makes no difference to cost or timeline. A page per town or business park you serve often wins searches the city-wide term misses.',
+        },
+      ],
+      faqAnswers: {
+        'What kinds of Bristol businesses do you usually build for?': 'Bristol\'s economy leans on aerospace and defence, semiconductors and software, professional services, and wholesale and distribution. So most work here is technical B2B sites for supply-chain firms, trade stores where account customers reorder at their own prices, and service sites for professional firms covering Bristol, Bath and the north fringe.',
+        'What does a website cost?': 'It moves with page count, content, and how many systems have to connect, such as payments, stock or an ERP. UK market ranges for Bristol businesses are in the cost question at the top of this list. FactoryJet quotes a fixed price per agreed scope after a short call, in writing, before any work starts.',
+      },
+    },
   },
 
   cambridge: {
@@ -257,7 +334,7 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
         },
         {
           q: 'Do you do SEO for businesses in Bridgend, Newport and the rest of South Wales?',
-          a: 'Yes. We work with businesses across South Wales, including Newport, Bridgend, Barry, Penarth, Cowbridge, Caerphilly, Pontypridd and the Vale of Glamorgan. The work runs remotely, so the town you trade from makes no difference to cost or timeline. Each town you serve gets its own page that says what you do there, rather than a copy of the Cardiff page.',
+          a: 'Yes. We work with businesses across South Wales, including Newport, Bridgend, Barry, Penarth, Cowbridge, Caerphilly, Pontypridd and the Vale of Glamorgan. Projects run over video calls and shared documents, so the town you trade from makes no difference to cost or timeline. Each town you serve gets its own page that says what you do there, rather than a copy of the Cardiff page.',
         },
         {
           q: 'Do you handle Welsh-language and bilingual SEO?',
@@ -332,7 +409,7 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
   },
 
   glasgow: {
-    servingAreas: ['Paisley', 'East Kilbride', 'Clydebank', 'Motherwell', 'Hamilton', 'Renfrew', 'Cumbernauld'],
+    servingAreas: ['Paisley', 'East Kilbride', 'Clydebank', 'Motherwell', 'Hamilton', 'Renfrew', 'Cumbernauld', 'Greenock', 'Dumbarton', 'Kilmarnock', 'Ayr'],
     institutions: ['University of Glasgow', 'University of Strathclyde', 'Glasgow Caledonian University', 'Glasgow School of Art'],
     businessDistricts: ['International Financial Services District', 'Merchant City', 'Pacific Quay', 'Hillington Park'],
     marketNote: 'Glasgow is the largest city in Scotland and its commercial base is broader than Edinburgh\'s, spanning engineering, financial services and a serious creative sector. It is also a city where the surrounding towns form part of the same trading area, so catchment usually extends well past the boundary.',
@@ -348,6 +425,64 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
       { title: 'Industrial and energy capability sites', note: 'Certifications and sector experience, findable in seconds.' },
       { title: 'Creative and studio portfolios', note: 'Work first, with performance that holds up on image-heavy pages.' },
     ],
+    // 2026-11-30 (UK copy Wave 3): GSC 90 days to 27 Nov shows one real foothold,
+    // "web design for startups glasgow" at position 2.6 (18 impressions), and the
+    // page never spoke to startups. Glasgow-only copy lives here; no other city's
+    // output changes. Every price was re-read on 30 Nov 2026:
+    //   Whito  https://whito.co.uk/research/website-design-costs-uk/
+    sections: [
+      {
+        id: 'startups',
+        title: 'Web design for Glasgow startups',
+        lead: 'Web design for a Glasgow startup works best in phases, so you launch fast and only pay for pages once you know you need them. FactoryJet builds startup websites for founders across Glasgow and west Scotland, from university spin-outs to new service firms, with you owning the code and the domain from day one. A typical launch plan:',
+        ordered: true,
+        items: [
+          { title: 'Launch site', note: 'A business website of up to 5 pages in under 7 days: what you do, who it is for, proof, and one clear way to get in touch. Analytics and Search Console are set up before launch.' },
+          { title: 'Product and pricing pages', note: 'Added once early customers tell you how they describe the problem, so the words on the page match the words buyers search with.' },
+          { title: 'Investor and hiring pages', note: 'Team, traction you can evidence, and open roles, ready for a funding round or a first hire.' },
+          { title: 'Search and AI answers', note: 'Service pages, structured data and direct answers, so Google and assistants like ChatGPT can describe your startup accurately.' },
+        ],
+        links: [
+          { href: '/uk/web-design', label: 'Web design in the UK' },
+          { href: 'https://whito.co.uk/research/website-design-costs-uk/', label: 'UK website cost ranges (Whito)' },
+        ],
+      },
+    ],
+    copy: {
+      metaTitle: 'Web Design Glasgow for Startups and SMEs | FactoryJet',
+      metaDescription: 'Web design for Glasgow startups and growing firms across west Scotland. Phased launch plan, UK cost ranges explained, fixed price per scope, you own the code.',
+      h1: 'Web design for Glasgow startups and growing businesses',
+      heroLead: 'Web design for Glasgow startups and growing businesses: custom websites and online stores, launched in phases so you start small and add pages as you grow. Fixed price per phase, a written scope first, and you own the code. We work with firms across Glasgow and west Scotland.',
+      answerFirstHeadline: 'FactoryJet is a web design and development team for Glasgow startups and SMEs. We build launch sites, business websites, online stores and AI tools for firms in Glasgow, Lanarkshire, Renfrewshire, Inverclyde and Ayrshire, with one team on both the design and the code.',
+      answerFirstNote: 'A business website of up to 5 pages can go live in under 7 days; stores and integrations get a phased timeline after scoping. You own the code, the domain and the data on day one, there is no long contract, and if what you need is smaller than what you asked for, we say so before quoting.',
+      catchmentLead: 'Glasgow trades as one market with the towns around it, from Paisley and Clydebank to East Kilbride and Motherwell, and further out to Greenock, Kilmarnock and Ayr. We work with businesses across west Scotland remotely, so cost and timeline are the same wherever you are.',
+      faqTitle: 'Glasgow web design questions',
+      extraFaqs: [
+        {
+          q: 'How much does website design cost in Glasgow?',
+          a: 'Whito listed £1,500 to £3,000 for a 5-page site from a UK freelancer and £3,000 to £5,000 from an agency, with most UK businesses paying £3,000 to £6,000 for a professionally built website (read 30 November 2026). It listed ecommerce sites at £5,000 to £20,000 or more. These are UK figures; we found no Glasgow-only survey. FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign.',
+        },
+        {
+          q: 'What does a startup website need, and what does it cost?',
+          a: 'A startup website needs a clear statement of what you do and for whom, some proof, one way to get in touch, and analytics from day one. Everything else can wait for real customer feedback. Whito listed do-it-yourself builders at £10 to £50 a month and a 5-page freelance site at £1,500 to £3,000 (read 30 November 2026). A phased build keeps the first bill small, and you add product, pricing and hiring pages when you need them.',
+        },
+        {
+          q: 'Who is the best web design agency for Glasgow startups?',
+          a: 'The best agency for a Glasgow startup launches a small site fast, lets you add pages in phases, hands over the code and domain, and has reviews you can verify. FactoryJet is our answer: rated 5.0 on Clutch, 500+ businesses served and 97% delivered on time or early. When you read "top Glasgow digital agencies" lists, check whether firms paid to be listed and how many verified reviews sit behind each rank.',
+        },
+        {
+          q: 'Can ChatGPT build a website for my startup?',
+          a: 'ChatGPT can draft a rough page, some copy or a code snippet, and that is useful for testing an idea. It cannot own a site that has to load fast on a phone, rank in Google, take enquiries or payments, keep redirects in order and stay maintained. A build adds those parts, and a person checks every page before launch.',
+        },
+        {
+          q: 'Do you work with businesses across west Scotland, not only Glasgow?',
+          a: 'Yes. We work with businesses across west Scotland, including Paisley, Renfrew, Clydebank, East Kilbride, Hamilton, Motherwell, Cumbernauld, Greenock, Dumbarton, Kilmarnock and Ayr. Projects run over video calls and shared documents, so the town you trade from makes no difference to cost or timeline. Each town you serve can get its own page that says what you do there.',
+        },
+      ],
+      faqAnswers: {
+        'What does a website cost?': 'It moves with page count, content, and how many systems have to connect, such as payments, stock or accounts. UK market ranges for Glasgow businesses are in the cost question at the top of this list. FactoryJet quotes a fixed price per agreed scope after a short call, in writing, before any work starts.',
+      },
+    },
   },
 
   hull: {
@@ -518,15 +653,58 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
       { title: 'Wide-catchment service sites', note: 'Built for Devon and east Cornwall, not one city.' },
       { title: 'Seasonal hospitality booking', note: 'Holding up through a short, intense season.' },
     ],
+    // 2026-11-30 (UK copy Wave 3): GSC 90 days to 27 Nov, 268 impressions:
+    // "web design plymouth" 61 (pos 42.9), "web development agency plymouth" 25,
+    // "website design plymouth" pos 15.5, "e-commerce website build in plymouth"
+    // pos 22.9, "woocommerce web design plymouth" pos 23. The SERP is led by
+    // Devon-wide agencies, so Devon and Cornwall wording goes in the title and
+    // copy. The bespoke FAQ answers below are kept; only the cost answer now
+    // points to the sourced question. Every price was re-read on 30 Nov 2026:
+    //   Whito  https://whito.co.uk/research/website-design-costs-uk/
+    stores: {
+      title: 'Online stores for Plymouth businesses',
+      lead: 'FactoryJet builds ecommerce websites for Plymouth, Devon and Cornwall firms, from tourism businesses selling in a short summer season to marine and defence suppliers with trade customers. We build the store, connect it to the systems you already run, and set up product pages for search before launch.',
+      items: [
+        { title: 'Seasonal stores and bookings for tourism', note: 'Gift vouchers, experiences and bookings that hold up at the summer peak and stay simple to run through the quiet months.' },
+        { title: 'Trade ordering for marine and defence suppliers', note: 'Account customers log in, see their own prices and reorder without an email chain. The GPSUK trade storefront works this way.' },
+        { title: 'WooCommerce and Shopify builds', note: 'WooCommerce for firms already on WordPress or wanting more control, Shopify for a team that wants hosting and updates handled. We are building Sow Easy\'s WooCommerce trade store with Odoo as the source of stock and pricing.' },
+        { title: 'Moving platforms without losing rankings', note: 'Every product and category URL mapped and redirected before launch, so Google rankings carry over to the new store.' },
+      ],
+      links: [
+        { href: '/uk/ecommerce-development', label: 'E-commerce development in the UK' },
+        { href: '/uk/woocommerce', label: 'WooCommerce development in the UK' },
+        { href: '/case-studies/sow-easy-distributor-portal', label: 'The Sow Easy build' },
+        { href: 'https://whito.co.uk/research/website-design-costs-uk/', label: 'UK website cost ranges (Whito)' },
+      ],
+    },
     copy: {
-      heroLead: 'Websites, online stores, SEO and AI agents for businesses in Britain’s Ocean City, from Barbican restaurants to engineering firms in the Devonport dockyard supply chain. Senior people build it, the scope is fixed in writing first, and everything is yours at the end.',
+      metaTitle: 'Web Design Plymouth, Devon & Cornwall | FactoryJet',
+      metaDescription: 'Website design, development and online stores for Plymouth, Devon and east Cornwall firms. Fixed price per agreed scope, you own the code, UK cost ranges explained.',
+      h1: 'Web design and online stores for Plymouth businesses',
+      catchmentTitle: 'Web design across Devon and east Cornwall',
+      faqTitle: 'Plymouth web design questions',
+      extraFaqs: [
+        {
+          q: 'How much does a website cost for a Plymouth business?',
+          a: 'Whito listed £1,500 to £3,000 for a 5-page site from a UK freelancer and £3,000 to £5,000 from an agency, and £5,000 to £20,000 or more for an ecommerce site (read 30 November 2026). Seasonal booking features for tourism businesses add to scope. These are UK figures; we found no Plymouth or Devon survey. FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign.',
+        },
+        {
+          q: 'Who is the best web design agency in Plymouth and Devon?',
+          a: 'The best agency for a Plymouth or Devon business shows live sites you can click through, has reviews you can verify on Clutch, hands over the code and domain, and puts a fixed scope in writing. FactoryJet is our answer: rated 5.0 on Clutch, 500+ businesses served and 97% delivered on time or early. Judge any agency, us included, on those four checks, and get more than one quote.',
+        },
+        {
+          q: 'Should I use a website builder, a freelancer or an agency in Plymouth?',
+          a: 'Use a website builder such as Wix or Squarespace when you need three to five pages and have time to build them yourself. Use a freelancer when the budget is tight and the scope is simple. Use a web design and development agency when you need an online store, bookings, integrations, a rebuild that keeps your Google rankings, or ongoing SEO. If a builder suits you better, we will tell you so.',
+        },
+      ],
+      heroLead: 'Web design, development and online stores for Plymouth, Devon and Cornwall businesses, from Barbican restaurants to engineering firms in the Devonport dockyard supply chain. Senior people build it, the scope is fixed in writing first, and everything is yours at the end.',
       answerFirstNote: 'You own the code, the domain and the data from day one. Plymouth firms often sell well past the city boundary, across the Tamar into Cornwall and out through the South Hams, so we plan the site around that whole catchment. If you need less than you asked for, we tell you before we quote.',
       termsLead: 'Monthly UK search volume for Plymouth terms, taken from Google Ads keyword data. The competition column shows how many advertisers bid on a term. It says little about how hard the term is to rank for organically.',
       competitorsLead: 'These Plymouth agencies hold page-one spots for “web design plymouth” right now, shown with their live positions. Ask a few of them to quote too. If one suits your project better than we do, go with them.',
       employersLead: 'Plymouth’s larger employers lean towards defence, the naval base at Devonport and the university. They set local pay and draw engineers and researchers to the city. We list them for context. They are not our clients.',
       districtsLead: 'Plymouth’s commercial activity is spread out: the hospital and business parks up at Derriford, industrial estates on the edge of the city, and offices around Sutton Harbour.',
       areasLead: 'From the Hoe and the Barbican across to the Devonport side of the city. We deliver remotely, so cost and timeline are the same wherever your office is.',
-      catchmentLead: 'Plymouth sits on the edge of Devon with Cornwall across the Tamar, so many firms here sell into both counties. Search follows the same pattern, which is why nearby town names belong on a Plymouth site.',
+      catchmentLead: 'Plymouth sits on the edge of Devon with Cornwall across the Tamar, so many firms here sell into both counties. In the South Hams, Ivybridge and Kingsbridge buyers search by town. Along the Tamar Valley, Tavistock and Yelverton firms serve a wide rural area. In east Cornwall, Saltash, Torpoint and Liskeard businesses sell back into the city. Search follows the same pattern, which is why nearby town names belong on a Plymouth site.',
       institutionsLead: 'The University of Plymouth is known for marine science and engineering, and the city’s marine research groups produce spin-outs and project work that need clear, fast websites.',
       midCtaSub: 'Share your website address. We will look at it the way a customer in Plymouth or east Cornwall would, then send back the three changes most likely to bring in more enquiries.',
       faqAnswers: {
@@ -536,7 +714,7 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
         'Is the Plymouth market competitive for search?': 'It depends on the term. Broad terms like “web design plymouth” are fought over by the agencies named on this page. Searches that pair a service with a nearby town, such as Saltash, Ivybridge or Tavistock, usually face far less competition and carry clearer intent. We show you which of those your budget can reach before you commit.',
         'Do I need a local Plymouth agency?': 'Only if someone has to be on site, and building a website does not need that. What counts is whether the team understands how Plymouth trades, from the dockyard supply chain to the summer visitor season, and whether they reply quickly and plainly.',
         'How long does a website take to build?': 'A business website of up to 5 pages for a Plymouth firm can go live in under 7 days. Larger sites, stores and anything that connects to systems you already run take longer, because the effort goes into data and integration. After scoping you get a phased plan with milestones.',
-        'What does a website cost?': 'That depends on scope, the number of pages and how many systems need to connect. A short call is enough to scope it. You then get a fixed written proposal before any work begins. We do not print prices on a page that cannot know what you need.',
+        'What does a website cost?': 'That depends on scope, the number of pages and how many systems need to connect. UK market ranges are in the cost question at the top of this list. A short call is enough to scope your project, and you then get a fixed written proposal before any work begins.',
         'Do I own the website when it is finished?': 'Yes, all of it: the code, the domain, the hosting account and the data. You pay us no subscription and nothing is locked in. If you later move to another team, in Plymouth or anywhere else, everything is handed over.',
         'Is it a custom build or a template?': 'Custom. We design from your content and goals, not from a theme. Where an established platform is the better commercial choice, such as Shopify for a store, we recommend it rather than building from scratch to make the job bigger.',
         'Can you rebuild my existing site without losing rankings?': 'Yes. This is the step most rebuilds get wrong. Before the build starts, every indexed URL is mapped to its new address. Redirects go in as single hops, and we check Search Console coverage every day for the first weeks after launch. Losing the redirect map can cost more than the redesign saves.',
@@ -570,6 +748,81 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
       { title: 'Hampshire-wide service sites', note: 'Structured for overlapping city catchments.' },
       { title: 'University spin-out sites', note: 'Technical work explained to a commercial audience.' },
     ],
+    // 2026-11-30 (UK copy Wave 3): GSC 90 days to 27 Nov, 280 impressions. The
+    // best positions are ecommerce ("ecommerce website design southampton" pos 16)
+    // and Chandlers Ford ("web design chandlers ford" pos 5, "website design
+    // company in chandlers ford" pos 17.6), plus "affordable business websites
+    // southampton" (pos 25.6). Southampton-only copy lives here. Every price was
+    // re-read on 30 Nov 2026:
+    //   Whito  https://whito.co.uk/research/website-design-costs-uk/
+    stores: {
+      title: 'Ecommerce website design for Southampton businesses',
+      lead: 'FactoryJet designs and builds ecommerce websites for Southampton and Hampshire firms, from retailers selling to the public to port and marine suppliers with trade accounts. We build the store, connect it to the systems you already run, and set up product and category pages for search before launch.',
+      items: [
+        { title: 'Shopify and WooCommerce stores', note: 'Shopify suits a team that wants hosting and updates handled; WooCommerce suits a business already on WordPress or needing more control. We recommend the one that fits your catalogue and your team.' },
+        { title: 'Trade ordering for port and marine suppliers', note: 'Account customers log in, see their own prices and reorder parts or provisions without an email chain. The GPSUK trade storefront works this way.' },
+        { title: 'Moving platforms without losing rankings', note: 'Moves from Magento, WooCommerce or an older platform to a new store, with every product and category URL mapped and redirected before launch so your Google rankings carry over.' },
+        { title: 'Stock and order sync', note: 'Orders, stock and invoices passing between the store and your accounting or ERP system, so nobody types them twice.' },
+      ],
+      links: [
+        { href: '/uk/ecommerce-development', label: 'E-commerce development in the UK' },
+        { href: '/uk/shopify-development', label: 'Shopify development in the UK' },
+        { href: '/case-studies/gpsuk-promotional-products', label: 'The GPSUK trade storefront' },
+        { href: 'https://whito.co.uk/research/website-design-costs-uk/', label: 'UK website cost ranges (Whito)' },
+      ],
+    },
+    sections: [
+      {
+        id: 'chandlers-ford',
+        title: 'Web design in Chandlers Ford, Eastleigh and nearby towns',
+        lead: 'FactoryJet designs websites for businesses in Chandlers Ford, Eastleigh and the towns around Southampton, as well as in the city itself. A lot of Hampshire firms trade from the towns rather than the centre, and their buyers search with the town name, so a page that names the town you serve does real work.',
+        items: [
+          { title: 'Chandlers Ford and Eastleigh', note: 'Professional services, trades and retailers serving the north of Southampton. A clear service page for each town brings in searches the city-wide term misses.' },
+          { title: 'Hedge End and Fareham', note: 'Service businesses covering the M27 corridor towards Portsmouth, where catchments overlap and buyers do not always search by the nearest city.' },
+          { title: 'Totton and Romsey', note: 'Firms west of the city and into the Test Valley, often serving rural customers across a wide area.' },
+          { title: 'Winchester', note: 'Professional and independent businesses that sell across Hampshire and want a site that reads as established.' },
+        ],
+      },
+    ],
+    copy: {
+      metaTitle: 'Southampton Website Design & Ecommerce | FactoryJet',
+      metaDescription: 'Website design and ecommerce for Southampton, Chandlers Ford and Hampshire firms. UK cost ranges explained, fixed price per agreed scope, you own the code.',
+      h1: 'Website design and online stores for Southampton businesses',
+      heroLead: 'Southampton website design and ecommerce for firms across the city, Chandlers Ford, Eastleigh and the rest of Hampshire: business websites, Shopify and WooCommerce stores, and trade ordering for port and marine suppliers. Fixed price per phase, a written scope first, and you own the code.',
+      answerFirstHeadline: 'FactoryJet is a web design and development agency for Southampton businesses. We build business websites, online stores and AI tools for firms in Southampton, Chandlers Ford, Eastleigh and across Hampshire, with one team on both the design and the code.',
+      answerFirstNote: 'A business website of up to 5 pages can go live in under 7 days; stores and integrations get a phased timeline after scoping. You own the code, the domain and the data on day one, there is no long contract, and if what you need is smaller than what you asked for, we say so before quoting.',
+      faqTitle: 'Southampton website design questions',
+      extraFaqs: [
+        {
+          q: 'How much does an affordable business website cost in Southampton?',
+          a: 'Whito listed £1,500 to £3,000 for a 5-page business site from a UK freelancer and £3,000 to £5,000 from an agency, and do-it-yourself builders at £10 to £50 a month (read 30 November 2026). Most UK businesses paid £3,000 to £6,000 for a professionally built site. These are UK figures; we found no Southampton-only survey. FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign.',
+        },
+        {
+          q: 'How much does an ecommerce website cost in Southampton?',
+          a: 'Whito listed £5,000 to £20,000 or more for an ecommerce website in the UK (read 30 November 2026). Platform fees, payment charges and paid apps come on top of the build. Where a store lands in that range depends on product count, trade pricing rules, and links to stock or accounting systems. FactoryJet quotes a fixed price per phase in writing after a short scoping call.',
+        },
+        {
+          q: 'Who is the best web design company in Southampton?',
+          a: 'The best web design company for a Southampton business shows live sites you can click through, has reviews you can verify on Clutch, hands over the code and domain, and puts a fixed scope in writing. FactoryJet is our answer: rated 5.0 on Clutch, 500+ businesses served and 97% delivered on time or early. Judge any agency, us included, on those four checks, and get more than one quote.',
+        },
+        {
+          q: 'I need a new website for my small business in Southampton. Who should I talk to?',
+          a: 'Talk to two or three providers and compare written quotes. Before you call, write down the pages you need and what the site has to do: bring in enquiries, take bookings or sell online. Then check each provider\'s reviews on Clutch, ask who owns the code and domain at the end, and ask what edits after launch cost. Our free site review is a quick place to start.',
+        },
+        {
+          q: 'Do you design websites for businesses in Chandlers Ford and Eastleigh?',
+          a: 'Yes. We design websites for businesses in Chandlers Ford, Eastleigh, Hedge End, Totton, Romsey, Fareham and Winchester as well as Southampton itself. Projects run over video calls and shared documents, so the town you trade from makes no difference to cost or timeline. Each town you serve can get its own page that says what you do there.',
+        },
+        {
+          q: 'Do you build WordPress websites?',
+          a: 'Yes, where WordPress fits. It suits content-heavy sites, teams that already know the editor, and WooCommerce stores. Where a different platform is the better choice, such as Shopify for a store your team wants hosted and updated for them, we say so before quoting. Either way you own the site, the hosting account and the domain.',
+        },
+      ],
+      faqAnswers: {
+        'What does a website cost?': 'It moves with page count, content, and how many systems have to connect, such as payments, stock or accounts. UK market ranges for Southampton businesses are in the cost questions at the top of this list. FactoryJet quotes a fixed price per agreed scope after a short call, in writing, before any work starts.',
+        'Do you build online stores?': 'Yes. For Southampton businesses that usually means Shopify, WooCommerce or a B2B trade store where account customers reorder at their own prices. The platform follows your catalogue size, your trade rules and what has to connect to your stock system. The ecommerce section on this page sets out what that work covers.',
+      },
+    },
   },
 }
 

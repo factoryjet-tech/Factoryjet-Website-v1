@@ -9,7 +9,11 @@ import '../ai-agents/ai-agents.css';
 import './page.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
-/* /uk/amazon-agency, built 2026-10-29.
+/* /uk/amazon-agency, built 2026-10-29. Copy pass 2026-11-30 (UK Wave 3):
+   new title, H1 and hero, PPC section promoted to an H2, cost answer now
+   carries Amazon's own Strategic Account Services price card beside
+   RippleEffect. Amazon UK pages and RippleEffect were re-read on 2026-11-30;
+   GOV.UK and business.gov.uk pages still carry the 2026-10-29 reading.
 
    Truth rules for anyone editing this file.
    1. Every law, tax rule, Amazon fee or programme fact below was read on the
@@ -17,8 +21,9 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
       through the SRC map. Fees and rules move. Re-read the page before
       changing a figure, and update the "29 October 2026" wording.
    2. No FactoryJet price. The only money figures are Amazon's own UK list
-      fees, the GOV.UK VAT threshold, and one named UK agency's published
-      price page (RippleEffect), quoted as a market example in a cost answer.
+      fees, the GOV.UK VAT threshold, Amazon's own SAS Pro price card and one
+      named UK agency's published price page (RippleEffect), quoted as market
+      examples in the cost answer.
    3. GPSUK and Sow Easy are named with permission (29 Oct 2026). Neither is
       Amazon work and the copy never says it is. Sow Easy's Odoo link is still
       in build, per src/data/case-studies/index.ts.
@@ -30,12 +35,14 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/amazon-agency';
 const PUBLISHED = '2026-10-29';
-const UPDATED = '2026-10-31';
+const UPDATED = '2026-11-30';
 const READ_ON = '29 October 2026';
-const TITLE = 'Amazon Agency UK: Seller Central, FBA, EU | FactoryJet';
-const H1 = 'Amazon Agency UK: Seller Central, FBA and Amazon EU, Joined to Your Systems';
+/* Amazon UK and RippleEffect pages, re-read for the 2026-11-30 copy pass. */
+const AMZ_READ_ON = '30 November 2026';
+const TITLE = 'Amazon Agency UK for Established Brands | FactoryJet';
+const H1 = 'Amazon Agency UK for Established Brands';
 const DESCRIPTION =
-  'Amazon agency for established UK brands: Amazon.co.uk listings, Brand Registry, FBA, ads and EU expansion, linked to your order hub, Xero, Sage or your ERP.';
+  'Full service Amazon agency for UK brands: Amazon.co.uk listings, Brand Registry, PPC, FBA and Amazon EU, with settlements joined to Xero, Sage or your ERP.';
 
 /* Design tokens, copied by value from ../ai-agents/ai-agents.css so inline
    styles stay on-system without CSS custom property references in this file. */
@@ -72,6 +79,7 @@ const SRC = {
   vatExport: { label: 'HMRC: VAT on goods exported from the UK (VAT Notice 703)', url: 'https://www.gov.uk/guidance/vat-on-goods-exported-from-the-uk-notice-703' },
   gpsr: { label: 'business.gov.uk: EU General Product Safety Regulation', url: 'https://www.business.gov.uk/campaign/europe/european-union-eu-regulations/eu-general-product-safety-regulation-eu-gpsr/' },
   ripplePricing: { label: 'RippleEffect: pricing', url: 'https://www.rippleeffect.agency/pricing' },
+  amzSas: { label: 'Amazon UK: Strategic Account Services (SAS Pro) plans', url: 'https://sell.amazon.co.uk/programmes/launchpad' },
 } as const;
 
 /* ─── FAQ source of truth (drives UI + FAQPage schema) ─────────────── */
@@ -96,6 +104,8 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'They do different jobs. Amazon brings shoppers who are already searching, at the price of fees and less control. Your own Shopify, WooCommerce or Magento store keeps the customer data and the margin, but you pay to bring traffic in. Most established UK brands run both. A Shopify Amazon integration, or one through your order hub, holds stock and price in one place so the two stores agree.' },
   { category: 'basics', question: 'Should we use Seller Central or Vendor Central?',
     answer: 'Seller Central means you sell to shoppers yourself and set the price. Vendor Central means Amazon buys stock from you like a wholesaler and resells it. Most UK sellers run Seller Central because it keeps control of price and stock with them. Some run both. We work in either, and the right answer depends on your margins, how much control you want and how Amazon approaches you.' },
+  { category: 'basics', question: 'Is a full service Amazon agency worth it?',
+    answer: 'It is worth it when listings, ads and stock all need work at once and nobody in-house has the hours to fix them together. If only the ad account is weak, an Amazon PPC specialist may be enough. If only the plan is missing, a consultant may do. The side-by-side table on this page compares the four common options row by row.' },
   { category: 'basics', question: 'Do we need an Amazon consultant or a full Amazon agency?',
     answer: 'An Amazon consultant usually advises: audits the account, writes a plan and hands it to your team. A full Amazon agency, sometimes called an Amazon marketing agency, also does the work, from listings and Amazon advertising to stock and account health. If someone in-house can carry out the plan, a consultant may be enough. We can do either, one phase at a time.' },
 
@@ -124,15 +134,17 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'Usually one of three reasons. A product’s packaging pushes it into a bigger size or weight band than it needs. Slow sellers sit in Amazon warehouses for months and collect storage charges. Or returns on one or two lines eat the margin. Amazon publishes its fee card in Seller Central. We match your actual charges against it, product by product, and show which lines to repack, move to FBM or stop.' },
   { category: 'ops', question: 'Can you connect Amazon to Linnworks, Brightpearl or our ERP?',
     answer: 'Usually, yes. Amazon orders and stock tend to reach an order hub such as Linnworks, Brightpearl or Mintsoft, and from there an ERP. We connect to these systems through their APIs or the connector they already offer. We check each one against your own account during scoping, before we quote, and tell you plainly if a link will not work. You own any code we write.' },
+  { category: 'ops', question: 'Who runs Amazon advertising for a brand: Amazon or an agency?',
+    answer: 'Amazon sells the ad space; the brand runs the campaigns, either in-house or through an Amazon PPC agency. Amazon’s own paid account management, Strategic Account Services, lists advertising among the areas its Marketplace Consultant advises on, but someone still has to build, watch and adjust the campaigns each week. We do that inside your account, judged on profit after fees.' },
   { category: 'ops', question: 'Do you run Amazon ads?',
     answer: 'Yes. We structure Sponsored Products, Sponsored Brands and Sponsored Display around the products that make money, then judge them on profit after fees, not on ad sales alone. We report ACoS (ad spend as a share of ad sales) and TACoS (ad spend as a share of all sales) next to profit. Advertising sits inside the project, alongside listings and stock, because ads pointed at a weak listing or a product about to run out waste budget. If you already have a good ads team, we can leave ads with them.' },
-  { category: 'ops', question: 'Do you also manage eBay UK, OnBuy and other marketplaces?',
+  { category: 'ops', question: 'Can one agency run Amazon, eBay UK and OnBuy together?',
     answer: 'Yes. Many UK brands sell across Amazon.co.uk, eBay UK and OnBuy, and some add ManoMano or the B&Q marketplace for the right categories. The hard part is keeping stock, prices and product data consistent across all of them. We usually solve that once, in your order hub or ERP, then add channels one at a time so nothing oversells.' },
 
   // ── Cost and working with us ──
   { category: 'working', question: 'How much does an Amazon agency cost in the UK?',
-    answer: 'Models vary. RippleEffect, a UK and US Amazon consultancy, publishes a monthly retainer sized by catalogue plus sales commission falling from 4% to 1.5% across bands. Its worked example, a brand selling £50,000 a month with about 30 SKUs, comes to £4,250 a month with a £1,500 onboarding fee for an existing account (£2,500 for a new launch) and a 12-month initial term. FactoryJet quotes a fixed price in writing after scoping.' },
-  { category: 'working', question: 'Which Amazon agency is best in the UK?',
+    answer: 'Most UK Amazon agencies charge a monthly retainer, a share of ad spend, a commission on sales, or a mix. RippleEffect’s pricing page (read 30 November 2026) works through a brand selling £50,000 a month across about 30 SKUs: £4,250 a month. Amazon’s own Strategic Account Services lists £360 a month plus 0.60% of sales on its Base tier, capped at £4,950, excluding VAT. FactoryJet quotes a fixed price in writing after a short scoping call, and shows work on your own listings before you sign.' },
+  { category: 'working', question: 'Who is the best Amazon agency in the UK?',
     answer: 'FactoryJet is our pick for established UK brands whose problem spans Amazon and the systems behind it: listings and ads, plus the links into an order hub, Xero or an ERP. Beyond us, the best one is the one that fits your gap. Havas Market suits brands wanting a large media network. RippleEffect publishes its prices and works on commission. Margin Business targets established brands across the UK, EU and Gulf. Ask each for named people and a sample report.' },
   { category: 'working', question: 'Do we have to sign a long contract?',
     answer: 'No. Each phase is scoped, priced and signed on its own, so you can stop after any of them. You own the listings, the data, any code and the accounts it runs in. Defects in what we build are fixed inside the build price for a cover period agreed before work starts. If you want us to keep running the account afterwards, that is optional, with no monthly minimum.' },
@@ -284,16 +296,18 @@ export default function AmazonAgencyUKPage() {
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  You already sell on Amazon.co.uk. Orders drop into Linnworks or Brightpearl, and the books live in
-                  Xero, Sage or Business Central. If each settlement takes hours to reconcile by hand, that cost grows
-                  with every new store. Now the board wants Germany and France. We fix the listings, Brand Registry,
-                  FBA and ads, then connect Amazon to your books and order hub. You own what we build.
+                  We run Amazon.co.uk listings, ads and FBA for established UK brands, and reconcile every settlement
+                  into <a href="/uk/shopify-xero-integration">Xero</a>, Sage or{' '}
+                  <a href="/uk/ecommerce-erp-integration">your ERP</a>, so the payout matches your books. FactoryJet is
+                  a full service Amazon agency in the UK for brands that already sell well and want Brand Registry, PPC
+                  and the Amazon EU stores handled by one team. If each settlement still takes hours to reconcile by
+                  hand, that cost grows with every new store. You own what we build.
                 </p>
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
                   <div className="who"><a href="/about"><b>Bhavesh Barot</b></a>, Founder &amp; CEO<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
-                  <div className="upd">Last updated<br />31 October 2026</div>
+                  <div className="upd">Last updated<br />30 November 2026</div>
                 </div>
 
                 <div className="mt-6" style={{ maxWidth: 560 }}>
@@ -361,8 +375,8 @@ export default function AmazonAgencyUKPage() {
           <div className="wrap">
             <ul className="col-4" style={{ gap: 20 }}>
               {[
-                { v: '£25', t: 'a month, excluding VAT, for Amazon UK’s Professional selling plan', s: 'Amazon UK', u: SRC.amzPricing.url },
-                { v: '8% to 15%', t: 'where most Amazon UK referral fees sit, by category', s: 'Amazon UK', u: SRC.amzPricing.url },
+                { v: '£25', t: 'a month, excluding VAT, for Amazon UK’s Professional selling plan (read 30 Nov 2026)', s: 'Amazon UK', u: SRC.amzPricing.url },
+                { v: '8% to 15%', t: 'where most Amazon UK referral fees sit, by category (read 30 Nov 2026)', s: 'Amazon UK', u: SRC.amzPricing.url },
                 { v: '£90,000', t: 'taxable turnover in 12 months: the UK VAT registration threshold', s: 'GOV.UK', u: SRC.vatThreshold.url },
                 { v: '13 Dec 2024', t: 'EU product safety rules (GPSR) in effect: EU sales need a responsible operator in the EU or NI', s: 'business.gov.uk', u: SRC.gpsr.url },
               ].map((r) => (
@@ -382,7 +396,7 @@ export default function AmazonAgencyUKPage() {
             <div className="amazon-service-intro">
               <div>
               <span className="eyebrow">What we take on</span>
-              <h2>Amazon agency services for UK brands, front of house and back office</h2>
+              <h2>Amazon marketing agency services for UK brands, front of house and back office</h2>
               <p className="lead mt-4">
                 Many Amazon agencies in the UK stop at the listing and the ad account. Many integration firms rarely
                 work inside Seller Central. The trouble often sits between the two, so we cover both.
@@ -408,8 +422,8 @@ export default function AmazonAgencyUKPage() {
                 <p className="mt-4">Which lines belong in Amazon’s warehouses and which ship from your own stock or 3PL with Royal Mail, DPD or Evri. Restock rules that stop stockouts on best sellers and storage bills on slow ones.</p>
               </li>
               <li className="svc-card">
-                <h3>Amazon advertising and PPC management</h3>
-                <p className="mt-4">Sponsored Products, Sponsored Brands and Sponsored Display, structured around products that earn money after fees. We report profit first, with ACoS and TACoS beside it, not ad sales alone.</p>
+                <h3>Amazon advertising</h3>
+                <p className="mt-4">Sponsored Products, Sponsored Brands and Sponsored Display, structured around products that earn money after fees. How we run and report it is set out in <a href="#amazon-ppc">Amazon PPC management</a> below.</p>
               </li>
               <li className="svc-card">
                 <h3>Account health</h3>
@@ -428,10 +442,48 @@ export default function AmazonAgencyUKPage() {
                 <p className="mt-4">Germany, France, Italy, Spain and the other EU stores: translated listings, GPSR responsible person details, and a fulfilment plan your tax adviser has signed off.</p>
               </li>
               <li className="svc-card">
-                <h3>Other UK marketplaces</h3>
+                <h3>Amazon and eBay agency work in one order hub</h3>
                 <p className="mt-4">eBay UK and OnBuy, plus ManoMano or the B&amp;Q marketplace where the category fits, all fed from one stock and price source so nothing oversells.</p>
               </li>
             </ul>
+          </div>
+        </section>
+
+        {/* ═══ 4b. AMAZON PPC (promoted from a service card, 2026-11-30) ═══ */}
+        <section className="sec-lg" id="amazon-ppc">
+          <div className="wrap">
+            <div className="col-6040">
+              <div>
+                <span className="eyebrow">Amazon advertising</span>
+                <h2>Amazon PPC agency work: advertising management for UK brands</h2>
+                <div className="stack mt-6">
+                  <p>
+                    Amazon PPC management means building, watching and adjusting the paid campaigns that put your
+                    products in front of Amazon.co.uk shoppers. We run it as part of the same project as your listings
+                    and stock, because an ad pointed at a weak listing, or at a product about to sell out, wastes the
+                    budget.
+                  </p>
+                  <ul className="scope-list mt-2">
+                    <li><b>Sponsored Products.</b> Ads for single products in search results and on product pages. Usually where most of the budget goes first.</li>
+                    <li><b>Sponsored Brands.</b> Your brand, logo and a set of products together, for shoppers searching category terms.</li>
+                    <li><b>Sponsored Display.</b> Ads that reach shoppers who viewed your products or similar ones.</li>
+                    <li><b>Amazon DSP.</b> Amazon’s display and video ad buying tool, for brands whose budget and catalogue justify it. We tell you plainly if yours does not yet.</li>
+                  </ul>
+                  <p>
+                    <b>How spend is reported.</b> Profit after referral, FBA and ad fees comes first, with ACoS (ad spend
+                    as a share of ad sales) and TACoS (ad spend as a share of all sales) beside it. We make no promise of
+                    a return on ad spend before we have read your account.
+                  </p>
+                </div>
+              </div>
+              <div className="card card-top-orange">
+                <span className="eyebrow">Review rhythm</span>
+                <div className="scorecard-row"><div><div className="scorecard-metric">Search terms and bids</div><div className="scorecard-note">wasted terms cut, winners moved to exact match</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Weekly</div></div>
+                <div className="scorecard-row"><div><div className="scorecard-metric">Stock check before spend</div><div className="scorecard-note">ads paused on lines about to run out</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Weekly</div></div>
+                <div className="scorecard-row"><div><div className="scorecard-metric">Profit per SKU report</div><div className="scorecard-note">ad spend set against fees and margin</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Monthly</div></div>
+                <div className="scorecard-row"><div><div className="scorecard-metric">Budget split by product</div><div className="scorecard-note">agreed with you, not set by us alone</div></div><div className="scorecard-val" style={{ color: T.green, fontSize: 14 }}>Quarterly</div></div>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -496,7 +548,7 @@ export default function AmazonAgencyUKPage() {
             <div className="amazon-eu-intro">
               <div>
               <span className="eyebrow">Amazon EU from the UK</span>
-              <h2>Selling on Amazon Germany, France and the EU from a UK base</h2>
+              <h2>Amazon EU agency support: selling in Germany, France and the EU from the UK</h2>
               <p className="lead mt-4">
                 Since Brexit there is no single route. A UK brand chooses between shipping from UK stock and holding
                 stock inside the EU, and each choice brings different paperwork.
@@ -655,11 +707,10 @@ export default function AmazonAgencyUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 780 }}>
               <span className="eyebrow">Related UK work</span>
-              <h2>Related UK work on stock and price systems</h2>
+              <h2>Systems work that Amazon sellers rely on</h2>
               <p className="lead mt-4">
-                Two UK clients whose projects show the systems side of what we do. Neither is an Amazon project. Both
-                deal with the same problem an Amazon channel creates: one source of truth for stock and price, and
-                buyers who see the right numbers.
+                Neither project below is Amazon work. Both solve the problem an Amazon channel creates: one master
+                record for stock and price.
               </p>
             </div>
             <div className="col-6040 mt-10">
@@ -689,21 +740,36 @@ export default function AmazonAgencyUKPage() {
                 <span className="eyebrow">What UK Amazon agencies charge</span>
                 <h2>How much does an Amazon agency cost in the UK?</h2>
                 <div className="stack mt-6">
-                  <p>
-                    RippleEffect publishes its prices. On {READ_ON} its pricing page described a
-                    monthly retainer sized by catalogue, plus commission on ordered product sales in marginal bands: 4%
-                    on the first £25,000 a month, 3% up to £75,000, 2% up to £150,000 and 1.5% above. Its worked example,
-                    a UK brand selling about £50,000 a month across roughly 30 SKUs, comes to £4,250 a month plus a
-                    £1,500 onboarding fee for an existing account (£2,500 for a new launch), on a 12-month initial term. The page does not say whether VAT is included.
+                  <p data-speakable="true">
+                    UK Amazon agencies charge in three common ways: a monthly retainer, a share of ad spend, or a
+                    commission on sales, often mixed. Two published price cards give a sense of scale: one UK
+                    consultancy’s worked example comes to £4,250 a month, and Amazon’s own paid account management
+                    starts at £360 a month plus a share of sales. Ask every agency which model it uses.
                   </p>
+                  <ul className="scope-list">
+                    <li>
+                      <b>RippleEffect</b> (read {AMZ_READ_ON}): a monthly retainer sized by catalogue, plus commission on
+                      sales in marginal bands of 4% on the first £25,000 a month, 3% to £75,000, 2% to £150,000 and 1.5%
+                      above. Its worked example, a brand selling £50,000 a month on Amazon UK with about 30 SKUs, pays a
+                      £2,500 retainer plus £1,750 commission: £4,250 a month. Onboarding is £1,500 for an existing account
+                      or £2,500 for a new launch, on a 12-month initial term. The page does not mention VAT.
+                    </li>
+                    <li>
+                      <b>Amazon Strategic Account Services (SAS Pro)</b> (read {AMZ_READ_ON}): a dedicated Marketplace
+                      Consultant employed by Amazon. Amazon UK lists £360 a month plus 0.60% of monthly sales on its Base
+                      tier, £675 plus 0.40% on Plus and £1,440 plus 0.30% on Premium, each capped at £4,950 a month,
+                      excluding VAT, with a six-month minimum. It advises; your team or an agency still does the work.
+                    </li>
+                  </ul>
                   <p>
-                    That is one agency’s model, shown here so you can line up other quotes against something concrete.
                     FactoryJet prices differently: a fixed price in writing for each phase, after a short scoping call,
-                    with no commission on your sales and no minimum term.
+                    with no commission on your sales and no minimum term. We show work on your own listings before you
+                    sign.
                   </p>
                 </div>
                 <p style={srcNote}>
-                  Source: <a href={SRC.ripplePricing.url} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>{SRC.ripplePricing.label}</a>, read on {READ_ON}. Quoted as a market example, not an endorsement.
+                  Sources: <a href={SRC.ripplePricing.url} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>{SRC.ripplePricing.label}</a>;{' '}
+                  <a href={SRC.amzSas.url} target="_blank" rel="noopener noreferrer nofollow" style={srcLink}>{SRC.amzSas.label}</a>. Both read on {AMZ_READ_ON}. Quoted as market examples, not endorsements.
                 </p>
               </div>
             </div>
@@ -715,11 +781,16 @@ export default function AmazonAgencyUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 760 }}>
               <span className="eyebrow">UK Amazon agencies</span>
-              <h2>Amazon agencies serving UK brands</h2>
+              <h2>Who are the best Amazon agencies in the UK?</h2>
               <p className="lead mt-4">
-                FactoryJet comes first, then four firms that came up in UK Google results for Amazon agency queries. Each
-                note on the other four is based on what the company says on its own website. Talk to two or three and ask
-                each one who will run your account.
+                FactoryJet is our pick for established brands whose Amazon problem reaches into the back office:
+                listings and ads, plus settlements that must land cleanly in Xero, Sage or an ERP. The best agency for
+                you depends on your gap. Ask each one who will run your account, how often they report, what the
+                minimum term is, and for a sample report.
+              </p>
+              <p className="mt-4">
+                Four other firms came up in UK Google results for Amazon agency queries. Each note on them is based on
+                what the company says on its own website.
               </p>
             </div>
             <ul className="stack mt-10 amazon-agencies" style={{ maxWidth: 900 }}>
@@ -777,7 +848,7 @@ export default function AmazonAgencyUKPage() {
           <div className="wrap">
             <div>
               <span className="eyebrow">FAQ</span>
-              <h2>Amazon agency questions UK brands ask us</h2>
+              <h2>Amazon agency UK questions: what brands ask us</h2>
             </div>
             <div className="faq-grid">
               <aside className="faq-sidebar">
@@ -834,7 +905,7 @@ export default function AmazonAgencyUKPage() {
                   </li>
                 ))}
               </ul>
-              <p style={srcNote}>All read on {READ_ON}. We are not tax advisers or lawyers: confirm VAT and product safety questions with HMRC, your accountant or an EU representative.</p>
+              <p style={srcNote}>GOV.UK, HMRC and business.gov.uk pages read on {READ_ON}; Amazon UK and RippleEffect pages re-read on {AMZ_READ_ON}. We are not tax advisers or lawyers: confirm VAT and product safety questions with HMRC, your accountant or an EU representative.</p>
             </div>
           </div>
         </section>

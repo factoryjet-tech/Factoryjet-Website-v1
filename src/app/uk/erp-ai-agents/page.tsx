@@ -41,13 +41,22 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/erp-ai-agents';
 const PUBLISHED = '2026-10-29';
-const UPDATED = '2026-10-31';
+const UPDATED = '2026-11-30';
 const READ_ON = '29 October 2026';
-const UPDATED_LABEL = '31 October 2026';
-const TITLE = 'ERP AI Agents UK: Sage, Xero, NetSuite, Odoo | FactoryJet';
-const H1 = 'ERP AI Agents for UK Businesses: Drafts in Sage, NetSuite, Odoo or Xero';
+const UPDATED_LABEL = '30 November 2026';
+const TITLE = 'AI for ERP UK: Agents in Sage, Xero, NetSuite and Odoo';
+const H1 = 'AI for ERP: UK Agents That Draft Quotes, Orders and Bills';
 const DESCRIPTION =
-  'AI agents inside Sage, NetSuite, Business Central, Odoo and Xero for UK firms. They draft quotes, orders and bills. Your team approves before anything posts.';
+  'AI for ERP, built for UK firms. Agents draft quotes, sales orders and supplier bills in Sage, NetSuite, Business Central, Odoo or Xero, and a person approves each one.';
+
+/* Wave 3 (30 Nov 2026): this page is the UK ERP hub. The full Making Tax
+   Digital, UK GDPR and EU AI Act explanations live in section 7 (anchors
+   #mtd, #uk-gdpr, #eu-ai-act). The Odoo and NetSuite spokes summarise them
+   and link here, so change the law text here first. EU AI Act dates, the
+   Data (Use and Access) Act commencement, the ICO AI pages and the Frappe
+   REST API page were re-read on 30 November 2026. sage.com returned HTTP 403
+   again on 30 November 2026, so rule 2 below still stands. */
+const HUB_READ_ON = '30 November 2026';
 const IMG = '/images/us/services/erp-ai-agents';
 
 /* Design tokens, copied by value from ../ai-agents/ai-agents.css so inline
@@ -68,7 +77,7 @@ const T = {
 const crumbs = [
   { name: 'FactoryJet', url: 'https://factoryjet.com' },
   { name: 'UK', url: 'https://factoryjet.com/uk' },
-  { name: 'ERP AI Agents', url: CANONICAL },
+  { name: 'AI for ERP', url: CANONICAL },
 ];
 
 /* Sources. One map, used by every inline source note AND by the visible
@@ -88,6 +97,9 @@ const SRC = {
   govVat700: { label: 'GOV.UK: VAT guide (VAT Notice 700), section 16 on VAT invoices', url: 'https://www.gov.uk/guidance/vat-guide-notice-700' },
   govVatCheck: { label: 'GOV.UK: Check a UK VAT number', url: 'https://www.gov.uk/check-uk-vat-number' },
   govDuaa: { label: 'GOV.UK: Data (Use and Access) Act 2025, data protection and privacy changes', url: 'https://www.gov.uk/guidance/data-use-and-access-act-2025-data-protection-and-privacy-changes' },
+  govDuaaCommence: { label: 'GOV.UK: Data (Use and Access) Act 2025, plans for commencement', url: 'https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement' },
+  icoAi: { label: 'ICO: Artificial intelligence guidance and the AI and data protection risk toolkit', url: 'https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/' },
+  frappeRest: { label: 'Frappe Framework documentation: REST API (used by ERPNext)', url: 'https://docs.frappe.io/framework/user/en/api/rest' },
   euAiActScope: { label: 'European Commission AI Act Service Desk: Article 2, scope', url: 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-2' },
   euAiActTimeline: { label: 'European Commission: AI Act, regulatory framework and timeline', url: 'https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai' },
   leverx: { label: 'LeverX: AI agent development cost UK (4 October 2026)', url: 'https://leverx.com/en-gb/blog/ai-agent-development-cost-uk' },
@@ -103,6 +115,7 @@ const SOURCE_KEYS = Object.keys(SRC) as SrcKey[];
 /* FAQ source of truth (drives the visible FAQ and the FAQ schema). */
 const FAQ_CATEGORIES = [
   { key: 'basics', label: 'ERP agents explained' },
+  { key: 'accounting', label: 'AI for accounting' },
   { key: 'systems', label: 'Sage, Xero, NetSuite, Odoo, Business Central' },
   { key: 'rules', label: 'VAT, MTD, UK GDPR and the EU AI Act' },
   { key: 'working', label: 'Cost, time and working with us' },
@@ -134,7 +147,38 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer:
       'Not in anything we build. The agent saves a draft and a named person approves it before it posts. The agent also signs in as its own user, with only the permissions that job needs, so the audit trail shows who did what. Microsoft takes the same line: its Business Central agent asks a person to review every outgoing message and does not post documents.',
   },
+  // AI for accounting
+  {
+    category: 'accounting',
+    question: 'Is there an AI software for accounting?',
+    answer:
+      'Yes, in three forms. Ledgers now ship their own AI: Xero has JAX, Odoo has its AI app, Microsoft has the Business Central Sales Order Agent, and Sage names its assistant Sage Copilot. Capture tools such as Dext read bills and receipts into your ledger. A custom agent covers the jobs and systems those leave out. The four-way table in the built-in or custom section compares them.',
+  },
+  {
+    category: 'accounting',
+    question: 'Is there a ChatGPT for accounting, and is there a free one?',
+    answer:
+      'ChatGPT and Claude can work with accounting data once a connector signs them in to your system. Oracle’s FAQ names both as supported clients for NetSuite and says its connector is not a paid feature, though the AI client may need a paid plan. Microsoft bills its Business Central agent in Copilot Credits. What a free chat tool will not do is post entries under your rules with an audit trail, so keep a named person approving every draft.',
+  },
+  {
+    category: 'accounting',
+    question: 'Is AI replacing accountants?',
+    answer:
+      'No. In everything we build, the agent reads documents and saves drafts. Your accountant still sets the posting rules, reviews the period, advises you and files the VAT Return. The agent follows the nominal codes and VAT rates your accountant signs off and never invents one. A qualified person checks its first draft and stays answerable for the result.',
+  },
+  {
+    category: 'accounting',
+    question: 'Is there an AI Sage?',
+    answer:
+      'Yes. Sage names its own AI assistant Sage Copilot. We could not read Sage’s product pages to confirm which features reach which edition, because sage.com returned an access error to our fetches on 29 October and again on 30 November 2026. Ask Sage or your reseller in writing what your Sage 50, Sage 200 or Sage Intacct licence includes. A custom agent adds work that crosses Sage and a second system, such as an order inbox or Linnworks.',
+  },
   // Systems
+  {
+    category: 'systems',
+    question: 'Can an AI agent connect to ERPNext?',
+    answer:
+      'Yes. ERPNext runs on the Frappe Framework, and Frappe’s documentation says it generates REST endpoints for every record type (a DocType) and accepts an API key and secret per user. Requests run as that user, so the agent gets its own user with only the roles its job needs. ERPNext is on our confirmed ERP experience list, alongside Odoo, NetSuite and SAP Business One.',
+  },
   {
     category: 'systems',
     question: 'Does Business Central have an AI agent for sales orders?',
@@ -212,20 +256,26 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'rules',
     question: 'Does UK GDPR allow an AI agent to make decisions about people?',
     answer:
-      'The agents on this page draft records for a person to approve, so a human makes the decision. Where a business does use solely automated decisions with significant effects, GOV.UK says the Data (Use and Access) Act 2025, which received Royal Assent on 19 June 2025, sets a more permissive framework with safeguards: people must be told, can challenge the decision and can obtain human intervention. Take data protection advice for your case.',
+      'The agents on this page draft records for a person to approve, so a human makes the decision. Where a business does use solely automated decisions with significant effects, GOV.UK says the Data (Use and Access) Act 2025, which received Royal Assent on 19 June 2025, sets a more permissive framework with safeguards: people must be told, can challenge the decision and can obtain human intervention. GOV.UK says most of the Act’s data protection changes came into force on 5 February 2026. Take data protection advice for your case.',
   },
   {
     category: 'rules',
     question: 'Does the EU AI Act apply to a UK company?',
     answer:
-      'It can. Article 2 covers firms outside the EU that build an AI system (providers) or use one (deployers) where its output is used in the Union. A UK wholesaler running an agent only on its own UK books differs from one whose agent emails quotes to EU buyers. The European Commission says the Act became applicable on 2 August 2026, with some exceptions.',
+      'It can. Article 2 covers firms outside the EU that build an AI system (providers) or use one (deployers) where its output is used in the Union. A UK wholesaler running an agent only on its own UK books differs from one whose agent emails quotes to EU buyers. The European Commission says the Act became applicable on 2 August 2026, with some exceptions: transparency rules come into effect in August 2026, and high-risk rules for uses such as employment apply from 2 December 2027. Take legal advice for your case.',
   },
   // Working with us
   {
     category: 'working',
-    question: 'Who builds AI agents for Sage or Xero in the UK?',
+    question: 'Who is the best company to build AI agents for Sage or Xero in the UK?',
     answer:
-      'FactoryJet designs, builds and supports custom AI agents for UK businesses on Sage, Xero, NetSuite, Business Central and Odoo. Our ERP work covers Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs, on RFQ automation (requests for quotation), daily bookkeeping and purchase and sales order generation. We work beside your ERP partner and your accountant, and we show working software on your own data before you sign.',
+      'FactoryJet designs, builds and supports custom AI agents for UK businesses on Sage, Xero, NetSuite, Business Central and Odoo. We are rated 5.0 on Clutch and deliver 97% of projects on time or early. Whoever you shortlist, judge them on four things: a working demo on your own documents before you sign, a fixed price in writing, a named approver on every draft, and code you own from day one. Our ERP work covers Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs, on RFQ automation (requests for quotation), daily bookkeeping and purchase and sales order generation.',
+  },
+  {
+    category: 'working',
+    question: 'Who can integrate AI agents with our CRM and ERP in the UK?',
+    answer:
+      'FactoryJet builds AI agents that work across a UK firm’s CRM and ERP. One example: a deal marked won in the CRM becomes a draft sales order in the ERP for a person to approve. Our ERP work covers Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs. Before building, we agree with you, your CRM owner and your ERP partner which system owns each record. Our CRM AI agents page covers the CRM side.',
   },
   {
     category: 'working',
@@ -355,7 +405,7 @@ const JOBS: { n: string; t: string; d: string; items: string[] }[] = [
 
 /* What each system gives an agent to work with. Each card restates the
    maker's own page as read on 2026-10-29. The Sage card is our practice only. */
-const SYSTEMS: { name: string; maker: string; door: string; says: string; sources: SrcKey[] }[] = [
+const SYSTEMS: { name: string; maker: string; door: string; says: string; sources: SrcKey[]; on?: string }[] = [
   {
     name: 'Dynamics 365 Business Central',
     maker: 'Microsoft',
@@ -376,6 +426,14 @@ const SYSTEMS: { name: string; maker: string; door: string; says: string; source
     door: 'External JSON-2 API and the Odoo 19 AI app',
     says: 'Odoo AI in version 19 includes its own agents, built from topics (instructions and tools) and sources (the data they refer to). Without topics, Odoo says an agent can only give information, not change the database. For an outside agent, version 19 documents the External JSON-2 API. The older XML-RPC and JSON-RPC routes go in Odoo Online 21.1 (winter 2027) and Odoo 22 (autumn 2028).',
     sources: ['odooAgents', 'odooApi'],
+  },
+  {
+    name: 'ERPNext',
+    maker: 'Frappe',
+    door: 'The Frappe REST API, under a user made for the agent',
+    says: 'ERPNext AI integration runs through the Frappe Framework underneath it. Frappe’s documentation says every record type (a DocType) gets REST endpoints automatically, and that an API key and secret generated for a user sign each request in as that user, so its roles apply. Custom server functions can be called too, once they are whitelisted. ERPNext is on our confirmed ERP experience list.',
+    sources: ['frappeRest'],
+    on: HUB_READ_ON,
   },
   {
     name: 'Xero',
@@ -453,7 +511,7 @@ const jsonLd = {
     {
       '@type': 'Service',
       '@id': `${CANONICAL}#service`,
-      name: 'ERP AI Agents UK',
+      name: 'AI for ERP UK: ERP AI agents',
       serviceType: 'AI agent design, development, implementation and support for ERP and accounting systems: Sage, NetSuite, Dynamics 365 Business Central, Odoo, Xero',
       provider: { '@id': 'https://factoryjet.com/#organization' },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
@@ -514,7 +572,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description:
-      'AI agents inside Sage, NetSuite, Business Central, Odoo and Xero that draft quotes, sales orders, purchase orders and supplier bills for UK teams to approve. Built-in Copilot features compared, MTD and VAT rules sourced.',
+      'AI for ERP in the UK: agents inside Sage, NetSuite, Business Central, Odoo, Xero and ERPNext that draft quotes, sales orders, purchase orders and supplier bills for your team to approve. Built-in assistants compared, MTD, UK GDPR and EU AI Act explained.',
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_GB',
@@ -562,16 +620,17 @@ export default function ErpAiAgentsUKPage() {
             <div className="col-6040">
               <div>
                 <div className="flex-wrap mb-6">
-                  <span className="chip"><span className="dot dot-orange" />ERP AI Agents UK</span>
+                  <span className="chip"><span className="dot dot-orange" />AI for ERP UK</span>
                   <span className="chip">Draft, Approve, Post</span>
                   <span className="chip">Sage, NetSuite, Business Central, Odoo, Xero</span>
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  Your sales office retypes emailed orders into Sage 200. Your accounts team keys supplier bills into
-                  Xero or Business Central, then checks the VAT by eye. FactoryJet designs, builds and supports AI
-                  agents that do the reading and the first draft inside your ERP. A named person on your team
-                  approves every quote, order and bill before it posts.
+                  AI for ERP starts with the work your team retypes. Your sales office keys emailed orders into
+                  Sage 200. Your accounts team enters supplier bills in Xero or Business Central, then checks the VAT
+                  by eye. FactoryJet designs, builds and supports ERP AI agents that do the reading and the first
+                  draft inside your ERP. A named person on your team approves every quote, order and bill before it
+                  posts.
                 </p>
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
@@ -614,13 +673,12 @@ export default function ErpAiAgentsUKPage() {
         <section className="sec">
           <div className="wrap">
             <div className="def" style={{ maxWidth: 940 }} data-speakable="true">
-              <span className="lab">What does an ERP AI agent do for a UK business?</span>
+              <span className="lab">What is AI for ERP, and what does an ERP AI agent do for a UK business?</span>
               <p>
-                AI in ERP means software that reads quote requests, customer purchase orders and supplier bills,
-                looks up your ERP and saves a draft quote, order or bill. A person approves it before it posts.
-                Microsoft, Odoo, Xero and Sage now ship assistants of their own, and Oracle offers a connector for
-                outside AI tools. FactoryJet builds custom agents for the jobs and systems those do not cover, with
-                ERP work on Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs.
+                AI for ERP means software that reads quote requests, customer purchase orders and supplier bills,
+                looks up your ERP and saves a draft quote, order or bill for a person to approve before it posts.
+                Microsoft, Odoo, Xero and Sage ship assistants of their own. FactoryJet builds custom agents for the
+                jobs those do not cover, with ERP work on Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs.
               </p>
             </div>
             <div className="def mt-6" style={{ maxWidth: 940 }}>
@@ -659,6 +717,45 @@ export default function ErpAiAgentsUKPage() {
                 </li>
               ))}
             </ul>
+          </div>
+        </section>
+
+        {/* 3b. PICK YOUR ERP (hub links to every UK ERP route that exists) */}
+        <section className="sec" id="pick-your-erp">
+          <div className="wrap">
+            <div style={{ maxWidth: 820 }}>
+              <span className="eyebrow">Pick your ERP</span>
+              <h2>AI for ERP by system: pick your ERP</h2>
+              <p className="lead mt-4">
+                Odoo and NetSuite each have a page of their own. Sage, Xero, Business Central and ERPNext are
+                covered on this page. The UK rules that apply to every ERP (Making Tax Digital, UK GDPR and the EU
+                AI Act) are explained once, <a href="#uk-rules" style={inlineLink}>further down this page</a>.
+              </p>
+            </div>
+            <ul className="col-2 mt-10">
+              {[
+                { name: 'Odoo AI agents', pill: 'Odoo 19 and 20', href: '/uk/odoo-ai-agents', d: 'Odoo’s own AI app and MCP server compared with a custom agent, the UK localisation and its HMRC limits, and our Sow Easy work on WooCommerce with Odoo.' },
+                { name: 'NetSuite AI agents', pill: 'Oracle', href: '/uk/netsuite-ai-agents', d: 'Oracle’s AI Connector Service and MCP Standard Tools, the role an agent needs, and the jobs a custom NetSuite agent drafts for a UK team.' },
+                { name: 'Sage, Xero, Business Central and ERPNext', pill: 'This page', href: '#systems', d: 'What each maker gives an agent to work with, read on the maker’s own pages, plus the Business Central Sales Order Agent compared line by line.' },
+                { name: 'Store to ERP sync first', pill: 'Integration', href: '/uk/ecommerce-erp-integration', d: 'If orders, stock and prices do not yet flow between your web store and your ERP, that link comes before any agent. Start with ecommerce ERP integration.' },
+              ].map((e) => (
+                <li key={e.name} className="plat-card">
+                  <div className="plat-top">
+                    <h3 className="plat-name"><a href={e.href} style={{ color: 'inherit', textDecoration: 'underline' }}>{e.name}</a></h3>
+                    <span className="plat-pill">{e.pill}</span>
+                  </div>
+                  <p style={{ fontSize: 14 }}>{e.d}</p>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-8" style={{ maxWidth: 820 }}>
+              Prefer to start from the job? See{' '}
+              <a href="/uk/sales-order-automation-ai-agents" style={inlineLink}>sales order automation</a>,{' '}
+              <a href="/uk/accounts-payable-automation" style={inlineLink}>accounts payable automation</a>,{' '}
+              <a href="/uk/accounts-receivable-automation" style={inlineLink}>accounts receivable automation</a>{' '}
+              and <a href="/uk/crm-ai-agents" style={inlineLink}>CRM AI agents</a>. Books in Xero with a Shopify
+              store in front? See <a href="/uk/shopify-xero-integration" style={inlineLink}>Shopify Xero integration</a>.
+            </p>
           </div>
         </section>
 
@@ -782,7 +879,7 @@ export default function ErpAiAgentsUKPage() {
                   </div>
                   <p style={{ fontSize: 14, color: T.ink }}><b>Way in:</b> {s.door}.</p>
                   <p style={{ fontSize: 14, marginTop: 8 }}>{s.says}</p>
-                  {s.sources.length > 0 ? <Sources ids={s.sources} /> : <p style={srcNote}>Our own practice on UK projects, not a maker’s claim.</p>}
+                  {s.sources.length > 0 ? <Sources ids={s.sources} on={s.on} /> : <p style={srcNote}>Our own practice on UK projects, not a maker’s claim.</p>}
                 </li>
               ))}
             </ul>
@@ -802,31 +899,53 @@ export default function ErpAiAgentsUKPage() {
             <div className="col-6040">
               <div>
                 <span className="eyebrow">UK rules the agent has to respect</span>
-                <h2>Making Tax Digital, VAT invoices, UK GDPR and the EU AI Act</h2>
+                <h2>Making Tax Digital, VAT invoices, UK GDPR and the EU AI Act for any ERP agent</h2>
+                <p className="mt-4">
+                  These rules apply whichever ERP you run, so our Odoo and NetSuite pages summarise them and link
+                  here. Your accountant and your legal or data protection adviser have the final word on your case.
+                </p>
                 <div className="stack mt-6">
-                  <p>
+                  <p id="mtd" style={{ scrollMarginTop: 96 }}>
                     <b>Making Tax Digital.</b> Under{' '}
                     <a href={SRC.govMtd.url} target="_blank" rel="noopener noreferrer" style={inlineLink}>VAT Notice 700/22</a>,
-                    data moving between your software must travel by digital link, and API transfer counts. An agent
-                    that writes through your ERP’s API keeps the chain digital. A person retyping a bill breaks it.
+                    all VAT-registered businesses keep records digitally, and data moving between your programs must
+                    travel by digital link. API transfer and CSV import or export count; copy and paste does not. An
+                    agent that writes through your ERP’s API keeps the chain digital. A person retyping a bill breaks
+                    it. The agent prepares drafts; whoever signs the VAT Return still reviews the period and submits
+                    it from your ERP or MTD software, as today.
                   </p>
                   <p>
                     <b>VAT invoices.</b> The bills agent checks each field{' '}
                     <a href={SRC.govVat700.url} target="_blank" rel="noopener noreferrer" style={inlineLink}>VAT Notice 700</a>{' '}
                     lists for a full VAT invoice and flags what is missing. The FAQ below lists the fields.
                   </p>
-                  <p>
-                    <b>UK GDPR.</b> The agents on this page keep a person on every decision. The{' '}
-                    <a href={SRC.govDuaa.url} target="_blank" rel="noopener noreferrer" style={inlineLink}>Data (Use and Access) Act 2025</a>{' '}
-                    rules on solely automated decisions are covered in the FAQ.
+                  <p id="uk-gdpr" style={{ scrollMarginTop: 96 }}>
+                    <b>UK GDPR.</b> The agents on this page keep a person on every decision, sign in as their own
+                    user and read only the records their job needs. The{' '}
+                    <a href={SRC.icoAi.url} target="_blank" rel="noopener noreferrer" style={inlineLink}>ICO</a>{' '}
+                    publishes guidance on AI and data protection and an AI and data protection risk toolkit, which we
+                    work through with your data protection lead before launch. The{' '}
+                    <a href={SRC.govDuaaCommence.url} target="_blank" rel="noopener noreferrer" style={inlineLink}>Data (Use and Access) Act 2025</a>{' '}
+                    received Royal Assent on 19 June 2025, and GOV.UK says most of its data protection changes came
+                    into force on 5 February 2026. Its{' '}
+                    <a href={SRC.govDuaa.url} target="_blank" rel="noopener noreferrer" style={inlineLink}>rules on solely automated decisions</a>{' '}
+                    require that people are told, can challenge the decision and can get human intervention.
                   </p>
-                  <p>
+                  <p id="eu-ai-act" style={{ scrollMarginTop: 96 }}>
                     <b>The EU AI Act.</b>{' '}
                     <a href={SRC.euAiActScope.url} target="_blank" rel="noopener noreferrer" style={inlineLink}>Article 2</a>{' '}
-                    can reach a UK firm whose agent sends quotes to buyers in Dublin or Rotterdam. Take advice if
-                    that is you.
+                    can reach a UK firm whose agent’s output is used in the EU, such as quotes emailed to buyers in
+                    Dublin or Rotterdam. The{' '}
+                    <a href={SRC.euAiActTimeline.url} target="_blank" rel="noopener noreferrer" style={inlineLink}>European Commission</a>{' '}
+                    says the Act became applicable on 2 August 2026, with some exceptions. Its transparency rules come
+                    into effect in August 2026, so people using a chatbot should be told it is a machine. High-risk
+                    rules for uses such as employment apply from 2 December 2027. An agent that drafts orders and
+                    bills for your own staff is a different case from one that talks to EU customers, so take advice
+                    if that is you.
                   </p>
                 </div>
+                <Sources ids={['govMtd', 'govVat700', 'govDuaa', 'euAiActScope']} />
+                <Sources ids={['icoAi', 'govDuaaCommence', 'euAiActTimeline']} on={HUB_READ_ON} />
               </div>
               <div className="card card-top-orange">
                 <span className="eyebrow">Who decides what</span>
@@ -1089,12 +1208,14 @@ export default function ErpAiAgentsUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 760 }}>
               <span className="eyebrow">Method</span>
-              <h3>Sources, read on {READ_ON}</h3>
+              <h3>Sources, read on {READ_ON} and {HUB_READ_ON}</h3>
               <p className="lead mt-4">
                 We read Microsoft Learn, Oracle, Odoo and Xero for the agent features, HMRC’s VAT notices for
                 Making Tax Digital, the European Commission and GOV.UK for the AI and data law, and the LeverX and
                 Fulminous guides for cost, all on that date. The Dext, Power Automate and Zapier pages were read on
-                31 October 2026. Makers change agent features between releases, so
+                31 October 2026. On {HUB_READ_ON} we re-read the European Commission’s AI Act timeline, GOV.UK’s
+                Data (Use and Access) Act commencement page, the ICO’s AI pages and Frappe’s REST API page for
+                ERPNext. Makers change agent features between releases, so
                 check the maker’s page against your own edition before you plan around one. For Sage editions we state no feature beyond the name of Sage’s assistant: ask
                 Sage or your reseller what your licence includes.
               </p>
@@ -1114,7 +1235,7 @@ export default function ErpAiAgentsUKPage() {
           <div className="wrap">
             <div style={{ textAlign: 'left', maxWidth: 820 }}>
               <span className="eyebrow">FAQ</span>
-              <h2>ERP AI agent questions from UK finance, sales and operations teams</h2>
+              <h2>AI for ERP and accounting: questions from UK finance, sales and operations teams</h2>
             </div>
             <div className="faq-grid">
               <aside className="faq-sidebar">

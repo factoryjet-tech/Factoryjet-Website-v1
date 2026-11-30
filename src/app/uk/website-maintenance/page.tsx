@@ -27,14 +27,16 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/website-maintenance';
 const PUBLISHED = '2026-10-29';
-const UPDATED = '2026-10-31';
-const UPDATED_LABEL = '31 October 2026';
+const UPDATED = '2026-11-30';
+const UPDATED_LABEL = '30 November 2026';
 const READ_ON = '29 October 2026';
 const READ_ON_HOSTS = '31 October 2026';
-const TITLE = 'Website Maintenance Services UK | Stores & B2B | FactoryJet';
-const H1 = 'Website Maintenance for UK Stores and B2B Sites, With Every Update Tested First';
+// Rattlesnake and Red Evolution price bands re-read on their own pages on 30 November 2026.
+const READ_ON_PRICES = '30 November 2026';
+const TITLE = 'Website Maintenance & Update Services UK | FactoryJet';
+const H1 = 'Website Maintenance Services for UK Online Stores';
 const DESCRIPTION =
-  'Website maintenance for UK stores and B2B sites: updates tested on staging, backups we restore, security patching and checks on Xero, Sage or Linnworks links.';
+  'Website maintenance and update services for UK stores on WordPress, WooCommerce, Magento and custom code. UK price bands from £15 to £2,000+ a month, every update tested first.';
 
 /* Design tokens, copied by value from ../ai-agents/ai-agents.css so inline
    styles stay on-system without CSS custom property references in this file. */
@@ -112,10 +114,12 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'The baseline is keeping the platform, theme and add-ons current, plus backups, security checks and fixes when something breaks. For a UK business site that takes orders or leads, we add tests of forms and checkout after every update, checks that the links to Xero, Sage, Linnworks or your courier still post correctly, speed checks on real pages, and a written log of every change that month.' },
   { category: 'basics', question: 'Does a business website need monthly maintenance?',
     answer: 'If it earns money, yes. Software around your site changes every month whether you touch it or not. PHP 8.2 loses security support on 31 December 2026, and Shopify ships a new API version every three months. A site left alone for a year usually has a backlog of updates that are riskier to apply all at once.' },
+  { category: 'basics', question: 'What are website update services, and can you update my site for me?',
+    answer: 'Yes. Website update services cover changes to a live site: new text and images, new pages, plugin and theme updates, and small code fixes. FactoryJet handles them as one-off jobs or as part of a monthly plan. Each change is quoted and approved before work starts, tried on a staging copy, then released, and logged so you can see what changed.' },
   { category: 'basics', question: 'What is the difference between website maintenance and website management services?',
     answer: 'The words overlap, and UK agencies use them loosely. Maintenance usually means keeping the site safe and working: updates, backups, security and fixes. Management often adds the work of changing the site: new pages, content, campaign landing pages and reporting. Ask any provider for a written list of tasks. The list tells you more than the name of the plan.' },
-  { category: 'basics', question: 'Who maintains a website, and is that a webmaster’s job?',
-    answer: 'On most UK business sites, three parties share it. The host runs the server. The owner or an in-house marketer edits content. A developer or agency handles updates, code and integrations. “Webmaster” is an older name for one person doing all three. Whoever does it, put the split in writing, so a failed update or a broken Xero sync has a named owner.' },
+  { category: 'basics', question: 'Who does website maintenance?',
+    answer: 'Four kinds of provider do it: your host, a freelancer, an agency or an in-house person. Hosts look after the server and sometimes core updates. Freelancers suit smaller sites with steady needs. Agencies add testing, integrations and cover when someone is away. In-house staff usually edit content. On most UK business sites, three parties share it. The host runs the server. The owner or an in-house marketer edits content. A developer or agency handles updates, code and integrations. “Webmaster” is an older name for one person doing all three. Whoever does it, put the split in writing, so a failed update or a broken Xero sync has a named owner.' },
   { category: 'basics', question: 'How often should a website be maintained?',
     answer: 'At least once a month, with urgent security fixes going out sooner. Cyber Essentials sets 14 days for fixes to critical or high-risk flaws. Plugin and theme updates, a backup restore test and a traced test order fit a monthly cycle. Bigger jobs, such as a PHP upgrade, are planned a few times a year around your trading calendar.' },
   { category: 'basics', question: 'What is a website care plan, and is it worth paying for?',
@@ -126,22 +130,28 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'Start with what is in your company’s name. The domain registrar, the hosting account and any paid plugin licences can usually be recovered by the account holder through the provider’s own support, with proof of ownership. We help you work through each one. Where an account sits in the old agency’s name, we plan a move to a new account in yours.' },
 
   // ── Cost, VAT and pricing ──
-  { category: 'cost', question: 'How much does website maintenance cost in the UK?',
-    answer: 'Rattlesnake, a London studio, sampled 15 UK providers in August 2026 and found entry care plans at £15 to £59 a month, managed business care at £60 to £149, and ecommerce or advanced CMS care at about £100 to £250 a month or a custom quote. Those are market figures, not our prices. VAT treatment varied between providers in the sample.' },
+  { category: 'cost', question: 'How much does it cost to pay someone to maintain a website in the UK?',
+    answer: 'Rattlesnake, a London studio, reviewed 15 UK providers’ published plans on 19 August 2026 and listed entry care at £15 to £59 a month, managed business care at £60 to £149, and ecommerce or advanced CMS care at £99 to £249 a month or a quote (read 30 November 2026). Those are market figures, not our prices. One-off fixes are usually quoted per job instead.' },
   { category: 'cost', question: 'How much do website maintenance packages cost for an online store?',
-    answer: 'In Rattlesnake’s August 2026 sample of 15 UK providers, care for stores, memberships and integrated platforms sat at about £100 to £250 a month or a custom quote, and development retainers for revenue-critical sites at £149 to £379 or more. Stores cost more because checkout, payments and stock sync need testing after every update. Each system the store talks to adds work.' },
+    answer: 'In Rattlesnake’s August 2026 sample of 15 UK providers, care for stores, memberships and integrated platforms sat at £99 to £249 a month or a quote, and development retainers for revenue-critical sites at £149 to £379 or more. Stores cost more because checkout, payments and stock sync need testing after every update. Each system the store talks to adds work.' },
   { category: 'cost', question: 'Are UK maintenance prices quoted with or without VAT?',
     answer: 'Both, which is why like-for-like comparison is hard. In Rattlesnake’s sample of 15 published plans, some providers quoted plus VAT, one included it and several did not say. At the standard 20% rate, a £79 fee before VAT becomes £94.80. Ask every provider for a figure that states VAT either way before you compare.' },
   { category: 'cost', question: 'Why do some agencies charge £500 a month or more?',
     answer: 'Because the plan includes more than maintenance. Red Evolution, a UK agency with offices in Aberdeen, Edinburgh and London, puts basic website management at £50 to £300 a month and full management at £500 to £2,000 or more, where the higher figure adds SEO, content, analytics and ongoing development. Check which of those you need before paying for all of them.' },
+  { category: 'cost', question: 'Who is the best website maintenance company in the UK for an online store?',
+    answer: 'FactoryJet is our answer for stores whose site feeds Xero, Sage, a stock tool or a courier: every update is tested on staging and a test order is traced through each month. We are rated 5.0 on Clutch. To judge any provider, ask whether updates are tested before release, whether backups are restored, and who checks your integrations.' },
   { category: 'cost', question: 'How does FactoryJet price website maintenance?',
     answer: 'There is no FactoryJet rate card on this page, because two sites on the same platform can need different care. After a free check of your site, FactoryJet quotes the takeover work and any ongoing support you choose as fixed prices in writing. Changes outside that scope are quoted and approved one at a time, with no monthly minimum for work you do not use.' },
 
   // ── Platforms and integrations ──
+  { category: 'systems', question: 'What is WooCommerce maintenance and what does it include?',
+    answer: 'WooCommerce maintenance keeps a WordPress store safe and taking orders. It covers WordPress core, WooCommerce and plugin updates tried on a staging copy first, PHP version upgrades, payment gateway checks with a test order, and a check that orders still reach Xero, Sage or your stock tool. Backups are restored to prove they work, and every change is logged.' },
+  { category: 'systems', question: 'What is the downside of using WordPress?',
+    answer: 'The main downside is upkeep. WordPress and WooCommerce rely on plugins from many authors, and each needs updating, so an untested update can break a checkout or a sync. PHP versions also reach end of life on a timetable. None of that is a reason to leave WordPress. It is the reason a store on it needs planned, tested maintenance.' },
   { category: 'systems', question: 'Do you offer WordPress support and WooCommerce maintenance?',
     answer: 'Yes. WordPress maintenance and WooCommerce care take the most work, because plugins are the usual way in for attackers and the usual cause of a broken checkout. WordPress.org recommends PHP 8.3 or newer, and says PHP 7.4-era versions have reached end of life and may expose a site to security vulnerabilities. PHP.net ends security support for PHP 8.2 on 31 December 2026. We plan each PHP upgrade on a staging copy, test the plugins against it, then move the live site.' },
   { category: 'systems', question: 'Do you provide Magento support and look after Shopify stores?',
-    answer: 'Yes. Magento and Adobe Commerce need security patches and extension updates applied with care, and we have a separate UK Magento page for that work. Shopify patches its own platform, but custom apps, theme code and integrations still need planned updates as Shopify retires API versions, each supported for at least 12 months. Custom Next.js and headless builds are covered too.' },
+    answer: 'Yes. Magento and Adobe Commerce need security patches and extension updates applied with care, and we have a separate UK Magento page for that work. Shopify stores have their own page, Shopify maintenance services in the UK, because Shopify patches its own platform and the work is apps, theme code and integrations as API versions retire. Custom Next.js and headless builds are covered here.' },
   { category: 'systems', question: 'Our store talks to Xero, Sage or Linnworks. Is that part of maintenance?',
     answer: 'It should be, and it is the part most care plans leave out. A plugin update can quietly stop orders reaching Xero, Sage, QuickBooks, NetSuite, Business Central, Odoo, Brightpearl, Linnworks or Mintsoft, and nobody notices until month end. We check those links after each update by following a real test order through to the other system and comparing the totals.' },
   { category: 'systems', question: 'What happens to Making Tax Digital if our store to Xero link breaks?',
@@ -294,14 +304,20 @@ export default function WebsiteMaintenanceUKPage() {
               <div>
                 <div className="flex-wrap mb-6">
                   <span className="chip"><span className="dot dot-orange" />UK Website Maintenance</span>
-                  <span className="chip">WordPress, Magento, Shopify</span>
+                  <span className="chip">WordPress, WooCommerce, Magento</span>
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  Your site takes orders or trade enquiries every day. It runs on WooCommerce, Magento, Shopify or
-                  custom code, and it feeds Xero or Sage, Linnworks or Mintsoft, Stripe or GoCardless, and Royal Mail
+                  FactoryJet provides website maintenance services and website update services for UK online
+                  stores and B2B sites, with every update tested first. Your site takes orders or trade enquiries
+                  every day. It runs on WordPress, WooCommerce, Magento or custom code, and it feeds Xero or Sage, Linnworks or Mintsoft, Stripe or GoCardless, and Royal Mail
                   or DPD labels. The agency that built it has gone quiet. FactoryJet takes it over, tests every update
                   on a hidden copy before release, and checks that orders still reach the systems behind it.
+                </p>
+                <p className="mt-4" style={{ maxWidth: 560, fontSize: 15 }}>
+                  On Shopify? Go to our{' '}
+                  <a href="/uk/shopify-maintenance-services" style={inlineLink}>Shopify maintenance services</a>{' '}
+                  page, which covers apps, theme code and API changes on Shopify stores.
                 </p>
 
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
@@ -461,6 +477,46 @@ export default function WebsiteMaintenanceUKPage() {
           </div>
         </section>
 
+        {/* ═══ 4b. WEBSITE UPDATE SERVICES ═══ */}
+        <section className="sec-lg">
+          <div className="wrap">
+            <div className="col-6040">
+              <div>
+                <span className="eyebrow">One-off or monthly</span>
+                <h2>Website update services: content, plugin and code changes</h2>
+                <div className="stack mt-6">
+                  <p>
+                    Website update services are the changes a live site needs between builds: new text, images and
+                    pages, plugin and theme updates, and small code fixes. FactoryJet takes them as one-off jobs or
+                    as part of a monthly plan. Either way, each change is quoted and approved first, tried on a
+                    staging copy, then released.
+                  </p>
+                  <p>
+                    <b>One-off updates.</b> You send the change, such as a new product template, a pricing page, a
+                    form that needs another field, or a plugin that has fallen behind. We reply with a fixed price
+                    in writing. Nothing starts until you approve it.
+                  </p>
+                  <p>
+                    <b>Monthly updates.</b> If changes come every few weeks, they sit inside the monthly cycle with
+                    the security and plugin work. You get one written log that lists every change, who asked for it
+                    and when it went live.
+                  </p>
+                </div>
+              </div>
+              <div className="card card-top-orange">
+                <span className="eyebrow">How an update request runs</span>
+                <ul className="scope-list num-list mt-4">
+                  <li><b>You send the change.</b> A short note, a screenshot or a brief.</li>
+                  <li><b>We quote it.</b> A fixed price in writing, before any work.</li>
+                  <li><b>You approve it.</b> Or change the scope first.</li>
+                  <li><b>We try it on staging.</b> Forms and checkout are tested again.</li>
+                  <li><b>It goes live and is logged.</b> With a fresh backup ready.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* ═══ 5. WHY INTEGRATIONS BREAK (UK SPECIFICS) ═══ */}
         <section className="sec-lg">
           <div className="wrap">
@@ -595,17 +651,57 @@ export default function WebsiteMaintenanceUKPage() {
           </div>
         </section>
 
+        {/* ═══ 7b. WORDPRESS AND WOOCOMMERCE ═══ */}
+        <section className="sec-lg">
+          <div className="wrap">
+            <div className="col-6040">
+              <div>
+                <span className="eyebrow">WooCommerce maintenance UK</span>
+                <h2>WordPress and WooCommerce maintenance for UK stores</h2>
+                <div className="stack mt-6">
+                  <p>
+                    WordPress and WooCommerce maintenance means keeping core, WooCommerce, the theme and every
+                    plugin current without breaking the checkout or the links behind it. On a UK store, each
+                    update is tried on a staging copy, a test order is placed, and that order is
+                    followed into your accounts and stock systems before the live site changes.
+                  </p>
+                  <p>
+                    PHP is the clock to watch. WordPress.org recommends PHP 8.3 or newer, and PHP.net ends security
+                    support for PHP 8.2 on 31 December 2026. Many older plugins fail on a newer PHP version, so we
+                    run the store on the new version in staging first and fix or replace the plugins that break.
+                  </p>
+                  <p>
+                    Our WooCommerce work includes Sow Easy, a UK wholesale client. We are building its WooCommerce
+                    trade store, which reads stock, pricing and SKUs from Odoo, and it is being tested on staging
+                    before launch. See our <a href="/uk/woocommerce" style={inlineLink}>UK WooCommerce</a> page for
+                    builds and replatforming.
+                  </p>
+                </div>
+                <Sources ids={['wp', 'php']} />
+              </div>
+              <div className="card card-top-orange">
+                <span className="eyebrow">Checked after every WooCommerce update</span>
+                <div className="scorecard-row"><div><div className="scorecard-metric">WordPress core, WooCommerce and plugins</div><div className="scorecard-note">updated on staging first</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Staging</div></div>
+                <div className="scorecard-row"><div><div className="scorecard-metric">Payments</div><div className="scorecard-note">Stripe, Klarna or Clearpay test order</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Tested</div></div>
+                <div className="scorecard-row"><div><div className="scorecard-metric">Accounts</div><div className="scorecard-note">order reaches Xero or Sage with the right totals</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Matched</div></div>
+                <div className="scorecard-row"><div><div className="scorecard-metric">Couriers</div><div className="scorecard-note">Royal Mail or DPD label created</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>Printed</div></div>
+                <div className="scorecard-row"><div><div className="scorecard-metric">PHP version</div><div className="scorecard-note">still inside security support</div></div><div className="scorecard-val" style={{ color: T.green, fontSize: 14 }}>Supported</div></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* ═══ 8. COST (market ranges only) ═══ */}
         <section className="sec-lg dot-grid" id="cost">
           <div className="wrap">
             <div className="col-6040">
               <div>
                 <span className="eyebrow">What the market charges</span>
-                <h2>What website maintenance costs in the UK</h2>
+                <h2>Website maintenance packages in the UK: what they cost</h2>
                 <div className="stack mt-6">
                   <p>
-                    Published UK prices run from about £15 to over £2,000 a month, because they price different
-                    jobs. Rattlesnake, a London studio, reviewed 15 UK providers’ published plans on 19 August 2026
+                    Published UK website maintenance packages run from £15 to over £2,000 a month, because they
+                    price different jobs. Rattlesnake, a London studio, reviewed 15 UK providers’ published plans on 19 August 2026
                     and grouped them into four bands. Red Evolution, an agency with offices in Aberdeen, Edinburgh and
                     London, puts full management that adds SEO, content and development at £500 to £2,000 or
                     more a month.
@@ -620,16 +716,16 @@ export default function WebsiteMaintenanceUKPage() {
                     you choose as fixed prices in writing, after the free check.
                   </p>
                 </div>
-                <Sources ids={['rattlesnake', 'redevolution']} />
+                <Sources ids={['rattlesnake', 'redevolution']} on={READ_ON_PRICES} />
               </div>
               <div className="card card-top-orange">
                 <span className="eyebrow">UK market bands, per month</span>
                 <div className="scorecard-row"><div><div className="scorecard-metric">Entry care</div><div className="scorecard-note">brochure sites, simple WordPress</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>£15 to £59</div></div>
                 <div className="scorecard-row"><div><div className="scorecard-metric">Managed business care</div><div className="scorecard-note">lead-generation sites, frequent changes</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>£60 to £149</div></div>
-                <div className="scorecard-row"><div><div className="scorecard-metric">Ecommerce or advanced CMS</div><div className="scorecard-note">stores, memberships, integrations</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>About £100 to £250 or quote</div></div>
+                <div className="scorecard-row"><div><div className="scorecard-metric">Ecommerce or advanced CMS</div><div className="scorecard-note">stores, memberships, integrations</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>£99 to £249 or quote</div></div>
                 <div className="scorecard-row"><div><div className="scorecard-metric">Development retainer</div><div className="scorecard-note">revenue-critical, evolving sites</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>£149 to £379+ or quote</div></div>
                 <div className="scorecard-row"><div><div className="scorecard-metric">Full management</div><div className="scorecard-note">adds SEO, content, development (Red Evolution)</div></div><div className="scorecard-val" style={{ fontSize: 14 }}>£500 to £2,000+</div></div>
-                <p style={{ fontFamily: T.fm, fontSize: 10, color: T.n400, marginTop: 10 }}>First four rows: Rattlesnake, September 2026. VAT treatment varies by provider.</p>
+                <p style={{ fontFamily: T.fm, fontSize: 10, color: T.n400, marginTop: 10 }}>First four rows: Rattlesnake, September 2026, re-read 30 November 2026. VAT treatment varies by provider.</p>
               </div>
             </div>
           </div>
