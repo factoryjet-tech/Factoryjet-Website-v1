@@ -54,6 +54,12 @@
 .blog-india-guide .ig-disclosure > p:first-child { color: var(--ig-accent); }
 .blog-india-guide .ig-table-scroll { border: 1px solid var(--ig-line); border-radius: 10px; box-shadow: none; overscroll-behavior-inline: contain; }
 .blog-india-guide .ig-table-scroll table { min-width: 1100px; line-height: 1.55; }
+/* VisualQA.css sets table wrappers to overflow: visible and turns tables into
+   their own scrollers. Here the wrapper must scroll instead (sticky first two
+   columns need the wrapper as the scroll box), or the 1100px table widens the
+   whole phone page to 1133px. 30 Nov 2026. */
+.blog-india-guide .blog-prose .ig-table-scroll { overflow-x: auto; max-width: 100%; }
+.blog-india-guide .blog-prose .ig-table-scroll table { display: table; overflow: visible; max-width: none; }
 .blog-india-guide .ig-table-scroll thead { background: var(--ig-tint); color: var(--ig-ink); }
 .blog-india-guide .ig-table-scroll :is(th,td) { padding: 18px 16px; border-color: var(--ig-line); vertical-align: top; }
 .blog-india-guide .ig-table-scroll :is(th,td):first-child { width: 52px; min-width: 52px; position: sticky; left: 0; background: #fff; z-index: 1; }
