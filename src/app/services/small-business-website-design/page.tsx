@@ -918,7 +918,7 @@ export default function SmallBusinessWebDesignPage() {
           sub="Book a 30-minute strategy call. We'll scope your project, answer every question, and give you a fixed-price proposal, no obligation, no sales pressure."
           primaryCta={{ label: 'Get a Quote', modal: true, region: 'us' }}
           secondaryCta={{ label: 'View Our Portfolio', href: '/portfolio' }}
-          objectionHandler="No commitment required. Most clients get a proposal within 24 hours."
+          objectionHandler="No commitment required. After a short call, you get a fixed price in writing within one business day."
         />
       </main>
 

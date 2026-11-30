@@ -164,6 +164,10 @@ const faqs: FAQItem[] = [
     a: 'You watch real users, fix what breaks and decide whether the next phase is worth building. FactoryJet fixes defects inside the build price for a cover period agreed before work starts. After that, support is optional: each change is quoted and approved, with no monthly minimum. If you want, we can keep managing the servers, AI models, APIs and maintenance so your team does not have to.',
   },
   {
+    q: 'How much does FactoryJet charge to build an AI MVP?',
+    a: 'FactoryJet sets a fixed price per phase and sends it in writing within one business day of a short call, because the scope items on this page can move a build by a full tier. Where the project allows it, you see a working draft on a sample of your own data before you sign. You own the code from day one. No figure on this page is a FactoryJet price.',
+  },
+  {
     q: 'Can I see a working demo before I pay for the full build?',
     a: 'With FactoryJet, yes. We show working software on a sample of your own data before you sign for the build, so you judge the AI on your documents and your rules instead of a slide. Each phase is then scoped, priced and signed on its own, and FactoryJet quotes a fixed price in writing after a short scoping call.',
   },
@@ -844,6 +848,14 @@ export const post: BlogPost = {
         the servers, AI models, APIs and maintenance after launch so your team does not have to. Read more on our{' '}
         <a href="/services/ai-development">AI development</a> and{' '}
         <a href="/services/ai-agent-development">AI agent development</a> pages.
+      </p>
+
+      <h2 id="how-factoryjet-prices">How FactoryJet prices an AI MVP</h2>
+      <p>
+        FactoryJet does not publish one price for an AI MVP, because the scope items above can move a build by a full
+        tier. We set a fixed price per phase and send it in writing within one business day of a short call. Where the
+        project allows it, you see a working draft on a sample of your own data before you sign. You own the code from
+        day one.
       </p>
 
       <div className="bg-[#FAF8F5] border border-[#E5DFD7] rounded-xl p-6 my-10">

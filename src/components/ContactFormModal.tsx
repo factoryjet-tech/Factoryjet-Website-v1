@@ -36,7 +36,7 @@ import {
   TrendingUp,
   Sparkles,
 } from 'lucide-react';
-import { useContactModal } from '../context/ContactModalContext';
+import { useContactModal, type ModalRegion } from '../context/ContactModalContext';
 import { markLeadSubmitted, submitLead, isWebsiteLike, LEAD_INTENT_OPTIONS, type LeadIntent } from '../utils/submitLead';
 import { keepTrappedLead, keepVendorLead, VENDOR_CONFIRMATION } from '../utils/trappedLead';
 import { useTurnstile } from './lead/useTurnstile';
@@ -120,8 +120,19 @@ declare global {
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+/* 30 Nov 2026 (ChatGPT landing fix 8): UK buyers reached this modal from UK
+   pricing and closing buttons and saw a generic US-style heading. The modal is
+   one global instance driven by ContactModalContext, so the heading follows the
+   region the caller passes to openModal() (every UK trigger already passes
+   'uk'). Regions not listed here keep the default heading. */
+const DEFAULT_MODAL_HEADER = { title: "Let's Build Something Great", sub: 'No commitment. Free consultation.' };
+const MODAL_HEADERS: Partial<Record<ModalRegion, { title: string; sub: string }>> = {
+  uk: { title: 'Get your free UK quote', sub: 'No commitment. A fixed price in writing after a short call.' },
+};
+
 const ContactFormModal: React.FC = () => {
   const { isOpen, region, variant, closeModal } = useContactModal();
+  const header = MODAL_HEADERS[region] ?? DEFAULT_MODAL_HEADER;
   const formId = useId();
   const services =
     variant === 'ai' ? aiServices : variant === 'seo' ? seoServices : defaultServices;
@@ -674,8 +685,8 @@ const ContactFormModal: React.FC = () => {
 
         {/* Header */}
         <div className="bg-gradient-to-r from-[#B23E13] to-[#9A3510] pl-6 pr-16 py-8 text-center rounded-t-2xl">
-          <h2 id="contact-modal-title" className="text-2xl font-bold text-white mb-1">Let's Build Something Great</h2>
-          <p className="text-white/90 text-sm">No commitment. Free consultation.</p>
+          <h2 id="contact-modal-title" className="text-2xl font-bold text-white mb-1">{header.title}</h2>
+          <p className="text-white/90 text-sm">{header.sub}</p>
         </div>
 
         {/* Body */}

@@ -8,6 +8,7 @@ import HeroInlineForm from '@/components/HeroInlineForm';
 import ComparisonTable from '@/components/v2/ComparisonTable';
 import FAQ from '@/components/v2/FAQ';
 import FinalCTA from '@/components/v2/FinalCTA';
+import { CLUTCH_RATING, CLUTCH_REVIEW_COUNT, CLUTCH_PROFILE_URL } from '@/data/organization';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    SEO / Metadata
@@ -454,9 +455,9 @@ export default function AiDevelopmentIndiaPage() {
               </p>
               <ul className="mt-6 space-y-2 font-fj-body text-[0.9375rem] text-fj-neutral-600">
                 <li>
-                  Rated 5.0 on{' '}
-                  <a className={LINK} href="https://clutch.co/profile/factoryjet-private" rel="noopener">
-                    Clutch from 4 reviews
+                  Rated {CLUTCH_RATING} on{' '}
+                  <a className={LINK} href={CLUTCH_PROFILE_URL} rel="noopener">
+                    Clutch from {CLUTCH_REVIEW_COUNT} reviews
                   </a>{' '}
                   and 5.0 on{' '}
                   <a className={LINK} href="https://www.goodfirms.co/company/factoryjet-private-limited" rel="noopener">

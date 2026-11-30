@@ -343,7 +343,7 @@ export const post: BlogPost = {
       <div className="my-12 rounded-2xl bg-[#0052CC] p-8 sm:p-10 text-center not-prose">
         <h3 className="text-white text-2xl font-bold mb-3">Still not sure: Webflow or WordPress?</h3>
         <p className="text-blue-100 mb-6 max-w-xl mx-auto">
-          Book a 30-minute conversation. Share your team size, content plans, and budget, we&apos;ll recommend the right platform and give you a fixed quote within 24 hours. No obligation.
+          Book a 30-minute conversation. Share your team size, content plans, and budget. We&apos;ll recommend the right platform and give you a fixed quote in writing within one business day of the call. No obligation.
         </p>
         <a
           href="https://calendly.com/bhavesh-factoryjet/30min"

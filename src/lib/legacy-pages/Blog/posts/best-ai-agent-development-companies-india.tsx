@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
+import { CLUTCH_RATING, CLUTCH_REVIEW_COUNT, CLUTCH_PROFILE_URL } from '@/data/organization';
 
 const PAGE_URL = 'https://factoryjet.com/blog/best-ai-agent-development-companies-india';
 
@@ -30,7 +31,7 @@ const FIRMS: Firm[] = [
     group: 'first',
     offices: 'Businesses across India',
     type: 'Custom AI agents for one job at a time: calls, WhatsApp replies, documents, support and lead follow-up',
-    scale: 'Rated 5.0 on Clutch from 4 reviews and 5.0 on GoodFirms from 5 reviews',
+    scale: `Rated ${CLUTCH_RATING} on Clutch from ${CLUTCH_REVIEW_COUNT} reviews and 5.0 on GoodFirms from 5 reviews`,
     what: 'We scope one job on a short call, test the agent on real samples of your documents, emails or calls before you sign, then build it in phases. Each phase has one fixed price in writing, paid at milestones. Early phases keep a person approving every draft, and you choose where approval stays. The code and repository are yours from the first day, and later support is optional with no monthly minimum. Other named projects on our site (ecommerce work): Sow Easy, where WooCommerce trade ordering connected to Odoo is now being tested on staging, and GPSUK, online ordering for trade buyers who reorder the same promotional products again and again.',
     bestFor: 'A mid-sized business that wants one workflow working first, with the price and code ownership settled in writing.',
     ask: 'Ask us what we would not automate in your process. A short answer to that tells you whether we have thought about your job.',
@@ -495,7 +496,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Where does this guide stop?</h2>
       <p className="mb-4">
-        We checked that each site loads, and that it says what we report. We did not test any firm&rsquo;s agents, read any contract or speak to any firm&rsquo;s clients. Review platforms such as Clutch and GoodFirms are worth a look for each firm you shortlist, and so are references you can call. The only review figures we state are our own: 5.0 on <a href="https://clutch.co/profile/factoryjet-private" className="text-[#B23E13] underline" rel="noopener" target="_blank">Clutch from 4 reviews</a> and 5.0 on <a href="https://www.goodfirms.co/company/factoryjet-private-limited" className="text-[#B23E13] underline" rel="noopener" target="_blank">GoodFirms from 5 reviews</a>.
+        We checked that each site loads, and that it says what we report. We did not test any firm&rsquo;s agents, read any contract or speak to any firm&rsquo;s clients. Review platforms such as Clutch and GoodFirms are worth a look for each firm you shortlist, and so are references you can call. The only review figures we state are our own: {CLUTCH_RATING} on <a href={CLUTCH_PROFILE_URL} className="text-[#B23E13] underline" rel="noopener" target="_blank">Clutch from {CLUTCH_REVIEW_COUNT} reviews</a> and 5.0 on <a href="https://www.goodfirms.co/company/factoryjet-private-limited" className="text-[#B23E13] underline" rel="noopener" target="_blank">GoodFirms from 5 reviews</a>.
       </p>
       <p className="mb-6">
         If you want a second opinion on a shortlist, <a href="/ai-agent-development" className="text-[#B23E13] underline">describe the job to FactoryJet</a>. We will say whether an agent fits and which type of firm on this page to call, even when it is not us.

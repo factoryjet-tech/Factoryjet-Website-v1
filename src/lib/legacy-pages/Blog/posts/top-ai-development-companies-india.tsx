@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
+import { CLUTCH_RATING, CLUTCH_REVIEW_COUNT, CLUTCH_PROFILE_URL } from '@/data/organization';
 
 const PAGE_URL = 'https://factoryjet.com/blog/top-ai-development-companies-india';
 
@@ -27,7 +28,7 @@ const FIRMS: Firm[] = [
     source: 'https://factoryjet.com/ai-development',
     group: 'first',
     work: 'Custom AI software for one business job at a time: answers from your documents, AI inside your CRM or store, generative AI apps',
-    detail: 'Rated 5.0 on Clutch from 4 reviews and 5.0 on GoodFirms from 5 reviews',
+    detail: `Rated ${CLUTCH_RATING} on Clutch from ${CLUTCH_REVIEW_COUNT} reviews and 5.0 on GoodFirms from 5 reviews`,
     what: 'We start with one job and a test set of real cases from your business, then agree a pass mark before building. We try models from OpenAI, Anthropic, Google and open-weight families on those cases and pick on accuracy, cost and data terms. We fine-tune late, once better prompts and retrieval have failed to give the format you need. Each phase has one fixed price in writing, and the code, prompts and test sets sit in your own repository and cloud account. Other named projects on our site (ecommerce work): Sow Easy, where WooCommerce trade ordering connected to Odoo is now being tested on staging, and GPSUK, online ordering for trade buyers who reorder the same promotional products again and again.',
   },
   {
@@ -410,7 +411,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">How far should you rely on this list?</h2>
       <p className="mb-4">
-        It reports what each firm says about itself on a single day. For the quality of any firm&rsquo;s work, use references you can phone and a trial on your own records. Clutch and GoodFirms profiles are another input. Review figures appear here only for FactoryJet: 5.0 on <a href="https://clutch.co/profile/factoryjet-private" className="text-[#B23E13] underline" rel="noopener" target="_blank">Clutch</a> from 4 reviews and 5.0 on GoodFirms from 5 reviews.
+        It reports what each firm says about itself on a single day. For the quality of any firm&rsquo;s work, use references you can phone and a trial on your own records. Clutch and GoodFirms profiles are another input. Review figures appear here only for FactoryJet: {CLUTCH_RATING} on <a href={CLUTCH_PROFILE_URL} className="text-[#B23E13] underline" rel="noopener" target="_blank">Clutch</a> from {CLUTCH_REVIEW_COUNT} reviews and 5.0 on GoodFirms from 5 reviews.
       </p>
       <p className="mb-6">
         Send a shortlist and the job to FactoryJet through <a href="/ai-development" className="text-[#B23E13] underline">our AI development page</a>, and we will say whether custom AI is the right fit and which kind of firm here to ring first, even when that firm is not us.

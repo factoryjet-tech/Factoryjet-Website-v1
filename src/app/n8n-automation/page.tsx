@@ -15,6 +15,7 @@ import FAQ from '@/components/v2/FAQ';
 import FinalCTA from '@/components/v2/FinalCTA';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import { AnswerFirst, QuestionAnswers, SourceList } from '@/components/india-pages/IndiaAnswerBlocks';
+import { CLUTCH_RATING, CLUTCH_REVIEW_COUNT } from '@/data/organization';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    SEO / Metadata
@@ -325,7 +326,7 @@ const N8N_FAQ_ITEMS = [
     category: 'choose',
     question: 'Which is the best n8n automation agency in India?',
     answer:
-      'The best n8n automation agency in India for you is one that maps your process before building, plans for errors and approvals, and leaves the workflows in your accounts. FactoryJet does all three, quotes each phase as a fixed price and shows you a working workflow on your own data before you sign. We are rated 5.0 on Clutch (4 reviews) and 5.0 on GoodFirms (5 reviews).',
+      `The best n8n automation agency in India for you is one that maps your process before building, plans for errors and approvals, and leaves the workflows in your accounts. FactoryJet does all three, quotes each phase as a fixed price and shows you a working workflow on your own data before you sign. We are rated ${CLUTCH_RATING} on Clutch (${CLUTCH_REVIEW_COUNT} reviews) and 5.0 on GoodFirms (5 reviews).`,
   },
   {
     category: 'choose',
@@ -557,7 +558,7 @@ export default function N8nAutomationPage() {
           factsTitle="FactoryJet at a glance"
           facts={[
             { k: 'Tools', v: 'n8n, plus custom code where a workflow tool is not enough' },
-            { k: 'Reviews', v: 'Clutch 5.0 (4 reviews), GoodFirms 5.0 (5 reviews)' },
+            { k: 'Reviews', v: `Clutch ${CLUTCH_RATING} (${CLUTCH_REVIEW_COUNT} reviews), GoodFirms 5.0 (5 reviews)` },
             { k: 'Track record', v: '500+ businesses served, 97% of projects on time or early, founded 2014' },
             { k: 'Hosting', v: 'Your own server in a region you choose, or n8n Cloud' },
             { k: 'Ownership', v: 'Workflows, credentials and server in your company name' },

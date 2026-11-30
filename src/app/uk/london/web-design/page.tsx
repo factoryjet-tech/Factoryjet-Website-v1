@@ -247,7 +247,7 @@ export default function LondonWebDesignPage() {
                   <span className="chip">Next.js &middot; Webflow &middot; Shopify</span>
                   <span className="chip">Fixed Scope</span>
                 </div>
-                <h1>Web Design in London That Turns Visitors Into <span className="grad-text">Buyers</span></h1>
+                <h1>Web Design in London That Turns Visitors Into <span className="accent-text">Buyers</span></h1>
                 <p className="lead mt-6" style={{ maxWidth: 540 }}>
                   FactoryJet is a web design agency for London brands, startups, and ecommerce businesses. We
                   design fast, conversion-focused website design on the right platform for your goals, launch it in

@@ -96,7 +96,7 @@ export default function ThankYouContent() {
       </p>
 
       <h1 className="mb-4 text-4xl font-extrabold leading-[1.05] tracking-[-0.03em] text-[#0A0F1C] sm:text-5xl md:text-6xl">
-        You&rsquo;re in, <em className="not-italic text-[#F05A28] italic">let&rsquo;s build</em>.
+        We have your request.
       </h1>
 
       <p className="mb-7 max-w-xl text-base leading-relaxed text-slate-500 sm:text-lg">

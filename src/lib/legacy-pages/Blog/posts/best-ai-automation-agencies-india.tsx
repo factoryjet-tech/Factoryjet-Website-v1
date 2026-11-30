@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
+import { CLUTCH_RATING, CLUTCH_REVIEW_COUNT, CLUTCH_PROFILE_URL } from '@/data/organization';
 
 const PAGE_URL = 'https://factoryjet.com/blog/best-ai-automation-agencies-india';
 
@@ -33,7 +34,7 @@ const FIRMS: Firm[] = [
     profile:
       'Our work is n8n, Make and Zapier workflows, with a language model added to any step that must read a document or make a call. Indian tools we connect include Tally, Zoho, Razorpay and WhatsApp. A few of your real records go through the workflow before you commit, with names stripped if you like. Scope, one fixed price and dates are then written down, and the build and testing happen inside your own accounts. Faults that show up after launch are repaired within the build price for a cover period set at the start.',
     stated: [
-      'Rated 5.0 on Clutch from 4 reviews and 5.0 on GoodFirms from 5 reviews',
+      `Rated ${CLUTCH_RATING} on Clutch from ${CLUTCH_REVIEW_COUNT} reviews and 5.0 on GoodFirms from 5 reviews`,
       'The workflows sit in your accounts and the code is yours',
       'Other named projects on our site: Sow Easy (WooCommerce trade ordering connected to Odoo, now being tested on staging) and GPSUK (online ordering for trade buyers who reorder)',
     ],
@@ -550,7 +551,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">What does this list leave out?</h2>
       <p className="mb-4">
-        It covers nine firms whose home pages describe AI workflow, agent or Tally and Zoho automation for business teams and loaded on the day. Large IT services companies, product platforms and freelancers are outside its scope. It reports what firms say on a single day, and it carries no review scores except FactoryJet&rsquo;s own: 5.0 on <a href="https://clutch.co/profile/factoryjet-private" className="text-[#B23E13] underline" rel="noopener" target="_blank">Clutch</a> from 4 reviews and 5.0 on <a href="https://www.goodfirms.co/company/factoryjet-private-limited" className="text-[#B23E13] underline" rel="noopener" target="_blank">GoodFirms</a> from 5 reviews.
+        It covers nine firms whose home pages describe AI workflow, agent or Tally and Zoho automation for business teams and loaded on the day. Large IT services companies, product platforms and freelancers are outside its scope. It reports what firms say on a single day, and it carries no review scores except FactoryJet&rsquo;s own: {CLUTCH_RATING} on <a href={CLUTCH_PROFILE_URL} className="text-[#B23E13] underline" rel="noopener" target="_blank">Clutch</a> from {CLUTCH_REVIEW_COUNT} reviews and 5.0 on <a href="https://www.goodfirms.co/company/factoryjet-private-limited" className="text-[#B23E13] underline" rel="noopener" target="_blank">GoodFirms</a> from 5 reviews.
       </p>
       <p className="mb-6">
         Tell FactoryJet the workflow you have in mind through our <a href="/ai-automation" className="text-[#B23E13] underline">AI automation page</a> or read how we build on <a href="/n8n-automation" className="text-[#B23E13] underline">n8n</a>. We will tell you whether it needs a platform workflow or something heavier, and name a firm above if it suits you better.

@@ -20,6 +20,7 @@ import { ecommerceCityAlternatesIN } from '@/data/hreflangMap';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import ComparisonTable, { CompareIcon } from '@/components/v2/ComparisonTable';
 import { AnswerFirst, QuestionAnswers, SourceList } from '@/components/india-pages/IndiaAnswerBlocks';
+import { CLUTCH_RATING, CLUTCH_REVIEW_COUNT } from '@/data/organization';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    SEO / Metadata
@@ -488,12 +489,12 @@ export default function ChandigarhEcommercePage() {
           question={"Which is the best ecommerce website development company in Chandigarh?"}
           answer={[
             "Choose a team that can make a premium Punjabi brand look premium on a phone and take payment from two continents. FactoryJet plans Tricity stores around where buyers live: Sector 35, Ludhiana, Brampton or Southall. We set currencies, couriers and duty messages first, then design. Each phase has a fixed written price, and you see a working draft on your own products before you sign.",
-            "FactoryJet is a registered Shopify Partner, rated 5.0 on Clutch from 4 reviews and 5.0 on GoodFirms from 5 reviews, and has served 500+ businesses since 2014. Ask any Chandigarh firm you shortlist to show a store that sells abroad, and place a test order in another currency.",
+            `FactoryJet is a registered Shopify Partner, rated ${CLUTCH_RATING} on Clutch from ${CLUTCH_REVIEW_COUNT} reviews and 5.0 on GoodFirms from 5 reviews, and has served 500+ businesses since 2014. Ask any Chandigarh firm you shortlist to show a store that sells abroad, and place a test order in another currency.`,
           ]}
           factsTitle="FactoryJet at a glance"
           facts={[
             { k: 'Shopify status', v: 'Registered Shopify Partner' },
-            { k: 'Reviews', v: 'Clutch 5.0 (4 reviews), GoodFirms 5.0 (5 reviews)' },
+            { k: 'Reviews', v: `Clutch ${CLUTCH_RATING} (${CLUTCH_REVIEW_COUNT} reviews), GoodFirms 5.0 (5 reviews)` },
             { k: 'Track record', v: '500+ businesses served, 97% of projects on time or early, founded 2014' },
             { k: 'Timelines', v: 'Custom-theme store 3 to 5 weeks; advanced store 5 to 8; headless or custom 8 to 14' },
           ]}

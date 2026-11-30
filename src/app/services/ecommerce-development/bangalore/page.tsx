@@ -20,6 +20,7 @@ import { ecommerceCityAlternatesIN } from '@/data/hreflangMap';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import ComparisonTable, { CompareIcon } from '@/components/v2/ComparisonTable';
 import { AnswerFirst, QuestionAnswers, SourceList } from '@/components/india-pages/IndiaAnswerBlocks';
+import { CLUTCH_RATING, CLUTCH_REVIEW_COUNT } from '@/data/organization';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    SEO / Metadata
@@ -510,12 +511,12 @@ export default function BangaloreEcommercePage() {
           question={"Which is the best ecommerce website development company in Bangalore?"}
           answer={[
             "Ask any Bangalore firm to justify its stack before you hire it. A seed-stage skincare label usually sells well on a fast Shopify theme. A brand with its own developers and heavy content may need headless Next.js on top of Shopify. FactoryJet makes that call in writing, prices each phase up front, and hands the code to your GitHub organisation. You click through a draft on your real products before signing.",
-            "FactoryJet is a registered Shopify Partner, rated 5.0 on Clutch across 4 reviews and 5.0 on GoodFirms across 5. Since 2014 we have served 500+ businesses. When you compare Bengaluru teams, open their live stores on a mid-range phone over 4G and time how long a product page takes to load.",
+            `FactoryJet is a registered Shopify Partner, rated ${CLUTCH_RATING} on Clutch across ${CLUTCH_REVIEW_COUNT} reviews and 5.0 on GoodFirms across 5. Since 2014 we have served 500+ businesses. When you compare Bengaluru teams, open their live stores on a mid-range phone over 4G and time how long a product page takes to load.`,
           ]}
           factsTitle="FactoryJet at a glance"
           facts={[
             { k: 'Shopify status', v: 'Registered Shopify Partner' },
-            { k: 'Reviews', v: 'Clutch 5.0 (4 reviews), GoodFirms 5.0 (5 reviews)' },
+            { k: 'Reviews', v: `Clutch ${CLUTCH_RATING} (${CLUTCH_REVIEW_COUNT} reviews), GoodFirms 5.0 (5 reviews)` },
             { k: 'Track record', v: '500+ businesses served, 97% of projects on time or early, founded 2014' },
             { k: 'Timelines', v: 'Custom-theme store 3 to 5 weeks; advanced store 5 to 8; headless or custom 8 to 14' },
           ]}

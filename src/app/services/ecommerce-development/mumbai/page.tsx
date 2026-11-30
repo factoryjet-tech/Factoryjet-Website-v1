@@ -20,6 +20,7 @@ import { ecommerceCityAlternatesIN } from '@/data/hreflangMap';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import ComparisonTable, { CompareIcon } from '@/components/v2/ComparisonTable';
 import { AnswerFirst, QuestionAnswers, SourceList } from '@/components/india-pages/IndiaAnswerBlocks';
+import { CLUTCH_RATING, CLUTCH_REVIEW_COUNT } from '@/data/organization';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    SEO / Metadata
@@ -496,12 +497,12 @@ export default function MumbaiEcommercePage() {
           question={"Which is the best ecommerce website development company in Mumbai?"}
           answer={[
             "The best ecommerce website development company in Mumbai for your brand is one that plans the store around where your stock sits, writes the code with its own senior developers, and fixes the price in writing. FactoryJet builds Mumbai stores warehouse first: Bhiwandi or 3PL sync, outlet stock, Myntra and Ajio feeds, then the storefront. You see a working draft on your own products before you sign.",
-            "We are a registered Shopify Partner, rated 5.0 on Clutch from 4 reviews and 5.0 on GoodFirms from 5 reviews. Before choosing any Mumbai firm, open two of its live stores on your phone and place a test order.",
+            `We are a registered Shopify Partner, rated ${CLUTCH_RATING} on Clutch from ${CLUTCH_REVIEW_COUNT} reviews and 5.0 on GoodFirms from 5 reviews. Before choosing any Mumbai firm, open two of its live stores on your phone and place a test order.`,
           ]}
           factsTitle="FactoryJet at a glance"
           facts={[
             { k: 'Shopify status', v: 'Registered Shopify Partner' },
-            { k: 'Reviews', v: 'Clutch 5.0 (4 reviews), GoodFirms 5.0 (5 reviews)' },
+            { k: 'Reviews', v: `Clutch ${CLUTCH_RATING} (${CLUTCH_REVIEW_COUNT} reviews), GoodFirms 5.0 (5 reviews)` },
             { k: 'Track record', v: '500+ businesses served, 97% of projects on time or early, founded 2014' },
             { k: 'Timelines', v: 'Custom-theme store 3 to 5 weeks; advanced store 5 to 8; headless or custom 8 to 14' },
           ]}

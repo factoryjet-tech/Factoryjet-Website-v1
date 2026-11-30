@@ -20,6 +20,7 @@ import { ecommerceCityAlternatesIN } from '@/data/hreflangMap';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import ComparisonTable, { CompareIcon } from '@/components/v2/ComparisonTable';
 import { AnswerFirst, QuestionAnswers, SourceList } from '@/components/india-pages/IndiaAnswerBlocks';
+import { CLUTCH_RATING, CLUTCH_REVIEW_COUNT } from '@/data/organization';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    SEO / Metadata
@@ -488,12 +489,12 @@ export default function PuneEcommercePage() {
           question={"Which is the best ecommerce website development company in Pune?"}
           answer={[
             "Pune has two kinds of online seller, and the right firm can build for both. A Hinjewadi supplement brand needs a fast Shopify store with subscriptions. A Chakan parts maker needs a dealer portal with price slabs, part number search and GST invoices that flow into Tally. FactoryJet scopes which one comes first, fixes the price per phase in writing, and builds a working draft on your own products before you sign.",
-            "We are a registered Shopify Partner, rated 5.0 on Clutch from 4 reviews and 5.0 on GoodFirms from 5 reviews. Whoever you shortlist in Pune, ask to see one consumer store and one trade portal they built, and test both on your phone.",
+            `We are a registered Shopify Partner, rated ${CLUTCH_RATING} on Clutch from ${CLUTCH_REVIEW_COUNT} reviews and 5.0 on GoodFirms from 5 reviews. Whoever you shortlist in Pune, ask to see one consumer store and one trade portal they built, and test both on your phone.`,
           ]}
           factsTitle="FactoryJet at a glance"
           facts={[
             { k: 'Shopify status', v: 'Registered Shopify Partner' },
-            { k: 'Reviews', v: 'Clutch 5.0 (4 reviews), GoodFirms 5.0 (5 reviews)' },
+            { k: 'Reviews', v: `Clutch ${CLUTCH_RATING} (${CLUTCH_REVIEW_COUNT} reviews), GoodFirms 5.0 (5 reviews)` },
             { k: 'Track record', v: '500+ businesses served, 97% of projects on time or early, founded 2014' },
             { k: 'Timelines', v: 'Custom-theme store 3 to 5 weeks; advanced store 5 to 8; headless or custom 8 to 14' },
           ]}

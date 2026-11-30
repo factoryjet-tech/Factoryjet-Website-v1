@@ -20,6 +20,7 @@ import { ecommerceCityAlternatesIN } from '@/data/hreflangMap';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import ComparisonTable, { CompareIcon } from '@/components/v2/ComparisonTable';
 import { AnswerFirst, QuestionAnswers, SourceList } from '@/components/india-pages/IndiaAnswerBlocks';
+import { CLUTCH_RATING, CLUTCH_REVIEW_COUNT } from '@/data/organization';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    SEO / Metadata
@@ -488,12 +489,12 @@ export default function HyderabadEcommercePage() {
           question={"Which is the best ecommerce website development company in Hyderabad?"}
           answer={[
             "Hyderabad has two kinds of buyer: app-native shoppers in HITEC City and Gachibowli, and old-city and Telangana buyers who check prices on WhatsApp and often pay on delivery. A good partner builds one store that works for both. FactoryJet starts from your catalogue and your buyers, fixes the price for each phase in writing, and puts a draft built on your own products in front of you before you sign.",
-            "FactoryJet is a registered Shopify Partner, founded in 2014, with ratings of 5.0 on Clutch (4 reviews) and 5.0 on GoodFirms (5 reviews). When you compare Hyderabad firms, ask each one for a live store where you can place a test order yourself, once by UPI and once by COD.",
+            `FactoryJet is a registered Shopify Partner, founded in 2014, with ratings of ${CLUTCH_RATING} on Clutch (${CLUTCH_REVIEW_COUNT} reviews) and 5.0 on GoodFirms (5 reviews). When you compare Hyderabad firms, ask each one for a live store where you can place a test order yourself, once by UPI and once by COD.`,
           ]}
           factsTitle="FactoryJet at a glance"
           facts={[
             { k: 'Shopify status', v: 'Registered Shopify Partner' },
-            { k: 'Reviews', v: 'Clutch 5.0 (4 reviews), GoodFirms 5.0 (5 reviews)' },
+            { k: 'Reviews', v: `Clutch ${CLUTCH_RATING} (${CLUTCH_REVIEW_COUNT} reviews), GoodFirms 5.0 (5 reviews)` },
             { k: 'Track record', v: '500+ businesses served, 97% of projects on time or early, founded 2014' },
             { k: 'Timelines', v: 'Custom-theme store 3 to 5 weeks; advanced store 5 to 8; headless or custom 8 to 14' },
           ]}

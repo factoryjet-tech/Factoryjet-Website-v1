@@ -48,9 +48,6 @@
 
 /* ─── hero ─── */
 .uk-londonseo .hero {padding:52px 0 62px;position:relative;z-index:2}
-.uk-londonseo .aurora {position:absolute;z-index:0;pointer-events:none;filter:blur(64px);opacity:.55}
-.uk-londonseo .aurora.a1 {width:520px;height:420px;top:-80px;right:-60px;background:radial-gradient(circle,#FFB48F,transparent 62%)}
-.uk-londonseo .aurora.a2 {width:380px;height:340px;top:120px;left:-120px;background:radial-gradient(circle,#CFE0FF,transparent 62%);opacity:.4}
 .uk-londonseo .hero-grid {display:grid;grid-template-columns:1.12fr .88fr;gap:46px;align-items:start;position:relative;z-index:2}
 .uk-londonseo .hero .sub {font-size:17px;color:var(--n500);margin-top:16px;max-width:540px}
 
@@ -59,7 +56,7 @@
 .uk-londonseo .chip .d {width:7px;height:7px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 0 rgba(240,90,40,.5);animation:ls-pulse 2.6s infinite}
 @keyframes ls-pulse {0%{box-shadow:0 0 0 0 rgba(240,90,40,.45)}70%{box-shadow:0 0 0 7px rgba(240,90,40,0)}100%{box-shadow:0 0 0 0 rgba(240,90,40,0)}}
 
-.uk-londonseo .grad {color: #B23E13}
+.uk-londonseo .accent {color: #B23E13}
 @keyframes ls-shimmer {to{background-position:200% center}}
 
 .uk-londonseo .byline {display:flex;align-items:center;gap:11px;margin-top:20px;padding:12px 14px;background:rgba(255,255,255,.75);border:1px solid var(--n200);border-radius:14px;max-width:540px;backdrop-filter:blur(4px)}
@@ -110,7 +107,6 @@
 
 /* ─── AI demo (dark) ─── */
 .uk-londonseo .ai {background:linear-gradient(140deg,#17171c,#0F0F12);color:#fff;border-radius:24px;padding:34px;position:relative;overflow:hidden}
-.uk-londonseo .ai::after {content:"";position:absolute;width:300px;height:300px;top:-80px;right:-60px;background:radial-gradient(circle,rgba(240,90,40,.35),transparent 65%);filter:blur(30px)}
 .uk-londonseo .ai .eyebrow {color:#ff8a5c}
 .uk-londonseo .ai h2 {color:#fff}
 .uk-londonseo .ai p {color:#b7b7b2;font-size:15px;margin-top:12px;max-width:600px}

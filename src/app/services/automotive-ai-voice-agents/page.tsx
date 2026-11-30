@@ -1279,7 +1279,7 @@ export default function AutomotiveAiVoiceAgentsPage() {
             </h2>
 
             <p className="text-lg text-[#46403B] max-w-2xl mx-auto mb-10 leading-relaxed">
-              Book a 30-minute architecture session with our founder. We will review your DMS setup and your inbound call volume patterns. Then we send a fixed-scope voice AI proposal within 24 hours.
+              Book a 30-minute architecture session with our founder. We will review your DMS setup and your inbound call volume patterns. Then we send a fixed-scope voice AI proposal within one business day of the call.
             </p>
 
             <div className="flex flex-wrap justify-center items-center gap-4">

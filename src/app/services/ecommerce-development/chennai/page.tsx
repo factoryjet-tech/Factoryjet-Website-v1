@@ -20,6 +20,7 @@ import { ecommerceCityAlternatesIN } from '@/data/hreflangMap';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import ComparisonTable, { CompareIcon } from '@/components/v2/ComparisonTable';
 import { AnswerFirst, QuestionAnswers, SourceList } from '@/components/india-pages/IndiaAnswerBlocks';
+import { CLUTCH_RATING, CLUTCH_REVIEW_COUNT } from '@/data/organization';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    SEO / Metadata
@@ -488,12 +489,12 @@ export default function ChennaiEcommercePage() {
           question={"Which is the best ecommerce website development company in Chennai?"}
           answer={[
             "Chennai buyers want every detail before they pay, so judge a developer by how much detail its stores show. A silk store needs weave and zari notes and drape video. A jeweller needs a price breakup tied to the daily gold rate. An Oragadam supplier needs part number search. FactoryJet plans those pages first, fixes the price of each phase in writing, and builds a draft on your own products before you sign.",
-            "We are a registered Shopify Partner. Clutch rates us 5.0 from 4 reviews and GoodFirms 5.0 from 5 reviews, and 97% of our projects have been delivered on time or early. Before you pick any Chennai firm, ask to see a Tamil store it built and open it on a low-cost Android phone.",
+            `We are a registered Shopify Partner. Clutch rates us ${CLUTCH_RATING} from ${CLUTCH_REVIEW_COUNT} reviews and GoodFirms 5.0 from 5 reviews, and 97% of our projects have been delivered on time or early. Before you pick any Chennai firm, ask to see a Tamil store it built and open it on a low-cost Android phone.`,
           ]}
           factsTitle="FactoryJet at a glance"
           facts={[
             { k: 'Shopify status', v: 'Registered Shopify Partner' },
-            { k: 'Reviews', v: 'Clutch 5.0 (4 reviews), GoodFirms 5.0 (5 reviews)' },
+            { k: 'Reviews', v: `Clutch ${CLUTCH_RATING} (${CLUTCH_REVIEW_COUNT} reviews), GoodFirms 5.0 (5 reviews)` },
             { k: 'Track record', v: '500+ businesses served, 97% of projects on time or early, founded 2014' },
             { k: 'Timelines', v: 'Custom-theme store 3 to 5 weeks; advanced store 5 to 8; headless or custom 8 to 14' },
           ]}

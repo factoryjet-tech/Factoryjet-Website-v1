@@ -309,8 +309,8 @@
 .uk-londonwd .trust-pill {display:flex;align-items:center;gap:8px;font-size:13px;color:var(--n600)}
 
 
-/* ─── Gradient text ─── */
-.uk-londonwd .grad-text {
+/* ─── Accent word (solid colour) ─── */
+.uk-londonwd .accent-text {
   color: #B23E13;
 }
 

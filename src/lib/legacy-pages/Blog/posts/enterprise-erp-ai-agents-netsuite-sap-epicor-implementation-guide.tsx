@@ -347,7 +347,7 @@ def generate_netsuite_tba_header(
           Ready to Automate Your Enterprise ERP Workflows?
         </h3>
         <p className="text-base text-[#46403B] max-w-2xl mx-auto mb-8 leading-relaxed">
-          Book a 30-minute technical architecture consultation with founder Bhavesh Barot. We will review your ERP API endpoints, analyze your transaction bottlenecks, and deliver a fixed-scope implementation proposal within 24 hours.
+          Book a 30-minute technical architecture consultation with founder Bhavesh Barot. We will review your ERP API endpoints, analyze your transaction bottlenecks, and deliver a fixed-scope implementation proposal within one business day of the call.
         </p>
         <div className="flex flex-wrap justify-center items-center gap-4">
           <a

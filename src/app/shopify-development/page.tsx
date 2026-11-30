@@ -18,6 +18,7 @@ import FinalCTA from '@/components/v2/FinalCTA';
 import PortfolioShowcase from '@/components/v2/PortfolioShowcase';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import { AnswerFirst, QuestionAnswers, SourceList } from '@/components/india-pages/IndiaAnswerBlocks';
+import { CLUTCH_RATING, CLUTCH_REVIEW_COUNT } from '@/data/organization';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    SEO / Metadata
@@ -375,7 +376,7 @@ const SHOPIFY_FAQ_ITEMS = [
     category: 'choose',
     question: 'Which is the best Shopify development company in India?',
     answer:
-      'The best Shopify development company in India for you is the one whose own developers write the code, who quotes a fixed price in writing and who shows you working pages before you sign. FactoryJet does all three and builds a draft theme inside your own Shopify store before any contract. We are a registered Shopify Partner, rated 5.0 on Clutch (4 reviews) and 5.0 on GoodFirms (5 reviews).',
+      `The best Shopify development company in India for you is the one whose own developers write the code, who quotes a fixed price in writing and who shows you working pages before you sign. FactoryJet does all three and builds a draft theme inside your own Shopify store before any contract. We are a registered Shopify Partner, rated ${CLUTCH_RATING} on Clutch (${CLUTCH_REVIEW_COUNT} reviews) and 5.0 on GoodFirms (5 reviews).`,
   },
   {
     category: 'choose',
@@ -630,7 +631,7 @@ export default function ShopifyDevelopmentPage() {
           secondaryCta={{ label: 'See a draft of my store', modal: true as const, region: 'in' as const }}
           trustItems={[
             'Registered Shopify Partner',
-            'Clutch 5.0 from 4 reviews',
+            `Clutch ${CLUTCH_RATING} from ${CLUTCH_REVIEW_COUNT} reviews`,
           ]}
           rightSlot={
             <div className="rounded-2xl border border-fj-neutral-200 bg-white p-8 shadow-sm">
@@ -670,12 +671,12 @@ export default function ShopifyDevelopmentPage() {
           question="Which is the best Shopify development company in India?"
           answer={[
             'The best Shopify development company in India for your brand is one whose own developers write the code, who fixes the price in writing and who shows you working pages before you sign. FactoryJet does all three: we build a draft theme inside your own Shopify store before any contract, quote each phase at a fixed price, and hand over the code and accounts in your name.',
-            'We are a registered Shopify Partner, rated 5.0 on Clutch from 4 reviews and 5.0 on GoodFirms from 5 reviews. Whoever you shortlist, open two of their live stores on your phone and try the checkout before you decide.',
+            `We are a registered Shopify Partner, rated ${CLUTCH_RATING} on Clutch from ${CLUTCH_REVIEW_COUNT} reviews and 5.0 on GoodFirms from 5 reviews. Whoever you shortlist, open two of their live stores on your phone and try the checkout before you decide.`,
           ]}
           factsTitle="FactoryJet at a glance"
           facts={[
             { k: 'Shopify status', v: 'Registered Shopify Partner' },
-            { k: 'Reviews', v: 'Clutch 5.0 (4 reviews), GoodFirms 5.0 (5 reviews)' },
+            { k: 'Reviews', v: `Clutch ${CLUTCH_RATING} (${CLUTCH_REVIEW_COUNT} reviews), GoodFirms 5.0 (5 reviews)` },
             { k: 'Track record', v: '500+ businesses served, 97% of projects on time or early, founded 2014' },
             { k: 'Timelines', v: 'Custom-theme store 3 to 5 weeks; advanced store 5 to 8; headless 8 to 14' },
             { k: 'Before you sign', v: 'A draft on your real products' },

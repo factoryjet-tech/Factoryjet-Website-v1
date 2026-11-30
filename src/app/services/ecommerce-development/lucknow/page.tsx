@@ -20,6 +20,7 @@ import { ecommerceCityAlternatesIN } from '@/data/hreflangMap';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import ComparisonTable, { CompareIcon } from '@/components/v2/ComparisonTable';
 import { AnswerFirst, QuestionAnswers, SourceList } from '@/components/india-pages/IndiaAnswerBlocks';
+import { CLUTCH_RATING, CLUTCH_REVIEW_COUNT } from '@/data/organization';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    SEO / Metadata
@@ -488,12 +489,12 @@ export default function LucknowEcommercePage() {
           question={"Which is the best ecommerce website development company in Lucknow?"}
           answer={[
             "Look for a team that can make hand-made chikan look hand-made on a phone, and that knows how UP buyers like to pay. FactoryJet starts with your buyers: shoppers in Lucknow, the rest of India, families in the Gulf, UK and US, or shops across Uttar Pradesh. Then we choose the platform, fix each phase's price in writing and build a draft with your own products before you sign.",
-            "We are a registered Shopify Partner with a 5.0 rating on Clutch (4 reviews) and 5.0 on GoodFirms (5 reviews), founded in 2014. When you compare Lucknow firms, ask each one to show a store with real close-up product photos, then try its COD checkout on your own phone.",
+            `We are a registered Shopify Partner with a ${CLUTCH_RATING} rating on Clutch (${CLUTCH_REVIEW_COUNT} reviews) and 5.0 on GoodFirms (5 reviews), founded in 2014. When you compare Lucknow firms, ask each one to show a store with real close-up product photos, then try its COD checkout on your own phone.`,
           ]}
           factsTitle="FactoryJet at a glance"
           facts={[
             { k: 'Shopify status', v: 'Registered Shopify Partner' },
-            { k: 'Reviews', v: 'Clutch 5.0 (4 reviews), GoodFirms 5.0 (5 reviews)' },
+            { k: 'Reviews', v: `Clutch ${CLUTCH_RATING} (${CLUTCH_REVIEW_COUNT} reviews), GoodFirms 5.0 (5 reviews)` },
             { k: 'Track record', v: '500+ businesses served, 97% of projects on time or early, founded 2014' },
             { k: 'Timelines', v: 'Custom-theme store 3 to 5 weeks; advanced store 5 to 8; headless or custom 8 to 14' },
           ]}

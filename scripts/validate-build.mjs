@@ -291,6 +291,9 @@ for (const f of srcFiles) {
   if (/type=["']email["']/.test(text)) {
     const usesDurable =
       /submitLead/.test(text) ||
+      // Calculators go through src/components/commerce/calculatorLead.tsx,
+      // which calls submitLead() and only reports success on a confirmed save.
+      /submitCalculatorLead/.test(text) ||
       /<(LeadFormInline|ContactFormModal|HeroInlineForm)\b/.test(text);
     if (!usesDurable) {
       fatals.push(`${rel(f)} — raw email input not wired to submitLead (decorative form discards the lead); wire it through submitLead() or render <LeadFormInline/>.`);

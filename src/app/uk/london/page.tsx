@@ -533,12 +533,10 @@ export default function LondonHubPage() {
 
         {/* ═══ 1. HERO ═══ */}
         <section className="hero dotbg">
-          <div className="aurora a1" />
-          <div className="aurora a2" />
           <div className="wrap">
             <div className="hgrid">
               <MotionFadeUp>
-                <h1>The <span className="grad">London</span> partner for web, commerce &amp; AI</h1>
+                <h1>The <span className="accent">London</span> partner for web, commerce &amp; AI</h1>
                 <p className="sub">
                   FactoryJet is a <mark>web design and digital agency for London businesses</mark>. We build fast websites,
                   ecommerce stores, and AI-native SEO for London brands, and we get you found on Google and in AI

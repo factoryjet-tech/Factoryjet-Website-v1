@@ -20,6 +20,7 @@ import { ecommerceCityAlternatesIN } from '@/data/hreflangMap';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import ComparisonTable, { CompareIcon } from '@/components/v2/ComparisonTable';
 import { AnswerFirst, QuestionAnswers, SourceList } from '@/components/india-pages/IndiaAnswerBlocks';
+import { CLUTCH_RATING, CLUTCH_REVIEW_COUNT } from '@/data/organization';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    SEO / Metadata
@@ -488,12 +489,12 @@ export default function DelhiEcommercePage() {
           question={"Which is the best ecommerce website development company in Delhi?"}
           answer={[
             "Start with how you sell today. A Karol Bagh jeweller, a Sadar Bazaar toy wholesaler and a Gurugram skincare brand each need a different build, so the right Delhi partner asks about your trade before it names a platform. FactoryJet scopes a retail store, a wholesale portal or both, fixes the price for each phase in writing, and builds a working draft on your own products before you sign anything.",
-            "We are a registered Shopify Partner with a 5.0 rating on Clutch (4 reviews) and 5.0 on GoodFirms (5 reviews), and we have served 500+ businesses since 2014. Whoever you shortlist in Delhi, place a test order on two of their live stores from your own phone.",
+            `We are a registered Shopify Partner with a ${CLUTCH_RATING} rating on Clutch (${CLUTCH_REVIEW_COUNT} reviews) and 5.0 on GoodFirms (5 reviews), and we have served 500+ businesses since 2014. Whoever you shortlist in Delhi, place a test order on two of their live stores from your own phone.`,
           ]}
           factsTitle="FactoryJet at a glance"
           facts={[
             { k: 'Shopify status', v: 'Registered Shopify Partner' },
-            { k: 'Reviews', v: 'Clutch 5.0 (4 reviews), GoodFirms 5.0 (5 reviews)' },
+            { k: 'Reviews', v: `Clutch ${CLUTCH_RATING} (${CLUTCH_REVIEW_COUNT} reviews), GoodFirms 5.0 (5 reviews)` },
             { k: 'Track record', v: '500+ businesses served, 97% of projects on time or early, founded 2014' },
             { k: 'Timelines', v: 'Custom-theme store 3 to 5 weeks; advanced store 5 to 8; headless or custom 8 to 14' },
           ]}

@@ -612,8 +612,6 @@ export default function LondonSeoPage() {
 
           {/* ═══ 1. HERO (light) ═══ */}
           <section className="hero dotbg">
-            <div className="aurora a1" />
-            <div className="aurora a2" />
             <div className="wrap">
               <div className="hero-grid">
                 <MotionFadeUp>
@@ -624,7 +622,7 @@ export default function LondonSeoPage() {
                   </div>
                   <h1>
                     SEO Agency in London: What the Service Includes and How It{' '}
-                    <span className="grad">Runs</span>
+                    <span className="accent">Runs</span>
                   </h1>
                   <p className="sub">
                     This page is the working detail of our{' '}

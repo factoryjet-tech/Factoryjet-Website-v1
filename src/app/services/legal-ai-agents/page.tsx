@@ -1385,7 +1385,7 @@ export default function LegalAiAgentsPage() {
             </h2>
 
             <p className="text-lg text-[#46403B] max-w-2xl mx-auto mb-10 leading-relaxed">
-              Book a 30-minute architecture consultation with our founder. We evaluate your practice management setup and document workflows. Then we deliver a fixed-scope implementation proposal within 24 hours.
+              Book a 30-minute architecture consultation with our founder. We evaluate your practice management setup and document workflows. Then we deliver a fixed-scope implementation proposal within one business day of the call.
             </p>
 
             <div className="flex flex-wrap justify-center items-center gap-4">

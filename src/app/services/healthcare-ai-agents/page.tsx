@@ -1326,7 +1326,7 @@ export default function HealthcareAiAgentsPage() {
             </h2>
             
             <p className="text-lg text-[#46403B] max-w-2xl mx-auto mb-10 leading-relaxed">
-              Book a 30-minute technical discovery call with our founder. We will audit your current phone volume and evaluate your EHR integration requirements. Then we deliver a fixed-scope architecture proposal within 24 hours.
+              Book a 30-minute technical discovery call with our founder. We will audit your current phone volume and evaluate your EHR integration requirements. Then we deliver a fixed-scope architecture proposal within one business day of the call.
             </p>
 
             <div className="flex flex-wrap justify-center items-center gap-4">

@@ -1,5 +1,6 @@
 import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
+import { CLUTCH_RATING, CLUTCH_REVIEW_COUNT, CLUTCH_PROFILE_URL } from '@/data/organization';
 
 const PAGE_URL = 'https://factoryjet.com/blog/best-shopify-development-companies-india';
 
@@ -437,7 +438,7 @@ export const post: BlogPost = {
         <li>We give one fixed price, written down, once a quick scoping call is done. There is no hourly billing.</li>
         <li>The theme code goes to your own repository, and you own it.</li>
         <li>Other named projects: GPSUK, a trade storefront on Commerceflo. Business buyers sign in to see their own account prices and go from quote to order. And Sow Easy, a WooCommerce trade store that reads stock, pricing and SKUs from Odoo and is under test on staging.</li>
-        <li>Clutch shows us at 5.0 across 4 reviews and GoodFirms at 5.0 across 5 reviews.</li>
+        <li>Clutch shows us at {CLUTCH_RATING} across {CLUTCH_REVIEW_COUNT} reviews and GoodFirms at 5.0 across 5 reviews.</li>
       </ul>
       <p className="mb-6 text-sm text-gray-600">
         This guide states a Shopify Partner badge only where a firm&rsquo;s own page states one. Our entry states none. Our own pages:{' '}
@@ -582,7 +583,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">What falls outside this list?</h2>
       <p className="mb-4">
-        It covers nine firms, ours included, whose pages described Shopify store work in plain text and loaded on the day. Firms whose pages load their text through scripts, large IT services companies and freelancers sit outside its scope. It records what firms say on one day. The only review scores shown are ours: <a href="https://clutch.co/profile/factoryjet-private" className="text-[#B23E13] underline" rel="noopener" target="_blank">Clutch</a> lists us at 5.0 across 4 reviews, and <a href="https://www.goodfirms.co/company/factoryjet-private-limited" className="text-[#B23E13] underline" rel="noopener" target="_blank">GoodFirms</a> at 5.0 across 5 reviews.
+        It covers nine firms, ours included, whose pages described Shopify store work in plain text and loaded on the day. Firms whose pages load their text through scripts, large IT services companies and freelancers sit outside its scope. It records what firms say on one day. The only review scores shown are ours: <a href={CLUTCH_PROFILE_URL} className="text-[#B23E13] underline" rel="noopener" target="_blank">Clutch</a> lists us at {CLUTCH_RATING} across {CLUTCH_REVIEW_COUNT} reviews, and <a href="https://www.goodfirms.co/company/factoryjet-private-limited" className="text-[#B23E13] underline" rel="noopener" target="_blank">GoodFirms</a> at 5.0 across 5 reviews.
       </p>
       <p className="mb-6">
         For the build side, see our <a href="/shopify-development" className="text-[#B23E13] underline">Shopify development page</a> and our wider <a href="/ecommerce-development" className="text-[#B23E13] underline">e-commerce development page</a>.

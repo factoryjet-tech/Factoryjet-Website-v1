@@ -16,6 +16,7 @@ import FinalCTA from '@/components/v2/FinalCTA';
 import ComparisonTable, { CompareIcon } from '@/components/v2/ComparisonTable';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import { AnswerFirst, QuestionAnswers, SourceList } from '@/components/india-pages/IndiaAnswerBlocks';
+import { CLUTCH_RATING, CLUTCH_REVIEW_COUNT } from '@/data/organization';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    SEO / Metadata
@@ -606,7 +607,7 @@ export default function WhatsAppChatbotPage() {
           factsTitle="FactoryJet at a glance"
           facts={[
             { k: 'Platform', v: 'Official WhatsApp Business Platform, through the provider you choose' },
-            { k: 'Reviews', v: 'Clutch 5.0 (4 reviews), GoodFirms 5.0 (5 reviews)' },
+            { k: 'Reviews', v: `Clutch ${CLUTCH_RATING} (${CLUTCH_REVIEW_COUNT} reviews), GoodFirms 5.0 (5 reviews)` },
             { k: 'Track record', v: '500+ businesses served, 97% of projects on time or early, founded 2014' },
             { k: 'Before you sign', v: 'A demo on your own questions and documents' },
             { k: 'Ownership', v: 'Number, accounts, workflows and code in your company name' },

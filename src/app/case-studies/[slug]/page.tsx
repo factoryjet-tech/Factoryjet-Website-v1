@@ -292,6 +292,22 @@ function HeroSection({ cs }: { cs: CaseStudy }) {
               </p>
             )}
 
+            {/* 30 Nov 2026 (ChatGPT landing fix 1): on a 390px phone the first
+                contact option sat ~1,500px down (the Calendly card). This puts a
+                plain link to /contact in the first screen. Same style as the
+                TalkToFounder compact button. */}
+            <Link
+              href="/contact"
+              className="mt-6 inline-flex items-center gap-2 rounded-full px-5 py-2.5 font-fj-body text-sm font-semibold text-white transition-all hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+              style={{
+                background: ORANGE_LINK,
+                boxShadow: '0 4px 16px rgba(178,62,19,0.25), 0 1px 3px rgba(178,62,19,0.15)',
+                outlineColor: ORANGE,
+              }}
+            >
+              Talk to us about a project like this
+            </Link>
+
             {enhanced && <div className="csv-hero-mobile" data-visual-enhancement>{accidentAgent ? <AccidentAgentWorkflow animated /> : <CaseStudyHeroVisual cs={cs} />}</div>}
 
             {/* Hero maxi-stats row (3) */}

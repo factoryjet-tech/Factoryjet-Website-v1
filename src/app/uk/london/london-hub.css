@@ -34,7 +34,7 @@
 .uk-londonhub .eyebrow{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#B23E13;display:block}
 .uk-londonhub .wrap{max-width:1120px;margin:0 auto;padding:0 24px;position:relative}
 .uk-londonhub mark{background:linear-gradient(180deg,transparent 55%,#FCD9C7 55%);padding:0 1px;font-weight:600;color:inherit}
-.uk-londonhub .grad{color: #B23E13}
+.uk-londonhub .accent{color: #B23E13}
 @keyframes uklh-shim{to{background-position:200% center}}
 .uk-londonhub .sec{padding:70px 0;position:relative}
 
@@ -44,9 +44,6 @@
 
 /* HERO */
 .uk-londonhub .hero{position:relative;padding:56px 0 34px;overflow:hidden}
-.uk-londonhub .aurora{position:absolute;z-index:0;pointer-events:none;filter:blur(70px)}
-.uk-londonhub .aurora.a1{width:520px;height:420px;top:-100px;right:-60px;background:radial-gradient(circle,#FFB48F,transparent 62%);opacity:.45}
-.uk-londonhub .aurora.a2{width:400px;height:340px;top:80px;left:-140px;background:radial-gradient(circle,#CFE0FF,transparent 62%);opacity:.35}
 .uk-londonhub .hgrid{position:relative;z-index:3;display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center}
 .uk-londonhub .hero .bc{font-family:var(--mono);font-size:11px;color:var(--n400);letter-spacing:.06em;margin-bottom:14px}
 .uk-londonhub .hero p.sub{font-size:18px;color:var(--n500);margin-top:18px;max-width:520px}
@@ -88,7 +85,6 @@
 
 /* SERVICE ROUTER */
 .uk-londonhub .router{background:var(--navy);color:#fff;border-radius:26px;padding:30px;position:relative;overflow:hidden}
-.uk-londonhub .router::after{content:"";position:absolute;width:300px;height:300px;top:-90px;right:-60px;background:radial-gradient(circle,rgba(240,90,40,.35),transparent 65%);filter:blur(30px)}
 .uk-londonhub .router .eyebrow{color:#ff8a5c}
 .uk-londonhub .router h2{color:#fff;font-size:1.7rem;margin-top:4px}
 .uk-londonhub .rtabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 20px;position:relative;z-index:2}

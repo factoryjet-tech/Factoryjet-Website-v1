@@ -365,7 +365,7 @@ const FAQ_ITEMS = [
     category: 'cost',
     question: 'How do we get started on an ecommerce project with FactoryJet in Chicago?',
     answer:
-      'Schedule a discovery consultation or request an enterprise ecommerce architecture review. We will evaluate your current tech stack, identify conversion bottlenecks, and provide a clear roadmap and fixed-price proposal within 24 hours.',
+      'Schedule a discovery consultation or request an enterprise ecommerce architecture review. We will evaluate your current tech stack, identify conversion bottlenecks, and provide a clear roadmap and fixed-price proposal within one business day of the call.',
   },
   {
     category: 'b2b',

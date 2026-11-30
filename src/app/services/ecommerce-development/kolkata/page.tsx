@@ -20,6 +20,7 @@ import { ecommerceCityAlternatesIN } from '@/data/hreflangMap';
 import MidPageCTA from '@/components/v2/MidPageCTA';
 import ComparisonTable, { CompareIcon } from '@/components/v2/ComparisonTable';
 import { AnswerFirst, QuestionAnswers, SourceList } from '@/components/india-pages/IndiaAnswerBlocks';
+import { CLUTCH_RATING, CLUTCH_REVIEW_COUNT } from '@/data/organization';
 
 /* ─────────────────────────────────────────────────────────────────────────────
    SEO / Metadata
@@ -488,12 +489,12 @@ export default function KolkataEcommercePage() {
           question={"Which is the best ecommerce website development company in Kolkata?"}
           answer={[
             "Kolkata buyers know their products, so the firm you hire should know how to describe them. A Shantipur tant needs its weave named, a Bantala bag its leather grade, a Darjeeling tea its garden and flush. A Burrabazar trader needs a portal where shops in Bihar or Assam log in and reorder at their own rates. FactoryJet builds for that buyer, fixes each phase's price in writing, and shows a draft on your products before you sign.",
-            "We are a registered Shopify Partner, rated 5.0 on Clutch from 4 reviews and 5.0 on GoodFirms from 5 reviews. Before you pick a Kolkata firm, ask to see a store in Bengali or a wholesale portal it has built, and try it on your phone.",
+            `We are a registered Shopify Partner, rated ${CLUTCH_RATING} on Clutch from ${CLUTCH_REVIEW_COUNT} reviews and 5.0 on GoodFirms from 5 reviews. Before you pick a Kolkata firm, ask to see a store in Bengali or a wholesale portal it has built, and try it on your phone.`,
           ]}
           factsTitle="FactoryJet at a glance"
           facts={[
             { k: 'Shopify status', v: 'Registered Shopify Partner' },
-            { k: 'Reviews', v: 'Clutch 5.0 (4 reviews), GoodFirms 5.0 (5 reviews)' },
+            { k: 'Reviews', v: `Clutch ${CLUTCH_RATING} (${CLUTCH_REVIEW_COUNT} reviews), GoodFirms 5.0 (5 reviews)` },
             { k: 'Track record', v: '500+ businesses served, 97% of projects on time or early, founded 2014' },
             { k: 'Timelines', v: 'Custom-theme store 3 to 5 weeks; advanced store 5 to 8; headless or custom 8 to 14' },
           ]}

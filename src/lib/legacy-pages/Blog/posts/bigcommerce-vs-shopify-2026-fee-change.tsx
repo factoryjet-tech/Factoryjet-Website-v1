@@ -494,7 +494,7 @@ export const post: BlogPost = {
         <a href="/services/ecommerce-development" className="text-[#B23E13] hover:underline">
           Shopify and custom ecommerce builds for US businesses
         </a>{' '}
-        with a fixed-price quote within 24 hours. We are happy to do a free platform audit and lay
+        with a fixed price in writing within one business day of a short call. We are happy to do a free platform audit and lay
         out the math for your store.{' '}
         <a
           href="https://calendly.com/bhavesh-factoryjet/30min"
