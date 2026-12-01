@@ -26,13 +26,13 @@ const comparison = {
     {
       "topic": "Engagement model",
       "factoryjet": "Each phase is scoped and priced before work starts.",
-      "competitor": "Not published",
+      "competitor": "Dedicated development teams, team extension and project-based engagements; scope and acceptance criteria are agreed in the proposal.",
       "source": "https://www.leewayhertz.com/"
     },
     {
       "topic": "Published prices",
       "factoryjet": "No standard price stated here. The agreed scope is priced per phase.",
-      "competitor": "Not published",
+      "competitor": "No numeric project price was found in the reviewed pages.",
       "source": "https://www.leewayhertz.com/services/"
     },
     {
@@ -44,12 +44,13 @@ const comparison = {
     {
       "topic": "Code and accounts",
       "factoryjet": "You own the code and repository (the project’s code store). AI and hosting can run in your accounts at cost.",
-      "competitor": "Not published"
+      "competitor": "Complete code, account and handover terms were not established from the reviewed pages."
     },
     {
       "topic": "Defects and later support",
       "factoryjet": "Defect cover is agreed before work starts and included in the build price. Later support is optional, with each change quoted and no monthly minimum.",
-      "competitor": "Not published"
+      "competitor": "Support and maintenance are described in its generative AI services. Defect-cover duration and commercial terms were not established from the reviewed pages.",
+      "source": "https://www.leewayhertz.com/services/"
     }
   ],
   "competitorFit": [
@@ -57,8 +58,7 @@ const comparison = {
     "Its site also lists AI agent development and data engineering. If your project includes preparing data before an agent can use it, ask LeewayHertz to separate that work in its proposal. A published service description is a reason to investigate fit, rather than proof of the results your system will deliver."
   ],
   "factoryjetFit": [
-    "LeewayHertz’s machinery example is a closer published reference for equipment troubleshooting than FactoryJet’s legal-monitoring project. FactoryJet’s approved AI reference is Washington Law Group’s delivered accident-detection monitoring workflow. It monitors published crash reports, and the firm reviews the alerts. That is a relevant starting point for a bounded monitoring brief with a human review step.",
-    "The legal workflow proves no manufacturing deployment, complete crash coverage, uptime or lead and revenue result. FactoryJet’s terms give the client the code and repository, allow AI and hosting in client accounts at cost, and scope and price each phase. Use those terms to define a small accepted workflow before agreeing to further work."
+    "LeewayHertz’s machinery example is a closer published reference for equipment troubleshooting than FactoryJet’s legal-monitoring project. FactoryJet’s approved AI reference is Washington Law Group’s delivered accident-detection monitoring workflow. It monitors published crash reports, and the firm reviews the alerts. That is a relevant starting point for a bounded monitoring brief with a human review step."
   ],
   "questions": [
     "Which published project matches our workflow, and which parts of that reference are relevant?",
@@ -70,53 +70,13 @@ const comparison = {
   ],
   "faqs": [
     {
-      "question": "Which parts of the buyer scope does LeewayHertz publish?",
-      "answer": "AI agents, generative AI development and data engineering. Engagement terms were not found in the reviewed pages. Treat these descriptions as a starting point for a proposal. Ask who will build the workflow and which acceptance tests they will commit to; the published offer alone is not a delivery guarantee.",
+      "question": "Which LeewayHertz engagement model should we ask about?",
+      "answer": "Its homepage describes dedicated development teams, team extension and project-based work. Ask which model the proposed team will use and who owns project management. For a defined delivery, compare its agreed milestones and acceptance criteria with the scope of a FactoryJet phase.",
       "category": "decision"
     },
     {
-      "question": "What can FactoryJet demonstrate in this comparison with LeewayHertz?",
-      "answer": "FactoryJet delivered Washington Law Group’s accident-detection monitoring workflow. It monitors published crash reports, and the firm reviews its alerts. The reference is legal monitoring. It does not establish a manufacturing deployment, complete crash coverage, uptime or a lead or revenue outcome.",
-      "category": "decision"
-    },
-    {
-      "question": "Who owns the code and provider accounts?",
-      "answer": "FactoryJet’s terms give you ownership of the code and repository. AI and hosting can run in your accounts at cost. The competitor pages reviewed did not establish complete equivalent ownership terms. Ask for repository access, account ownership and an exit handover in writing.",
-      "category": "decision"
-    },
-    {
-      "question": "Which claims remain unverified?",
-      "answer": "We have not audited either supplier’s reported outcomes. Competitor team size and office lists are outside this comparison. Washington Law Group’s production uptime was not rechecked for this page. No claim about complete crash coverage or a result in manufacturing follows from its legal-monitoring workflow.",
-      "category": "decision"
-    },
-    {
-      "question": "How do I hire an AI agent developer?",
-      "answer": "Choose a workflow with defined inputs and a named person who reviews the output. Ask for a reference that matches the job, then agree a demonstration and acceptance criteria. For this comparison, Washington Law Group supports legal monitoring only; assess other industries with their own relevant evidence.",
-      "category": "decision"
-    },
-    {
-      "question": "What should an AI agent development contract include about data ownership and ongoing support?",
-      "answer": "Write down who owns the code, data and provider accounts, plus who may access them. Define the defect-cover period and how later changes are approved. FactoryJet publishes client code ownership, optional later support with no monthly minimum, and AI or hosting in client accounts at cost.",
-      "category": "decision"
-    },
-    {
-      "question": "Can you provide an example of an agentic AI application?",
-      "answer": "Washington Law Group’s workflow monitors published crash reports and produces alerts for the firm to review. Here, an agent means software that carries out a defined workflow using approved inputs. The example does not establish that it finds every crash or can perform unrelated industry tasks.",
-      "category": "decision"
-    },
-    {
-      "question": "How much does a custom AI agent cost?",
-      "answer": "No numeric project price was found in the competitor pages reviewed. FactoryJet prices each agreed phase. Define the input sources and permitted actions before comparing proposals, and list provider usage separately. This page gives no FactoryJet price range, staffing-savings estimate or running-cost promise.",
-      "category": "decision"
-    },
-    {
-      "question": "Does FactoryJet’s legal workflow prove manufacturing experience?",
-      "answer": "No. Washington Law Group is a legal-monitoring reference. If you need machinery troubleshooting or engineering-drawing analysis, request a reference and test inputs for that exact job. Do not treat success on published crash reports as proof that a supplier can interpret production documents.",
-      "category": "decision"
-    },
-    {
-      "question": "What support does FactoryJet include after delivery?",
-      "answer": "Defects are fixed inside the build price for a cover period agreed before work starts. After that, support is optional, each change is quoted and no monthly minimum applies. Put the cover period and the agreed workflow requirements beside the acceptance criteria in the proposal.",
+      "question": "Does FactoryJet have the same machinery-troubleshooting reference?",
+      "answer": "No. LeewayHertz publishes a machinery-troubleshooting application that uses equipment information and safety policies. FactoryJet’s Washington Law Group reference monitors published crash reports for alerts the firm reviews. A legal-monitoring workflow does not establish manufacturing deployment or equipment-troubleshooting capability.",
       "category": "decision"
     }
   ],

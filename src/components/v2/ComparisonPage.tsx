@@ -40,7 +40,7 @@ export default function ComparisonPage({ data }: { data: ComparisonData }) {
     '@context': 'https://schema.org',
     '@graph': [
       { '@type': 'WebPage', '@id': url, url, name: data.headline, description: data.description,
-        dateModified: '2026-12-01', author: { '@type': 'Organization', name: 'FactoryJet' } },
+        dateModified: '2026-12-02', author: { '@type': 'Organization', name: 'FactoryJet' } },
       { '@type': 'FAQPage', mainEntity: data.faqs.map(({ question, answer }) => ({
         '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer },
       })) },
@@ -121,7 +121,7 @@ export default function ComparisonPage({ data }: { data: ComparisonData }) {
             <h2 id="comparison-facts">Compare the published scope</h2>
             <p style={{ fontSize: 14 }}>On a phone, scroll the table sideways to compare both firms.</p>
             <div className="cmp-table" role="region" aria-label={`FactoryJet and ${data.firm} comparison table`} tabIndex={0}>
-              <table><caption>Checked on 1 December 2026. Supplier descriptions are self-published. “Not published” means we did not find a term in the pages reviewed; ask for it in writing.</caption>
+              <table><caption>Sources checked on 1 December 2026 and reviewed on 2 December 2026. Supplier descriptions are self-published. Where terms remain unverified, ask for them in writing.</caption>
                 <thead><tr><th scope="col">What to check</th><th scope="col">FactoryJet</th><th scope="col">{data.firm}</th></tr></thead>
                 <tbody>{data.rows.map(row => <tr key={row.topic}><th scope="row">{row.topic}</th><td>{row.factoryjet}</td><td>{row.competitor}{row.source && <a className="cmp-source" href={row.source} rel="nofollow noopener">{data.firm} source</a>}</td></tr>)}</tbody>
               </table>

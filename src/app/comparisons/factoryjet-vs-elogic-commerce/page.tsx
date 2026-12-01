@@ -44,12 +44,13 @@ const comparison = {
     {
       "topic": "Code and accounts",
       "factoryjet": "You own the code and repository (the project’s code store). AI and hosting can run in your accounts at cost.",
-      "competitor": "Not published"
+      "competitor": "Complete code, account and handover terms were not established from the reviewed pages."
     },
     {
       "topic": "Defects and later support",
       "factoryjet": "Defect cover is agreed before work starts and included in the build price. Later support is optional, with each change quoted and no monthly minimum.",
-      "competitor": "Not published"
+      "competitor": "Managed support, monitoring, security patching and upgrades are offered. Defect-cover duration and the support terms for your project need confirmation.",
+      "source": "https://elogic.co/services/"
     }
   ],
   "competitorFit": [
@@ -57,8 +58,7 @@ const comparison = {
     "Elogic also offers staff augmentation and dedicated teams. That model may fit a buyer who has an internal product owner and wants additional engineering capacity. Compare who will manage the backlog and accept the work, rather than assuming an embedded engineer includes full project management."
   ],
   "factoryjetFit": [
-    "An Elogic embedded-team proposal and a FactoryJet phase proposal need the same acceptance criteria before their totals can be compared. FactoryJet’s approved reference is Exaco / European Garden, a live Shopify store connected to QuickBooks Enterprise. That is a useful starting point if your store and accounting edition match. It does not establish Shopify Plus, NetSuite or AI work, and we claim no sync cadence or financial result.",
-    "GPSUK was built on Commerceflo. It can support a discussion about a business-to-business store, but it is not Shopify evidence. FactoryJet’s published terms give you ownership of the code and repository, with each phase scoped and priced before work starts. Choose on that bounded evidence and the proposed acceptance test."
+    "An Elogic embedded-team proposal and a FactoryJet phase proposal need the same acceptance criteria before their totals can be compared. FactoryJet’s approved reference is Exaco / European Garden, a live Shopify store connected to QuickBooks Enterprise. That is a useful starting point if your store and accounting edition match. It does not establish Shopify Plus, NetSuite or AI work, and we claim no sync cadence or financial result."
   ],
   "questions": [
     "Which platform do you recommend for our wholesale ordering rules, and what would make you reject it?",
@@ -70,53 +70,18 @@ const comparison = {
   ],
   "faqs": [
     {
-      "question": "Which parts of the buyer scope does Elogic Commerce publish?",
-      "answer": "Business-to-business ecommerce, migrations and systems integration. Adobe Commerce, Salesforce B2B Commerce, BigCommerce and Shopify Plus are listed. These are the firm’s published descriptions. Confirm the exact platform edition and connection in your proposal; a service menu does not establish that a particular project has been delivered.",
+      "question": "Should we compare an Elogic embedded team with a FactoryJet phase?",
+      "answer": "First agree who manages the work and who accepts it. Elogic publishes embedded teams as well as fixed-price delivery. FactoryJet scopes and prices each phase before work starts. Give both firms the same required records and acceptance tests, then compare the responsibilities included in their proposals.",
       "category": "decision"
     },
     {
-      "question": "What can FactoryJet demonstrate in this comparison with Elogic Commerce?",
-      "answer": "Exaco / European Garden is a live Shopify store connected to QuickBooks Enterprise. GPSUK was built on Commerceflo. Those are different platform references. Neither proves Shopify Plus or NetSuite delivery, and no revenue, error-rate or other outcome figure is claimed here.",
+      "question": "Does Exaco prove a Salesforce or Adobe Commerce implementation?",
+      "answer": "No. Exaco is a live Shopify store connected to QuickBooks Enterprise. Elogic’s published Future Commerce and SB projects describe Salesforce B2B and Adobe Commerce work respectively. If either of those platforms is your requirement, evaluate a reference on that platform rather than treating Exaco as equivalent evidence.",
       "category": "decision"
     },
     {
-      "question": "Who owns the code and provider accounts?",
-      "answer": "FactoryJet’s published terms assign the code and repository to the client. AI and hosting can run in client accounts at cost. We did not find equivalent complete terms in the competitor pages reviewed. Ask either firm to put ownership, access and handover duties in the contract.",
-      "category": "decision"
-    },
-    {
-      "question": "Which claims remain unverified?",
-      "answer": "This comparison does not verify competitor office lists or team size. It does not audit either firm’s project outcomes. Exaco’s accounting version, the system that controls its stock records and its sync cadence are outside the approved evidence. Ask for details that match your proposed implementation.",
-      "category": "decision"
-    },
-    {
-      "question": "Who can connect Shopify to QuickBooks Enterprise for a wholesale distributor?",
-      "answer": "FactoryJet has the approved Exaco reference for a live Shopify connection to QuickBooks Enterprise. Start by confirming your accounting edition and the records you need to exchange. Ask the proposed supplier to demonstrate those records with your sample data before accepting the integration scope.",
-      "category": "decision"
-    },
-    {
-      "question": "How do I choose an ecommerce development agency?",
-      "answer": "Match the reference to your platform and ordering rules. Then ask for the specific connection, an acceptance test and written ownership terms. A store on Commerceflo is relevant to commerce delivery, but it does not replace a Shopify reference when Shopify is your selected platform.",
-      "category": "decision"
-    },
-    {
-      "question": "Does QuickBooks interface with Shopify?",
-      "answer": "Exaco’s live connection shows that Shopify can be connected to QuickBooks Enterprise. That does not establish a connection for every QuickBooks product or version. Confirm the edition first, then define which records move between systems and what happens when an update fails.",
-      "category": "decision"
-    },
-    {
-      "question": "How do the published prices compare?",
-      "answer": "Elogic Commerce publishes most engagements at $25,000 to $500,000+, depending on scope. Checked 1 December 2026; this is Elogic’s range, not FactoryJet pricing. FactoryJet scopes and prices each phase. A reliable price comparison needs the same build requirements and acceptance tests, with third-party subscriptions listed separately. We have not established a lower-cost supplier from the information on this page.",
-      "category": "decision"
-    },
-    {
-      "question": "What happens if something breaks after launch?",
-      "answer": "FactoryJet includes defect fixes within the build price for a cover period agreed before work starts. Later support is optional, each change is quoted and there is no monthly minimum. Ask the other firm to define its own cover and support terms in the proposal.",
-      "category": "decision"
-    },
-    {
-      "question": "Does Exaco prove a Shopify Plus implementation?",
-      "answer": "No. The approved Exaco scope is a live Shopify store connected to QuickBooks Enterprise. It is not Shopify Plus, NetSuite or AI evidence. If your brief requires Shopify Plus features, ask either supplier for a matching reference and a demonstration of the features you plan to buy.",
+      "question": "What later support does Elogic publish?",
+      "answer": "Elogic describes managed support with monitoring, security patching and upgrades, plus ongoing improvements after launch. Those descriptions do not settle a defect-cover period or the hours included in your contract. Ask for that scope alongside the implementation proposal.",
       "category": "decision"
     }
   ],

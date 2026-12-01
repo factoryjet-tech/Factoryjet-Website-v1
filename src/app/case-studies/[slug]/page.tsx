@@ -53,6 +53,7 @@ const ORANGE_DEEP = '#C94A1A'
 const ORANGE_LINK = '#B23E13'
 const CHARCOAL = '#0F0F12'
 const CREAM = '#FAFAF7'
+const EXACO_SLUG = 'exaco-shopify-quickbooks-enterprise'
 
 type Props = {
   params: Promise<{ slug: string }>
@@ -244,6 +245,7 @@ function CrystalCard({
 
 // ───── SECTION 1 — HERO ─────────────────────────────────────────────────────
 function HeroSection({ cs }: { cs: CaseStudy }) {
+  const exaco = cs.slug === EXACO_SLUG
   const engagement = CLIENT_ENGAGEMENTS.find((entry) => entry.caseSlug === cs.slug)
   const stats = cs.heroStats ?? []
   const enhanced = VISUAL_CASE_SLUGS.has(cs.slug)
@@ -435,13 +437,13 @@ function HeroSection({ cs }: { cs: CaseStudy }) {
         </div>
 
         {/* Pinned founder card at hero bottom */}
-        <div className="cs-hero-founder mt-12">
+        {!exaco && <div className="cs-hero-founder mt-12">
           <TalkToFounder
             variant="compact"
             theme="light"
             mailtoSubject={`About the ${cs.client} case study`}
           />
-        </div>
+        </div>}
       </div>
     </section>
   )
@@ -1098,6 +1100,7 @@ export default async function CaseStudyPage({ params }: Props) {
   const cs = getCaseStudyBySlug(slug)
   if (!cs) notFound()
   const visualSlug = VISUAL_CASE_SLUGS.has(slug) ? slug : undefined
+  const exaco = slug === EXACO_SLUG
 
   const articleSchema = articleJsonLd(cs, slug)
   const faqSchema = cs.faqs?.length ? faqJsonLd(cs.faqs) : null
@@ -1133,7 +1136,14 @@ export default async function CaseStudyPage({ params }: Props) {
       )}
 
       <SiteHeader />
-      <main className={visualSlug ? 'cs-visual' : undefined} data-case-visual={visualSlug}>
+      <main className={exaco ? 'cs-exaco' : visualSlug ? 'cs-visual' : undefined} data-case-visual={visualSlug}>
+      {exaco && <style>{`
+        .cs-exaco .cs-hero { padding-top:32px; padding-bottom:32px; }
+        .cs-exaco .cs-hero .font-fj-mono,
+        .cs-exaco .cs-solution .font-fj-mono,
+        .cs-exaco .cs-services .font-fj-mono,
+        .cs-exaco .cs-related .font-fj-mono { color:#B23E13 !important; }
+      `}</style>}
       <Breadcrumbs items={[
           { name: 'Home', url: 'https://factoryjet.com' },
           { name: 'Case Studies', url: 'https://factoryjet.com/case-studies' },
@@ -1152,7 +1162,13 @@ export default async function CaseStudyPage({ params }: Props) {
           visualSlug={visualSlug}
         />
         <TestimonialSection t={cs.testimonial} />
-        <FounderBannerSection teaser={cs.ctaTeaser} />
+        {exaco ? <TalkToFounder
+          variant="full"
+          theme="light"
+          eyebrow="Discuss a similar project"
+          bio="I run FactoryJet's discovery calls. Send your store and accounting requirements before the call."
+          mailtoSubject="About the Exaco case study"
+        /> : <FounderBannerSection teaser={cs.ctaTeaser} />}
         <ServiceLinksSection links={cs.serviceLinks} client={cs.client} />
         <RelatedCasesSection current={cs} />
         <FAQSection faqs={cs.faqs} client={cs.client} enhanced={Boolean(visualSlug)} />

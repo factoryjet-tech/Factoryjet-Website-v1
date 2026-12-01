@@ -32,8 +32,9 @@ export const exacoShopifyQuickBooksEnterpriseCaseStudy: CaseStudy = {
   imageUrl: '',
   ogImageUrl: '',
   publishedDate: '2026-12-01',
-  modifiedDate: '2026-12-01',
+  modifiedDate: '2026-12-02',
   faqs: [],
+  relatedSlugs: ['gpsuk-promotional-products', 'washington-law-group-accident-detection-agent'],
   serviceLinks: [
     { label: 'Shopify and QuickBooks integration', href: '/services/shopify-quickbooks-integration' },
     { label: 'Ecommerce and ERP integration', href: '/services/ecommerce-erp-integration' },

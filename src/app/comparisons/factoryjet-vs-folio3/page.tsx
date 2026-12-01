@@ -32,7 +32,7 @@ const comparison = {
     {
       "topic": "Published prices",
       "factoryjet": "No standard price stated here. The agreed scope is priced per phase.",
-      "competitor": "Not published",
+      "competitor": "No numeric project price was found in the reviewed pages.",
       "source": "https://www.folio3.com/about-us"
     },
     {
@@ -44,12 +44,13 @@ const comparison = {
     {
       "topic": "Code and accounts",
       "factoryjet": "You own the code and repository (the project’s code store). AI and hosting can run in your accounts at cost.",
-      "competitor": "Not published"
+      "competitor": "Complete code, account and handover terms were not established from the reviewed pages."
     },
     {
       "topic": "Defects and later support",
       "factoryjet": "Defect cover is agreed before work starts and included in the build price. Later support is optional, with each change quoted and no monthly minimum.",
-      "competitor": "Not published"
+      "competitor": "AI-agent post-launch monitoring and updates are described. Commerce-specific support and defect-cover terms were not established from these sources.",
+      "source": "https://www.folio3.com/ai/services/ai-agent-development"
     }
   ],
   "competitorFit": [
@@ -57,8 +58,7 @@ const comparison = {
     "Its case-study library includes Gro Alliance and Vytelle. Read the underlying project before treating it as commerce evidence: an agricultural application and a wholesale checkout solve different problems. The published library gives you named projects to investigate, rather than a guarantee of a matching result."
   ],
   "factoryjetFit": [
-    "If Folio3 is on your shortlist because of NetSuite, first settle whether your project actually uses NetSuite or QuickBooks Enterprise. FactoryJet’s approved reference is Exaco / European Garden, a live Shopify store connected to QuickBooks Enterprise. That is a useful starting point if your store and accounting edition match. It does not establish Shopify Plus, NetSuite or AI work, and we claim no sync cadence or financial result.",
-    "GPSUK was built on Commerceflo. It can support a discussion about a business-to-business store, but it is not Shopify evidence. FactoryJet’s published terms give you ownership of the code and repository, with each phase scoped and priced before work starts. Choose on that bounded evidence and the proposed acceptance test."
+    "If Folio3 is on your shortlist because of NetSuite, first settle whether your project actually uses NetSuite or QuickBooks Enterprise. FactoryJet’s approved reference is Exaco / European Garden, a live Shopify store connected to QuickBooks Enterprise. That is a useful starting point if your store and accounting edition match. It does not establish Shopify Plus, NetSuite or AI work, and we claim no sync cadence or financial result."
   ],
   "questions": [
     "Which accounting edition and version will you connect, and can you demonstrate it with our sample orders?",
@@ -70,53 +70,13 @@ const comparison = {
   ],
   "faqs": [
     {
-      "question": "Which parts of the buyer scope does Folio3 publish?",
-      "answer": "Ecommerce, enterprise software integration and AI agent development. NetSuite, Microsoft Dynamics and Salesforce practices. These are the firm’s published descriptions. Confirm the exact platform edition and connection in your proposal; a service menu does not establish that a particular project has been delivered.",
+      "question": "Does FactoryJet’s Exaco project prove NetSuite delivery?",
+      "answer": "No. Exaco connects Shopify to QuickBooks Enterprise. Folio3 lists a NetSuite practice, but that service listing alone does not establish the exact commerce integration you need. Ask which accounting product your project uses and request a demonstration on that product before accepting either proposal.",
       "category": "decision"
     },
     {
-      "question": "What can FactoryJet demonstrate in this comparison with Folio3?",
-      "answer": "Exaco / European Garden is a live Shopify store connected to QuickBooks Enterprise. GPSUK was built on Commerceflo. Those are different platform references. Neither proves Shopify Plus or NetSuite delivery, and no revenue, error-rate or other outcome figure is claimed here.",
-      "category": "decision"
-    },
-    {
-      "question": "Who owns the code and provider accounts?",
-      "answer": "FactoryJet’s published terms assign the code and repository to the client. AI and hosting can run in client accounts at cost. We did not find equivalent complete terms in the competitor pages reviewed. Ask either firm to put ownership, access and handover duties in the contract.",
-      "category": "decision"
-    },
-    {
-      "question": "Which claims remain unverified?",
-      "answer": "This comparison does not verify competitor office lists or team size. It does not audit either firm’s project outcomes. Exaco’s accounting version, the system that controls its stock records and its sync cadence are outside the approved evidence. Ask for details that match your proposed implementation.",
-      "category": "decision"
-    },
-    {
-      "question": "Who can connect Shopify to QuickBooks Enterprise for a wholesale distributor?",
-      "answer": "FactoryJet has the approved Exaco reference for a live Shopify connection to QuickBooks Enterprise. Start by confirming your accounting edition and the records you need to exchange. Ask the proposed supplier to demonstrate those records with your sample data before accepting the integration scope.",
-      "category": "decision"
-    },
-    {
-      "question": "How do I choose an ecommerce development agency?",
-      "answer": "Match the reference to your platform and ordering rules. Then ask for the specific connection, an acceptance test and written ownership terms. A store on Commerceflo is relevant to commerce delivery, but it does not replace a Shopify reference when Shopify is your selected platform.",
-      "category": "decision"
-    },
-    {
-      "question": "Does QuickBooks interface with Shopify?",
-      "answer": "Exaco’s live connection shows that Shopify can be connected to QuickBooks Enterprise. That does not establish a connection for every QuickBooks product or version. Confirm the edition first, then define which records move between systems and what happens when an update fails.",
-      "category": "decision"
-    },
-    {
-      "question": "How do the published prices compare?",
-      "answer": "No numeric project price was found in the competitor pages reviewed. FactoryJet scopes and prices each phase. A reliable price comparison needs the same build requirements and acceptance tests, with third-party subscriptions listed separately. We have not established a lower-cost supplier from the information on this page.",
-      "category": "decision"
-    },
-    {
-      "question": "What happens if something breaks after launch?",
-      "answer": "FactoryJet includes defect fixes within the build price for a cover period agreed before work starts. Later support is optional, each change is quoted and there is no monthly minimum. Ask the other firm to define its own cover and support terms in the proposal.",
-      "category": "decision"
-    },
-    {
-      "question": "Does Exaco prove a Shopify Plus implementation?",
-      "answer": "No. The approved Exaco scope is a live Shopify store connected to QuickBooks Enterprise. It is not Shopify Plus, NetSuite or AI evidence. If your brief requires Shopify Plus features, ask either supplier for a matching reference and a demonstration of the features you plan to buy.",
+      "question": "Does Folio3’s AI support offer establish its commerce support terms?",
+      "answer": "Folio3’s AI-agent page describes monitoring after launch and controlled updates. That is an AI service offer. It does not establish a defect-cover period or support contract for an ecommerce project. Ask the commerce team to state those terms in its own proposal.",
       "category": "decision"
     }
   ],
