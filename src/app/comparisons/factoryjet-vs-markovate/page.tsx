@@ -5,7 +5,7 @@ const comparison = {
   "path": "/comparisons/factoryjet-vs-markovate",
   "title": "FactoryJet vs Markovate: AI Workflow Fit",
   "description": "Compare Markovate’s published drawing and document AI work with FactoryJet’s legal-monitoring workflow. Check evidence, ownership and scoped delivery.",
-  "headline": "FactoryJet vs Markovate: drawings or monitoring?",
+  "headline": "FactoryJet vs Markovate: drawings and report alerts",
   "buyer": "For US operations buyers comparing a custom agent supplier with a broader AI consultancy.",
   "service": "AI Agent Development",
   "decision": "Choose a reference that uses your kind of input.",
