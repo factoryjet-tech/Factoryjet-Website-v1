@@ -31,7 +31,7 @@ export const exacoShopifyQuickBooksEnterpriseCaseStudy: CaseStudy = {
   results: 'The store and the QuickBooks link are both live.',
   imageUrl: '',
   ogImageUrl: '',
-  publishedDate: '2026-12-01',
+  publishedDate: '2026-12-02',
   modifiedDate: '2026-12-02',
   faqs: [],
   relatedSlugs: ['gpsuk-promotional-products', 'washington-law-group-accident-detection-agent'],
