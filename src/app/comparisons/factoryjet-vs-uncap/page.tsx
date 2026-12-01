@@ -6,9 +6,9 @@ const comparison = {
   "title": "FactoryJet vs Uncap: B2B Commerce Scope",
   "description": "Compare Uncap’s Shopify B2B services and published build range with FactoryJet’s Exaco integration evidence, client ownership and scoped phases.",
   "headline": "FactoryJet vs Uncap: B2B integration fit",
-  "buyer": "For US wholesalers and manufacturers comparing commerce implementation and accounting integration.",
+  "buyer": "For US wholesalers and manufacturers comparing business-to-business (B2B) commerce and accounting integration.",
   "service": "E-commerce",
-  "decision": "Match the ERP connection to the catalog.",
+  "decision": "Match the accounting connection to the catalog.",
   "answer": "Consider Uncap when your Shopify B2B project needs the fitment or industrial catalog work it publishes for KOOKS and ULE Group. Consider FactoryJet when the relevant reference is Exaco’s live Shopify store connected to QuickBooks Enterprise. Compare the exact accounting connection and ownership terms before using either reference to choose.",
   "rows": [
     {
