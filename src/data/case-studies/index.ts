@@ -21,6 +21,7 @@
 import { shopholisticoCaseStudy } from './shopholistico'
 import { washingtonLawGroupCaseStudy } from './washington-law-group'
 import { rdbTravelsCaseStudy } from './rdb-travels'
+import { exacoShopifyQuickBooksEnterpriseCaseStudy } from './exaco-shopify-quickbooks-enterprise'
 
 export type CaseStudyMetric = {
   /** Short label e.g. "Conversion rate". */
@@ -189,6 +190,7 @@ export const CASE_STUDIES: CaseStudy[] = [
   shopholisticoCaseStudy,
   washingtonLawGroupCaseStudy,
   rdbTravelsCaseStudy,
+  exacoShopifyQuickBooksEnterpriseCaseStudy,
   // ─── 1. Belle Maison: DTC + B2B commerce on Commerceflo ─────────────────
   // REWRITTEN 2026-08-04. The previous version was fabricated end to end: it
   // described a "DTC luxury home brand" on Shopify Plus with $180K revenue in
