@@ -8,7 +8,7 @@ const comparison = {
   "headline": "FactoryJet vs Folio3: accounting scope first",
   "buyer": "For US wholesalers and manufacturers comparing commerce implementation and accounting integration.",
   "service": "E-commerce",
-  "decision": "A platform practice or a defined store connection?",
+  "decision": "Separate platform work from the store connection.",
   "answer": "Consider Folio3 when your selection depends on its published NetSuite or Microsoft Dynamics practice alongside ecommerce. Consider FactoryJet when the closest reference is a Shopify store connected to QuickBooks Enterprise, with code in your repository. Ask both firms to demonstrate your accounting edition and define the work before quoting.",
   "rows": [
     {
