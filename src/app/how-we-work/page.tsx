@@ -435,6 +435,9 @@ export default function HowWeWorkPage() {
               build, see <Link href="/services" className="font-semibold text-[#B23E13] underline">services</Link>; for how quotes are
               scoped and what drives cost, see <Link href="/pricing" className="font-semibold text-[#B23E13] underline">pricing</Link>.
             </p>
+            <p className="mt-6 font-fj-body text-[15px] leading-relaxed text-fj-neutral-600">
+              <Link href="/case-studies/exaco-shopify-quickbooks-enterprise" className="font-semibold text-[#B23E13] underline">Exaco case study: Shopify connected to QuickBooks Enterprise</Link>.
+            </p>
           </div>
         </section>
 

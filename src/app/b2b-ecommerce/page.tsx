@@ -903,6 +903,10 @@ export default function B2BEcommercePage() {
                 <Link href="/omnichannel-commerce" style={{ fontWeight: 600, color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>omnichannel commerce</Link>, and our{' '}
                 <Link href="/best-ecommerce-platforms" style={{ fontWeight: 600, color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>ecommerce platform comparison</Link>.
               </p>
+              <p style={{ marginTop: '20px', fontSize: '14px', lineHeight: 1.7, color: 'var(--pp-body)' }}>
+                <Link href="/comparisons/factoryjet-vs-elogic-commerce" style={{ fontWeight: 600, color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>Compare FactoryJet and Elogic Commerce</Link>;{' '}
+                <Link href="/comparisons/factoryjet-vs-uncap" style={{ fontWeight: 600, color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>compare FactoryJet and Uncap</Link>.
+              </p>
             </div>
             <div style={{ border: '1px solid var(--pp-line)', borderRadius: '20px', padding: '28px', background: '#fff', boxShadow: '0 12px 32px -16px rgba(20,17,15,0.18)' }}>
               <p style={{ fontFamily: 'var(--pp-display)', fontWeight: 800, fontSize: '22px', letterSpacing: '-0.01em', color: 'var(--pp-ink)', margin: 0 }}>Why teams choose FactoryJet</p>
