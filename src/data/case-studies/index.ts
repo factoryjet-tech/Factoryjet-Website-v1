@@ -158,6 +158,20 @@ export type CaseStudy = {
   snapshot?: CaseStudySnapshot
   /** Service pages that match this project. Internal paths, each a single hop (no redirect). */
   serviceLinks?: CaseStudyServiceLink[]
+  /**
+   * Large picture beside the hero title. Use a real capture of the client's
+   * product or site. Falls back to the first desktop screenshot; with neither,
+   * the hero shows the project facts instead. `imageUrl` is not used here
+   * because most older cases point it at a text card made for social sharing.
+   */
+  heroImage?: { src: string; alt: string; caption?: string }
+  /** Short bulleted list under the challenge, such as what was at risk. */
+  challengeList?: { heading: string; items: string[] }
+  /**
+   * Named steps under "How we did it". When set, only the first paragraph of
+   * `approach` is shown, as the introduction, so the steps must carry the rest.
+   */
+  approachSteps?: Array<{ title: string; body: string }>
 }
 
 export type CaseStudySnapshot = {
@@ -276,6 +290,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       'The build serves retail shoppers and trade accounts on Commerceflo. Its trade workflow connects account pricing, quotes, and orders. This case describes the implementation; it does not attribute a revenue or conversion uplift to the project.',
 
     imageUrl: '/images/case-studies/belle-maison-ecommerce-success-hero.jpg',
+    heroImage: { src: '/images/case-studies/belle-maison-ecommerce-success-hero.jpg', alt: 'Belle Maison storefront home page on Commerceflo, showing artificial plants' },
     ogImageUrl: '/images/case-studies/belle-maison-ecommerce-success-og.png',
     publishedDate: '2026-05-28',
     ctaTeaser: 'Selling to retail shoppers and trade accounts? We can scope both buying journeys on one commerce system.',
@@ -379,6 +394,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     results:
       'Impulse Branding Solutions has a live website that covers its services, its sectors and its projects, with SEO and AI search work continuing on it. This case describes the work delivered. Traffic and inquiry figures will be added here once they are measured and the client agrees to share them.',
     imageUrl: '/images/case-studies/impulse-branding-migration-hero.jpg',
+    heroImage: { src: '/images/case-studies/impulse-branding-migration-hero.jpg', alt: 'Impulse Branding Solutions website home page' },
     ogImageUrl: '/images/case-studies/impulse-branding-migration-og.png',
     publishedDate: '2026-05-28',
     ctaTeaser: 'We can connect your service pages, sector pages, projects and inquiry journey as one website and search engagement.',
@@ -479,6 +495,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     results:
       'Formative Concepts has a live website that explains each of its services and speaks to buyers in each market it serves. FactoryJet built the site and manages it. This case describes the delivered work; traffic and lead figures will be added once they are measured on the current site.',
     imageUrl: '/images/case-studies/formative-concepts-bim-hero.jpg',
+    heroImage: { src: '/images/case-studies/formative-concepts-bim-hero.jpg', alt: 'Formative Concepts website home page for BIM outsourcing services' },
     ogImageUrl: '/images/case-studies/formative-concepts-bim-og.png',
     publishedDate: '2026-05-28',
     modifiedDate: '2026-11-25',
