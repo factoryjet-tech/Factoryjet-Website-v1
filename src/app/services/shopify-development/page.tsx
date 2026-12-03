@@ -240,8 +240,8 @@ const PROOF_CASES = [
     market: 'Custom DTF transfers, Hampton, Virginia',
     platform: 'Built on Shopify',
     what: 'A custom Shopify theme for a print shop that sells DTF transfers, patches and stickers. Buyers build their own gang sheets at each transfer size, and resellers can sign up for an account. Orders placed before 3PM qualify for same-day printing.',
-    href: 'https://dtfvirginia.com/',
-    cta: 'See the live store',
+    href: '/case-studies/dtf-virginia-shopify-theme-rebuild',
+    cta: 'Read the case study',
   },
   {
     client: 'Belle Maison',
