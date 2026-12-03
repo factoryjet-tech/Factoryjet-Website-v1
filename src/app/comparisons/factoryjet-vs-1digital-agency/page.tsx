@@ -76,7 +76,7 @@ const comparison = {
   "faqs": [
     {
       "question": "How do I choose between FactoryJet and 1Digital Agency?",
-      "answer": "Write down the job you need completed before comparing agency lists. 1Digital’s published offer combines store development and ongoing marketing. FactoryJet’s named reference here is a Shopify connection to QuickBooks Enterprise, delivered under our phase-based terms. Give both firms the same platform, accounting edition and acceptance tests, then compare the responsibilities each proposal includes.",
+      "answer": "Write down the job you need completed before comparing agency lists. 1Digital’s published offer combines store development and ongoing marketing. FactoryJet’s named reference here is a Shopify connection to QuickBooks Enterprise. Our current terms scope and price each phase before work starts. Give both firms the same platform, accounting edition and acceptance tests, then compare the responsibilities each proposal includes.",
       "category": "decision"
     },
     {
