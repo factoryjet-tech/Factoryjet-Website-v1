@@ -293,8 +293,8 @@ const REDESIGN_PROOF = [
     platform: 'Shopify',
     status: 'Live',
     beforeNote: 'Previous Shopify theme',
-    href: 'https://dtfvirginia.com',
-    hrefLabel: 'Visit dtfvirginia.com',
+    href: '/case-studies/dtf-virginia-shopify-theme-rebuild',
+    hrefLabel: 'Read the DTF Virginia case study',
     changes: [
       'Four products with their prices in the first screen, instead of one collage image',
       'A link to build a gang sheet sits next to the main button',
