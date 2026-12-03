@@ -35,7 +35,7 @@ const comparison = {
     },
     {
       "topic": "Project pricing",
-      "factoryjet": "A proposal is priced against the agreed phase. We publish no FactoryJet price on this page.",
+      "factoryjet": "Your proposal is priced against the agreed phase, before work starts.",
       "competitor": "Public marketing or subscription offers do not price your custom B2B integration. Request an itemized project proposal."
     },
     {
@@ -58,7 +58,7 @@ const comparison = {
   ],
   "competitorFit": [
     "1Digital Agency is worth considering when a storefront project and its ongoing marketing need the same owner. Its published offer spans development and ecommerce SEO, with advertising alongside them. That can suit a buyer who wants campaigns and storefront changes planned together. Ask which team owns each part of your proposal.",
-    "Its public portfolio gives a Shopify development agency buyer and a BigCommerce buyer platform-specific work to inspect. Review those projects before treating a general ecommerce case as a match. If accounting is the difficult part of your brief, request a reference with your accounting edition and the same order journey."
+    "When you shortlist a Shopify agency or a BigCommerce developer, its public portfolio gives you platform-specific work to inspect. Review those projects before treating a general ecommerce case as a match. If accounting is the difficult part of your brief, request a reference with your accounting edition and the same order journey."
   ],
   "factoryjetFit": [
     "Start with Exaco if your comparison turns on Shopify QuickBooks integration. European Garden is a live Shopify store connected to QuickBooks Enterprise. The published case gives you a named connection to discuss with us, rather than requiring you to infer integration experience from a storefront screenshot.",

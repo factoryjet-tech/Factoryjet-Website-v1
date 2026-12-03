@@ -42,7 +42,7 @@ const comparison = {
     },
     {
       "topic": "Project price",
-      "factoryjet": "The agreed delivery phase determines the proposal. No FactoryJet price is quoted here.",
+      "factoryjet": "The agreed delivery phase determines your proposal. Scope and price are set before work starts.",
       "competitor": "The pilot page describes a fixed-budget engagement without establishing a like-for-like numeric quote in this review.",
       "source": "https://masterofcode.com/ai-pilot"
     },

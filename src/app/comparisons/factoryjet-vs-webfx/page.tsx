@@ -31,7 +31,7 @@ const comparison = {
     },
     {
       "topic": "Published price",
-      "factoryjet": "This page quotes no FactoryJet price. A phase is scoped and priced before work starts.",
+      "factoryjet": "A phase is scoped and priced before work starts. Later changes are quoted separately.",
       "competitor": "WebFX’s own pricing page lists SEO from $2,900 per month, checked 3 December 2026. That is its starting price, not a FactoryJet quote or a matching-scope estimate.",
       "source": "https://www.webfx.com/seo/pricing/"
     },

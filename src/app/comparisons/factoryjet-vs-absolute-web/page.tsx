@@ -42,7 +42,7 @@ const comparison = {
     },
     {
       "topic": "Published project price",
-      "factoryjet": "Your phase is priced against the written scope. This page quotes no FactoryJet price.",
+      "factoryjet": "Each phase is priced against the written scope before work starts.",
       "competitor": "A fixed price for the same wholesale implementation was not established from the reviewed pages. Request a scoped proposal."
     },
     {
