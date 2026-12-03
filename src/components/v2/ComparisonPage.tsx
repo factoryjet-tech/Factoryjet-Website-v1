@@ -13,6 +13,7 @@ export interface ComparisonData {
   buyer: string;
   service: 'E-commerce' | 'AI Agent Development' | 'SEO';
   comparedOn?: { iso: string; label: string };
+  formTrustText?: string;
   decision: string;
   answer: string;
   rows: ReadonlyArray<{ topic: string; factoryjet: string; competitor: string; source?: string }>;
@@ -110,7 +111,7 @@ export default function ComparisonPage({ data }: { data: ComparisonData }) {
                 <span className="cmp-eyebrow">Supplier comparison · December 2026</span>
                 <h1 id="comparison-title">{data.headline}</h1>
                 <p className="cmp-lead">{data.buyer}</p>
-                <HeroInlineForm region="us" source={`comparison_${data.path.split('-vs-')[1]}_hero`} service={data.service} submitLabel="Discuss my project" trustText="Send the systems and workflow you need to connect. Each phase is scoped and priced before work starts." />
+                <HeroInlineForm region="us" source={`comparison_${data.path.split('-vs-')[1]}_hero`} service={data.service} submitLabel="Discuss my project" trustText={data.formTrustText ?? 'Send the systems and workflow you need to connect. Each phase is scoped and priced before work starts.'} />
               </div>
               <aside className="cmp-note"><strong>{data.decision}</strong>Start with a project that matches yours. Check the platform, the work delivered and the contract terms before comparing quotes.</aside>
             </div>
