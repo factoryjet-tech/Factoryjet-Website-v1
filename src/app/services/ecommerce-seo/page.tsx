@@ -663,6 +663,7 @@ export default function EcommerceSeoServicePage() {
 
             <h3 data-reveal style={{ marginTop: 52, fontSize: 22 }}>How we compare to other US ecommerce SEO agencies</h3>
             <p className="dek" data-reveal style={{ marginTop: 8 }}>Every agency below is a real, credible option. The right pick depends on fit. Here is what each is known for, in plain terms. For a longer shortlist of eight agencies, read our <a href="/blog/best-ecommerce-seo-agencies-usa" style={{ textDecoration: 'underline', textUnderlineOffset: 3 }}>best ecommerce SEO agencies in the USA</a> comparison.</p>
+            <p className="dek" style={{ marginTop: 12 }}>For a focused supplier comparison, read <a href="/comparisons/factoryjet-vs-webfx" style={{ textDecoration: 'underline', textUnderlineOffset: 3 }}>FactoryJet vs WebFX: ecommerce SEO scope and terms</a>.</p>
             <div data-reveal style={{ overflowX: 'auto', marginTop: 24 }}>
               <table style={{ width: '100%', minWidth: 620, borderCollapse: 'collapse' }}>
                 <thead>

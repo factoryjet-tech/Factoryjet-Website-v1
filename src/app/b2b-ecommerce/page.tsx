@@ -906,6 +906,7 @@ export default function B2BEcommercePage() {
               <p style={{ marginTop: '20px', fontSize: '14px', lineHeight: 1.7, color: 'var(--pp-body)' }}>
                 <Link href="/comparisons/factoryjet-vs-elogic-commerce" style={{ fontWeight: 600, color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>Compare FactoryJet and Elogic Commerce</Link>;{' '}
                 <Link href="/comparisons/factoryjet-vs-uncap" style={{ fontWeight: 600, color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>compare FactoryJet and Uncap</Link>.
+                {' '}For wholesale scope, compare <Link href="/comparisons/factoryjet-vs-1digital-agency" style={{ fontWeight: 600, color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>FactoryJet and 1Digital Agency</Link> or <Link href="/comparisons/factoryjet-vs-absolute-web" style={{ fontWeight: 600, color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>FactoryJet and Absolute Web</Link>.
               </p>
             </div>
             <div style={{ border: '1px solid var(--pp-line)', borderRadius: '20px', padding: '28px', background: '#fff', boxShadow: '0 12px 32px -16px rgba(20,17,15,0.18)' }}>
