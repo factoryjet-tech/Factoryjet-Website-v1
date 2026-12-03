@@ -7,7 +7,7 @@ const comparison = {
   "headline": "FactoryJet vs 1Digital Agency: store and accounting fit",
   "buyer": "For US wholesalers comparing a store build, its accounting connection and the marketing work that follows.",
   "service": "E-commerce",
-  "decision": "Separate the store build from the growth programme.",
+  "decision": "Separate the store build from the growth program.",
   "answer": "Consider 1Digital Agency when you want store development and ongoing search or advertising under one supplier. Consider FactoryJet when the brief resembles Exaco’s live Shopify connection to QuickBooks Enterprise and you want delivery priced by phase. Check the exact platform and integration reference before choosing either firm.",
   "rows": [
     {
@@ -106,7 +106,7 @@ const comparison = {
     },
     {
       "question": "How should we compare development scope with ongoing marketing?",
-      "answer": "Separate the deliverables. A store build should state what gets launched and how you accept it. A marketing programme should state what gets done each month and how it is reviewed. 1Digital offers both areas; FactoryJet scopes each delivery phase before work starts. Compare equivalent work instead of placing a campaign fee beside an integration build total.",
+      "answer": "Separate the deliverables. A store build should state what gets launched and how you accept it. A marketing program should state what gets done each month and how it is reviewed. 1Digital offers both areas; FactoryJet scopes each delivery phase before work starts. Compare equivalent work instead of placing a campaign fee beside an integration build total.",
       "category": "decision"
     },
     {

@@ -3,13 +3,13 @@ import ComparisonPage, { comparisonMetadata, type ComparisonData } from '@/compo
 const comparison = {
   "firm": "WebFX",
   "title": "FactoryJet vs WebFX: Ecommerce SEO Scope and Terms",
-  "description": "Review WebFX alternatives for ecommerce SEO. Compare its published programme with FactoryJet’s scoped work, measurement method and ownership terms.",
+  "description": "Review WebFX alternatives for ecommerce SEO. Compare its published program with FactoryJet’s scoped work, measurement method and ownership terms.",
   "headline": "FactoryJet vs WebFX: ecommerce SEO scope",
-  "buyer": "For US commerce teams choosing between an ongoing search programme and a defined SEO implementation phase.",
+  "buyer": "For US commerce teams choosing between an ongoing search program and a defined SEO implementation phase.",
   "service": "SEO",
   "decision": "Compare the work you can inspect, as well as the report.",
   "formTrustText": "Tell us about your store when we reply. Each phase is scoped and priced before work starts.",
-  "answer": "Consider WebFX when you want ongoing search delivery with its published reporting platform and monthly programme. Consider FactoryJet when you want a defined commerce SEO phase, with scope and acceptance agreed first. Compare the changes each supplier will implement and the evidence you can retain, alongside the commitment and reporting terms.",
+  "answer": "Consider WebFX when you want ongoing search delivery with its published reporting platform and monthly program. Consider FactoryJet when you want a defined commerce SEO phase, with scope and acceptance agreed first. Compare the changes each supplier will implement and the evidence you can retain, alongside the commitment and reporting terms.",
   "rows": [
     {
       "topic": "Ecommerce SEO services",
@@ -59,7 +59,7 @@ const comparison = {
     }
   ],
   "competitorFit": [
-    "WebFX merits consideration when you want continuing search work and its reporting platform in the same programme. Its pricing page describes implementation and monthly reporting, while its services page explains RevenueCloudFX. Ask for a demonstration with the views and exports your team will use, including how a reported result connects to an actual change.",
+    "WebFX merits consideration when you want continuing search work and its reporting platform in the same program. Its pricing page describes implementation and monthly reporting, while its services page explains RevenueCloudFX. Ask for a demonstration with the views and exports your team will use, including how a reported result connects to an actual change.",
     "The published monthly offer also gives you a commitment to compare against your planning cycle. If your team has a continuing content and implementation backlog, inspect how the proposed package assigns that work. Confirm who makes store changes, who approves content and which activities require separate budget.",
     "Thompson Tractor and KOA Holiday are among the references in its case library. Read the work behind each case and ask how it relates to your catalog or buying journey. This comparison cites those entries as evidence of published work; it does not audit their reported performance or transfer their outcomes to your store."
   ],
@@ -71,16 +71,16 @@ const comparison = {
   "questions": [
     "Which changes will you implement, and which recommendations will our team need to implement?",
     "For each proposed new page, why would an existing URL not serve the same buying decision?",
-    "How will you distinguish qualified enquiries or orders from a change in search impressions?",
+    "How will you distinguish qualified inquiries or orders from a change in search impressions?",
     "Which query sample and dates will you use when reporting AI-search appearances?",
-    "Can we retain the source data and exports, and what access ends if the programme stops?",
+    "Can we retain the source data and exports, and what access ends if the program stops?",
     "What is the minimum commitment, and which deliverables are included in that period?",
     "How will you check important category and product pages after a template change?"
   ],
   "faqs": [
     {
       "question": "When is FactoryJet an alternative to WebFX?",
-      "answer": "Include FactoryJet when you want a defined implementation phase and the published ownership and optional support terms fit your buying process. WebFX describes an ongoing SEO programme with its reporting platform. A useful WebFX alternatives comparison starts by asking whether you need continuing delivery or one bounded job, then compares proposals for the same work.",
+      "answer": "Include FactoryJet when you want a defined implementation phase and the published ownership and optional support terms fit your buying process. WebFX describes an ongoing SEO program with its reporting platform. A useful WebFX alternatives comparison starts by asking whether you need continuing delivery or one bounded job, then compares proposals for the same work.",
       "category": "decision"
     },
     {
@@ -105,7 +105,7 @@ const comparison = {
     },
     {
       "question": "How can we verify AI-search work without trusting prompt-volume claims?",
-      "answer": "Ask for the exact question and the dated response or source link. Record which system produced it and whether the firm was recommended or merely cited. Those samples do not reveal how many private conversations took place. Judge the work using a repeatable question panel alongside your own enquiry and order records, with the limitations stated.",
+      "answer": "Ask for the exact question and the dated response or source link. Record which system produced it and whether the firm was recommended or merely cited. Those samples do not reveal how many private conversations took place. Judge the work using a repeatable question panel alongside your own inquiry and order records, with the limitations stated.",
       "category": "decision"
     },
     {
@@ -130,12 +130,12 @@ const comparison = {
     },
     {
       "question": "Can either firm guarantee rankings or AI recommendations?",
-      "answer": "Evaluate the supplier’s commitments to deliver and verify work. A dated ranking or AI answer is a sample, not proof of future enquiries or a promise of a repeat appearance. Ask how the supplier will report changes and failures. FactoryJet makes no ranking or AI-recommendation guarantee on this page and does not infer one from WebFX’s service descriptions.",
+      "answer": "Evaluate the supplier’s commitments to deliver and verify work. A dated ranking or AI answer is a sample, not proof of future inquiries or a promise of a repeat appearance. Ask how the supplier will report changes and failures. FactoryJet makes no ranking or AI-recommendation guarantee on this page and does not infer one from WebFX’s service descriptions.",
       "category": "decision"
     },
     {
-      "question": "Can we compare a monthly programme with a defined implementation phase?",
-      "answer": "Yes, if the same deliverables and responsibilities are listed. A monthly programme can include ongoing work beyond the first change; a phase may end when that change is accepted. WebFX publishes a minimum commitment for its SEO programme. FactoryJet scopes each phase and makes later support optional. Compare what remains delivered and accessible when each engagement ends.",
+      "question": "Can we compare a monthly program with a defined implementation phase?",
+      "answer": "Yes, if the same deliverables and responsibilities are listed. A monthly program can include ongoing work beyond the first change; a phase may end when that change is accepted. WebFX publishes a minimum commitment for its SEO program. FactoryJet scopes each phase and makes later support optional. Compare what remains delivered and accessible when each engagement ends.",
       "category": "decision"
     }
   ],
