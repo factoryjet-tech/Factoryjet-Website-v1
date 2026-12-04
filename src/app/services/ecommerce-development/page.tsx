@@ -105,18 +105,14 @@ const serviceSchema = {
     name: 'FactoryJet',
     url: 'https://factoryjet.com',
   },
-  // This hub is the canonical parent for 13 India city pages and links 13 US
-  // city pages, so areaServed lists every market we actually deliver in rather
-  // than claiming the United States alone.
+  // US page. India city pages are linked from the India hub /ecommerce-development
+  // (removed here 2026-12-04: one market per page).
   areaServed: [
-    { '@type': 'Country', name: 'India' },
     { '@type': 'Country', name: 'United States' },
-    { '@type': 'Country', name: 'United Kingdom' },
-    { '@type': 'Country', name: 'United Arab Emirates' },
   ],
   serviceType: 'E-Commerce Development',
   description:
-    'Custom e-commerce development for US brands, also delivered in the UK and the UAE. Shopify, WooCommerce, BigCommerce and headless Next.js stores: designed, built, launched and supported after launch. Custom-theme stores take 3 to 5 weeks, advanced stores 5 to 8 weeks, headless or custom builds 8 to 14 weeks. Fixed price per phase, milestone-paid, full code ownership.',
+    'Custom e-commerce development for US brands. Shopify, WooCommerce, BigCommerce and headless Next.js stores: designed, built, launched and supported after launch. Custom-theme stores take 3 to 5 weeks, advanced stores 5 to 8 weeks, headless or custom builds 8 to 14 weeks. Fixed price per phase, milestone-paid, full code ownership.',
 };
 
 /** Single source of truth for the breadcrumb trail. Feeds BOTH the visible
@@ -1521,7 +1517,7 @@ export default function EcommerceDevelopmentPage() {
             <div className="grid md:grid-cols-2 gap-8 items-start">
               <div className="text-[#3A3A40] leading-relaxed space-y-4">
                 <p>
-                  When you <strong>hire ecommerce developers</strong> through FactoryJet, you get a full team: designer, developer, and QA engineer. Each of them works on your store from kickoff to launch. As a custom ecommerce development company, we have delivered 500+ projects across the US, the UK, and the UAE. We build everything from DTC stores to multi-vendor marketplaces and B2B platforms.
+                  When you <strong>hire ecommerce developers</strong> through FactoryJet, you get a full team: designer, developer, and QA engineer. Each of them works on your store from kickoff to launch. As a custom ecommerce development company, we have delivered 500+ projects. We build everything from DTC stores to multi-vendor marketplaces and B2B platforms.
                 </p>
                 <p>
                   You can hire a dedicated ecommerce developer for a fixed-scope build. Or keep a team on retainer for ongoing feature work. Either way, the codebase is yours on GitHub from launch day with no lock-in. Once the store is live, that same team can carry on as your{' '}
@@ -1629,36 +1625,6 @@ export default function EcommerceDevelopmentPage() {
                 { city: 'Boise, ID', href: '/boise/ecommerce-development/' },
               ].map(({ city, href }) => (
                 <Link key={href} href={href} className="px-4 py-2 rounded-full border border-[#B23E13] text-[#B23E13] text-sm font-medium hover:bg-[#B23E13] hover:text-white transition-colors">
-                  {city}.
-                </Link>
-              ))}
-            </div>
-
-            {/* India city pages. This page is the canonical parent for
-                /services/ecommerce-development/[city], which are India markets and are
-                listed in sitemap-india. Added 2026-07-26: all 13 had zero inbound links. */}
-            <h2 className="text-2xl font-bold text-[#0F0F12] mt-12 mb-6">E-Commerce Development Services in India.</h2>
-            <div className="flex flex-wrap gap-3">
-              {[
-                { city: 'Mumbai', slug: 'mumbai' },
-                { city: 'Delhi', slug: 'delhi' },
-                { city: 'Bangalore', slug: 'bangalore' },
-                { city: 'Hyderabad', slug: 'hyderabad' },
-                { city: 'Chennai', slug: 'chennai' },
-                { city: 'Pune', slug: 'pune' },
-                { city: 'Ahmedabad', slug: 'ahmedabad' },
-                { city: 'Kolkata', slug: 'kolkata' },
-                { city: 'Jaipur', slug: 'jaipur' },
-                { city: 'Surat', slug: 'surat' },
-                { city: 'Kochi', slug: 'kochi' },
-                { city: 'Lucknow', slug: 'lucknow' },
-                { city: 'Chandigarh', slug: 'chandigarh' },
-              ].map(({ city, slug }) => (
-                <Link
-                  key={slug}
-                  href={`/services/ecommerce-development/${slug}`}
-                  className="px-4 py-2 rounded-full border border-[#B23E13] text-[#B23E13] text-sm font-medium hover:bg-[#B23E13] hover:text-white transition-colors"
-                >
                   {city}.
                 </Link>
               ))}
