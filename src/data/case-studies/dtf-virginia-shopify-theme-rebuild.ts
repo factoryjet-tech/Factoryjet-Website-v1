@@ -86,11 +86,43 @@ export const dtfVirginiaCaseStudy: CaseStudy = {
     { label: 'H2 headings carried over', value: '~1,485' },
   ],
   challenge:
-    'DTF Virginia is a custom print shop with shops in Hampton and Yorktown, Virginia. It sells DTF transfers, UV DTF, patches, woven labels and printed apparel. The store ran on a paid Shopify theme, and the owner, Marlin Lee, wanted a new design.\nWhen he saw our first mockup he liked it, and then named the real condition: "If we can find a way to ensure that we don\'t lose our SEO traffic I think we may have a deal." His SEO agency asked the same thing in its first message: what stops URLs changing or pages disappearing?\nURLs were the easy half. On Shopify they belong to products, collections, pages and blog posts, not to the theme, so a theme swap keeps them. The copy was the hard half. When we crawled all 395 live URLs, we found that only 59 words of page copy sat in Shopify\'s own page content field. The other 91,124 words of page copy, and 83,083 words of product copy, were stored inside the old theme\'s sections. A normal theme swap would have deleted all of it overnight, along with about 1,485 H2 headings.',
+    'DTF Virginia is a custom print shop with shops in Hampton and Yorktown, Virginia. It sells DTF transfers, UV DTF, patches, woven labels and printed apparel. The store ran on a paid Shopify theme, and the owner, Marlin Lee, wanted a new design.\nWhen he saw our first mockup he liked it, and then named the real condition: his search traffic had to survive the change. His SEO agency asked the same thing in its first message: what stops URLs changing or pages disappearing?\nURLs were the easy half. On Shopify they belong to products, collections, pages and blog posts, not to the theme, so a theme swap keeps them. The copy was the hard half. When we crawled all 395 live URLs, we found that only 59 words of page copy sat in Shopify\'s own page content field. Everything else lived inside the old theme.',
   challengePullQuote:
     'The URLs were safe by design. The copy was not: most of it lived inside the old theme.',
   approach:
-    'We treated the launch as a search migration, even though no URL was moving. First we saved a baseline of all 395 live URLs: each page\'s H1, headings in order, word count, internal links, canonical tag and structured data types. Then we recovered the copy that lived in the old theme from that crawl and rebuilt it into the new theme\'s sections and templates.\nMarlin agreed that existing copy could be restyled, moved lower on a page or folded into accordions, but not removed. So we wrote the checks to match that rule. A script compares every page in the new theme against the baseline and fails if a heading or link is missing anywhere on the page. Before launch we ran a sentence-level comparison against a fresh crawl and restored the copy it flagged on 81 products and 96 pages.\nEvery round went to his developer and his SEO agency on a preview theme with the comparison report, so nothing reached the live store without the people responsible for it seeing the difference first.',
+    'We treated the launch as a search migration, even though no URL was moving. Marlin agreed that existing copy could be restyled, moved lower on a page or folded into accordions, but not removed, so every check was written to that rule.',
+  approachSteps: [
+    {
+      title: 'Baseline',
+      body: 'We saved each of the 395 live URLs: its H1, headings in order, word count, internal links, canonical tag and structured data types.',
+    },
+    {
+      title: 'Recovery',
+      body: 'We took the copy that lived in the old theme from that crawl and rebuilt it into the new theme\'s sections and templates.',
+    },
+    {
+      title: 'Parity checks',
+      body: 'A script compares every page in the new theme against the baseline and fails if a heading or link is missing anywhere on the page.',
+    },
+    {
+      title: 'Final comparison',
+      body: 'Before launch, a sentence-level comparison against a fresh crawl flagged copy on 81 products and 96 pages. We restored all of it.',
+    },
+    {
+      title: 'Review rounds',
+      body: 'Every round went to Marlin\'s developer and SEO agency on a preview theme with the comparison report, so nothing reached the live store without the people responsible for it seeing the difference first.',
+    },
+  ],
+  challengeList: {
+    heading: 'What a plain theme swap would have deleted',
+    items: [
+      '91,124 words of page copy stored inside the old theme\'s sections',
+      '83,083 words of product copy stored the same way',
+      'About 1,485 H2 headings',
+      'The artwork upload and sizing tool, which was custom theme code, not an app',
+      'App embeds, gang-sheet builder blocks and tracking tags, which are set per theme',
+    ],
+  },
   techStack: [
     'Shopify Online Store 2.0',
     'Liquid',

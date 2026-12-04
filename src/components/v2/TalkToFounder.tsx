@@ -39,7 +39,7 @@ import Link from 'next/link';
 const BIO_TEXT =
   "Hi, I'm Bhavesh, founder of FactoryJet. I run every discovery call myself, so by minute 10 we already know whether what you need pays for itself, and how fast.";
 const HEADLINE = 'Bhavesh: Founder, FactoryJet';
-const CALENDLY_URL = 'https://calendly.com/bhavesh-factoryjet/30min';
+export const CALENDLY_URL = 'https://calendly.com/bhavesh-factoryjet/30min';
 const CONTACT_EMAIL = 'bhavesh@factoryjet.com';
 
 // ─── Color tokens (inline for safety — match v2 design system) ──────────────
