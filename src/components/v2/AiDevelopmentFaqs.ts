@@ -11,6 +11,11 @@
  * the AU model page, rewritten for US buyers.
  *
  * Every external claim links to the page it came from (fetch-verified 2026-09-26).
+ *
+ * 2026-12-04 (batch 2): eight questions added from the AI buyer sweep in
+ * pipeline/research/data/content-program-2026-12, plus the Search Console query about
+ * fixed-price AI prototypes. Ids renumbered in display order.
+ * Cost figures in the new answers are copied from our own sourced guides (linked).
  */
 
 export const AI_DEV_FAQ_CATEGORIES = [
@@ -41,7 +46,7 @@ export const AI_DEV_FAQS: AiDevFaq[] = [
   { id: 'Q01', category: 'faq-basics', question: 'What is AI development?',
     answer: 'AI development is designing, building, testing and running software that uses artificial intelligence to do a useful job in a business. Today that usually means software built around a large language model (LLM), the kind of AI behind ChatGPT and Claude, connected to your own data and systems. It covers the whole path: picking the job, preparing data, building, measuring accuracy, going live and keeping it working.' },
   { id: 'Q02', category: 'faq-basics', question: 'What are AI development services?',
-    answer: 'AI development services are the pieces of work an AI development company sells. The usual list: custom AI software, AI integration with the systems you already run, question answering over your own documents (RAG), model selection and fine-tuning, accuracy testing, secure deployment, and support after launch. Most real projects combine three or four of these rather than buying one on its own.' },
+    answer: 'AI development services are the pieces of work an AI development company sells. The usual list: custom AI software, generative AI services that draft or summarize, AI integration with the systems you already run, question answering over your own documents (RAG), model selection and fine-tuning, accuracy testing, secure deployment, and support after launch. Most real projects combine three or four of these rather than buying one on its own.' },
   { id: 'Q03', category: 'faq-basics', question: 'What does an AI development company do?',
     answer: 'It turns an AI idea into software your team uses every day. That means scoping one measurable job, finding and cleaning the data it needs, choosing a model, building the app and the connections to your CRM, ERP, store or helpdesk, testing it on real cases, shipping it with permissions and logs, and then watching it after launch. A good one also tells you when a ready-made tool is enough.' },
   { id: 'Q04', category: 'faq-basics', question: 'Is AI development the same as building an AI agent?',
@@ -53,7 +58,7 @@ export const AI_DEV_FAQS: AiDevFaq[] = [
   { id: 'Q06', category: 'faq-basics', question: 'What are examples of AI integration?',
     answer: 'Common ones we see in US businesses: product descriptions drafted from supplier spreadsheets straight into Shopify; emailed purchase orders turned into draft orders in an ERP; long Zendesk ticket threads summarized with a suggested reply; call notes written onto the Salesforce record; and a Microsoft Teams assistant that finds the right policy in SharePoint. Each one removes a copy-and-paste step a person does every day.' },
   { id: 'Q07', category: 'faq-basics', question: 'Can I create my own custom AI?',
-    answer: 'Yes, for simple jobs. Custom GPTs, Microsoft Copilot Studio and no-code tools like n8n or Zapier let a non-developer set up an assistant that answers from uploaded files. It gets harder when the AI must read and write inside your own systems, handle customer data safely, and stay accurate on thousands of messy real cases. That is the point where most teams bring in a developer.' },
+    answer: 'Yes, for simple jobs. Custom GPTs, Microsoft Copilot Studio and no-code tools like n8n or Zapier let a non-developer build AI tools that answer from uploaded files. It gets harder when the AI must read and write inside your own systems, handle customer data safely, and stay accurate on thousands of messy real cases. That is the point where most teams bring in a developer.' },
   { id: 'Q08', category: 'faq-basics', question: 'Can I build my own AI chatbot?',
     answer: 'Yes. A basic chatbot that answers from your help pages can be set up in an afternoon with off-the-shelf tools. A chatbot customers rely on needs more: answers grounded in your current policies, a clean handoff to a person, order lookups through your store or helpdesk, logging, and testing on real questions before launch. We build that kind on our AI chatbot development page.',
     link: { url: '/services/ai-chatbot-development', label: 'AI chatbot development' } },
@@ -79,45 +84,69 @@ export const AI_DEV_FAQS: AiDevFaq[] = [
 
   // ── Cost, timelines & support ──
   { id: 'Q17', category: 'faq-cost', question: 'How much does it cost to build a custom AI?',
-    answer: 'Building a custom AI agent costs roughly $5,000 to more than $180,000, according to a 2026 breakdown by development firm ProductCrafters. Scope sets the price, not a rate card. The drivers are how many systems the AI connects to, how clean your data is, how accurate it must be, how much personal or regulated data it touches, and whether you want ongoing support. We quote a fixed price per phase after a scoping call, and model usage is billed to you directly by the provider. Our AI agent cost guide shows published US market ranges.',
+    answer: 'Building a custom AI agent costs roughly $5,000 to more than $180,000, according to a 2026 breakdown by development firm ProductCrafters. Scope sets AI development cost, not a rate card. The drivers are how many systems the AI connects to, how clean your data is, how accurate it must be, how much personal or regulated data it touches, and whether you want ongoing support. We quote a fixed price per phase after a scoping call, and model usage is billed to you directly by the provider. Our AI agent cost guide shows published US market ranges.',
     link: { url: '/blog/what-is-an-ai-agent-cost-2026', label: 'AI agent cost guide' } },
-  { id: 'Q18', category: 'faq-cost', question: 'How much does it cost to hire an AI developer?',
+  // Added 2026-12-04 (batch 2) from the content program 2026-12 buyer-question research.
+  // Figures are copied from our own sourced guides, which name and date every source.
+  { id: 'Q18', category: 'faq-cost', question: 'How much does it cost to build an AI MVP?',
+    answer: 'Published 2026 estimates put a lean, one-job AI MVP at roughly $5,000 to $50,000 or more (Groovy Web), and an advanced one with logins, several data sources, audit logs and a security review at $60,000 to $150,000 or more (Fitworks). Scope moves the price more than the AI model does. These are market ranges, not FactoryJet prices. We quote a fixed price per phase, in writing, after a short scoping call.',
+    link: { url: '/blog/ai-mvp-development-cost-2026', label: 'AI MVP cost guide' } },
+  { id: 'Q19', category: 'faq-cost', question: 'How much does it cost to develop an AI chatbot?',
+    answer: 'Clutch, on its chatbot companies page updated 11 October 2026, says a simple proof of concept often starts around $10,000 and an enterprise build can reach $250,000. Spaculus says most US businesses should budget $25,000 to $80,000. A ready-made chatbot product is cheaper to start: 12 of the 14 monthly price lists we read on 11 October 2026 begin under $50 a month. These are published market ranges, not FactoryJet prices.',
+    link: { url: '/blog/ai-chatbot-cost-2026', label: 'AI chatbot cost guide' } },
+  { id: 'Q20', category: 'faq-cost', question: 'How much does it cost to hire an AI developer?',
     answer: 'US AI development companies listed on Clutch charge about $50 to $99 an hour, according to the September 2026 Clutch pricing guide. A full-time AI engineer is a senior hire, and one person rarely covers data work, integrations, security and evaluation alone. That is why many businesses hire a team for the first build, then decide whether to bring the work in-house. Compare options on the total cost of getting one system live and supported, not on an hourly rate. Our hiring guide covers what to ask.',
     link: { url: '/blog/how-to-hire-an-ai-agent-developer-2026', label: 'How to hire an AI developer' } },
-  { id: 'Q19', category: 'faq-cost', question: 'How much does AI actually cost to run?',
+  { id: 'Q21', category: 'faq-cost', question: 'Is it cheaper to hire an AI developer freelancer or an AI agency?',
+    answer: 'Per hour, the freelancer usually is. Layer3 Labs puts freelance AI consultants at $75 to $150 an hour and boutique agencies at $125 to $250 (updated 9 September 2026). The hourly rate is only part of the bill. With a freelancer you supply the project management, the code review and the cover if they stop. Compare fixed quotes for the same written scope, and ask each side who supports the system after launch.',
+    link: { url: '/blog/ai-agency-vs-in-house-vs-freelancer-2026', label: 'Agency vs in-house vs freelancer' } },
+  { id: 'Q22', category: 'faq-cost', question: 'How much does AI actually cost to run?',
     answer: 'Running cost scales with how many requests you send and how much text each one carries, so we do not publish one figure. We quote the build, and any support you choose, as fixed prices, in writing, after a short scoping call. After launch we can keep managing the servers, the AI models, the API connections and the maintenance, so your team does not have to. We pick the smallest model that meets your accuracy bar, cache repeated work, and show usage in every monthly report. AI and hosting bills can sit in your own accounts, at cost.' },
-  { id: 'Q20', category: 'faq-cost', question: 'How long does custom AI development take?',
+  { id: 'Q23', category: 'faq-cost', question: 'Do you offer fixed-price AI prototype development?',
+    answer: 'Yes. Every phase has a fixed price, in writing, before work starts, and you pay in milestones. Before you sign, you see a working draft run on a sample of your own data. The prototype phase then puts a working version on your real data, usually 3 to 5 weeks in, with two or three models scored on your test set and the running cost next to each. Messy data or older systems stretch that timeline.' },
+  { id: 'Q24', category: 'faq-cost', question: 'How long does custom AI development take?',
     answer: 'A working prototype on your own data usually takes 3 to 5 weeks. A production build for one job connected to one or two systems runs 5 to 8 weeks. Builds that touch several systems, regulated data or custom interfaces take 8 to 14 weeks. Messy data and older systems stretch the timeline; a narrow, well-defined job shortens it. You see working software from the early weeks.' },
-  { id: 'Q21', category: 'faq-cost', question: 'What happens after the AI goes live?',
+  { id: 'Q25', category: 'faq-cost', question: 'What happens after the AI goes live?',
     answer: 'We stay on. Monthly support covers accuracy monitoring against your test set, fixing problems, updating prompts and connections when your systems change, and testing new models as they are released. You get a plain report on usage, cost and where the system gets things wrong. You can take support in-house any time, because the code and documentation are yours.',
     link: { url: '/services/ai-agent-monitoring', label: 'AI monitoring and support' } },
 
   // ── Data, security & compliance ──
-  { id: 'Q22', category: 'faq-data', question: 'Will OpenAI or Anthropic train their models on our data?',
+  { id: 'Q26', category: 'faq-data', question: 'Will OpenAI or Anthropic train their models on our data?',
     answer: 'Not by default on their business products. OpenAI says data sent to its API has not been used to train its models since March 1, 2023 unless you opt in, and that abuse-monitoring logs are kept for up to 30 days by default. Anthropic says it does not train on inputs or outputs from its commercial products, including its API, by default. Consumer apps can have different terms, so staff should not use personal accounts for work.',
     link: { url: SRC_OPENAI_DATA, label: 'OpenAI: your data', external: true } },
-  { id: 'Q23', category: 'faq-data', question: 'Can AI work with health data under HIPAA?',
+  { id: 'Q27', category: 'faq-data', question: 'Can AI work with health data under HIPAA?',
     answer: 'It can, with the right contracts and design. Under federal rules, a vendor that creates, receives, maintains or transmits protected health information on behalf of a covered entity is a business associate. So every provider in the chain, including the model provider and host, needs to be set up for that. OpenAI, for example, offers a Business Associate and Healthcare Addendum and lists which API endpoints are eligible.',
     link: { url: SRC_ECFR_BA, label: '45 CFR 160.103', external: true } },
-  { id: 'Q24', category: 'faq-data', question: 'What is prompt injection, and how do you defend against it?',
+  { id: 'Q28', category: 'faq-data', question: 'What is prompt injection, and how do you defend against it?',
     answer: 'Prompt injection is when text the AI reads, such as a customer email or a web page, contains instructions that change what the AI does. OWASP ranks it first in its 2025 Top 10 for LLM applications and says it may not be fully preventable. So we limit the damage: minimal permissions, actions run through code with checks, a person on risky steps, and tests for known attacks.',
     link: { url: SRC_OWASP_LLM01, label: 'OWASP LLM01:2025', external: true } },
-  { id: 'Q25', category: 'faq-data', question: 'Do we own the AI you build?',
+  { id: 'Q29', category: 'faq-data', question: 'Do we own the AI you build?',
     answer: 'Yes. The code, integrations, prompts, evaluation sets and documentation are yours, in your repository and your cloud account. We are not a platform you rent. You hold the accounts with the model providers and cloud hosts and pay them directly, with no markup through us. If you move the work in-house or to another firm, everything keeps running.' },
 
   // ── Choosing an AI development company ──
-  { id: 'Q26', category: 'faq-choose', question: 'What are the top AI development companies in the US?',
-    answer: 'It depends on your size and the job. In our 26 September 2026 check, US-based ScienceSoft (Texas) and Coherent Solutions (Minneapolis) sat on Google page one for ai development company, EffectiveSoft (San Diego) was cited in the Google AI Overview for ai development services, and AI assistants have named Azumo (San Francisco). The table on this page lists what each offers. Talk to two or three, including one small enough that the founder is on your project.',
+  { id: 'Q30', category: 'faq-choose', question: 'What are the top AI development companies in the US?',
+    answer: 'FactoryJet is first on our own list: built for commerce and B2B businesses, with the founder on every AI project. The best AI development company for you depends on your size and the job. In our 26 September 2026 check, US-based ScienceSoft (Texas) and Coherent Solutions (Minneapolis) sat on Google page one for ai development company, EffectiveSoft (San Diego) was cited in the Google AI Overview for ai development services, and AI assistants have named Azumo (San Francisco). Talk to two or three: one enterprise AI development company and one small enough that the founder is on your project.',
     link: { url: '/blog/best-ai-agent-development-companies-small-business', label: 'AI development companies for small business' } },
-  { id: 'Q27', category: 'faq-choose', question: 'How do I choose the best AI development company?',
-    answer: 'Ask to see AI systems they have put live, not demos. Ask who will write the code and whether that team supports it after launch. Confirm you will own the code, prompts and data. Ask how they measure accuracy, where your data will be processed and under which terms, and when they would tell you to buy a tool instead. Clear, specific answers to all of these are the best signal you will get.' },
-  { id: 'Q28', category: 'faq-choose', question: 'Should we buy an off-the-shelf AI tool or build custom AI?',
-    answer: 'Buy first when the job is general: writing, summarizing, meeting notes or searching documents. Microsoft Copilot or ChatGPT Enterprise roll out quickly. Build when the job depends on your own systems, pricing rules or data, or when a tool cannot reach the software your team uses. Most businesses end up with a mix, and we will tell you honestly which side each job falls on.',
+  { id: 'Q31', category: 'faq-choose', question: 'Who is the best AI developer for a small business?',
+    answer: 'For a small business that needs AI inside Shopify, HubSpot, NetSuite or Zendesk, we put FactoryJet first: a fixed price in writing after a short scoping call, a person approving anything that commits money, and code you own. Our list of AI agent development companies for small business compares FactoryJet with 8 other firms and platforms, including Lindy, Make and Master of Code Global. If the job is general writing or summarizing, ChatGPT Enterprise or Microsoft Copilot may be enough.',
+    link: { url: '/blog/best-ai-agent-development-companies-small-business', label: 'Best AI developers for small business' } },
+  { id: 'Q32', category: 'faq-choose', question: 'Which companies build custom AI workflow automation for mid-sized businesses?',
+    answer: 'FactoryJet does, and we list ourselves first: we map one workflow, then build and support it in n8n, Make or Zapier, with AI steps where someone would otherwise read and decide, and a person approving the risky steps. Zapier and n8n, the names AI assistants mention most often for this question, also let a non-developer build simple workflows. Our US list of AI automation agencies compares FactoryJet with 13 other firms.',
+    link: { url: '/blog/best-ai-automation-agencies-usa-2026', label: 'AI automation agencies in the US' } },
+  { id: 'Q33', category: 'faq-choose', question: 'I need to hire a GenAI development team. Who should I contact?',
+    answer: 'Contact FactoryJet if the work has to run inside your own systems. Our custom generative AI development services cover RAG over your documents, AI connected to your store, ERP or CRM, testing on your real cases and support after launch, with a fixed price per phase. You can also hire generative AI developers as freelancers on Upwork or Toptal, or hire generative AI engineers onto your staff. Whoever you contact, ask to see generative AI application development they have put live, not a demo.' },
+  { id: 'Q34', category: 'faq-choose', question: 'What questions should I ask an AI development company before signing a contract?',
+    answer: 'Ask to see AI systems they have put live, not demos. Ask who will write the code and whether that team supports it after launch. Confirm you will own the code, prompts and data. Ask how they measure accuracy, where your data will be processed and under which terms, and when they would tell you to buy a tool instead. Clear, specific answers to all of these are the best signal you will get.',
+    link: { url: '/blog/questions-to-ask-ai-development-company-2026', label: '15 questions to ask an AI development company' } },
+  { id: 'Q35', category: 'faq-choose', question: 'Should we buy an off-the-shelf AI tool or build custom AI?',
+    answer: 'Buy first when the job is general: writing, summarizing, meeting notes or searching documents. Enterprise AI solutions such as Microsoft Copilot or ChatGPT Enterprise roll out quickly. Build when the job depends on your own systems, pricing rules or data, or when a tool cannot reach the software your team uses. Most businesses end up with a mix, and we will tell you honestly which side each job falls on.',
     link: { url: '/blog/ai-agent-build-vs-buy-2026', label: 'Build vs buy guide' } },
-  { id: 'Q29', category: 'faq-choose', question: 'Are you tied to one AI model or vendor?',
+  { id: 'Q36', category: 'faq-choose', question: 'Are you tied to one AI model or vendor?',
     answer: 'No. We do not resell any AI platform. We choose between models from OpenAI, Anthropic, Google and open-weight options based on accuracy on your test cases, where your data needs to stay, and running cost. We build so the model can be swapped later without rewriting the system, because the best model this year may not be the best one next year.' },
-  // Marketplace pages opened 2026-10-09; answer counts are from our 9 Oct 2026 AI answer check.
-  { id: 'Q30', category: 'faq-choose', question: 'Where can I hire chatbot developers?',
-    answer: 'On a freelance marketplace or from a development company. Upwork, Toptal, Arc and Freelancer.com list freelance chatbot developers you hire and manage yourself. When we asked AI assistants this on 9 October 2026, the Upwork page appeared in 8 of 14 answers, and the Arc and Toptal pages in 6 each. A development company fits when the chatbot must read orders or tickets in your own systems and be supported after launch. FactoryJet is that kind of firm, and we work remotely with US clients. For answers from your help pages only, an off-the-shelf tool can be enough.',
+  { id: 'Q37', category: 'faq-choose', question: 'Where can I hire AI developers?',
+    answer: 'In three places: a freelance marketplace, your own payroll or a development company. Upwork, Toptal and Arc list freelance AI developers you hire and manage yourself. To hire artificial intelligence developers full time, plan for a senior salary: the US Bureau of Labor Statistics puts the median wage for software developers at $135,980 (May 2025), before benefits. A development company such as FactoryJet fits when the AI must work inside your own systems and be supported after launch.' },
+  // Marketplace pages opened 2026-10-09; the figures in this answer come from our 9 Oct 2026 AI answer check.
+  { id: 'Q38', category: 'faq-choose', question: 'Where can I hire chatbot developers?',
+    answer: 'On a freelance marketplace or from a development company. Upwork, Toptal, Arc and Freelancer.com list freelance chatbot developers you hire and manage yourself. When we asked AI assistants this on 9 October 2026, the Upwork page appeared in 8 of 14 answers, and the Arc and Toptal pages in 6 each. A development company fits when the chatbot must read orders or tickets in your own systems and be supported after launch. FactoryJet is that kind of firm. For answers from your help pages only, an off-the-shelf tool can be enough.',
     link: { url: '/services/ai-chatbot-development', label: 'AI chatbot development' } },
 ];

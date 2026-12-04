@@ -16,8 +16,13 @@ const url = 'https://factoryjet.com/services/ai-agent-development';
 // page-one site 35 referring domains). Search Console 8 Aug to 6 Nov 2026 showed
 // 185 impressions and 0 clicks, top non-brand queries "custom ai agent development
 // services" and "ai agent development company in the usa", so both phrases stay.
-const title = 'AI Agents for Business | AI Agent Development Company';
-const description = 'Custom AI agents for business, built into your ERP, CRM, help desk and Shopify store by an AI agent development company. Jobs by department, cost and timeline.';
+// 2026-12-04 (batch 2): title leads with the category term "ai agent development
+// company" (US 590/mo, buyer fit 3) and adds "US businesses" for the Search Console
+// query "ai agent development company in the usa" (position 10, 90 days to 2 Dec).
+// "AI agents for business" stays in the H2 and lead. One title, one description,
+// used in metadata, Open Graph and Twitter.
+const title = 'AI Agent Development Company for US Businesses | FactoryJet';
+const description = 'AI agent development company for US businesses: custom AI agents built into your ERP, CRM, help desk and store. See one run on your own data before you sign.';
 const socialImage = 'https://factoryjet.com/images/us/services/ai-agent-definition-workbench.webp';
 
 export const metadata: Metadata = {
@@ -39,7 +44,7 @@ const faqSchema = {
 };
 
 // Freshness signal. Bump only when the page content actually changes.
-const PAGE_MODIFIED = '2026-11-25';
+const PAGE_MODIFIED = '2026-12-04';
 
 const webPageSchema = {
   '@context': 'https://schema.org',

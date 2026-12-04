@@ -19,6 +19,11 @@ import { aiDevelopmentAlternates } from '@/data/hreflangMap';
    company 590, custom ai development 210, llm development company 110, rag development
    services 70.
 
+   Batch 2 pass (2026-12-04, .claude/preview/batch2/ai-development.md): title, H1 and hero
+   lead now lead with "custom ai development company"; eight FAQs added from the December
+   2026 AI buyer sweep; FactoryJet moved to the first row of AI_DEV_COMPANIES (and so the
+   ItemList); other-market wording removed.
+
    Ownership: this page = custom AI software built into existing systems. Agents live on
    /services/ai-agent-development, one-app AI integration on /services/ai-integration-services,
    strategy on /services/ai-consulting.
@@ -33,10 +38,10 @@ import { aiDevelopmentAlternates } from '@/data/hreflangMap';
 ───────────────────────────────────────────────────────────────────────────── */
 
 const PAGE_URL = 'https://factoryjet.com/services/ai-development';
-const TITLE = 'AI Development Services & Company USA | FactoryJet';
+const TITLE = 'Custom AI Development Company in the USA | FactoryJet';
 const H1 = `${AI_DEV_H1_LEAD} ${AI_DEV_H1_EMPHASIS}`;
 const DESCRIPTION =
-  'AI development company for US businesses: custom AI software, RAG over your documents, and AI built into your store, ERP and CRM, tested before launch.';
+  'Custom AI development company for US businesses: AI apps and RAG built into your systems, a working prototype in 3 to 5 weeks and a fixed price per phase.';
 const OG_IMAGE = 'https://factoryjet.com/og-default.png';
 
 export const metadata: Metadata = {
@@ -70,7 +75,7 @@ export const metadata: Metadata = {
 
 /** Honest last-substantive-edit date. Bump only when the page content changes. */
 const PAGE_PUBLISHED = '2026-09-26';
-const PAGE_MODIFIED = '2026-10-10';
+const PAGE_MODIFIED = '2026-12-04';
 
 const webPageSchema = {
   '@context': 'https://schema.org',
@@ -96,7 +101,7 @@ const serviceSchema = {
   '@id': `${PAGE_URL}#service`,
   name: 'AI Development Services',
   serviceType: 'Custom AI development, AI integration, retrieval-augmented generation (RAG), AI evaluation and secure deployment',
-  alternateName: ['AI development company', 'Custom AI development', 'Generative AI development services', 'AI software development'],
+  alternateName: ['AI development company', 'Custom AI development company', 'Custom AI development', 'Generative AI development services', 'AI software development'],
   description:
     'Custom AI software built into the systems a business already runs: retrieval-augmented generation over company documents, AI integrated with ecommerce, ERP, CRM and helpdesk platforms, model selection and fine-tuning where justified, evaluation against real test cases, secure deployment and monthly support. The client owns the code, prompts and evaluation sets.',
   url: PAGE_URL,
@@ -132,7 +137,7 @@ const companyListSchema = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
   '@id': `${PAGE_URL}#companies`,
-  name: 'US AI development companies seen on Google and in AI answers, 26 September 2026',
+  name: 'AI development companies compared for US buyers: FactoryJet, then US firms seen on Google and in AI answers on 26 September 2026',
   itemListOrder: 'https://schema.org/ItemListUnordered',
   numberOfItems: AI_DEV_COMPANIES.length,
   itemListElement: AI_DEV_COMPANIES.map((c, i) => ({

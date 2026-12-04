@@ -15,7 +15,7 @@ import '@/components/v2/PlatformPage.css';
 import StickyCtaLabel from '@/components/v2/StickyCtaLabel';
 
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
-const PAGE_MODIFIED = '2026-10-29';
+const PAGE_MODIFIED = '2026-12-04';
 const CANONICAL_URL = 'https://factoryjet.com/services/ai-customer-support-agents';
 
 /** Single source of truth for the breadcrumb trail. Feeds BOTH the visible
@@ -27,42 +27,43 @@ const BREADCRUMB_ITEMS: BreadcrumbItem[] = [
   { name: 'AI Customer Support Agents', url: CANONICAL_URL },
 ];
 
+const PAGE_TITLE = 'AI Customer Service Agent Development Company | FactoryJet';
+const PAGE_DESCRIPTION =
+  'AI customer service agent development for US brands: agents that process refunds and update Zendesk, Gorgias or Intercom tickets. Live in 3 to 5 weeks.';
+
 export const metadata: Metadata = {
-  title: 'AI Customer Support Agent Development USA | FactoryJet',
-  description:
-    'Custom AI customer support agents for US brands. Automate Zendesk, Gorgias, and Intercom ticket resolution with live ERP sync & human safety. Get an audit.',
+  title: PAGE_TITLE,
+  description: PAGE_DESCRIPTION,
   keywords: [
-    'automate customer service',
+    'ai customer service agent',
+    'ai agent for customer support',
     'ai customer support agent',
-    'ai customer service agents',
+    'agentic ai for customer service',
     'custom ai support agent development',
     'zendesk ai agent integration',
     'gorgias ai agent development',
     'intercom ai agent customization',
-    'autonomous customer service agent',
   ],
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',
-    title: 'AI Customer Support Agent Development USA | FactoryJet',
-    description:
-      'Custom AI customer support agents for US commerce and operations teams. Automate order tracking, refunds, return authorizations, and CRM updates inside Zendesk, Gorgias, and Intercom.',
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     url: 'https://factoryjet.com/services/ai-customer-support-agents',
     images: [
       {
         url: 'https://factoryjet.com/og-default.png',
         width: 1200,
         height: 630,
-        alt: 'FactoryJet AI Customer Support Agent Development Services',
+        alt: 'FactoryJet AI customer service agent development',
       },
     ],
     locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AI Customer Support Agent Development USA | FactoryJet',
-    description:
-      'Build custom autonomous support agents that resolve tickets in Zendesk, Gorgias, and Intercom with human-in-the-loop governance and hard limits on every action.',
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     images: ['https://factoryjet.com/og-default.png'],
   },
   alternates: {
@@ -101,7 +102,44 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     category: 'basics',
     question: 'How do custom AI customer support agents differ from traditional rule-based chatbots?',
     answer:
-      "Traditional chatbots follow rigid decision trees. They give pre-written answers and cannot act on their own. A custom AI support agent works differently. It reads the customer's real question, not just keywords. It checks live records in Shopify and your ERP system. Then it takes real action. It issues a return label, changes a shipping address, or updates a subscription plan, right inside your help desk.",
+      "Traditional chatbots follow rigid decision trees. They give pre-written answers and cannot act on their own. A custom AI support agent works differently. It reads the customer's real question, not just keywords. It checks live records in Shopify and your ERP system. Then it takes real action. It issues a return label, changes a shipping address, or updates a subscription plan, right inside your help desk. If you only need an AI chatbot for customer service that answers questions, our customer support AI chatbot development service for ecommerce is on the AI chatbot development page.",
+    answerContent: (
+      <>
+        {"Traditional chatbots follow rigid decision trees. They give pre-written answers and cannot act on their own. A custom AI support agent works differently. It reads the customer's real question, not just keywords. It checks live records in Shopify and your ERP system. Then it takes real action. It issues a return label, changes a shipping address, or updates a subscription plan, right inside your help desk. If you only need an AI chatbot for customer service that answers questions, our customer support AI chatbot development service for ecommerce is on the "}
+        <Link href="/services/ai-chatbot-development" style={{ color: '#B23E13', textDecoration: 'underline' }}>AI chatbot development</Link>
+        {' page.'}
+      </>
+    ),
+  },
+  // Added 2026-12-04 (batch 2). AI buyer question. Vendor facts reuse lines already on this page (OTHERS, ALREADY_SHIPS);
+  // the count of nine other tools comes from best-ai-agents-for-ecommerce-2026.tsx.
+  {
+    category: 'basics',
+    question: 'What is the best AI agent for customer service?',
+    answer:
+      'The best AI agents for customer service depend on where your rules live. FactoryJet builds custom AI customer service agents for rules that span Shopify, an ERP and a help desk. When you compare the best AI chatbot for customer service with an agent, ask whether it can act or only answer. If your help desk sells an agent, test that first: Intercom lists Fin at $0.99 per outcome, Zendesk prices its AI agents per automated resolution, and Gorgias AI Agent can cancel an unfulfilled Shopify order. Our list of the best AI agents for ecommerce compares nine other tools.',
+    answerContent: (
+      <>
+        {'The best AI agents for customer service depend on where your rules live. FactoryJet builds custom AI customer service agents for rules that span Shopify, an ERP and a help desk. When you compare the best AI chatbot for customer service with an agent, ask whether it can act or only answer. If your help desk sells an agent, test that first: Intercom lists Fin at $0.99 per outcome, Zendesk prices its AI agents per automated resolution, and Gorgias AI Agent can cancel an unfulfilled Shopify order. Our '}
+        <Link href="/blog/best-ai-agents-for-ecommerce-2026" style={{ color: '#B23E13', textDecoration: 'underline' }}>list of the best AI agents for ecommerce</Link>
+        {' compares nine other tools.'}
+      </>
+    ),
+  },
+  // Added 2026-12-04 (batch 2). AI buyer question; main home
+  // is /blog/ai-agent-build-vs-buy-2026 (coverage-mapping.csv).
+  {
+    category: 'basics',
+    question: 'Should I build or buy an AI agent for customer support?',
+    answer:
+      'Buy first if the agent your help desk sells resolves your top ticket types within your rules on a sample of real tickets. Build when the agent needs write actions and approval rules across several systems, such as a refund cap checked against a final-sale list in your ERP, or when you want to own the code. We build custom agents, so weigh our view with that interest in mind. Our build vs buy guide for AI agents compares five builders.',
+    answerContent: (
+      <>
+        {'Buy first if the agent your help desk sells resolves your top ticket types within your rules on a sample of real tickets. Build when the agent needs write actions and approval rules across several systems, such as a refund cap checked against a final-sale list in your ERP, or when you want to own the code. We build custom agents, so weigh our view with that interest in mind. Our '}
+        <Link href="/blog/ai-agent-build-vs-buy-2026" style={{ color: '#B23E13', textDecoration: 'underline' }}>build vs buy guide for AI agents</Link>
+        {' compares five builders.'}
+      </>
+    ),
   },
   {
     category: 'basics',
@@ -119,7 +157,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     category: 'basics',
     question: 'Can the AI support agent communicate fluently in languages other than English?',
     answer:
-      "Yes. The agent speaks English and Spanish natively. It detects which language the customer is using from their very first message. Then it answers in that same language, pulling from a translated knowledge base. A Spanish-speaking customer never has to pick a language option. They never get routed through an English-first menu first. They just get a real answer, in Spanish, right away.",
+      "Yes. The agent speaks English and Spanish natively. It detects which language the customer is using from their first message. Then it answers in that same language, pulling from a translated knowledge base. A Spanish-speaking customer never has to pick a language option. They never get routed through an English-first menu first. They just get a real answer, in Spanish, right away.",
   },
   // Ported 2026-09-17 from the retired duplicate support page (301 to this URL).
   // Vendor billing and connector facts fetch-verified that day on intercom.com
@@ -138,9 +176,25 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'integrations',
-    question: 'Can an AI agent answer our support emails and tickets in Zendesk or Gorgias?',
+    question: "What's the best way to get an AI agent to answer our support emails and tickets in Zendesk or Gorgias?",
     answer:
-      'Yes. The agent we build connects to Zendesk or Gorgias through their APIs, reads each new email or ticket with its history, checks the order in Shopify or your ERP, and writes the reply back into the same ticket. It starts in shadow mode, drafting replies for your team to approve. The hand-off rule is fixed: if a question falls outside its approved ticket types, the customer is upset, or a refund is over your cap, the ticket goes to a person with a summary attached.',
+      'Connect the agent to your help desk through its API and start in shadow mode. The agent we build connects to Zendesk or Gorgias through their APIs, reads each new email or ticket with its history, checks the order in Shopify or your ERP, and writes the reply back into the same ticket. In shadow mode it drafts replies for your team to approve. The hand-off rule is fixed: if a question falls outside its approved ticket types, the customer is upset, or a refund is over your cap, the ticket goes to a person with a summary attached.',
+  },
+  // Added 2026-12-04 (batch 2). The coverage-mapped buyer question for this URL
+  // Every fact is already on this page.
+  {
+    category: 'integrations',
+    question: 'Which agency can build an AI customer service agent that works with Shopify and Zendesk?',
+    answer:
+      'FactoryJet builds them. Among AI customer service companies, we build custom agents that read each Zendesk ticket with its history, look up the order through the Shopify Admin GraphQL API and write the reply back into the same ticket. Most builds take 3 to 5 weeks and start in shadow mode, with your team approving every draft. Write actions such as refunds are limited to the fields your team approves, and you own the code, prompts and connectors.',
+  },
+  // Added 2026-12-04 (batch 2). Search Console query at position 10. Vendor facts
+  // reuse the "When a custom support agent is the wrong call" table on this page.
+  {
+    category: 'integrations',
+    question: 'What are the best platforms for building an AI support agent that can call APIs and update tickets?',
+    answer:
+      'FactoryJet builds these as custom agents. Function calling lets the agent call Shopify, NetSuite, Zendesk and your billing platform through typed schemas, then update the ticket, with dollar caps checked in code. Help desk vendors offer it too. Zendesk custom actions can update data outside Zendesk through an API you specify. Intercom Fin data connectors can take actions in any system with an API. Gorgias AI Agent runs Shopify order actions such as cancel order and edit shipping address.',
   },
   {
     category: 'integrations',
@@ -223,7 +277,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'process',
-    question: 'What is the typical timeline to build and deploy a custom AI support agent?',
+    question: 'How long does it take to set up an AI customer service agent?',
     answer:
       'Most builds take 3 to 5 weeks from start to finish. That covers discovery, connector engineering, shadow-mode testing, and a gradual rollout. A single-platform deployment often finishes closer to three weeks. A more complex build usually takes longer. Think multiple ERP systems, or five or more ticket categories. Those land closer to the five-week mark.',
   },
@@ -268,6 +322,31 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     question: 'How does the agent decide whether to auto-approve a refund or send it to a human?',
     answer:
       'The agent checks the order date against your return window first. It confirms the item is not on your excluded-SKU list. Then it calculates the refund or store-credit amount. If that amount is under a dollar cap you set, it acts right away. It issues the refund and prints the return label. Anything above that cap goes to a human approver, with the full calculation already attached.',
+  },
+  // Added 2026-12-04 (batch 2). Search Console query at position 11, asked in the
+  // buyer's own words. refundCreate is the SRC.shopifyRefund source on this page.
+  {
+    category: 'scenarios',
+    question: 'I need an AI agent that can actually process refunds, not just answer questions. Can you build that?',
+    answer:
+      "Yes. The agent we build checks the order date against your return window, confirms the item is not on your excluded-SKU list and calculates the refund or store credit. Under the dollar cap you set, it issues the refund through Shopify's refundCreate mutation and sends the prepaid return label. Above the cap, a person approves with the calculation attached. Each refund is logged to the help desk ticket and your ERP, and refunds stay switched off until your team has reviewed the drafts.",
+  },
+  // Added 2026-12-04 (batch 2). AI buyer question. FactoryJet returns-agent wording from
+  // ai-agent-shopify-plus-returns-refunds-2026.tsx (FAQ "Can FactoryJet build..."),
+  // "13" from that post's description. Loop and ReturnGO wording read on their Shopify
+  // App Store listings on 4 Dec 2026.
+  {
+    category: 'scenarios',
+    question: 'A Shopify Plus store wants to automate RMA approvals and refunds with AI. Which vendors provide agentic solutions?',
+    answer:
+      "FactoryJet builds custom returns agents that check each request against your return window and item rules, prepare the return in Shopify through the Admin API, and leave refunds above your limit to a person. Returns apps run rules too: Loop's Shopify App Store listing names automated approvals and automated refunds, and ReturnGO's names auto-approve, auto-refund and auto-exchange rules. Our guide to AI agents for Shopify Plus returns and refunds compares 13 returns platforms and AI support agents.",
+    answerContent: (
+      <>
+        {"FactoryJet builds custom returns agents that check each request against your return window and item rules, prepare the return in Shopify through the Admin API, and leave refunds above your limit to a person. Returns apps run rules too: Loop's Shopify App Store listing names automated approvals and automated refunds, and ReturnGO's names auto-approve, auto-refund and auto-exchange rules. Our "}
+        <Link href="/blog/ai-agent-shopify-plus-returns-refunds-2026" style={{ color: '#B23E13', textDecoration: 'underline' }}>guide to AI agents for Shopify Plus returns and refunds</Link>
+        {' compares 13 returns platforms and AI support agents.'}
+      </>
+    ),
   },
   {
     category: 'scenarios',
@@ -382,9 +461,8 @@ const webPageSchema = {
   '@type': 'WebPage',
   '@id': 'https://factoryjet.com/services/ai-customer-support-agents#webpage',
   url: 'https://factoryjet.com/services/ai-customer-support-agents',
-  name: 'Custom AI Customer Support Agent Development Services USA | FactoryJet',
-  description:
-    'Custom AI customer support agent development for US brands: autonomous resolution inside Zendesk, Gorgias, Intercom, and Shopify with human-in-the-loop governance.',
+  name: PAGE_TITLE,
+  description: PAGE_DESCRIPTION,
   dateModified: `${PAGE_MODIFIED}T00:00:00Z`,
   author: {
     '@type': 'Person',
@@ -397,10 +475,18 @@ const webPageSchema = {
   about: { '@id': 'https://factoryjet.com/services/ai-customer-support-agents#service' },
 };
 
+/* Hero card steps. Every line restates a fact already on this page. */
+const REFUND_FLOW: ReadonlyArray<{ t: string; d: string }> = [
+  { t: 'Ticket arrives', d: 'Read in Zendesk, Gorgias or Intercom with its full history.' },
+  { t: 'Customer confirmed', d: 'The email or phone number must match the order record.' },
+  { t: 'Order looked up', d: 'Through the Shopify Admin GraphQL API, or in NetSuite.' },
+  { t: 'Rules checked in code', d: 'Return window, final-sale items (SKUs), then the refund amount against your dollar cap.' },
+];
+
 const STATS = [
   { b: 'Sub-60s', s: 'first response time across all channels' },
   { b: '3 to 5 weeks', s: 'typical build, from queue audit to live tickets' },
-  { b: 'Shadow mode', s: 'your team reviews every draft before the agent sends' },
+  { b: '95%', s: 'draft approval a ticket type must clear in shadow mode before the agent sends' },
   { b: '100% Owned', s: 'private Git repo & cloud deployment' },
 ];
 
@@ -707,11 +793,9 @@ export default function AiCustomerSupportAgentsPage() {
           <div className="pp-hero-grid">
             <div>
               <p className="pp-eyebrow">// AUTONOMOUS CUSTOMER SERVICE ENGINEERING</p>
-              <h1 className="pp-h1">
-                Custom <span className="pp-grad">AI Customer Support</span> Agent Development
-              </h1>
+              <h1 className="pp-h1">AI customer service agent development for US brands</h1>
               <p className="pp-lead">
-                We design, build and support AI agents that resolve real tickets inside Zendesk, Gorgias, and Intercom. They connect to live Shopify, ERP, and CRM records. A human stays in the loop for anything that needs judgment, and you own the code.
+                FactoryJet is an AI customer service agent development company for US brands on Zendesk, Gorgias, Intercom and Shopify. We design, build and support agents that resolve real tickets, refunds and returns included, using live Shopify, ERP and CRM records. A human stays in the loop for anything that needs judgment, and you own the code.
               </p>
               <HeroInlineForm
                 source="services_ai_customer_support_agents"
@@ -726,31 +810,44 @@ export default function AiCustomerSupportAgentsPage() {
               </p>
             </div>
 
+            {/* Refund-flow card (2026-12-04). One bright element, built only from facts
+                already on this page: the identity check (FAQ "confirm who a customer is"),
+                the Shopify Admin GraphQL lookup, the refund rule and dollar cap (FAQ
+                "auto-approve a refund"), the ERP log (refunds card) and the 95 percent
+                shadow-mode bar (FAQ "shadow mode"). Step numbers are aria-hidden. */}
             <div className="pp-hero-card">
-              <div className="flex items-center justify-between border-b border-[#E7DED6] pb-3 mb-4">
-                <span className="text-xs font-mono font-semibold uppercase tracking-wider text-[#F05A28]">
-                  Autonomous CX Architecture
-                </span>
-                <span className="text-xs text-[#8C827A]">Enterprise Production Stack</span>
+              <p className="m-0 font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#B23E13]">
+                One refund ticket, start to finish
+              </p>
+              <p className="mt-2 mb-0 text-[15px] font-semibold leading-snug text-[#14110F]">
+                The agent checks every fact in a live system before it acts.
+              </p>
+              <ol className="mt-4 mb-0 list-none p-0 border-t border-[#E7DED6]">
+                {REFUND_FLOW.map((step, i) => (
+                  <li key={step.t} className="flex gap-3 border-b border-[#E7DED6] py-2.5">
+                    <span aria-hidden="true" className="mt-0.5 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full border border-[#E7DED6] font-mono text-[11px] text-[#46403B]">
+                      {i + 1}
+                    </span>
+                    <span className="min-w-0">
+                      <span className="block text-sm font-semibold text-[#14110F]">{step.t}</span>
+                      <span className="block text-[13px] leading-snug text-[#46403B]">{step.d}</span>
+                    </span>
+                  </li>
+                ))}
+              </ol>
+              <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
+                <div className="rounded-lg border border-[#F05A28] bg-[#FFF4EF] p-3">
+                  <p className="m-0 font-mono text-[11px] font-semibold uppercase tracking-wider text-[#B23E13]">Under your cap</p>
+                  <p className="mt-1 mb-0 text-[13px] leading-snug text-[#14110F]">Refund issued, prepaid return label sent, logged to the ticket and your ERP.</p>
+                </div>
+                <div className="rounded-lg border border-[#E7DED6] bg-white p-3">
+                  <p className="m-0 font-mono text-[11px] font-semibold uppercase tracking-wider text-[#46403B]">Over your cap</p>
+                  <p className="mt-1 mb-0 text-[13px] leading-snug text-[#14110F]">A person approves, with the full calculation attached.</p>
+                </div>
               </div>
-              <div className="space-y-3 text-sm">
-                <div className="flex justify-between py-1 border-b border-[#F5EFEA]">
-                  <span className="text-[#46403B]">Supported Help Desks:</span>
-                  <span className="font-semibold text-[#14110F]">Zendesk, Gorgias, Intercom</span>
-                </div>
-                <div className="flex justify-between py-1 border-b border-[#F5EFEA]">
-                  <span className="text-[#46403B]">Commerce Integration:</span>
-                  <span className="font-semibold text-[#14110F]">Shopify Plus, NetSuite ERP</span>
-                </div>
-                <div className="flex justify-between py-1 border-b border-[#F5EFEA]">
-                  <span className="text-[#46403B]">Deployment Mode:</span>
-                  <span className="font-semibold text-[#14110F]">Shadow Draft &rarr; Autonomous</span>
-                </div>
-                <div className="flex justify-between py-1">
-                  <span className="text-[#46403B]">Data Privacy:</span>
-                  <span className="font-semibold text-[#14110F]">Runs in your own cloud</span>
-                </div>
-              </div>
+              <p className="mt-3 mb-0 text-xs leading-relaxed text-[#6E655F]">
+                Shadow mode comes first: your team approves the drafts until a ticket type clears 95 percent.
+              </p>
             </div>
           </div>
         </section>
@@ -790,16 +887,16 @@ export default function AiCustomerSupportAgentsPage() {
         <section className="pp-section" id="short-answers">
           <div className="pp-container">
             <div className="max-w-3xl mb-8">
-              <h2 className="pp-h2">AI Support Agents in Six Short Answers</h2>
+              <h2 className="pp-h2">AI Customer Support Agent Development in Six Short Answers</h2>
             </div>
             <dl className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="pp-card p-6 bg-white">
                 <dt className="text-base font-bold text-[#14110F] mb-2">Who is it for?</dt>
-                <dd className="text-sm text-[#46403B] leading-relaxed m-0">Shopify and Shopify Plus brands, subscription brands and B2B wholesalers whose help desk fills up with the same questions: where is my order, can I return this, can you change my address, can I skip a delivery.</dd>
+                <dd className="text-sm text-[#46403B] leading-relaxed m-0">Shopify and Shopify Plus brands, subscription brands and B2B wholesalers that want AI for ecommerce customer service because their help desk fills up with the same questions: where is my order, can I return this, can you change my address, can I skip a delivery.</dd>
               </div>
               <div className="pp-card p-6 bg-white">
                 <dt className="text-base font-bold text-[#14110F] mb-2">What does it connect to?</dt>
-                <dd className="text-sm text-[#46403B] leading-relaxed m-0">Zendesk, Gorgias, Intercom, Freshdesk, Front, Salesforce Service Cloud and Kustomer on the help desk side. Shopify, NetSuite, Microsoft Dynamics 365, SAP and ShipBob for order, stock and shipping data.</dd>
+                <dd className="text-sm text-[#46403B] leading-relaxed m-0">Zendesk, Gorgias, Intercom, Freshdesk, Front, Salesforce Service Cloud and Kustomer on the help desk side. Shopify, NetSuite, Microsoft Dynamics 365, SAP and ShipBob for order, stock and shipping data. Phone calls are a different job: an AI voice agent for customer support is covered under <Link href="/services/ai-call-center-agents" className="underline font-semibold text-[#B23E13]">AI call center agents</Link>.</dd>
               </div>
               <div className="pp-card p-6 bg-white">
                 <dt className="text-base font-bold text-[#14110F] mb-2">What does it cost?</dt>
@@ -842,7 +939,7 @@ export default function AiCustomerSupportAgentsPage() {
                   href="https://www.zendesk.com/blog/customer-service-statistics/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-xs text-[#F05A28] font-mono hover:underline"
+                  className="text-xs text-[#B23E13] font-mono hover:underline"
                 >
                   Source: Zendesk Customer Service Statistics &rarr;
                 </a>
@@ -858,21 +955,26 @@ export default function AiCustomerSupportAgentsPage() {
                   href="https://www.gartner.com/en/newsroom/press-releases/2025-03-05-gartner-predicts-agentic-ai-will-autonomously-resolve-80-percent-of-common-customer-service-issues-without-human-intervention-by-20290"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-xs text-[#F05A28] font-mono hover:underline"
+                  className="text-xs text-[#B23E13] font-mono hover:underline"
                 >
                   Source: Gartner Newsroom &rarr;
                 </a>
               </li>
 
               <li className="pp-card p-6 bg-white">
-                <span className="text-3xl font-extrabold text-[#F05A28] font-mono block mb-2">Less Busywork</span>
-                <h3 className="text-base font-bold text-[#14110F] mb-2">More Time for Complex Cases</h3>
+                <span className="text-3xl font-extrabold text-[#F05A28] font-mono block mb-2">51%</span>
+                <h3 className="text-base font-bold text-[#14110F] mb-2">Would Rather Use a Bot for Routine Questions</h3>
                 <p className="text-sm text-[#46403B] mb-4">
-                  Copy-pasting order details and status lookups is repetitive work. Removing it is a widely cited factor in frontline agent engagement. It frees your human reps to focus on cases that actually need judgment.
+                  51 percent of consumers would rather resolve a routine question with a bot than wait for a human. Order status and returns are those routine questions, which frees your reps for cases that need judgment.
                 </p>
-                <span className="text-xs text-[#6E655F] font-mono">
-                  Directional observation, not a single verified study
-                </span>
+                <a
+                  href="https://www.zendesk.com/blog/ai/productivity/ai-customer-service-statistics/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs text-[#B23E13] font-mono hover:underline"
+                >
+                  Source: Zendesk AI Customer Service Statistics &rarr;
+                </a>
               </li>
             </ul>
           </div>
@@ -882,9 +984,9 @@ export default function AiCustomerSupportAgentsPage() {
         <section className="pp-section pp-tint">
           <div className="pp-container">
             <div className="text-center max-w-3xl mx-auto mb-12">
-              <h2 className="pp-h2 text-center">Engineering Architecture Built for Reliability</h2>
+              <h2 className="pp-h2 text-center">Agentic AI for Customer Service, Built for Reliability</h2>
               <p className="text-base text-[#46403B] mt-3">
-                Why custom AI support agents built on function calling outperform generic chatbot plugins.
+                Agentic AI for customer support means the agent calls your systems and acts, within limits written in code. That is why custom agents built on function calling outperform an AI chatbot for customer support that can only reply.
               </p>
             </div>
 
@@ -895,7 +997,7 @@ export default function AiCustomerSupportAgentsPage() {
                 </span>
                 <h3 className="text-xl font-bold text-[#14110F] mb-3">Live Shopify, NetSuite &amp; WMS Execution</h3>
                 <p className="text-sm text-[#46403B] leading-relaxed">
-                  The agent does not just give advice. It takes action. It connects through GraphQL. It checks warehouse fulfillment status, updates a delivery address before dispatch, prints a prepaid return label, or applies store credit. All of it happens inside guardrails your team defines. This covers what happens after checkout. When the gap is checkout or product-page conversion instead, our{' '}
+                  The agent takes action. It connects through GraphQL. It checks warehouse fulfillment status, updates a delivery address before dispatch, prints a prepaid return label, or applies store credit. All of it happens inside guardrails your team defines. This covers what happens after checkout. When the gap is checkout or product-page conversion instead, our{' '}
                   <Link href="/services/ecommerce-cro-agency" className="underline hover:text-[#F05A28]">
                     ecommerce CRO agency
                   </Link>{' '}
@@ -960,7 +1062,7 @@ export default function AiCustomerSupportAgentsPage() {
         <section className="pp-section">
           <div className="pp-container">
             <div className="text-center max-w-3xl mx-auto mb-6">
-              <h2 className="pp-h2 text-center">Five Ticket Types, Five Built-for-Purpose Workflows</h2>
+              <h2 className="pp-h2 text-center">AI in Customer Service Examples: Five Ticket Types, Five Workflows</h2>
               <p className="text-base text-[#46403B] mt-3">
                 A generic chatbot script cannot query an order record. It cannot write a refund back to your ERP either. So we build separate tool-calling logic for each high-volume ticket category, instead of one all-purpose script.
               </p>
@@ -972,7 +1074,7 @@ export default function AiCustomerSupportAgentsPage() {
                 href="https://www.zendesk.com/blog/ai/productivity/ai-customer-service-statistics/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[#F05A28] font-mono text-xs hover:underline"
+                className="text-[#B23E13] font-mono text-xs hover:underline"
               >
                 Source: Zendesk &rarr;
               </a>{' '}
@@ -980,7 +1082,7 @@ export default function AiCustomerSupportAgentsPage() {
                 href="https://www.gartner.com/en/newsroom/press-releases/2025-03-05-gartner-predicts-agentic-ai-will-autonomously-resolve-80-percent-of-common-customer-service-issues-without-human-intervention-by-20290"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[#F05A28] font-mono text-xs hover:underline"
+                className="text-[#B23E13] font-mono text-xs hover:underline"
               >
                 Source: Gartner Newsroom &rarr;
               </a>
@@ -1009,7 +1111,7 @@ export default function AiCustomerSupportAgentsPage() {
                 <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#F05A28] block mb-2">
                   02 // REFUNDS &amp; RETURN PROCESSING
                 </span>
-                <h3 className="text-xl font-bold text-[#14110F] mb-3">Policy Limits Enforced Every Time</h3>
+                <h3 className="text-xl font-bold text-[#14110F] mb-3">Refunds and Returns the Agent Actually Processes</h3>
                 <p className="text-sm text-[#46403B] leading-relaxed mb-3">
                   Checking a return window by hand is repetitive work. So is confirming an item is not final-sale, and calculating the right refund. But it still has to be right every single time. Get it wrong, and you lose either margin or trust.
                 </p>
@@ -1122,9 +1224,9 @@ export default function AiCustomerSupportAgentsPage() {
         <section className="pp-section pp-tint">
           <div className="pp-container">
             <div className="text-center max-w-3xl mx-auto mb-12">
-              <h2 className="pp-h2 text-center">Which Help Desk, Commerce, and ERP Systems We Connect To</h2>
+              <h2 className="pp-h2 text-center">AI Help Desk Agents for Zendesk, Gorgias, Freshdesk and Intercom</h2>
               <p className="text-base text-[#46403B] mt-3">
-                Every support team runs different software. Here is exactly what we connect to today, and what each connection actually does.
+                Every support team runs different software. Here is exactly which help desk, commerce and ERP systems we connect to today, and what each connection does.
               </p>
             </div>
 
@@ -1145,7 +1247,7 @@ export default function AiCustomerSupportAgentsPage() {
               <div className="pp-card p-6 bg-white">
                 <h3 className="text-base font-bold text-[#14110F] mb-4">Commerce &amp; ERP</h3>
                 <ul className="space-y-3 text-sm text-[#46403B] leading-relaxed list-none p-0 m-0">
-                  <li><span className="font-bold text-[#14110F]">Shopify</span> and <span className="font-bold text-[#14110F]">Shopify Plus</span>: order history, inventory, and fulfillment through the Admin GraphQL API.</li>
+                  <li><span className="font-bold text-[#14110F]">Shopify</span> and <span className="font-bold text-[#14110F]">Shopify Plus</span>: order history, inventory, and fulfillment through the Admin GraphQL API. For a Zendesk Shopify integration, the agent reads the order in Shopify and writes its reply back into the Zendesk ticket.</li>
                   <li><span className="font-bold text-[#14110F]">NetSuite</span>: order records, inventory, and financial data for larger commerce operations.</li>
                   <li><span className="font-bold text-[#14110F]">Microsoft Dynamics 365</span> and <span className="font-bold text-[#14110F]">SAP</span>: enterprise ERP data for complex, multi-warehouse brands.</li>
                   <li><span className="font-bold text-[#14110F]">ShipBob</span>: live fulfillment and shipping status for 3PL-managed brands.</li>
@@ -1248,7 +1350,7 @@ export default function AiCustomerSupportAgentsPage() {
         <section className="pp-section pp-tint">
           <div className="pp-container">
             <div className="text-center max-w-3xl mx-auto mb-10">
-              <h2 className="pp-h2 text-center">Support Automation Approaches Compared</h2>
+              <h2 className="pp-h2 text-center">Customer Service AI Automation Approaches Compared</h2>
               <p className="text-base text-[#46403B] mt-3">
                 How a custom agent compares with the usual alternatives. We build custom agents, so weigh this
                 table with that interest in mind.
@@ -1262,7 +1364,7 @@ export default function AiCustomerSupportAgentsPage() {
                     <th>Capabilities</th>
                     <th>Custom AI Agent (FactoryJet)</th>
                     <th>Help Desk Vendor AI Agents</th>
-                    <th>Offshore Support Outsourcing</th>
+                    <th>Outsourced Support Teams</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -1306,7 +1408,7 @@ export default function AiCustomerSupportAgentsPage() {
         <section className="pp-section">
           <div className="pp-container">
             <div className="text-center max-w-3xl mx-auto mb-12">
-              <h2 className="pp-h2 text-center">The AI Support Agent Engineering Stack</h2>
+              <h2 className="pp-h2 text-center">The Stack Behind an AI Support Agent That Can Call APIs and Update Tickets</h2>
               <p className="text-base text-[#46403B] mt-3">
                 What actually runs under the hood, from the first document lookup to the logged action.
               </p>
@@ -1327,7 +1429,7 @@ export default function AiCustomerSupportAgentsPage() {
                 <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#F05A28] block mb-2">
                   02 // FUNCTION CALLING &amp; TOOL USE
                 </span>
-                <h3 className="text-lg font-bold text-[#14110F] mb-3">The Agent Does Not Just Talk. It Acts.</h3>
+                <h3 className="text-lg font-bold text-[#14110F] mb-3">The Agent Calls Real APIs and Acts</h3>
                 <p className="text-sm text-[#46403B] leading-relaxed">
                   Through function calling and tool use, it calls real APIs: Shopify, NetSuite, Zendesk, and your billing platform. Every action runs through a typed schema. It cannot send a malformed request.
                 </p>
@@ -1504,8 +1606,8 @@ export default function AiCustomerSupportAgentsPage() {
               <p className="text-base text-[#46403B] mt-3 leading-relaxed">
                 We build custom agents, so read this knowing we have a stake in the answer. Your help desk vendor may
                 already sell an AI agent that covers your queue, and switching one on is faster than any build. Here
-                is how three of them work, described from their own documentation. For a wider comparison that adds
-                Klaviyo, Rep AI, Alhena, Algolia and Shopify Sidekick, see our guide to the{' '}
+                is how three of them work, described from their own documentation. To compare the best AI customer service software for ecommerce, with
+                Klaviyo, Rep AI, Alhena, Algolia and Shopify Sidekick added, see our guide to the{' '}
                 <Link href="/blog/best-ai-agents-for-ecommerce-2026" className="underline hover:text-[#F05A28]">
                   best AI agents for ecommerce in 2026
                 </Link>
@@ -1517,17 +1619,13 @@ export default function AiCustomerSupportAgentsPage() {
                 <Link href="/blog/ai-agents-for-customer-service-mid-sized-companies-2026" className="underline hover:text-[#F05A28]">
                   AI agents for customer service: what they resolve
                 </Link>
-                . If most of your contacts arrive by phone, see{' '}
+                . If most of your contacts arrive by phone, an AI voice agent for customer service is a separate build, covered on{' '}
                 <Link href="/services/ai-call-center-agents" className="underline hover:text-[#F05A28]">
                   AI call center agents
                 </Link>
                 . If you run an insurance agency, see{' '}
                 <Link href="/services/insurance-ai-agents" className="underline hover:text-[#F05A28]">
                   insurance AI agents
-                </Link>
-                . If your business is in the UK, see{' '}
-                <Link href="/uk/ai-customer-service" className="underline hover:text-[#F05A28]">
-                  AI customer service for UK businesses
                 </Link>
                 .
               </p>
@@ -1634,9 +1732,9 @@ export default function AiCustomerSupportAgentsPage() {
         <section className="pp-section pp-tint" id="ready-made-agents">
           <div className="pp-container">
             <div className="max-w-3xl mb-10">
-              <h2 className="pp-h2">Ready-Made AI Support Agents, in Their Own Words</h2>
+              <h2 className="pp-h2">Ready-Made AI Customer Support Platforms, in Their Own Words</h2>
               <p className="text-base text-[#46403B] mt-3 leading-relaxed">
-                FactoryJet sells none of these and earns nothing if you choose one. Each entry restates the vendor&apos;s own page as read on {CHECKED_ON}.
+                FactoryJet sells none of these and earns nothing if you choose one. Each entry restates the vendor&apos;s own page as read on {CHECKED_ON}, including Zendesk AI agent pricing per automated resolution and Intercom&apos;s per-outcome fee for Fin. If you are shortlisting the best AI tools for customer service automation, test the agent your help desk already sells first.
               </p>
             </div>
             <ul className="grid grid-cols-1 md:grid-cols-3 gap-6 list-none p-0 m-0">
@@ -1741,7 +1839,7 @@ export default function AiCustomerSupportAgentsPage() {
         {/* FAQS SECTION */}
         <FAQ
           eyebrow="FREQUENTLY ASKED QUESTIONS"
-          headline="Questions customer experience leaders ask about autonomous agents"
+          headline="AI agent for customer support: the questions buyers ask"
           lead="Detailed answers to common questions about customer service AI agent engineering, safety, and integrations."
           categories={FAQ_CATEGORIES}
           items={FAQ_ITEMS}

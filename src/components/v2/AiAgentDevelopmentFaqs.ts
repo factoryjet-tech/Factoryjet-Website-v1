@@ -1,4 +1,7 @@
 // This array supplies both the visible FAQ accordion and FAQPage JSON-LD.
+// A FAQ with a link names its anchor text in link.label, and that label must be
+// an exact substring of answer: the accordion wraps that part of the answer in
+// the link, so the visible text and the schema text stay word for word the same.
 // Questions follow measured demand (DataForSEO, US, 2026-10-05): Google People
 // Also Ask on the "ai agent development" SERPs, and the cost questions AI
 // assistants get most. Cost figures are market references with a named source,
@@ -38,19 +41,25 @@ export const AI_AGENT_FAQS = [
     "id": "Q02",
     "category": "faq-vendor",
     "question": "Who implements AI agents inside NetSuite, SAP or Odoo?",
-    "answer": "Few AI agent developers can show this working. Ask any vendor for a live demo of an agent reading and writing data inside your ERP. FactoryJet builds agents that read RFQs, check pricing rules and stock, and draft quotes inside NetSuite, SAP and Odoo. A person approves every quote before it reaches a customer. Our guide to AI agents inside NetSuite, Odoo and SAP Business One covers the integration routes."
+    "answer": "Few AI agent developers can show this working. Ask any vendor for a live demo of an agent reading and writing data inside your ERP. FactoryJet builds agents that read RFQs, check pricing rules and stock, and draft quotes inside NetSuite, SAP and Odoo. A person approves every quote before it reaches a customer. Our ERP AI agents page covers the quotes, orders and invoices we build agents for, system by system.",
+    "link": { "href": "/services/erp-ai-agents", "label": "ERP AI agents page" }
   },
   {
     "id": "Q03",
     "category": "faq-vendor",
-    "question": "How do I hire an AI agent developer?",
-    "answer": "Give each candidate the same brief: a sample of the real work with names removed, the systems involved and the result you expect. Ask to see an agent they built reading and writing data in a system like yours. Ask who supports it after launch. Hourly billing makes the total hard to predict, so FactoryJet quotes a fixed price for an agreed scope. Our guide to hiring an AI agent developer lists the questions worth asking."
+    "question": "How can I hire agentic AI developers?",
+    "answer": "Give each candidate the same brief: a sample of the real work with names removed, the systems involved and the result you expect. Ask to see an agent they built reading and writing data in a system like yours, and ask who supports it after launch. The same checks apply whether the firm calls itself an AI agent developer or an agentic AI developer. Hourly billing makes the total hard to predict, so FactoryJet quotes a fixed price for an agreed scope. Our guide to hiring an AI agent developer lists the questions worth asking.",
+    "link": { "href": "/blog/how-to-hire-an-ai-agent-developer-2026", "label": "guide to hiring an AI agent developer" }
   },
   {
     "id": "Q04",
     "category": "faq-vendor",
-    "question": "Where can I compare the top AI agent development companies?",
-    "answer": "Our comparison of ten AI agent development companies links each firm's published offer and gives you one question to ask each of them in discovery. FactoryJet publishes the article and is included in it. The list is in alphabetical order and does not rank the firms. Send every firm the same workflow brief so you can compare the proposals side by side."
+    "question": "Which companies build custom AI agents for small and mid-size businesses in the US?",
+    "answer": "FactoryJet builds custom AI agents for small and mid-size US businesses, inside the ERP, CRM, help desk or store they already run, and shows the agent on their own data before they sign. Our comparison of the top AI agent development companies sets FactoryJet beside nine other firms, with a link to each firm's published offer and one question to ask each. FactoryJet lists itself first; the other nine follow in alphabetical order, with no ranking. For smaller teams, our list of AI agent development companies for small businesses puts FactoryJet first, followed by eight other firms.",
+    "links": [
+      { "href": "/blog/best-ai-agent-development-companies-2026", "label": "comparison of the top AI agent development companies" },
+      { "href": "/blog/best-ai-agent-development-companies-small-business", "label": "AI agent development companies for small businesses" }
+    ]
   },
   {
     "id": "Q05",
@@ -97,7 +106,7 @@ export const AI_AGENT_FAQS = [
   {
     "id": "Q12",
     "category": "faq-cost",
-    "question": "How much does it cost to build a custom AI agent?",
+    "question": "How much does it cost to build an AI agent?",
     "answer": "As a market reference, development firm ProductCrafters puts 2026 custom AI agent builds at about $5,000 to more than $180,000. The price depends mostly on how many systems the agent has to read and write to and how many edge cases it must handle. FactoryJet quotes a fixed price after one call, and a narrow pilot is the cheapest way to learn what a full build needs."
   },
   {
@@ -109,14 +118,15 @@ export const AI_AGENT_FAQS = [
   {
     "id": "Q14",
     "category": "faq-cost",
-    "question": "How long does it take to build an AI agent?",
-    "answer": "A pilot on one narrow workflow usually takes two to four weeks. A production agent with permissions, logging, approvals and monitoring usually takes six to twelve weeks. Timelines stretch when the agent touches several systems, or when the rules have many edge cases that need testing on real examples. Our guide to how long it takes to implement an AI agent compares published timelines from 11 firms."
+    "question": "How long does it take to implement an AI agent in a business?",
+    "answer": "A pilot on one narrow workflow usually takes two to four weeks. A production agent with permissions, logging, approvals and monitoring usually takes six to twelve weeks. Timelines stretch when the agent touches several systems, or when the rules have many edge cases that need testing on real examples. Our guide to how long it takes to implement an AI agent compares published timelines from 11 firms.",
+    "link": { "href": "/blog/how-long-to-implement-an-ai-agent-2026", "label": "guide to how long it takes to implement an AI agent" }
   },
   {
     "id": "Q15",
     "category": "faq-cost",
-    "question": "How much does it cost to run an AI agent each month?",
-    "answer": "Running costs cover model usage and hosting, plus support if you choose it. The total depends on how much work the agent does, so we do not publish one figure. You own the code and the repository from day one. AI and hosting can run in your own accounts, at cost, with no markup from us. FactoryJet quotes the build as a fixed price in writing after a short scoping call, and defects found after launch are fixed inside that price for a cover period we agree up front. Support after that is optional: each change is quoted and approved before we do it, and there is no monthly minimum."
+    "question": "How much do AI agents cost to run each month?",
+    "answer": "AI agent cost per month covers model usage and hosting, plus support if you choose it. The total depends on how much work the agent does, so we do not publish one figure. You own the code and the repository from day one. AI and hosting can run in your own accounts, at cost, with no markup from us. FactoryJet quotes the build as a fixed price in writing after a short scoping call, and defects found after launch are fixed inside that price for a cover period we agree up front. Support after that is optional: each change is quoted and approved before we do it, and there is no monthly minimum."
   },
   {
     "id": "Q16",
@@ -128,7 +138,7 @@ export const AI_AGENT_FAQS = [
     "id": "Q17",
     "category": "faq-support",
     "question": "Can I build my own AI agent?",
-    "answer": "Yes. Most do-it-yourself agents start with a framework such as LangGraph, CrewAI or AutoGen, or a builder such as n8n or Microsoft Copilot Studio. You connect your data and tools, write the logic for each step, and add guardrails for what the agent may not do without a person. The first working demo is the easy part. Holding up against messy production data for months is the hard part, and no framework does that for you."
+    "answer": "Yes. If you want to learn how to build an AI agent yourself, start with a framework such as LangGraph, CrewAI or AutoGen, or a builder such as n8n or Microsoft Copilot Studio. You connect your data and tools, write the logic for each step, and add guardrails for what the agent may not do without a person. The first working demo is the easy part. Holding up against messy production data for months is the hard part, and no framework does that for you."
   },
   {
     "id": "Q18",
@@ -145,14 +155,16 @@ export const AI_AGENT_FAQS = [
   {
     "id": "Q20",
     "category": "faq-support",
-    "question": "Do you offer agentic AI consulting, or only development?",
-    "answer": "Both. Some engagements start as agentic AI consulting: we scope what should be built, and whether it should be built at all, before any development starts. We would rather tell you a workflow is not worth automating than build something you do not need."
+    "question": "Do you offer AI agent consulting, or only development?",
+    "answer": "Both. Some engagements start with us as your AI agent consultant: we scope what should be built, and whether it should be built at all, before any development starts. We would rather tell you a workflow is not worth automating than build something you do not need. Our AI consulting services start with a readiness assessment when you are not yet sure which job to give an agent.",
+    "link": { "href": "/services/ai-consulting", "label": "AI consulting services" }
   },
   {
     "id": "Q21",
     "category": "faq-support",
-    "question": "How is an AI agent developed?",
-    "answer": "In five steps. Scope: agree what the agent decides and where it stops to ask a person. Architect: design the decision logic and every approval gate before any code. Build: engineer against your real systems in short cycles. Verify: check every fact the agent states against its source. Launch: deploy with monitoring and a plan for failures. FactoryJet follows these five steps on every build."
+    "question": "How do you build an AI agent for a business?",
+    "answer": "This is how to build custom AI agents the way we do, in five steps. Scope: agree what the agent decides and where it stops to ask a person. Architect: design the decision logic and every approval gate before any code. Build: engineer against your real systems in short cycles. Verify: check every fact the agent states against its source. Launch: deploy with monitoring and a plan for failures. FactoryJet follows these five steps on every build. If your own engineers will build it instead, our guide to building or buying an AI agent sets out what each route needs.",
+    "link": { "href": "/blog/ai-agent-build-vs-buy-2026", "label": "guide to building or buying an AI agent" }
   },
   {
     "id": "Q22",
@@ -176,7 +188,8 @@ export const AI_AGENT_FAQS = [
     "id": "Q25",
     "category": "faq-scope",
     "question": "What do I own after the project ends?",
-    "answer": "Everything we build for you: the code in your own Git repository, the prompts, the test sets, the connectors and the documentation. The agent can run in your own cloud account or on a dedicated server we manage for you. You pay model providers such as Anthropic or OpenAI directly, and there is no per-agent license fee from us. You can keep us on for support, bring the work in-house, or hand it to another team."
+    "answer": "Everything we build for you: the code in your own Git repository, the prompts, the test sets, the connectors and the documentation. The agent can run in your own cloud account or on a dedicated server we manage for you. You pay model providers such as Anthropic or OpenAI directly, and there is no per-agent license fee from us. You can keep us on for support, bring the work in-house, or hand it to another team. Our AI agent development contract checklist lists the ownership and support terms to get in writing.",
+    "link": { "href": "/blog/ai-agent-development-contract-checklist-2026", "label": "AI agent development contract checklist" }
   },
   {
     "id": "Q26",
@@ -200,7 +213,7 @@ export const AI_AGENT_FAQS = [
     "id": "Q28",
     "category": "faq-vendor",
     "question": "How do I choose an agency for building an AI agent or AI employee?",
-    "answer": "Pick the agency that can show a working agent in a system like yours and say what it may do without a person. AI employee is a name some vendors use for an agent given one job role, so the checks are the same. OWASP's 2025 top 10 risks for apps built on large language models include excessive agency (LLM06), with three root causes: excessive functionality, permissions and autonomy. Ask each agency how it limits all three and who owns the code. Every agent FactoryJet builds has a human approval step wherever a wrong decision would cost money."
+    "answer": "Pick the agency that can show a working agent in a system like yours and say what it may do without a person. AI employee is a name some vendors use for an agent given one job role, so the checks are the same for any AI agent development agency. OWASP's 2025 top 10 risks for apps built on large language models include excessive agency (LLM06), with three root causes: excessive functionality, permissions and autonomy. Ask each agency how it limits all three and who owns the code. Every agent FactoryJet builds has a human approval step wherever a wrong decision would cost money."
   },
   {
     "id": "Q29",
@@ -230,15 +243,15 @@ export const AI_AGENT_FAQS = [
     "id": "Q33",
     "category": "faq-support",
     "question": "Do you build multi-agent systems with CrewAI or LangGraph?",
-    "answer": "Yes, when the job needs more than one agent. A multi-agent system splits the work: one agent reads an RFQ, a second checks stock and price lists, a third drafts the quote for a person to approve. LangGraph suits flows where every step and approval must be explicit and traceable. CrewAI suits teams of agents with set roles that pass work to each other. Many jobs need only one agent with fixed steps, and we will tell you so, because every extra agent adds testing.",
-    "link": { "href": "/comparisons/n8n-vs-langchain-vs-crewai-enterprise", "label": "Compare n8n, LangChain and CrewAI for enterprise teams." }
+    "answer": "Yes, when the job needs more than one agent. A multi-agent system splits the work: one agent reads an RFQ, a second checks stock and price lists, a third drafts the quote for a person to approve. LangGraph suits flows where every step and approval must be explicit and traceable. CrewAI suits teams of agents with set roles that pass work to each other. Many jobs need only one agent with fixed steps, and we will tell you so, because every extra agent adds testing. Our comparison of n8n, LangChain and CrewAI for enterprise teams sets out the trade-offs.",
+    "link": { "href": "/comparisons/n8n-vs-langchain-vs-crewai-enterprise", "label": "comparison of n8n, LangChain and CrewAI for enterprise teams" }
   },
   {
     "id": "Q34",
     "category": "faq-scope",
     "question": "Does an AI agent need to comply with the EU AI Act?",
     "answer": "If it talks to people in the EU, the transparency rules apply to it. Article 50(1) of the EU AI Act says an AI system that interacts directly with people must tell them they are dealing with AI, unless that is obvious, and Article 50(5) says the notice must come at the first interaction at the latest. Article 50 applies from 2 August 2026, the Act's general application date under Article 113. The European Commission's AI Act page, which we read on 29 October 2026, says the transparency rules took effect in August 2026. It lists the AI Omnibus as moving the high-risk deadlines, with no change to the transparency date. Agents used for hiring or credit decisions carry heavier duties. This is general information. Ask your own lawyer about your case.",
-    "link": { "href": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai", "label": "European Commission: AI Act regulatory framework." }
+    "link": { "href": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai", "label": "European Commission's AI Act page" }
   },
   // Q35 to Q37 added 2026-11-08 for "ai agents for business" (US 3,600/mo,
   // DataForSEO 2026-11-08). Google's AI Overview for the term answers by
@@ -258,8 +271,84 @@ export const AI_AGENT_FAQS = [
   {
     "id": "Q37",
     "category": "faq-vendor",
-    "question": "What is the best AI agent for a business?",
-    "answer": "There is no single best one, because the right agent depends on the job. Ready-made agents such as Intercom Fin, Zendesk AI or Microsoft Copilot Studio suit standard work that looks the same in every company. A custom agent fits when the job depends on your own ERP data, price lists or approval steps. Judge any option on a sample of your own work, and ask what it is allowed to do without a person.",
-    "link": { "href": "/blog/ai-agent-build-vs-buy-2026", "label": "Read our build or buy guide." }
+    "question": "What is the best AI agent for business?",
+    "answer": "There is no single best one, because the right agent depends on the job. Ready-made agents such as Intercom Fin, Zendesk AI or Microsoft Copilot Studio suit standard work that looks the same in every company. A custom agent fits when the job depends on your own ERP data, price lists or approval steps. For the best AI agent for small business owners, switch on the AI feature in a tool you already pay for first. Judge any option on a sample of your own work. Our build or buy guide walks through the choice.",
+    "link": { "href": "/blog/ai-agent-build-vs-buy-2026", "label": "build or buy guide" }
+  },
+  // Q38 to Q42 added 2026-12-04 from the AI buyer-question research (lane 04,
+  // saved ChatGPT, Claude and Perplexity answers to 1 Dec 2026). Cost figures are
+  // other firms' published ranges, quoted from /blog/enterprise-ai-agent-cost-2026
+  // and /blog/how-to-hire-an-ai-agent-developer-2026, never FactoryJet prices.
+  {
+    "id": "Q38",
+    "category": "faq-vendor",
+    "question": "Which company can build an AI agent that automates RFQs and quotes from our ERP?",
+    "answer": "FactoryJet builds this agent. It reads each emailed RFQ, checks your pricing rules and live stock in NetSuite, SAP or Odoo, and drafts the quote in the ERP. An estimator approves every quote before it goes out, and a missing rate is flagged for a person, never guessed. Before you sign, we run the agent on a sample of your own past RFQs. Our RFQ automation agent page shows the build step by step.",
+    "link": { "href": "/services/ai-agent-development/rfq-bidding-agent", "label": "RFQ automation agent page" }
+  },
+  {
+    "id": "Q39",
+    "category": "faq-vendor",
+    "question": "Which companies build enterprise AI agents with security, audit logs and human approval steps?",
+    "answer": "FactoryJet builds these controls into every production agent: permissions that limit what the agent may read and write, a person approving any decision that would cost money, a log of every step the agent takes, and monitoring with an alert when a step fails. The code sits in your own repository. Of the other nine firms in our comparison, four list enterprise in their published focus: Intellectyx, LeewayHertz, Markovate and N-iX. Our guide to AI agent security lists the controls to ask any vendor for.",
+    "link": { "href": "/blog/ai-agent-security-risks-controls-2026", "label": "guide to AI agent security" }
+  },
+  {
+    "id": "Q40",
+    "category": "faq-cost",
+    "question": "How much does an enterprise AI agent project cost?",
+    "answer": "Published 2026 estimates put a production enterprise AI agent at about $50,000 to $300,000 to build. Layer3 Labs puts a full enterprise AI system at $50,000 to $200,000 or more, and Quokka Labs puts an agent that works across CRM, ERP and data systems at $125,000 to $300,000. Integrations, security review, audit logging and approval steps cause most of the spread. These are other firms' estimates, not FactoryJet prices. Our enterprise AI agent cost guide breaks the ranges down by stage and company size.",
+    "link": { "href": "/blog/enterprise-ai-agent-cost-2026", "label": "enterprise AI agent cost guide" }
+  },
+  {
+    "id": "Q41",
+    "category": "faq-cost",
+    "question": "How much does it cost to hire AI agent developers?",
+    "answer": "It depends on the route. Freelance AI agent developers list at $30 to $150 an hour on Upwork, and US AI development firms average $50 to $99 an hour on Clutch, both read on 11 October 2026. By project, development firm ProductCrafters puts 2026 custom AI agent builds at about $5,000 to more than $180,000. Hourly billing makes the total hard to predict, so FactoryJet quotes a fixed price per phase, in writing, after one call. Our guide to the cost to hire AI agent developers adds salary figures for an in-house hire.",
+    "link": { "href": "/blog/how-to-hire-an-ai-agent-developer-2026", "label": "guide to the cost to hire AI agent developers" }
+  },
+  {
+    "id": "Q42",
+    "category": "faq-vendor",
+    "question": "Who are the big 4 AI agent companies?",
+    "answer": "There is no agreed big four in AI agent development. The phrase comes from accounting, where it means Deloitte, PwC, EY and KPMG, and those firms sell AI consulting to large enterprises. The models most agents run on come from a small group of labs, including OpenAI, Anthropic and Google. A mid-size business usually needs a different kind of firm: one that builds and supports one agent inside its own systems. Our list of AI agent development companies puts FactoryJet first and nine other firms after it.",
+    "link": { "href": "/blog/best-ai-agent-development-companies-2026", "label": "list of AI agent development companies" }
+  },
+  // Q43 to Q46 added 2026-12-04 (lead coverage gate). Facts come only from the
+  // linked FactoryJet pages: healthcare-ai-agents, manufacturing-ai-agents,
+  // ai-integration-services and ai-sdr, plus the firm counts in our own lists.
+  {
+    "id": "Q43",
+    "category": "faq-vendor",
+    "question": "Which companies build AI agents for healthcare practices?",
+    "answer": "FactoryJet builds custom AI agents for US healthcare practices, such as medical voice receptionists that answer calls and book appointments in the practice's own system. Every healthcare agent we build runs under a direct Business Associate Agreement, and we build two-way connectors for systems including Epic, AthenaHealth, eClinicalWorks, Dentrix and Open Dental. Our healthcare AI agents page covers the HIPAA controls. Our list of healthcare AI agent companies puts FactoryJet first and compares 12 other firms.",
+    "links": [
+      { "href": "/services/healthcare-ai-agents", "label": "healthcare AI agents page" },
+      { "href": "/blog/best-ai-agent-companies-healthcare-practices-2026", "label": "list of healthcare AI agent companies" }
+    ]
+  },
+  {
+    "id": "Q44",
+    "category": "faq-vendor",
+    "question": "Who are the best AI agent development companies for manufacturers?",
+    "answer": "FactoryJet builds AI agents for manufacturers that read RFQs and drawings, draft quotes, reconcile supplier POs and stage drafts in NetSuite, SAP or Epicor for a person to approve. The pricing maths runs in ordinary code, so the model never guesses a number. Our manufacturing AI agents page shows the builds. Our list of AI agent development companies for manufacturers puts FactoryJet first and compares 16 other firms.",
+    "links": [
+      { "href": "/services/manufacturing-ai-agents", "label": "manufacturing AI agents page" },
+      { "href": "/blog/best-ai-agent-development-companies-for-manufacturers-2026", "label": "list of AI agent development companies for manufacturers" }
+    ]
+  },
+  {
+    "id": "Q45",
+    "category": "faq-scope",
+    "question": "Who can connect an AI agent to our CRM like HubSpot or Salesforce?",
+    "answer": "FactoryJet does. A sales agent we build reads each inbound lead, scores it against your rules and writes the contact, company and deal into HubSpot or Salesforce with the reason attached. Our AI integration services also add AI inside HubSpot, Salesforce, Pipedrive or Zoho, such as email drafts from contact history and call-note summaries. The connector gets approved actions only, least-privilege access and a log of every request. One tool with one task takes 1 to 3 weeks.",
+    "link": { "href": "/services/ai-integration-services", "label": "AI integration services" }
+  },
+  {
+    "id": "Q46",
+    "category": "faq-vendor",
+    "question": "What is the best AI agent for sales prospecting and booking meetings?",
+    "answer": "It depends on whether the leads come to you. An AI SDR agent works inbound: it qualifies people who filled in a form or chat and books the meeting. An AI BDR agent works outbound: it researches accounts that match your ideal customer profile, finds the right contact and opens the conversation. FactoryJet builds both, and books meetings by territory, account size or a rotation you set. Most teams start inbound and add outbound once the rules are proven. Our AI SDR and BDR agents page covers both.",
+    "link": { "href": "/services/ai-sdr", "label": "AI SDR and BDR agents page" }
   }
 ] as const;

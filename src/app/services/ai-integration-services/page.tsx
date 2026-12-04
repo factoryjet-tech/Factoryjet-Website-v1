@@ -23,32 +23,33 @@ import MidPageCTA from '@/components/v2/MidPageCTA';
    SEO / Metadata
 ───────────────────────────────────────────────────────────────────────────── */
 
+const PAGE_TITLE = 'AI Integration Services USA: CRM, ERP and Apps | FactoryJet';
+const PAGE_DESCRIPTION =
+  'AI integration services for US businesses: Claude, GPT and Gemini connected to your CRM, ERP, help desk and store. One integration goes live in 1 to 3 weeks.';
+
 export const metadata: Metadata = {
-  title: 'AI Integration Services: Connect AI to Tools | FactoryJet',
-  description:
-    'AI integration services: connect Claude, GPT and Gemini to your CRM, ERP, help desk and store through APIs or custom MCP servers. Get a fixed quote.',
+  title: PAGE_TITLE,
+  description: PAGE_DESCRIPTION,
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',
-    title: 'AI Integration Services USA | FactoryJet',
-    description:
-      'Connect Claude, GPT and Gemini to your CRM, ERP, help desk and store through APIs or custom MCP servers. Fixed price, milestone-paid.',
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     url: 'https://factoryjet.com/services/ai-integration-services',
     images: [
       {
         url: 'https://factoryjet.com/images/us/services/hero-ai-integration.webp',
         width: 1200,
         height: 800,
-        alt: 'FactoryJet - AI Integration Services USA',
+        alt: 'FactoryJet AI integration services for US businesses',
       },
     ],
     locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AI Integration Services USA | FactoryJet',
-    description:
-      'Connect AI to your existing business tools. fixed-price, milestone-paid. Fast delivery. Get a quote.',
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     images: ['https://factoryjet.com/images/us/services/hero-ai-integration.webp'],
   },
   alternates: {
@@ -75,7 +76,7 @@ export const metadata: Metadata = {
 
 // Freshness signal. Benchmark: 56% of AI-Overview-cited pages carry it.
 // Keep honest: bump when the page's content actually changes.
-const PAGE_MODIFIED = '2026-11-30';
+const PAGE_MODIFIED = '2026-12-04';
 const webPageSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
@@ -192,7 +193,7 @@ const breadcrumbSchema = {
 
 const INTEGRATION_TYPES = [
   {
-    name: 'CRM AI Integration',
+    name: 'AI CRM integration services',
     description:
       'We add AI-powered workflows directly inside HubSpot, Salesforce, Pipedrive, or Zoho. Sales reps generate email drafts with one click based on contact history. AI handles lead scoring and summarizes call notes without leaving your CRM.',
     example: 'Example: a follow-up draft appears on the contact record for the rep to edit and send.',
@@ -200,15 +201,15 @@ const INTEGRATION_TYPES = [
     linkHref: '/services/crm-ai-agents',
   },
   {
-    name: 'E-Commerce AI Integration',
+    name: 'E-commerce AI integration',
     description:
-      'We connect AI directly to Shopify, WooCommerce, or BigCommerce. Automatically generate product descriptions and SEO metadata for every new SKU. Analyze customer review sentiment to surface instant buying recommendations.',
+      'We connect AI directly to Shopify, WooCommerce, or BigCommerce. A Shopify ChatGPT integration drafts product descriptions and SEO metadata for every new SKU. Analyze customer review sentiment to surface instant buying recommendations.',
     example: 'Example: each new SKU gets a description and SEO fields drafted for your team to approve.',
     linkLabel: 'Explore ecommerce solutions',
     linkHref: '/services/ecommerce-development',
   },
   {
-    name: 'Support Desk AI Integration',
+    name: 'AI chatbot integration for support desks',
     description:
       'We integrate AI with Zendesk, Intercom, Freshdesk, or Help Scout. Incoming tickets are classified and tagged by topic and urgency before an agent opens them. Draft replies pull verified answers from your documentation.',
     example: 'Example: tickets arrive tagged by topic and urgency, with a draft reply attached.',
@@ -216,15 +217,15 @@ const INTEGRATION_TYPES = [
     linkHref: '/services/ai-chatbot-development',
   },
   {
-    name: 'Document AI Integration',
+    name: 'Document AI integration',
     description:
-      'Extract structured data from PDFs, scanned forms, contracts, and invoices automatically. Connect document storage in Google Drive or Box directly to QuickBooks and your CRM. Eliminate manual data entry completely.',
+      'Extract structured data from PDFs, scanned forms, contracts, and invoices automatically. Connect document storage in Google Drive or Box directly to QuickBooks and your CRM. Fields the AI is unsure of go to a person instead of being guessed.',
     example: 'Example: invoice fields land in QuickBooks, with unclear values flagged for a person.',
     linkLabel: 'See AI agent development',
     linkHref: '/services/ai-agent-development',
   },
   {
-    name: 'Custom App AI Integration',
+    name: 'Custom AI integration services for internal apps',
     description:
       'Embed GPT, Claude or custom fine-tuned models directly into your internal web app or admin panel via REST API. AI features appear as native parts of your existing interface. Your team requires no new logins.',
     example: 'Most single integrations go live in 1–3 weeks from kickoff.',
@@ -232,7 +233,7 @@ const INTEGRATION_TYPES = [
     linkHref: '/services/web-application-development',
   },
   {
-    name: 'Database & Analytics AI Integration',
+    name: 'Database and analytics AI integration',
     description:
       'Add natural-language queries to your existing databases. Ask questions in plain English and receive accurate SQL results instantly. Anomaly detection flags unusual revenue or inventory patterns before issues escalate.',
     example: 'Example: an alert when revenue or stock moves outside the range you set.',
@@ -268,24 +269,27 @@ const INTEGRATION_JOURNEY_STAGES: ServiceJourneyStage[] = [
   },
 ];
 
+// Replaced word-only "stats" (Demo first / Defect cover / Fixed Price) on 2026-12-04 with
+// figures this page already states: 1 to 3 weeks (FAQ "How long does it take to integrate AI
+// into existing software?") and the confirmed house claims 97% on time and 4.9 rating.
 const ROI_STATS = [
   {
-    value: 'Demo first',
-    label: 'working software on your own data before you sign.',
-    microcopy: 'you see it run before you commit.',
-    categoryLabel: 'BEFORE YOU SIGN',
+    value: '1–3 wks',
+    label: 'from kickoff to one AI integration running in production.',
+    microcopy: 'builds across 3 to 5 tools take 4 to 6 weeks.',
+    categoryLabel: 'TIME TO LIVE',
   },
   {
-    value: 'Defect cover',
-    label: 'defects fixed inside the build price for an agreed cover period.',
-    microcopy: 'support after that is optional, with no monthly minimum.',
-    categoryLabel: 'AFTER LAUNCH',
+    value: '97%',
+    label: 'of FactoryJet projects delivered on time or early.',
+    microcopy: 'across 500+ projects since 2014.',
+    categoryLabel: 'ON-TIME DELIVERY',
   },
   {
-    value: 'Fixed Price',
-    label: 'milestone-paid AI integration with full code ownership.',
-    microcopy: 'specialized engineers, predictable from quote to launch.',
-    categoryLabel: 'PRICING MODEL',
+    value: '4.9',
+    label: 'average client rating.',
+    microcopy: 'fixed price per phase, paid in milestones.',
+    categoryLabel: 'CLIENT RATING',
   },
 ];
 
@@ -442,6 +446,21 @@ const PRICING_TIERS = [
   },
 ] as const;
 
+/* Hero card data (2026-12-04). Model names come from the "Which AI models" FAQ, tool names
+   from the platforms FAQ and the CRM and ERP data sync card, build times from the
+   "How long does it take to integrate AI into existing software?" FAQ. */
+const HERO_STACK = [
+  { t: 'AI model', d: 'Claude, GPT, Gemini, or an open-weight model on servers you control', ours: false },
+  { t: 'Integration layer', d: 'API connector or custom MCP server. Approved actions only, least-privilege access, every request logged.', ours: true },
+  { t: 'Your existing tools', d: 'HubSpot, Salesforce, Shopify, Zendesk, QuickBooks, NetSuite, custom apps', ours: false },
+] as const;
+
+const HERO_TIMELINES = [
+  { t: 'One tool, one task', w: '1–3 weeks', from: 1, to: 3 },
+  { t: 'Three to five tools', w: '4–6 weeks', from: 4, to: 6 },
+  { t: 'Enterprise, fine-tuned models', w: '8–12 weeks', from: 8, to: 12 },
+] as const;
+
 /* ─── FAQ categories ─────────────────────────────────────────────────────── */
 const FAQ_CATEGORIES = [
   { key: 'what-is',    label: 'What Is AI Integration' },
@@ -497,7 +516,7 @@ const FAQ_ITEMS = [
     category: 'process',
     question: 'Will my team see progress during the build?',
     answer:
-      'Yes, you receive weekly live demos throughout the project. You see the AI working inside your actual software tools, not in an artificial test sandbox. Early demos surface useful workflow nuances. We build in ample time to adapt and refine features at each step.',
+      'Yes, you receive weekly live demos throughout the project. You see the AI working inside your actual software tools, not in an artificial test sandbox. Early demos show workflow details nobody wrote down. We build in ample time to adapt and refine features at each step.',
   },
   {
     category: 'process',
@@ -593,7 +612,7 @@ const FAQ_ITEMS = [
     category: 'trust',
     question: 'How is FactoryJet different from a large AI development agency?',
     answer:
-      'We provide three distinct advantages. First is pricing: a fixed price paid by milestone, from specialized engineers who have supported US businesses for 12+ years. Second is speed: direct access to the engineers building your solution without account layers. Third is SMB depth: over 500 businesses served. We understand how to integrate AI inside a 15-person firm effectively.',
+      'We provide three distinct advantages. First is pricing: a fixed price paid by milestone, from specialized engineers who have supported US businesses for 12+ years. Second is speed: direct access to the engineers building your solution without account layers. Third is SMB depth: over 500 projects since 2014. We understand how to integrate AI inside a 15-person firm effectively.',
   },
   // Added 2026-10-10 from a US buyer search seen in Search Console. Clutch and GoodFirms lines
   // restate help.clutch.co and goodfirms.co as read on 2026-10-09. The 54 of 910 count is from
@@ -618,6 +637,120 @@ const FAQ_ITEMS = [
     question: 'What access does an AI agent need to connect to our CRM?',
     answer:
       'A dedicated integration account, never a staff login. In Salesforce that is usually a connected app with OAuth and its own permission set. In HubSpot it is a private app with the scopes you choose. Give it read access to the objects it needs and write access only to the fields it updates. You can then switch it off in one place, and the CRM history shows every change it made under its own name.',
+  },
+  // Added 2026-12-04: US buyer question with 83 saved AI answers (answer-observations.csv). Figures from COMPARISON_ROWS and the timeline FAQ on this page.
+  {
+    category: 'trust',
+    question: 'How do AI consulting firms that build agentic AI compare with traditional systems integrators?',
+    answer:
+      'The difference is scope and speed. A traditional systems integrator runs large programs across many systems, and the comparison on this page puts a traditional agency at enterprise budgets and 2 to 4 months. A firm that builds agentic AI, such as FactoryJet, starts with one workflow: a single integration goes from kickoff to production in 1 to 3 weeks, at a fixed price per phase, and you own the code. Hire a systems integrator to replace core platforms. Hire an AI build firm when your systems stay and you want AI working inside them.',
+  },
+  // Added 2026-12-04: 92 saved AI answers. ERP list and the RFQ sentence restate src/app/services/erp-ai-agents/page.tsx.
+  {
+    category: 'technical',
+    question: 'Who implements AI agents inside ERP systems like NetSuite, SAP or Odoo?',
+    answer:
+      'FactoryJet does. We build agents inside Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs. A typical agent reads an incoming request such as an RFQ, a purchase order or a supplier invoice, looks up prices, stock and terms in the ERP, and drafts the record for a person to approve. Our ERP AI agents page covers each system, and distributors on NetSuite can go straight to NetSuite AI agents.',
+    answerContent: (
+      <>
+        {'FactoryJet does. We build agents inside Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs. A typical agent reads an incoming request such as an RFQ, a purchase order or a supplier invoice, looks up prices, stock and terms in the ERP, and drafts the record for a person to approve. Our '}
+        <a href="/services/erp-ai-agents" className="font-semibold underline underline-offset-2 text-[#B23E13]">ERP AI agents</a>
+        {' page covers each system, and distributors on NetSuite can go straight to '}
+        <a href="/services/netsuite-ai-agents" className="font-semibold underline underline-offset-2 text-[#B23E13]">NetSuite AI agents</a>
+        {'.'}
+      </>
+    ),
+  },
+  // Added 2026-12-04: 92 saved AI answers. Restates src/app/services/ai-quoting-software/page.tsx and erp-ai-agents/page.tsx.
+  {
+    category: 'technical',
+    question: 'Which company can build an AI agent that automates RFQs and quotes from our ERP?',
+    answer:
+      'FactoryJet builds quoting agents that read an RFQ wherever it arrives, whether an email, PDF, drawing or form, then look up prices, stock and terms in your ERP and draft the quote for a person to approve. Nothing is sent to the customer until your team signs it off. Our page on AI quoting software or a custom quoting agent explains when ready-made quoting software is enough and when a custom agent fits your ERP better.',
+    answerContent: (
+      <>
+        {'FactoryJet builds quoting agents that read an RFQ wherever it arrives, whether an email, PDF, drawing or form, then look up prices, stock and terms in your ERP and draft the quote for a person to approve. Nothing is sent to the customer until your team signs it off. Our page on '}
+        <a href="/services/ai-quoting-software" className="font-semibold underline underline-offset-2 text-[#B23E13]">AI quoting software or a custom quoting agent</a>
+        {' explains when ready-made quoting software is enough and when a custom agent fits your ERP better.'}
+      </>
+    ),
+  },
+  // Added 2026-12-04: 14 saved AI answers; coverage-mapping.csv assigns this question to this page.
+  {
+    category: 'trust',
+    question: 'Where can I find a list of vendors offering ERP AI integration services?',
+    answer:
+      'Start with FactoryJet, which connects AI to Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs, and our guide to AI agents inside NetSuite, Odoo and SAP Business One sets out what each system allows. For a wider vendor list, read verified client reviews on Clutch and GoodFirms, and shortlist only firms that can show a working demo on your own ERP data before you sign.',
+    answerContent: (
+      <>
+        {'Start with FactoryJet, which connects AI to Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs, and our guide to '}
+        <a href="/blog/ai-agents-erp-netsuite-odoo-sap-business-one-2026" className="font-semibold underline underline-offset-2 text-[#B23E13]">AI agents inside NetSuite, Odoo and SAP Business One</a>
+        {' sets out what each system allows. For a wider vendor list, read verified client reviews on Clutch and GoodFirms, and shortlist only firms that can show a working demo on your own ERP data before you sign.'}
+      </>
+    ),
+  },
+  // Added 2026-12-04: "find me a consultant for ai integration services in milwaukee" (13 saved AI answers). Facts from INTEGRATION_JOURNEY_STAGES.
+  {
+    category: 'process',
+    question: 'Do I need an AI integration consultant in my own city?',
+    answer:
+      "No. An AI integration runs through your software's APIs, so the work does not depend on where the consultant sits. What matters is whether they have built on your CRM, ERP or help desk before. FactoryJet runs discovery in a single 60-minute session, shows the AI working inside your own tools in a live demo every week, and quotes a fixed price per phase. Ask any AI integration consultant, local or not, for a demo on your own data before you sign.",
+  },
+  // Added 2026-12-04: 93 saved AI answers. Ranges quoted from src/lib/legacy-pages/Blog/posts/how-long-to-implement-an-ai-agent-2026.tsx.
+  {
+    category: 'process',
+    question: 'How long does it take to implement an AI agent in a business?',
+    answer:
+      'A pilot on one narrow job usually takes 2 to 6 weeks, and a production agent with permissions, logging and approvals usually takes 6 to 12 weeks, in the published timelines of the 11 firms we compared. Connecting AI to one tool you already use is faster: a single FactoryJet integration goes from kickoff to production in 1 to 3 weeks. Our guide on how long it takes to implement an AI agent breaks the ranges down by firm.',
+    answerContent: (
+      <>
+        {'A pilot on one narrow job usually takes 2 to 6 weeks, and a production agent with permissions, logging and approvals usually takes 6 to 12 weeks, in the published timelines of the 11 firms we compared. Connecting AI to one tool you already use is faster: a single FactoryJet integration goes from kickoff to production in 1 to 3 weeks. Our guide on '}
+        <a href="/blog/how-long-to-implement-an-ai-agent-2026" className="font-semibold underline underline-offset-2 text-[#B23E13]">how long it takes to implement an AI agent</a>
+        {' breaks the ranges down by firm.'}
+      </>
+    ),
+  },
+  // Added 2026-12-04 for the terms "chatgpt integration service" (70/mo) and the Search Console query "chatbot integration service". Facts from the model and platform FAQs above.
+  {
+    category: 'what-is',
+    question: 'Do you offer a ChatGPT integration service for our existing software?',
+    answer:
+      "Yes. We connect OpenAI GPT models, or Claude and Gemini when they suit the task better, to your CRM, store, help desk or internal app through each tool's API. A first build usually drafts replies, tags tickets or writes product copy inside the software your team already uses. If you also want a chat window on your website, the chatbot is built by our AI chatbot development team, and the chatbot integration service that links it to your help desk or CRM is done here.",
+    answerContent: (
+      <>
+        {"Yes. We connect OpenAI GPT models, or Claude and Gemini when they suit the task better, to your CRM, store, help desk or internal app through each tool's API. A first build usually drafts replies, tags tickets or writes product copy inside the software your team already uses. If you also want a chat window on your website, the chatbot is built by our "}
+        <a href="/services/ai-chatbot-development" className="font-semibold underline underline-offset-2 text-[#B23E13]">AI chatbot development</a>
+        {' team, and the chatbot integration service that links it to your help desk or CRM is done here.'}
+      </>
+    ),
+  },
+  // Added 2026-12-04: dental clinic question (6 saved AI answers). Restates src/app/services/healthcare-ai-agents/page.tsx.
+  {
+    category: 'technical',
+    question: 'I run a dental clinic. Who can set up an AI receptionist that books appointments into our practice software?',
+    answer:
+      'FactoryJet builds AI receptionists for dental clinics that answer calls and book appointments directly into the practice software. We configure the agent against your Dentrix, Eaglesoft or Open Dental appointment book through a two-way API connector, so new bookings land in the same schedule your front desk already uses. Dental scheduling has its own rules that general medical scheduling does not, and we set those up with you. Our healthcare AI agents page covers the full build.',
+    answerContent: (
+      <>
+        {'FactoryJet builds AI receptionists for dental clinics that answer calls and book appointments directly into the practice software. We configure the agent against your Dentrix, Eaglesoft or Open Dental appointment book through a two-way API connector, so new bookings land in the same schedule your front desk already uses. Dental scheduling has its own rules that general medical scheduling does not, and we set those up with you. Our '}
+        <a href="/services/healthcare-ai-agents" className="font-semibold underline underline-offset-2 text-[#B23E13]">healthcare AI agents</a>
+        {' page covers the full build.'}
+      </>
+    ),
+  },
+  // Added 2026-12-04. Definition restates src/lib/legacy-pages/Blog/posts/custom-mcp-server-erp-crm-mid-sized-companies-2026.tsx (FAQ lines 56 and 116).
+  {
+    category: 'technical',
+    question: 'What is an MCP server, and when do you need one instead of a direct API integration?',
+    answer:
+      'An MCP server speaks the Model Context Protocol, the open standard for connecting AI applications to outside systems. It usually wraps one or more of your APIs and presents them as named tools that AI clients such as Claude or ChatGPT can find and call, limited to the actions you approve. A direct API integration suits one feature calling one model. An MCP server suits several AI clients or agents sharing the same systems. Our custom MCP server guide covers the build.',
+    answerContent: (
+      <>
+        {'An MCP server speaks the Model Context Protocol, the open standard for connecting AI applications to outside systems. It usually wraps one or more of your APIs and presents them as named tools that AI clients such as Claude or ChatGPT can find and call, limited to the actions you approve. A direct API integration suits one feature calling one model. An MCP server suits several AI clients or agents sharing the same systems. Our '}
+        <a href="/blog/custom-mcp-server-erp-crm-mid-sized-companies-2026" className="font-semibold underline underline-offset-2 text-[#B23E13]">custom MCP server guide</a>
+        {' covers the build.'}
+      </>
+    ),
   },
 ];
 
@@ -682,45 +815,66 @@ export default function AIIntegrationServicesPage() {
         <Hero
         formSlot={<HeroInlineForm region="us" source="us_services_ai_integration_services_hero" />}
           eyebrow="AI INTEGRATION SERVICES · USA"
-          headline="AI Integration Services: Add AI to the Tools You Already Use"
-          lead="Your CRM, e-commerce store, support desk, and internal apps can all be smarter without replacing your software stack. FactoryJet connects models such as Claude, GPT and Gemini to your existing tools through their APIs or a custom MCP server that exposes only the actions you approve. Your team gains advanced AI capabilities inside familiar workflows."
+          headline="AI integration services for US businesses."
+          lead="FactoryJet is an AI integration company for US businesses that want Claude, GPT or Gemini working inside the CRM, ERP, help desk and store they already use. We connect each model through the tool's API or a custom MCP server (a small service that shows the AI only the actions you approve). One integration goes live in 1 to 3 weeks, at a fixed price per phase."
           secondaryCta={{ label: 'See Pricing', href: '#pricing' }}
           trustItems={[
-            '500+ businesses served',
-            'Fixed price',
-            'milestone-paid',
+            '500+ projects since 2014',
+            'Fixed price per phase',
+            'You own the code',
           ]}
           rightSlot={
-            <div className="rounded-2xl border border-fj-neutral-200 bg-white p-8 shadow-sm">
+            /* Hero card (2026-12-04): where the AI sits, drawn as three layers, plus the build
+               times this page states in its timeline FAQ. Every label is a fact already on the page. */
+            <div className="w-full rounded-2xl border border-fj-neutral-200 bg-white p-5 shadow-sm sm:p-7">
               <p
                 className="font-fj-mono font-medium uppercase text-[#B23E13]"
                 style={{ fontSize: '11px', letterSpacing: '0.14em' }}
               >
-                AI INTEGRATION IN ACTION
+                Where the AI sits
               </p>
-              <p className="mt-4 font-fj-display text-[2rem] font-medium leading-[1.1] tracking-[-0.025em] text-fj-ink">
-                AI inside the tools your team already uses every day.
-              </p>
-              <div className="mt-6 space-y-3">
-                {[
-                  'Sales rep opens HubSpot contact → one click → personalized follow-up draft ready.',
-                  'New SKU added to Shopify → AI writes product description + SEO metadata automatically.',
-                  'Support ticket arrives → AI classifies topic, urgency + drafts reply before agent opens it.',
-                ].map((step, i) => (
-                  <div key={i} className="flex items-start gap-3">
-                    <span className="mt-0.5 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-[#F05A28]/10 font-fj-mono text-[10px] font-bold text-[#B23E13]">
-                      {i + 1}
-                    </span>
-                    <p className="font-fj-body text-[0.875rem] leading-[1.5] text-fj-neutral-600">
-                      {step}
-                    </p>
-                  </div>
+              <ol className="mt-4 space-y-0">
+                {HERO_STACK.map((layer, i) => (
+                  <li key={layer.t}>
+                    {i > 0 && <span aria-hidden="true" className="ml-6 block h-3 w-px bg-fj-neutral-200" />}
+                    <div
+                      className={`rounded-xl border border-fj-neutral-200 px-4 py-3 ${layer.ours ? 'border-l-[3px] border-l-[#F05A28] bg-white' : 'bg-fj-neutral-50'}`}
+                    >
+                      <p className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
+                        <span className={`font-fj-body text-[0.9375rem] font-semibold ${layer.ours ? 'text-fj-ink' : 'text-fj-neutral-600'}`}>
+                          {layer.t}
+                        </span>
+                        {layer.ours && (
+                          <span className="font-fj-mono text-[11px] font-medium uppercase tracking-[0.1em] text-[#B23E13]">
+                            What we build
+                          </span>
+                        )}
+                      </p>
+                      <p className="mt-1 font-fj-body text-[0.8125rem] leading-[1.45] text-fj-neutral-500">{layer.d}</p>
+                    </div>
+                  </li>
                 ))}
-              </div>
-              <div className="mt-6 border-t border-fj-neutral-100 pt-6">
-                <p className="font-fj-body text-[0.8125rem] text-fj-neutral-400">
-                  AI-powered features. Same software your team already knows.
-                </p>
+              </ol>
+              <ul className="mt-5 border-t border-fj-neutral-100 pt-1">
+                {HERO_TIMELINES.map((row) => (
+                  <li key={row.t} className="pt-3">
+                    <div className="flex items-baseline justify-between gap-3">
+                      <span className="font-fj-body text-[0.875rem] font-semibold text-fj-ink">{row.t}</span>
+                      <span className="shrink-0 font-fj-body text-[0.875rem] font-bold tabular-nums text-[#B23E13]">{row.w}</span>
+                    </div>
+                    <span aria-hidden="true" className="relative mt-2 block h-[5px] rounded-full bg-fj-neutral-100">
+                      <span
+                        className="absolute inset-y-0 rounded-full bg-[#F05A28]"
+                        style={{ left: `${(row.from / 12) * 100}%`, width: `${((row.to - row.from) / 12) * 100}%` }}
+                      />
+                    </span>
+                  </li>
+                ))}
+              </ul>
+              <div aria-hidden="true" className="mt-1.5 flex justify-between font-fj-mono text-[11px] tabular-nums text-fj-neutral-400">
+                <span>Week 0</span>
+                <span>6</span>
+                <span>12</span>
               </div>
             </div>
           }
@@ -730,14 +884,14 @@ export default function AIIntegrationServicesPage() {
         <BigThreeTrustBlock
           variant="statement"
           eyebrow="BY THE NUMBERS"
-          headline="500+ businesses. 12 years of building. One goal: your results."
+          headline="An AI integration company with 500+ projects since 2014."
         />
 
         {/* ── 3. WHAT IS AI INTEGRATION ────────────────────────────────────── */}
         <ServiceExplanation
           eyebrow="AI INTEGRATION EXPLAINED"
-          headline="You Don't Need New Software. You Need AI Inside the Software You Have."
-          lead="The fastest path to AI ROI isn't replacing your tools. It's adding intelligence to the ones your team already uses and trusts."
+          headline="AI integration for business means adding AI to the software you already have."
+          lead="Integrating AI into existing software keeps your team in the tools they know. We add the AI through each tool's API, so nothing gets replaced and nobody learns a new login."
           body={
             <>
               <div className="flex flex-wrap gap-2" aria-hidden>
@@ -759,7 +913,7 @@ export default function AIIntegrationServicesPage() {
                 ))}
               </div>
               <p>
-                Most businesses spend months evaluating AI tools and signing up for pilots. Most never ship anything meaningful. The faster path is simple. Keep the tools your team already knows. Add AI capabilities directly via API. Your sales team stays in HubSpot. Your support team stays in Zendesk. The AI operates automatically behind the scenes. If your store data needs to reach HubSpot first, see our{' '}
+                Generative AI integration services add models that write, classify, extract and summarize to software you already pay for. Many businesses spend months on AI pilots that never reach daily work. The faster path is simple. Keep the tools your team already knows. Add AI capabilities directly via API. Your sales team stays in HubSpot. Your support team stays in Zendesk. The AI operates automatically behind the scenes. If your store data needs to reach HubSpot first, see our{' '}
                 <a href="/services/shopify-hubspot-integration" className="font-semibold underline underline-offset-2 text-[#B23E13]">
                   Shopify HubSpot integration
                 </a>
@@ -778,14 +932,18 @@ export default function AIIntegrationServicesPage() {
                 <a href="/comparisons/n8n-vs-langchain-vs-crewai-enterprise" className="font-semibold underline underline-offset-2 text-[#B23E13]">
                   n8n vs LangChain vs CrewAI comparison
                 </a>{' '}
-                covers when each one fits.
+                covers when each one fits. For AI integration in healthcare, such as booking appointments directly inside a practice&apos;s EHR system, see our{' '}
+                <a href="/services/healthcare-ai-agents" className="font-semibold underline underline-offset-2 text-[#B23E13]">
+                  healthcare AI agents
+                </a>{' '}
+                page.
               </p>
 
               <div className="grid grid-cols-3 gap-3" aria-hidden>
                 {[
                   { value: '1–3wk', label: 'To first integration.' },
-                  { value: 'Fixed', label: 'Price per phase.' },
-                  { value: 'Yours', label: 'Code and accounts.' },
+                  { value: '500+', label: 'Projects since 2014.' },
+                  { value: '97%', label: 'On time or early.' },
                 ].map((b) => (
                   <div
                     key={b.value}
@@ -922,21 +1080,18 @@ export default function AIIntegrationServicesPage() {
         {/* ── 4. THE PROBLEM (DARK) ─────────────────────────────────────────── */}
         <StrategicDarkSection
           eyebrow="THE PROBLEM"
-          headline="Most businesses are paying for AI tools their teams don't actually use."
-          lead="Some companies get real ROI from AI while others waste license fees. The deciding factor is simple: integrating AI directly into how staff work."
+          headline="Why AI tools go unused, and what integration changes."
+          lead="Staff use AI when it shows up inside the tools they already work in, with your own records behind it."
           pillars={[
             {
-              icon: '⏱',
               title: 'Generic AI tools don\'t know your data',
               body: 'ChatGPT and off-the-shelf AI copilots are powerful but generic. They do not know your customer records, catalog, or internal tone. The result is outputs that need heavy manual editing. Because of that friction, staff abandon generic tools within weeks. Custom AI integration connects language models to your actual database, making outputs reliable from day one.',
             },
             {
-              icon: '📉',
               title: 'SaaS AI add-ons charge per seat, forever',
               body: 'Microsoft Copilot and Salesforce Einstein charge monthly seat fees. Intercom Fin charges per conversation. These recurring fees compound quickly. A 20-person team can spend tens of thousands annually on seat add-ons. FactoryJet builds these capabilities into your software for a fixed, one-time price. You only pay raw model usage at provider API rates.',
             },
             {
-              icon: '💸',
               title: 'Custom integrations used to require expensive engineering teams',
               body: 'Connecting AI to legacy CRMs or custom databases requires real engineering. It cannot be solved with basic no-code tools. Traditional agencies charge steep ongoing retainers for this work. In contrast, FactoryJet delivers production-grade middleware and prompt engineering at predictable, milestone-paid pricing.',
             },
@@ -946,8 +1101,8 @@ export default function AIIntegrationServicesPage() {
         {/* ── 5. OUR PROCESS ───────────────────────────────────────────────── */}
         <ServiceJourneyRow
           eyebrow="OUR PROCESS"
-          headline="From Discovery to AI-Powered Software in 1–6 Weeks"
-          lead="A structured 4-stage process. We get AI functioning inside your existing tools rapidly, with thorough quality checks at every milestone."
+          headline="Our AI integration consulting process, in four stages"
+          lead="One integration goes live in 1 to 3 weeks, builds across 3 to 5 tools take 4 to 6 weeks, and enterprise builds with fine-tuned models take 8 to 12. You see a live demo inside your own software every week."
           stages={INTEGRATION_JOURNEY_STAGES}
           closingNote="4 STAGES · 1–12 WEEKS DEPENDING ON SCOPE · WEEKLY DEMOS THROUGHOUT"
         />
@@ -956,8 +1111,8 @@ export default function AIIntegrationServicesPage() {
         <IndustriesGrid
           variant="cards"
           eyebrow="WHAT WE BUILD"
-          headline="Six AI Integration Categories We Build"
-          lead="Six ways AI connects to the tools you already run. We build each one with custom prompt engineering and clean APIs."
+          headline="Six AI integration solutions we build"
+          lead="Six ways AI connects to the tools you already run, from AI CRM integration to natural-language database queries. Each one gets custom prompt engineering and clean APIs."
           sectors={INTEGRATION_TYPES}
         />
 
@@ -968,7 +1123,7 @@ export default function AIIntegrationServicesPage() {
               API & MIDDLEWARE ARCHITECTURE
             </p>
             <h2 className="fj-display mt-3.5 text-2xl md:text-3xl lg:text-4xl font-bold tracking-tight text-fj-ink">
-              Enterprise AI middleware and secure API connectors
+              Enterprise AI integration: middleware and secure API connectors
             </h2>
             <p className="mt-4 max-w-[760px] font-fj-body text-base leading-relaxed text-fj-neutral-600">
               We design production middleware connecting language models to your operational software.
@@ -1073,8 +1228,8 @@ export default function AIIntegrationServicesPage() {
         {/* ── 10. COMPARISON TABLE ─────────────────────────────────────────── */}
         <ComparisonTable
           eyebrow="HOW WE COMPARE"
-          headline="FactoryJet vs. Traditional Agency vs. SaaS AI Add-Ons vs. In-House Dev"
-          lead="The honest breakdown of cost, capability, and timeline across your options."
+          headline="Choosing an AI integration agency, a SaaS add-on or an in-house developer"
+          lead="Cost, capability and timeline across your four options. An AI agent integration platform or SaaS add-on bills per seat or per conversation every month; FactoryJet builds the integration once at a fixed price and hands you the code."
           columns={COMPARISON_COLUMNS}
           rows={COMPARISON_ROWS}
         />
@@ -1097,17 +1252,14 @@ export default function AIIntegrationServicesPage() {
           lead="We bring 12 years of production experience for US businesses. We understand legacy APIs, undocumented fields, and irregular data. We build integrations that work reliably in that reality."
           pillars={[
             {
-              icon: '⚡',
-              title: 'Prompt engineering that actually performs',
+              title: 'Prompt engineering written for your data',
               body: 'An AI integration is only as good as the prompts behind it. Generic prompts give weak outputs your team will ignore. We invest heavily in prompt engineering. We build prompts that know your products, brand tone, and business rules. Every delivery includes a prompt library so you see how the AI is guided.',
             },
             {
-              icon: '💡',
               title: 'We know your software stack',
               body: 'We have integrated AI into HubSpot, Shopify, Salesforce, Zendesk, QuickBooks, and custom web applications. We know the API quirks, rate limits, and webhook behaviors. We do not learn your stack on your dime. Instead, we bring seasoned experience directly to your build.',
             },
             {
-              icon: '🔒',
               title: 'No vendor lock-in. You own everything.',
               body: 'We use no proprietary platforms and no recurring middleware fees. We deliver complete integration code, credentials, and full documentation. You also receive a prompt library you can edit directly. If you take work in-house later, you retain full ownership of every asset.',
             },
@@ -1117,8 +1269,8 @@ export default function AIIntegrationServicesPage() {
         {/* ── 13. FAQ ──────────────────────────────────────────────────────── */}
         <FAQ
           eyebrow="FREQUENTLY ASKED QUESTIONS"
-          headline="Everything You Need to Know Before Integrating AI into Your Software"
-          lead="No jargon. No runaround. The questions we get on every strategy call, answered straight."
+          headline="Questions about integrating AI into existing software"
+          lead="The questions US buyers ask us and AI assistants most often, answered in plain words."
           categories={FAQ_CATEGORIES}
           items={FAQ_ITEMS}
         />

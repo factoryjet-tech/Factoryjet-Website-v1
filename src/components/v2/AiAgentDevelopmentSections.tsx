@@ -52,6 +52,16 @@ const PROOF = [
   },
 ];
 
+/* Ledger (2026-12-04): figures only, replacing two word-only cells. 500+, 97% and
+   4.9 are the house-confirmed claims used on /services/shopify-development; the
+   pilot time is the one stated in the Short Answers block on this page. */
+const LEDGER = [
+  { k: 'Track record', n: '500+', v: 'Projects delivered since 2014, across web, commerce and AI.' },
+  { k: 'On-time delivery', n: '97%', v: 'Of projects delivered on time or early.' },
+  { k: 'Average rating', n: '4.9', v: 'Our average rating across client work.' },
+  { k: 'First pilot', n: '2 to 4', v: 'Weeks for a pilot on one narrow workflow.' },
+];
+
 const SUMMARY = [
   { k: 'What it is', v: 'An AI agent built for one job inside your systems, such as reading purchase orders or vendor invoices and drafting the record for your team to approve.' },
   { k: 'What you see first', v: 'The agent working on a sample of your own data, before any contract.' },
@@ -65,6 +75,23 @@ const SUMMARY_MAILTO = `mailto:?subject=${encodeURIComponent('AI agent project: 
   `${SUMMARY.map((r) => `${r.k}: ${r.v}`).join('\n\n')}\n\nFull page: https://factoryjet.com/services/ai-agent-development#summary`,
 )}`;
 
+
+/* Each link label is part of the answer text (see AiAgentDevelopmentFaqs.ts), so
+   the visible answer and the FAQPage schema text match word for word. */
+type FaqLink = { href: string; label: string };
+function FaqAnswer({ answer, links }: { answer: string; links: readonly FaqLink[] }) {
+  const parts: ReactNode[] = [];
+  let rest = answer;
+  links.forEach((link) => {
+    const at = rest.indexOf(link.label);
+    if (at < 0) return;
+    parts.push(rest.slice(0, at));
+    parts.push(<a key={link.href} href={link.href} style={{ color: 'var(--accent-text)', textDecoration: 'underline', textUnderlineOffset: 3 }}>{link.label}</a>);
+    rest = rest.slice(at + link.label.length);
+  });
+  parts.push(rest);
+  return <>{parts}</>;
+}
 
 function AiAgentFaqAccordion() {
   return (
@@ -80,13 +107,7 @@ function AiAgentFaqAccordion() {
                 <span className="chev" aria-hidden="true">+</span>
               </summary>
               <p className="ans" data-faq-answer>
-                {faq.answer}
-                {'link' in faq && faq.link ? (
-                  <>
-                    {' '}
-                    <a href={faq.link.href} style={{ color: 'var(--accent-text)', textDecoration: 'underline', textUnderlineOffset: 3 }}>{faq.link.label}</a>
-                  </>
-                ) : null}
+                <FaqAnswer answer={faq.answer} links={'links' in faq ? faq.links : 'link' in faq ? [faq.link] : []} />
               </p>
             </details>
           ))}
@@ -99,28 +120,43 @@ function AiAgentFaqAccordion() {
 const AGENT_DIRECTORY: { group: string; lead: string; items: { title: string; href: string; line: string }[] }[] = [
   { group: 'By job', lead: 'Agents that take a specific job off a team.', items: [
     { title: 'AI Receptionist', href: '/services/ai-receptionist', line: 'Answers every call 24/7 and books into your calendar' },
-    { title: 'AI Customer Support Agents', href: '/services/ai-customer-support-agents', line: 'Resolves Zendesk, Gorgias and Intercom tickets' },
+    { title: 'AI Customer Support Agents', href: '/services/ai-customer-support-agents', line: 'An AI customer service agent for Zendesk, Gorgias and Intercom tickets' },
+    { title: 'AI Call Center Agents', href: '/services/ai-call-center-agents', line: 'Voice agents for support lines and contact centers' },
     { title: 'AI SDR & BDR Agents', href: '/services/ai-sdr', line: 'Replies to inbound leads, qualifies, books meetings' },
     { title: 'AI Scheduling Agent', href: '/services/ai-agent-development/ai-scheduling-agent', line: 'Booking, reminders and calendar sync' },
     { title: 'AI Marketing Agent', href: '/services/ai-agent-development/ai-marketing-agent', line: 'Email, SMS and CRM campaigns in your brand voice' },
     { title: 'AI Chatbot Development', href: '/services/ai-chatbot-development', line: 'Website chat that answers from your own content' },
+    { title: 'Ecommerce AI Agents', href: '/services/ecommerce-ai-agents', line: 'Agents for ecommerce stores on any platform' },
+    { title: 'Shopify AI Agents', href: '/services/shopify-ai-agents', line: 'Orders, wholesale POs, returns and ERP sync' },
   ] },
   { group: 'Operations & ERP', lead: 'Agents that work inside your back office systems.', items: [
     { title: 'RFQ Automation Agent', href: '/services/ai-agent-development/rfq-bidding-agent', line: 'Reads RFQs and drafts quotes for approval' },
+    { title: 'AI Quoting Software', href: '/services/ai-quoting-software', line: 'Quoting software, or a custom quoting agent' },
+    { title: 'ERP AI Agents', href: '/services/erp-ai-agents', line: 'Quotes, orders and invoices inside Odoo, NetSuite or SAP Business One' },
+    { title: 'NetSuite AI Agents', href: '/services/netsuite-ai-agents', line: 'RFQs, sales orders and vendor bills in NetSuite' },
+    { title: 'Odoo AI Agents', href: '/services/odoo-ai-agents', line: 'Agent development for Odoo 19 and 20' },
+    { title: 'Sales Order Automation', href: '/services/sales-order-automation-ai-agents', line: 'Keys emailed customer POs in as sales orders' },
+    { title: 'Accounts Payable Automation', href: '/services/accounts-payable-automation', line: 'Matches vendor invoices to POs and drafts the bill' },
+    { title: 'AI Inventory Management Agents', href: '/services/ai-inventory-management-agents', line: 'Inventory agents that run on your ERP' },
+    { title: 'Document Processing Agents', href: '/services/document-intake-ai-agents', line: 'Document intake and processing agents built for you' },
     { title: 'Procurement & Supply Chain Agent', href: '/services/ai-agent-development/procurement-supply-chain-agent', line: 'Supplier emails, PO acknowledgements, open-PO follow-up' },
     { title: 'Manufacturing Operations Agent', href: '/services/ai-agent-development/manufacturing-operations-agent', line: 'Answers from ERP, CMMS and shop-floor data' },
     { title: 'AI Integration Services', href: '/services/ai-integration-services', line: 'Connect AI to your CRM, ERP and apps' },
     { title: 'CRM AI Agents', href: '/services/crm-ai-agents', line: 'Qualify leads, update deals and log activity in HubSpot or Salesforce' },
     { title: 'Claude AI Agent Development', href: '/services/claude-ai-agent-development', line: 'Agents built on the Claude API, MCP and Agent SDK' },
     { title: 'AI Development Services', href: '/services/ai-development', line: 'Custom AI applications, retrieval and system integration' },
-    { title: 'AI Automation', href: '/services/ai-automation', line: 'Lead follow-up, invoicing and reporting, automated' },
+    { title: 'AI Automation', href: '/services/ai-automation', line: 'AI agents for business automation: lead follow-up, invoicing, reporting' },
     { title: 'AI Agent Monitoring', href: '/services/ai-agent-monitoring', line: 'Support, evaluations and upkeep after launch' },
   ] },
   { group: 'By industry', lead: 'Agents built around one industry’s systems and rules.', items: [
-    { title: 'Manufacturing', href: '/services/manufacturing-ai-agents', line: 'Quoting, ERP integration and supply chain' },
+    { title: 'Manufacturing', href: '/services/manufacturing-ai-agents', line: 'AI agents for manufacturing: quoting, ERP and supply chain' },
+    { title: 'Logistics', href: '/services/logistics-ai-agents', line: 'AI agents for 3PLs and freight' },
+    { title: 'Construction', href: '/services/construction-ai-agents', line: 'Estimating, bids and RFIs' },
+    { title: 'Insurance', href: '/services/insurance-ai-agents', line: 'Custom AI agents for insurance agencies' },
+    { title: 'Financial Services', href: '/services/financial-services-ai-agents', line: 'AI agents for financial services and banking' },
     { title: 'Healthcare', href: '/services/healthcare-ai-agents', line: 'HIPAA-aware receptionists and clinical workflows' },
     { title: 'Medical Scribe Agents', href: '/services/ai-medical-scribe-agents', line: 'Clinical notes and referral letters, signed by the doctor' },
-    { title: 'Legal', href: '/services/legal-ai-agents', line: 'Intake, document review and practice management' },
+    { title: 'Legal', href: '/services/legal-ai-agents', line: 'Legal AI agents for intake, document review and practice management' },
     { title: 'Real Estate', href: '/services/ai-agents-for-real-estate', line: 'Lead response, showings and follow-up' },
     { title: 'Property Management', href: '/services/property-management-ai-agents', line: 'Leasing agents for AppFolio, Yardi and more' },
     { title: 'Dental Support Organizations', href: '/services/dental-support-organization-ai-agents', line: 'Central answering and scheduling for every location' },
@@ -138,7 +174,7 @@ function AgentDirectory() {
         <div className="section-head">
           <div className="eyebrow">Directory</div>
           <h2>Every AI Agent We Build</h2>
-          <p>Each agent has its own page: what it does, the systems it connects to, and how we build it.</p>
+          <p>Our AI agents services, listed by job, back-office system and industry. Each agent has its own page: what it does, the systems it connects to, and how we build it.</p>
         </div>
         {AGENT_DIRECTORY.map((g) => (
           <div className="agentdir-group" key={g.group}>
@@ -153,7 +189,9 @@ function AgentDirectory() {
                   <a href={it.href}>
                     <span className="agentdir-t">{it.title}</span>
                     <span className="agentdir-l">{it.line}</span>
-                    <span className="agentdir-go" aria-hidden="true">↗</span>
+                    <span className="agentdir-go" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M5 11 11 5M6 5h5v5" /></svg>
+                    </span>
                   </a>
                 </li>
               ))}
@@ -264,7 +302,7 @@ function BusinessByDepartment() {
           <div className="eyebrow">AI Agents for Business</div>
           <h2>AI Agents for Business, by Department</h2>
         </div>
-        <p style={BODY_STYLE}>An AI agent for business is software that takes a goal, works out the steps, and uses your own systems to finish them, stopping for a person where a wrong decision would cost money. A chatbot answers a question. An agent also does the follow-up work: it updates the order, drafts the quote or books the meeting. These are the jobs we build agents for most often, by department.</p>
+        <p style={BODY_STYLE}>An AI agent for business is software that takes a goal, works out the steps, and uses your own systems to finish them, stopping for a person where a wrong decision would cost money. A chatbot answers a question. An agent also does the follow-up work: it updates the order, drafts the quote or books the meeting. These are the AI agent use cases we build most often: customer-facing work such as support and sales, and AI agents for business operations such as finance, order entry and purchasing.</p>
         <div className="tablewrap" style={{ marginTop: 28 }}>
           <table>
             <thead>
@@ -291,7 +329,7 @@ function BusinessByDepartment() {
         <ol style={LIST_STYLE}>
           {START_STEPS.map((step) => <li key={step}>{step}</li>)}
         </ol>
-        <p style={BODY_STYLE}>Ready-made agents, such as Intercom Fin, Zendesk AI or Microsoft Copilot Studio, suit standard jobs that look the same in every company. A custom agent earns its cost when the job depends on your own data, price rules and approval steps. Our guide to <a href="/blog/ai-agent-build-vs-buy-2026" style={INLINE_LINK}>building or buying an AI agent</a> walks through that choice, and <a href="/blog/enterprise-ai-agents-mid-sized-companies-buy-or-build-2026" style={INLINE_LINK}>enterprise AI agents for mid-sized companies</a> covers what to buy and what to build at larger scale. Industry pages are in the <a href="#all-agents" style={INLINE_LINK}>agent directory</a> further down.</p>
+        <p style={BODY_STYLE}>Ready-made agents, such as Intercom Fin, Zendesk AI or Microsoft Copilot Studio, suit standard jobs that look the same in every company. A custom agent earns its cost when the job depends on your own data, price rules and approval steps. Our guide to <a href="/blog/ai-agent-build-vs-buy-2026" style={INLINE_LINK}>building or buying an AI agent</a> walks through that choice, and <a href="/blog/enterprise-ai-agents-mid-sized-companies-buy-or-build-2026" style={INLINE_LINK}>enterprise AI agents for mid-sized companies</a> covers what to buy and what to build at larger scale. Industry pages are in the <a href="#all-agents" style={INLINE_LINK}>agent directory</a> further down. Smaller teams can start with our guide to <a href="/blog/ai-agents-small-business-usa-2026" style={INLINE_LINK}>AI agents for small businesses</a> in the US.</p>
       </div>
     </section>
   );
@@ -331,7 +369,7 @@ function EcommerceAgents() {
         <div className="section-head">
           <div className="eyebrow">Ecommerce</div>
           <h2>AI Agents for Ecommerce Stores</h2>
-          <p style={{ marginTop: 18, color: 'var(--body)', fontSize: 16, lineHeight: 1.75 }}>Ecommerce is where we build most often: the systems are well documented and the repeat work is easy to count. If a tool you already pay for covers the job, we will say so before we quote a build.</p>
+          <p style={{ marginTop: 18, color: 'var(--body)', fontSize: 16, lineHeight: 1.75 }}>Ecommerce is where we build most often: the systems are well documented and the repeat work is easy to count. If a tool you already pay for covers the job, we will say so before we quote a build. Our <a href="/services/ecommerce-ai-agents" style={INLINE_LINK}>ecommerce AI agents</a> page covers stores on any platform.</p>
         </div>
         <div className="capgrid">
           {ECOMMERCE_AGENTS.map((item) => (
@@ -361,7 +399,7 @@ function SalesAgents() {
       <div className="wrap">
         <div className="section-head">
           <div className="eyebrow">Sales</div>
-          <h2>AI Sales Agents for Lead Qualifying and CRM Entry</h2>
+          <h2>Custom AI Sales Agent Developers for Lead Qualifying and CRM Entry</h2>
         </div>
         <p style={BODY_STYLE}>A sales agent works the first hour after a lead arrives. It reads the form or the email, checks the lead against the rules your team already uses, writes the record into HubSpot or Salesforce, and offers a meeting when the lead fits. Your reps keep the conversations that close deals, and they start each one with the history already in the CRM.</p>
         <ol style={LIST_STYLE}>
@@ -517,8 +555,8 @@ export default function AiAgentDevelopmentSections() {
           <div className="wrap hero-grid">
             <div className="hero-copy">
               <div className="eyebrow">Service Specification</div>
-              <h1>AI Agents for Business: <span className="hero-emphasis">Custom AI Agent Development</span> for Your ERP, CRM and Help Desk</h1>
-              <p className="lead">FactoryJet is an AI agent development company that builds custom AI agents for business: each agent takes one repeat job, such as drafting a quote from an emailed RFQ, answering an order ticket or qualifying a new lead, and finishes it inside NetSuite, SAP, Odoo, Salesforce, HubSpot, Zendesk or Shopify, with a person approving anything that matters. We design, build, integrate and support each agent, and you own the code.</p>
+              <h1>AI Agent Development Company <span className="hero-emphasis">for US Businesses</span></h1>
+              <p className="lead">FactoryJet is an AI agent development company for US businesses. We build custom AI agents for business: each agent takes one repeat job, such as drafting a quote from an emailed RFQ, answering an order ticket or qualifying a new lead, and finishes it inside NetSuite, SAP, Odoo, Salesforce, HubSpot, Zendesk or Shopify, with a person approving anything that matters. We design, build, integrate and support each agent, and you own the code.</p>
               <div className="actions">
                 <a className="btn btn-primary" href="#tell-us">See a demo on my data</a>
                 <a className="btn btn-ghost" href="#by-department">Jobs by department</a>
@@ -581,24 +619,12 @@ export default function AiAgentDevelopmentSections() {
         </section>
         <div className="ledger">
           <div className="wrap">
-            <div className="ledgercell">
-              <div className="k">Founded</div>
-              <div className="v">
-                <strong className="ledger-number">2014</strong>
+            {LEDGER.map((cell) => (
+              <div className="ledgercell" key={cell.k}>
+                <div className="k" style={{ fontSize: 11 }}>{cell.k}</div>
+                <div className="v"><strong className="ledger-number">{cell.n}</strong>{cell.v}</div>
               </div>
-            </div>
-            <div className="ledgercell">
-              <div className="k">Before you sign</div>
-              <div className="v">We show you working software on your own data before you sign a contract.</div>
-            </div>
-            <div className="ledgercell">
-              <div className="k">Pricing</div>
-              <div className="v">A fixed price for an agreed scope, quoted after one call. No hourly meter running in the background.</div>
-            </div>
-            <div className="ledgercell">
-              <div className="k">Track record</div>
-              <div className="v"><strong className="ledger-number">500+</strong> businesses served across web, commerce, and AI engagements.</div>
-            </div>
+            ))}
           </div>
         </div>
         <BusinessByDepartment />
@@ -606,7 +632,7 @@ export default function AiAgentDevelopmentSections() {
         <section className="section facts" id="facts">
           <div className="wrap">
             <div className="section-head">
-              <div className="eyebrow">§ Key Facts</div>
+              <div className="eyebrow">Key Facts</div>
               <h2>What Actually Matters Before You Hire an AI Development Company</h2>
             </div>
             <div className="factswrap">
@@ -617,7 +643,7 @@ export default function AiAgentDevelopmentSections() {
                 </div>
                 <div className="fact">
                   <div className="sec">§02</div>
-                  <p>Most AI agent projects fail at integration, and the model is rarely the problem. The agent has to read your real data, follow your real policies and hold up through weeks of real use.</p>
+                  <p>Most AI agent projects fail at integration, and the model is rarely the problem. The agent has to read your real data, follow your real policies and hold up through weeks of real use. Our guide to <a href="/blog/why-ai-agent-projects-fail-2026" style={INLINE_LINK}>why AI agent projects fail</a> lists seven causes and how to avoid each when you hire a vendor.</p>
                 </div>
                 <div className="fact">
                   <div className="sec">§03</div>
@@ -629,7 +655,7 @@ export default function AiAgentDevelopmentSections() {
                 </div>
                 <div className="fact">
                   <div className="sec">§05</div>
-                  <p>FactoryJet is an AI agent development company in the third category. We build custom AI agents into your ERP, CRM and internal systems, with a human approval step wherever a wrong decision would cost you.</p>
+                  <p>FactoryJet is a custom AI agent development company in the third category. We build custom AI agents into your ERP, CRM and internal systems, with a human approval step wherever a wrong decision would cost you.</p>
                 </div>
               </div>
               <div className="factphoto">
@@ -644,7 +670,7 @@ export default function AiAgentDevelopmentSections() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Compare</div>
-              <h2>How to Choose an AI Agent Development Company</h2>
+              <h2>How to Choose an AI Agent Development Company in the USA</h2>
             </div>
             <div className="tablewrap">
               <table>
@@ -678,7 +704,7 @@ export default function AiAgentDevelopmentSections() {
                 </tbody>
               </table>
             </div>
-            <p style={{ marginTop: 24, color: 'var(--body)', lineHeight: 1.75 }}>Our <a href="/blog/best-ai-agent-development-companies-2026" style={{ color: 'var(--accent-text)', textDecoration: 'underline' }}>comparison of ten AI agent development companies</a> links each firm&apos;s published offer and gives you one question to ask each of them. FactoryJet publishes it and is on the list, which is in alphabetical order. If you are weighing software against a custom build, read <a href="/blog/ai-agent-build-vs-buy-2026" style={{ color: 'var(--accent-text)', textDecoration: 'underline' }}>build or buy an AI agent</a>.</p>
+            <p style={{ marginTop: 24, color: 'var(--body)', lineHeight: 1.75 }}>Our <a href="/blog/best-ai-agent-development-companies-2026" style={{ color: 'var(--accent-text)', textDecoration: 'underline' }}>comparison of ten AI agent development companies</a> links each firm&apos;s published offer and gives you one question to ask each of them. FactoryJet publishes it and lists itself first; the other nine AI agent agencies follow in alphabetical order, with no ranking. If you are weighing an enterprise AI agent platform such as Microsoft Copilot Studio against a custom build, read <a href="/blog/ai-agent-build-vs-buy-2026" style={{ color: 'var(--accent-text)', textDecoration: 'underline' }}>build or buy an AI agent</a>.</p>
           </div>
         </section>
         <section className="section facts" id="agentic-ai-development">
@@ -688,8 +714,8 @@ export default function AiAgentDevelopmentSections() {
               <h2>Agentic AI Development Services</h2>
             </div>
             <div>
-              <p style={{ color: 'var(--body)', lineHeight: 1.75 }}>Agentic AI development means building software where an AI model chooses its own next step or tool to reach a goal, inside limits you set. Most buyers use the term for the same work as AI agent development. As an agentic AI development company, our first job is to decide how much choice the model should get: a full agent, a fixed workflow with one AI step, or plain automation.</p>
-              <p style={{ marginTop: 18, color: 'var(--body)', lineHeight: 1.75 }}>Take an emailed RFQ. The model reads the line items. Code checks quantities and prices against your rule book. An estimator approves the quote before it goes out. The model gets freedom where the reading is messy, and fixed rules run everything that touches money. Our <a href="/blog/what-is-agentic-ai" style={{ color: 'var(--accent-text)', textDecoration: 'underline' }}>plain-language guide to agentic AI</a> explains the terms.</p>
+              <p style={{ color: 'var(--body)', lineHeight: 1.75 }}>Agentic AI development means building software where an AI model chooses its own next step or tool to reach a goal, inside limits you set. Most buyers use the term for the same work as AI agent development, so an agentic AI company and an AI agent developer usually sell the same service. As an agentic AI development company, our first job is to decide how much choice the model should get: a full agent, a fixed workflow with one AI step, or plain automation.</p>
+              <p style={{ marginTop: 18, color: 'var(--body)', lineHeight: 1.75 }}>The agentic AI solutions we build follow one rule: the model gets freedom where the reading is messy, and fixed rules run everything that touches money. Take an emailed RFQ. The model reads the line items. Code checks quantities and prices against your rule book. An estimator approves the quote before it goes out. Agentic AI for business works best on jobs like this one, where the input is untidy but the decision rules can be written down. Agentic AI for enterprises adds a log of every step and permissions that limit what the agent may read and write, so security and audit teams can check its work. Our <a href="/blog/what-is-agentic-ai" style={{ color: 'var(--accent-text)', textDecoration: 'underline' }}>plain-language guide to agentic AI</a> explains the terms.</p>
             </div>
           </div>
         </section>
@@ -698,7 +724,7 @@ export default function AiAgentDevelopmentSections() {
             <img className="kenburns" width="1400" height="933" src="/images/us/services/ai-agent-definition-workbench.webp" alt="AI-generated model of an agent connected to documents, a database, tools, and human approval" loading="lazy" decoding="async" />
           </div>
           <div className="definition-copy">
-            <div className="eyebrow">Term</div>
+            <div className="eyebrow">AI Agent Definition</div>
             <h2 className="term">AI Agent</h2>
             <p>Software that plans toward a goal, decides what to do next based on context, takes actions across your tools, and adapts when something fails or escalates to a person when it should. That's different from a chatbot (answers one question), traditional automation (if X happens, do Y, no judgment involved), and a fully autonomous AI agent with no human check at all, which isn't what most businesses actually want running against real data. If a vendor's "agent" can't explain what it does when data is missing, it's an automation with better marketing. A marketing team sees the difference fast: our <a href="/services/ai-agent-development/ai-marketing-agent" style={{ color: 'var(--accent-text)', textDecoration: 'underline', textUnderlineOffset: 3 }}>AI marketing agent</a> drafts email, SMS and CRM campaigns in your brand voice, then waits for one-click approval before anything sends.</p>
           </div>
@@ -706,8 +732,9 @@ export default function AiAgentDevelopmentSections() {
         <section className="section capabilities" id="capabilities">
           <div className="wrap">
             <div className="section-head">
-              <div className="eyebrow">Capabilities</div>
-              <h2>AI Agent Development Services</h2>
+              <div className="eyebrow">AI Agent Capabilities</div>
+              <h2>Custom AI Agent Development Services</h2>
+              <p style={{ marginTop: 18, color: 'var(--body)', fontSize: 16, lineHeight: 1.75 }}>The six AI agent development solutions we build most often. Each card opens the page for that agent.</p>
             </div>
             <div className="capgrid">
               <a className="cap cap-1" href="/services/ai-agent-development/rfq-bidding-agent">
@@ -829,7 +856,7 @@ export default function AiAgentDevelopmentSections() {
               <div className="eyebrow">Process</div>
               <h2>How a Project Runs, Phase by Phase</h2>
               <p>
-                Each phase is scoped, priced and signed on its own, in writing. You decide on the next phase after you
+                Building custom AI agents with us runs in five phases. Each phase is scoped, priced and signed on its own, in writing. You decide on the next phase after you
                 have seen the last one work. Defects found after launch are fixed inside the build price for a cover
                 period agreed before work starts.
               </p>

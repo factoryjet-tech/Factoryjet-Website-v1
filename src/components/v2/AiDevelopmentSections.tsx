@@ -54,8 +54,8 @@ const SRC_NIST = 'https://www.nist.gov/itl/ai-risk-management-framework';
 const SRC_OWASP_TOP10 = 'https://genai.owasp.org/llm-top-10/';
 
 /** H1 parts; page.tsx joins them for the WebPage headline so schema and page never drift. */
-export const AI_DEV_H1_LEAD = 'AI Development Services That Build AI';
-export const AI_DEV_H1_EMPHASIS = 'Into Your Existing Systems';
+export const AI_DEV_H1_LEAD = 'Custom AI Development Company';
+export const AI_DEV_H1_EMPHASIS = 'for US Businesses';
 
 const COST_GUIDE = '/blog/what-is-an-ai-agent-cost-2026';
 const PAGE_KEY = 'ai-development';
@@ -143,8 +143,8 @@ const DIAGRAMS: ReactNode[] = [
 ];
 
 export const CAPABILITIES: ReadonlyArray<{ href?: string; icon: string; title: string; body: string; tags: string[] }> = [
-  { icon: 'M3 5h18v14H3V5Zm0 4h18M7 13h4M7 16h7', title: 'Custom AI Software & Internal Tools',
-    body: 'Focused applications for one team or one job: a quote builder that reads your price rules, a compliance checker, a weekly report drafted from three systems. Built in your repository, on your cloud account.',
+  { icon: 'M3 5h18v14H3V5Zm0 4h18M7 13h4M7 16h7', title: 'AI App Development Services & Internal Tools',
+    body: 'Our AI application development services cover focused apps for one team or one job: a quote builder that reads your price rules, a compliance checker, a weekly report drafted from three systems. Python and TypeScript are the AI development languages we use, in your repository, on your cloud account.',
     tags: ['TypeScript', 'Python', 'Next.js', 'Your cloud'] },
   { icon: 'M6 3h9l4 4v14H6V3Zm9 0v4h4M9 12h6M9 16h4', title: 'RAG: Answers From Your Own Documents',
     body: 'Retrieval-augmented generation over your manuals, policies, contracts, catalogs and tickets, with your permissions applied and a source on every answer. Staff or customers ask; the system answers only from what you approved.',
@@ -208,8 +208,13 @@ const USE_CASES: ReadonlyArray<{ href?: string; name: string; flag?: string; fit
   { href: '/services/ai-agent-development', name: 'Agents that take actions', flag: 'OWN PAGE', fit: 'Jobs that need several steps across systems within rules', build: 'When the AI must act, not just draft, it becomes an agent with extra design care: approvals, limits and rollback. Agents have their own page.' },
 ];
 
-/** US AI development companies, details fetch-verified on their own sites 2026-09-26. */
-export const AI_DEV_COMPANIES: ReadonlyArray<{ name: string; domain: string; base: string; offers: string; evidence: string }> = [
+/**
+ * AI development companies compared on this page. FactoryJet is always first (house rule);
+ * the other four are US firms, details fetch-verified on their own sites 2026-09-26.
+ * FactoryJet's row repeats facts stated elsewhere on this page; it never states a team location.
+ */
+export const AI_DEV_COMPANIES: ReadonlyArray<{ name: string; domain: string; base: string; offers: string; evidence: string; us?: boolean }> = [
+  { name: 'FactoryJet', domain: 'factoryjet.com', us: true, base: 'Serves US businesses, with the founder on every AI project.', offers: 'A custom AI software development company for commerce and B2B systems: AI apps, RAG, integrations, evaluation and support, with a fixed price per phase and code you own.', evidence: 'Publisher of this page, listed first.' },
   { name: 'ScienceSoft', domain: 'scnsoft.com', base: 'McKinney, Texas (Dallas area)', offers: 'Says it has worked in AI since 1989 and has 750+ professionals. Covers AI consulting, end-to-end AI builds, adding AI to existing software, and publishes sample cost ranges.', evidence: '#5 on Google for ai development company and cited in its AI Overview, 26 Sep 2026.' },
   { name: 'Coherent Solutions', domain: 'coherentsolutions.com', base: 'Minneapolis, Minnesota', offers: 'AI strategy, product development, MLOps and implementation, with dedicated teams or project-based work, plus proof-of-concept and MVP builds.', evidence: '#6 on Google for ai development company, 26 Sep 2026.' },
   { name: 'EffectiveSoft', domain: 'effectivesoft.com', base: 'San Diego, California, with offices in San Francisco and Pittsburgh', offers: 'AI development services with a six-stage production delivery framework, from feasibility and data foundation to monitoring and cost management.', evidence: 'Cited in Google AI Overviews for ai development services and generative ai development services, 26 Sep 2026.' },
@@ -251,6 +256,8 @@ function DirectoryFaqAccordion() {
 export default function AiDevelopmentSections() {
   return (
     <div className="aiAgentPage aiDevPage">
+      {/* Page-only floor of 11px for mono labels; the shared CSS files set some at 10px and are used by other pages. */}
+      <style>{'.aiAgentPage.aiDevPage :is(.specpanel-bar,.idx,.specpanel-foot,.ledgercell .k,.factphoto .cap,thead th,.tableSubLabel,.capid,.systags span,.caption,.vtag,.faq-category,.qid,.agentdir-count,.cap-more,.plat-flag,.plat-fit .k){font-size:11px}'}</style>
       <nav className="crumbs" aria-label="Breadcrumb">
         <div className="wrap">
           {aiDevBreadcrumbs.map((item, index) => (
@@ -266,9 +273,9 @@ export default function AiDevelopmentSections() {
         <section className="hero" id="hero">
           <div className="wrap hero-grid">
             <div className="hero-copy">
-              <div className="eyebrow">AI Development Company · Custom AI Software</div>
+              <div className="eyebrow">Artificial Intelligence Development Services in USA</div>
               <h1>{AI_DEV_H1_LEAD} <span className="hero-emphasis">{AI_DEV_H1_EMPHASIS}</span></h1>
-              <p className="lead" data-speakable>FactoryJet designs, builds and supports custom AI for US businesses: answers from your own documents, AI connected to your store, ERP and CRM, and internal tools your team uses every day. Every build is tested on your real cases before launch. You own the code.</p>
+              <p className="lead" data-speakable>FactoryJet is a custom AI development company for US businesses that need AI inside the systems they already run: answers from your own documents, AI connected to your store, ERP and CRM, and internal tools your team uses every day. Every build is tested on your real cases before launch. You own the code.</p>
               <HeroInlineForm source="us_ai_development_hero" region="us" submitLabel="Scope my AI build" />
               <p className="hero-alt">Need AI that takes actions on its own? See <a href="/services/ai-agent-development">AI agent development</a>.</p>
             </div>
@@ -308,18 +315,18 @@ export default function AiDevelopmentSections() {
                   <input className="workflow-select" type="radio" name="aidev-step" value="3" />
                   <span className="workflow-icon" aria-hidden="true"><svg {...STEP_ICON}><path d="m4 12 4 4 8-9M14 17h6M17 14v6" /></svg></span>
                   <span className="idx">STEP 03</span>
-                  <span className="title">Score it on your real cases</span>
+                  <span className="title">Working prototype scored on your real cases, weeks 3 to 5</span>
                   <span className="tag">EVAL</span>
                 </label>
                 <label className="specrow hold">
                   <input className="workflow-select" type="radio" name="aidev-step" value="4" />
                   <span className="workflow-icon" aria-hidden="true"><svg {...STEP_ICON}><path d="M12 3 3 7v5c0 5 9 9 9 9s9-4 9-9V7l-9-4Zm-4 9 3 3 5-6" /></svg></span>
                   <span className="idx">STEP 04</span>
-                  <span className="title">Ship with permissions and logs</span>
+                  <span className="title">Live on one or two systems in 5 to 8 weeks, with permissions and logs</span>
                   <span className="tag">HOLD</span>
                 </label>
               </div>
-              <div className="specpanel-foot">RULE · nothing goes live until it passes the test set you approved.</div>
+              <div className="specpanel-foot">RULE · fixed price per phase in writing; nothing goes live until it passes the test set you approved.</div>
             </form>
           </div>
         </section>
@@ -328,7 +335,7 @@ export default function AiDevelopmentSections() {
           <div className="wrap">
             <div className="ledgercell"><div className="k">Founded</div><div className="v"><strong className="ledger-number">2014</strong></div></div>
             <div className="ledgercell"><div className="k">Built into</div><div className="v">Shopify, BigCommerce, NetSuite, Salesforce, HubSpot, Zendesk and Microsoft 365, through their official APIs.</div></div>
-            <div className="ledgercell"><div className="k">What you own</div><div className="v">Code, prompts, evaluation sets and docs, in your repository and cloud account. No license fee to us.</div></div>
+            <div className="ledgercell"><div className="k">Working prototype</div><div className="v"><strong className="ledger-number">3 to 5</strong> weeks on your own data, with a fixed price per phase in writing.</div></div>
             <div className="ledgercell"><div className="k">Track record</div><div className="v"><strong className="ledger-number">500+</strong> businesses served across web, commerce and AI work.</div></div>
           </div>
         </div>
@@ -342,11 +349,11 @@ export default function AiDevelopmentSections() {
             </div>
             <div className="factswrap">
               <div className="factlist">
-                <div className="fact"><div className="sec">§01</div><div><p data-speakable><span className="stat">AI development services turn a business job into working AI software: scoped, built on your data, connected to your systems, tested for accuracy and supported after launch.</span> Most projects today are built around a large language model (LLM), the kind of AI behind ChatGPT and Claude, wrapped in the code, data and checks that make it safe to rely on.</p></div></div>
+                <div className="fact"><div className="sec">§01</div><div><p data-speakable><span className="stat">AI development services (also sold as artificial intelligence development services, or as AI development solutions) turn a business job into working AI software: scoped, built on your data, connected to your systems, tested for accuracy and supported after launch.</span> Most projects today are built around a large language model (LLM), the kind of AI behind ChatGPT and Claude, wrapped in the code, data and checks that make it safe to rely on.</p></div></div>
                 <div className="fact"><div className="sec">§02</div><p><span className="stat">About 1 in 5 US businesses (19.8%) used AI in the two weeks before the Census Bureau&apos;s early-May 2026 survey, and 37% of firms with 250 or more employees did.</span> Most businesses are still early, which is why the first project should be small, measurable and useful. <a href={SRC_CENSUS} {...EXT}>US Census Bureau, May 2026 ↗</a></p></div>
                 <div className="fact"><div className="sec">§03</div><p><span className="stat">MIT researchers found that AI bought from specialized vendors and partners succeeded about 67% of the time, while internal builds succeeded about one-third as often.</span> The failures traced back to flawed integration with real workflows, not weak models. That is the gap an AI development partner is there to close. <a href={SRC_MIT} {...EXT}>Fortune on MIT NANDA, 2025 ↗</a></p></div>
                 <div className="fact"><div className="sec">§04</div><p>Your data does not have to train anyone&apos;s model. OpenAI says data sent to its API has not been used for training since March 1, 2023 unless you opt in, and Anthropic says the same by default for its commercial products. We build on those business terms, never on personal accounts. <a href={SRC_OPENAI_DATA} {...EXT}>OpenAI ↗</a> <a href={SRC_ANTHROPIC_TRAINING} {...EXT}>Anthropic ↗</a></p></div>
-                <div className="fact"><div className="sec">§05</div><p>FactoryJet builds AI into the systems a business already runs, with a bias toward commerce and B2B operations. Bhavesh Barot, our founder, is involved in every AI project, the same team supports it after launch, and you own everything we build. If a ready-made tool will do, we say so on the first call.</p></div>
+                <div className="fact"><div className="sec">§05</div><p>FactoryJet is an artificial intelligence development company that builds AI into the systems a business already runs, with a bias toward commerce and B2B operations. Bhavesh Barot, our founder, is involved in every AI project, the same team supports it after launch, and you own everything we build. If a ready-made tool will do, we say so on the first call.</p></div>
               </div>
               <div className="factphoto">
                 <VisualSlot slot="facts" kind="photo" ratio="3:2" subject="Two colleagues in a bright US office, seen over their shoulders, reviewing an internal AI assistant on a monitor that faces them; the screen shows an answer with a highlighted source document beside it; no readable text or logos" />
@@ -395,6 +402,7 @@ export default function AiDevelopmentSections() {
             <div className="section-head">
               <div className="eyebrow">Capabilities</div>
               <h2>Custom AI Development Services We Deliver</h2>
+              <p style={{ marginTop: 18, color: 'var(--body)', fontSize: 16, lineHeight: 1.75 }}>Our gen AI development services come as six capabilities, and most projects combine three or four of them.</p>
             </div>
             <div className="capgrid">
               {CAPABILITIES.map((cap, i) => {
@@ -422,6 +430,7 @@ export default function AiDevelopmentSections() {
             <div className="section-head">
               <div className="eyebrow">Architecture</div>
               <h2>Prompting, RAG, Fine-Tuning or an Agent: Which One Your Job Needs</h2>
+              <p style={{ marginTop: 18, color: 'var(--body)', fontSize: 16, lineHeight: 1.75 }}>Generative AI development solutions come in four shapes, from a careful prompt to an agent. We pick the simplest one your job allows.</p>
             </div>
             <div className="tablewrap" tabIndex={0} role="region" aria-label="AI architecture approach comparison">
               <table>
@@ -443,8 +452,8 @@ export default function AiDevelopmentSections() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Implementation</div>
-              <h2>What We Build Into Every AI Project, Item by Item</h2>
-              <p>Four groups of work, 24 specific items. If an AI development company cannot hand you a list this specific, you are buying a demo, not a system your team can depend on.</p>
+              <h2>What Every Artificial Intelligence Build Includes, Item by Item</h2>
+              <p>Artificial intelligence development solutions are only as good as the work inside them: four groups of work, 24 specific items. If an AI development company cannot hand you a list this specific, you are buying a demo, not a system your team can depend on.</p>
             </div>
             {DELIVERABLES.map((group, i) => (
               <div className="agentdir-group chg-group" key={group.title}>
@@ -474,8 +483,8 @@ export default function AiDevelopmentSections() {
         <section className="section platforms" id="use-cases">
           <div className="wrap">
             <div className="section-head plat-head">
-              <div><div className="eyebrow">Where It Pays First</div><h2>Custom AI Projects That Earn Their Keep in Year One</h2></div>
-              <p>The best first projects share three traits: a job people repeat daily, data you already have, and a result someone can check in seconds. These five fit that test for most commerce and B2B businesses.</p>
+              <div><div className="eyebrow">Where It Pays First</div><h2>Custom AI Solutions That Earn Their Keep in Year One</h2></div>
+              <p>Bespoke AI solutions pay off first when they share three traits: a job people repeat daily, data you already have, and a result someone can check in seconds. These five fit that test for most commerce and B2B businesses.</p>
             </div>
             <div className="platlist" role="list">
               {USE_CASES.map((row, i) => {
@@ -493,6 +502,7 @@ export default function AiDevelopmentSections() {
                   : <div key={row.name} className="plat" role="listitem">{inner}</div>;
               })}
             </div>
+            <p className="sub-note">Industry pages: <a href="/services/manufacturing-ai-agents">AI solutions for manufacturing</a> (AI agents for quoting and ERP), <a href="/services/ecommerce-ai-agents">AI solutions for retail</a> (AI agents for ecommerce stores on any platform), <a href="/services/healthcare-ai-agents">AI solutions in healthcare</a> (healthcare AI agents and medical receptionists) and <a href="/services/logistics-ai-agents">AI solutions for supply chain</a> (AI agents for 3PLs and freight).</p>
           </div>
         </section>
 
@@ -503,7 +513,8 @@ export default function AiDevelopmentSections() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Process</div>
-              <h2>How We Build Custom AI, From First Call to Live Use</h2>
+              <h2>Fixed-Price AI Prototype Development, Then the Production Build</h2>
+              <p>Our AI product development services run in phases. Each phase has a fixed price in writing before work starts, paid in milestones, and before you sign you see a working draft on a sample of your own data. Most AI MVP development starts at step 03.</p>
             </div>
             <div className="timeline">
               <div className="tnode"><div className="idx">01</div><h3>Discover</h3><p>We map the job with the people who do it, agree one measurable goal, and decide build, buy or integrate.</p></div>
@@ -524,8 +535,8 @@ export default function AiDevelopmentSections() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Security &amp; Compliance</div>
-              <h2>How We Keep Custom AI Safe to Run</h2>
-              <p>Four commitments, each tied to a public standard your security team can check.</p>
+              <h2>Responsible AI Development: How We Keep Custom AI Safe to Run</h2>
+              <p>Our enterprise AI development services are built to pass your security review from the first week. Four commitments, each tied to a public standard your security team can check.</p>
             </div>
             <div className="ventries">
               <div className="ventry"><span className="vtag">OWASP LLM TOP 10</span><h3>Built against the known attacks</h3><p>Prompt injection is first on OWASP&apos;s 2025 list, and OWASP says it may not be fully preventable. So we limit what a fooled model can do: least-privilege tokens, actions in code with checks, and a person on anything consequential. RAG systems also get checks for vector and embedding weaknesses (LLM08). <a href={SRC_OWASP_LLM01} {...EXT}>OWASP LLM01 ↗</a></p></div>
@@ -544,7 +555,7 @@ export default function AiDevelopmentSections() {
               <p>Custom AI is the right answer less often than vendors admit.</p>
             </div>
             <div className="platlist" role="list">
-              <div className="plat" role="listitem"><span className="capid">01</span><div className="plat-name"><h3>The job is general</h3></div><div className="plat-fit"><span className="k">Do this instead</span>Roll out Microsoft Copilot or ChatGPT Enterprise</div><p className="plat-build">Writing, summarizing and meeting notes are covered by business AI tools that are live in days. Spend on training your team, not on a build.</p><span className="plat-go" aria-hidden="true"></span></div>
+              <div className="plat" role="listitem"><span className="capid">01</span><div className="plat-name"><h3>The job is general</h3></div><div className="plat-fit"><span className="k">Do this instead</span>Roll out Microsoft Copilot or ChatGPT Enterprise</div><p className="plat-build">Writing, summarizing and meeting notes are covered by enterprise AI services that are live in days. Spend on training your team, not on a build.</p><span className="plat-go" aria-hidden="true"></span></div>
               <div className="plat" role="listitem"><span className="capid">02</span><div className="plat-name"><h3>An app already does it</h3></div><div className="plat-fit"><span className="k">Do this instead</span>Check your platform&apos;s app store first</div><p className="plat-build">Shopify, HubSpot and Zendesk all have AI features and app ecosystems. If a proven app fits your process, set it up well. Build only for the gap.</p><span className="plat-go" aria-hidden="true"></span></div>
               <div className="plat" role="listitem"><span className="capid">03</span><div className="plat-name"><h3>Nobody can judge the output</h3></div><div className="plat-fit"><span className="k">Do this instead</span>Fix the process before adding AI</div><p className="plat-build">If no one on your team knows what a correct answer looks like, no one can test the AI either. Document the process first.</p><span className="plat-go" aria-hidden="true"></span></div>
               <a className="plat" role="listitem" href="/services/ai-consulting"><span className="capid">04</span><div className="plat-name"><h3>You do not know the first job yet</h3></div><div className="plat-fit"><span className="k">Do this instead</span>Start with AI consulting</div><p className="plat-build">A short readiness and use-case review ranks your options by value and effort. Build once you know which job pays back first.</p><span className="plat-go" aria-hidden="true">↗</span></a>
@@ -557,31 +568,28 @@ export default function AiDevelopmentSections() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Compare Companies</div>
-              <h2>AI Development Companies in the US Worth Comparing</h2>
-              <p>US-based firms that showed up for AI development searches on Google and in AI answers on 26 September 2026, with details from their own websites the same day. Directories, forums and firms we could not confirm are US-based are left out. Treat it as a snapshot.</p>
+              <h2>Top AI Development Companies in the US, Compared</h2>
+              <p>FactoryJet first, then US-based firms that showed up for AI development searches on Google and in AI answers on 26 September 2026, with details from their own websites the same day. Directories, forums and firms we could not confirm are US-based are left out. Treat it as a snapshot.</p>
+              <p>The same work is sold by an AI development agency, an AI app development company or an artificial intelligence app development company, and directories group them as AI implementation companies or AI solutions providers. No single firm is the best artificial intelligence development company for every buyer, so compare AI solutions companies on what they have put live, not on the label.</p>
             </div>
             <div className="tablewrap" tabIndex={0} role="region" aria-label="AI development companies comparison">
               <table>
                 <thead><tr><th>Company</th><th>Based in</th><th>What they offer</th><th>Where we saw them</th></tr></thead>
                 <tbody>
                   {AI_DEV_COMPANIES.map((c) => (
-                    <tr key={c.domain}>
-                      <th>{c.name}<br /><span className="mono tableSubLabel">{c.domain}</span></th>
+                    <tr key={c.domain} className={c.us ? 'us' : undefined}>
+                      <th>{c.name}<br />{c.us
+                        ? <span className="mono tableSubLabel tableSubLabelAccent">This page</span>
+                        : <span className="mono tableSubLabel">{c.domain}</span>}</th>
                       <td>{c.base}</td>
                       <td>{c.offers}</td>
                       <td>{c.evidence}</td>
                     </tr>
                   ))}
-                  <tr className="us">
-                    <th>FactoryJet<br /><span className="mono tableSubLabel tableSubLabelAccent">This page</span></th>
-                    <td>Works with US businesses remotely, with calls scheduled in US business hours.</td>
-                    <td>Custom AI built into commerce and B2B systems: RAG, integrations, evaluation and support, with the founder on every project and code you own.</td>
-                    <td>Added for comparison.</td>
-                  </tr>
                 </tbody>
               </table>
             </div>
-            <p className="sub-note">Shortlisting agent builders specifically? Our roundup of <a href="/blog/best-ai-agent-development-companies-small-business">AI agent development companies for small business</a> reviews more firms, and the <a href="/blog/how-to-hire-an-ai-agent-developer-2026">hiring guide</a> lists the questions to ask each one. Building a new product? See <a href="/blog/ai-mvp-development-cost-2026">how much an AI MVP costs</a> to build in 2026, with US, UK and Australian figures.</p>
+            <p className="sub-note">Shortlisting agent builders specifically? Our roundup of <a href="/blog/best-ai-agent-development-companies-small-business">AI agent development companies for small business</a> reviews more firms, and the <a href="/blog/how-to-hire-an-ai-agent-developer-2026">hiring guide</a> lists the questions to ask each one. Building a new product? See <a href="/blog/ai-mvp-development-cost-2026">how much an AI MVP costs</a> to build in 2026.</p>
           </div>
         </section>
 
@@ -592,7 +600,7 @@ export default function AiDevelopmentSections() {
               <div className="faqintro">
                 <div className="eyebrow">FAQ</div>
                 <h2 className="faqHeading">AI Development Questions, Answered Directly</h2>
-                <p>{AI_DEV_FAQS.length} questions US buyers ask Google and AI assistants about AI development, most taken from Google&apos;s People Also Ask boxes, answered without hedging.</p>
+                <p>{AI_DEV_FAQS.length} questions US buyers ask about AI development, taken from Google&apos;s People Also Ask boxes and from questions buyers put to AI assistants, answered without hedging.</p>
                 <nav className="faq-catnav" aria-label="FAQ categories">
                   {AI_DEV_FAQ_CATEGORIES.map((category) => <a key={category.id} href={`#${category.id}`}>{category.label}</a>)}
                 </nav>
@@ -609,7 +617,7 @@ export default function AiDevelopmentSections() {
               <a href="/services/ai-agent-development">AI Agent Development</a>
               <a href="/services/ai-integration-services">AI Integration Services</a>
               <a href="/services/ai-consulting">AI Consulting</a>
-              <a href="/services/ai-chatbot-development">AI Chatbot Development</a>
+              <a href="/services/ai-chatbot-development">AI Chatbot Development Services</a>
               <a href="/services/ai-agent-monitoring">AI Monitoring &amp; Support</a>
               <a href={COST_GUIDE}>AI Agent Cost Guide</a>
               <a href="/blog/ai-agent-build-vs-buy-2026">Build vs Buy AI</a>

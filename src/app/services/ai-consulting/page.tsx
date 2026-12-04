@@ -5,7 +5,7 @@ import { ORG_ID, ORG_REF } from '@/data/organization';
 
 import SiteHeader from '@/components/v2/SiteHeader';
 import SiteFooter from '@/components/v2/SiteFooter';
-import AiConsultingSections, { aiConsultingBreadcrumbs, CAPABILITIES, PAGE_ONE_FIRMS } from '@/components/v2/AiConsultingSections';
+import AiConsultingSections, { aiConsultingBreadcrumbs, CAPABILITIES, FACTORYJET_FIRM, PAGE_ONE_FIRMS } from '@/components/v2/AiConsultingSections';
 import { AI_CONSULTING_FAQS } from '@/components/v2/AiConsultingFaqs';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 import { aiConsultingAlternates } from '@/data/hreflangMap';
@@ -30,9 +30,9 @@ import { aiConsultingAlternates } from '@/data/hreflangMap';
 ───────────────────────────────────────────────────────────────────────────── */
 
 const PAGE_URL = 'https://factoryjet.com/services/ai-consulting';
-const TITLE = 'AI Consulting Services & AI Implementation | FactoryJet';
+const TITLE = 'AI Consulting Services for US Small Businesses | FactoryJet';
 const DESCRIPTION =
-  'AI consulting services for US small and mid-size businesses: AI readiness assessment, implementation and automation consulting, then the build from one team.';
+  'AI consulting services for US small and mid-size businesses: a fixed-quote AI readiness assessment, a ranked roadmap, the build and support from one team.';
 const OG_IMAGE = 'https://factoryjet.com/og-default.png';
 
 export const metadata: Metadata = {
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
 
 /** Honest last-substantive-edit date. Bump only when the page content changes. */
 const PAGE_PUBLISHED = '2026-09-26';
-const PAGE_MODIFIED = '2026-10-29';
+const PAGE_MODIFIED = '2026-12-04';
 
 const webPageSchema = {
   '@context': 'https://schema.org',
@@ -95,7 +95,7 @@ const serviceSchema = {
   '@type': 'Service',
   name: 'AI Consulting Services',
   serviceType: 'AI consulting, AI strategy consulting, AI readiness assessment, AI implementation services',
-  alternateName: ['AI consulting company', 'AI consultant', 'AI strategy consulting', 'AI implementation consultant', 'AI readiness assessment'],
+  alternateName: ['AI consulting company', 'AI consulting agency', 'AI consultant', 'AI strategy consulting', 'AI implementation consultant', 'AI readiness assessment', 'Generative AI consulting'],
   description:
     'AI consulting for small and mid-size US businesses: an AI readiness assessment, a ranked use-case roadmap and a build-or-buy recommendation, followed by implementation of the chosen AI on the client\'s own systems and monthly support after launch. The client owns everything built.',
   provider: ORG_REF,
@@ -125,13 +125,16 @@ const faqSchema = {
   })),
 };
 
+// FactoryJet first (house rule), then the page-one firms in the order the table renders them.
+const COMPARED_FIRMS = [FACTORYJET_FIRM, ...PAGE_ONE_FIRMS];
+
 const firmListSchema = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'Consulting firms on Google page one for AI consulting services and AI implementation services in the US, 26 September 2026',
+  name: 'AI consulting firms compared on this page: FactoryJet, then the consulting firms on Google page one for AI consulting services and AI implementation services in the US, 26 September 2026',
   itemListOrder: 'https://schema.org/ItemListUnordered',
-  numberOfItems: PAGE_ONE_FIRMS.length,
-  itemListElement: PAGE_ONE_FIRMS.map((c, i) => ({
+  numberOfItems: COMPARED_FIRMS.length,
+  itemListElement: COMPARED_FIRMS.map((c, i) => ({
     '@type': 'ListItem',
     position: i + 1,
     item: { '@type': 'Organization', name: c.name, url: `https://${c.domain}`, description: c.offers },

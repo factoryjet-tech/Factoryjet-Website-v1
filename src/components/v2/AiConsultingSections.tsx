@@ -132,7 +132,7 @@ export const CAPABILITIES: ReadonlyArray<{ href?: string; icon: string; title: s
     body: 'Every candidate use case scored on value, effort, data fit and risk, then put in order. You get a short list of what to do first, what to do later, and what to skip.',
     tags: ['Prioritization', 'ROI model', '90-day plan'] },
   { icon: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14Zm9 16-4-4', title: 'Data & Systems Audit',
-    body: 'We open the CRM, ERP, help desk, store and shared drives the AI would rely on, and check what data exists, how clean it is, and whether each system has an API AI can use.',
+    body: 'This is where a data and AI consultant starts. We open the CRM, ERP, help desk, store and shared drives the AI would rely on, and check what data exists, how clean it is, and whether each system has an API AI can use.',
     tags: ['CRM', 'ERP', 'Help desk', 'APIs'] },
   { href: BUILD_VS_BUY, icon: 'M6 3v6a6 6 0 0 0 12 0V3M12 15v6', title: 'Build-or-Buy & Vendor Selection',
     body: 'A plain recommendation for each use case: turn on AI already inside your software, buy a proven tool, or build custom. When we recommend buying, we say so, even though we build.',
@@ -163,7 +163,7 @@ const PILLARS: ReadonlyArray<{ title: string; lead: string; items: ReadonlyArray
     ['Where an AI would run', ' and which accounts it would need'],
     ['Existing automations', ' in tools like Zapier, Make or n8n mapped'],
   ] },
-  { title: 'Process', lead: 'If nobody can write the process down, no AI can follow it.', items: [
+  { title: 'Process', lead: 'AI process planning consulting starts here. If nobody can write the process down, no AI can follow it.', items: [
     ['Repeated tasks', ' ranked by hours spent every week'],
     ['Each step written out', ', with the decisions a person makes along the way'],
     ['Exceptions', ': the cases that break the normal path, and how often'],
@@ -223,6 +223,14 @@ export const PAGE_ONE_FIRMS: ReadonlyArray<{ name: string; domain: string; posit
   { name: 'Bent Ear Technology Partners', domain: 'bent-ear-tech.com', positions: [null, 4], offers: 'AI consulting and implementation from a managed IT provider: discovery, roadmap, tool selection, rollout and training.', note: 'Based in Syracuse, NY. Pairs AI with IT and security services.' },
 ];
 
+/** FactoryJet's own row in the firm snapshot: listed first, and the first ItemList entry in page.tsx. */
+export const FACTORYJET_FIRM = {
+  name: 'FactoryJet',
+  domain: 'factoryjet.com',
+  offers: 'A readiness assessment, a ranked roadmap, the build itself and monthly support, from Bhavesh and one team.',
+  note: 'We fit small and mid-size businesses that want advice and a working build from the same people.',
+} as const;
+
 function DirectoryList({ items }: { items: ReadonlyArray<{ title: string; href: string; line: string }> }) {
   return (
     <ul className="agentdir-grid">
@@ -239,6 +247,20 @@ function DirectoryList({ items }: { items: ReadonlyArray<{ title: string; href: 
   );
 }
 
+/** Visible text always equals faq.answer word for word; the optional link wraps one span of it. */
+function renderFaqAnswer(faq: (typeof AI_CONSULTING_FAQS)[number]): ReactNode {
+  if (!faq.link) return faq.answer;
+  const at = faq.answer.indexOf(faq.link.text);
+  if (at === -1) return faq.answer;
+  return (
+    <>
+      {faq.answer.slice(0, at)}
+      <a href={faq.link.href} style={{ color: 'var(--accent-text)', textDecoration: 'underline', textUnderlineOffset: 3 }}>{faq.link.text}</a>
+      {faq.answer.slice(at + faq.link.text.length)}
+    </>
+  );
+}
+
 function AiConsultingFaqAccordion() {
   return (
     <div className="faqlist">
@@ -252,7 +274,7 @@ function AiConsultingFaqAccordion() {
                 <span className="qtext">{faq.question}</span>
                 <span className="chev" aria-hidden="true">+</span>
               </summary>
-              <p className="ans" data-faq-answer>{faq.answer}</p>
+              <p className="ans" data-faq-answer>{renderFaqAnswer(faq)}</p>
             </details>
           ))}
         </Fragment>
@@ -279,7 +301,7 @@ export default function AiConsultingSections() {
           <div className="wrap hero-grid">
             <div className="hero-copy">
               <div className="eyebrow">AI Consulting · United States · Service Specification</div>
-              <h1>AI Consulting Services That End in <span className="hero-emphasis">Working AI, Not a Deck</span></h1>
+              <h1>AI consulting services for small and mid-size US businesses</h1>
               <p className="lead" data-speakable>FactoryJet is an AI consulting company for small and mid-size US businesses. We start with an AI readiness assessment, rank the use cases worth doing, then build, implement and support the AI ourselves. You own every line of it.</p>
               <HeroInlineForm source="us_ai_consulting_hero" region="us" submitLabel="Book an AI readiness call" />
               <p className="hero-proof">Fixed price per phase, quoted in writing after a short call. Where the project allows, you see a working draft on your own data before you sign.</p>
@@ -340,10 +362,10 @@ export default function AiConsultingSections() {
 
         <div className="ledger">
           <div className="wrap">
-            <div className="ledgercell"><div className="k">Founded</div><div className="v"><strong className="ledger-number">2014</strong></div></div>
+            <div className="ledgercell"><div className="k">Delivery</div><div className="v"><strong className="ledger-number">97%</strong>of projects delivered on time or early.</div></div>
             <div className="ledgercell"><div className="k">Where we start</div><div className="v">An AI readiness assessment with a fixed scope and a fixed quote, before any build.</div></div>
             <div className="ledgercell"><div className="k">Ownership</div><div className="v">Code, prompts, workflows and every AI account set up in your name.</div></div>
-            <div className="ledgercell"><div className="k">Track record</div><div className="v"><strong className="ledger-number">500+</strong>businesses served across web, commerce, and AI work.</div></div>
+            <div className="ledgercell"><div className="k">Track record</div><div className="v"><strong className="ledger-number">500+</strong>projects since 2014 across web, commerce and AI work.</div></div>
           </div>
         </div>
 
@@ -351,7 +373,7 @@ export default function AiConsultingSections() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">§ Key Facts</div>
-              <h2>What AI Consulting Services Are, and What an AI Consulting Company Does</h2>
+              <h2>What AI consulting services are, and what an artificial intelligence consulting company does</h2>
             </div>
             <div className="factswrap">
               <div className="factlist">
@@ -366,8 +388,8 @@ export default function AiConsultingSections() {
                 <div className="fact"><div className="sec">§03</div><p><span className="stat">Only about 17% to 20% of US businesses used AI in their operations between December 2025 and May 2026.</span> Use rises with size: 37% of firms with at least 250 employees reported using AI, against less than 20% of firms with four or fewer employees. There is still room to get ahead. <a href={CENSUS} target="_blank" rel="noopener">U.S. Census Bureau, 2026 ↗</a></p></div>
                 <div className="fact"><div className="sec">§04</div><p><span className="stat">About 95% of the generative AI pilots in an MIT study had no measurable effect on profit.</span> The researchers blamed poor fit with real work, not weak models. Buying from specialist vendors and working with partners succeeded about 67% of the time, against roughly one third for solo internal builds. <a href={FORTUNE_MIT} target="_blank" rel="noopener">MIT NANDA via Fortune, 2025 ↗</a></p></div>
                 <div className="fact"><div className="sec">§05</div><p><span className="stat">BCG puts only about 10% of the value of an AI transformation in the AI application itself.</span> Another 20% comes from data and technology, and 70% from workflow redesign, culture, governance and how people work with the AI. That is why our assessment spends most of its time on process and people. <a href={BCG} target="_blank" rel="noopener">BCG ↗</a></p></div>
-                <div className="fact"><div className="sec">§06</div><p>For risk, we use the NIST AI Risk Management Framework, a free, voluntary US framework released in January 2023, as the checklist for approvals, logging and data handling. It scales down well for small and mid-size businesses. <a href={NIST} target="_blank" rel="noopener">NIST ↗</a></p></div>
-                <div className="fact"><div className="sec">§07</div><p>FactoryJet is an AI consulting company that also builds. Bhavesh, our founder, and the team run your engagement from the first assessment call to support after launch. We also build ecommerce stores, websites and AI search programs, so a use case that touches your store or your site does not wait on another vendor.</p></div>
+                <div className="fact"><div className="sec">§06</div><p>For risk, we use the NIST AI Risk Management Framework, a free, voluntary US framework released in January 2023, as the checklist for approvals, logging and data handling. It scales down well for small and mid-size businesses, and it is the core of our responsible AI consulting work. <a href={NIST} target="_blank" rel="noopener">NIST ↗</a></p></div>
+                <div className="fact"><div className="sec">§07</div><p>FactoryJet is an AI consulting agency that also builds. Bhavesh, our founder, and the team run your engagement from the first assessment call to support after launch. We also build ecommerce stores, websites and AI search programs, so a use case that touches your store or your site does not wait on another vendor.</p></div>
               </div>
               <VisualSlot className="factphoto" slot="facts-workshop" kind="photo" ratio="3:2" subject="Two FactoryJet consultants and the owner of a US distribution business at a conference table in a bright office, reviewing a printed process map with sticky notes; a laptop on the table faces the people using it; natural light, no readable text, no logos" />
             </div>
@@ -378,7 +400,7 @@ export default function AiConsultingSections() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Compare</div>
-              <h2>AI Consulting vs. AI Development vs. AI Agent Development</h2>
+              <h2>AI consulting vs. AI development vs. AI agent development</h2>
             </div>
             <div className="tablewrap" tabIndex={0} role="region" aria-label="AI consulting service comparison">
               <table>
@@ -399,7 +421,8 @@ export default function AiConsultingSections() {
           <div className="definition-copy">
             <div className="eyebrow">Term</div>
             <h2 className="term">AI Readiness Assessment</h2>
-            <p>An AI readiness assessment is a short, structured check of whether a business can use AI well today. It scores five pillars: data, systems, process, people, and governance and risk. A weak pillar is not a reason to stop. It tells you what to fix first, or which use case to pick because it avoids that weakness. The output is a score per pillar, a list of gaps in priority order, and the two or three use cases you could start now. It is the entry point for every FactoryJet AI consulting engagement, and it has a fixed scope and a fixed quote.</p>
+            <p>An AI readiness assessment is a short, structured check of whether a business can use AI well today. It scores five pillars: data, systems, process, people, and governance and risk. A weak pillar is not a reason to stop. It tells you what to fix first, or which use case to pick because it avoids that weakness. The output is a score per pillar, a list of gaps in priority order, and the two or three use cases you could start now. It is the entry point for every FactoryJet AI consulting engagement. Our AI readiness assessments have a fixed scope and a fixed quote.</p>
+            <p style={{ marginTop: 16 }}>Free AI readiness assessment tools, such as the self-assessment Centric Consulting offers, are a fair first step. Our AI readiness assessment services go further: we open your systems and interview the people who do the work.</p>
           </div>
         </section>
 
@@ -407,7 +430,7 @@ export default function AiConsultingSections() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Capabilities</div>
-              <h2>AI Consulting Services We Deliver</h2>
+              <h2>From AI strategy consulting to AI implementation services</h2>
             </div>
             <div className="capgrid">
               {CAPABILITIES.map((cap, i) => {
@@ -433,7 +456,7 @@ export default function AiConsultingSections() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Readiness Assessment</div>
-              <h2>What the AI Readiness Assessment Checks, Pillar by Pillar</h2>
+              <h2>What the AI readiness assessment checks, pillar by pillar</h2>
               <p>Five pillars, 30 specific checks. If an AI consultant cannot tell you what they will look at before they start, you are paying for a conversation, not an assessment.</p>
             </div>
             {PILLARS.map((group, i) => (
@@ -449,7 +472,7 @@ export default function AiConsultingSections() {
                 </ul>
               </div>
             ))}
-            <p className="chg-note">The pillar split follows the way most readiness frameworks describe the problem. The risk checks follow the <a href={NIST} target="_blank" rel="noopener">NIST AI Risk Management Framework ↗</a>, and the weight we put on people and process follows <a href={BCG} target="_blank" rel="noopener">BCG&apos;s 10/20/70 finding ↗</a>. You keep the full assessment, whether or not we build anything next.</p>
+            <p className="chg-note">The pillar split follows the way most AI readiness assessment frameworks describe the problem. The risk checks follow the <a href={NIST} target="_blank" rel="noopener">NIST AI Risk Management Framework ↗</a>, and the weight we put on people and process follows <a href={BCG} target="_blank" rel="noopener">BCG&apos;s 10/20/70 finding ↗</a>. You keep the full assessment, whether or not we build anything next.</p>
           </div>
         </section>
 
@@ -457,7 +480,7 @@ export default function AiConsultingSections() {
           <div className="wrap midcta-inner">
             <div>
               <div className="eyebrow">Next Step</div>
-              <h2 id="midcta-heading">Find Out Where AI Pays Off in Your Business First</h2>
+              <h2 id="midcta-heading">Find out where AI pays off in your business first</h2>
               <p>Book a short call. Bhavesh or a senior team member will ask about your systems and your most repeated work, then tell you whether an assessment is worth it for you. Sometimes the honest answer is to turn on AI you already pay for.</p>
             </div>
             <div className="ctas">
@@ -470,8 +493,8 @@ export default function AiConsultingSections() {
         <section className="section platforms" id="use-cases">
           <div className="wrap">
             <div className="section-head plat-head">
-              <div><div className="eyebrow">Use Cases</div><h2>Where AI Pays Off First for Small and Mid-Size Businesses</h2></div>
-              <p>MIT found the biggest AI returns in back-office work, even though more than half of generative AI budgets go to sales and marketing tools. Our roadmaps usually land on one of these six first projects. Each has its own page with the full build scope.</p>
+              <div><div className="eyebrow">Use Cases</div><h2>Where AI consulting for small businesses pays off first</h2></div>
+              <p>MIT found the biggest AI returns in back-office work, even though more than half of generative AI budgets go to sales and marketing tools. Our AI consulting services for small businesses usually land on one of these six first projects. Each has its own page with the full build scope.</p>
             </div>
             <div className="platlist" role="list">
               {USE_CASES.map((row) => (
@@ -500,7 +523,7 @@ export default function AiConsultingSections() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Process</div>
-              <h2>How an AI Consulting Engagement Works</h2>
+              <h2>How an AI consulting engagement works</h2>
             </div>
             <div className="timeline">
               <div className="tnode"><div className="idx">01</div><h3>Discovery call</h3><p>A short call about your systems, your most repeated work, and what you have tried. If AI is not the answer yet, we say so.</p></div>
@@ -520,18 +543,18 @@ export default function AiConsultingSections() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Choose a Firm</div>
-              <h2>Types of AI Consulting Firms, and Who Each One Suits</h2>
+              <h2>Types of AI consulting firms, and who each one suits</h2>
               <p>Every kind of firm below does good work for the right client. The mistake is hiring a firm built for a different size of business than yours.</p>
             </div>
             <div className="tablewrap" tabIndex={0} role="region" aria-label="Types of AI consulting firms comparison">
               <table>
                 <thead><tr><th>Type of firm</th><th>Best for</th><th>What you usually get</th><th>Watch for</th></tr></thead>
                 <tbody>
+                  <tr className="us"><th>FactoryJet<br /><span className="mono tableSubLabel tableSubLabelAccent">Advise, build, support</span></th><td>Small and mid-size US businesses, especially commerce and operations-heavy ones</td><td>Readiness assessment, roadmap, the build itself and monthly support from one team</td><td>Best fit when you want the team that writes the roadmap to build it and support it</td></tr>
                   <tr><th>Big Four and strategy firms<br /><span className="mono tableSubLabel">EY, BCG and peers</span></th><td>Large enterprises with board-level AI programs</td><td>Strategy, governance, risk and change programs across many business units</td><td>Scope and team size built for enterprise budgets. Build work is often handed to another team</td></tr>
                   <tr><th>Enterprise IT consultancies<br /><span className="mono tableSubLabel">IBM Consulting, The Hackett Group</span></th><td>Big companies modernizing data platforms and ERP</td><td>Data engineering, platform work and AI at scale</td><td>Long programs. Small first projects are rarely their focus</td></tr>
                   <tr><th>Managed IT providers<br /><span className="mono tableSubLabel">Local MSPs</span></th><td>Businesses that want AI bundled with IT and security</td><td>Tool rollout, Microsoft Copilot setup, policies and training</td><td>Strong on setup, lighter on custom builds and integrations</td></tr>
-                  <tr><th>Freelance AI consultants</th><td>A single, well-defined task on a tight budget</td><td>Fast advice or a small automation</td><td>One person to rely on for support, and no team behind them when they are away</td></tr>
-                  <tr className="us"><th>FactoryJet<br /><span className="mono tableSubLabel tableSubLabelAccent">Advise, build, support</span></th><td>Small and mid-size US businesses, especially commerce and operations-heavy ones</td><td>Readiness assessment, roadmap, the build itself and monthly support from one team</td><td>Best fit when you want the team that writes the roadmap to build it and support it</td></tr>
+                  <tr><th>Freelance AI consultants<br /><span className="mono tableSubLabel">Solo AI consultant business</span></th><td>A single, well-defined task on a tight budget</td><td>Fast advice or a small automation</td><td>One person to rely on for support, and no team behind them when they are away</td></tr>
                 </tbody>
               </table>
             </div>
@@ -543,7 +566,7 @@ export default function AiConsultingSections() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Verification Log</div>
-              <h2>Four Rules We Hold Our AI Consulting To</h2>
+              <h2>Four rules we hold our AI consulting to</h2>
               <p>On this page and in every client engagement.</p>
             </div>
             <div className="ventries">
@@ -559,13 +582,19 @@ export default function AiConsultingSections() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Compare</div>
-              <h2>Who Ranks for AI Consulting Services in the US Today</h2>
-              <p>These are the consulting firms on Google&apos;s first page for ai consulting services and ai implementation services in the US, pulled from DataForSEO (desktop, English) on 26 September 2026. The number is each firm&apos;s order among the organic results. Roundups, review sites and analyst pages are left out because they are not consulting firms. Rankings move every week, so treat this as a snapshot.</p>
+              <h2>AI consulting companies compared: FactoryJet and Google&apos;s US first page</h2>
+              <p>FactoryJet sits in the first row for comparison and has no Google order in this snapshot. The rows below it are the artificial intelligence consulting firms on Google&apos;s first page for ai consulting services and ai implementation services in the US, pulled from DataForSEO (desktop, English) on 26 September 2026. The number is each firm&apos;s order among the organic results. Roundups, review sites and analyst pages are left out because they are not consulting firms. Rankings move every week, so treat this as a snapshot.</p>
             </div>
             <div className="tablewrap" tabIndex={0} role="region" aria-label="AI consulting firms search snapshot">
               <table>
                 <thead><tr><th>Firm</th><th>Google order, 26 Sep 2026</th><th>What their page offers</th><th>Also worth knowing</th></tr></thead>
                 <tbody>
+                  <tr className="us">
+                    <th>{FACTORYJET_FIRM.name}<br /><span className="mono tableSubLabel tableSubLabelAccent">This page</span></th>
+                    <td className="poscell">Added for comparison.</td>
+                    <td>{FACTORYJET_FIRM.offers}</td>
+                    <td>{FACTORYJET_FIRM.note}</td>
+                  </tr>
                   {PAGE_ONE_FIRMS.map((c) => (
                     <tr key={c.domain}>
                       <th>{c.name}<br /><span className="mono tableSubLabel">{c.domain}</span></th>
@@ -581,12 +610,6 @@ export default function AiConsultingSections() {
                       <td>{c.note}</td>
                     </tr>
                   ))}
-                  <tr className="us">
-                    <th>FactoryJet<br /><span className="mono tableSubLabel tableSubLabelAccent">This page</span></th>
-                    <td className="poscell">Added for comparison.</td>
-                    <td>A readiness assessment, a ranked roadmap, the build itself and monthly support, from Bhavesh and one team.</td>
-                    <td>We fit small and mid-size businesses that want advice and a working build from the same people.</td>
-                  </tr>
                 </tbody>
               </table>
             </div>
@@ -598,7 +621,7 @@ export default function AiConsultingSections() {
             <div className="faqwrap">
               <div className="faqintro">
                 <div className="eyebrow">FAQ</div>
-                <h2 className="faqHeading">AI Consulting Questions, Answered Directly</h2>
+                <h2 className="faqHeading">AI consulting questions, answered directly</h2>
                 <p>{AI_CONSULTING_FAQS.length} real questions US buyers ask Google and AI assistants about AI consulting, most taken word for word from Google&apos;s People Also Ask boxes. For prices, see our <a className="inline-link" href={COST_GUIDE}>AI agent cost guide</a>.</p>
                 <nav className="faq-catnav" aria-label="FAQ categories">
                   {AI_CONSULTING_FAQ_CATEGORIES.map((category) => <a key={category.id} href={`#${category.id}`}>{category.label}</a>)}
@@ -634,7 +657,7 @@ export default function AiConsultingSections() {
         <section className="finalcta" id="finalcta">
           <div className="wrap">
             <div>
-              <h2>Get an Honest Answer on Where AI Fits</h2>
+              <h2>Get an honest answer on where AI fits</h2>
               <p>Tell us what your team spends the most time on. We will tell you whether AI can take part of it, what it would take, and whether you need us at all. Fixed quote before any work starts.</p>
             </div>
             <div className="ctas">
