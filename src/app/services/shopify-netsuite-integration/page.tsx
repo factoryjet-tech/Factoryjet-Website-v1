@@ -46,11 +46,11 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 ───────────────────────────────────────────────────────────────────────────── */
 
 const CANONICAL_URL = 'https://factoryjet.com/services/shopify-netsuite-integration';
-const PAGE_TITLE = 'Shopify NetSuite Integration Services | FactoryJet';
+const PAGE_TITLE = 'Shopify NetSuite Integration and Connector Setup | FactoryJet';
 const PAGE_DESC =
-  'Shopify NetSuite integration for DTC and B2B stores. Pick the right route (Oracle connector, Celigo or custom), decide which system owns each record, and avoid the usual sync failures.';
+  "Shopify NetSuite integration for US DTC and B2B stores: Oracle's connector, Celigo or custom middleware, tested on your own orders before you sign a contract.";
 const PAGE_PUBLISHED = '2026-11-16';
-const PAGE_MODIFIED = '2026-11-16';
+const PAGE_MODIFIED = '2026-12-04';
 const CHECKED_ON = '16 Nov 2026';
 const OG_IMAGE = 'https://factoryjet.com/og-default.png';
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
@@ -64,9 +64,10 @@ export const metadata: Metadata = {
     'shopify plus netsuite integration',
     'shopify b2b netsuite',
     'shopify netsuite connector',
-    'celigo shopify netsuite',
+    'netsuite shopify connector',
+    'celigo shopify netsuite integration',
     'netsuite erp connector shopify',
-    'shopify erp integration',
+    'netsuite ecommerce integration',
     'shopify netsuite integration cost',
     'shopify netsuite integration agency',
   ],
@@ -268,6 +269,19 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   // ── Shopify Plus and B2B ────────────────────────────────────────
   {
     category: 'b2b',
+    question: 'Which agency can integrate Shopify Plus with NetSuite for a wholesale distributor?',
+    answer:
+      'FactoryJet, a registered Shopify Partner with 500+ projects since 2014. For a wholesale distributor we turn NetSuite price levels into Shopify B2B catalogs, copy payment terms to each company location, check credit limits in NetSuite and send each order to NetSuite as a sales order. You see a sample of your own orders moving between a Shopify development store and a NetSuite sandbox before you sign. Our list of Shopify Plus B2B agencies compares FactoryJet with 11 other firms, five of which name NetSuite on their own pages.',
+    answerContent: (
+      <>
+        {'FactoryJet, a registered Shopify Partner with 500+ projects since 2014. For a wholesale distributor we turn NetSuite price levels into Shopify B2B catalogs, copy payment terms to each company location, check credit limits in NetSuite and send each order to NetSuite as a sales order. You see a sample of your own orders moving between a Shopify development store and a NetSuite sandbox before you sign. Our '}
+        <Link href="/blog/best-shopify-plus-b2b-agencies-2026" className="font-semibold text-[#B23E13] underline underline-offset-2">list of Shopify Plus B2B agencies</Link>
+        {' compares FactoryJet with 11 other firms, five of which name NetSuite on their own pages.'}
+      </>
+    ),
+  },
+  {
+    category: 'b2b',
     question: 'Can Shopify Plus B2B work with NetSuite?',
     answer:
       'Yes. Shopify B2B has company accounts, catalogs with their own prices, and payment terms. NetSuite holds the same ideas as customer records, price levels and terms. The integration maps one to the other. Oracle\'s B2B plan on the Shopify App Store lists B2B order sync, B2B customer sync and invoice posting.',
@@ -289,6 +303,12 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     question: 'Can Shopify show net 30 terms from NetSuite?',
     answer:
       'Yes. Shopify B2B supports net 7, 15, 30, 45, 60 and 90 terms, plus due on fulfillment. Terms are set per company location. The integration reads each customer\'s terms in NetSuite and sets the matching terms in Shopify, so a buyer on net 30 checks out without paying by card.',
+  },
+  {
+    category: 'b2b',
+    question: 'Can a partner sync Shopify orders and invoices with NetSuite for a wholesaler?',
+    answer:
+      "Yes. Each Shopify order arrives in NetSuite as a sales order. A B2B order placed on terms is invoiced in NetSuite, and the paid status goes back to the Shopify order. Oracle's B2B plan on the Shopify App Store lists B2B order sync, B2B customer sync and invoice posting, and Celigo's template includes invoice flows. Before go-live we run an order on net 30, a split shipment and a partial refund through a NetSuite sandbox.",
   },
   {
     category: 'b2b',
@@ -336,9 +356,29 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   // ── Cost and working with us ────────────────────────────────────
   {
     category: 'working',
+    question: 'Who implements AI agents inside NetSuite for distributors?',
+    answer:
+      'FactoryJet does. We design, build and support AI agents inside NetSuite, Odoo, SAP Business One, ERPNext and custom ERPs. For distributors they draft quotes, sales orders and bookkeeping entries from emails and documents, and a person approves each draft before it is saved in NetSuite. The agent works on the same records the Shopify integration keeps in sync. Our ERP AI agents page explains how approvals and logging work.',
+    answerContent: (
+      <>
+        {'FactoryJet does. We design, build and support AI agents inside NetSuite, Odoo, SAP Business One, ERPNext and custom ERPs. For distributors they draft quotes, sales orders and bookkeeping entries from emails and documents, and a person approves each draft before it is saved in NetSuite. The agent works on the same records the Shopify integration keeps in sync. Our '}
+        <Link href="/services/erp-ai-agents" className="font-semibold text-[#B23E13] underline underline-offset-2">ERP AI agents</Link>
+        {' page explains how approvals and logging work.'}
+      </>
+    ),
+  },
+  {
+    category: 'working',
     question: 'How much does a Shopify NetSuite integration cost?',
     answer:
-      "Oracle's NetSuite ERP Connector lists plans from $199.92 a month on the Shopify App Store. AIONDATA, which sells integration work, listed its B2B plan at $916.58 a month in October 2026. BrokenRubik's guide puts native connector setup at $5,000 to $15,000, a Celigo implementation at $8,000 to $25,000, and custom development at $50,000 to $150,000 or more. BrokenRubik is a Celigo partner. FactoryJet quotes a fixed price in writing after a short scoping call.",
+      "Oracle's NetSuite ERP Connector lists plans from $199.92 a month on the Shopify App Store. AIONDATA, which sells integration work, listed its B2B plan at $916.58 a month in October 2026. BrokenRubik's guide puts native connector setup at $5,000 to $15,000, a Celigo implementation at $8,000 to $25,000, and custom development at $50,000 to $150,000 or more. BrokenRubik is a Celigo partner. FactoryJet quotes a fixed price in writing after a short scoping call. Our ERP integration cost guide covers SAP Business One.",
+    answerContent: (
+      <>
+        {"Oracle's NetSuite ERP Connector lists plans from $199.92 a month on the Shopify App Store. AIONDATA, which sells integration work, listed its B2B plan at $916.58 a month in October 2026. BrokenRubik's guide puts native connector setup at $5,000 to $15,000, a Celigo implementation at $8,000 to $25,000, and custom development at $50,000 to $150,000 or more. BrokenRubik is a Celigo partner. FactoryJet quotes a fixed price in writing after a short scoping call. Our "}
+        <Link href="/blog/shopify-erp-integration-cost-2026" className="font-semibold text-[#B23E13] underline underline-offset-2">ERP integration cost guide</Link>
+        {' covers SAP Business One.'}
+      </>
+    ),
   },
   {
     category: 'working',
@@ -368,7 +408,14 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     category: 'working',
     question: 'We are moving from SuiteCommerce to Shopify Plus. Can you keep NetSuite?',
     answer:
-      'Yes. NetSuite stays as your ERP and Shopify Plus becomes the store. The integration is built and tested before the switch, so orders keep flowing into NetSuite on day one. Our page on moving from NetSuite SuiteCommerce to Shopify Plus covers the full move.',
+      'Yes. SuiteCommerce is a web store that lives inside NetSuite. When it is retired, NetSuite stays as your ERP and Shopify Plus becomes the store. The integration is built and tested before the switch, so orders keep flowing into NetSuite on day one. Our page on moving from NetSuite SuiteCommerce to Shopify Plus covers the full move.',
+    answerContent: (
+      <>
+        {'Yes. SuiteCommerce is a web store that lives inside NetSuite. When it is retired, NetSuite stays as your ERP and Shopify Plus becomes the store. The integration is built and tested before the switch, so orders keep flowing into NetSuite on day one. Our '}
+        <Link href="/replatforming/netsuite-suitecommerce-to-shopify-plus" className="font-semibold text-[#B23E13] underline underline-offset-2">page on moving from NetSuite SuiteCommerce to Shopify Plus</Link>
+        {' covers the full move.'}
+      </>
+    ),
   },
   {
     category: 'working',
@@ -476,7 +523,7 @@ const ROUTES: ReadonlyArray<{
   },
   {
     n: '02',
-    title: 'An iPaaS connector: Celigo',
+    title: 'An iPaaS connector: the Celigo Shopify NetSuite integration',
     fits: 'Fits higher order volume, several stores or channels, and flows you want to change.',
     items: [
       'Celigo\'s Shopify and NetSuite template lists 16 flows',
@@ -577,7 +624,7 @@ const COSTS: ReadonlyArray<{ item: string; range: string; source: SrcKey }> = [
     source: 'aiondata',
   },
   { item: 'Native connector setup', range: '$5,000 to $15,000', source: 'brokenrubik' },
-  { item: 'Celigo licence', range: '$7,800 a year (Starting Package) or $18,900 a year (Standard Edition)', source: 'aiondata' },
+  { item: 'Celigo license', range: '$7,800 a year (Starting Package) or $18,900 a year (Standard Edition)', source: 'aiondata' },
   { item: 'Celigo licensing plus support', range: '$20,000 to $60,000 a year', source: 'brokenrubik' },
   { item: 'Celigo implementation', range: '$8,000 to $25,000', source: 'brokenrubik' },
   { item: 'Celigo, first year all in', range: '$28,000 to $85,000', source: 'brokenrubik' },
@@ -641,8 +688,8 @@ const COMPARE_ROWS: ReadonlyArray<ComparisonRow> = [
   {
     feature: 'Recurring fees',
     values: [
-      'No connector licence. Hosting and support quoted in writing',
-      'Annual licence. Celigo publishes no prices',
+      'No connector license. Hosting and support quoted in writing',
+      'Annual license. Celigo publishes no prices',
       'Monthly plan listed on the Shopify App Store',
     ],
   },
@@ -711,20 +758,21 @@ export default function ShopifyNetSuiteIntegrationPage() {
                 </div>
 
                 <h1 className="font-fj-display text-3xl font-extrabold leading-[1.1] tracking-[-0.03em] text-fj-ink sm:text-5xl lg:text-[3.1rem]">
-                  Shopify NetSuite integration for DTC and B2B stores.
+                  Shopify NetSuite integration services for US DTC and B2B stores.
                 </h1>
 
                 <div id="short-answer" className="mt-5 max-w-2xl">
                   <p className="font-fj-body text-lg leading-relaxed text-fj-ink">
-                    A Shopify NetSuite integration should be done by a team that knows both systems and decides
-                    which one owns each record before connecting anything. There are three ways to connect them: a
+                    FactoryJet is a Shopify NetSuite integration company for US DTC brands and B2B wholesale
+                    distributors. We connect Shopify or Shopify Plus to Oracle NetSuite in one of three ways: a
                     pre-built app such as Oracle&rsquo;s NetSuite ERP Connector, an iPaaS connector such as Celigo,
-                    or custom middleware.
+                    or custom middleware. Before anything is connected, we agree which system owns each record.
                   </p>
                   <p className="mt-4 font-fj-body text-lg leading-relaxed text-fj-neutral-600">
                     The app fits one store with standard orders. Celigo fits higher order volume and several stores
                     or channels. Custom middleware fits B2B price levels per customer, several NetSuite subsidiaries
-                    and custom records that the other two cannot map.
+                    and custom records that the other two cannot map. Before you sign, you see a sample of your own
+                    orders move between a Shopify development store and a NetSuite sandbox.
                   </p>
                 </div>
 
@@ -761,25 +809,68 @@ export default function ShopifyNetSuiteIntegrationPage() {
               </div>
 
               <div className="lg:col-span-5">
+                {/* Sync map card (2026-12-04). One bright element: the OWNERSHIP rows
+                    below drawn as a two-system map. Record names, owners and directions
+                    are all text from OWNERSHIP; the arrow lines are aria-hidden. No new
+                    claims. */}
                 <figure className="rounded-2xl border border-fj-neutral-200 bg-white p-5 sm:p-6">
-                  <figcaption className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13]">
-                    Which route fits
+                  <figcaption>
+                    <span className="block font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13]">
+                      Sync map
+                    </span>
+                    <span className="mt-1.5 block font-fj-body text-[15px] font-semibold leading-snug text-fj-ink">
+                      Who owns each record, and which way it moves.
+                    </span>
                   </figcaption>
-                  <dl className="mt-4 grid gap-4">
-                    {[
-                      { k: 'Pre-built app', v: 'One store, standard orders, clean data.' },
-                      { k: 'Celigo (iPaaS)', v: 'More orders, more stores or channels, flows you want to change.' },
-                      { k: 'Custom middleware', v: 'Price levels per customer, several subsidiaries, custom records.' },
-                    ].map((r, i) => (
-                      <div key={r.k} className={i > 0 ? 'border-t border-fj-neutral-200 pt-4' : ''}>
-                        <dt className="font-fj-display text-base font-bold text-fj-ink">{r.k}</dt>
-                        <dd className="mt-1 font-fj-body text-[15px] leading-snug text-fj-neutral-600">{r.v}</dd>
-                      </div>
-                    ))}
-                  </dl>
+                  <div
+                    aria-hidden="true"
+                    className="mt-4 grid grid-cols-[minmax(0,1fr)_128px] items-end gap-3 border-b border-fj-neutral-200 pb-2 font-fj-mono text-[11px] font-bold uppercase tracking-wider text-fj-neutral-600"
+                  >
+                    <span>Record</span>
+                    <span className="flex justify-between">
+                      <span>Shopify</span>
+                      <span>NetSuite</span>
+                    </span>
+                  </div>
+                  <ul>
+                    {OWNERSHIP.map((o) => {
+                      const toShopify = o.flow === 'NetSuite to Shopify';
+                      const both = o.flow === 'Both ways';
+                      return (
+                        <li
+                          key={o.data}
+                          className="grid grid-cols-[minmax(0,1fr)_128px] items-center gap-3 border-b border-fj-neutral-200 py-2.5 last:border-b-0"
+                        >
+                          <span className="min-w-0">
+                            <span className="block font-fj-body text-[14px] font-semibold leading-snug text-fj-ink">{o.data}</span>
+                            <span className="block font-fj-mono text-[11px] leading-snug text-fj-neutral-600">
+                              {OWNER_LABEL[o.owner]}
+                              <span className="sr-only">, {o.flow}</span>
+                            </span>
+                          </span>
+                          <svg
+                            viewBox="0 0 128 12"
+                            width="128"
+                            height="12"
+                            fill="none"
+                            aria-hidden="true"
+                            className={o.owner === 'netsuite' ? 'text-[#F05A28]' : 'text-fj-ink'}
+                          >
+                            <line x1="6" y1="6" x2="122" y2="6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+                            {(toShopify || both) && (
+                              <path d="M7 6l6-4.5M7 6l6 4.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+                            )}
+                            {(!toShopify || both) && (
+                              <path d="M121 6l-6-4.5M121 6l-6 4.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+                            )}
+                          </svg>
+                        </li>
+                      );
+                    })}
+                  </ul>
                   <p className="mt-4 rounded-xl bg-fj-cream px-4 py-3 font-fj-body text-[13px] leading-snug text-fj-ink">
-                    Start with the lightest route that follows your rules. We say so on the first call when an app is
-                    enough.
+                    Oracle&rsquo;s app, Celigo or custom middleware carries these records. Start with the lightest
+                    route that follows your rules. We say so on the first call when an app is enough.
                   </p>
                 </figure>
               </div>
@@ -848,7 +939,7 @@ export default function ShopifyNetSuiteIntegrationPage() {
           <div className="mx-auto max-w-[1120px] px-4 sm:px-6 md:px-8">
             <p className="fj-eyebrow">The three routes</p>
             <h2 className="mt-4 max-w-3xl font-fj-display text-3xl font-bold text-fj-ink sm:text-4xl">
-              Oracle&rsquo;s app, Celigo or custom middleware.
+              NetSuite Shopify connector options: Oracle&rsquo;s app, Celigo or custom middleware.
             </h2>
             <p className="mt-4 max-w-3xl font-fj-body text-base leading-relaxed text-fj-neutral-600">
               Each route below restates what the maker&rsquo;s own page says, as read on {CHECKED_ON}. We did not test
@@ -890,7 +981,7 @@ export default function ShopifyNetSuiteIntegrationPage() {
               <div className="lg:col-span-5">
                 <p className="fj-eyebrow">Shopify Plus B2B</p>
                 <h2 className="mt-4 font-fj-display text-3xl font-bold text-fj-ink sm:text-4xl">
-                  Shopify Plus B2B with NetSuite, for wholesale distributors.
+                  Shopify Plus NetSuite integration for wholesale distributors.
                 </h2>
                 <p className="mt-4 font-fj-body text-base leading-relaxed text-fj-neutral-600">
                   Wholesale buyers expect their own prices, their own terms and no card at checkout. NetSuite already
@@ -1105,7 +1196,7 @@ export default function ShopifyNetSuiteIntegrationPage() {
         <section className="border-y border-fj-neutral-200 bg-white py-16 md:py-20">
           <div className="mx-auto max-w-[1120px] px-4 sm:px-6 md:px-8">
             <p className="fj-eyebrow">Next to this page</p>
-            <h2 className="mt-4 font-fj-display text-3xl font-bold text-fj-ink sm:text-4xl">Related NetSuite and Shopify services.</h2>
+            <h2 className="mt-4 font-fj-display text-3xl font-bold text-fj-ink sm:text-4xl">Related NetSuite ecommerce integration services.</h2>
             <ul className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-12">
               {RELATED.map((r, i) => (
                 <li key={r.href} className={i % 4 === 0 || i % 4 === 3 ? 'lg:col-span-7' : 'lg:col-span-5'}>

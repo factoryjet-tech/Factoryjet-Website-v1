@@ -14,6 +14,8 @@
  * card on a 375 px screen it renders at about 0.95 scale and the pill text
  * stays near 9 px. A wider drawing with longer pills shrank that text to 7 px.
  *
+ * Pills read TO SHOPIFY / TO QUICKBOOKS in words (arrow glyphs removed 2026-12-04).
+ *
  * Pure server component. No client JS, no animation, no gradient, no glow.
  */
 
@@ -41,8 +43,8 @@ const ROW_GAP = 6;
 const GROUP_GAP = 10;
 
 const PILL: Record<Lead, { text: string; w: number; fill: string }> = {
-  quickbooks: { text: '→ SHOPIFY', w: 94, fill: ORANGE_TEXT },
-  shopify: { text: '→ QUICKBOOKS', w: 120, fill: INK },
+  quickbooks: { text: 'TO SHOPIFY', w: 100, fill: ORANGE_TEXT },
+  shopify: { text: 'TO QUICKBOOKS', w: 124, fill: INK },
   both: { text: 'BOTH WAYS', w: 94, fill: INK },
 };
 

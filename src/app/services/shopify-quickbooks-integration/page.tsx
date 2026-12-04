@@ -51,6 +51,11 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
    - "QuickBooks is most often the master for items, stock and prices" is how
      Bhavesh described the work on 2026-10-08. Do not harden it into a statistic.
    - Mirrors /services/shopify-checkout-customization for components and schema.
+   - 2026-12-04: H1 and hero lead name the category ("Shopify QuickBooks
+     integration services"). Six FAQs added from the Dec 2026 AI buyer-question
+     and Search Console research. The Desktop Connector setup steps and the
+     Intuit Enterprise Suite listing were read on help.shopify.com and
+     apps.shopify.com on 4 Dec 2026; those answers say so in their own words.
 
    Schema: WebPage + Service + FAQPage + BreadcrumbList. Organization is
    rendered once sitewide by src/app/layout.tsx and referenced here by @id.
@@ -61,9 +66,9 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 const CANONICAL_URL = 'https://factoryjet.com/services/shopify-quickbooks-integration';
 const PAGE_TITLE = 'Shopify QuickBooks Integration Services | FactoryJet';
 const PAGE_DESC =
-  'Shopify QuickBooks integration for Online, Desktop and Enterprise. Keep items, stock and prices in step, with orders, fees and payouts in your books.';
+  'Shopify QuickBooks integration services for QuickBooks Online, Desktop and Enterprise. Stock, prices and sales in step, with a fixed quote before work starts.';
 const PAGE_PUBLISHED = '2026-10-08';
-const PAGE_MODIFIED = '2026-11-30';
+const PAGE_MODIFIED = '2026-12-04';
 const CHECKED_ON = '8 Oct 2026';
 const OG_IMAGE = 'https://factoryjet.com/og-default.png';
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
@@ -85,6 +90,11 @@ export const metadata: Metadata = {
     'shopify quickbooks inventory integration',
     'sync inventory from quickbooks to shopify',
     'how to connect shopify to quickbooks',
+    'shopify quickbooks integration services',
+    'does shopify integrate with quickbooks',
+    'connect quickbooks to shopify',
+    'shopify quickbooks desktop connector',
+    'intuit enterprise suite shopify',
   ],
   alternates: {
     canonical: CANONICAL_URL,
@@ -257,13 +267,19 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'basics',
+    question: 'What transfers from Shopify to QuickBooks?',
+    answer:
+      "With Intuit's QuickBooks Online connector, Shopify sends sales, refunds, fees, sales tax and payouts. Each sale becomes a Sales Receipt and its fee an Expense, and wholesale orders arrive as invoices. On 4 Dec 2026 its Shopify App Store listing also named Shopify purchase orders, which become bills in QuickBooks. History goes back up to one year. Intuit's help article does not describe stock counts or prices moving from QuickBooks to Shopify, so stores that need that add a two-way app or a custom sync.",
+  },
+  {
+    category: 'basics',
     question: 'How do I connect Shopify to QuickBooks Online?',
     answer:
       "Intuit's help article lists what you need: a QuickBooks Online account, your original myshopify.com store address, your Shopify login, and permission to install apps in Shopify. You then open the Shopify Connector by QuickBooks inside QuickBooks Online and follow the prompts. Intuit says the first import takes between 10 minutes and 3 hours, depending on how many transactions there are.",
   },
   {
     category: 'basics',
-    question: 'What is the best app to integrate Shopify and QuickBooks?',
+    question: 'What is the best Shopify QuickBooks integration?',
     answer:
       "It depends on which system leads. If Shopify is where sales happen and QuickBooks only needs correct totals, Intuit's own connector is free to install and rated 4.6 out of 5 from 3,330 reviews on the Shopify App Store. If QuickBooks holds your stock and prices, look for an app that documents sending them to Shopify. MyWorks lists that on its support page.",
   },
@@ -281,9 +297,9 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'basics',
-    question: 'Does Shopify include bookkeeping?',
+    question: 'Do I need QuickBooks if I have Shopify?',
     answer:
-      'No. Shopify records your orders, your payouts and the tax it collected, and it has sales reports. It is not accounting software. It does not keep a general ledger, which is the full record of money in and out that your accountant works from. That is why stores connect Shopify to QuickBooks.',
+      'Yes, if you need proper books. Shopify records your orders, your payouts and the tax it collected, and it has sales reports. It is not accounting software. It does not keep a general ledger, which is the full record of money in and out that your accountant works from. That is why stores connect Shopify to QuickBooks.',
   },
   // ── QuickBooks versions ──────────────────────────────────────────
   {
@@ -294,9 +310,21 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'versions',
+    question: 'How do I set up the QuickBooks Desktop Connector for Shopify?',
+    answer:
+      "Shopify's help center gives three steps. First, set up your sales tax preferences in QuickBooks Desktop. Second, generate an app token in QuickBooks Desktop, under File, App Management, Manage Web Apps. Third, add that token in your Shopify admin, map your accounts, choose your sync settings and start. Shopify lists QuickBooks Desktop 2021 to 2024 as supported, and says the integration can be completed only one time, so map every account before you start.",
+  },
+  {
+    category: 'versions',
     question: 'Can Shopify connect to QuickBooks Enterprise?',
     answer:
       'Yes. Shopify lists QuickBooks Desktop Enterprise (Subscription) as compatible with the QuickBooks Desktop Connector. Third-party tools cover it as well: Webgility says it syncs Shopify with QuickBooks Online or Desktop. When Enterprise holds stock across several sites or price levels by customer, a custom sync is often the cleaner route. FactoryJet builds that kind of sync and quotes it at a fixed price in writing.',
+  },
+  {
+    category: 'versions',
+    question: 'Does Shopify integrate with Intuit Enterprise Suite?',
+    answer:
+      "Yes, through Intuit's own app. On 4 Dec 2026 the QuickBooks Online app on the Shopify App Store listed Intuit Enterprise Suite (IES) among the products it works with. The same listing says it records B2B orders as invoices and syncs Shopify purchase orders into QuickBooks as bills. Intuit's setup article cited on this page is written for QuickBooks Online, so run sample orders through a test store before live orders.",
   },
   {
     category: 'versions',
@@ -319,9 +347,21 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   // ── Stock, prices and books ──────────────────────────────────────
   {
     category: 'data',
+    question: 'How do I sync Shopify orders and inventory with QuickBooks Online?',
+    answer:
+      "Orders and inventory need different tools. For orders, Intuit's connector, free to install, brings Shopify sales, refunds, fees, taxes and payouts into QuickBooks Online. For inventory, check your plan first: Intuit lists stock tracking for QuickBooks Online Plus and Advanced. If QuickBooks holds the stock counts and Shopify has to follow, add a two-way app that documents that direction, such as MyWorks, or a custom sync. Clean your SKUs first, because the connector matches products by SKU and name.",
+  },
+  {
+    category: 'data',
     question: 'Can QuickBooks update my Shopify stock counts?',
     answer:
       "Yes, with the right tool. Intuit's own connector is documented as moving sales into QuickBooks. Sending stock counts the other way takes a two-way connector app or a custom sync. Shopify allows it: its developer documentation has a command that sets stock quantities to an exact number, and that is what a sync uses.",
+  },
+  {
+    category: 'data',
+    question: 'Why does QuickBooks Enterprise stock disagree with Shopify inventory?',
+    answer:
+      "Look for three causes first. The QuickBooks Desktop Connector syncs once a day, so a count on the store can be up to a day old. A SKU typed one way in QuickBooks and another way in Shopify becomes two items, so stock lands on the wrong one. And if staff edit stock in both systems, the next sync overwrites one of them. The fix is one master for each field and every SKU matched before the next sync.",
   },
   {
     category: 'data',
@@ -360,6 +400,21 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
       "Intuit's connector tries to match products by SKU and name with the ones already in QuickBooks Online, to avoid duplicates. A product it cannot match has to be matched or created by hand on the review screen. That is why we clean the item list before connecting anything.",
   },
   // ── Working with us ──────────────────────────────────────────────
+  {
+    category: 'working',
+    question: 'Who can connect Shopify to QuickBooks Enterprise for a wholesale distributor?',
+    answer:
+      "FactoryJet does this work. We built the Shopify store for Exaco's European Garden brand and connected it to QuickBooks Enterprise. The store and the QuickBooks link are both live. For distributors we build a custom sync when an app cannot follow your rules: several warehouses, price levels by customer, kits, or units that differ between the two systems. Each phase is quoted at a fixed price in writing, and you see it working on your own data before you sign.",
+    answerContent: (
+      <>
+        {"FactoryJet does this work. We built the Shopify store for "}
+        <Link href="/case-studies/exaco-shopify-quickbooks-enterprise" className="font-semibold text-[#B23E13] underline underline-offset-2">
+          {"Exaco's European Garden brand"}
+        </Link>
+        {" and connected it to QuickBooks Enterprise. The store and the QuickBooks link are both live. For distributors we build a custom sync when an app cannot follow your rules: several warehouses, price levels by customer, kits, or units that differ between the two systems. Each phase is quoted at a fixed price in writing, and you see it working on your own data before you sign."}
+      </>
+    ),
+  },
   {
     category: 'working',
     question: 'How much does a Shopify QuickBooks integration cost?',
@@ -503,7 +558,7 @@ const VERSIONS: ReadonlyArray<Version> = [
   {
     n: '02',
     title: 'QuickBooks Desktop Pro and Premier',
-    body: 'Desktop runs on a computer in your office, so it needs a separate connector.',
+    body: 'Desktop runs on a computer in your office, so a Shopify QuickBooks Desktop integration needs a separate connector.',
     items: [
       'The Shopify App Store lists a QuickBooks Desktop Connector made by a company called LINK, with a free plan and a paid B2B plan',
       'It is rated 1.7 out of 5 from 20 reviews',
@@ -745,7 +800,8 @@ const RELATED: ReadonlyArray<{ href: string; t: string; b: string }> = [
   { href: '/services/accounts-receivable-automation', t: 'Accounts receivable automation', b: 'An agent for payment reminders, cash application and disputes on unpaid wholesale invoices in QuickBooks.' },
   { href: '/services/ecommerce-erp-integration', t: 'Ecommerce ERP integration', b: 'The same link for NetSuite, Odoo, SAP Business One and ERPNext, on Shopify and other store platforms.' },
   { href: '/services/shopify-edi-integration', t: 'Shopify EDI integration', b: 'Purchase orders from retailers brought into Shopify as orders.' },
-  { href: '/uk/shopify-xero-integration', t: 'Shopify Xero integration for UK sellers', b: 'The same job for UK stores that keep their books in Xero.' },
+  { href: '/services/shopify-xero-integration', t: 'Shopify Xero integration', b: 'The same job for stores that keep their books in Xero.' },
+  { href: '/services/shopify-netsuite-integration', t: 'Shopify NetSuite integration', b: 'The next step for stores that outgrow QuickBooks.' },
   { href: '/services/ai-inventory-management-agents', t: 'AI agents for stock and reordering', b: 'Agents that flag low stock and draft purchase orders for approval.' },
 ];
 
@@ -803,17 +859,18 @@ export default function ShopifyQuickBooksIntegrationPage() {
                   </span>
                 </div>
 
-                <h1 className="font-fj-display text-4xl font-bold leading-[1.08] tracking-[-0.02em] text-fj-ink sm:text-5xl lg:text-[3.2rem]">
-                  Shopify QuickBooks integration that keeps stock, prices and books in step.
+                <h1 className="font-fj-display text-4xl font-extrabold leading-[1.08] tracking-[-0.03em] text-fj-ink sm:text-5xl lg:text-[3.2rem]">
+                  Shopify QuickBooks integration services for US businesses.
                 </h1>
 
                 <p className={`${styles.heroLead} mt-5 max-w-2xl font-fj-body text-lg leading-relaxed text-fj-neutral-600`}>
-                  We connect Shopify to QuickBooks Online, Desktop or Enterprise.
+                  FactoryJet is a Shopify QuickBooks integration company for US businesses that sell stock. We
+                  connect Shopify to QuickBooks Online, Desktop or Enterprise.
                 </p>
 
                 <p className={`${styles.heroDetails} mt-5 max-w-2xl font-fj-body text-lg leading-relaxed text-fj-neutral-600`}> If QuickBooks holds your stock and
-                  prices, we make Shopify follow it, and every sale flows back into your books. You get a fixed quote
-                  in writing before work starts.
+                  prices, we make Shopify follow it, and every sale flows back into your books, so stock, prices and
+                  books stay in step. You get a fixed quote in writing before work starts.
                 </p>
 
                 <div className={`${styles.heroForm} mt-6`}>
@@ -954,8 +1011,8 @@ export default function ShopifyQuickBooksIntegrationPage() {
             </h2>
             <p className="mt-4 max-w-3xl font-fj-body text-base leading-relaxed text-fj-neutral-600">
               QuickBooks comes in two families. QuickBooks Online runs in a web browser. QuickBooks Desktop, which
-              includes Enterprise, is installed on a computer. They connect to Shopify in different ways, so the first
-              thing we ask is which one you use. If the store itself is still to be built, see{' '}
+              includes Enterprise, is installed on a computer. How to link Shopify to QuickBooks depends on the family,
+              so the first thing we ask is which one you use. If the store itself is still to be built, see{' '}
               <Link href="/services/shopify-development" className="font-semibold text-fj-ink underline underline-offset-4">
                 Shopify development
               </Link>

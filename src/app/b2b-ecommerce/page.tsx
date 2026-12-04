@@ -17,7 +17,13 @@ import { twinAlternates } from '@/data/hreflangMap';
 import '@/components/v2/PlatformPage.css';
 
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
-const PAGE_MODIFIED = '2026-11-25';
+const PAGE_MODIFIED = '2026-12-04';
+/* One title and one description, used in metadata, Open Graph, Twitter and the
+   WebPage schema (2026-12-04). "b2b ecommerce development agency" ranked 5 in
+   Search Console over the 90 days to 2 Dec 2026. */
+const PAGE_TITLE = 'B2B Ecommerce Development Agency for US Brands | FactoryJet';
+const PAGE_DESC =
+  'B2B ecommerce development agency for US manufacturers and distributors: contract pricing, net terms, quotes and ERP sync. B2B builds take 5 to 8 weeks.';
 
 /* House terms, approved wording (2026-10-16). Same terms as /services/ai-automation. */
 const HOUSE_TERMS = [
@@ -30,22 +36,21 @@ const HOUSE_TERMS = [
 ] as const;
 
 export const metadata: Metadata = {
-  title: 'B2B Ecommerce Website Development Agency | FactoryJet',
-  description:
-    'B2B ecommerce website development for brands running DTC and B2B on one system: tiered pricing, net terms, EDI, punchout and ERP integration. Free consultation.',
+  title: PAGE_TITLE,
+  description: PAGE_DESC,
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',
-    title: 'B2B Ecommerce Website Development Agency | FactoryJet',
-    description: 'B2B ecommerce website development for brands running DTC and B2B on one system, with tiered pricing, net terms, EDI, punchout, and ERP integration.',
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
     url: 'https://factoryjet.com/b2b-ecommerce',
     images: [{ url: 'https://factoryjet.com/og-default.png', width: 1200, height: 630, alt: 'FactoryJet, B2B e-commerce development agency' }],
     locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'B2B Ecommerce Website Development Agency | FactoryJet',
-    description: 'B2B ecommerce website development with tiered pricing, net terms, account hierarchies, and ERP integration.',
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
     images: ['https://factoryjet.com/og-default.png'],
   },
   alternates: {
@@ -67,10 +72,25 @@ const FAQ_CATEGORIES: ReadonlyArray<FAQCategory> = [
 const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   { category: 'basics', question: 'Which e-commerce development agency is best for brands that sell both DTC and B2B?', answer: 'Look for an agency that runs both channels on one system instead of bolting a wholesale portal onto a separate site. FactoryJet builds one storefront with a public retail side and a gated trade-account side, sharing the same catalog and inventory, so a brand selling direct to shoppers and to wholesale accounts does not have to maintain two systems or two sources of truth.' },
   { category: 'basics', question: 'What is B2B ecommerce?', answer: 'B2B ecommerce is selling to other businesses online, with the rules trade buyers expect: account-specific pricing, net terms, approvals, and fast reordering. We build the storefront and the system underneath it so your buyers self-serve instead of ordering by email and phone.' },
-  { category: 'basics', question: 'What is the difference between B2B and DTC ecommerce?', answer: 'A DTC site sells to consumers at one price. A B2B site adds logins for trade accounts, tiered or contract pricing, net terms, quotes and approvals, account hierarchies, and gated catalogs. We can run both on one unified system.' },
-  { category: 'basics', question: 'What are some examples of B2B ecommerce?', answer: 'A manufacturer letting distributors place and reorder online; a wholesaler giving each trade account its own price list and net terms; a brand running a DTC store and a gated B2B portal on the same catalog; a distributor with quote-and-approve workflows for large orders. We build all of these.' },
+  { category: 'basics', question: 'B2B vs B2C ecommerce: what is the difference?', answer: 'A B2C site (also called DTC, direct to consumer) sells to shoppers at one public price. A B2B site adds logins for trade accounts, tiered or contract pricing, net terms, quotes and approvals, account hierarchies, and gated catalogs. We can run both on one unified system.' },
+  { category: 'basics', question: 'What are some B2B ecommerce examples?', answer: 'A manufacturer letting distributors place and reorder online; a wholesaler giving each trade account its own price list and net terms; a brand running a DTC store and a gated B2B portal on the same catalog; a distributor with quote-and-approve workflows for large orders. These are the B2B ecommerce sites we build.' },
   { category: 'basics', question: 'How do you scope and price B2B ecommerce projects?', answer: 'We scope each engagement on integration depth, catalog complexity, and custom trade workflows. We send a fixed milestone proposal before any work starts, ensuring total cost transparency without hourly billing surprises.' },
-  { category: 'basics', question: 'Who else builds B2B ecommerce platforms?', answer: 'Specialist B2B platform vendors such as OroCommerce and Virto Commerce sell software built for distribution. Large generalist agencies take on B2B builds alongside DTC work. We build on Shopify Plus, Adobe Commerce, BigCommerce, or our own Commerceflo and focus on the ERP-integrated end of B2B.' },
+  { category: 'basics', question: 'Who else builds B2B ecommerce platforms?', answer: 'Specialist B2B ecommerce software vendors such as OroCommerce and Virto Commerce sell software built for distribution. Large generalist agencies take on B2B builds alongside DTC work. We build on Shopify Plus, Adobe Commerce, BigCommerce, or our own Commerceflo and focus on the ERP-integrated end of B2B.' },
+  {
+    category: 'basics',
+    question: 'What are the best ecommerce agencies for wholesale and distribution?',
+    answer:
+      'FactoryJet builds B2B ecommerce for US wholesalers and distributors: contract pricing, net terms, quotes, reordering and ERP sync, as one project with one team. Our list of the best ecommerce development agencies in the USA compares FactoryJet with 7 other agencies, including The B2B eCommerce Agency (Groove Commerce), which works only on B2B. If you have chosen BigCommerce, our list of BigCommerce B2B agencies compares FactoryJet with 10 other firms.',
+    answerContent: (
+      <>
+        {'FactoryJet builds B2B ecommerce for US wholesalers and distributors: contract pricing, net terms, quotes, reordering and ERP sync, as one project with one team. Our '}
+        <Link href="/blog/best-ecommerce-development-agencies-usa" style={{ color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>list of the best ecommerce development agencies in the USA</Link>
+        {' compares FactoryJet with 7 other agencies, including The B2B eCommerce Agency (Groove Commerce), which works only on B2B. If you have chosen BigCommerce, our '}
+        <Link href="/blog/best-bigcommerce-b2b-agencies-2026" style={{ color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>list of BigCommerce B2B agencies</Link>
+        {' compares FactoryJet with 10 other firms.'}
+      </>
+    ),
+  },
   { category: 'basics', question: 'What are the benefits of B2B ecommerce?', answer: 'Self-service ordering your buyers prefer, fewer manual errors, faster reorders, larger average orders, and hours back for your sales team. One system replaces the email-and-phone process that slows everyone down.' },
   { category: 'basics', question: 'How big is the B2B ecommerce market?', answer: 'US B2B ecommerce sales across sites, password-protected portals, and apps reached roughly $2.3 trillion in 2023, growing 17% year over year, according to Digital Commerce 360.' },
   { category: 'basics', question: 'Can DTC and B2B run on one site with different pricing?', answer: 'Yes. We build one storefront that serves retail shoppers and gives trade buyers their own login with tiered or contract pricing, net terms, and reordering, on one catalog and one inventory.' },
@@ -83,18 +103,59 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   { category: 'features', question: 'Can you integrate our ERP, PIM, POS, and marketplaces?', answer: 'Yes. We connect your ERP, PIM, POS, 3PL, and marketplaces into one order and inventory layer so pricing, stock, and orders stay in sync instead of living in separate systems.' },
   { category: 'features', question: 'Can you build a dealer or distributor portal?', answer: 'Yes. We build dealer, distributor, and wholesale portals with per-account pricing, order history, reordering, quote requests, and net terms, integrated with your ERP.' },
   { category: 'features', question: 'Can my sales reps place orders for accounts?', answer: 'Yes. We build order-on-behalf tools, account dashboards, and quoting so your reps work in the same system your buyers do, with full visibility of pricing and history.' },
-  { category: 'wholesale', question: 'What is a wholesale ecommerce platform?', answer: 'A wholesale ecommerce platform is a B2B store built for trade buyers rather than consumers. It holds wholesale pricing behind a login, enforces minimum order quantities and case or pallet units, gives each account its own catalogue and price list, offers net terms and on-account checkout, and makes reordering forty SKUs a one-click job.' },
-  { category: 'wholesale', question: 'What is the best B2B wholesale platform?', answer: 'It depends on catalogue size and trade complexity. Shopify Plus handles most wholesale operations cleanly and runs DTC on the same store. Adobe Commerce fits the largest catalogues and deep native B2B. BigCommerce sits well in the mid-market.' },
+  {
+    category: 'features',
+    question: 'Which agencies build B2B portals with quoting, net terms and punchout ordering?',
+    answer:
+      'FactoryJet builds B2B portals with request-for-quote and approval workflows, net terms with credit limits read from your ERP, account hierarchies, one-click reordering, and cXML or OCI punchout for buyers inside Coupa, SAP Ariba, Jaggaer or Oracle procurement. We build punchout on top of the store you already run, and EDI orders (850 purchase orders through 810 invoices) land in the same order flow. Our punchout catalog development page covers the procurement side, and our Shopify EDI integration page explains each EDI document.',
+    answerContent: (
+      <>
+        {'FactoryJet builds B2B portals with request-for-quote and approval workflows, net terms with credit limits read from your ERP, account hierarchies, one-click reordering, and cXML or OCI punchout for buyers inside Coupa, SAP Ariba, Jaggaer or Oracle procurement. We build punchout on top of the store you already run, and EDI orders (850 purchase orders through 810 invoices) land in the same order flow. Our '}
+        <Link href="/b2b-ecommerce/punchout-catalog" style={{ color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>punchout catalog development</Link>
+        {' page covers the procurement side, and our '}
+        <Link href="/services/shopify-edi-integration" style={{ color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>Shopify EDI integration</Link>
+        {' page explains each EDI document.'}
+      </>
+    ),
+  },
+  {
+    category: 'wholesale',
+    question: 'Which agency can build a B2B wholesale portal on Shopify Plus?',
+    answer:
+      "FactoryJet builds B2B wholesale portals on Shopify Plus with Shopify's own B2B features: company accounts with locations and buyers, a catalog with each account's prices, volume pricing, payment terms such as net 30, and quick reorder, all synced with your ERP. Retail and wholesale can run on one store with one catalog and one inventory. Our Shopify Plus B2B page covers the build step by step.",
+    answerContent: (
+      <>
+        {"FactoryJet builds B2B wholesale portals on Shopify Plus with Shopify's own B2B features: company accounts with locations and buyers, a catalog with each account's prices, volume pricing, payment terms such as net 30, and quick reorder, all synced with your ERP. Retail and wholesale can run on one store with one catalog and one inventory. Our "}
+        <Link href="/services/shopify-plus-b2b" style={{ color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>Shopify Plus B2B page</Link>
+        {' covers the build step by step.'}
+      </>
+    ),
+  },
+  { category: 'wholesale', question: 'What is a wholesale ecommerce platform?', answer: 'A wholesale ecommerce platform is a B2B store built for trade buyers rather than consumers. It holds wholesale pricing behind a login, enforces minimum order quantities and case or pallet units, gives each account its own catalog and price list, offers net terms and on-account checkout, and makes reordering forty SKUs a one-click job.' },
+  { category: 'wholesale', question: 'What is the best B2B wholesale platform?', answer: 'It depends on catalog size and trade complexity. Shopify Plus handles most wholesale operations cleanly and runs DTC on the same store. Adobe Commerce fits the largest catalogs and deep native B2B. BigCommerce sits well in the mid-market.' },
+  {
+    category: 'wholesale',
+    question: 'Which B2B ecommerce platforms handle contract pricing and custom catalogs for a wholesale business?',
+    answer:
+      "Shopify Plus, Adobe Commerce and BigCommerce all handle it natively. Shopify Plus uses company accounts with price lists and net terms. Adobe Commerce uses shared catalogs, company accounts and requisition lists. BigCommerce uses price lists and customer groups in its B2B Edition. For a wholesale business, the harder part is keeping those prices and each account's credit limit in step with the ERP, so we sync them from NetSuite, SAP, Dynamics 365 Business Central, Acumatica or the ERP you run. Our B2B ecommerce platform guide compares seven platforms.",
+    answerContent: (
+      <>
+        {"Shopify Plus, Adobe Commerce and BigCommerce all handle it natively. Shopify Plus uses company accounts with price lists and net terms. Adobe Commerce uses shared catalogs, company accounts and requisition lists. BigCommerce uses price lists and customer groups in its B2B Edition. For a wholesale business, the harder part is keeping those prices and each account's credit limit in step with the ERP, so we sync them from NetSuite, SAP, Dynamics 365 Business Central, Acumatica or the ERP you run. Our "}
+        <Link href="/blog/best-b2b-ecommerce-platform-manufacturers-distributors-2026" style={{ color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>B2B ecommerce platform guide</Link>
+        {' compares seven platforms.'}
+      </>
+    ),
+  },
   { category: 'wholesale', question: 'Can you build a B2B ecommerce site for manufacturers?', answer: 'Yes. Manufacturer builds usually mean dealer and distributor portals: per-account pricing, spec sheets and technical attributes, configurable or made-to-order products, warranty registration, and reordering, all synced to the ERP that holds your part master.' },
-  { category: 'wholesale', question: 'Can you build B2B ecommerce for distributors?', answer: 'Yes. Distributor builds centre on large attribute-heavy catalogues, parametric and compatibility search, customer-specific assortments, contract pricing, bulk order pads, and tight inventory accuracy across multiple warehouses.' },
-  { category: 'wholesale', question: 'What is multi-channel commerce for B2B?', answer: 'Multi-channel commerce means every route an order can arrive by writes to one system. A self-service portal, EDI from national accounts, punchout from procurement platforms, rep-written orders, marketplaces, and retail or POS all share the same catalogue, pricing rules, and inventory pool.' },
-  { category: 'wholesale', question: 'Do you support EDI and punchout?', answer: 'Yes. We implement EDI 850 purchase orders, 855 acknowledgements, 856 advance ship notices, and 810 invoices, and cXML or OCI punchout so buyers inside Coupa, Ariba, Jaggaer, or Oracle procurement can shop your catalogue and return an approved requisition.' },
+  { category: 'wholesale', question: 'Can you build B2B ecommerce for distributors?', answer: 'Yes. Distributor builds center on large attribute-heavy catalogs, parametric and compatibility search, customer-specific assortments, contract pricing, bulk order pads, and tight inventory accuracy across multiple warehouses.' },
+  { category: 'wholesale', question: 'What is multi-channel commerce for B2B?', answer: 'Multi-channel commerce means every route an order can arrive by writes to one system. A self-service portal, EDI from national accounts, punchout from procurement platforms, rep-written orders, marketplaces, and retail or POS all share the same catalog, pricing rules, and inventory pool.' },
+  { category: 'wholesale', question: 'Do you support EDI and punchout?', answer: 'Yes. We implement EDI 850 purchase orders, 855 acknowledgements, 856 advance ship notices, and 810 invoices, and cXML or OCI punchout so buyers inside Coupa, Ariba, Jaggaer, or Oracle procurement can shop your catalog and return an approved requisition.' },
   { category: 'integrations', question: 'Which ERPs do you integrate with?', answer: 'NetSuite, SAP S/4HANA and Business One, Microsoft Dynamics 365 Business Central, Sage Intacct and X3, Acumatica, Epicor Kinetic and Prophet 21, Infor, QuickBooks Enterprise, and Odoo.' },
   { category: 'integrations', question: 'What data actually syncs between the store and the ERP?', answer: 'Customers and account hierarchies, contract and tiered price lists, credit limits and payment terms, inventory by location, orders, invoices, and shipment status.' },
   { category: 'integrations', question: 'Can you connect NetSuite or SAP to Shopify Plus?', answer: 'Yes, both are common builds. NetSuite to Shopify Plus typically syncs items, customers, price levels, inventory, and sales orders. SAP Business One and S/4HANA work the same way through their APIs.' },
   { category: 'integrations', question: 'How do you handle credit limits and net terms against the ERP?', answer: 'The store reads the account credit limit and open balance from the ERP at checkout. If the account is within limit and current, on-account checkout with net terms is offered. If it is over limit or past due, we hold the order for approval.' },
   { category: 'working', question: 'Can you migrate our existing B2B store without losing SEO?', answer: 'Yes. We handle replatforming and data migration, including products, customers, orders, and B2B pricing, with 301 redirects and a cutover plan that protects your rankings and uptime.' },
-  { category: 'working', question: 'How long does a B2B ecommerce build take?', answer: 'Most B2B builds and migrations run from a few weeks to a few months, depending on catalog complexity, custom pricing rules, and ERP integration. You get a phased timeline with milestones after scoping.' },
+  { category: 'working', question: 'How long does a B2B ecommerce build take?', answer: 'Most B2B builds and migrations take 5 to 8 weeks. A full replatform or a headless build takes 8 to 14 weeks. Catalog size, custom pricing rules and ERP integration decide where you land in that range. You get a phased timeline with milestones after scoping.' },
   { category: 'working', question: 'Do you work with US B2B brands?', answer: 'Yes, most of the brands we work with are US-based, across DTC and B2B, with a decade-plus of commerce builds. You own and operate everything we build.' },
   { category: 'working', question: 'What do you need from us before the build starts?', answer: 'Your current catalog or ERP export, a list of account types and pricing rules such as tiers, contracts, and net terms, and one real example of how a buyer orders today. That is enough for us to scope accounts, pricing, and integrations before writing a proposal.' },
   { category: 'working', question: 'Who owns the code and the platform after launch?', answer: 'You do. We hand over the full codebase, admin access, and platform ownership at launch. There is no agency subscription or software rent; you run the store and pay only your own platform and hosting costs.' },
@@ -115,16 +176,12 @@ const FAQ_SCHEMA = {
 const SERVICE_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'Service',
-  serviceType: 'B2B e-commerce development',
-  name: 'B2B e-commerce development and implementation',
+  serviceType: 'B2B ecommerce website development',
+  name: 'B2B ecommerce development services',
   description:
     'B2B ecommerce development agency. We build B2B ecommerce platforms with tiered and contract pricing, net terms, account hierarchies, quote and approval workflows, gated catalogs, reordering, and ERP integration, on Shopify Plus, Adobe Commerce (Magento), BigCommerce, WooCommerce, Salesforce Commerce Cloud, or Commerceflo.',
   provider: { '@type': 'Organization', '@id': 'https://factoryjet.com/#organization', name: 'FactoryJet', url: 'https://factoryjet.com' },
-  areaServed: [
-    { '@type': 'Country', name: 'United States' },
-    { '@type': 'Country', name: 'United Kingdom' },
-    { '@type': 'Country', name: 'Australia' },
-  ],
+  areaServed: { '@type': 'Country', name: 'United States' },
   audience: { '@type': 'BusinessAudience', name: 'B2B brands, wholesalers, and distributors' },
 };
 
@@ -160,8 +217,8 @@ const WEBPAGE_SCHEMA = {
   '@type': 'WebPage',
   '@id': 'https://factoryjet.com/b2b-ecommerce#webpage',
   url: 'https://factoryjet.com/b2b-ecommerce',
-  name: 'B2B E-Commerce Agency | Wholesale & Multi-Channel Commerce Platforms',
-  description: 'B2B ecommerce agency building wholesale commerce and multi-channel commerce platforms with tiered pricing, net terms, EDI, punchout, and ERP integration.',
+  name: PAGE_TITLE,
+  description: PAGE_DESC,
   dateModified: PAGE_MODIFIED,
   author: {
     '@type': 'Person',
@@ -193,12 +250,31 @@ const BREADCRUMB_SCHEMA = {
   })),
 };
 
+/* Real figures (2026-12-04), replacing word-only "stats". Project count, on-time
+   rate and build times are FactoryJet's confirmed claims, as used on
+   /services/ecommerce-development and /services/shopify-plus-agency. */
 const STATS = [
-  { b: 'DTC + B2B', s: 'on one catalog & inventory' },
-  { b: 'Net 30/60', s: 'terms, POs & approvals' },
-  { b: 'Any ERP', s: 'integrated to the storefront' },
-  { b: '10+ yrs', s: 'building commerce' },
+  { b: '500+', s: 'projects delivered since 2014' },
+  { b: '97%', s: 'delivered on time or early' },
+  { b: '5-8 wks', s: 'for a B2B build or migration' },
+  { b: '8-14 wks', s: 'for a full replatform or headless build' },
 ];
+
+/* Hero card (2026-12-04): the order routes from the MULTICHANNEL section below, all
+   writing to one record, plus the build times from the stat band. ERP names are the
+   ones listed in the ERP section and FAQ. */
+const ORDER_ROUTES = [
+  { t: 'Self-service portal', d: 'contract price, one-click reorder' },
+  { t: 'EDI', d: '850 order to 810 invoice' },
+  { t: 'Punchout', d: 'cXML or OCI from Coupa, Ariba' },
+  { t: 'Sales reps', d: 'quotes, order on behalf' },
+  { t: 'Marketplaces', d: 'Amazon Business, Faire' },
+] as const;
+
+const B2B_TIMELINES = [
+  { t: 'B2B build or migration', w: '5-8 weeks', from: 5, to: 8 },
+  { t: 'Full replatform or headless', w: '8-14 weeks', from: 8, to: 14 },
+] as const;
 
 const SOURCED = [
   { v: '17%', d: 'year-over-year growth in US B2B ecommerce sales across sites, password-protected portals, and apps in 2023, reaching roughly $2.3 trillion.', src: 'Digital Commerce 360', href: 'https://www.digitalcommerce360.com/2024/02/27/b2b-market-2023-2024/' },
@@ -207,18 +283,18 @@ const SOURCED = [
 ];
 
 const PAINS = [
-  { i: '✉', t: 'Orders by email and phone', d: 'Your team re-keys orders from inboxes and voicemails, and buyers wait on a quote instead of placing the order themselves.' },
-  { i: '▦', t: 'Pricing lives in spreadsheets', d: 'Account-specific and tiered pricing sits in files, so every quote is manual and mistakes slip through.' },
-  { i: '⛌', t: 'No self-service for buyers', d: 'Trade buyers expect to log in, see their price, and reorder. Without it, they buy from whoever makes it easy.' },
+  { t: 'Orders by email and phone', d: 'Your team re-keys orders from inboxes and voicemails, and buyers wait on a quote instead of placing the order themselves.' },
+  { t: 'Pricing lives in spreadsheets', d: 'Account-specific and tiered pricing sits in files, so every quote is manual and mistakes slip through.' },
+  { t: 'No self-service for buyers', d: 'Trade buyers expect to log in, see their price, and reorder. Without it, they buy from whoever makes it easy.' },
 ];
 
 const BENEFITS = [
-  { i: '↻', t: 'Faster, larger reorders', d: 'One-click reordering and saved lists from a buyer\'s history lift order frequency and size.' },
-  { i: '◷', t: 'Hours back for sales', d: 'Self-service ordering frees your reps from re-keying orders so they can sell, not type.' },
-  { i: '✓', t: 'Fewer pricing errors', d: 'Each account sees its own correct price automatically, so quotes stop going out wrong.' },
-  { i: '⤢', t: 'Higher average order value', d: 'Volume tiers, suggested reorders, and clear availability nudge bigger orders.' },
-  { i: '⇄', t: 'One source of truth', d: 'Pricing, stock, and orders read from one record across every channel and your ERP.' },
-  { i: '◎', t: 'DTC and B2B together', d: 'Retail and trade on one system, with separate pricing and logins for wholesale buyers.' },
+  { t: 'Faster, larger reorders', d: 'One-click reordering and saved lists from a buyer\'s history lift order frequency and size.' },
+  { t: 'Hours back for sales', d: 'Self-service ordering frees your reps from re-keying orders so they can sell, not type.' },
+  { t: 'Fewer pricing errors', d: 'Each account sees its own correct price automatically, so quotes stop going out wrong.' },
+  { t: 'Higher average order value', d: 'Volume tiers, suggested reorders, and clear availability nudge bigger orders.' },
+  { t: 'One source of truth', d: 'Pricing, stock, and orders read from one record across every channel and your ERP.' },
+  { t: 'DTC and B2B together', d: 'Retail and trade on one system, with separate pricing and logins for wholesale buyers.' },
 ];
 
 const FEATURES = [
@@ -300,31 +376,54 @@ export default function B2BEcommercePage() {
           <div className="pp-wrap" style={{ paddingTop: 'clamp(44px,6vh,84px)', paddingBottom: 'clamp(44px,6vh,84px)', position: 'relative' }}>
             <div style={{ display: 'grid', gridTemplateColumns: '1.05fr 0.95fr', gap: 'clamp(32px,5vw,56px)', alignItems: 'center' }} className="pp-herogrid">
               <div>
-                <p className="pp-eyebrow">B2B e-commerce development</p>
-                <h1 style={{ margin: '14px 0 12px', maxWidth: '17ch' }}>
-                  B2B e-commerce your buyers actually want to use.
+                <p className="pp-eyebrow">Contract pricing · Net terms · Quotes · ERP sync</p>
+                <h1 style={{ margin: '14px 0 12px', maxWidth: '19ch' }}>
+                  B2B ecommerce development agency for US manufacturers and distributors.
                 </h1>
-                <p className="pp-lead" style={{ maxWidth: '47ch' }}>
-                  We are a B2B ecommerce development agency. We build B2B ecommerce platforms with the rules trade buyers
-                  expect: account pricing, net terms, approvals, and one-click reordering, integrated with your ERP. Your
-                  buyers self-serve, your team stops re-keying orders.
+                <p className="pp-lead" style={{ maxWidth: '52ch' }}>
+                  FactoryJet is a B2B ecommerce development agency for US manufacturers, distributors and wholesalers. We
+                  build B2B ecommerce portals with contract pricing, net terms, quotes, account hierarchies and one-click
+                  reordering, synced to your ERP. B2B builds take 5 to 8 weeks, and you see a working draft on your own
+                  products before you sign.
                 </p>
                 <HeroInlineForm source="us_b2b_hero" region="us" submitLabel="See a draft of my store"
             trustText="Working software on your own data before you sign. Founder replies within one business day."
           />
               </div>
-              <div className="pp-stage" role="img" aria-label="A B2B storefront showing per-account price tiers, net terms, and a trade portal.">
-                <div className="pp-store" aria-hidden="true">
-                  <div className="bar"><i /><i /><i /></div>
-                  <div className="body">
-                    <div className="row"><span className="k">Standard Tier</span><span className="v">1-9 units</span></div>
-                    <div className="row"><span className="k">Volume Tier</span><span className="v">10-49 units</span></div>
-                    <div className="row win"><span className="k">Contract Tier · Net 30</span><span className="v">50+ units</span></div>
-                    <div className="row"><span className="k">Reorder · 12 SKUs</span><span className="v">1 click</span></div>
-                  </div>
+              <div style={{ borderRadius: '20px', border: '1px solid var(--pp-line)', background: '#fff', padding: 'clamp(20px,2.4vw,28px)', boxShadow: '0 24px 48px -28px rgba(20,17,15,0.28)' }}>
+                <p className="pp-mlabel">{'// five ways a trade order arrives'}</p>
+                <ul style={{ listStyle: 'none', margin: '12px 0 0', padding: 0, display: 'grid', gap: '6px' }}>
+                  {ORDER_ROUTES.map((r) => (
+                    <li
+                      key={r.t}
+                      style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: '12px', flexWrap: 'wrap', padding: '9px 14px', borderRadius: '10px', border: '1px solid var(--pp-line)', background: 'var(--pp-tint)' }}
+                    >
+                      <span style={{ fontWeight: 600, fontSize: '14.5px', color: 'var(--pp-ink)' }}>{r.t}</span>
+                      <span style={{ fontFamily: 'var(--pp-mono)', fontSize: '11.5px', color: 'var(--pp-muted)' }}>{r.d}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="pp-mlabel" style={{ color: 'var(--pp-orange-dark)', margin: '12px 0 8px' }}>{'// all write to one record'}</p>
+                <div style={{ padding: '11px 14px', borderRadius: '10px', border: '1px solid var(--pp-line)', borderLeft: '3px solid var(--pp-orange)', background: '#fff' }}>
+                  <span style={{ display: 'block', fontWeight: 700, fontSize: '15px', color: 'var(--pp-ink)' }}>One catalog, one stock pool, each account&apos;s own price</span>
+                  <span style={{ display: 'block', marginTop: '3px', fontFamily: 'var(--pp-mono)', fontSize: '11.5px', color: 'var(--pp-muted)' }}>synced with NetSuite, SAP, Dynamics 365, Acumatica, Epicor</span>
                 </div>
-                <span className="pp-node" style={{ top: '4%', left: '-4%' }} aria-hidden="true"><span className="d" />Trade portal</span>
-                <span className="pp-node" style={{ bottom: '6%', right: '-6%', animationDelay: '.8s' }} aria-hidden="true"><span className="d" />ERP synced</span>
+                <ul style={{ listStyle: 'none', margin: '16px 0 0', padding: '4px 0 0', borderTop: '1px solid var(--pp-line)' }}>
+                  {B2B_TIMELINES.map((row) => (
+                    <li key={row.t} style={{ padding: '10px 0 2px' }}>
+                      <div style={{ display: 'flex', justifyContent: 'space-between', gap: '12px', alignItems: 'baseline' }}>
+                        <span style={{ fontWeight: 600, fontSize: '14px', color: 'var(--pp-ink)' }}>{row.t}</span>
+                        <span style={{ flexShrink: 0, fontWeight: 700, fontSize: '15px', color: '#B23E13', fontVariantNumeric: 'tabular-nums' }}>{row.w}</span>
+                      </div>
+                      <span aria-hidden="true" style={{ position: 'relative', display: 'block', height: '5px', marginTop: '8px', borderRadius: '999px', background: 'var(--pp-line)' }}>
+                        <span style={{ position: 'absolute', top: 0, bottom: 0, left: `${(row.from / 14) * 100}%`, width: `${((row.to - row.from) / 14) * 100}%`, borderRadius: '999px', background: 'var(--pp-orange)' }} />
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+                <div aria-hidden="true" style={{ display: 'flex', justifyContent: 'space-between', marginTop: '6px', fontFamily: 'var(--pp-mono)', fontSize: '11px', color: 'var(--pp-muted)', fontVariantNumeric: 'tabular-nums' }}>
+                  <span>Week 0</span><span>7</span><span>14</span>
+                </div>
               </div>
             </div>
           </div>
@@ -347,7 +446,7 @@ export default function B2BEcommercePage() {
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 'clamp(32px,5vw,64px)', alignItems: 'center' }} className="pp-herogrid">
               <div>
                 <p className="pp-mlabel">// the basics</p>
-                <h2 style={{ marginTop: '10px' }}>What is B2B e-commerce?</h2>
+                <h2 style={{ marginTop: '10px' }}>What is B2B ecommerce?</h2>
                 <div style={{ marginTop: '18px', display: 'grid', gap: '14px' }} className="pp-lead">
                   <p>
                     B2B e-commerce is selling to other businesses online. It matches how commercial buyers actually purchase.
@@ -355,12 +454,13 @@ export default function B2BEcommercePage() {
                     contracted prices and specific terms. They use purchase orders, request quotes, route approvals, and reorder in one click.
                   </p>
                   <p>
+                    A B2B website that only shows products still leaves orders to email; B2B ecommerce solutions let buyers order on their own.
                     For manufacturers and distributors, self-service replaces manual emails and phone calls. Buyers prefer placing orders
                     directly on their own schedule. Your inside sales team avoids manual re-keying. The portal links directly with your ERP,
                     so inventory and ledger records stay in sync.
                   </p>
                   <p>
-                    We design, build, and deploy that system on the right architecture. Then we hand it over for your team to run.
+                    We build custom B2B ecommerce solutions on the architecture that fits. Then we hand them over for your team to run.
                     You do not pay recurring software rent to an agency. You own the code and the store.
                   </p>
                 </div>
@@ -433,11 +533,10 @@ export default function B2BEcommercePage() {
         <section className="pp-sec">
           <div className="pp-wrap">
             <p className="pp-mlabel">// the problem</p>
-            <h2 style={{ marginTop: '10px' }}>Why most B2B sites stall</h2>
+            <h2 style={{ marginTop: '10px' }}>Why most B2B ecommerce sites stall</h2>
             <ul className="pp-bento" style={{ marginTop: '36px' }}>
               {PAINS.map((p) => (
                 <li className="pp-card" key={p.t}>
-                  <span className="ic" aria-hidden="true" style={{ fontFamily: 'var(--pp-mono)', fontSize: '17px' }}>{p.i}</span>
                   <h3>{p.t}</h3><p>{p.d}</p>
                 </li>
               ))}
@@ -453,7 +552,6 @@ export default function B2BEcommercePage() {
             <ul className="pp-bento" style={{ marginTop: '36px' }}>
               {BENEFITS.map((b) => (
                 <li className="pp-card" key={b.t}>
-                  <span className="ic" aria-hidden="true" style={{ fontFamily: 'var(--pp-mono)', fontSize: '17px' }}>{b.i}</span>
                   <h3>{b.t}</h3><p>{b.d}</p>
                 </li>
               ))}
@@ -465,8 +563,8 @@ export default function B2BEcommercePage() {
         <section className="pp-sec">
           <div className="pp-wrap">
             <p className="pp-mlabel">// what we build</p>
-            <h2 style={{ marginTop: '10px' }}>B2B ecommerce features, built in</h2>
-            <p className="pp-lead" style={{ marginTop: '12px', maxWidth: '60ch' }}>The features that turn a catalog into a self-service ordering system your buyers trust.</p>
+            <h2 style={{ marginTop: '10px' }}>Features of B2B ecommerce portals we build</h2>
+            <p className="pp-lead" style={{ marginTop: '12px', maxWidth: '60ch' }}>These eight features turn a catalog into a self-service ordering system. Each one is part of our B2B ecommerce portal development work.</p>
             <ul className="pp-bento n8" style={{ marginTop: '36px', gridTemplateColumns: 'repeat(4,1fr)' }}>
               {FEATURES.map((f) => (
                 <li className="pp-card" key={f.t}>
@@ -492,7 +590,7 @@ export default function B2BEcommercePage() {
               </div>
               <div>
                 <p className="pp-mlabel">// ERP & integrations</p>
-                <h2 style={{ marginTop: '10px' }}>ERP-integrated B2B commerce</h2>
+                <h2 style={{ marginTop: '10px' }}>B2B ecommerce ERP integration</h2>
                 <p className="pp-lead" style={{ marginTop: '14px' }}>
                   A B2B ecommerce platform only works when pricing, inventory, and orders are the same number in every
                   system. We connect your storefront to your ERP, PIM, POS, 3PL, and marketplaces so the data stays in one
@@ -524,12 +622,12 @@ export default function B2BEcommercePage() {
         <section className="pp-sec">
           <div className="pp-wrap">
             <p className="pp-mlabel">// who we build for</p>
-            <h2 style={{ marginTop: '10px' }}>B2B ecommerce by industry</h2>
+            <h2 style={{ marginTop: '10px' }}>B2B ecommerce for manufacturers, distributors and industrial suppliers</h2>
             <p className="pp-lead" style={{ marginTop: '12px', maxWidth: '68ch' }}>
-              The B2B rules differ by industry. Here is how we build for the sectors we know best. If you are a
-              manufacturer or distributor specifically, our{' '}
+              The B2B rules differ by industry. Manufacturing ecommerce runs on dealer pricing and part data; industrial
+              ecommerce runs on search across large catalogs. Here is how we build for the sectors we know best. Our{' '}
               <Link href="/ecommerce-for-manufacturers" style={{ color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>
-                e-commerce for manufacturers and distributors
+                ecommerce for manufacturers and distributors
               </Link>{' '}
               page goes deeper on dealer portals, territory rules, configurable products, and parametric part search.
               Already trading on a platform you have outgrown? See{' '}
@@ -555,7 +653,7 @@ export default function B2BEcommercePage() {
         <section className="pp-sec tint">
           <div className="pp-wrap">
             <p className="pp-mlabel">// wholesale commerce</p>
-            <h2 style={{ marginTop: '10px' }}>Wholesale commerce platforms</h2>
+            <h2 style={{ marginTop: '10px' }}>Wholesale ecommerce platforms with contract pricing and custom catalogs</h2>
             <p className="pp-lead" style={{ marginTop: '12px', maxWidth: '68ch' }}>
               Wholesale is B2B with its own rules. A wholesale ecommerce platform has to hold trade-only pricing behind a
               login, enforce minimums and case quantities, onboard accounts with credit checks, and let a buyer reorder
@@ -580,7 +678,7 @@ export default function B2BEcommercePage() {
             <p className="pp-lead" style={{ marginTop: '12px', maxWidth: '68ch' }}>
               Trade buyers do not all order the same way. A national account sends EDI, a procurement team punches out
               from Coupa, a small independent logs into the portal, and a rep keys an order at a trade show. Multi-channel
-              commerce means every one of those routes writes to the same catalogue, the same pricing rules, and the same
+              commerce means every one of those routes writes to the same catalog, the same pricing rules, and the same
               inventory pool, so you are not reconciling four order books. If you also sell retail and DTC alongside
               trade, our{' '}
               <Link href="/omnichannel-commerce" style={{ color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>
@@ -694,7 +792,7 @@ export default function B2BEcommercePage() {
               </div>
               <div>
                 <p className="pp-mlabel">// how we build it</p>
-                <h2 style={{ marginTop: '10px' }}>How we build your B2B ecommerce website</h2>
+                <h2 style={{ marginTop: '10px' }}>B2B ecommerce website development in six steps</h2>
                 <p className="pp-lead" style={{ marginTop: '14px' }}>
                   The same six steps whether you are moving off spreadsheets and email orders for the first time or
                   replacing a B2B platform you have outgrown.
@@ -728,7 +826,7 @@ export default function B2BEcommercePage() {
                 <p className="pp-mlabel">{'// how we work'}</p>
                 <h2 style={{ marginTop: '10px' }}>Terms</h2>
                 <p className="pp-lead" style={{ marginTop: '14px' }}>
-                  The same six terms on every B2B build, written into the proposal before any work starts.
+                  The same six terms apply to all our B2B ecommerce development services, written into the proposal before any work starts.
                 </p>
               </div>
               <ul style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: '14px' }}>
@@ -747,7 +845,7 @@ export default function B2BEcommercePage() {
         <section className="pp-sec">
           <div className="pp-wrap">
             <p className="pp-mlabel">// select client work</p>
-            <h2 style={{ marginTop: '10px' }}>Wholesale ordering, online</h2>
+            <h2 style={{ marginTop: '10px' }}>B2B ecommerce websites from our client work</h2>
             <div style={{ marginTop: '28px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))', gap: '16px' }}>
               <article style={{ border: '1px solid var(--pp-line)', borderRadius: '18px', overflow: 'hidden', background: '#fff' }}>
                 <div style={{ position: 'relative', height: '220px', overflow: 'hidden' }}>
@@ -795,13 +893,13 @@ export default function B2BEcommercePage() {
               <article className="pp-card">
                 <p className="pp-mlabel">GPSUK · B2B commerce</p>
                 <h3>Trade ordering for a promotional products supplier</h3>
-                <p className="pp-lead" style={{ marginTop: '16px', fontSize: '15px' }}>FactoryJet built GPSUK’s Commerceflo storefront for UK trade buyers. Account-based pricing and quote-to-order workflows support customers buying against agreed terms. We also provide ongoing SEO and AI search work.</p>
+                <p className="pp-lead" style={{ marginTop: '16px', fontSize: '15px' }}>FactoryJet built GPSUK’s Commerceflo storefront for its trade buyers. Account-based pricing and quote-to-order workflows support customers buying against agreed terms. We also provide ongoing SEO and AI search work.</p>
                 <Link href="/case-studies/gpsuk-promotional-products" className="rv-btn-secondary" style={{ marginTop: '18px' }}>Read the GPSUK case study →</Link>
               </article>
               <article className="pp-card">
-                <p className="pp-mlabel">Mannik · WooCommerce quote catalogue</p>
+                <p className="pp-mlabel">Mannik · WooCommerce quote catalog</p>
                 <h3>Product choices collected before the seller quotes</h3>
-                <p className="pp-lead" style={{ marginTop: '16px', fontSize: '15px' }}>FactoryJet rebuilt Mannik’s WordPress/WooCommerce catalogue and product-to-quote journey. Buyers choose a colour and branding method, enter a quantity and add the item to a quote list. There is nothing to pay online; Mannik’s team prepares the price. The site launched on 16 October 2026, with phone and desktop quote-list checks recorded on 23 November. No sales or conversion increase is claimed.</p>
+                <p className="pp-lead" style={{ marginTop: '16px', fontSize: '15px' }}>FactoryJet rebuilt Mannik’s WordPress/WooCommerce catalog and product-to-quote journey. Buyers choose a color and branding method, enter a quantity and add the item to a quote list. There is nothing to pay online; Mannik’s team prepares the price. The site launched on 16 October 2026, with phone and desktop quote-list checks recorded on 23 November. No sales or conversion increase is claimed.</p>
                 <a href="https://mannik.co.uk/product/2-in-1-keyring-charger/" className="rv-btn-secondary" style={{ marginTop: '18px' }}>Inspect Mannik’s public product page →</a>
               </article>
               {/* Sow Easy naming approved 2026-10-29. Facts from the public case study
@@ -899,6 +997,8 @@ export default function B2BEcommercePage() {
                 <Link href="/bigcommerce-development" style={{ fontWeight: 600, color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>BigCommerce</Link>,{' '}
                 <Link href="/services/ecommerce-erp-integration" style={{ fontWeight: 600, color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>ERP integration</Link>,{' '}
                 <Link href="/services/shopify-edi-integration" style={{ fontWeight: 600, color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>EDI integration for Shopify</Link>,{' '}
+                <Link href="/services/shopify-plus-b2b" style={{ fontWeight: 600, color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>Shopify Plus B2B</Link>,{' '}
+                <Link href="/services/b2b-website-design" style={{ fontWeight: 600, color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>B2B website design</Link>,{' '}
                 <Link href="/agentic-commerce" style={{ fontWeight: 600, color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>agentic commerce</Link>,{' '}
                 <Link href="/omnichannel-commerce" style={{ fontWeight: 600, color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>omnichannel commerce</Link>, and our{' '}
                 <Link href="/best-ecommerce-platforms" style={{ fontWeight: 600, color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>ecommerce platform comparison</Link>.

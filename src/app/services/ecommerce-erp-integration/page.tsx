@@ -50,6 +50,12 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
    * Nothing here says FactoryJet is a partner of any ERP maker or platform.
    * The owner map is the starting map FactoryJet proposes on a scoping call.
      Do not harden it into a statistic about what "most" stores do.
+   * 2026-12-04: ERP list widened to Dynamics 365 Business Central, Acumatica,
+     Sage Intacct and X3, and Epicor Kinetic and Prophet 21. Backing: the
+     "Which ERPs do you integrate with?" FAQ on /b2b-ecommerce and on
+     /ecommerce-for-manufacturers. Two sources added that day (Microsoft Learn
+     Shopify Connector, shopify.dev webhook best practices), each marked with
+     its own read date. Visible UK link removed (US page, one market).
    * Mirrors /services/shopify-quickbooks-integration for components and schema.
      It shares no sentence with that page.
 
@@ -60,11 +66,11 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 ───────────────────────────────────────────────────────────────────────────── */
 
 const CANONICAL_URL = 'https://factoryjet.com/services/ecommerce-erp-integration';
-const PAGE_TITLE = 'Ecommerce ERP Integration Services | FactoryJet';
+const PAGE_TITLE = 'Ecommerce ERP Integration Company for US Stores | FactoryJet';
 const PAGE_DESC =
-  'Ecommerce ERP integration for Shopify, BigCommerce, WooCommerce and Adobe Commerce stores on QuickBooks, NetSuite, Odoo, SAP Business One or ERPNext.';
+  'Ecommerce ERP integration services for Shopify, BigCommerce, WooCommerce and Magento stores on NetSuite, SAP, Dynamics 365 or Odoo. Fixed price per phase.';
 const PAGE_PUBLISHED = '2026-10-11';
-const PAGE_MODIFIED = '2026-11-30';
+const PAGE_MODIFIED = '2026-12-04';
 const CHECKED_ON = '11 Oct 2026';
 const OG_IMAGE = 'https://factoryjet.com/og-default.png';
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
@@ -86,6 +92,10 @@ export const metadata: Metadata = {
     'woocommerce erp',
     'bigcommerce erp integration',
     'b2b ecommerce erp integration',
+    'ecommerce erp systems',
+    'ecommerce erp integration company',
+    'dynamics 365 shopify integration',
+    'sap shopify integration',
   ],
   alternates: {
     canonical: CANONICAL_URL,
@@ -156,7 +166,7 @@ const serviceSchema = {
   '@id': `${CANONICAL_URL}#service`,
   name: 'Ecommerce ERP Integration',
   serviceType:
-    'Ecommerce and ERP integration: Shopify, Shopify Plus, BigCommerce, WooCommerce and Adobe Commerce stores joined to QuickBooks, NetSuite, Odoo, SAP Business One, ERPNext, Xero and custom ERPs, plus EDI',
+    'Ecommerce and ERP integration: Shopify, Shopify Plus, BigCommerce, WooCommerce and Adobe Commerce (Magento) stores joined to QuickBooks, NetSuite, Odoo, SAP Business One, Microsoft Dynamics 365 Business Central, Acumatica, Sage, Epicor, ERPNext, Xero and custom ERPs, plus EDI',
   provider: ORG_REF,
   areaServed: { '@type': 'Country', name: 'United States' },
   description:
@@ -356,6 +366,16 @@ const SRC = {
     label: 'GitHub: adobe/commerce-integration-starter-kit',
     url: 'https://github.com/adobe/commerce-integration-starter-kit',
   },
+  bcShopifyConnector: {
+    short: 'Microsoft Learn: Shopify Connector',
+    label: 'Microsoft Learn: Get started with the Shopify Connector, Business Central (read 4 Dec 2026)',
+    url: 'https://learn.microsoft.com/en-us/dynamics365/business-central/shopify/get-started',
+  },
+  shopifyWebhookPractices: {
+    short: 'shopify.dev: webhook best practices',
+    label: 'shopify.dev: Webhook best practices (read 4 Dec 2026)',
+    url: 'https://shopify.dev/docs/apps/build/webhooks/best-practices',
+  },
   x12: {
     short: 'X12: transaction sets',
     label: 'X12: list of EDI transaction sets',
@@ -426,6 +446,19 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   // ── Stores and ERPs ──────────────────────────────────────────────
   {
     category: 'systems',
+    question: 'Can you build an AI agent that turns RFQs into quotes from our ERP?',
+    answer:
+      'Yes. FactoryJet designs, builds and supports AI agents inside Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs. A quoting agent reads the request wherever it arrives (an email, PDF, RFQ, drawing or form) and drafts the quote in your ERP, CRM or QuickBooks, in your own quote template. A person on your team approves every draft before it goes to the customer. Our AI quoting software page shows one emailed RFQ turned into a draft quote.',
+    answerContent: (
+      <>
+        {'Yes. FactoryJet designs, builds and supports AI agents inside Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs. A quoting agent reads the request wherever it arrives (an email, PDF, RFQ, drawing or form) and drafts the quote in your ERP, CRM or QuickBooks, in your own quote template. A person on your team approves every draft before it goes to the customer. Our '}
+        <Link href="/services/ai-quoting-software" className="font-semibold text-[#B23E13] underline underline-offset-2">AI quoting software</Link>
+        {' page shows one emailed RFQ turned into a draft quote.'}
+      </>
+    ),
+  },
+  {
+    category: 'systems',
     question: 'Does Shopify integrate with NetSuite?',
     answer:
       'Yes. Oracle NetSuite publishes the NetSuite ERP Connector on the Shopify App Store. The listing says it syncs product, pricing, inventory, sales order and fulfillment data between NetSuite and Shopify or Shopify Plus stores. It listed four plans on 11 Oct 2026: B2C Standard at $199.92 a month, POS and B2C Premium at $249.92 a month each, and B2B at $916.58 a month.',
@@ -444,6 +477,12 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'systems',
+    question: 'Who integrates Shopify with SAP Business One or Microsoft Dynamics 365?',
+    answer:
+      "FactoryJet does, for US stores and manufacturers. We connect Shopify to SAP Business One through its Service Layer, the interface SAP documents for reading and writing records. For Dynamics 365 Business Central we test Microsoft's own Shopify Connector first, which Microsoft says is preinstalled for all new Business Central sign-ups and trials, and build a custom link only where its settings do not fit your rules. Acumatica, Sage Intacct, Sage X3 and Epicor are on the same list. Integration platforms such as APPSeCONNECT and Celigo are the other route.",
+  },
+  {
+    category: 'systems',
     question: 'Does BigCommerce integrate with ERP systems?',
     answer:
       "Yes. BigCommerce's app marketplace lists NetSuite Connector by Oracle NetSuite with an upfront fee of $2,000 and a recurring fee of $83.23 a month, on a listing last updated July 17, 2023. Its QuickBooks Online listing shows $0 upfront and $0 a month. For a custom link, plan around the API quota: 150 requests every 30 seconds on Standard and Plus plans, shared by every app on the store.",
@@ -459,6 +498,12 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     question: 'Does ERPNext integrate with Shopify?',
     answer:
       'Yes. Frappe, the company behind ERPNext, publishes an app called Ecommerce Integrations. The Frappe Cloud Marketplace files it under Free, the code is on GitHub under the GNU GPL v3.0 license, and it supports ERPNext versions 13 to 16. For Shopify it syncs sales orders and customer details into ERPNext, with optional invoice, delivery note and periodic inventory sync.',
+  },
+  {
+    category: 'systems',
+    question: 'Can you connect Shopify to Odoo or ERPNext with stock in several warehouses?',
+    answer:
+      "Yes. FactoryJet connects Shopify to Odoo and to ERPNext, and the Sow Easy WooCommerce trade store, now on staging, reads its stock from Odoo. Check the ready-made apps first. Odoo's Shopify Connector page says stock is pushed from Odoo to Shopify after each order sync, and on 4 Dec 2026 it did not mention Shopify locations or warehouses. Frappe's ERPNext app offers a periodic inventory sync. When each warehouse has to feed its own Shopify location, we build that mapping as a custom link, with the ERP owning stock.",
   },
   {
     category: 'systems',
@@ -511,6 +556,21 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'choose',
+    question: 'What does a Shopify and Dynamics 365 Business Central integration cost?',
+    answer:
+      "Microsoft's own connector adds no software fee, according to a Business Central partner writing on ERP Software Blog in September 2026, and Microsoft says it is preinstalled for new Business Central sign-ups. The bigger cost is the Business Central license, which Microsoft lists at $80 or $110 per user per month, paid yearly. For a connector app, Eightx puts the range at about $199 to $600 a month. For custom middleware, OneCart puts a first build at $10,000 to $50,000 or more. Our Shopify ERP integration cost guide names every source.",
+    answerContent: (
+      <>
+        {"Microsoft's own connector adds no software fee, according to a Business Central partner writing on ERP Software Blog in September 2026, and Microsoft says it is preinstalled for new Business Central sign-ups. The bigger cost is the Business Central license, which Microsoft lists at $80 or $110 per user per month, paid yearly. For a connector app, Eightx puts the range at about $199 to $600 a month. For custom middleware, OneCart puts a first build at $10,000 to $50,000 or more. Our "}
+        <Link href="/blog/shopify-erp-integration-cost-2026" className="font-semibold text-[#B23E13] underline underline-offset-2">
+          Shopify ERP integration cost guide
+        </Link>
+        {' names every source.'}
+      </>
+    ),
+  },
+  {
+    category: 'choose',
     question: 'How long does an ERP integration take?',
     answer:
       'It depends on the route and on how clean the shared data is. Installing a ready-made connector is the short route. A custom link is a project with design, build, testing and a watched go-live. The number of records, the number of rules and the state of your SKU list set the length. FactoryJet puts the timeline in writing with the quote, once the owner map is agreed.',
@@ -523,6 +583,12 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'choose',
+    question: 'How do you prevent duplicate invoices in a Shopify ERP integration?',
+    answer:
+      "Give invoice creation to one system and turn it off in the other. Duplicates appear when both systems create the invoice, or when the same order message is processed twice. Save the Shopify order ID on the ERP record and check for it before creating anything, so a resent order matches the record that already exists. Shopify's webhook guide says to ignore duplicate deliveries using the X-Shopify-Webhook-Id header, which is the same idea applied to each message.",
+  },
+  {
+    category: 'choose',
     question: 'Does an ERP integration handle B2B price lists and trade accounts?',
     answer:
       "Yes, and it is where the owner map matters most. Customer price lists, payment terms and credit limits live in the ERP. The store reads them, so a trade buyer sees their own price after logging in. Connector makers treat this as a separate tier: Oracle's Shopify listing puts B2B order sync, invoice posting and standalone B2B customer sync in its B2B plan at $916.58 a month.",
@@ -530,9 +596,15 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   // ── Working with us ──────────────────────────────────────────────
   {
     category: 'working',
+    question: 'How do I get quotes for an ecommerce ERP integration project?',
+    answer:
+      'Send your store platform, your ERP and a list of the records you sync today. An export or a field list is enough. FactoryJet maps every field to its owner and direction, then quotes each phase at a fixed price in writing before work starts. Each phase is scoped, priced and signed on its own, so you can buy the mapping phase first. Before you sign the build, you see working software on your own data. When you compare quotes, check that each one names an owner for every record.',
+  },
+  {
+    category: 'working',
     question: 'Which stores and ERPs does FactoryJet work with?',
     answer:
-      'Stores on Shopify, Shopify Plus, BigCommerce, WooCommerce and Adobe Commerce. ERPs and accounting systems including QuickBooks, NetSuite, Odoo, SAP Business One, ERPNext, Xero and custom ERPs. We also build EDI links and punchout catalogs for sellers whose buyers require them. Founded in 2014, FactoryJet has served more than 500 businesses.',
+      'Stores on Shopify, Shopify Plus, BigCommerce, WooCommerce and Adobe Commerce (Magento). ERPs and accounting systems including QuickBooks, NetSuite, Odoo, SAP Business One, Microsoft Dynamics 365 Business Central, Acumatica, Sage Intacct and X3, Epicor Kinetic and Prophet 21, ERPNext, Xero and custom ERPs. We also build EDI links and punchout catalogs for sellers whose buyers require them. Founded in 2014, FactoryJet has served more than 500 businesses.',
   },
   {
     category: 'working',
@@ -756,6 +828,22 @@ const ERPS: ReadonlyArray<ErpCard> = [
   },
   {
     n: '07',
+    title: 'Dynamics 365 Business Central, Acumatica, Sage and Epicor',
+    body: 'Microsoft and Acumatica publish their own Shopify apps. For Sage and Epicor, the link is built against the ERP itself.',
+    items: [
+      'Microsoft Learn says the Shopify Connector app is preinstalled for all new Business Central sign-ups and trials, and that Business Central can connect one or more Shopify stores',
+      'Shopify App Store: Dynamics 365 Business Central, by Microsoft, and Acumatica Cloud ERP, by Acumatica, are each listed by the ERP maker',
+      "Shopify's ERP guide names Microsoft Dynamics 365 Business Central, Acumatica and Brightpearl by Sage among the partners in its Global ERP Program",
+      'For Sage Intacct, Sage X3, Epicor Kinetic and Epicor Prophet 21, we build the link against the ERP API or its file interface when no direct connector fits',
+    ],
+    custom:
+      "the maker's connector does not cover your price lists, warehouses or B2B accounts, or no connector exists for your exact store and ERP pair.",
+    sources: ['bcShopifyConnector', 'shopifyBusinessCentral', 'shopifyAcumatica', 'shopifyErpGuide'],
+    more: { href: '/b2b-ecommerce', label: 'B2B ecommerce' },
+    span: 'lg:col-span-12',
+  },
+  {
+    n: '08',
     title: 'A custom or in-house ERP',
     body: 'No app store exists for it, so every link is custom. The route depends on what the system exposes.',
     items: [
@@ -1152,22 +1240,23 @@ export default function EcommerceErpIntegrationPage() {
                 </div>
 
                 <h1 className="font-fj-display text-4xl font-bold leading-[1.08] tracking-[-0.02em] text-fj-ink sm:text-5xl lg:text-[3.2rem]">
-                  Ecommerce ERP integration with one owner for every record.
+                  Ecommerce ERP integration company for US stores.
                 </h1>
 
                 <p className={`${styles.heroLead} mt-5 max-w-2xl font-fj-body text-lg leading-relaxed text-fj-neutral-600`}>
-                  We design, build, implement and support the link between your online store and your ERP, the system
-                  that holds your stock, purchasing and accounts.
+                  FactoryJet is an ecommerce ERP integration company for US online stores, and for the distributors and
+                  manufacturers that sell through them. We design, build and support the link between your store and
+                  your ERP, the system that holds your stock, purchasing and accounts.
                 </p>
 
-                <p className={`${styles.heroDetails} mt-5 max-w-2xl font-fj-body text-lg leading-relaxed text-fj-neutral-600`}> Each record gets one owner, agreed in writing before
-                  anything is built. The price is fixed and in writing before work starts.
+                <p className={`${styles.heroDetails} mt-5 max-w-2xl font-fj-body text-lg leading-relaxed text-fj-neutral-600`}>
+                  Each record gets one owner, agreed in writing before anything is built. The price is fixed and in writing before work starts.
                 </p>
 
                 <p className="mt-3 max-w-2xl font-fj-body text-sm leading-relaxed text-fj-ink">
                   <span className="font-semibold">Stores:</span> Shopify, Shopify Plus, BigCommerce, WooCommerce,
-                  Adobe Commerce. <span className="font-semibold">ERPs:</span> QuickBooks, NetSuite, Odoo, SAP Business
-                  One, ERPNext, custom systems.
+                  Adobe Commerce (Magento). <span className="font-semibold">ERPs:</span> QuickBooks, NetSuite, Odoo, SAP
+                  Business One, Dynamics 365 Business Central, Acumatica, Sage, Epicor, ERPNext, custom systems.
                 </p>
 
                 <div className={`${styles.heroForm} mt-6`}>
@@ -1303,7 +1392,7 @@ export default function EcommerceErpIntegrationPage() {
           <div className="mx-auto max-w-[1120px] px-6 md:px-8">
             <p className="fj-eyebrow">Buy before you build</p>
             <h2 className="mt-4 font-fj-display text-3xl font-semibold text-fj-ink sm:text-4xl">
-              Ready-made connectors by ERP, with list prices read on {CHECKED_ON}.
+              Ecommerce ERP systems and their ready-made connectors, with list prices read on {CHECKED_ON}.
             </h2>
             <p className="mt-4 max-w-3xl font-fj-body text-base leading-relaxed text-fj-neutral-600">
               Look here before paying anyone to build. Every bullet is taken from the product&rsquo;s own listing or
@@ -1353,12 +1442,13 @@ export default function EcommerceErpIntegrationPage() {
           <div className="mx-auto max-w-[1120px] px-6 md:px-8">
             <p className="fj-eyebrow">The store side</p>
             <h2 className="mt-4 font-fj-display text-3xl font-semibold text-fj-ink sm:text-4xl">
-              ERP integration on Shopify, BigCommerce, WooCommerce and Adobe Commerce.
+              Shopify ERP integration, and the same job on BigCommerce, WooCommerce and Magento.
             </h2>
             <p className="mt-4 max-w-3xl font-fj-body text-base leading-relaxed text-fj-neutral-600">
               A link can only move data as fast as the store allows. These limits come from each platform&rsquo;s own
               developer documentation. They decide how a 5,000 SKU price update gets sent, and how quickly a new
-              order can reach the ERP.
+              order can reach the ERP. Our Shopify integration services start from the first row, because the
+              plan&rsquo;s API budget decides whether a large update goes out as single calls or as a bulk operation.
             </p>
             <div className={`${styles.factsBox} mt-10`} tabIndex={0} data-visual-facts="STORES">
 <table className={`${styles.facts} bg-white`}><tbody>
@@ -1500,15 +1590,7 @@ export default function EcommerceErpIntegrationPage() {
                   >
                     NetSuite SuiteCommerce to Shopify Plus
                   </Link>
-                  , which keeps NetSuite as the ERP and moves only the storefront. Selling from the UK? The UK version
-                  of this page is{' '}
-                  <Link
-                    href="/uk/ecommerce-erp-integration"
-                    className="font-semibold text-fj-ink underline underline-offset-4"
-                  >
-                    ecommerce ERP integration in the UK
-                  </Link>
-                  .
+                  , which keeps NetSuite as the ERP and moves only the storefront.
                 </p>
               </div>
 
@@ -1584,7 +1666,7 @@ export default function EcommerceErpIntegrationPage() {
                       href: '/case-studies/grofresh-manufacturing-erp',
                       tag: 'ERPNext implementation · Delivered',
                       name: 'GroFresh Agro',
-                      body: 'A food processing manufacturer moved from Tally and spreadsheets to ERPNext, from raw material sourcing to dispatch, with batch tracking and lot traceability.',
+                      body: 'A food processing manufacturer moved from an accounting package and spreadsheets to ERPNext, from raw material sourcing to dispatch, with batch tracking and lot traceability.',
                       cta: 'Read the case study',
                     },
                     {
@@ -1650,7 +1732,7 @@ export default function EcommerceErpIntegrationPage() {
               <div className="lg:col-span-4">
                 <p className="fj-eyebrow">How we work</p>
                 <h2 className="mt-4 font-fj-display text-3xl font-semibold text-fj-ink sm:text-4xl">
-                  From owner map to a link we support.
+                  ERP integration services, from owner map to a link we support.
                 </h2>
                 <p className="mt-4 font-fj-body text-base leading-relaxed text-fj-neutral-600">
                   Your finance lead or ERP consultant decides how entries should post. We make the two systems follow
@@ -1701,7 +1783,7 @@ export default function EcommerceErpIntegrationPage() {
         {/* 10. COMPARISON: custom link vs integration platform vs connector app */}
         <ComparisonTable
           eyebrow="Three routes side by side"
-          headline="Connector app, integration platform or custom link."
+          headline="Connector app, ecommerce integration platform or custom link."
           lead="When a connector passes the six checks, we tell you to use it. Custom work is for the record or the rule that no app covers, and for ERPs built in-house."
           columns={COMPARE_COLUMNS}
           rows={COMPARE_ROWS}
@@ -1748,8 +1830,8 @@ export default function EcommerceErpIntegrationPage() {
                   The {SOURCE_KEYS.length} pages behind this one.
                 </h2>
                 <p className="mt-4 font-fj-body text-base leading-relaxed text-fj-neutral-600">
-                  We read each of them on {CHECKED_ON}: app listings, pricing pages and developer documentation
-                  from the makers themselves. Every price, plan limit and API limit above comes from one of them. A
+                  We read them on {CHECKED_ON}, except the two marked as read on 4 Dec 2026: app listings, pricing
+                  pages and developer documentation from the makers themselves. Every price, plan limit and API limit above comes from one of them. A
                   listing can change the week after we read it, so treat each figure as a dated reading and open the
                   link.
                 </p>
@@ -1783,7 +1865,7 @@ export default function EcommerceErpIntegrationPage() {
         <FAQ
           eyebrow="Ecommerce ERP integration FAQ"
           headline="Store to ERP questions, with sourced answers."
-          lead={`What owners and finance teams ask before joining a store to an ERP. Each answer about a named product points to that product's own page, read on ${CHECKED_ON}.`}
+          lead={`What owners and finance teams ask before joining a store to an ERP. Each answer about a named product points to that product's own page, read on ${CHECKED_ON} unless the answer or the source list gives a later date.`}
           categories={FAQ_CATEGORIES}
           items={FAQ_ITEMS}
           bgClassName="bg-white"
