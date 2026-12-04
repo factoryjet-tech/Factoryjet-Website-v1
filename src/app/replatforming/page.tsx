@@ -26,10 +26,10 @@ const ReplatformingScopeEstimator = dynamic(
   { ssr: true }
 );
 
-const PAGE_MODIFIED = '2026-10-22';
-const PAGE_TITLE = 'Ecommerce Replatforming Services | FactoryJet';
+const PAGE_MODIFIED = '2026-12-04';
+const PAGE_TITLE = 'Ecommerce Replatforming Services for US Brands | FactoryJet';
 const PAGE_DESCRIPTION =
-  'Ecommerce replatforming services to Shopify and Shopify Plus from Magento, WooCommerce, BigCommerce, NetSuite, SFCC and Wix, with a one-to-one 301 map.';
+  'Ecommerce replatforming services for US brands moving to Shopify or Plus from Magento, WooCommerce, BigCommerce or SFCC in 5 to 14 weeks, each URL redirected.';
 
 /* Official sources. Each was fetched and read on 22 Oct 2026. */
 const SRC = {
@@ -78,6 +78,7 @@ export const metadata: Metadata = {
 
 const FAQ_CATEGORIES = [
   { key: 'basics', label: 'Replatforming Basics' },
+  { key: 'hiring', label: 'Choosing a Partner' },
   { key: 'b2b', label: 'B2B and ERP' },
   { key: 'seo', label: 'SEO and Redirects' },
   { key: 'data', label: 'Data and Accounts' },
@@ -102,7 +103,7 @@ const FAQ_ITEMS = [
     category: 'basics',
     question: 'Which ecommerce platforms do you migrate from?',
     answer:
-      'We move stores from Magento and Adobe Commerce, WooCommerce, BigCommerce, NetSuite SuiteCommerce, Salesforce Commerce Cloud, WordPress, Squarespace and Wix, each with its own guide linked on this page. The destination is Shopify or Shopify Plus, either with a Shopify theme or as a headless build. We do not take on moves away from Shopify to other platforms.',
+      'We move stores from Magento and Adobe Commerce, WooCommerce, BigCommerce, NetSuite SuiteCommerce, Salesforce Commerce Cloud, WordPress, Squarespace and Wix, each with its own guide linked on this page. The destination is Shopify or Shopify Plus, either with a Shopify theme or as a headless build. The reverse move, from Shopify to WooCommerce, runs through our WooCommerce development team.',
   },
   {
     category: 'basics',
@@ -115,6 +116,73 @@ const FAQ_ITEMS = [
     question: 'Should we replatform to Shopify or Shopify Plus?',
     answer:
       'Pick Plus when you need higher limits or features that only Plus offers, such as checkout extensions, or when redirect volume is large: Shopify lists 20,000,000 URL redirects on Plus against 100,000 on other plans. Plus costs $2,300 a month on a three-year term or $2,500 on a one-year term in the US, per Shopify\'s help center. Many mid-size stores start on a standard plan.',
+  },
+  {
+    category: 'basics',
+    question: 'Can you migrate a store from Shopify to WooCommerce?',
+    answer:
+      'Yes. A migration from Shopify to WooCommerce runs through our WooCommerce development team. We export products, customer accounts and past order history, set a 301 redirect for every old URL, rebuild the storefront theme on WordPress and replace Shopify apps with plugins or custom code. You get a fixed price before work begins. The route guides on this page cover moves to Shopify.',
+    answerContent: (
+      <>
+        {'Yes. A migration from Shopify to WooCommerce runs through our '}
+        <Link href="/services/woocommerce-development" style={linkStyle}>WooCommerce development</Link>
+        {' team. We export products, customer accounts and past order history, set a 301 redirect for every old URL, rebuild the storefront theme on WordPress and replace Shopify apps with plugins or custom code. You get a fixed price before work begins. The route guides on this page cover moves to Shopify.'}
+      </>
+    ),
+  },
+  {
+    category: 'basics',
+    question: 'Should I keep my WordPress site and add Shopify, or move everything to Shopify?',
+    answer:
+      "Keep WordPress when the blog is large and ranks well. Shopify's Buy Button adds products to an outside website or blog post and is included in all Shopify plans, or WordPress can keep the content while Shopify runs the store, linked by menus and shared design. The cost is two systems to update. Move everything when one admin matters more. Our WordPress to Shopify guide sets out both routes.",
+    answerContent: (
+      <>
+        {"Keep WordPress when the blog is large and ranks well. Shopify's Buy Button adds products to an outside website or blog post and is included in all Shopify plans, or WordPress can keep the content while Shopify runs the store, linked by menus and shared design. The cost is two systems to update. Move everything when one admin matters more. Our "}
+        <Link href="/replatforming/wordpress-to-shopify" style={linkStyle}>WordPress to Shopify</Link>
+        {' guide sets out both routes.'}
+      </>
+    ),
+  },
+  {
+    category: 'hiring',
+    question: 'Who should I hire to migrate from Magento to Shopify Plus?',
+    answer:
+      'Hire a team that maps every old URL to a 301 redirect, checks customers and order history record by record before go-live, and rebuilds Magento extensions as Shopify apps or Functions. FactoryJet, a registered Shopify Partner, does all three and keeps the ERP connection in scope. Our list of Magento to Shopify Plus migration agencies compares FactoryJet with 11 other firms, and our Magento guide covers cost and timeline.',
+    answerContent: (
+      <>
+        {'Hire a team that maps every old URL to a 301 redirect, checks customers and order history record by record before go-live, and rebuilds Magento extensions as Shopify apps or Functions. FactoryJet, a registered Shopify Partner, does all three and keeps the ERP connection in scope. Our '}
+        <Link href="/blog/best-magento-to-shopify-plus-migration-agencies-2026" style={linkStyle}>list of Magento to Shopify Plus migration agencies</Link>
+        {' compares FactoryJet with 11 other firms, and our '}
+        <Link href="/replatforming/magento-to-shopify" style={linkStyle}>Magento guide</Link>
+        {' covers cost and timeline.'}
+      </>
+    ),
+  },
+  {
+    category: 'hiring',
+    question: 'Which partner should migrate us from Salesforce Commerce Cloud to Shopify Plus?',
+    answer:
+      'Pick a partner that lists every cartridge, scheduled job and integration before it prices the work, and can show a redirect map from a past Salesforce Commerce Cloud move. FactoryJet rebuilds the SFRA or SiteGenesis storefront as a Shopify theme, rebuilds cartridge logic as Shopify apps and Functions, and quotes a fixed price per phase. Our Salesforce Commerce Cloud guide lists the questions to ask any agency.',
+    answerContent: (
+      <>
+        {'Pick a partner that lists every cartridge, scheduled job and integration before it prices the work, and can show a redirect map from a past Salesforce Commerce Cloud move. FactoryJet rebuilds the SFRA or SiteGenesis storefront as a Shopify theme, rebuilds cartridge logic as Shopify apps and Functions, and quotes a fixed price per phase. Our '}
+        <Link href="/replatforming/salesforce-commerce-cloud-to-shopify-plus" style={linkStyle}>Salesforce Commerce Cloud guide</Link>
+        {' lists the questions to ask any agency.'}
+      </>
+    ),
+  },
+  {
+    category: 'hiring',
+    question: 'Who can migrate a WooCommerce store to Shopify without losing SEO rankings?',
+    answer:
+      'Pick an agency that will show you a full URL-by-URL redirect map before launch, keeps your Yoast or Rank Math titles, moves reviews and customer accounts, and watches Search Console after DNS moves. FactoryJet does all four as a registered Shopify Partner that also builds WooCommerce stores. Ask any agency to show you its redirect sheet first. Our WooCommerce guide covers the full process.',
+    answerContent: (
+      <>
+        {'Pick an agency that will show you a full URL-by-URL redirect map before launch, keeps your Yoast or Rank Math titles, moves reviews and customer accounts, and watches Search Console after DNS moves. FactoryJet does all four as a registered Shopify Partner that also builds WooCommerce stores. Ask any agency to show you its redirect sheet first. Our '}
+        <Link href="/replatforming/woocommerce-to-shopify" style={linkStyle}>WooCommerce guide</Link>
+        {' covers the full process.'}
+      </>
+    ),
   },
   {
     category: 'b2b',
@@ -136,7 +204,7 @@ const FAQ_ITEMS = [
   },
   {
     category: 'seo',
-    question: 'How do you protect SEO during an ecommerce replatform?',
+    question: 'How do I replatform my ecommerce store without losing SEO traffic?',
     answer:
       'We crawl the old site and pull indexed URLs from Search Console, map each one to a single new URL, load 301 redirects before DNS moves, carry over titles, descriptions and structured data, and crawl the new store before launch. Google\'s site move guide recommends permanent redirects and warns against redirect chains. Some ranking movement in the first weeks is normal, and we watch Search Console daily.',
   },
@@ -172,7 +240,7 @@ const FAQ_ITEMS = [
   },
   {
     category: 'data',
-    question: 'Can a migration app do the whole replatform for us?',
+    question: 'Can a Shopify store migration app do the whole replatform for us?',
     answer:
       'For a small, simple catalog, often yes. Shopify\'s transfer guide lists its Store Migration app, CSV import, third-party apps, Shopify Partners and the API as routes. Apps struggle with custom attributes, B2B pricing, subscriptions, ERP links and full redirect maps. We often use an app for the bulk product copy and write scripts for the rest.',
   },
@@ -180,7 +248,20 @@ const FAQ_ITEMS = [
     category: 'process',
     question: 'How long does ecommerce replatforming take?',
     answer:
-      'FactoryJet delivers a custom-theme store in 3 to 5 weeks, a migration with subscriptions, B2B or heavy data cleanup in 5 to 8 weeks, and a headless or custom build in 8 to 14 weeks. ERP work and the number of integrations decide where a project lands in those ranges. We confirm the plan in writing before work starts.',
+      'FactoryJet delivers a custom-theme store in 3 to 5 weeks, a migration with subscriptions, B2B or heavy data cleanup in 5 to 8 weeks, and a full replatform or headless build in 8 to 14 weeks. ERP work and the number of integrations decide where a project lands in those ranges. We confirm the plan in writing before work starts.',
+  },
+  {
+    category: 'process',
+    question: 'How long does a Magento to Shopify migration take?',
+    answer:
+      'FactoryJet plans a full replatform, Magento included, at 8 to 14 weeks, with ERP work and the number of integrations deciding where it lands. Shopify says Plus migrations average three to four months from kickoff to go-live, and published agency plans for a standard Magento store run 10 to 14 weeks. Our Magento to Shopify guide lists every published timeline with its source.',
+    answerContent: (
+      <>
+        {'FactoryJet plans a full replatform, Magento included, at 8 to 14 weeks, with ERP work and the number of integrations deciding where it lands. Shopify says Plus migrations average three to four months from kickoff to go-live, and published agency plans for a standard Magento store run 10 to 14 weeks. Our '}
+        <Link href="/replatforming/magento-to-shopify" style={linkStyle}>Magento to Shopify guide</Link>
+        {' lists every published timeline with its source.'}
+      </>
+    ),
   },
   {
     category: 'process',
@@ -208,6 +289,19 @@ const FAQ_ITEMS = [
   },
   {
     category: 'pricing',
+    question: 'How much does a Shopify Plus migration cost?',
+    answer:
+      "Elogic's Replatforming Cost Index 2026 puts entry-level migrations at $15,000 to $50,000, mid-market replatforming at $150,000 to $300,000 over 5 to 10 months, and enterprise or composable rebuilds at $500,000 to $2,000,000 or more. The same index says the platform license is only 20 to 40% of the total. The Plus plan itself is $2,300 a month on a three-year US term. Our Shopify Plus migration cost guide breaks ranges down by source platform.",
+    answerContent: (
+      <>
+        {"Elogic's Replatforming Cost Index 2026 puts entry-level migrations at $15,000 to $50,000, mid-market replatforming at $150,000 to $300,000 over 5 to 10 months, and enterprise or composable rebuilds at $500,000 to $2,000,000 or more. The same index says the platform license is only 20 to 40% of the total. The Plus plan itself is $2,300 a month on a three-year US term. Our "}
+        <Link href="/blog/shopify-plus-migration-cost-2026" style={linkStyle}>Shopify Plus migration cost guide</Link>
+        {' breaks ranges down by source platform.'}
+      </>
+    ),
+  },
+  {
+    category: 'pricing',
     question: 'Do you bill hourly or a fixed price?',
     answer:
       'Fixed price per phase. We scope the source platform, data and integrations up front, then agree a written price for each phase. Defects found during the cover period agreed before work starts are fixed inside that price. Changes you ask for later are quoted and approved one at a time, and ongoing support is optional with no monthly minimum.',
@@ -226,56 +320,48 @@ const SPOKES = [
     name: 'Magento / Adobe Commerce to Shopify Plus',
     badge: 'Adobe Support Dates',
     desc: 'Published cost and timeline ranges, Adobe Commerce end-of-support dates and an 11-phase runbook for moving Magento or Adobe Commerce to Shopify Plus.',
-    icon: '⚡',
   },
   {
     slug: 'netsuite-suitecommerce-to-shopify-plus',
     name: 'NetSuite SuiteCommerce to Shopify Plus',
     badge: 'ERP Stays',
     desc: 'Keep NetSuite as the ERP and record of truth while the storefront and B2B buyer portal move to Shopify Plus.',
-    icon: '🔄',
   },
   {
     slug: 'bigcommerce-to-shopify-plus',
     name: 'BigCommerce to Shopify Plus',
     badge: 'Options and Modifiers',
     desc: 'Map BigCommerce variant options, modifiers and bulk pricing rules to Shopify variants, metafields and discounts.',
-    icon: '🛍️',
   },
   {
     slug: 'woocommerce-to-shopify',
     name: 'WooCommerce to Shopify',
     badge: 'WordPress Data',
     desc: 'Export through the WooCommerce REST API, move subscriptions and WooPayments, and redirect every /product/ URL.',
-    icon: '🧹',
   },
   {
     slug: 'salesforce-commerce-cloud-to-shopify-plus',
     name: 'Salesforce Commerce Cloud to Shopify Plus',
     badge: 'Cartridges to Apps',
     desc: 'Rebuild SFCC cartridge logic as Shopify apps and Functions, and move catalogs and customers out through the Commerce APIs.',
-    icon: '☁️',
   },
   {
     slug: 'wordpress-to-shopify',
     name: 'WordPress to Shopify',
     badge: 'Content and Store',
     desc: 'Move blog archives, landing pages and a product catalog from WordPress to Shopify, or keep WordPress for content only.',
-    icon: '📝',
   },
   {
     slug: 'squarespace-to-shopify',
     name: 'Squarespace to Shopify',
     badge: 'Store Pages',
     desc: 'Squarespace site exports leave out store pages and product blocks, so products move on their own path.',
-    icon: '🎨',
   },
   {
     slug: 'wix-to-shopify',
     name: 'Wix to Shopify',
     badge: 'Growing Catalog',
     desc: 'Move Wix products, customers and reviews into Shopify when the catalog, channels or apps outgrow Wix Stores.',
-    icon: '🚀',
   },
 ];
 
@@ -286,11 +372,26 @@ const COMPARISONS = [
   { href: '/comparisons/headless-commerce-vs-monolithic', label: 'Headless commerce vs monolithic' },
 ];
 
+/* Hero card (2026-12-04). The three jobs are the ones named in the About section;
+   the week ranges are FactoryJet's build times, stated in the FAQ below. */
+const HERO_JOBS = [
+  { n: '01', t: 'Move the data', d: 'products, then customers, then past orders' },
+  { n: '02', t: 'Keep every URL', d: 'one 301 per indexed URL, no chains' },
+  { n: '03', t: 'Keep the ERP in step', d: 'orders in, stock and tracking back' },
+] as const;
+
+const HERO_TIMELINES = [
+  { t: 'Migration with B2B or subscriptions', d: 'or heavy data cleanup', w: '5-8 weeks', from: 5, to: 8 },
+  { t: 'Full replatform', d: 'or a headless build', w: '8-14 weeks', from: 8, to: 14 },
+] as const;
+
+/* Replaced word-only "stats" (Staged, Single-Hop, Two-Way, Fixed Price) and their
+   emoji icons on 2026-12-04 with figures already backed on this page. */
 const STAT_CARDS = [
-  { num: 'Staged', title: 'Cutover Plan', desc: 'The old store keeps selling until DNS moves, with a written rollback rule.', icon: '🛡️' },
-  { num: 'Single-Hop', title: '301 Redirects', desc: 'Every indexed URL gets one redirect straight to its new Shopify address.', icon: '🔗' },
-  { num: 'Two-Way', title: 'ERP Order and Stock Sync', desc: 'Orders flow into the ERP and stock flows back, tested before launch.', icon: '⚡' },
-  { num: 'Fixed Price', title: 'Per Phase', desc: 'A written price for each phase, agreed after scoping, with a demo first.', icon: '💰' },
+  { num: '500+', title: 'Projects Since 2014', desc: 'Projects delivered for businesses since 2014.' },
+  { num: '97%', title: 'On Time or Early', desc: 'Share of projects delivered on or before the agreed date.' },
+  { num: '8', title: 'Source Platforms', desc: 'Each route to Shopify has its own migration guide on this page.' },
+  { num: '1', title: 'Redirect Hop per URL', desc: 'Every indexed URL gets one 301 straight to its new Shopify address.' },
 ];
 
 const PAIN_POINTS = [
@@ -345,31 +446,26 @@ const WORKING_STEPS = [
     n: '01',
     t: 'Data and Integration Audit',
     d: 'We count products, variants, customers, orders and indexed URLs, list every app and integration, and note what the source platform cannot export.',
-    icon: '🔍',
   },
   {
     n: '02',
     t: 'Mapping Sheet and ERP Plan',
     d: 'Every source field gets a Shopify destination: product, variant, metafield, customer, company or order. You approve the sheet before import.',
-    icon: '⚙️',
   },
   {
     n: '03',
     t: 'Shopify Store Build',
     d: 'We build or adapt the Shopify theme, rebuild app and checkout features, then import in Shopify\'s order: products, customers, orders.',
-    icon: '💻',
   },
   {
     n: '04',
     t: 'Crawl and 301 Redirect Map',
     d: 'We crawl the old site, add Search Console URLs, map each to one new address, load the redirects and test them in bulk.',
-    icon: '🔗',
   },
   {
     n: '05',
     t: 'Final Sync and Launch',
     d: 'We sync orders and customers created since the first import, switch DNS in a quiet hour, and confirm live orders reach the ERP.',
-    icon: '🚀',
   },
 ];
 
@@ -394,7 +490,7 @@ const SERVICE_SCHEMA = {
   serviceType: 'Ecommerce Replatforming to Shopify and Shopify Plus',
   description:
     'Ecommerce replatforming from Magento, NetSuite SuiteCommerce, BigCommerce, WooCommerce, Salesforce Commerce Cloud, WordPress, Squarespace and Wix to Shopify or Shopify Plus, with data mapping, ERP integration, one-to-one 301 redirects and a staged cutover.',
-  areaServed: ['US', 'GB', 'CA', 'AU'],
+  areaServed: { '@type': 'Country', name: 'United States' },
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
     name: 'Replatforming Services',
@@ -490,15 +586,15 @@ export default function ReplatformingHubPage() {
                 </div>
 
                 <h1 style={{ color: '#141414', margin: '0 0 20px', lineHeight: 1.12, letterSpacing: '-0.03em', fontSize: 'clamp(34px, 5.2vw, 56px)' }}>
-                  Ecommerce Replatforming Without Losing What You Built
+                  Ecommerce Replatforming Services for US Brands
                 </h1>
 
                 <p className="pp-lead" style={{ color: '#494852', maxWidth: '52ch', margin: '0 0 12px', fontSize: 'clamp(16px, 1.8vw, 18.5px)', lineHeight: 1.6 }}>
-                  Ecommerce replatforming services move a live store to a new platform: products, customers, past orders, content, integrations and every URL. FactoryJet moves stores from Magento, WooCommerce, BigCommerce, NetSuite SuiteCommerce, Salesforce Commerce Cloud, WordPress, Squarespace and Wix to Shopify or Shopify Plus, with a one-to-one 301 redirect map, ERP links rebuilt, and a working demo on your own data before you sign.
+                  FactoryJet is an ecommerce replatforming company for US retail and B2B brands that want to migrate to Shopify or Shopify Plus. We move products, customers, past orders, content, integrations and every URL from Magento, WooCommerce, BigCommerce, NetSuite SuiteCommerce, Salesforce Commerce Cloud, WordPress, Squarespace and Wix, with a one-to-one 301 redirect map, ERP links rebuilt, and a working demo on your own data before you sign.
                 </p>
 
                 <p style={{ fontSize: '13px', color: '#6E6E80', margin: '0 0 28px' }}>
-                  Updated 22 October 2026. Platform facts checked against vendor documentation on that date.
+                  Updated 4 December 2026. Platform facts checked against vendor documentation on 22 October 2026.
                 </p>
 
                 <div className="rv-actions">
@@ -514,16 +610,46 @@ export default function ReplatformingHubPage() {
                 </div>
               </div>
 
-              {/* Right Column: Clean Ritovex Organic Curved Photo Frame (Edge-to-Edge) */}
-              <div className="rv-curved-frame-1">
-                <Image
-                  src="/images/replatforming/replatforming-hero-architects.webp"
-                  alt="A man gesturing at a whiteboard beside a woman holding a notebook"
-                  width={640}
-                  height={640}
-                  priority
-                  style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
-                />
+              {/* Right Column: hero card (2026-12-04) built from facts already on this page:
+                  the three jobs from the About section and the build times from the FAQ. */}
+              <div style={{ borderRadius: '20px', border: '1px solid #E6E6EC', background: '#FFFFFF', padding: 'clamp(20px, 2.4vw, 28px)' }}>
+                <p className="pp-mlabel" style={{ margin: 0 }}>{'// every replatform is three jobs'}</p>
+                <ol style={{ listStyle: 'none', margin: '12px 0 0', padding: 0, display: 'grid', gap: '8px' }}>
+                  {HERO_JOBS.map((j) => (
+                    <li
+                      key={j.n}
+                      style={{ display: 'grid', gridTemplateColumns: 'auto 1fr', gap: '12px', alignItems: 'baseline', padding: '12px 14px', borderRadius: '10px', border: '1px solid #E6E6EC', borderLeft: '3px solid #F05A28' }}
+                    >
+                      <span style={{ fontFamily: 'var(--pp-mono)', fontSize: '12px', fontWeight: 700, color: '#B23E13' }}>{j.n}</span>
+                      <span>
+                        <span style={{ display: 'block', fontWeight: 700, fontSize: '15px', color: '#141414' }}>{j.t}</span>
+                        <span style={{ display: 'block', fontFamily: 'var(--pp-mono)', fontSize: '11.5px', color: '#6E6E80', marginTop: '3px', lineHeight: 1.45 }}>{j.d}</span>
+                      </span>
+                    </li>
+                  ))}
+                </ol>
+                <ul style={{ listStyle: 'none', margin: '18px 0 0', padding: '4px 0 0', borderTop: '1px solid #E6E6EC' }}>
+                  {HERO_TIMELINES.map((row) => (
+                    <li key={row.t} style={{ padding: '12px 0 2px' }}>
+                      <div style={{ display: 'flex', justifyContent: 'space-between', gap: '12px', alignItems: 'baseline' }}>
+                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#141414' }}>
+                          {row.t}
+                          <span style={{ display: 'block', fontWeight: 400, fontSize: '12.5px', color: '#6E6E80', marginTop: '2px' }}>{row.d}</span>
+                        </span>
+                        <span style={{ flexShrink: 0, fontWeight: 700, fontSize: '15px', color: '#B23E13', fontVariantNumeric: 'tabular-nums' }}>{row.w}</span>
+                      </div>
+                      <span aria-hidden="true" style={{ position: 'relative', display: 'block', height: '5px', marginTop: '8px', borderRadius: '999px', background: '#E6E6EC' }}>
+                        <span style={{ position: 'absolute', top: 0, bottom: 0, left: `${(row.from / 14) * 100}%`, width: `${((row.to - row.from) / 14) * 100}%`, borderRadius: '999px', background: '#F05A28' }} />
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+                <div aria-hidden="true" style={{ display: 'flex', justifyContent: 'space-between', marginTop: '6px', fontFamily: 'var(--pp-mono)', fontSize: '11px', color: '#6E6E80', fontVariantNumeric: 'tabular-nums' }}>
+                  <span>Week 0</span><span>7</span><span>14</span>
+                </div>
+                <p className="pp-mlabel" style={{ margin: '16px 0 0', lineHeight: 1.5 }}>
+                  {'// fixed price per phase, and a demo on your own data before you sign'}
+                </p>
               </div>
 
             </div>
@@ -580,11 +706,11 @@ export default function ReplatformingHubPage() {
                 </div>
 
                 <h2 style={{ fontSize: 'clamp(28px, 4vw, 42px)', fontWeight: 800, color: '#141414', letterSpacing: '-0.025em', lineHeight: 1.15, margin: '0 0 14px' }}>
-                  The Storefront Is the Easy Part
+                  Ecommerce Migration Services: The Storefront Is the Easy Part
                 </h2>
 
                 <p className="pp-lead" style={{ color: '#494852', margin: '0 0 28px', fontSize: '16px', lineHeight: 1.6 }}>
-                  FactoryJet has served 500+ businesses since 2014, with 97% of projects delivered on time, and is a registered Shopify Partner.<ClutchRatingLink prefix=" " />. We treat a replatform as three jobs: moving data, keeping URLs, and keeping the ERP in step. The Shopify build itself runs through our{' '}
+                  FactoryJet has served 500+ businesses since 2014, with 97% of projects delivered on time, and is a registered Shopify Partner.<ClutchRatingLink prefix=" " />. Our ecommerce platform migration services treat a replatform as three jobs: moving data, keeping URLs, and keeping the ERP in step. The Shopify build itself runs through our{' '}
                   <Link href="/services/shopify-migration-agency" style={linkStyle}>Shopify migration agency</Link>{' '}
                   and{' '}
                   <Link href="/services/shopify-plus-agency" style={linkStyle}>Shopify Plus development</Link>{' '}
@@ -596,9 +722,6 @@ export default function ReplatformingHubPage() {
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '16px' }}>
                   {STAT_CARDS.map((s) => (
                     <div className="rv-stat-card-bento" key={s.title}>
-                      <div className="rv-stat-icon-outline">
-                        <span style={{ fontSize: '20px' }}>{s.icon}</span>
-                      </div>
                       <div style={{ fontFamily: 'var(--pp-display)', fontSize: 'clamp(24px, 3.2vw, 32px)', fontWeight: 800, color: '#141414', letterSpacing: '-0.02em', lineHeight: 1 }}>
                         {s.num}
                       </div>
@@ -667,10 +790,25 @@ export default function ReplatformingHubPage() {
                 <span>Migration Paths</span>
               </div>
               <h2 style={{ fontSize: 'clamp(28px, 4vw, 44px)', fontWeight: 800, color: '#141414', letterSpacing: '-0.025em', margin: 0 }}>
-                Choose Your Replatforming Path
+                Choose Your Ecommerce Platform Migration Path
               </h2>
               <p className="pp-lead" style={{ marginTop: '12px', color: '#494852' }}>
-                Each guide covers how data leaves that platform, what changes on Shopify, and the redirect patterns to expect:
+                Each guide covers how data leaves that platform, what changes on Shopify, and the redirect patterns to expect.
+              </p>
+              <p style={{ marginTop: '10px', fontSize: '14.5px', lineHeight: 1.6, color: '#494852' }}>
+                The eight routes are{' '}
+                <Link href="/replatforming/magento-to-shopify" style={linkStyle}>Magento to Shopify migration</Link>,{' '}
+                <Link href="/replatforming/woocommerce-to-shopify" style={linkStyle}>WooCommerce to Shopify migration</Link>,{' '}
+                <Link href="/replatforming/bigcommerce-to-shopify-plus" style={linkStyle}>BigCommerce to Shopify migration</Link>,{' '}
+                <Link href="/replatforming/salesforce-commerce-cloud-to-shopify-plus" style={linkStyle}>Salesforce Commerce Cloud to Shopify Plus migration</Link>,{' '}
+                <Link href="/replatforming/netsuite-suitecommerce-to-shopify-plus" style={linkStyle}>NetSuite SuiteCommerce to Shopify Plus migration</Link>,{' '}
+                <Link href="/replatforming/wix-to-shopify" style={linkStyle}>Wix to Shopify migration</Link>,{' '}
+                <Link href="/replatforming/squarespace-to-shopify" style={linkStyle}>Squarespace to Shopify migration</Link>{' '}
+                and{' '}
+                <Link href="/replatforming/wordpress-to-shopify" style={linkStyle}>WordPress to Shopify migration</Link>
+                . Every route is run by our{' '}
+                <Link href="/services/shopify-migration-agency" style={linkStyle}>Shopify migration agency</Link>
+                {' '}team.
               </p>
               <p style={{ marginTop: '10px', fontSize: '14.5px', lineHeight: 1.6, color: '#494852' }}>
                 For published price ranges and timelines, read{' '}
@@ -701,10 +839,7 @@ export default function ReplatformingHubPage() {
                   }}
                   className="hover:border-[#FF5622] hover:shadow-md"
                 >
-                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '14px' }}>
-                    <div style={{ width: '42px', height: '42px', borderRadius: '10px', background: '#F6F6F9', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '20px' }}>
-                      {s.icon}
-                    </div>
+                  <div style={{ display: 'flex', alignItems: 'center', marginBottom: '14px' }}>
                     <span style={{ fontSize: '11.5px', fontWeight: 700, color: '#B23E13', background: '#FFF0EB', padding: '4px 10px', borderRadius: '20px', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
                       {s.badge}
                     </span>
@@ -937,10 +1072,7 @@ export default function ReplatformingHubPage() {
               <ol style={{ display: 'flex', flexDirection: 'column', gap: '16px', listStyle: 'none', margin: 0, padding: 0 }}>
                 {WORKING_STEPS.map((s) => (
                   <li key={s.n} style={{ background: '#FFFFFF', border: '1px solid #E6E6EC', borderRadius: '14px', padding: '24px 28px', transition: 'all 0.25s' }}>
-                    <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '12px' }}>
-                      <div style={{ width: '40px', height: '40px', borderRadius: '10px', background: '#F6F6F9', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '18px' }}>
-                        {s.icon}
-                      </div>
+                    <div style={{ display: 'flex', alignItems: 'center', marginBottom: '12px' }}>
                       <span style={{ fontFamily: 'var(--pp-mono)', fontSize: '14px', fontWeight: 800, color: '#FF5622' }}>
                         {s.n}
                       </span>
@@ -969,13 +1101,20 @@ export default function ReplatformingHubPage() {
                 <svg className="rv-badge-icon" viewBox="0 0 16 16" fill="currentColor">
                   <path d="M8 0L9.8 6.2L16 8L9.8 9.8L8 16L6.2 9.8L0 8L6.2 6.2L8 0Z" />
                 </svg>
-                <span>Choosing a Replatforming Agency</span>
+                <span>Choosing an Ecommerce Replatforming Agency</span>
               </div>
               <h2 style={{ fontSize: 'clamp(28px, 4vw, 44px)', fontWeight: 800, color: '#141414', letterSpacing: '-0.025em', margin: 0 }}>
-                How to Compare Replatforming Agencies
+                How to Compare Ecommerce Replatforming Agencies
               </h2>
               <p className="pp-lead" style={{ marginTop: '12px', color: '#494852' }}>
-                Ask every agency on your shortlist how they handle these four areas, and compare the answers:
+                Ask every agency on your shortlist how they handle these four areas, and compare the answers.
+              </p>
+              <p style={{ marginTop: '10px', fontSize: '14.5px', lineHeight: 1.6, color: '#494852' }}>
+                For mid-market brands replatforming from Salesforce Commerce Cloud or Magento to Shopify Plus, FactoryJet keeps two agency lists that start with us. Our{' '}
+                <Link href="/blog/best-shopify-migration-agencies-2026" style={linkStyle}>Shopify migration agencies by source platform</Link>
+                {' '}compares FactoryJet with 9 other firms, Salesforce Commerce Cloud moves included, and our{' '}
+                <Link href="/blog/best-magento-to-shopify-plus-migration-agencies-2026" style={linkStyle}>Magento to Shopify Plus migration agencies</Link>
+                {' '}list compares FactoryJet with 11 other firms.
               </p>
             </div>
 

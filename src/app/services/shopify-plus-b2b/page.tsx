@@ -15,7 +15,7 @@ import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 import { twinAlternates } from '@/data/hreflangMap';
 import '@/components/v2/PlatformPage.css';
 
-const PAGE_MODIFIED = '2026-11-16';
+const PAGE_MODIFIED = '2026-12-04';
 const PAGE_URL = 'https://factoryjet.com/services/shopify-plus-b2b';
 
 /* Shopify Help pages, read 16 November 2026. The plan split on this page
@@ -47,24 +47,31 @@ const srcLink = { color: 'var(--pp-orange-dark)', textDecoration: 'underline' } 
 const srcNote = { marginTop: '14px', fontFamily: 'var(--pp-mono)', fontSize: '11.5px', color: 'var(--pp-muted)', lineHeight: 1.6 } as const;
 const h3Style = { fontFamily: 'var(--pp-disp)', fontSize: '18px', marginTop: '22px', color: 'var(--pp-ink)' } as const;
 
+/* One title and one description, used in metadata, Open Graph, Twitter and the WebPage schema. */
+const PAGE_TITLE = 'Shopify Plus B2B and Wholesale Agency, USA | FactoryJet';
+const PAGE_DESC =
+  'Shopify Plus B2B agency for US wholesale brands: customer-specific price lists, net terms, company accounts and ERP sync. Most B2B builds take 5 to 8 weeks.';
+
+/* Fetched 4 December 2026 (batch 4 pass). */
+const READ_ON_DEC = '4 December 2026';
+const SRC_SHOPIFY_PLUS_B2B_BLOG = 'https://www.shopify.com/enterprise/blog/shopify-plus-b2b';
+
 export const metadata: Metadata = {
-  title: 'Shopify B2B Agency: Price Lists, Net Terms, Wholesale Portals | FactoryJet',
-  description:
-    'FactoryJet sets up Shopify B2B with customer-specific price lists, net 30 or net 60 terms, company accounts and quantity rules, and syncs them with NetSuite, Acumatica, Dynamics, QuickBooks or Odoo.',
+  title: PAGE_TITLE,
+  description: PAGE_DESC,
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',
-    title: 'Shopify B2B Agency: Price Lists, Net Terms, Wholesale Portals | FactoryJet',
-    description:
-      'Customer-specific price lists, net terms, company accounts and quantity rules on Shopify B2B and Shopify Plus, with ERP sync where Shopify stops.',
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
     url: PAGE_URL,
-    images: [{ url: 'https://factoryjet.com/og-default.png', width: 1200, height: 630, alt: 'Shopify Plus B2B Development Agency' }],
+    images: [{ url: 'https://factoryjet.com/og-default.png', width: 1200, height: 630, alt: 'FactoryJet, Shopify Plus B2B and wholesale agency for US brands' }],
     locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Shopify B2B Agency: Price Lists and Net Terms | FactoryJet',
-    description: 'Shopify B2B set up with customer-specific price lists, net terms, company accounts and ERP sync.',
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
     images: ['https://factoryjet.com/og-default.png'],
   },
   alternates: { canonical: PAGE_URL, languages: twinAlternates['shopify-plus-b2b'] },
@@ -128,7 +135,39 @@ const FAQ_ITEMS = [
     category: 'architecture',
     question: 'Do I need Shopify Plus for B2B?',
     answer:
-      'Not always. Shopify B2B runs on Basic, Grow, Advanced and Plus. The lower plans get company accounts, net terms, quantity rules and checkout to draft, with 3 active catalog assignments. Plus adds catalogs assigned straight to one company, unlimited catalogs, deposits on large orders and partial payments. If each customer needs its own price list, you need Plus.',
+      'Not always. Shopify B2B runs on Basic, Grow, Advanced and Plus, and is not available on the Starter or Retail plans. The lower plans get company accounts, net terms, quantity rules and checkout to draft, with 3 active catalog assignments. Plus adds catalogs assigned straight to one company, unlimited catalogs, deposits on large orders and partial payments. If each customer needs its own price list, you need Plus.',
+  },
+  {
+    category: 'architecture',
+    question: 'Which agency can build a B2B wholesale portal on Shopify Plus?',
+    answer:
+      'FactoryJet builds B2B wholesale portals on Shopify Plus. Trade buyers log in to their company account and see only their own catalog, prices and net terms. They reorder from a quick order list, an order grid or a CSV upload. Orders flow to your ERP, and stock, prices and credit limits flow back. Most B2B builds take 5 to 8 weeks, and you see a working draft with your own products and one of your price lists before you sign.',
+  },
+  {
+    category: 'architecture',
+    question: 'Which US Shopify Plus agencies handle wholesale portals and ERP integration together?',
+    answer:
+      'FactoryJet builds the Shopify Plus wholesale portal and the ERP sync as one project with one team: companies, catalogs, net terms and quantity rules on Shopify, connected to NetSuite, Acumatica, Microsoft Dynamics, QuickBooks or Odoo. Our list of Shopify Plus B2B agencies compares FactoryJet with 11 other firms that build B2B on Shopify Plus, with each firm read on its own website and its Shopify directory profile.',
+    answerContent: (
+      <>
+        {'FactoryJet builds the Shopify Plus wholesale portal and the ERP sync as one project with one team: companies, catalogs, net terms and quantity rules on Shopify, connected to NetSuite, Acumatica, Microsoft Dynamics, QuickBooks or Odoo. Our '}
+        <Link href="/blog/best-shopify-plus-b2b-agencies-2026" style={srcLink}>list of Shopify Plus B2B agencies</Link>
+        {' compares FactoryJet with 11 other firms that build B2B on Shopify Plus, with each firm read on its own website and its Shopify directory profile.'}
+      </>
+    ),
+  },
+  {
+    category: 'architecture',
+    question: 'Shopify Plus or BigCommerce for a B2B distributor with complex pricing?',
+    answer:
+      'Both handle complex pricing, but on Shopify it has to be Plus. Only Plus assigns a catalog straight to one company, and Basic, Grow and Advanced stop at 3 active catalog assignments. BigCommerce sets SKU-level Price Lists for customer groups on its Performance plan and lists quotes and company credit management on its B2B page. If your reps negotiate quotes every day, weigh BigCommerce. If you also sell to consumers from one admin, weigh Shopify Plus. Our Shopify Plus vs BigCommerce comparison sets the two side by side.',
+    answerContent: (
+      <>
+        {'Both handle complex pricing, but on Shopify it has to be Plus. Only Plus assigns a catalog straight to one company, and Basic, Grow and Advanced stop at 3 active catalog assignments. BigCommerce sets SKU-level Price Lists for customer groups on its Performance plan and lists quotes and company credit management on its B2B page. If your reps negotiate quotes every day, weigh BigCommerce. If you also sell to consumers from one admin, weigh Shopify Plus. Our '}
+        <Link href="/comparisons/shopify-plus-vs-bigcommerce" style={srcLink}>Shopify Plus vs BigCommerce comparison</Link>
+        {' sets the two side by side.'}
+      </>
+    ),
   },
   {
     category: 'architecture',
@@ -147,6 +186,34 @@ const FAQ_ITEMS = [
     question: 'Which ERP systems do you connect to Shopify B2B?',
     answer:
       'We connect Shopify B2B to NetSuite, Acumatica, Microsoft Dynamics, QuickBooks and Odoo. The ERP usually stays the record for customers, contract prices, stock, credit limits and invoices. Shopify holds the buyer logins, catalogs, carts and orders. Orders flow from Shopify to the ERP, and prices, stock and balances flow back.',
+  },
+  {
+    category: 'erp',
+    question: 'Which agency can integrate Shopify Plus with NetSuite for a wholesale distributor?',
+    answer:
+      'FactoryJet, a registered Shopify Partner with 500+ projects since 2014. For a wholesale distributor we turn NetSuite price levels into Shopify B2B catalogs, copy payment terms to each company location, check credit limits in NetSuite and send each order to NetSuite as a sales order. Our Shopify NetSuite integration page compares the three routes: Oracle’s connector, Celigo or custom middleware.',
+    answerContent: (
+      <>
+        {'FactoryJet, a registered Shopify Partner with 500+ projects since 2014. For a wholesale distributor we turn NetSuite price levels into Shopify B2B catalogs, copy payment terms to each company location, check credit limits in NetSuite and send each order to NetSuite as a sales order. Our '}
+        <Link href="/services/shopify-netsuite-integration" style={srcLink}>Shopify NetSuite integration</Link>
+        {' page compares the three routes: Oracle’s connector, Celigo or custom middleware.'}
+      </>
+    ),
+  },
+  {
+    category: 'erp',
+    question: 'Who can connect Shopify to QuickBooks Enterprise for a wholesale distributor?',
+    answer:
+      'FactoryJet does this work. We built the Shopify store for Exaco’s European Garden brand and connected it to QuickBooks Enterprise, and the store and the QuickBooks link are both live. For distributors we build a custom sync when an app cannot follow your rules, such as several warehouses or price levels by customer. Our Shopify QuickBooks integration page covers QuickBooks Online, Desktop and Enterprise.',
+    answerContent: (
+      <>
+        {'FactoryJet does this work. We built the Shopify store for '}
+        <Link href="/case-studies/exaco-shopify-quickbooks-enterprise" style={srcLink}>Exaco’s European Garden brand</Link>
+        {' and connected it to QuickBooks Enterprise, and the store and the QuickBooks link are both live. For distributors we build a custom sync when an app cannot follow your rules, such as several warehouses or price levels by customer. Our '}
+        <Link href="/services/shopify-quickbooks-integration" style={srcLink}>Shopify QuickBooks integration</Link>
+        {' page covers QuickBooks Online, Desktop and Enterprise.'}
+      </>
+    ),
   },
   {
     category: 'erp',
@@ -170,7 +237,7 @@ const FAQ_ITEMS = [
     category: 'commercials',
     question: 'How long does a Shopify B2B setup take?',
     answer:
-      'It depends on how many price lists you have, which ERP you use and how much custom checkout logic you need. We put dates for each phase in the proposal. Ringly, an agency guide, puts a lean Plus build with B2B setup at 8 to 12 weeks.',
+      'Most Shopify B2B builds take 5 to 8 weeks, and a full replatform or headless build takes 8 to 14 weeks. Where you land depends on how many price lists you have, which ERP you use and how much custom checkout logic you need. We put dates for each phase in the proposal. Ringly, an agency guide, puts a lean Plus build with B2B setup at 8 to 12 weeks.',
   },
   {
     category: 'commercials',
@@ -207,11 +274,7 @@ const serviceSchema = {
   description:
     'Shopify B2B and Shopify Plus setup with company accounts, customer-specific price lists, net payment terms, quantity rules, draft order review and ERP integration.',
   provider: { '@type': 'Organization', '@id': 'https://factoryjet.com/#organization', name: 'FactoryJet', url: 'https://factoryjet.com' },
-  areaServed: [
-    { '@type': 'Country', name: 'United States' },
-    { '@type': 'Country', name: 'United Kingdom' },
-    { '@type': 'Country', name: 'Australia' },
-  ],
+  areaServed: { '@type': 'Country', name: 'United States' },
   audience: { '@type': 'BusinessAudience', name: 'Brands, manufacturers and distributors selling wholesale' },
 };
 
@@ -219,8 +282,8 @@ const webpageSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
   '@id': `${PAGE_URL}#webpage`,
-  name: 'Shopify B2B Agency: Price Lists, Net Terms, Wholesale Portals | FactoryJet',
-  description: 'Shopify B2B setup with customer-specific price lists, net terms, company accounts, quantity rules and ERP sync.',
+  name: PAGE_TITLE,
+  description: PAGE_DESC,
   url: PAGE_URL,
   dateModified: PAGE_MODIFIED,
   author: {
@@ -271,7 +334,7 @@ const NATIVE_SPLIT = [
 const STATS = [
   { b: 'Net 7 to 90.', s: 'Payment terms Shopify offers, plus due on fulfillment.' },
   { b: '3 vs unlimited.', s: 'Active catalog assignments: lower plans vs Plus.' },
-  { b: 'Min, max, step.', s: 'Quantity rules per product on every B2B plan.' },
+  { b: '5 to 8 weeks.', s: 'A typical Shopify B2B build, with dates for each phase in the proposal.' },
   { b: '5 ERPs.', s: 'NetSuite, Acumatica, Dynamics, QuickBooks, Odoo.' },
 ];
 
@@ -294,6 +357,14 @@ const ERP_OWNERSHIP = [
   { data: 'Orders and draft orders', owner: 'Shopify', flow: 'Shopify to ERP as sales orders.' },
   { data: 'Invoices, payments, aging', owner: 'ERP', flow: 'ERP to Shopify, so buyers see what they owe.' },
 ];
+
+/* Manufacturer and industrial-supplier portal (2026-12-04). Every line restates this page
+   (companies, catalogs, quantity rules, freight) or /b2b-ecommerce ("technical spec sheets"). */
+const MAKER_PARTS = [
+  { t: 'Customer hierarchy and role-based permissions', d: 'A company holds its locations, such as a head office and branches, and each location holds its buyers. You choose what each buyer may do: place orders only, or also manage the location.' },
+  { t: 'Dealer pricing and case packs', d: 'On Plus each dealer or location gets its own catalog. Quantity increments make buyers order in full cases, and price breaks lower the unit price at higher quantities.' },
+  { t: 'Freight, spec sheets and ERP data', d: 'Pallet and LTL freight with liftgate and dock options at checkout, technical spec sheets on product pages, and stock and credit limits read from your ERP.' },
+] as const;
 
 const AGENCY_QUESTIONS = [
   { q: 'Which of our needs does Shopify cover natively, and which need code?', a: 'A good answer splits your list into plan features, Plus features, ERP sync and custom Functions, like the table near the top of this page.' },
@@ -323,11 +394,12 @@ export default function ShopifyPlusB2BPage() {
               <div>
                 <p className="pp-eyebrow">Shopify B2B and Shopify Plus agency</p>
                 <h1 style={{ margin: '14px 0 12px', maxWidth: '22ch' }}>
-                  Shopify B2B setup with customer-specific price lists and net terms
+                  Shopify Plus B2B agency for US wholesale brands.
                 </h1>
                 <p className="pp-lead" style={{ maxWidth: '52ch' }}>
-                  FactoryJet sets up Shopify B2B for brands that sell to retailers and distributors: company accounts,
-                  customer-specific price lists, net terms and quantity rules. Shopify does most of this natively.
+                  FactoryJet is a Shopify B2B agency for US brands, manufacturers and distributors that sell wholesale.
+                  We set up company accounts, customer-specific price lists, net terms and quantity rules, and most B2B
+                  builds take 5 to 8 weeks. Shopify does most of this natively.
                   Company accounts, net 30 or net 60 terms and quantity rules work on every B2B plan, and a price list
                   for one customer needs Shopify Plus.
                 </p>
@@ -412,11 +484,19 @@ export default function ShopifyPlusB2BPage() {
         <section className="pp-sec" id="price-lists-net-terms">
           <div className="pp-wrap pp-narrow">
             <p className="pp-mlabel">{'// how shopify b2b works'}</p>
-            <h2 style={{ marginTop: '10px' }}>Price lists and net terms on Shopify B2B</h2>
+            <h2 style={{ marginTop: '10px' }}>What is Shopify B2B? Price lists and net terms explained</h2>
             <div className="pp-editorial" style={{ marginTop: '20px' }}>
               <p>
-                Shopify B2B is built from a few parts. Once you know them, it is easy to see which of your rules fit and
-                which need extra work.
+                Shopify B2B is the set of wholesale tools built into Shopify itself. Shopify retired the old Shopify Plus
+                Wholesale channel in 2024, and these native B2B tools replaced it. Selling B2B on Shopify comes down to a
+                few parts. Once you know them, it is easy to see which of your rules fit and which need extra work.
+              </p>
+              <h3 style={h3Style}>Shopify B2B plans: Basic, Grow, Advanced or Plus</h3>
+              <p>
+                You can run Shopify B2B without Plus. It works on the Basic, Grow, Advanced and Shopify Plus plans, and
+                it is not available on the Starter or Retail plans. The lower plans allow 3 active catalog assignments
+                across your B2B markets. Shopify Plus B2B features add catalogs assigned straight to one company,
+                deposits, partial payments and payment requests per fulfillment.
               </p>
               <h3 style={h3Style}>Company accounts and locations</h3>
               <p>
@@ -438,7 +518,7 @@ export default function ShopifyPlusB2BPage() {
                 order in cases of 12. Price breaks lower the unit price at higher quantities, for example 10% off at 100
                 units.
               </p>
-              <h3 style={h3Style}>Payment terms: net 30, net 60 and more</h3>
+              <h3 style={h3Style}>Shopify B2B payment terms: net 30, net 60 and more</h3>
               <p>
                 You set payment terms on a company location or on a draft order. Shopify offers net 7, 15, 30, 45, 60
                 and 90, due on fulfillment, and a fixed date on draft orders. The buyer places the order without paying.
@@ -457,7 +537,9 @@ export default function ShopifyPlusB2BPage() {
               Sources: <a href={SRC_COMPANIES} {...ext} style={srcLink}>Shopify Help, B2B companies</a>;{' '}
               <a href={SRC_CATALOGS} {...ext} style={srcLink}>Shopify Help, catalogs</a>;{' '}
               <a href={SRC_TERMS} {...ext} style={srcLink}>Shopify Help, payment terms</a>;{' '}
-              <a href={SRC_PLAN_FEATURES} {...ext} style={srcLink}>Shopify Help, B2B features by plan</a>. Read {READ_ON}.
+              <a href={SRC_PLAN_FEATURES} {...ext} style={srcLink}>Shopify Help, B2B features by plan</a>. Read {READ_ON};
+              plan list re-read {READ_ON_DEC}. Wholesale channel retirement:{' '}
+              <a href={SRC_SHOPIFY_PLUS_B2B_BLOG} {...ext} style={srcLink}>Shopify, Shopify Plus B2B for wholesale selling</a>, read {READ_ON_DEC}.
             </p>
           </div>
         </section>
@@ -466,10 +548,11 @@ export default function ShopifyPlusB2BPage() {
         <section className="pp-sec tint" id="blended-vs-separate">
           <div className="pp-wrap">
             <p className="pp-mlabel">{'// store setup'}</p>
-            <h2 style={{ marginTop: '10px' }}>Blended store vs separate wholesale store</h2>
+            <h2 style={{ marginTop: '10px' }}>Shopify wholesale store: blended or separate</h2>
             <p className="pp-lead" style={{ marginTop: '12px', maxWidth: '64ch' }}>
-              A blended store serves retail shoppers and trade buyers from one Shopify store. Trade buyers log in and see
-              their own prices and terms. A separate wholesale store is a second store just for trade.
+              A Shopify wholesale portal can live inside your retail store or in a store of its own. A blended store
+              serves retail shoppers and trade buyers from one Shopify store. Trade buyers log in and see their own prices
+              and terms. A separate wholesale store is a second store just for trade.
             </p>
             <div style={{ marginTop: '28px', overflowX: 'auto' }}>
               <table className="pp-table">
@@ -563,6 +646,13 @@ export default function ShopifyPlusB2BPage() {
                 need to collect resale certificates, we connect Avalara AvaTax or Vertex.
               </p>
               <p>
+                Two ERPs have their own pages. For NetSuite, our{' '}
+                <Link href="/services/shopify-netsuite-integration" style={srcLink}>Shopify NetSuite integration</Link>{' '}
+                page shows how NetSuite price levels become Shopify B2B catalogs. For QuickBooks Online, Desktop and
+                Enterprise, see{' '}
+                <Link href="/services/shopify-quickbooks-integration" style={srcLink}>Shopify QuickBooks integration</Link>.
+              </p>
+              <p>
                 On Odoo we have built this kind of sync before: the Sow Easy trade store on WooCommerce reads stock,
                 pricing and SKUs from Odoo, and that build is being tested on staging.
               </p>
@@ -576,9 +666,10 @@ export default function ShopifyPlusB2BPage() {
             <div style={{ display: 'grid', gridTemplateColumns: '1.05fr 0.95fr', gap: 'clamp(28px,4vw,52px)', alignItems: 'center' }} className="pp-herogrid">
               <div>
                 <p className="pp-mlabel">{'// what we build'}</p>
-                <h2 style={{ marginTop: '8px' }}>What FactoryJet builds on top of Shopify B2B</h2>
+                <h2 style={{ marginTop: '8px' }}>Shopify Plus for wholesale: what FactoryJet builds on top</h2>
                 <p className="pp-lead" style={{ marginTop: '14px' }}>
-                  Shopify’s own features come first. We write code only where your rules go past them.
+                  Shopify’s own features come first. Before anyone picks the best wholesale app for Shopify, we check
+                  whether Shopify B2B already covers the rule. We write code only where your rules go past it.
                 </p>
                 <div style={{ marginTop: '22px' }}>
                   <ModalCTAButton label="Scope my Shopify B2B build" region="us" btnVariant="secondary-light" />
@@ -603,11 +694,43 @@ export default function ShopifyPlusB2BPage() {
           </div>
         </section>
 
+        {/* ── Manufacturers and industrial suppliers ── */}
+        <section className="pp-sec" id="manufacturers" style={{ borderBottom: '1px solid var(--pp-line)' }}>
+          <div className="pp-wrap">
+            <div style={{ display: 'grid', gridTemplateColumns: '0.85fr 1.15fr', gap: 'clamp(28px,5vw,60px)', alignItems: 'start' }} className="pp-herogrid">
+              <div>
+                <p className="pp-mlabel">{'// manufacturers'}</p>
+                <h2 style={{ marginTop: '10px' }}>Shopify Plus for manufacturers and industrial suppliers</h2>
+                <p className="pp-lead" style={{ marginTop: '14px' }}>
+                  Shopify Plus implementation for B2B manufacturers usually means a Shopify B2B portal for dealers and distributors. Each
+                  dealer logs in, sees its contract prices and orders on net terms, while your ERP stays the record for
+                  stock and credit. For industrial suppliers, Shopify B2B ecommerce also needs case-pack ordering and
+                  freight options at checkout.
+                </p>
+                <p style={{ marginTop: '14px', fontSize: '15px', lineHeight: 1.65, color: 'var(--pp-body)' }}>
+                  If you are looking for a Shopify Plus agency with manufacturing experience, judge it on your own
+                  catalog. We build a working draft with your products and one of your price lists before you sign. The
+                  B2B ordering builds we can name, GPSUK on Commerceflo and Sow Easy on WooCommerce with Odoo, are at the
+                  foot of this page.
+                </p>
+              </div>
+              <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '12px' }}>
+                {MAKER_PARTS.map((x) => (
+                  <li key={x.t} className="pp-card">
+                    <h3 style={{ fontFamily: 'var(--pp-disp)', fontSize: '16px', color: 'var(--pp-ink)', marginBottom: '6px' }}>{x.t}</h3>
+                    <p style={{ fontSize: '14.5px', color: 'var(--pp-body)' }}>{x.d}</p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </section>
+
         {/* ── Market cost ranges ── */}
         <section className="pp-sec" id="cost">
           <div className="pp-wrap pp-narrow">
             <p className="pp-mlabel">{'// what it costs'}</p>
-            <h2 style={{ marginTop: '10px' }}>What a Shopify Plus B2B build costs</h2>
+            <h2 style={{ marginTop: '10px' }}>Shopify Plus B2B pricing: what a build costs</h2>
             <div className="pp-editorial" style={{ marginTop: '20px' }}>
               <p>
                 Published market ranges, from two third-party guides:
@@ -705,7 +828,7 @@ export default function ShopifyPlusB2BPage() {
         <section className="pp-sec">
           <div className="pp-wrap pp-narrow">
             <p className="pp-mlabel">{'// choosing an agency'}</p>
-            <h2 style={{ marginTop: '10px' }}>Four questions to ask any Shopify B2B agency</h2>
+            <h2 style={{ marginTop: '10px' }}>Four questions to ask any B2B Shopify agency</h2>
             <ol style={{ listStyleType: 'decimal', paddingLeft: '1.5rem', display: 'flex', flexDirection: 'column', gap: '1rem', marginTop: '20px' }}>
               {AGENCY_QUESTIONS.map((x) => (
                 <li key={x.q}>
@@ -772,9 +895,9 @@ export default function ShopifyPlusB2BPage() {
                   </div>
                 </div>
                 <p style={{ marginTop: '20px', fontSize: '13.5px', color: 'var(--pp-muted)' }}>
-                  Explore related capabilities: <Link href="/b2b-ecommerce" style={srcLink}>B2B e-commerce platforms</Link>, <Link href="/services/shopify-development" style={srcLink}>Shopify store development</Link>, <Link href="/services/shopify-edi-integration" style={srcLink}>EDI orders from B2B customers</Link>, <Link href="/services/shopify-hubspot-integration" style={srcLink}>Shopify HubSpot integration for B2B companies and deals</Link>, <Link href="/agentic-commerce" style={srcLink}>agentic commerce</Link>, and <Link href="/services/ai-agent-development" style={srcLink}>AI agent operations</Link>. If a customer buys through Coupa or SAP Ariba, see our{' '}
-                  <Link href="/b2b-ecommerce/punchout-catalog" style={srcLink}>punchout catalog integration</Link>. Selling to trade buyers in Britain? Read the{' '}
-                  <Link href="/uk/shopify-plus-b2b" style={srcLink}>UK Shopify Plus B2B page</Link>.
+                  Explore related capabilities: <Link href="/b2b-ecommerce" style={srcLink}>B2B ecommerce portals for manufacturers and distributors</Link>, <Link href="/services/shopify-development" style={srcLink}>Shopify store development</Link>, <Link href="/services/shopify-edi-integration" style={srcLink}>EDI orders from B2B customers</Link>, <Link href="/services/shopify-hubspot-integration" style={srcLink}>Shopify HubSpot integration for B2B companies and deals</Link>, <Link href="/agentic-commerce" style={srcLink}>agentic commerce</Link>, and <Link href="/services/ai-agent-development" style={srcLink}>AI agent operations</Link>. If a customer buys through Coupa or SAP Ariba, see our{' '}
+                  <Link href="/b2b-ecommerce/punchout-catalog" style={srcLink}>punchout catalog integration</Link>. For Shopify Plus work beyond B2B, such as checkout extensions and expansion stores, see our{' '}
+                  <Link href="/services/shopify-plus-agency" style={srcLink}>Shopify Plus agency</Link> page.
                 </p>
               </div>
               {/* B2B proof, 2026-10-29: GPSUK (Commerceflo) and Sow Easy (WordPress
@@ -789,7 +912,7 @@ export default function ShopifyPlusB2BPage() {
                   </div>
                 </div>
                 <p style={{ fontSize: '15px', lineHeight: 1.6, color: 'var(--pp-body)', margin: '0 0 12px 0' }}>
-                  <b>GPSUK</b>, promotional products, United Kingdom. A trade storefront on Commerceflo. Business buyers
+                  <b>GPSUK</b>, promotional products. A trade storefront on Commerceflo. Business buyers
                   log in, see their own account pricing, and move from quote to order without anyone retyping it.
                 </p>
                 <p style={{ fontSize: '15px', lineHeight: 1.6, color: 'var(--pp-body)', margin: '0 0 18px 0' }}>
