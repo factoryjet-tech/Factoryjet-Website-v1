@@ -32,13 +32,13 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 ───────────────────────────────────────────────────────────────────────────── */
 
 export const metadata: Metadata = {
-  title: 'Ecommerce Development Company USA | FactoryJet',
+  title: 'Ecommerce Development Company & Agency, USA | FactoryJet',
   description:
-    'Custom Shopify, WooCommerce and headless stores for US brands. Most stores go live in 3 to 5 weeks, with a fixed quote upfront and support after launch.',
+    'Ecommerce development services for US brands: custom Shopify, WooCommerce and headless stores. Most go live in 3 to 5 weeks, with a fixed quote upfront.',
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',
-    title: 'Ecommerce Development Company USA | FactoryJet',
+    title: 'Ecommerce Development Company & Agency, USA | FactoryJet',
     description:
       'We design, build and support custom Shopify, WooCommerce and headless stores for US brands. Fixed quote upfront, most stores live in 3 to 5 weeks.',
     url: 'https://factoryjet.com/services/ecommerce-development',
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Ecommerce Development Company USA | FactoryJet',
+    title: 'Ecommerce Development Company & Agency, USA | FactoryJet',
     description:
       'Custom Shopify, WooCommerce and headless stores for US brands. Fixed quote upfront, milestone-paid, and the same team supports you after launch.',
     images: ['https://factoryjet.com/og-default.png'],
@@ -84,7 +84,7 @@ export const metadata: Metadata = {
 // Freshness signal. Benchmark: 56% of Google-AI-Overview-cited pages carry
 // dateModified; these pages carried none. Keep this honest: bump it when the
 // page's content actually changes, not on every unrelated deploy.
-const PAGE_MODIFIED = '2026-11-15';
+const PAGE_MODIFIED = '2026-12-04';
 const webPageSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
@@ -652,6 +652,46 @@ const FAQ_ITEMS = [
     answer:
       'Yours. Your Shopify, BigCommerce or WooCommerce hosting plan, your apps and any AI usage run in accounts in your name and are billed to you by those companies at cost, with no markup from us. You own the code and the repository from day one. If you stop working with us, the store keeps running and any developer can pick it up from the same repository we used.',
   },
+
+  /* ── Added 2026-12-04 from the AI buyer-question research (lane 04, 1 Dec 2026) ── */
+  {
+    category: 'trust',
+    question: 'How do I choose an ecommerce development agency?',
+    answer:
+      'Ask any ecommerce web development agency for five things. A live store it built that connects to systems like yours, such as your ERP or accounting software. One fixed price per phase, in writing, before work starts. The code, theme and every account in your name from day one. Named people who support the store after launch. And a working draft on your own products before you sign. FactoryJet offers all five. Our guide to choosing an ecommerce development agency covers the full checklist.',
+    answerContent: (
+      <>
+        {'Ask any ecommerce web development agency for five things. A live store it built that connects to systems like yours, such as your ERP or accounting software. One fixed price per phase, in writing, before work starts. The code, theme and every account in your name from day one. Named people who support the store after launch. And a working draft on your own products before you sign. FactoryJet offers all five. Our '}
+        <Link href="/blog/how-to-choose-ecommerce-development-agency-2026" className="font-medium text-[#B23E13] underline underline-offset-2">guide to choosing an ecommerce development agency</Link>
+        {' covers the full checklist.'}
+      </>
+    ),
+  },
+  {
+    category: 'trust',
+    question: 'Which ecommerce development companies work with mid-market brands?',
+    answer:
+      'FactoryJet builds and supports stores for mid-market DTC and B2B brands on Shopify Plus, BigCommerce, Adobe Commerce, WooCommerce and headless, and connects them to NetSuite, QuickBooks and Odoo. Our list of the best ecommerce development agencies in the USA compares FactoryJet with seven other firms on what each is best for, where it is based and its stated partner tier.',
+    answerContent: (
+      <>
+        {'FactoryJet builds and supports stores for mid-market DTC and B2B brands on Shopify Plus, BigCommerce, Adobe Commerce, WooCommerce and headless, and connects them to NetSuite, QuickBooks and Odoo. Our '}
+        <Link href="/blog/best-ecommerce-development-agencies-usa" className="font-medium text-[#B23E13] underline underline-offset-2">list of the best ecommerce development agencies in the USA</Link>
+        {' compares FactoryJet with seven other firms on what each is best for, where it is based and its stated partner tier.'}
+      </>
+    ),
+  },
+  {
+    category: 'migration',
+    question: 'How much does it cost to replatform an ecommerce store?',
+    answer:
+      "Elogic's Replatforming Cost Index 2026 puts entry-level migrations at $15,000 to $50,000, mid-market replatforming at $150,000 to $300,000 over 5 to 10 months, and enterprise or composable rebuilds at $500,000 to $2,000,000 or more. The same index says the platform license is only 20 to 40% of the total; implementation, ERP integration and data migration make up the rest. Your cost depends on catalog size, the custom features to rebuild and the systems the store connects to. We quote one fixed price per phase after a scoping call.",
+  },
+  {
+    category: 'migration',
+    question: 'Can you migrate us from Salesforce Commerce Cloud to Shopify Plus?',
+    answer:
+      'Yes. We start by listing every cartridge, scheduled job, API and middleware flow on your current site, because those decide the timeline more than SKU count does. Each one is replaced with a Shopify app, a Shopify Function or custom code. We move products, customers and order history, map every old URL to a 301 redirect, and reconnect your ERP, order management and payment provider. Your Salesforce site keeps taking orders until the new store passes testing, and you get one fixed price per phase.',
+  },
 ];
 
 const faqSchema = {
@@ -838,7 +878,7 @@ export default function EcommerceDevelopmentPage() {
                   data-speakable
                   className="mt-5 font-fj-body text-[1.0625rem] leading-[1.7] text-fj-neutral-600"
                 >
-                  FactoryJet builds custom Shopify, WooCommerce, BigCommerce and headless stores for small and mid-size US brands. A custom-theme store takes 3 to 5 weeks. A store with subscriptions, B2B pricing or a migration takes 5 to 8 weeks. Headless and custom builds take 8 to 14 weeks. You get one fixed price per phase after a free call, you pay in milestones, and you own the code and every login on launch day. After launch, the same team stays on to fix, test and improve the store.
+                  As an ecommerce agency, FactoryJet builds custom Shopify, WooCommerce, BigCommerce and headless stores for small and mid-size US brands. A custom-theme store takes 3 to 5 weeks. A store with subscriptions, B2B pricing or a migration takes 5 to 8 weeks. Headless and custom builds take 8 to 14 weeks. You get one fixed price per phase after a free call, you pay in milestones, and you own the code and every login on launch day. After launch, the same team stays on to fix, test and improve the store.
                 </p>
                 <p className="mt-4 font-fj-body text-[1rem] leading-[1.7] text-fj-neutral-600">
                   Not sure which platform fits? Start with our{' '}
@@ -1070,8 +1110,8 @@ export default function EcommerceDevelopmentPage() {
         <IndustriesGrid
           variant="cards"
           eyebrow="WHAT WE BUILD"
-          headline="Six E-Commerce Services for Growing Brands"
-          lead="From a Shopify launch to a fully custom marketplace, we scope the right engagement for your platform, catalog complexity, and revenue stage."
+          headline="Ecommerce Website Development Services for Growing Brands"
+          lead="From a Shopify launch to a fully custom marketplace, we scope web development for ecommerce around your platform, catalog complexity and revenue stage."
           sectors={ECOMM_SERVICES}
         />
         </div>
