@@ -78,6 +78,14 @@ export default function AiAgentDevelopmentPage() {
       <SiteHeader cta={{ label: 'See a demo on my data', href: '/contact' }} />
         <StickyCtaLabel label="See a demo on my data" title="Demo first" />
       <AiAgentDevelopmentSections />
+      <aside aria-label="Compare AI agent developers" className="bg-white px-6 py-8 md:px-8">
+        <p className="mx-auto max-w-[1120px] font-fj-body text-base leading-relaxed text-fj-neutral-600">
+          <a href="/comparisons/factoryjet-vs-azumo" className="font-semibold text-[#B23E13] underline">Compare FactoryJet and Azumo</a>;{' '}
+          <a href="/comparisons/factoryjet-vs-leewayhertz" className="font-semibold text-[#B23E13] underline">compare FactoryJet and LeewayHertz</a>;{' '}
+          <a href="/comparisons/factoryjet-vs-markovate" className="font-semibold text-[#B23E13] underline">compare FactoryJet and Markovate</a>.
+          {' '}For pilot scope and workflow evidence, compare <a href="/comparisons/factoryjet-vs-master-of-code-global" className="font-semibold text-[#B23E13] underline">FactoryJet and Master of Code Global</a>.
+        </p>
+      </aside>
       <SiteFooter />
     </>
   );

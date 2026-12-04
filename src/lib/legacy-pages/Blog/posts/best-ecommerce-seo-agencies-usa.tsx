@@ -94,6 +94,7 @@ export const post: BlogPost = {
       <p className="mb-4"><strong>Disclosure, up front:</strong> FactoryJet wrote this list and lists itself first. The other seven follow in the order our research set. Everything about the other seven was fetched from their own websites on 7 September 2026 and is quoted or attributed. Nobody paid to appear.</p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">The eight compared</h2>
+      <p className="mb-4">For a focused comparison of implementation and ongoing search work, read <a href="/comparisons/factoryjet-vs-webfx" className="text-[#B23E13] underline">FactoryJet vs WebFX</a>.</p>
       <div className="overflow-x-auto mb-6">
         <table className="w-full text-sm border-collapse">
           <thead>

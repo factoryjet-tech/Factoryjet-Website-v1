@@ -1,58 +1,41 @@
 import type { Metadata } from 'next'
-import Breadcrumbs from '@/components/v2/Breadcrumbs';
+import Breadcrumbs from '@/components/v2/Breadcrumbs'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 
 import SiteHeader from '@/components/v2/SiteHeader'
 import SiteFooter from '@/components/v2/SiteFooter'
-import Heading from '@/components/v2/Heading'
-import FAQ from '@/components/v2/FAQ'
-import TalkToFounder from '@/components/v2/TalkToFounder'
+import { CALENDLY_URL } from '@/components/v2/TalkToFounder'
 import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns'
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema'
-import {
-  AccidentAgentWorkflow,
-  CaseStudyHeroVisual,
-  CaseStudyScreenshotGallery,
-  CaseVisualIcon,
-  VISUAL_CASE_SLUGS,
-} from '@/components/v2/CaseStudyVisuals'
+import { AccidentAgentWorkflow } from '@/components/v2/CaseStudyVisuals'
 import '@/components/v2/CaseStudyVisuals.css'
+import '@/components/v2/CaseStudyDetail.css'
 
 import {
   CASE_STUDIES,
   CLIENT_ENGAGEMENTS,
   getCaseStudyBySlug,
   type CaseStudy,
-  type CaseStudyMetric,
-  type CaseStudyGlanceTile,
   type CaseStudyScreenshot,
-  type CaseStudySnapshot,
-  type CaseStudyServiceLink,
 } from '@/data/case-studies'
 import { parseInlineLinks } from '@/data/case-studies/inline-links'
 
 /**
- * Case Study Visual Template — `/case-studies/{slug}/`.
+ * Case study page, `/case-studies/{slug}/`.
  *
- * 10-section layout per audit-current-state/26_case_study_mockup_and_repositioning_2026-05-28.md
- * "Visual template mockup". Dark/light rhythm: hero light → at-a-glance cream
- * → challenge dark → approach light → solution cream → results dark
- * → testimonial light → CTA cream → related light → FAQ cream.
+ * Layout approved by Bhavesh on 3 Dec 2026 from the "Case study page redesign"
+ * artifact, modelled on the Devora case study template: a split hero, the whole
+ * story in one 760px reading column on the warm tint, plain result cards, a
+ * two-column FAQ, two related cases and one dark closing band. It replaced the
+ * May 2026 ten-section layout (dot grids, glow orbs, two dark sections).
  *
- * Every section gracefully degrades when its CaseStudy field is undefined,
- * so cases can ship progressively as interview data lands.
- *
- * Pure server component — no `'use client'`. Native HTML/CSS only.
- * v2 tokens: orange #F05A28, cream #FAFAF7, charcoal #0F0F12. No blue.
+ * Every section renders only when its CaseStudy field has content, so older
+ * cases with fewer fields still read cleanly. Pure server component; styles in
+ * src/components/v2/CaseStudyDetail.css.
  */
 
-const ORANGE = '#F05A28'
-const ORANGE_DEEP = '#C94A1A'
-// Body-size link text on white and cream. #C94A1A is 4.49:1 on cream, just under AA.
-const ORANGE_LINK = '#B23E13'
-const CHARCOAL = '#0F0F12'
-const CREAM = '#FAFAF7'
+const WLG_SLUG = 'washington-law-group-accident-detection-agent'
 
 type Props = {
   params: Promise<{ slug: string }>
@@ -161,19 +144,7 @@ function clientOrganizationJsonLd(cs: CaseStudy, slug: string) {
   }
 }
 
-// ───── Section helpers ──────────────────────────────────────────────────────
-
-/** Orange eyebrow used at the top of every section. */
-function Eyebrow({ children, dark = false }: { children: React.ReactNode; dark?: boolean }) {
-  return (
-    <p
-      className="font-fj-mono text-[11px] font-bold uppercase"
-      style={{ letterSpacing: '0.14em', color: dark ? ORANGE : ORANGE_DEEP }}
-    >
-      {children}
-    </p>
-  )
-}
+// ───── Helpers ──────────────────────────────────────────────────────────────
 
 /** "https://www.example.com/" becomes "example.com". A path is kept when there is one. */
 function clientUrlLabel(url: string) {
@@ -185,269 +156,32 @@ function clientUrlLabel(url: string) {
  * One paragraph of body copy with its inline links rendered as plain <a href>.
  * Link syntax and its limits: src/data/case-studies/inline-links.ts.
  */
-function renderInline(text: string, dark = false) {
+function renderInline(text: string) {
   return parseInlineLinks(text).map((segment, i) =>
     typeof segment === 'string' ? (
       segment
     ) : (
-      <a
-        key={i}
-        href={segment.href}
-        target="_blank"
-        rel="noopener"
-        className="font-medium underline underline-offset-2"
-        style={{ color: dark ? ORANGE : ORANGE_LINK }}
-      >
+      <a key={i} href={segment.href} target="_blank" rel="noopener">
         {segment.text}
       </a>
     )
   )
 }
 
-/** Crystal card — v2 "premium" surface used for KPI tiles + result cards. */
-function CrystalCard({
-  children,
-  dark = false,
-  className = '',
-}: {
-  children: React.ReactNode
-  dark?: boolean
-  className?: string
-}) {
-  if (dark) {
-    return (
-      <div
-        className={`relative overflow-hidden rounded-2xl border border-white/10 p-6 ${className}`.trim()}
-        style={{
-          backgroundColor: 'rgba(255,255,255,0.03)',
-          backgroundImage:
-            'radial-gradient(ellipse 100% 80% at 20% 0%, rgba(240,90,40,0.10) 0%, transparent 65%)',
-        }}
-      >
-        {children}
-      </div>
-    )
-  }
+function paragraphs(body?: string) {
+  return (body ?? '').split('\n').map((p) => p.trim()).filter(Boolean)
+}
+
+function Paras({ body }: { body?: string }) {
   return (
-    <div
-      className={`relative overflow-hidden rounded-2xl border border-black/[0.08] bg-white p-6 ${className}`.trim()}
-      style={{
-        backgroundImage:
-          'radial-gradient(ellipse 100% 80% at 20% 0%, rgba(240,90,40,0.04) 0%, transparent 65%)',
-        boxShadow: '0 1px 2px rgba(15,15,18,0.04), 0 4px 16px rgba(15,15,18,0.04)',
-      }}
-    >
-      {children}
-    </div>
+    <>
+      {paragraphs(body).map((p, i) => (
+        <p key={i}>{renderInline(p)}</p>
+      ))}
+    </>
   )
 }
 
-// ───── SECTION 1 — HERO ─────────────────────────────────────────────────────
-function HeroSection({ cs }: { cs: CaseStudy }) {
-  const engagement = CLIENT_ENGAGEMENTS.find((entry) => entry.caseSlug === cs.slug)
-  const stats = cs.heroStats ?? []
-  const enhanced = VISUAL_CASE_SLUGS.has(cs.slug)
-  const accidentAgent = cs.slug === 'washington-law-group-accident-detection-agent'
-  return (
-    <section
-      className="cs-hero relative overflow-hidden py-14 md:py-20"
-      style={{
-        backgroundColor: CREAM,
-        backgroundImage: [
-          'radial-gradient(circle 380px at -60px -80px, rgba(240,90,40,0.14) 0%, rgba(240,90,40,0.05) 55%, transparent 72%)',
-          'radial-gradient(circle, rgba(15,15,18,0.09) 1px, transparent 1px)',
-        ].join(', '),
-        backgroundSize: '100%, 22px 22px',
-      }}
-    >
-      {/* Bottom shimmer separator */}
-      <div
-        className="pointer-events-none absolute inset-x-0 bottom-0 h-px"
-        style={{
-          background:
-            'linear-gradient(90deg, transparent 0%, rgba(240,90,40,0.22) 30%, rgba(240,90,40,0.22) 70%, transparent 100%)',
-        }}
-        aria-hidden="true"
-      />
-
-      <div className="relative mx-auto max-w-[1120px] px-6 md:px-8">
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start lg:gap-12">
-          {/* LEFT, eyebrow + headline + tagline + stats */}
-          <div className="lg:col-span-7">
-            <Eyebrow>Case Study · {cs.category ?? cs.industry}</Eyebrow>
-            <Heading as="h1" size="hero" className="mt-4 text-fj-ink">
-              {cs.headline}
-            </Heading>
-            {engagement && (
-              <p className="mt-4 font-fj-mono text-sm text-[#C94A1A]">
-                {engagement.status}
-              </p>
-            )}
-            {cs.tagline && (
-              <p
-                className="mt-5 max-w-[620px] font-fj-body text-fj-neutral-600"
-                style={{ fontSize: '1.125rem', lineHeight: 1.6 }}
-              >
-                {cs.tagline}
-              </p>
-            )}
-
-            {/* 30 Nov 2026 (ChatGPT landing fix 1): on a 390px phone the first
-                contact option sat ~1,500px down (the Calendly card). This puts a
-                plain link to /contact in the first screen. Same style as the
-                TalkToFounder compact button. */}
-            <Link
-              href="/contact"
-              className="mt-6 inline-flex items-center gap-2 rounded-full px-5 py-2.5 font-fj-body text-sm font-semibold text-white transition-all hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
-              style={{
-                background: ORANGE_LINK,
-                boxShadow: '0 4px 16px rgba(178,62,19,0.25), 0 1px 3px rgba(178,62,19,0.15)',
-                outlineColor: ORANGE,
-              }}
-            >
-              Talk to us about a project like this
-            </Link>
-
-            {enhanced && <div className="csv-hero-mobile" data-visual-enhancement>{accidentAgent ? <AccidentAgentWorkflow animated /> : <CaseStudyHeroVisual cs={cs} />}</div>}
-
-            {/* Hero maxi-stats row (3) */}
-            {stats.length > 0 && (
-              <div className="mt-10 grid gap-6 border-t border-black/[0.08] pt-8"
-                style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 220px), 1fr))' }}>
-                {stats.slice(0, 3).map((s, i) => (
-                  <div key={i} style={{ minWidth: 0 }}>
-                    <p
-                      className="fj-display font-fj-display font-bold tracking-[-0.025em]"
-                      style={{ color: ORANGE, fontSize: s.value.length > 8 ? 'clamp(1.25rem, 2vw, 1.75rem)' : 'clamp(1.75rem, 3vw, 2.5rem)', lineHeight: 1.2, overflowWrap: 'anywhere' }}
-                    >
-                      {s.value}
-                    </p>
-                    <p className="mt-2 font-fj-body text-[12px] sm:text-[13px] leading-[1.45] text-fj-neutral-600">
-                      {s.label}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            )}
-          </div>
-
-          {/* RIGHT, client logo + meta */}
-          <div className="lg:col-span-5">
-            {enhanced && <div className="csv-hero-desktop" data-visual-enhancement>{accidentAgent ? <div className="mb-6"><AccidentAgentWorkflow animated /></div> : <CaseStudyHeroVisual cs={cs} />}</div>}
-            <div
-              className="cs-hero-meta flex h-full min-h-[260px] flex-col justify-between rounded-2xl border border-black/[0.08] bg-white p-7"
-              style={{
-                backgroundImage:
-                  'radial-gradient(ellipse 100% 80% at 80% 10%, rgba(240,90,40,0.06) 0%, transparent 65%)',
-              }}
-            >
-              <div>
-                <p
-                  className="font-fj-mono text-[10px] font-bold uppercase"
-                  style={{ letterSpacing: '0.16em', color: 'rgba(15,15,18,0.45)' }}
-                >
-                  Client
-                </p>
-                <div className="mt-3 flex items-center gap-4">
-                  {cs.clientLogoUrl ? (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img
-                      src={cs.clientLogoUrl}
-                      alt={`${cs.client} logo`}
-                      width={64}
-                      height={64}
-                      className="h-12 w-12 rounded-lg object-contain"
-                    />
-                  ) : (
-                    <div
-                      className="flex h-12 w-12 items-center justify-center rounded-lg text-white"
-                      style={{
-                        background: `linear-gradient(135deg, ${CHARCOAL} 0%, ${ORANGE} 100%)`,
-                        fontFamily: 'var(--font-clash-display), serif',
-                        fontWeight: 700,
-                      }}
-                      aria-hidden="true"
-                    >
-                      {cs.client.charAt(0)}
-                    </div>
-                  )}
-                  <p className="fj-display font-fj-display text-[1.5rem] font-semibold text-fj-ink">
-                    {cs.client}
-                  </p>
-                </div>
-              </div>
-
-              <dl className="mt-8 grid grid-cols-2 gap-y-4 gap-x-6">
-                <div>
-                  <dt className="font-fj-mono text-[10px] font-bold uppercase text-fj-neutral-400" style={{ letterSpacing: '0.14em' }}>
-                    Industry
-                  </dt>
-                  <dd className="mt-1 font-fj-body text-[0.9375rem] font-medium text-fj-ink">{cs.industry}</dd>
-                </div>
-                {cs.location && (
-                  <div>
-                    <dt className="font-fj-mono text-[10px] font-bold uppercase text-fj-neutral-400" style={{ letterSpacing: '0.14em' }}>
-                      Location
-                    </dt>
-                    <dd className="mt-1 font-fj-body text-[0.9375rem] font-medium text-fj-ink">{cs.location}</dd>
-                  </div>
-                )}
-                {cs.clientUrl && (
-                  <div className="col-span-2">
-                    <dt className="font-fj-mono text-[10px] font-bold uppercase text-fj-neutral-400" style={{ letterSpacing: '0.14em' }}>
-                      Website
-                    </dt>
-                    <dd className="mt-0.5 font-fj-body text-[0.9375rem] font-medium" style={{ overflowWrap: 'anywhere' }}>
-                      <a
-                        href={cs.clientUrl}
-                        target="_blank"
-                        rel="noopener"
-                        className="inline-block py-0.5 underline underline-offset-2"
-                        style={{ color: ORANGE_LINK }}
-                      >
-                        {clientUrlLabel(cs.clientUrl)}
-                      </a>
-                    </dd>
-                  </div>
-                )}
-                {cs.services?.length > 0 && (
-                  <div className="col-span-2">
-                    <dt className="font-fj-mono text-[10px] font-bold uppercase text-fj-neutral-400" style={{ letterSpacing: '0.14em' }}>
-                      Services
-                    </dt>
-                    <dd className={accidentAgent ? 'csv-service-map mt-2' : 'mt-2 flex flex-wrap gap-1.5'}>
-                      {cs.services.map((s, i) => (
-                        <span
-                          key={s}
-                          className="inline-flex items-center rounded-full px-2.5 py-1 font-fj-body text-[11px] font-medium"
-                          style={{ background: 'rgba(240,90,40,0.08)', color: ORANGE_DEEP }}
-                        >
-                          {accidentAgent && <CaseVisualIcon kind={i} />}
-                          {s}
-                        </span>
-                      ))}
-                    </dd>
-                  </div>
-                )}
-              </dl>
-            </div>
-          </div>
-        </div>
-
-        {/* Pinned founder card at hero bottom */}
-        <div className="cs-hero-founder mt-12">
-          <TalkToFounder
-            variant="compact"
-            theme="light"
-            mailtoSubject={`About the ${cs.client} case study`}
-          />
-        </div>
-      </div>
-    </section>
-  )
-}
-
-// ───── SECTION 1b — IN SHORT (answer-first summary) ─────────────────────────
 function formatUpdated(iso: string) {
   return new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', {
     day: 'numeric',
@@ -457,8 +191,118 @@ function formatUpdated(iso: string) {
   })
 }
 
-function SnapshotSection({ cs }: { cs: CaseStudy }) {
-  const snap: CaseStudySnapshot | undefined = cs.snapshot
+type Fact = { label: string; value: string; note?: string; href?: string }
+
+/** Hero facts: the glance tiles when a case has them, else the basics we always know. */
+function heroFacts(cs: CaseStudy): Fact[] {
+  const engagement = CLIENT_ENGAGEMENTS.find((entry) => entry.caseSlug === cs.slug)
+  // Glance labels are stored in capitals ("URLS KEPT"); show them in sentence case.
+  const ACRONYMS: Record<string, string> = { URLS: 'URLs', URL: 'URL', SKUS: 'SKUs', AI: 'AI', SEO: 'SEO', ERP: 'ERP', B2B: 'B2B', US: 'US', UK: 'UK' }
+  const sentence = (label: string) =>
+    label
+      .split(' ')
+      .map((w, i) => ACRONYMS[w.toUpperCase()] ?? (i === 0 ? w.charAt(0).toUpperCase() + w.slice(1).toLowerCase() : w.toLowerCase()))
+      .join(' ')
+  if (cs.glanceTiles?.length) {
+    const facts: Fact[] = cs.glanceTiles.slice(0, 6).map((t) => ({ label: sentence(t.label), value: t.value, note: t.note }))
+    if (engagement && !facts.some((f) => f.label === 'Status')) facts.push({ label: 'Status', value: engagement.status })
+    return facts
+  }
+  const facts: Fact[] = [{ label: 'Client', value: cs.client, note: cs.location }]
+  facts.push({ label: 'Industry', value: cs.industry })
+  if (cs.clientUrl) facts.push({ label: 'Website', value: clientUrlLabel(cs.clientUrl), href: cs.clientUrl })
+  if (engagement) facts.push({ label: 'Status', value: engagement.status })
+  return facts
+}
+
+function FactList({ facts }: { facts: Fact[] }) {
+  return (
+    <dl className="csd-facts">
+      {facts.map((f) => (
+        <div key={f.label}>
+          <dt>{f.label}</dt>
+          <dd>
+            {f.href ? (
+              <a href={f.href} target="_blank" rel="noopener">
+                {f.value}
+              </a>
+            ) : (
+              f.value
+            )}
+            {f.note && <span>{f.note}</span>}
+          </dd>
+        </div>
+      ))}
+    </dl>
+  )
+}
+
+// ───── Hero ─────────────────────────────────────────────────────────────────
+function HeroSection({ cs }: { cs: CaseStudy }) {
+  const desktop = cs.screenshots?.find((s) => s.device !== 'mobile')
+  const phone = cs.screenshots?.find((s) => s.device === 'mobile')
+  const image = cs.heroImage ?? (desktop ? { src: desktop.src, alt: desktop.alt, caption: desktop.caption } : undefined)
+  const facts = heroFacts(cs)
+  const wlg = cs.slug === WLG_SLUG
+
+  let media: React.ReactNode
+  if (wlg) {
+    media = (
+      <div className="csd-visual" data-visual-enhancement>
+        <AccidentAgentWorkflow animated />
+      </div>
+    )
+  } else if (image) {
+    media = (
+      <>
+        <div className="csd-cover">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="is-main" src={image.src} alt={image.alt} fetchPriority="high" decoding="async" />
+          {phone && !cs.heroImage && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img className="is-phone" src={phone.src} alt="" aria-hidden="true" decoding="async" />
+          )}
+        </div>
+        {image.caption && <p className="csd-credit">{image.caption}</p>}
+      </>
+    )
+  } else {
+    media = (
+      <div className="csd-panel">
+        <FactList facts={facts} />
+      </div>
+    )
+  }
+
+  return (
+    <section className="csd-hero">
+      <div className="csd-wrap csd-hero-grid">
+        <div className="csd-hero-text">
+          <Link className="csd-back" href="/case-studies">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M19 12H5M11 18l-6-6 6-6" />
+            </svg>
+            All case studies
+          </Link>
+          <h1>{cs.headline}</h1>
+          {cs.tagline && <p className="csd-lede">{cs.tagline}</p>}
+          <p className="csd-lede">{cs.summary}</p>
+          {/* 30 Nov 2026 (ChatGPT landing fix 1): keep a contact link in the
+              first screen on a 390px phone. */}
+          <Link className="csd-btn" href="/contact">
+            Talk to us about a project like this
+          </Link>
+          {(image || wlg) && <FactList facts={facts} />}
+        </div>
+        <div className="csd-media">{media}</div>
+      </div>
+    </section>
+  )
+}
+
+// ───── Story column ─────────────────────────────────────────────────────────
+function InShort({ cs }: { cs: CaseStudy }) {
+  const snap = cs.snapshot
   if (!snap) return null
   const updated = cs.modifiedDate ?? cs.publishedDate
   const rows: Array<[string, string]> = [
@@ -468,530 +312,213 @@ function SnapshotSection({ cs }: { cs: CaseStudy }) {
     ['Status', snap.status],
   ]
   return (
-    <section className="cs-snapshot bg-white py-12 md:py-16">
-      <div className="mx-auto max-w-[1120px] px-6 md:px-8">
-        <div className="max-w-[820px]">
-          <Eyebrow>In short</Eyebrow>
-          <Heading as="h2" size="h3" className="mt-4 text-fj-ink">
-            The {cs.client} project in four lines.
-          </Heading>
-          <p className="mt-5 font-fj-body text-fj-neutral-600" style={{ fontSize: '1.0625rem', lineHeight: 1.7 }}>
-            {cs.summary}
-          </p>
-          <dl className="mt-8 divide-y divide-black/[0.08] border-y border-black/[0.08]">
-            {rows.map(([label, value]) => (
-              <div key={label} className="grid grid-cols-1 gap-1 py-4 sm:grid-cols-12 sm:gap-6">
-                <dt
-                  className="font-fj-mono text-[11px] font-bold uppercase sm:col-span-3 sm:pt-1"
-                  style={{ letterSpacing: '0.14em', color: ORANGE_DEEP }}
-                >
-                  {label}
-                </dt>
-                <dd className="font-fj-body text-fj-ink sm:col-span-9" style={{ fontSize: '1rem', lineHeight: 1.65 }}>
-                  {value}
-                </dd>
-              </div>
-            ))}
-          </dl>
-          <p className="mt-4 font-fj-mono text-[12px] text-fj-neutral-600">
-            Last updated <time dateTime={updated}>{formatUpdated(updated)}</time>
-          </p>
-        </div>
-      </div>
-    </section>
+    <div className="csd-short">
+      <dl>
+        {rows.map(([label, value]) => (
+          <div key={label}>
+            <dt>{label}</dt>
+            <dd>{value}</dd>
+          </div>
+        ))}
+      </dl>
+      <p className="csd-updated">
+        Last updated <time dateTime={updated}>{formatUpdated(updated)}</time>
+      </p>
+    </div>
   )
 }
 
-// ───── SECTION 8b — SERVICES USED (light) ───────────────────────────────────
-function ServiceLinksSection({ links, client }: { links?: CaseStudyServiceLink[]; client: string }) {
-  if (!links?.length) return null
+function Screenshots({ shots }: { shots?: CaseStudyScreenshot[] }) {
+  if (!shots?.length) return null
+  const list = shots.slice(0, 2)
+  const hasPhone = list.some((s) => s.device === 'mobile')
+  const layout = list.length === 1 ? ' is-single' : hasPhone ? '' : ' is-pair'
   return (
-    <section className="cs-services bg-fj-cream py-12 md:py-16">
-      <div className="mx-auto max-w-[1120px] px-6 md:px-8">
-        <div className="max-w-[760px]">
-          <Eyebrow>Services on this project</Eyebrow>
-          <Heading as="h2" size="h3" className="mt-4 text-fj-ink">
-            The services behind the {client} work.
-          </Heading>
-          <ul className="mt-6 space-y-3">
-            {links.map((l) => (
-              <li key={l.href} className="font-fj-body" style={{ fontSize: '1.0625rem', lineHeight: 1.6 }}>
-                <Link
-                  href={l.href}
-                  className="font-semibold underline underline-offset-2"
-                  style={{ color: ORANGE_LINK }}
-                >
-                  {l.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </div>
-    </section>
+    <div className={`csd-shots${layout}`}>
+      {list.map((s) => (
+        <figure key={s.src} className={s.device === 'mobile' ? 'is-phone' : undefined}>
+          <div className="csd-frame">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={s.src} alt={s.alt} loading="lazy" decoding="async" />
+          </div>
+          {s.caption && <figcaption>{s.caption}</figcaption>}
+        </figure>
+      ))}
+    </div>
   )
 }
 
-// ───── SECTION 2 — AT A GLANCE ──────────────────────────────────────────────
-function AtAGlanceSection({ tiles }: { tiles: CaseStudyGlanceTile[] }) {
-  if (!tiles?.length) return null
-  return (
-    <section className="cs-glance bg-fj-cream py-14 md:py-20">
-      <div className="mx-auto max-w-[1120px] px-6 md:px-8">
-        <div className="mb-10 max-w-[640px]">
-          <Eyebrow>At a glance</Eyebrow>
-          <Heading as="h2" size="h3" className="mt-4 text-fj-ink">
-            The vitals.
-          </Heading>
-        </div>
-        <ul className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {tiles.slice(0, 6).map((t, i) => (
-            <li key={i}>
-            <CrystalCard className="h-full">
-              <p
-                className="font-fj-mono text-[10px] font-bold uppercase"
-                style={{ letterSpacing: '0.16em', color: 'rgba(15,15,18,0.45)' }}
-              >
-                {t.label}
-              </p>
-              <p style={{ overflowWrap: 'anywhere' }} className="fj-display font-fj-display mt-3 text-[1.5rem] font-semibold leading-[1.2] tracking-[-0.015em] text-fj-ink md:text-[1.625rem]">
-                {t.value}
-              </p>
-              {t.note && (
-                <p className="mt-2 font-fj-body text-[13px] leading-[1.5] text-fj-neutral-600">
-                  {t.note}
-                </p>
-              )}
-            </CrystalCard>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  )
-}
+function StorySection({ cs }: { cs: CaseStudy }) {
+  const approach = paragraphs(cs.approach)
+  const steps = cs.approachSteps ?? []
+  const approachShown = steps.length ? approach.slice(0, 1) : approach
+  const metrics = cs.resultsMetrics ?? []
+  const hasNotes = metrics.some((m) => m.note)
 
-// ───── SECTION 3 — CHALLENGE (dark) ─────────────────────────────────────────
-function ChallengeSection({ body, pullQuote }: { body: string; pullQuote?: string }) {
-  if (!body) return null
   return (
-    <section
-      className="cs-challenge relative overflow-hidden py-14 md:py-20"
-      style={{
-        backgroundColor: CHARCOAL,
-        backgroundImage: [
-          'radial-gradient(circle, rgba(255,255,255,0.045) 1px, transparent 1px)',
-          'linear-gradient(135deg, #060D1F 0%, #0F0F12 45%, #0D0818 100%)',
-        ].join(', '),
-        backgroundSize: '28px 28px, 100% 100%',
-      }}
-    >
-      {/* Orange aurora orb left */}
-      <div
-        className="pointer-events-none absolute"
-        style={{
-          left: '-10%',
-          top: '15%',
-          width: '620px',
-          height: '620px',
-          borderRadius: '50%',
-          background: 'radial-gradient(circle, rgba(240,90,40,0.18) 0%, transparent 65%)',
-          filter: 'blur(48px)',
-        }}
-        aria-hidden="true"
-      />
-      <div className="relative mx-auto max-w-[1120px] px-6 md:px-8">
-        <div className="mb-10 max-w-[700px]">
-          <Eyebrow dark>The Challenge</Eyebrow>
-          <Heading as="h2" size="h3" className="mt-4" style={{ color: CREAM }}>
-            The problem to solve.
-          </Heading>
-        </div>
+    <section className="csd-story" aria-label={`The ${cs.client} project`}>
+      <div className="csd-col">
+        <InShort cs={cs} />
 
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
-          <div className="lg:col-span-7">
-            <div
-              className="font-fj-body"
-              style={{ fontSize: '1.0625rem', lineHeight: 1.7, color: 'rgba(250,250,247,0.82)' }}
-            >
-              {body.split('\n').filter(Boolean).map((p, i) => (
-                <p key={i} className={i > 0 ? 'mt-5' : ''}>
-                  {renderInline(p, true)}
-                </p>
+        {cs.challenge && (
+          <>
+            <h2>The challenge</h2>
+            <Paras body={cs.challenge} />
+          </>
+        )}
+
+        {cs.challengeList && cs.challengeList.items.length > 0 && (
+          <>
+            <h2>{cs.challengeList.heading}</h2>
+            <ul className="csd-list">
+              {cs.challengeList.items.map((item) => (
+                <li key={item}>{item}</li>
               ))}
-            </div>
-          </div>
-          {pullQuote && (
-            <aside className="lg:col-span-5">
-              <div
-                className="relative rounded-2xl border border-white/10 p-7"
-                style={{
-                  background: 'rgba(255,255,255,0.03)',
-                  backgroundImage:
-                    'radial-gradient(ellipse 100% 80% at 20% 0%, rgba(240,90,40,0.10) 0%, transparent 65%)',
-                }}
-              >
-                <span
-                  aria-hidden="true"
-                  className="absolute left-5 top-2 font-fj-display"
-                  style={{ fontSize: '4rem', color: ORANGE, lineHeight: 1, opacity: 0.55 }}
-                >
-                  &ldquo;
-                </span>
-                <p
-                  className="fj-display font-fj-display relative"
-                  style={{
-                    fontSize: '1.625rem',
-                    lineHeight: 1.35,
-                    fontStyle: 'italic',
-                    color: CREAM,
-                    paddingTop: '1.5rem',
-                  }}
-                >
-                  {pullQuote}
-                </p>
-              </div>
-            </aside>
-          )}
-        </div>
-      </div>
-    </section>
-  )
-}
-
-// ───── SECTION 4 — APPROACH (light) ─────────────────────────────────────────
-function ApproachSection({ body, techStack }: { body: string; techStack?: string[] }) {
-  if (!body) return null
-  return (
-    <section className="cs-approach bg-white py-14 md:py-20">
-      <div className="mx-auto max-w-[1120px] px-6 md:px-8">
-        <div className="mb-10 max-w-[700px]">
-          <Eyebrow>Our Approach</Eyebrow>
-          <Heading as="h2" size="h3" className="mt-4 text-fj-ink">
-            How we approached it.
-          </Heading>
-        </div>
-
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
-          <div className="lg:col-span-7">
-            <div
-              className="font-fj-body text-fj-neutral-600"
-              style={{ fontSize: '1.0625rem', lineHeight: 1.7 }}
-            >
-              {body.split('\n').filter(Boolean).map((p, i) => (
-                <p key={i} className={i > 0 ? 'mt-5' : ''}>
-                  {renderInline(p)}
-                </p>
-              ))}
-            </div>
-          </div>
-          {techStack && techStack.length > 0 && (
-            <aside className="lg:col-span-5">
-              <div className="rounded-2xl border border-black/[0.08] bg-fj-cream p-7">
-                <p
-                  className="font-fj-mono text-[10px] font-bold uppercase"
-                  style={{ letterSpacing: '0.16em', color: ORANGE_DEEP }}
-                >
-                  Tech Stack
-                </p>
-                <ul className="mt-5 flex flex-wrap gap-2">
-                  {techStack.map((t) => (
-                    <li
-                      key={t}
-                      className="inline-flex items-center rounded-full border border-black/[0.08] bg-white px-3 py-1.5 font-fj-body text-[13px] font-medium text-fj-ink"
-                    >
-                      {t}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </aside>
-          )}
-        </div>
-      </div>
-    </section>
-  )
-}
-
-// ───── SECTION 5 — SOLUTION (cream) ─────────────────────────────────────────
-function SolutionSection({
-  body,
-  screenshots,
-  visualSlug,
-}: {
-  body: string
-  screenshots?: CaseStudyScreenshot[]
-  visualSlug?: string
-}) {
-  if (!body && !screenshots?.length) return null
-  return (
-    <section className="cs-solution bg-fj-cream py-14 md:py-20">
-      <div className="mx-auto max-w-[1120px] px-6 md:px-8">
-        <div className="mb-10 max-w-[760px]">
-          <Eyebrow>What We Built</Eyebrow>
-          <Heading as="h2" size="h3" className="mt-4 text-fj-ink">
-            What we built.
-          </Heading>
-        </div>
-
-        {body && (
-          <div
-            className="mb-12 max-w-[760px] font-fj-body text-fj-neutral-600"
-            style={{ fontSize: '1.0625rem', lineHeight: 1.7 }}
-          >
-            {body.split('\n').filter(Boolean).map((p, i) => (
-              <p key={i} className={i > 0 ? 'mt-5' : ''}>
-                {renderInline(p)}
-              </p>
-            ))}
-          </div>
+            </ul>
+          </>
         )}
 
-        {visualSlug === 'washington-law-group-accident-detection-agent' && <div data-visual-enhancement><AccidentAgentWorkflow /></div>}
-        {visualSlug && screenshots?.length ? <CaseStudyScreenshotGallery screenshots={screenshots} /> : screenshots && screenshots.length > 0 && (
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {screenshots.slice(0, 5).map((s, i) => {
-              const isMobile = s.device === 'mobile'
-              return (
-                <figure
-                  key={i}
-                  className={`relative overflow-hidden rounded-2xl border border-black/[0.08] bg-white ${
-                    !isMobile && i === 0 ? 'md:col-span-2' : ''
-                  }`}
-                >
-                  <div
-                    className="relative w-full"
-                    style={{
-                      aspectRatio: isMobile ? '9 / 16' : '16 / 10',
-                      background: '#F5F5F2',
-                    }}
-                  >
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={s.src}
-                      alt={s.alt}
-                      loading="lazy"
-                      decoding="async"
-                      className="h-full w-full object-cover"
-                    />
-                  </div>
-                  {s.caption && (
-                    <figcaption className="border-t border-black/[0.06] px-5 py-3 font-fj-body text-[13px] leading-[1.5] text-fj-neutral-600">
-                      {s.caption}
-                    </figcaption>
-                  )}
-                </figure>
-              )
-            })}
-          </div>
-        )}
-      </div>
-    </section>
-  )
-}
-
-// ───── SECTION 6 — RESULTS (dark) ───────────────────────────────────────────
-function ResultsSection({
-  body,
-  headlineMetric,
-  resultsMetrics,
-  visualSlug,
-}: {
-  body?: string
-  headlineMetric?: CaseStudyMetric
-  resultsMetrics?: CaseStudyMetric[]
-  visualSlug?: string
-}) {
-  if (!headlineMetric && !resultsMetrics?.length && !body) return null
-  return (
-    <section
-      className="cs-results relative overflow-hidden py-14 md:py-20"
-      style={{
-        backgroundColor: CHARCOAL,
-        backgroundImage: [
-          'radial-gradient(circle, rgba(255,255,255,0.05) 1px, transparent 1px)',
-          'linear-gradient(135deg, #060D1F 0%, #0F0F12 45%, #0D0818 100%)',
-        ].join(', '),
-        backgroundSize: '28px 28px, 100% 100%',
-      }}
-    >
-      {/* Aurora orb right */}
-      <div
-        className="pointer-events-none absolute"
-        style={{
-          right: '-8%',
-          top: '20%',
-          width: '640px',
-          height: '640px',
-          borderRadius: '50%',
-          background: 'radial-gradient(circle, rgba(240,90,40,0.18) 0%, transparent 65%)',
-          filter: 'blur(56px)',
-        }}
-        aria-hidden="true"
-      />
-
-      <div className="relative mx-auto max-w-[1120px] px-6 md:px-8">
-        <div className="mb-10 max-w-[700px]">
-          <Eyebrow dark>Results</Eyebrow>
-          <Heading as="h2" size="h3" className="mt-4" style={{ color: CREAM }}>
-            Results and where it stands.
-          </Heading>
-        </div>
-
-        {/* Huge headline metric */}
-        {headlineMetric && (
-          <div className="mb-14 border-y border-white/10 py-10">
-            <p
-              className="fj-display font-fj-display font-bold leading-none tracking-[-0.035em]"
-              style={{ color: ORANGE, fontSize: headlineMetric.value.length > 12 ? 'clamp(1.75rem, 4vw, 3.5rem)' : 'clamp(2.5rem, 7vw, 6rem)', lineHeight: 1.15, overflowWrap: 'anywhere' }}
-            >
-              {headlineMetric.value}
-            </p>
-            <p
-              className="mt-5 max-w-[640px] font-fj-body font-medium"
-              style={{ fontSize: '1.125rem', color: 'rgba(250,250,247,0.82)' }}
-            >
-              {headlineMetric.label}
-              {headlineMetric.note && (
-                <span className="block mt-2 text-[0.9375rem]" style={{ color: 'rgba(250,250,247,0.55)' }}>
-                  {headlineMetric.note}
-                </span>
-              )}
-            </p>
-          </div>
-        )}
-
-        {/* 5-6 metric crystal cards */}
-        {resultsMetrics && resultsMetrics.length > 0 && (
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {resultsMetrics.slice(0, 6).map((m, i) => (
-              <CrystalCard key={i} dark>
-                {visualSlug && <div className="csv-metric-icon" data-visual-enhancement><CaseVisualIcon kind={i} /></div>}
-                <p
-                  className="fj-display font-fj-display font-bold leading-none tracking-[-0.025em]"
-                  style={{ color: ORANGE, fontSize: 'clamp(1.25rem, 2.5vw, 2rem)', lineHeight: 1.2, overflowWrap: 'anywhere' }}
-                >
-                  {m.value}
-                </p>
-                <p
-                  className="mt-3 font-fj-body"
-                  style={{ fontSize: '0.9375rem', lineHeight: 1.55, color: 'rgba(250,250,247,0.85)' }}
-                >
-                  {m.label}
-                </p>
-                {m.note && (
-                  <p
-                    className="mt-2 font-fj-body text-[12px] leading-[1.5]"
-                    style={{ color: 'rgba(250,250,247,0.55)' }}
-                  >
-                    {m.note}
-                  </p>
-                )}
-              </CrystalCard>
-            ))}
-          </div>
-        )}
-
-        {body && (
-          <div
-            className="mt-12 max-w-[760px] font-fj-body"
-            style={{ fontSize: '1.0625rem', lineHeight: 1.7, color: 'rgba(250,250,247,0.82)' }}
-          >
-            {body.split('\n').filter(Boolean).map((p, i) => (
-              <p key={i} className={i > 0 ? 'mt-5' : ''}>
-                {renderInline(p, true)}
-              </p>
-            ))}
-          </div>
-        )}
-      </div>
-    </section>
-  )
-}
-
-// ───── SECTION 7 — TESTIMONIAL (light) ──────────────────────────────────────
-function TestimonialSection({ t }: { t: CaseStudy['testimonial'] }) {
-  if (!t) return null
-  return (
-    <section className="bg-white py-14 md:py-20">
-      <div className="mx-auto max-w-[920px] px-6 md:px-8">
-        <div className="relative">
-          <span
-            aria-hidden="true"
-            className="absolute -left-4 -top-6 font-fj-display"
-            style={{ fontSize: '7rem', color: ORANGE, lineHeight: 1, opacity: 0.18 }}
-          >
-            &ldquo;
-          </span>
-          <blockquote
-            className="fj-display font-fj-display relative text-fj-ink"
-            style={{
-              fontSize: 'clamp(1.5rem, 3vw, 1.875rem)',
-              lineHeight: 1.4,
-              fontStyle: 'italic',
-            }}
-          >
-            {t.quote}
+        {cs.testimonial ? (
+          <blockquote className="csd-quote">
+            <p>&ldquo;{cs.testimonial.quote}&rdquo;</p>
+            <footer>
+              <b>{cs.testimonial.author}</b>, {cs.testimonial.title}
+            </footer>
           </blockquote>
+        ) : (
+          cs.challengePullQuote && (
+            <div className="csd-quote">
+              <p>{cs.challengePullQuote}</p>
+            </div>
+          )
+        )}
 
-          <div className="mt-10 flex flex-wrap items-center gap-5 border-t border-black/[0.08] pt-7">
-            {t.photoUrl ? (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img
-                src={t.photoUrl}
-                alt={t.author}
-                width={64}
-                height={64}
-                className="h-16 w-16 rounded-full object-cover"
-              />
-            ) : (
-              <div
-                aria-hidden="true"
-                className="flex h-16 w-16 items-center justify-center rounded-full text-white font-fj-display font-semibold text-xl"
-                style={{ background: `linear-gradient(135deg, ${CHARCOAL} 0%, ${ORANGE} 100%)` }}
-              >
-                {t.author.charAt(0)}
+        {cs.keyMetrics?.length > 0 && (
+          <>
+            <h2>Results at a glance</h2>
+            <div className="csd-cards">
+              {cs.keyMetrics.slice(0, 4).map((m) => (
+                <div className="csd-card" key={m.label}>
+                  <div className={m.value.length > 14 ? 'is-v is-long' : 'is-v'}>{m.value}</div>
+                  <div className="is-l">{m.label}</div>
+                  {m.note && <div className="is-n">{m.note}</div>}
+                </div>
+              ))}
+            </div>
+          </>
+        )}
+
+        {approachShown.length > 0 && (
+          <>
+            <h2>How we did it</h2>
+            {approachShown.map((p, i) => (
+              <p key={i}>{renderInline(p)}</p>
+            ))}
+            {steps.map((s) => (
+              <div key={s.title}>
+                <h3>{s.title}</h3>
+                <p>{renderInline(s.body)}</p>
+              </div>
+            ))}
+          </>
+        )}
+      </div>
+
+      <Screenshots shots={cs.screenshots} />
+
+      <div className="csd-col">
+        {(cs.solution || cs.techStack?.length) && (
+          <>
+            <h2>What we built</h2>
+            <Paras body={cs.solution} />
+            {cs.techStack && cs.techStack.length > 0 && (
+              <p className="csd-tools">
+                <b>Built with</b> {cs.techStack.join(', ')}.
+              </p>
+            )}
+          </>
+        )}
+
+        {(cs.results || metrics.length > 0) && (
+          <>
+            <h2>Where it stands</h2>
+            {metrics.length > 0 && (
+              <div className="csd-table-box">
+                <table className="csd-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Measure</th>
+                      <th scope="col">Result</th>
+                      {hasNotes && <th scope="col">Detail</th>}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {metrics.slice(0, 8).map((m) => (
+                      <tr key={m.label}>
+                        <td>{m.label}</td>
+                        <td className="is-v">{m.value}</td>
+                        {hasNotes && <td className="is-n">{m.note}</td>}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
               </div>
             )}
-            <div className="flex-1">
-              <p className="font-fj-body text-[1.0625rem] font-semibold text-fj-ink">{t.author}</p>
-              <p className="mt-0.5 font-fj-body text-[0.9375rem] text-fj-neutral-600">{t.title}</p>
-            </div>
-            {t.companyLogoUrl && (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img
-                src={t.companyLogoUrl}
-                alt=""
-                className="h-8 w-auto opacity-70"
-                aria-hidden="true"
-              />
-            )}
-          </div>
+            <Paras body={cs.results} />
+          </>
+        )}
+
+        {cs.serviceLinks && cs.serviceLinks.length > 0 && (
+          <p className="csd-services">
+            <b>Services on this project:</b>{' '}
+            {cs.serviceLinks.map((l, i) => (
+              <span key={l.href}>
+                {i > 0 && ', '}
+                <Link href={l.href}>{l.label}</Link>
+              </span>
+            ))}
+          </p>
+        )}
+      </div>
+    </section>
+  )
+}
+
+// ───── FAQ ──────────────────────────────────────────────────────────────────
+function FAQSection({ cs }: { cs: CaseStudy }) {
+  if (!cs.faqs?.length) return null
+  return (
+    <section className="csd-faq" aria-labelledby="csd-faq-h">
+      <div className="csd-wrap csd-faq-grid">
+        <div className="csd-faq-head">
+          <h2 id="csd-faq-h">Questions about the {cs.client} project</h2>
+        </div>
+        <div>
+          {cs.faqs.map((f) => (
+            <details key={f.q}>
+              <summary>
+                <span data-faq-question>{f.q}</span>
+                <span className="csd-pm" aria-hidden="true" />
+              </summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
         </div>
       </div>
     </section>
   )
 }
 
-// ───── SECTION 8 — TALK TO FOUNDER (full banner) ────────────────────────────
-function FounderBannerSection({ teaser }: { teaser?: string }) {
-  return (
-    <TalkToFounder
-      variant="full"
-      theme="light"
-      eyebrow="Want results like this?"
-      bio={
-        teaser
-          ? `${teaser} Hi, I'm Bhavesh, founder of FactoryJet. I run every discovery call myself, so by minute 10 we already know whether what you need pays for itself, and how fast.`
-          : undefined
-      }
-    />
-  )
+// ───── Related cases ────────────────────────────────────────────────────────
+function cardImage(cs: CaseStudy) {
+  if (cs.heroImage) return cs.heroImage
+  const desktop = cs.screenshots?.find((s) => s.device !== 'mobile')
+  // Not imageUrl: on most older cases it is a text card made for social sharing.
+  return desktop ? { src: desktop.src, alt: desktop.alt } : undefined
 }
 
-// ───── SECTION 9 — RELATED CASES (light) ────────────────────────────────────
 function RelatedCasesSection({ current }: { current: CaseStudy }) {
-  // Prefer explicit related slugs; fall back to next 2 cases by date.
+  // Prefer explicit related slugs; fall back to the next cases in list order.
   let related: CaseStudy[] = []
   if (current.relatedSlugs?.length) {
     related = current.relatedSlugs
@@ -1000,76 +527,38 @@ function RelatedCasesSection({ current }: { current: CaseStudy }) {
       .slice(0, 2)
   }
   if (related.length < 2) {
+    // Cases with a real picture first, so the two cards match.
     const fallback = CASE_STUDIES.filter(
       (cs) => cs.slug !== current.slug && !related.some((r) => r.slug === cs.slug)
-    ).slice(0, 2 - related.length)
+    )
+      .sort((a, b) => Number(Boolean(cardImage(b))) - Number(Boolean(cardImage(a))))
+      .slice(0, 2 - related.length)
     related = [...related, ...fallback]
   }
   if (!related.length) return null
 
   return (
-    <section className="cs-related bg-white py-14 md:py-20">
-      <div className="mx-auto max-w-[1120px] px-6 md:px-8">
-        <div className="mb-10 flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <Eyebrow>Related Cases</Eyebrow>
-            <Heading as="h2" size="h3" className="mt-4 text-fj-ink">
-              Related case studies.
-            </Heading>
-          </div>
-          <Link
-            href="/case-studies"
-            className="font-fj-body text-[0.9375rem] font-semibold hover:underline"
-            style={{ color: ORANGE_DEEP }}
-          >
-            All case studies →
-          </Link>
+    <section className="csd-related" aria-labelledby="csd-rel-h">
+      <div className="csd-wrap">
+        <div className="csd-related-head">
+          <h2 id="csd-rel-h">More case studies</h2>
+          <Link href="/case-studies">All case studies</Link>
         </div>
-
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+        <div className="csd-rel">
           {related.map((r) => {
-            const stat = r.heroStats?.[0] ?? r.keyMetrics?.[0]
+            const img = cardImage(r)
             return (
-              <Link
-                key={r.slug}
-                href={`/case-studies/${r.slug}`}
-                className="group block"
-              >
-                <CrystalCard className="h-full transition-transform group-hover:-translate-y-0.5">
-                  <p
-                    className="font-fj-mono text-[11px] font-bold uppercase"
-                    style={{ letterSpacing: '0.14em', color: ORANGE_DEEP }}
-                  >
-                    {r.category ?? r.industry}
-                  </p>
-                  <p className="fj-display font-fj-display mt-3 text-[1.375rem] font-semibold leading-[1.25] tracking-[-0.015em] text-fj-ink">
-                    {r.headline}
-                  </p>
-                  <p className="mt-3 font-fj-body text-[15px] leading-[1.6] text-fj-neutral-600">
-                    {r.summary}
-                  </p>
-                  {stat && (
-                    <div className="mt-6 flex flex-col items-start gap-3 border-t border-black/[0.06] pt-5">
-                      <p
-                        className="fj-display font-fj-display font-bold leading-none tracking-[-0.025em]"
-                        style={{ color: ORANGE, fontSize: '1.5rem', overflowWrap: 'anywhere', maxWidth: '100%' }}
-                      >
-                        {stat.value}
-                      </p>
-                      <p className="font-fj-body text-[13px] leading-[1.4] text-fj-neutral-600">
-                        {stat.label}
-                      </p>
-                    </div>
-                  )}
-                  <div className="mt-5 flex items-center justify-between">
-                    <span className="font-fj-body text-[0.875rem] font-medium text-fj-ink">
-                      Read case study
-                    </span>
-                    <span aria-hidden="true" className="font-fj-body text-[18px] font-medium" style={{ color: ORANGE }}>
-                      →
-                    </span>
+              <Link key={r.slug} href={`/case-studies/${r.slug}`}>
+                {img && (
+                  <div className="csd-rel-img">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={img.src} alt={img.alt} loading="lazy" decoding="async" />
                   </div>
-                </CrystalCard>
+                )}
+                <div className="csd-rel-t">
+                  <h3>{r.client}</h3>
+                  <p>{r.tagline || r.headline}</p>
+                </div>
               </Link>
             )
           })}
@@ -1079,39 +568,47 @@ function RelatedCasesSection({ current }: { current: CaseStudy }) {
   )
 }
 
-// ───── SECTION 10 — FAQ (cream) ─────────────────────────────────────────────
-function FAQSection({ faqs, client, enhanced = false }: { faqs: CaseStudy['faqs']; client: string; enhanced?: boolean }) {
-  if (!faqs?.length) return null
-  const content = (
-    <FAQ
-      eyebrow="Frequently asked"
-      headline={`Questions about the ${client} project.`}
-      items={faqs.map((f) => ({ question: f.q, answer: f.a }))}
-    />
+// ───── Closing band ─────────────────────────────────────────────────────────
+function ClosingSection({ cs }: { cs: CaseStudy }) {
+  return (
+    <section className="csd-cta" aria-labelledby="csd-cta-h">
+      <div className="csd-wrap">
+        <h2 id="csd-cta-h">Planning a project like this?</h2>
+        <p>
+          {cs.ctaTeaser ??
+            'Tell us what you are trying to build. Every discovery call is run by our founder, Bhavesh.'}
+        </p>
+        <div className="csd-cta-row">
+          <a className="csd-btn" href={CALENDLY_URL} target="_blank" rel="noopener">
+            Book a 30-minute call
+          </a>
+          <Link className="csd-btn is-ghost" href="/contact">
+            Send a written brief
+          </Link>
+        </div>
+      </div>
+    </section>
   )
-  return enhanced ? <div className="csv-faq">{content}</div> : content
 }
 
-// ───── PAGE ─────────────────────────────────────────────────────────────────
+// ───── Page ─────────────────────────────────────────────────────────────────
 export default async function CaseStudyPage({ params }: Props) {
   const { slug } = await params
   const cs = getCaseStudyBySlug(slug)
   if (!cs) notFound()
-  const visualSlug = VISUAL_CASE_SLUGS.has(slug) ? slug : undefined
 
   const articleSchema = articleJsonLd(cs, slug)
   const faqSchema = cs.faqs?.length ? faqJsonLd(cs.faqs) : null
   const clientSchema = clientOrganizationJsonLd(cs, slug)
+  const crumbs = [
+    { name: 'Home', url: 'https://factoryjet.com' },
+    { name: 'Case Studies', url: 'https://factoryjet.com/case-studies' },
+    { name: cs.headline, url: `https://factoryjet.com/case-studies/${slug}` },
+  ]
 
   return (
     <>
-      <BreadcrumbSchema
-        items={[
-          { name: 'Home', url: 'https://factoryjet.com' },
-          { name: 'Case Studies', url: 'https://factoryjet.com/case-studies' },
-          { name: cs.headline, url: `https://factoryjet.com/case-studies/${slug}` },
-        ]}
-      />
+      <BreadcrumbSchema items={crumbs} />
       <script
         id="case-study-article-jsonld"
         type="application/ld+json"
@@ -1124,38 +621,20 @@ export default async function CaseStudyPage({ params }: Props) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
         />
       )}
-      {clientSchema && (
-        <script
-          id="case-study-localbiz-jsonld"
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(clientSchema) }}
-        />
-      )}
+      <script
+        id="case-study-localbiz-jsonld"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(clientSchema) }}
+      />
 
       <SiteHeader />
-      <main className={visualSlug ? 'cs-visual' : undefined} data-case-visual={visualSlug}>
-      <Breadcrumbs items={[
-          { name: 'Home', url: 'https://factoryjet.com' },
-          { name: 'Case Studies', url: 'https://factoryjet.com/case-studies' },
-          { name: cs.headline, url: `https://factoryjet.com/case-studies/${slug}` },
-        ]} />
+      <main className="csd" data-case-visual={slug === WLG_SLUG ? slug : undefined}>
+        <Breadcrumbs items={crumbs} />
         <HeroSection cs={cs} />
-        <SnapshotSection cs={cs} />
-        <AtAGlanceSection tiles={cs.glanceTiles ?? []} />
-        <ChallengeSection body={cs.challenge} pullQuote={cs.challengePullQuote} />
-        <ApproachSection body={cs.approach} techStack={cs.techStack} />
-        <SolutionSection body={cs.solution} screenshots={cs.screenshots} visualSlug={visualSlug} />
-        <ResultsSection
-          body={cs.results}
-          headlineMetric={cs.headlineMetric}
-          resultsMetrics={cs.resultsMetrics}
-          visualSlug={visualSlug}
-        />
-        <TestimonialSection t={cs.testimonial} />
-        <FounderBannerSection teaser={cs.ctaTeaser} />
-        <ServiceLinksSection links={cs.serviceLinks} client={cs.client} />
+        <StorySection cs={cs} />
+        <FAQSection cs={cs} />
         <RelatedCasesSection current={cs} />
-        <FAQSection faqs={cs.faqs} client={cs.client} enhanced={Boolean(visualSlug)} />
+        <ClosingSection cs={cs} />
       </main>
       <SiteFooter linkColumns={US_FOOTER_COLUMNS} />
     </>
