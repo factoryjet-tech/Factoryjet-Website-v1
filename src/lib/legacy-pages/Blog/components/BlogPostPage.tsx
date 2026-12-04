@@ -157,6 +157,12 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({
             {post.title}
           </h1>
 
+          {post.quickAnswer && (
+            <p data-speakable className="blog-quick-answer font-fj-body text-[17px] md:text-[19px] leading-[1.55] text-slate-700 mb-6 md:mb-8">
+              {post.quickAnswer}
+            </p>
+          )}
+
           {/* Phones only (VisualQA.css): one small button that jumps to the full form,
               which now sits after the short answer instead of filling the first screen.
               ChatGPT landing fix 1, 30 Nov 2026. */}

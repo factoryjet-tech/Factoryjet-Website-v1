@@ -41,6 +41,9 @@ export interface BlogPost {
   isFeatured?: boolean;
   content?: React.ReactNode;
   keyTakeaways?: string[];
+  /** One-sentence answer shown directly under the H1, before the lead form, so readers and AI
+   *  crawlers meet the answer first. Plain text, 40 to 60 words. Leave unset to show nothing. */
+  quickAnswer?: string;
   faqs?: FAQItem[];
   hideExcerptOnPage?: boolean;
   /** Keep the post live but out of the index: robots noindex,follow, dropped from the sitemap. */

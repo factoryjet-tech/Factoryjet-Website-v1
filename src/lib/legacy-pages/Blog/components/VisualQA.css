@@ -5,6 +5,7 @@
 .blog-post .blog-hero-meta { justify-content: flex-start; grid-column: 1; margin-bottom: 16px; }
 .blog-post > header { padding-top: 32px; padding-bottom: 64px; }
 .blog-post .blog-hero-grid h1 { grid-column: 1; font-size: clamp(38px, 3.3vw, 48px); margin-bottom: 20px; }
+.blog-post .blog-quick-answer { grid-column: 1; text-align: left; max-width: 62ch; }
 .blog-post .blog-hero-author { grid-column: 1; justify-content: flex-start; justify-self: start; }
 .blog-post .blog-hero-lead { grid-column: 2; grid-row: 1 / span 3; min-width: 0; }
 .blog-post .blog-hero-lead .blog-lead { margin: 0; padding: 24px; }
