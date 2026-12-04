@@ -76,15 +76,15 @@
   ],
   "quota": {
     "DailyQuota": 10000,
-    "MonthlyQuota": 80000
+    "MonthlyQuota": 10000
   },
   "feeds": [
     {
       "Compressed": false,
       "FileSize": 0,
-      "LastCrawled": "2026-11-21",
+      "LastCrawled": "2026-11-27",
       "Status": "Success",
-      "Submitted": "2026-11-22",
+      "Submitted": "2026-11-27",
       "Type": "Sitemap",
       "Url": "https://factoryjet.com/sitemap-case-studies/sitemap.xml",
       "UrlCount": 11
@@ -92,29 +92,29 @@
     {
       "Compressed": false,
       "FileSize": 0,
-      "LastCrawled": "2026-11-21",
+      "LastCrawled": "2026-11-27",
       "Status": "Success",
-      "Submitted": "2026-11-22",
+      "Submitted": "2026-11-27",
       "Type": "Sitemap",
       "Url": "https://factoryjet.com/sitemap-blog/sitemap.xml",
-      "UrlCount": 208
+      "UrlCount": 215
     },
     {
       "Compressed": false,
       "FileSize": 0,
-      "LastCrawled": "2026-11-21",
+      "LastCrawled": "2026-11-27",
       "Status": "Success",
-      "Submitted": "2026-11-22",
+      "Submitted": "2026-11-27",
       "Type": "Sitemap",
       "Url": "https://factoryjet.com/sitemap-au/sitemap.xml",
-      "UrlCount": 46
+      "UrlCount": 47
     },
     {
       "Compressed": false,
       "FileSize": 0,
-      "LastCrawled": "2026-11-21",
+      "LastCrawled": "2026-11-27",
       "Status": "Success",
-      "Submitted": "2026-11-22",
+      "Submitted": "2026-11-27",
       "Type": "Sitemap",
       "Url": "https://factoryjet.com/sitemap-uae/sitemap.xml",
       "UrlCount": 2
@@ -122,19 +122,19 @@
     {
       "Compressed": false,
       "FileSize": 0,
-      "LastCrawled": "2026-11-21",
+      "LastCrawled": "2026-11-27",
       "Status": "Success",
-      "Submitted": "2026-11-22",
+      "Submitted": "2026-11-27",
       "Type": "Sitemap",
       "Url": "https://factoryjet.com/sitemap-us/sitemap.xml",
-      "UrlCount": 185
+      "UrlCount": 199
     },
     {
       "Compressed": false,
       "FileSize": 0,
-      "LastCrawled": "2026-11-21",
+      "LastCrawled": "2026-11-27",
       "Status": "Success",
-      "Submitted": "2026-11-22",
+      "Submitted": "2026-11-27",
       "Type": "Sitemap",
       "Url": "https://factoryjet.com/sitemap-uk/sitemap.xml",
       "UrlCount": 68
@@ -142,19 +142,19 @@
     {
       "Compressed": false,
       "FileSize": 0,
-      "LastCrawled": "2026-11-21",
+      "LastCrawled": "2026-11-27",
       "Status": "Success",
-      "Submitted": "2026-11-22",
+      "Submitted": "2026-11-27",
       "Type": "Sitemap",
       "Url": "https://factoryjet.com/sitemap-india/sitemap.xml",
-      "UrlCount": 68
+      "UrlCount": 73
     },
     {
       "Compressed": false,
       "FileSize": 0,
-      "LastCrawled": "2026-11-21",
+      "LastCrawled": "2026-11-27",
       "Status": "Success",
-      "Submitted": "2026-11-22",
+      "Submitted": "2026-11-27",
       "Type": "Sitemap",
       "Url": "https://factoryjet.com/sitemap-pages/sitemap.xml",
       "UrlCount": 13
@@ -162,17 +162,17 @@
     {
       "Compressed": false,
       "FileSize": 0,
-      "LastCrawled": "2026-11-21",
+      "LastCrawled": "2026-11-27",
       "Status": "Success",
-      "Submitted": "2026-11-22",
+      "Submitted": "2026-11-27",
       "Type": "Sitemap Index",
       "Url": "https://factoryjet.com/sitemap.xml",
-      "UrlCount": 601
+      "UrlCount": 628
     },
     {
       "Compressed": false,
       "FileSize": 0,
-      "LastCrawled": "2026-11-19",
+      "LastCrawled": "2026-11-26",
       "Status": "Success",
       "Submitted": null,
       "Type": "Sitemap",
@@ -181,125 +181,6 @@
     }
   ],
   "crawl": [
-    {
-      "AllOtherCodes": 184,
-      "BlockedByRobotsTxt": 75,
-      "Code2xx": 89,
-      "Code301": 30,
-      "Code302": 0,
-      "Code4xx": 3,
-      "Code5xx": 0,
-      "ConnectionTimeout": 0,
-      "ContainsMalware": 0,
-      "CrawledPages": 178,
-      "CrawlErrors": 3,
-      "Date": "2026-05-23",
-      "DnsFailures": 0,
-      "InIndex": 0,
-      "InLinks": 4
-    },
-    {
-      "AllOtherCodes": 187,
-      "BlockedByRobotsTxt": 75,
-      "Code2xx": 88,
-      "Code301": 31,
-      "Code302": 0,
-      "Code4xx": 0,
-      "Code5xx": 0,
-      "ConnectionTimeout": 0,
-      "ContainsMalware": 0,
-      "CrawledPages": 93,
-      "CrawlErrors": 0,
-      "Date": "2026-05-24",
-      "DnsFailures": 0,
-      "InIndex": 0,
-      "InLinks": 4
-    },
-    {
-      "AllOtherCodes": 178,
-      "BlockedByRobotsTxt": 75,
-      "Code2xx": 100,
-      "Code301": 24,
-      "Code302": 0,
-      "Code4xx": 9,
-      "Code5xx": 0,
-      "ConnectionTimeout": 0,
-      "ContainsMalware": 0,
-      "CrawledPages": 329,
-      "CrawlErrors": 9,
-      "Date": "2026-05-25",
-      "DnsFailures": 0,
-      "InIndex": 66,
-      "InLinks": 4
-    },
-    {
-      "AllOtherCodes": 178,
-      "BlockedByRobotsTxt": 75,
-      "Code2xx": 96,
-      "Code301": 22,
-      "Code302": 0,
-      "Code4xx": 3,
-      "Code5xx": 0,
-      "ConnectionTimeout": 0,
-      "ContainsMalware": 0,
-      "CrawledPages": 278,
-      "CrawlErrors": 3,
-      "Date": "2026-05-26",
-      "DnsFailures": 0,
-      "InIndex": 72,
-      "InLinks": 5
-    },
-    {
-      "AllOtherCodes": 177,
-      "BlockedByRobotsTxt": 75,
-      "Code2xx": 95,
-      "Code301": 19,
-      "Code302": 0,
-      "Code4xx": 6,
-      "Code5xx": 0,
-      "ConnectionTimeout": 0,
-      "ContainsMalware": 0,
-      "CrawledPages": 195,
-      "CrawlErrors": 6,
-      "Date": "2026-05-27",
-      "DnsFailures": 0,
-      "InIndex": 72,
-      "InLinks": 5
-    },
-    {
-      "AllOtherCodes": 182,
-      "BlockedByRobotsTxt": 75,
-      "Code2xx": 100,
-      "Code301": 18,
-      "Code302": 0,
-      "Code4xx": 5,
-      "Code5xx": 0,
-      "ConnectionTimeout": 0,
-      "ContainsMalware": 0,
-      "CrawledPages": 261,
-      "CrawlErrors": 5,
-      "Date": "2026-05-28",
-      "DnsFailures": 0,
-      "InIndex": 81,
-      "InLinks": 5
-    },
-    {
-      "AllOtherCodes": 183,
-      "BlockedByRobotsTxt": 75,
-      "Code2xx": 100,
-      "Code301": 17,
-      "Code302": 0,
-      "Code4xx": 2,
-      "Code5xx": 0,
-      "ConnectionTimeout": 0,
-      "ContainsMalware": 0,
-      "CrawledPages": 299,
-      "CrawlErrors": 2,
-      "Date": "2026-05-29",
-      "DnsFailures": 0,
-      "InIndex": 83,
-      "InLinks": 5
-    },
     {
       "AllOtherCodes": 182,
       "BlockedByRobotsTxt": 75,
@@ -3257,44 +3138,128 @@
       "DnsFailures": 0,
       "InIndex": 759,
       "InLinks": 3802
+    },
+    {
+      "AllOtherCodes": 304,
+      "BlockedByRobotsTxt": 93,
+      "Code2xx": 1956,
+      "Code301": 333,
+      "Code302": 2,
+      "Code4xx": 5,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 436,
+      "CrawlErrors": 5,
+      "Date": "2026-11-23",
+      "DnsFailures": 0,
+      "InIndex": 758,
+      "InLinks": 3803
+    },
+    {
+      "AllOtherCodes": 310,
+      "BlockedByRobotsTxt": 93,
+      "Code2xx": 1982,
+      "Code301": 341,
+      "Code302": 2,
+      "Code4xx": 1,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 482,
+      "CrawlErrors": 1,
+      "Date": "2026-11-24",
+      "DnsFailures": 0,
+      "InIndex": 760,
+      "InLinks": 3905
+    },
+    {
+      "AllOtherCodes": 310,
+      "BlockedByRobotsTxt": 93,
+      "Code2xx": 2001,
+      "Code301": 345,
+      "Code302": 2,
+      "Code4xx": 6,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 528,
+      "CrawlErrors": 6,
+      "Date": "2026-11-25",
+      "DnsFailures": 0,
+      "InIndex": 760,
+      "InLinks": 3905
+    },
+    {
+      "AllOtherCodes": 312,
+      "BlockedByRobotsTxt": 93,
+      "Code2xx": 2029,
+      "Code301": 349,
+      "Code302": 2,
+      "Code4xx": 22,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 580,
+      "CrawlErrors": 24,
+      "Date": "2026-11-26",
+      "DnsFailures": 0,
+      "InIndex": 775,
+      "InLinks": 3905
+    },
+    {
+      "AllOtherCodes": 320,
+      "BlockedByRobotsTxt": 93,
+      "Code2xx": 2047,
+      "Code301": 352,
+      "Code302": 2,
+      "Code4xx": 6,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 574,
+      "CrawlErrors": 9,
+      "Date": "2026-11-27",
+      "DnsFailures": 0,
+      "InIndex": 779,
+      "InLinks": 3905
+    },
+    {
+      "AllOtherCodes": 323,
+      "BlockedByRobotsTxt": 93,
+      "Code2xx": 2063,
+      "Code301": 350,
+      "Code302": 2,
+      "Code4xx": 5,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 593,
+      "CrawlErrors": 7,
+      "Date": "2026-11-28",
+      "DnsFailures": 0,
+      "InIndex": 783,
+      "InLinks": 7269
+    },
+    {
+      "AllOtherCodes": 321,
+      "BlockedByRobotsTxt": 93,
+      "Code2xx": 2092,
+      "Code301": 356,
+      "Code302": 2,
+      "Code4xx": 14,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 528,
+      "CrawlErrors": 19,
+      "Date": "2026-11-29",
+      "DnsFailures": 0,
+      "InIndex": 790,
+      "InLinks": 7270
     }
   ],
   "traffic": [
-    {
-      "Clicks": 0,
-      "Date": "2025-07-23",
-      "Impressions": 0
-    },
-    {
-      "Clicks": 0,
-      "Date": "2025-07-24",
-      "Impressions": 0
-    },
-    {
-      "Clicks": 0,
-      "Date": "2025-07-25",
-      "Impressions": 0
-    },
-    {
-      "Clicks": 0,
-      "Date": "2025-07-26",
-      "Impressions": 0
-    },
-    {
-      "Clicks": 0,
-      "Date": "2025-07-27",
-      "Impressions": 0
-    },
-    {
-      "Clicks": 0,
-      "Date": "2025-07-28",
-      "Impressions": 0
-    },
-    {
-      "Clicks": 0,
-      "Date": "2025-07-29",
-      "Impressions": 0
-    },
     {
       "Clicks": 0,
       "Date": "2025-07-30",
@@ -5694,6 +5659,36 @@
       "Clicks": 0,
       "Date": "2026-11-21",
       "Impressions": 141
+    },
+    {
+      "Clicks": 0,
+      "Date": "2026-11-22",
+      "Impressions": 142
+    },
+    {
+      "Clicks": 0,
+      "Date": "2026-11-23",
+      "Impressions": 120
+    },
+    {
+      "Clicks": 0,
+      "Date": "2026-11-24",
+      "Impressions": 136
+    },
+    {
+      "Clicks": 1,
+      "Date": "2026-11-25",
+      "Impressions": 114
+    },
+    {
+      "Clicks": 0,
+      "Date": "2026-11-26",
+      "Impressions": 133
+    },
+    {
+      "Clicks": 0,
+      "Date": "2026-11-27",
+      "Impressions": 63
     }
   ],
   "issues": []
