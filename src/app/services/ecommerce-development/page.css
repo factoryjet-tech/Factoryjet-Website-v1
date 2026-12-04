@@ -41,14 +41,29 @@
 .ec-growth-hero .flex-nowrap > span { min-width: 0; }
 .ec-growth-hero .flex-nowrap svg { flex-shrink: 0; }
 .ec-growth-launch-board { border-radius: 12px; background: var(--ec-tint); }
-.ec-growth-flow { display: block; width: 100%; height: auto; max-height: 145px; margin-bottom: 1.4rem; }
+.ec-growth-flow { display: block; width: 100%; height: auto; max-height: 120px; margin-bottom: 1.1rem; }
 .ec-growth-flow-arrival { transform-origin: 451px 45px; animation: ec-growth-arrival .9s ease-out both; }
 @keyframes ec-growth-arrival { from { transform: scale(.8); } to { transform: scale(1); } }
 .ec-growth-launch-board > ul { margin-top: 1.4rem; }
-.ec-growth-launch-board li { gap: 1rem; }
-.ec-growth-launch-board li > div { min-width: 0; }
-.ec-growth-launch-board li > p { padding-top: .15rem; }
+.ec-growth-launch-board li > div { gap: 1rem; }
+.ec-growth-launch-board li > div > div { min-width: 0; }
+.ec-growth-launch-board li > div > p { padding-top: .15rem; }
 .ec-growth-launch-board li p + p { line-height: 1.6; }
+.ec-growth-range {
+  position: relative; display: block; height: 5px; margin-top: .5rem;
+  border-radius: 999px; background: var(--ec-line);
+}
+.ec-growth-range::after {
+  content: ""; position: absolute; inset-block: 0;
+  left: calc(var(--ec-from) * 100%);
+  width: calc((var(--ec-to) - var(--ec-from)) * 100%);
+  border-radius: 999px; background: #F05A28;
+}
+.ec-growth-axis {
+  display: flex; justify-content: space-between; margin-top: .45rem;
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 11px; color: var(--ec-muted); font-variant-numeric: tabular-nums;
+}
 .ec-growth-proof { border-block: 1px solid var(--ec-line); }
 .ec-growth-proof figure { border: 0; border-radius: 0; background: var(--ec-tint); padding: 1.8rem; }
 .ec-growth-proof .space-y-4 > a { border-radius: 0; border: 0; border-bottom: 1px solid var(--ec-line); background: #FFFFFF; padding: 1.5rem 0; }
@@ -178,8 +193,8 @@
   .ec-growth-hero h1 { font-size: 1.875rem !important; }
   .ec-growth-hero .flex-nowrap { flex-direction: column; align-items: start; }
   .ec-growth-launch-board { padding: 1.25rem; }
-  .ec-growth-launch-board li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .75rem; }
-  .ec-growth-launch-board li > p { font-size: .875rem; }
+  .ec-growth-launch-board li > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .75rem; }
+  .ec-growth-launch-board li > div > p { font-size: .875rem; }
   .ec-growth-launch-board li p + p { font-size: .8125rem; }
   .ec-growth-proof figure { padding: 1.25rem; }
   .ec-growth-problem li > div:last-child { display: block; padding-right: 0; }

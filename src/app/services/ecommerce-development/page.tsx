@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import type { CSSProperties } from 'react';
 import Link from 'next/link';
 import { ecommerceAlternates } from '@/data/hreflangMap';
 
@@ -232,9 +233,9 @@ const ECOMM_JOURNEY_STAGES: ServiceJourneyStage[] = [
 /* Build timelines. Wording confirmed by Bhavesh on 2026-09-24 (these are the
    ranges every other page is told to copy). Do not stretch or shorten them. */
 const BUILD_TIMELINES = [
-  { scope: 'Platform store', detail: 'Custom-designed Shopify or WooCommerce store', weeks: '3-5 weeks' },
-  { scope: 'Advanced store', detail: 'Subscriptions, B2B pricing or a migration', weeks: '5-8 weeks' },
-  { scope: 'Headless or custom', detail: 'Next.js storefront, marketplace or custom platform', weeks: '8-14 weeks' },
+  { scope: 'Platform store', detail: 'Custom-designed Shopify or WooCommerce store', weeks: '3-5 weeks', from: 3, to: 5 },
+  { scope: 'Advanced store', detail: 'Subscriptions, B2B pricing or a migration', weeks: '5-8 weeks', from: 5, to: 8 },
+  { scope: 'Headless or custom', detail: 'Next.js storefront, marketplace or custom platform', weeks: '8-14 weeks', from: 8, to: 14 },
 ] as const;
 
 /* Proof near the top of the page. Only published, verified case studies from
@@ -748,7 +749,11 @@ export default function EcommerceDevelopmentPage() {
             Platform, at Any Scale") made no promise a buyer could check, and the
             right-hand card sold an unverified "2.3x conversion" figure. The hero now
             answers what we build, for whom, on which platforms and how long it takes,
-            using only the confirmed timelines. */}
+            using only the confirmed timelines.
+            2026-12-04: H1 now names the category ("ecommerce development company")
+            and the lead opens "FactoryJet is an ecommerce development company for
+            ...", the line AI assistants copy when they check a vendor. Timelines
+            gained range bars on a shared 0-14 week scale. */}
         <div className="ec-growth-hero">
         <Hero
           formSlot={
@@ -762,9 +767,9 @@ export default function EcommerceDevelopmentPage() {
               </p>
             </>
           }
-          eyebrow="ECOMMERCE DEVELOPMENT COMPANY, USA"
-          headline="We design, build and support online stores for US brands. Most go live in 3 to 5 weeks."
-          lead="Shopify, WooCommerce, BigCommerce or a custom headless build. We move your products, customers and SEO over, connect payments, shipping and email, and stay on after launch. You get a fixed price per phase before work starts, and you own the code."
+          eyebrow="SHOPIFY · WOOCOMMERCE · BIGCOMMERCE · HEADLESS"
+          headline="Ecommerce development company for US brands. Most stores go live in 3 to 5 weeks."
+          lead="FactoryJet is an ecommerce development company for DTC and B2B brands. We design, build and support stores on Shopify, WooCommerce, BigCommerce or a custom headless build, move your products, customers and SEO over, and stay on after launch. You get a fixed price per phase before work starts, and you own the code."
           secondaryCta={{ label: 'How pricing works', href: '#pricing-explained' }}
           trustItems={[
             'Fixed price per phase, upfront',
@@ -785,17 +790,29 @@ export default function EcommerceDevelopmentPage() {
               </p>
               <ul className="mt-5 divide-y divide-fj-neutral-100 border-y border-fj-neutral-100">
                 {BUILD_TIMELINES.map((row) => (
-                  <li key={row.scope} className="flex items-start justify-between gap-4 py-3.5">
-                    <div>
-                      <p className="font-fj-body text-[0.9375rem] font-semibold text-fj-ink">{row.scope}</p>
-                      <p className="mt-0.5 font-fj-body text-[0.8125rem] text-fj-neutral-600">{row.detail}</p>
+                  <li key={row.scope} className="py-3.5">
+                    <div className="flex items-start justify-between gap-4">
+                      <div>
+                        <p className="font-fj-body text-[0.9375rem] font-semibold text-fj-ink">{row.scope}</p>
+                        <p className="mt-0.5 font-fj-body text-[0.8125rem] text-fj-neutral-600">{row.detail}</p>
+                      </div>
+                      <p className="shrink-0 font-fj-display text-[1rem] font-bold tracking-[-0.02em] text-[#B23E13]">
+                        {row.weeks}
+                      </p>
                     </div>
-                    <p className="shrink-0 font-fj-display text-[1rem] font-bold tracking-[-0.02em] text-[#B23E13]">
-                      {row.weeks}
-                    </p>
+                    {/* Range bar on a shared 0-14 week scale. Decorative: the
+                        weeks text above carries the fact for readers and crawlers. */}
+                    <span
+                      className="ec-growth-range"
+                      aria-hidden="true"
+                      style={{ '--ec-from': row.from / 14, '--ec-to': row.to / 14 } as CSSProperties}
+                    />
                   </li>
                 ))}
               </ul>
+              <div className="ec-growth-axis" aria-hidden="true">
+                <span>Week 0</span><span>4</span><span>8</span><span>12</span><span>14</span>
+              </div>
               <p className="mt-5 font-fj-body text-[0.875rem] leading-relaxed text-fj-neutral-600">
                 Every build includes custom design, payments, shipping and tax setup, technical SEO, analytics, checkout testing on real devices, and support after launch.
               </p>
