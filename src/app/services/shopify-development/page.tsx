@@ -27,16 +27,16 @@ import EcommerceRoiCalculator from '@/components/commerce/EcommerceRoiCalculator
 ───────────────────────────────────────────────────────────────────────────── */
 
 export const metadata: Metadata = {
-  title: 'Shopify Development Agency USA: Custom Stores | FactoryJet',
+  title: 'Shopify Development Company & Agency, USA | FactoryJet',
   description:
-    'Hire senior Shopify developers for custom themes, store migrations, and Shopify Plus B2B solutions. Fast turnaround, clean code. Get a free commerce audit.',
+    'Shopify development services for US brands: custom themes, Shopify Plus, B2B and migrations. Most stores go live in 3 to 5 weeks, with a fixed quote upfront.',
   authors: [{ name: 'FactoryJet' }],
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',
-    title: 'Shopify Development Agency USA: Custom Stores | FactoryJet',
+    title: 'Shopify Development Company & Agency, USA | FactoryJet',
     description:
-      'Hire senior Shopify developers for custom themes, store migrations, and Shopify Plus B2B solutions. Fast turnaround, clean code. Get a free commerce audit.',
+      'Shopify development services for US brands: custom themes, Shopify Plus, B2B and migrations. Most stores go live in 3 to 5 weeks, with a fixed quote upfront.',
     url: 'https://factoryjet.com/services/shopify-development',
     images: [
       {
@@ -50,15 +50,14 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Shopify Development Agency USA: Custom Stores | FactoryJet',
+    title: 'Shopify Development Company & Agency, USA | FactoryJet',
     description:
-      'Hire senior Shopify developers for custom themes, store migrations, and Shopify Plus B2B solutions. Fast turnaround, clean code. Get a free commerce audit.',
+      'Shopify development services for US brands: custom themes, Shopify Plus, B2B and migrations. Most stores go live in 3 to 5 weeks, with a fixed quote upfront.',
     images: ['https://factoryjet.com/og-default.png'],
   },
   alternates: {
     canonical: 'https://factoryjet.com/services/shopify-development',
     languages: {
-      'en-in': 'https://factoryjet.com/services/shopify-development',
       'en-us': 'https://factoryjet.com/services/shopify-development',
       'x-default': 'https://factoryjet.com/services/shopify-development',
     },
@@ -112,8 +111,6 @@ const serviceSchema = {
   },
   areaServed: [
     { '@type': 'Country', name: 'United States' },
-    { '@type': 'Country', name: 'United Kingdom' },
-    { '@type': 'Country', name: 'Australia' },
   ],
   serviceType: 'Shopify Development',
   description:
@@ -211,9 +208,9 @@ const SHOPIFY_JOURNEY_STAGES: ServiceJourneyStage[] = [
 /* Build timelines. Confirmed by Bhavesh on 2026-09-24 (the ecommerce-development
    wording every page copies). Do not stretch or shorten them. */
 const SHOPIFY_TIMELINES = [
-  { scope: 'Custom Shopify store', detail: 'Figma design, custom Liquid theme, products and payments', weeks: '3-5 weeks' },
-  { scope: 'Advanced Shopify build', detail: 'Shopify Plus, subscriptions, B2B wholesale or a migration', weeks: '5-8 weeks' },
-  { scope: 'Headless Shopify', detail: 'Hydrogen storefront on the Storefront API', weeks: '8-14 weeks' },
+  { scope: 'Custom Shopify store', detail: 'Figma design, custom Liquid theme, products and payments', weeks: '3-5 weeks', from: 3, to: 5 },
+  { scope: 'Advanced Shopify build', detail: 'Shopify Plus, subscriptions, B2B wholesale or a migration', weeks: '5-8 weeks', from: 5, to: 8 },
+  { scope: 'Headless Shopify', detail: 'Hydrogen storefront on the Storefront API', weeks: '8-14 weeks', from: 8, to: 14 },
 ] as const;
 
 /* Only published, verified case studies from src/data/case-studies. Shopholistico
@@ -795,9 +792,9 @@ export default function ShopifyPage() {
             submitLabel="See a draft of my store"
             trustText="Working software on your own data before you sign. Founder replies within 24 hours."
           />}
-          eyebrow="SHOPIFY DEVELOPMENT · USA"
-          headline="Custom Shopify stores for US brands, designed, built and supported by one team."
-          lead="We design your store in Figma, build it in clean Liquid, move your products, customers and SEO over, and stay on after launch. Most custom Shopify stores go live in 3 to 5 weeks. You get a fixed quote before work starts, and you own the theme code."
+          eyebrow="CUSTOM THEMES · SHOPIFY PLUS · B2B · HYDROGEN"
+          headline="Shopify development company for US brands. Most custom stores go live in 3 to 5 weeks."
+          lead="FactoryJet is a Shopify development agency and registered Shopify Partner for US DTC and B2B brands. We design your store in Figma, build it in clean Liquid, move your products, customers and SEO over, and stay on after launch. You get a fixed quote before work starts, and you own the theme code."
           secondaryCta={{ label: 'How pricing works', href: '#pricing-explained' }}
           trustItems={[
             'Registered Shopify Partner',
@@ -805,30 +802,69 @@ export default function ShopifyPage() {
             '97% delivered on time or early',
           ]}
           rightSlot={
-            <div className="rounded-2xl border border-fj-neutral-200 bg-white p-7 md:p-8">
+            /* Launch plan card (2026-12-04). One bright element: each confirmed build
+               timeline drawn on a shared 0 to 14 week scale. The five steps and the
+               48-hour staging store come from SHOPIFY_JOURNEY_STAGES below; no new
+               claims. Week numbers stay as text, bars are aria-hidden. */
+            <div className="rounded-2xl border border-fj-neutral-200 bg-white p-6 md:p-8">
               <p
                 className="font-fj-mono font-medium uppercase text-[#B23E13]"
                 style={{ fontSize: '11px', letterSpacing: '0.14em' }}
               >
-                WHAT YOU GET, AND HOW LONG IT TAKES
+                YOUR LAUNCH PLAN
               </p>
               <p className="mt-3 font-fj-display text-[1.5rem] font-bold leading-[1.2] tracking-[-0.02em] text-fj-ink">
                 Tell us where your store is today. We give you a launch date on the first call.
               </p>
               <ul className="mt-5 divide-y divide-fj-neutral-100 border-y border-fj-neutral-100">
                 {SHOPIFY_TIMELINES.map((row) => (
-                  <li key={row.scope} className="flex items-start justify-between gap-4 py-3.5">
-                    <div>
-                      <p className="font-fj-body text-[0.9375rem] font-semibold text-fj-ink">{row.scope}</p>
-                      <p className="mt-0.5 font-fj-body text-[0.8125rem] text-fj-neutral-600">{row.detail}</p>
+                  <li key={row.scope} className="py-3.5">
+                    <div className="flex items-start justify-between gap-4">
+                      <div className="min-w-0">
+                        <p className="font-fj-body text-[0.9375rem] font-semibold text-fj-ink">{row.scope}</p>
+                        <p className="mt-0.5 font-fj-body text-[0.8125rem] text-fj-neutral-600">{row.detail}</p>
+                      </div>
+                      <p className="shrink-0 font-fj-display text-[1rem] font-bold tracking-[-0.02em] tabular-nums text-[#B23E13]">
+                        {row.weeks}
+                      </p>
                     </div>
-                    <p className="shrink-0 font-fj-display text-[1rem] font-bold tracking-[-0.02em] text-[#B23E13]">
-                      {row.weeks}
-                    </p>
+                    <span aria-hidden="true" className="relative mt-2 block h-[5px] rounded-full bg-fj-neutral-100">
+                      <span
+                        className="absolute inset-y-0 rounded-full bg-[#F05A28]"
+                        style={{ left: `${(row.from / 14) * 100}%`, width: `${((row.to - row.from) / 14) * 100}%` }}
+                      />
+                    </span>
                   </li>
                 ))}
               </ul>
-              <p className="mt-5 font-fj-body text-[0.875rem] leading-relaxed text-fj-neutral-600">
+              <div aria-hidden="true" className="mt-2 flex justify-between font-fj-mono text-[11px] tabular-nums text-fj-neutral-600">
+                <span>Week 0</span>
+                <span>7</span>
+                <span>14</span>
+              </div>
+              <p className="mt-5 font-fj-body text-[0.8125rem] font-semibold text-fj-ink">A custom store, step by step</p>
+              <ol className="mt-2 grid grid-cols-5 gap-1.5">
+                {SHOPIFY_JOURNEY_STAGES.map((stage) => (
+                  <li key={stage.number}>
+                    <span aria-hidden="true" className="block h-[3px] rounded-full bg-fj-neutral-200" />
+                    <span className="mt-1.5 block font-fj-body text-[11px] text-fj-neutral-600 sm:text-[0.75rem]">
+                      {stage.title.replace('.', '')}
+                    </span>
+                  </li>
+                ))}
+              </ol>
+              <p className="mt-4 inline-flex flex-wrap items-center gap-x-2 gap-y-1 rounded-lg border border-fj-neutral-200 px-2.5 py-1.5 font-fj-mono text-[11px] text-fj-neutral-600">
+                <span className="inline-flex items-center gap-2 whitespace-nowrap">
+                  <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#F05A28]" />
+                  Staging store within 48 hours
+                  <span aria-hidden="true">&rarr;</span>
+                </span>
+                <span className="inline-flex items-center gap-2 whitespace-nowrap">
+                  <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#2F7D4F]" />
+                  Live after checkout tests
+                </span>
+              </p>
+              <p className="mt-4 font-fj-body text-[0.8125rem] leading-relaxed text-fj-neutral-600">
                 Every build includes custom design, payments and Shop Pay, shipping and tax setup, technical SEO, analytics, checkout testing on real phones, and support after launch.
               </p>
             </div>
@@ -937,30 +973,20 @@ export default function ShopifyPage() {
           lead="Shopify is the right platform for most US brands. But thousands of stores run on the same handful of free themes, and shoppers can tell."
           body={
             <>
-              <div className="flex flex-wrap gap-2" aria-hidden>
-                {[
-                  'Custom Liquid theme',
-                  'Figma-first design',
-                  'Shopify Plus',
-                  'Hydrogen headless',
-                  'Checkout UI',
-                  'Klaviyo integrated',
-                ].map((cap) => (
-                  <span
-                    key={cap}
-                    className="inline-flex items-center rounded-full border border-[rgba(240,90,40,0.25)] bg-[rgba(240,90,40,0.08)] px-3 py-1 font-fj-mono font-semibold uppercase text-[#B23E13]"
-                    style={{ fontSize: '10px', letterSpacing: '0.10em' }}
-                  >
+              <ul className="flex flex-wrap gap-x-5 gap-y-2 font-fj-body text-[0.875rem] text-fj-neutral-600">
+                {['Custom Liquid theme', 'Shopify Plus and Hydrogen', 'Checkout and Klaviyo'].map((cap) => (
+                  <li key={cap} className="flex items-center gap-2">
+                    <span aria-hidden="true" className="h-1 w-1 rounded-full bg-fj-neutral-400" />
                     {cap}
-                  </span>
+                  </li>
                 ))}
-              </div>
+              </ul>
               <p>
                 Shopify gives you the infrastructure: reliable hosting, payment processing, inventory management, and the App Store ecosystem. What it doesn&apos;t give you is a storefront that converts your specific customers. That&apos;s a design and engineering problem, and it&apos;s exactly what a custom theme solves.
               </p>
 
-              {/* Mini conversion stats, aria-hidden decorative */}
-              <div className="grid grid-cols-3 gap-3" aria-hidden>
+              {/* Three facts buyers check: Figma approval, Liquid code, GitHub ownership */}
+              <div className="grid grid-cols-3 gap-3">
                 {[
                   { value: 'Figma', label: 'you approve every page first' },
                   { value: 'Liquid', label: 'clean, editable theme code' },
@@ -986,7 +1012,7 @@ export default function ShopifyPage() {
                 ))}
               </div>
 
-              <div className="border-l-2 border-[#F05A28] pl-5 py-1" aria-hidden>
+              <div className="border-l-2 border-[#F05A28] pl-5 py-1">
                 <p
                   className="font-fj-display font-semibold text-fj-ink"
                   style={{ fontSize: '1.1875rem', lineHeight: 1.35, letterSpacing: '-0.02em' }}
@@ -1086,8 +1112,8 @@ export default function ShopifyPage() {
         <IndustriesGrid
           variant="cards"
           eyebrow="WHAT WE BUILD"
-          headline="Six Shopify Services for US E-Commerce Brands."
-          lead="From a custom theme on an existing store to a full Shopify Plus B2B platform, we scope the right engagement for where your business is and where it's going."
+          headline="Shopify Development Services for US Ecommerce Brands"
+          lead="As a Shopify ecommerce development company, we scope each engagement around where your business is today, from a custom theme on an existing store to a full Shopify Plus B2B platform."
           sectors={SHOPIFY_SERVICES}
         />
 
@@ -1535,7 +1561,7 @@ export default function ShopifyPage() {
             <p className="text-sm font-semibold text-[#B23E13] uppercase tracking-widest mb-3">DESIGN &amp; CUSTOMIZATION</p>
             <h2 className="text-3xl md:text-4xl font-bold text-[#0F0F12] mb-5 max-w-3xl">Shopify theme development, customization &amp; store design</h2>
             <p className="text-[#3A3A40] leading-relaxed max-w-3xl mb-8">
-              Development and design are paired from day one. Every build unites a Shopify designer with the Liquid engineer. We build custom themes from scratch or refine premium themes. We also overhaul high-traffic product pages. One dedicated team owns both the visual look and the conversion math.
+              As a Shopify website design agency, we pair design and development from day one. Every build unites a Shopify designer with the Liquid engineer. We build custom themes from scratch or refine premium themes. We also overhaul high-traffic product pages. One dedicated team owns both the visual look and the conversion math.
             </p>
             <div className="grid md:grid-cols-3 gap-6">
               <div className="rounded-2xl border border-[#E5E5E0] bg-[#FAFAF7] p-6">

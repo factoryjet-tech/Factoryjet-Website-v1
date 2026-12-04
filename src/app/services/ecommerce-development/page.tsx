@@ -847,7 +847,7 @@ export default function EcommerceDevelopmentPage() {
                 ))}
               </ul>
               <div className="ec-growth-axis" aria-hidden="true">
-                <span>Week 0</span><span>4</span><span>8</span><span>12</span><span>14</span>
+                <span>Week 0</span><span>7</span><span>14</span>
               </div>
               <p className="mt-5 font-fj-body text-[0.875rem] leading-relaxed text-fj-neutral-600">
                 Every build includes custom design, payments, shipping and tax setup, technical SEO, analytics, checkout testing on real devices, and support after launch.
