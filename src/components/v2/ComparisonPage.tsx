@@ -11,7 +11,9 @@ export interface ComparisonData {
   description: string;
   headline: string;
   buyer: string;
-  service: 'E-commerce' | 'AI Agent Development';
+  service: 'E-commerce' | 'AI Agent Development' | 'SEO';
+  comparedOn?: { iso: string; label: string };
+  formTrustText?: string;
   decision: string;
   answer: string;
   rows: ReadonlyArray<{ topic: string; factoryjet: string; competitor: string; source?: string }>;
@@ -40,7 +42,7 @@ export default function ComparisonPage({ data }: { data: ComparisonData }) {
     '@context': 'https://schema.org',
     '@graph': [
       { '@type': 'WebPage', '@id': url, url, name: data.headline, description: data.description,
-        dateModified: '2026-12-02', author: { '@type': 'Organization', name: 'FactoryJet' } },
+        dateModified: data.comparedOn?.iso ?? '2026-12-02', author: { '@type': 'Organization', name: 'FactoryJet' } },
       { '@type': 'FAQPage', mainEntity: data.faqs.map(({ question, answer }) => ({
         '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer },
       })) },
@@ -109,7 +111,7 @@ export default function ComparisonPage({ data }: { data: ComparisonData }) {
                 <span className="cmp-eyebrow">Supplier comparison · December 2026</span>
                 <h1 id="comparison-title">{data.headline}</h1>
                 <p className="cmp-lead">{data.buyer}</p>
-                <HeroInlineForm region="us" source={`comparison_${data.path.split('-vs-')[1]}_hero`} service={data.service} submitLabel="Discuss my project" trustText="Send the systems and workflow you need to connect. Each phase is scoped and priced before work starts." />
+                <HeroInlineForm region="us" source={`comparison_${data.path.split('-vs-')[1]}_hero`} service={data.service} submitLabel="Discuss my project" trustText={data.formTrustText ?? 'Send the systems and workflow you need to connect. Each phase is scoped and priced before work starts.'} />
               </div>
               <aside className="cmp-note"><strong>{data.decision}</strong>Start with a project that matches yours. Check the platform, the work delivered and the contract terms before comparing quotes.</aside>
             </div>
@@ -121,7 +123,7 @@ export default function ComparisonPage({ data }: { data: ComparisonData }) {
             <h2 id="comparison-facts">Compare the published scope</h2>
             <p style={{ fontSize: 14 }}>On a phone, scroll the table sideways to compare both firms.</p>
             <div className="cmp-table" role="region" aria-label={`FactoryJet and ${data.firm} comparison table`} tabIndex={0}>
-              <table><caption>Sources checked on 1 December 2026 and reviewed on 2 December 2026. Supplier descriptions are self-published. Where terms remain unverified, ask for them in writing.</caption>
+              <table><caption>{data.comparedOn ? `Sources checked on ${data.comparedOn.label}.` : 'Sources checked on 1 December 2026 and reviewed on 2 December 2026.'} Supplier descriptions are self-published. Where terms remain unverified, ask for them in writing.</caption>
                 <thead><tr><th scope="col">What to check</th><th scope="col">FactoryJet</th><th scope="col">{data.firm}</th></tr></thead>
                 <tbody>{data.rows.map(row => <tr key={row.topic}><th scope="row">{row.topic}</th><td>{row.factoryjet}</td><td>{row.competitor}{row.source && <a className="cmp-source" href={row.source} rel="nofollow noopener">{data.firm} source</a>}</td></tr>)}</tbody>
               </table>
@@ -134,7 +136,7 @@ export default function ComparisonPage({ data }: { data: ComparisonData }) {
         </div>
         <FAQ headline={`Questions about FactoryJet vs ${data.firm}`} items={data.faqs} categories={[{ key: 'decision', label: 'Your buying decision' }]} animate={false} bgClassName="bg-white" />
         <div className="cmp-wrap">
-          <section className="cmp-section" aria-labelledby="sources-title"><h2 id="sources-title">Sources and disclosure</h2><p>Compared using public information as of 1 December 2026. FactoryJet wrote this comparison.</p><p>These sources describe each supplier’s offer. They do not establish your project’s result. The firms are independent; this page does not imply an endorsement.</p><ul className="cmp-sources">{data.sources.map(s => <li key={s.url}><a href={s.url} rel={new URL(s.url).hostname === 'factoryjet.com' ? undefined : 'nofollow noopener'}>{s.label}</a></li>)}</ul></section>
+          <section className="cmp-section" aria-labelledby="sources-title"><h2 id="sources-title">Sources and disclosure</h2><p>Compared using public information as of {data.comparedOn?.label ?? '1 December 2026'}. {data.comparedOn ? 'FactoryJet wrote this comparison and lists itself first.' : 'FactoryJet wrote this comparison.'}</p><p>These sources describe each supplier’s offer. They do not establish your project’s result. The firms are independent; this page does not imply an endorsement.</p><ul className="cmp-sources">{data.sources.map(s => <li key={s.url}><a href={s.url} rel={new URL(s.url).hostname === 'factoryjet.com' ? undefined : 'nofollow noopener'}>{s.label}</a></li>)}</ul></section>
           <section className="cmp-section" id="final-cta"><h2>Check the service behind the comparison</h2><div className="cmp-related">{data.links.map(s => <a href={s.url} key={s.url}>{s.label}</a>)}</div><p style={{ marginTop: 24 }}><a href="#comparison-title">Discuss your project with FactoryJet</a></p></section>
         </div>
       </main>

@@ -83,6 +83,7 @@ export default function AiAgentDevelopmentPage() {
           <a href="/comparisons/factoryjet-vs-azumo" className="font-semibold text-[#B23E13] underline">Compare FactoryJet and Azumo</a>;{' '}
           <a href="/comparisons/factoryjet-vs-leewayhertz" className="font-semibold text-[#B23E13] underline">compare FactoryJet and LeewayHertz</a>;{' '}
           <a href="/comparisons/factoryjet-vs-markovate" className="font-semibold text-[#B23E13] underline">compare FactoryJet and Markovate</a>.
+          {' '}For pilot scope and workflow evidence, compare <a href="/comparisons/factoryjet-vs-master-of-code-global" className="font-semibold text-[#B23E13] underline">FactoryJet and Master of Code Global</a>.
         </p>
       </aside>
       <SiteFooter />

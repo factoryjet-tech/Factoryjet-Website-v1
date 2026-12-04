@@ -27,6 +27,10 @@ type ChangeFreq = MetadataRoute.Sitemap[number]['changeFrequency']
 // /ecommerce-development) and 24 city pages were set to noindex,follow. Neither
 // group is listed here. See docs/reports/2026-10-21-index-quality-audit.md.
 const US_ROUTES: { path: string; source: string }[] = [
+  { path: '/comparisons/factoryjet-vs-1digital-agency', source: 'src/app/comparisons/factoryjet-vs-1digital-agency/page.tsx' },
+  { path: '/comparisons/factoryjet-vs-absolute-web', source: 'src/app/comparisons/factoryjet-vs-absolute-web/page.tsx' },
+  { path: '/comparisons/factoryjet-vs-master-of-code-global', source: 'src/app/comparisons/factoryjet-vs-master-of-code-global/page.tsx' },
+  { path: '/comparisons/factoryjet-vs-webfx', source: 'src/app/comparisons/factoryjet-vs-webfx/page.tsx' },
   { path: '/comparisons/factoryjet-vs-azumo', source: 'src/app/comparisons/factoryjet-vs-azumo/page.tsx' },
   { path: '/comparisons/factoryjet-vs-elogic-commerce', source: 'src/app/comparisons/factoryjet-vs-elogic-commerce/page.tsx' },
   { path: '/comparisons/factoryjet-vs-folio3', source: 'src/app/comparisons/factoryjet-vs-folio3/page.tsx' },
