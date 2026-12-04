@@ -13,15 +13,17 @@ import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 import { twinAlternates } from '@/data/hreflangMap';
 import '@/components/v2/PlatformPage.css';
 
-const PAGE_MODIFIED = '2026-10-21';
+const PAGE_MODIFIED = '2026-12-04';
 
 export const metadata: Metadata = {
-  title: 'Shopify Plus Development Agency | FactoryJet',
+  title: 'Shopify Plus Agency & Development Company, USA | FactoryJet',
   description:
-    'Enterprise Shopify Plus development agency for US brands. Checkout extensibility, Shopify Functions, B2B wholesale catalogs, expansion stores, and ERP sync.',
+    'Shopify Plus agency for US brands: checkout extensions, Shopify Functions, B2B catalogs and ERP sync. Focused builds take 5 to 8 weeks, with a fixed quote.',
   keywords: [
     'shopify plus agency',
     'shopify plus development agency',
+    'shopify plus development company',
+    'shopify to shopify plus',
     'shopify plus ecommerce agency',
     'shopify plus design agency',
     'best shopify plus agency',
@@ -36,17 +38,17 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',
-    title: 'Shopify Plus Agency | Enterprise Shopify Development | FactoryJet',
+    title: 'Shopify Plus Agency & Development Company, USA | FactoryJet',
     description:
-      'Enterprise Shopify Plus builds: checkout extensibility, Shopify Functions, B2B catalogs, expansion stores, automation, headless, and ERP integration.',
+      'Shopify Plus agency for US brands: checkout extensions, Shopify Functions, B2B catalogs and ERP sync. Focused builds take 5 to 8 weeks, with a fixed quote.',
     url: 'https://factoryjet.com/services/shopify-plus-agency',
     images: [{ url: 'https://factoryjet.com/og-default.png', width: 1200, height: 630, alt: 'FactoryJet, Shopify Plus agency for US brands' }],
     locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Shopify Plus Agency | FactoryJet',
-    description: 'Enterprise Shopify Plus development: Functions, checkout extensibility, B2B, expansion stores, headless, and ERP integration.',
+    title: 'Shopify Plus Agency & Development Company, USA | FactoryJet',
+    description: 'Shopify Plus agency for US brands: checkout extensions, Shopify Functions, B2B catalogs and ERP sync. Focused builds take 5 to 8 weeks, with a fixed quote.',
     images: ['https://factoryjet.com/og-default.png'],
   },
   alternates: {
@@ -92,6 +94,25 @@ const FAQ_ITEMS = [
   },
   {
     category: 'basics',
+    question: 'Shopify vs Shopify Plus: when is upgrading worth it?',
+    answer:
+      'Upgrade when a standard plan blocks something your business needs, not because traffic grew. Plus adds up to 9 expansion stores under one organization, 200 locations and unlimited staff accounts. It also unlocks custom checkout logic through checkout UI extensions and custom Shopify Functions, and native B2B companies with catalogs and net terms. If none of those is blocking you, stay on your current plan. The six signs on this page are the checklist we use on a first call.',
+  },
+  {
+    category: 'basics',
+    question: 'What are the best Shopify Plus agencies in the US?',
+    answer:
+      'FactoryJet builds the enterprise layer of Plus stores for US brands: checkout extensions, Shopify Functions, B2B companies and catalogs, and ERP sync. Our list of Shopify Plus agencies for US brands compares FactoryJet with 13 other firms, grouped by what each is best for: consumer brands, mid-market and enterprise moves to Plus, and B2B and wholesale. We read every firm on its own site and in the Shopify partner directory.',
+    answerContent: (
+      <>
+        {'FactoryJet builds the enterprise layer of Plus stores for US brands: checkout extensions, Shopify Functions, B2B companies and catalogs, and ERP sync. Our '}
+        <Link href="/blog/best-shopify-plus-agencies-usa-2026" style={{ color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>list of Shopify Plus agencies for US brands</Link>
+        {' compares FactoryJet with 13 other firms, grouped by what each is best for: consumer brands, mid-market and enterprise moves to Plus, and B2B and wholesale. We read every firm on its own site and in the Shopify partner directory.'}
+      </>
+    ),
+  },
+  {
+    category: 'basics',
     question: 'How long does a Shopify Plus build take?',
     answer:
       'A focused Plus build (checkout, Functions, B2B or a migration) usually runs 5 to 8 weeks. A full replatform or headless build takes 8 to 14 weeks. This includes B2B catalogs, ERP integrations, and international markets. Timeline variables include catalog data quality, third-party system connections, and custom Shopify Functions requirements. We scope all technical requirements before providing a fixed quote.',
@@ -106,7 +127,7 @@ const FAQ_ITEMS = [
     category: 'basics',
     question: 'What does a Shopify Plus agency do that a general Shopify developer does not?',
     answer:
-      'A general developer works with Liquid themes, app installs, and standard admin settings. A Plus build requires custom Rust or JavaScript Functions compiled to WebAssembly. It demands custom checkout UI extensions and high-volume GraphQL calls. It also requires B2B data modeling and multi-store architecture. This requires specialized enterprise engineering.',
+      'A general developer works with Liquid themes, app installs, and standard admin settings. A Plus build requires custom Rust or JavaScript Functions compiled to WebAssembly. It demands custom checkout UI extensions and high-volume GraphQL calls. It also requires B2B data modeling and multi-store architecture. This is the work Shopify Plus experts are hired for.',
   },
   {
     category: 'basics',
@@ -164,6 +185,19 @@ const FAQ_ITEMS = [
   },
   {
     category: 'b2b',
+    question: 'Which Shopify Plus agencies handle B2B wholesale portals and ERP integration together?',
+    answer:
+      'FactoryJet builds B2B companies, catalogs, net terms and purchase orders on Shopify Plus and connects them to ERPs such as NetSuite, SAP, Microsoft Dynamics 365 and Acumatica, as one project with one team. Our list of Shopify Plus B2B agencies compares FactoryJet with 11 other agencies that build B2B on Shopify Plus.',
+    answerContent: (
+      <>
+        {'FactoryJet builds B2B companies, catalogs, net terms and purchase orders on Shopify Plus and connects them to ERPs such as NetSuite, SAP, Microsoft Dynamics 365 and Acumatica, as one project with one team. Our '}
+        <Link href="/blog/best-shopify-plus-b2b-agencies-2026" style={{ color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>list of Shopify Plus B2B agencies</Link>
+        {' compares FactoryJet with 11 other agencies that build B2B on Shopify Plus.'}
+      </>
+    ),
+  },
+  {
+    category: 'b2b',
     question: 'Can B2B and DTC run on the same store?',
     answer:
       'Yes. Running B2B and DTC on a unified storefront is often best practice. You manage a single catalog, unified inventory pool, and centralized orders. B2B buyers log in to access wholesale pricing. A separate expansion store is rarely required. Use one only when brand positioning or catalogs differ completely.',
@@ -173,6 +207,19 @@ const FAQ_ITEMS = [
     question: 'Can we offer net terms and purchase orders to trade accounts?',
     answer:
       'Yes. Payment terms like Net 30 or Net 60 are assigned per company location. Wholesale buyers check out on account with mandatory purchase order numbers. Credit limits often live in your ERP. We sync them via API to place over-limit orders on hold automatically.',
+  },
+  {
+    category: 'technical',
+    question: 'Who should we hire to migrate from Magento to Shopify Plus?',
+    answer:
+      'Hire a team that maps every old URL to a 301 redirect, moves customers and order history with every record checked before go-live, and rebuilds Magento extensions as Shopify Functions or apps instead of stacking new apps on top. FactoryJet migrates stores from Magento (Adobe Commerce) to Shopify Plus, including B2B contract pricing and the ERP connection. Our list of Magento to Shopify Plus migration agencies compares FactoryJet with 11 other firms.',
+    answerContent: (
+      <>
+        {'Hire a team that maps every old URL to a 301 redirect, moves customers and order history with every record checked before go-live, and rebuilds Magento extensions as Shopify Functions or apps instead of stacking new apps on top. FactoryJet migrates stores from Magento (Adobe Commerce) to Shopify Plus, including B2B contract pricing and the ERP connection. Our '}
+        <Link href="/blog/best-magento-to-shopify-plus-migration-agencies-2026" style={{ color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>list of Magento to Shopify Plus migration agencies</Link>
+        {' compares FactoryJet with 11 other firms.'}
+      </>
+    ),
   },
   {
     category: 'technical',
@@ -305,12 +352,31 @@ const breadcrumbSchema = {
   })),
 };
 
+// Plan limits from the Shopify Plus plan page cited in SOURCED below
+// (fetch-verified 2026-08-06). Replaced word-only "stats" on 2026-12-04.
 const STATS = [
-  { b: 'Checkout', s: 'extensibility & UI extensions' },
-  { b: 'Functions', s: 'rust & javascript, server side' },
-  { b: 'B2B native', s: 'companies, catalogs, terms' },
-  { b: 'Any ERP', s: 'netsuite, sap, dynamics 365' },
+  { b: '9', s: 'expansion stores under one organization' },
+  { b: '200', s: 'locations for stock and fulfillment' },
+  { b: '25', s: 'custom storefronts allowed' },
+  { b: 'Unlimited', s: 'staff accounts' },
 ];
+
+/* Hero card (2026-12-04): a Plus store drawn as layers. The theme is the part every
+   Shopify agency builds; the layers below it are what this page sells. ERP names and
+   build times are the ones already stated in this page's FAQ. */
+const PLUS_STACK = [
+  { t: 'Theme and storefront', d: 'Liquid or headless', ours: false },
+  { t: 'Checkout extensions', d: 'UI extensions, branding API', ours: true },
+  { t: 'Shopify Functions', d: 'discounts, delivery, payments', ours: true },
+  { t: 'B2B companies and catalogs', d: 'price lists, net terms, POs', ours: true },
+  { t: 'Expansion stores', d: 'one organization admin', ours: true },
+  { t: 'ERP sync', d: 'NetSuite, SAP, Dynamics 365', ours: true },
+] as const;
+
+const PLUS_TIMELINES = [
+  { t: 'Focused Plus build', d: 'checkout, Functions, B2B or a migration', w: '5-8 weeks', from: 5, to: 8 },
+  { t: 'Full replatform or headless', d: 'B2B catalogs, ERP, international markets', w: '8-14 weeks', from: 8, to: 14 },
+] as const;
 
 // Citations fetch-verified 2026-08-06 against the linked Shopify primary sources.
 // Do not edit a figure or a date here without re-opening the source page first.
@@ -337,17 +403,14 @@ const SOURCED = [
 
 const PAINS = [
   {
-    i: '⛌',
     t: 'Checkout was auto-upgraded and things broke.',
     d: 'Legacy scripts were lost during migration. Post-purchase offers, tracking pixels, or order status logic quietly stopped working.',
   },
   {
-    i: '▦',
     t: 'Apps are doing work Functions should do.',
     d: 'A stack of bundle and discount apps adds monthly cost and script bloat. Most of that logic belongs in native Shopify Functions.',
   },
   {
-    i: '⇄',
     t: 'B2B is bolted on with tags and workarounds.',
     d: 'Wholesale runs on customer tags and price spreadsheets. Shopify Plus provides native companies, catalogs, and net terms.',
   },
@@ -459,26 +522,58 @@ export default function ShopifyPlusAgencyPage() {
           <div className="pp-wrap" style={{ paddingTop: 'clamp(44px,6vh,84px)', paddingBottom: 'clamp(44px,6vh,84px)', position: 'relative' }}>
             <div style={{ display: 'grid', gridTemplateColumns: '1.05fr 0.95fr', gap: 'clamp(32px,5vw,56px)', alignItems: 'center' }} className="pp-herogrid">
               <div>
-                <p className="pp-eyebrow">Shopify Plus agency</p>
+                <p className="pp-eyebrow">Checkout · Functions · B2B · ERP sync</p>
                 <h1 style={{ margin: '14px 0 12px', maxWidth: '22ch' }}>
-                  Shopify Plus development for US brands: checkout, B2B and ERP work that survives every update.
+                  Shopify Plus development company for US brands.
                 </h1>
                 <p className="pp-lead" style={{ maxWidth: '50ch' }}>
-                  We build the parts of a Plus store that sit below the theme: checkout extensions, Shopify Functions, native B2B wholesale, expansion stores and live ERP sync. A focused Plus build takes 5 to 8 weeks, a full replatform 8 to 14. You get a fixed quote before work starts, and we stay on after launch.
+                  FactoryJet is a Shopify Plus agency for US DTC and B2B brands. We build the parts of a Plus store that sit below the theme: checkout extensions, Shopify Functions, native B2B wholesale, expansion stores and live ERP sync. A focused Plus build takes 5 to 8 weeks, a full replatform 8 to 14. You get a fixed quote before work starts, and we stay on after launch.
                 </p>
                 <HeroInlineForm source="us_shopify_plus_hero" region="us" submitLabel="See a draft of my store"
             trustText="A working draft built with your own products before you sign. Founder replies within one business day."
           />
               </div>
-              <div style={{ borderRadius: '20px', overflow: 'hidden', border: '1px solid var(--pp-line)', boxShadow: '0 24px 48px -28px rgba(20,17,15,0.28)' }}>
-                <Image
-                  src="/images/us/services/hero-shopify.webp"
-                  alt="A laptop on a marble desk showing a product page, beside dried flowers and a candle jar"
-                  width={600}
-                  height={400}
-                  priority
-                  style={{ width: '100%', height: 'auto', display: 'block' }}
-                />
+              <div style={{ borderRadius: '20px', border: '1px solid var(--pp-line)', background: '#fff', padding: 'clamp(20px,2.4vw,28px)', boxShadow: '0 24px 48px -28px rgba(20,17,15,0.28)' }}>
+                <p className="pp-mlabel">{'// a plus store, top to bottom'}</p>
+                <ol style={{ listStyle: 'none', margin: '12px 0 0', padding: 0, display: 'grid', gap: '6px' }}>
+                  {PLUS_STACK.map((l, i) => (
+                    <li key={l.t}>
+                      {i === 1 && (
+                        <p className="pp-mlabel" style={{ color: 'var(--pp-orange-dark)', margin: '6px 0 8px' }}>{'// below the theme: what we build'}</p>
+                      )}
+                      <div
+                        style={{
+                          display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: '12px', flexWrap: 'wrap',
+                          padding: '10px 14px', borderRadius: '10px', border: '1px solid var(--pp-line)',
+                          borderLeft: l.ours ? '3px solid var(--pp-orange)' : '1px solid var(--pp-line)',
+                          background: l.ours ? '#fff' : 'var(--pp-tint)',
+                        }}
+                      >
+                        <span style={{ fontWeight: 600, fontSize: '15px', color: l.ours ? 'var(--pp-ink)' : 'var(--pp-muted)' }}>{l.t}</span>
+                        <span style={{ fontFamily: 'var(--pp-mono)', fontSize: '11.5px', color: 'var(--pp-muted)' }}>{l.d}</span>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+                <ul style={{ listStyle: 'none', margin: '18px 0 0', padding: '4px 0 0', borderTop: '1px solid var(--pp-line)' }}>
+                  {PLUS_TIMELINES.map((row) => (
+                    <li key={row.t} style={{ padding: '12px 0 2px' }}>
+                      <div style={{ display: 'flex', justifyContent: 'space-between', gap: '12px', alignItems: 'baseline' }}>
+                        <span style={{ fontWeight: 600, fontSize: '14px', color: 'var(--pp-ink)' }}>
+                          {row.t}
+                          <span style={{ display: 'block', fontWeight: 400, fontSize: '12.5px', color: 'var(--pp-muted)', marginTop: '2px' }}>{row.d}</span>
+                        </span>
+                        <span style={{ flexShrink: 0, fontWeight: 700, fontSize: '15px', color: 'var(--pp-orange-dark)', fontVariantNumeric: 'tabular-nums' }}>{row.w}</span>
+                      </div>
+                      <span aria-hidden="true" style={{ position: 'relative', display: 'block', height: '5px', marginTop: '8px', borderRadius: '999px', background: 'var(--pp-line)' }}>
+                        <span style={{ position: 'absolute', top: 0, bottom: 0, left: `${(row.from / 14) * 100}%`, width: `${((row.to - row.from) / 14) * 100}%`, borderRadius: '999px', background: 'var(--pp-orange)' }} />
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+                <div aria-hidden="true" style={{ display: 'flex', justifyContent: 'space-between', marginTop: '6px', fontFamily: 'var(--pp-mono)', fontSize: '11px', color: 'var(--pp-muted)', fontVariantNumeric: 'tabular-nums' }}>
+                  <span>Week 0</span><span>7</span><span>14</span>
+                </div>
               </div>
             </div>
           </div>
@@ -490,6 +585,10 @@ export default function ShopifyPlusAgencyPage() {
             <div className="pp-stats">
               {STATS.map((s) => (<div className="pp-stat" key={s.b}><b>{s.b}</b><span>{s.s}</span></div>))}
             </div>
+            <p className="pp-mlabel" style={{ marginTop: '18px' }}>
+              {'// Shopify Plus plan limits, from the '}
+              <a href="https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/shopify-plus-plan" style={{ color: 'var(--pp-muted)', textDecoration: 'underline' }} rel="noopener">Shopify Help Center</a>
+            </p>
           </div>
         </section>
 
@@ -502,7 +601,7 @@ export default function ShopifyPlusAgencyPage() {
                 <h2 style={{ marginTop: '10px' }}>What is a Shopify Plus agency?</h2>
                 <div style={{ marginTop: '18px', display: 'grid', gap: '14px' }} className="pp-lead">
                   <p>
-                    A Shopify Plus agency builds and runs stores on Shopify enterprise tier. Most of the engineering sits below the theme. We develop checkout extensibility, custom Shopify Functions, native B2B catalogs, and multi-region expansion stores. We also integrate enterprise ERP and warehouse systems. What each checkout change needs, plan by plan, is set out on our{' '}
+                    A Shopify Plus agency, sometimes called an enterprise Shopify agency, builds and runs stores on Shopify enterprise tier. Most of the engineering sits below the theme. We develop checkout extensibility, custom Shopify Functions, native B2B catalogs, and multi-region expansion stores. We also integrate enterprise ERP and warehouse systems. What each checkout change needs, plan by plan, is set out on our{' '}
                     <Link href="/services/shopify-checkout-customization" style={{ color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>
                       Shopify checkout customization
                     </Link>{' '}
@@ -512,7 +611,7 @@ export default function ShopifyPlusAgencyPage() {
                     That is the honest distinction between this and general{' '}
                     <Link href="/services/shopify-development" style={{ color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>
                       Shopify development
-                    </Link>. A standard Shopify build is a design, a theme, a product catalog, and an app stack. For many brands, that is the ideal solution. For merchants scaling beyond mobile web into dedicated apps, we also engineer{' '}
+                    </Link>. A standard Shopify build is a design, a theme, a product catalog, and an app stack. For many brands, that is the ideal solution, and a Shopify Plus design agency still has to get that storefront right. For merchants scaling beyond mobile web into dedicated apps, we also engineer{' '}
                     <Link href="/services/ecommerce-app-development" style={{ color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>
                       ecommerce app development
                     </Link>{' '}
@@ -599,7 +698,7 @@ export default function ShopifyPlusAgencyPage() {
             <ul className="pp-bento" style={{ marginTop: '32px' }}>
               {PAINS.map((p) => (
                 <li className="pp-card" key={p.t}>
-                  <h3 style={{ color: 'var(--pp-orange-dark)' }}><span aria-hidden="true">{p.i}</span> {p.t}</h3><p>{p.d}</p>
+                  <h3 style={{ color: 'var(--pp-orange-dark)' }}>{p.t}</h3><p>{p.d}</p>
                 </li>
               ))}
             </ul>
@@ -838,7 +937,7 @@ export default function ShopifyPlusAgencyPage() {
         <section className="pp-sec tint">
           <div className="pp-wrap">
             <p className="pp-mlabel">{'// the signals'}</p>
-            <h2 style={{ marginTop: '10px' }}>Six signs you have outgrown the standard plan.</h2>
+            <h2 style={{ marginTop: '10px' }}>Shopify to Shopify Plus: six signs you have outgrown the standard plan.</h2>
             <ul className="pp-bento" style={{ marginTop: '32px' }}>
               {READY_SIGNS.map((s) => (
                 <li className="pp-card" key={s.n}>
