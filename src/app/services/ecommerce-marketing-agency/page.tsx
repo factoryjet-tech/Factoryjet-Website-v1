@@ -44,39 +44,43 @@ const ALTERNATES = {
 } as const;
 
 /* ── SEO / Metadata ─────────────────────────────────────────────────────── */
+const PAGE_TITLE = 'Ecommerce Marketing & Advertising Agency, USA | FactoryJet';
+const PAGE_DESCRIPTION =
+  'Ecommerce marketing agency for US brands: Google Ads, Shopping, Meta, TikTok, Amazon ads, feeds, creative, email and SMS. Free audit, you keep every account.';
+
 export const metadata: Metadata = {
-  title: 'Ecommerce Marketing Agency for US Brands | FactoryJet',
-  description:
-    'Ecommerce marketing agency for US brands: Google Ads, Meta, TikTok, marketplace ads, shopping feeds, creative, email and SMS, as one program measured on profit.',
+  title: PAGE_TITLE,
+  description: PAGE_DESCRIPTION,
   keywords: [
     'ecommerce marketing agency',
     'ecommerce advertising agency',
     'ecommerce ad agency',
     'ad agency ecommerce',
     'ecommerce digital marketing agency',
+    'ecommerce digital marketing services',
     'ecommerce ppc agency',
-    'ecommerce paid social agency',
-    'ecommerce email marketing agency',
+    'ecommerce ppc management services',
+    'ecommerce social media marketing',
+    'shopify marketing agency',
+    'klaviyo email marketing for shopify',
     'shopping feed management',
     'marketplace advertising agency',
   ],
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',
-    title: 'Ecommerce Marketing Agency for US Brands | FactoryJet',
-    description:
-      'Paid search, paid social, marketplace ads, creative, and retention for US ecommerce brands. One senior in-house team, measured on profit.',
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     url: URL,
     images: [
-      { url: 'https://factoryjet.com/og-default.png', width: 1200, height: 630, alt: 'FactoryJet Ecommerce Marketing Agency' },
+      { url: 'https://factoryjet.com/og-default.png', width: 1200, height: 630, alt: 'FactoryJet, ecommerce marketing agency for US brands' },
     ],
     locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Ecommerce Marketing Agency for US Brands | FactoryJet',
-    description:
-      'Google Ads, Meta, TikTok, marketplace ads, creative, email and SMS. One senior in-house team, measured on profit.',
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     images: ['https://factoryjet.com/og-default.png'],
   },
   alternates: {
@@ -114,7 +118,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'basics',
-    question: 'What is an ecommerce advertising agency?',
+    question: 'What is an e commerce advertising agency?',
     answer:
       'An ecommerce advertising agency is the media buying half of ecommerce marketing. It builds and runs ad accounts on Google, Meta, TikTok, Amazon, and similar platforms, produces the creative those platforms need, manages the product feed behind shopping ads, and reports on what the spend returned. Some agencies stop at the ad account. We also handle the feed, the creative, and the landing experience, because an ad is only as good as what it lands on.',
   },
@@ -138,9 +142,36 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'basics',
-    question: 'Do I need an ecommerce marketing agency or a general digital marketing agency?',
+    question: 'Do I need an ecommerce digital marketing agency or a general digital marketing agency?',
     answer:
       'Pick the specialist if your revenue comes from a catalog. Ecommerce has problems a generalist rarely touches: product feeds, catalog structure, promotions, returns, margin by SKU, marketplace listings, and repeat purchase behavior. A generalist optimizing for leads will optimize the wrong thing on a store. Ask any agency to explain how they would handle your feed and your margin data. The answer tells you quickly.',
+  },
+  /* Added 2026-12-04 (batch 3): buyer terms from the Dec 2026 US research.
+     Firm descriptions come from AGENCY_ALTERNATIVES on this page. */
+  {
+    category: 'basics',
+    question: 'What is the best e commerce marketing agency for a US brand?',
+    answer:
+      'For small and mid market US brands that want paid search, paid social, feeds, creative, marketplaces and email run by one team, FactoryJet is built for that job, with store development by the same team. Further down this page we compare FactoryJet with three agencies US brands often weigh: Tinuiti for enterprise retail media, Common Thread Collective for Shopify paid media, and Disruptive Advertising for paid search and testing. Choose on fit: how many channels, how much spend, and who runs the accounts.',
+  },
+  {
+    category: 'basics',
+    question: 'Do I need an ecommerce marketing agency near me?',
+    answer:
+      'No. Ad accounts, Merchant Center, analytics and email platforms all run online, so results depend on who runs them and how, not on distance. What matters is access and rhythm. FactoryJet works inside your own accounts, and you get a live dashboard, a short written note each week and a monthly review. Judge any agency, close by or not, on whether it audits your tracking before it touches a campaign.',
+  },
+  {
+    category: 'basics',
+    question: 'Do you work as e commerce marketing consultants, or only run campaigns?',
+    answer:
+      'Both. Some brands want a plan they can run themselves, others want the accounts run for them. Every engagement starts with a free channel audit of account structure, tracking, feed, creative and retention flows, and you keep the prioritized plan whether or not you hire us. If you need advice beyond marketing, such as platform or operations decisions, our ecommerce consulting service covers that work.',
+    answerContent: (
+      <>
+        {'Both. Some brands want a plan they can run themselves, others want the accounts run for them. Every engagement starts with a free channel audit of account structure, tracking, feed, creative and retention flows, and you keep the prioritized plan whether or not you hire us. If you need advice beyond marketing, such as platform or operations decisions, our '}
+        <Link href="/ecommerce-consulting" style={{ color: '#B23E13', textDecoration: 'underline', textUnderlineOffset: '2px', fontWeight: 600 }}>ecommerce consulting service</Link>
+        {' covers that work.'}
+      </>
+    ),
   },
   {
     category: 'basics',
@@ -162,6 +193,41 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     answer:
       'Yes, and we treat the product feed as part of the campaign rather than an afterthought. Google Performance Max campaigns reach across YouTube, Display, Search, Discover, Gmail, and Maps from one campaign, and Google uses your feed, creative assets, audience signals, and conversion values to decide what to show. That means feed quality and asset quality are the levers you actually control, so that is where we spend our time.',
   },
+  /* Added 2026-12-04 (batch 3). Shopify Partner status is a confirmed claim
+     (BRIEF.md); Shopify and Klaviyo facts fetched 2026-12-04 from
+     help.shopify.com (Facebook & Instagram by Meta; Shopify Email) and
+     help.klaviyo.com (Getting started with Shopify). */
+  {
+    category: 'channels',
+    question: 'What do you do as an ecommerce PPC agency?',
+    answer:
+      'Our ecommerce PPC management services cover Google Ads, Google Shopping and Microsoft Advertising: branded search protection, non-branded shopping, Performance Max, and the Merchant Center feed behind them. We audit conversion tracking first, fix the feed, then launch tests that each have a hypothesis and a read date. If you want a second opinion before switching, the free channel audit works as an ecommerce PPC consultant review of your account structure, tracking and feed.',
+  },
+  {
+    category: 'channels',
+    question: 'Are you a Shopify marketing agency?',
+    answer:
+      'Yes. FactoryJet is a registered Shopify Partner, and we run paid search, Google Shopping, Meta and TikTok ads for Shopify and Shopify Plus stores. On retention we work as a Shopify email marketing agency in Klaviyo, Shopify Email or Attentive. Because the same team builds Shopify stores, landing pages, tracking and feed fixes do not wait on a separate developer. Store builds are covered on our Shopify development page.',
+    answerContent: (
+      <>
+        {'Yes. FactoryJet is a registered Shopify Partner, and we run paid search, Google Shopping, Meta and TikTok ads for Shopify and Shopify Plus stores. On retention we work as a Shopify email marketing agency in Klaviyo, Shopify Email or Attentive. Because the same team builds Shopify stores, landing pages, tracking and feed fixes do not wait on a separate developer. Store builds are covered on our '}
+        <Link href="/services/shopify-development" style={{ color: '#B23E13', textDecoration: 'underline', textUnderlineOffset: '2px', fontWeight: 600 }}>Shopify development page</Link>
+        {'.'}
+      </>
+    ),
+  },
+  {
+    category: 'channels',
+    question: 'How to connect Shopify to Facebook for Meta ads?',
+    answer:
+      'Through Shopify\'s Facebook & Instagram by Meta app. That Shopify and Facebook integration syncs your products to a catalog on Facebook and Instagram, adds a Meta pixel, and can send purchase data through the Conversions API, which is Meta\'s server side tracking option. We set it up inside your own Meta business account, check that purchases are not counted twice, and only then launch ads from the Shopify Facebook catalog.',
+  },
+  {
+    category: 'channels',
+    question: 'Klaviyo vs Shopify Email: which should a Shopify store use?',
+    answer:
+      'Shopify Email is now called Shopify Messaging. It sends email, SMS and WhatsApp campaigns and automations from your Shopify admin, priced by how many messages you send. Klaviyo is a separate platform: the Klaviyo Shopify integration brings customer profiles and order data into Klaviyo and tracks onsite events such as Viewed Product. Start in Shopify Messaging if your campaigns are simple. Move to Klaviyo when you want segments built on browsing and order history. We run flows in either.',
+  },
   {
     category: 'channels',
     question: 'Do you manage Meta and TikTok ads?',
@@ -172,7 +238,18 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     category: 'channels',
     question: 'Do you run Amazon, Walmart, and TikTok Shop advertising?',
     answer:
-      'Yes. Marketplace ads behave differently from site ads: the shopper is already in buying mode, the listing is the landing page, and your competitors sit on the same screen. We coordinate marketplace ads with your own site so product listings, promotions, and creative stay consistent instead of quietly undercutting each other.',
+      'Yes. Marketplace ads behave differently from site ads: the shopper is already in buying mode, the listing is the landing page, and your competitors sit on the same screen. We coordinate marketplace ads with your own site so product listings, promotions, and creative stay consistent instead of quietly undercutting each other. Each marketplace has its own page: Amazon agency, Walmart Marketplace agency and TikTok Shop agency.',
+    answerContent: (
+      <>
+        {'Yes. Marketplace ads behave differently from site ads: the shopper is already in buying mode, the listing is the landing page, and your competitors sit on the same screen. We coordinate marketplace ads with your own site so product listings, promotions, and creative stay consistent instead of quietly undercutting each other. Each marketplace has its own page: '}
+        <Link href="/services/amazon-agency" style={{ color: '#B23E13', textDecoration: 'underline', textUnderlineOffset: '2px', fontWeight: 600 }}>Amazon agency</Link>
+        {', '}
+        <Link href="/services/walmart-marketplace-agency" style={{ color: '#B23E13', textDecoration: 'underline', textUnderlineOffset: '2px', fontWeight: 600 }}>Walmart Marketplace agency</Link>
+        {' and '}
+        <Link href="/services/tiktok-shop-agency" style={{ color: '#B23E13', textDecoration: 'underline', textUnderlineOffset: '2px', fontWeight: 600 }}>TikTok Shop agency</Link>
+        {'.'}
+      </>
+    ),
   },
   {
     category: 'channels',
@@ -190,7 +267,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     category: 'channels',
     question: 'How much creative does a paid social account actually need?',
     answer:
-      'More than most brands expect and fewer polished pieces than they think. What matters is variety of angle, not volume of assets. A small set of genuinely different hooks, offers, and formats beats a large set of the same idea in different colors. We keep a rolling test slate so there is always a next concept ready when a winner fatigues.',
+      'More than most brands expect and fewer polished pieces than they think. What matters is variety of angle, not volume of assets. A small set of different hooks, offers, and formats beats a large set of the same idea in different colors. We keep a rolling test slate so there is always a next concept ready when a winner fatigues.',
   },
   {
     category: 'channels',
@@ -373,6 +450,10 @@ const HIRING_CHECKS = [
 
 const AGENCY_ALTERNATIVES = [
   {
+    b: 'FactoryJet',
+    p: 'One senior in-house team running paid search, paid social, feeds, creative, marketplaces, and retention, with store development by the same team. Built for small and mid market brands rather than enterprise scale engagements.',
+  },
+  {
     b: 'Tinuiti',
     p: 'A large independent performance marketing agency with deep retail media and marketplace practice. Strong fit for brands with enterprise scale spend and internal marketing teams to match.',
   },
@@ -384,25 +465,21 @@ const AGENCY_ALTERNATIVES = [
     b: 'Disruptive Advertising',
     p: 'A recognized paid search and conversion optimization agency managing significant ad spend. Strong on ads and testing, lighter on feed engineering, marketplaces, and store development.',
   },
-  {
-    b: 'Where FactoryJet fits',
-    p: 'One senior in-house team running paid search, paid social, feeds, creative, marketplaces, and retention, with store development in the same building. Built for small and mid market brands rather than enterprise scale engagements.',
-  },
 ];
 
 const CHANNELS = [
   {
     Icon: Megaphone,
-    title: 'Paid search & shopping',
-    body: 'Google Ads and Microsoft Advertising: branded protection, non-branded shopping, Performance Max, and the Merchant Center feed that decides how any of it performs.',
+    title: 'Ecommerce PPC management',
+    body: 'Ecommerce PPC services on Google Ads, Google Shopping and Microsoft Advertising: branded protection, non-branded shopping, Performance Max, and the Merchant Center feed that decides how any of it performs.',
     link: '/services/ecommerce-seo',
     label: 'How paid and organic search fit together',
     span: 'w3',
   },
   {
     Icon: Users,
-    title: 'Paid social',
-    body: 'Meta, TikTok, and Pinterest run as a creative testing program rather than a set of campaigns. New angles ship on a schedule, not when performance has already dipped.',
+    title: 'Paid social on Meta and TikTok',
+    body: 'Ecommerce social media marketing on Meta, TikTok, and Pinterest, run as a creative testing program rather than a set of campaigns. New angles ship on a schedule, not when performance has already dipped.',
     link: '/contact',
     label: 'See the creative process',
     span: 'w3',
@@ -411,14 +488,14 @@ const CHANNELS = [
     Icon: ShoppingCart,
     title: 'Marketplace ads',
     body: 'Amazon, Walmart Connect, and TikTok Shop, coordinated with your own store.',
-    link: '/services/ecommerce-development',
-    label: 'Marketplace setup',
+    link: '/services/amazon-agency',
+    label: 'Our Amazon agency service',
     span: 'cell',
   },
   {
     Icon: Mail,
     title: 'Email & SMS retention',
-    body: 'Klaviyo and Shopify Email flows that win the second order without buying the customer twice.',
+    body: 'Klaviyo email marketing for Shopify, plus Shopify Email flows, that win the second order without buying the customer twice.',
     link: '/contact',
     label: 'Retention playbook',
     span: 'cell',
@@ -432,6 +509,22 @@ const CHANNELS = [
     span: 'cell',
   },
 ];
+
+/* Hero card data (2026-12-04). Every name below already appears on this page. */
+const HERO_PROGRAM = [
+  { t: 'Search and Google Shopping', d: 'Google Ads, Microsoft Ads', floor: false },
+  { t: 'Paid social', d: 'Meta, TikTok, Pinterest', floor: false },
+  { t: 'Marketplace ads', d: 'Amazon, Walmart, TikTok Shop', floor: false },
+  { t: 'Email and SMS', d: 'Klaviyo, Shopify Email, Attentive', floor: false },
+  { t: 'Creative', d: 'static, motion, creator style', floor: false },
+  { t: 'Feed and tracking, fixed first', d: 'Merchant Center, GA4', floor: true },
+] as const;
+
+const HERO_READINGS = [
+  { t: 'Platform metrics', d: 'how a campaign behaves' },
+  { t: 'Blended', d: 'total revenue vs total spend' },
+  { t: 'Contribution', d: 'what is left after costs' },
+] as const;
 
 const STEPS = [
   { n: 'Step 01', h: 'Audit', p: 'Account structure, tracking accuracy, feed health, creative library, and retention flows. We find what is broken before we spend anything.' },
@@ -462,7 +555,7 @@ const STATS = [
 ];
 
 const RELATED = [
-  { href: '/services/ecommerce-seo', t: 'Ecommerce SEO', p: 'Organic rankings for collection and product pages. The compounding half of search.' },
+  { href: '/services/ecommerce-seo', t: 'Ecommerce SEO', p: 'Ecommerce SEO marketing services for collection and product pages. The compounding half of search.' },
   { href: '/services/ecommerce-growth-agency', t: 'Ecommerce growth agency', p: 'Full funnel work including conversion rate optimization and lifetime value.' },
   { href: '/services/ecommerce-development', t: 'Ecommerce development', p: 'Building, replatforming, and integrating the store itself.' },
   { href: '/services/shopify-development', t: 'Shopify development', p: 'Shopify and Shopify Plus builds, themes, apps, and custom checkout work.' },
@@ -540,7 +633,7 @@ const agencyListSchema = {
 const webPageSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
-  dateModified: '2026-08-04',
+  dateModified: '2026-12-04',
   '@id': `${URL}#webpage`,
   url: URL,
   name: 'Ecommerce Marketing Agency for US Brands',
@@ -549,7 +642,7 @@ const webPageSchema = {
   inLanguage: 'en-US',
   isPartOf: { '@type': 'WebSite', '@id': 'https://factoryjet.com/#website', url: 'https://factoryjet.com' },
   about: { '@id': `${URL}#service` },
-  primaryImageOfPage: { '@type': 'ImageObject', url: 'https://factoryjet.com/images/us/shared/factoryjet-audit-call.webp' },
+  primaryImageOfPage: { '@type': 'ImageObject', url: 'https://factoryjet.com/images/us/services/service-team.webp' },
   speakable: {
     '@type': 'SpeakableSpecification',
     cssSelector: ['#answer-first', '#page-title'],
@@ -623,11 +716,8 @@ export default function EcommerceMarketingAgencyPage() {
         <section
           className="relative overflow-hidden border-b border-[#EAEAE3] py-12 md:py-16"
           style={{
-            backgroundImage: [
-              'radial-gradient(circle 420px at -40px -60px, rgba(240,90,40,0.13) 0%, rgba(240,90,40,0.045) 55%, transparent 72%)',
-              'radial-gradient(circle, rgba(15,15,18,0.05) 1px, transparent 1px)',
-            ].join(', '),
-            backgroundSize: '100% 100%, 22px 22px',
+            backgroundImage: 'radial-gradient(circle, rgba(15,15,18,0.05) 1px, transparent 1px)',
+            backgroundSize: '22px 22px',
             backgroundColor: '#FFFFFF',
           }}
         >
@@ -643,15 +733,15 @@ export default function EcommerceMarketingAgencyPage() {
 
               <h1
                 id="page-title"
-                className="max-w-[19ch] font-fj-display text-[clamp(1.85rem,3.6vw,2.6rem)] font-extrabold leading-[1.06] tracking-[-0.028em] text-[#141414]"
+                className="max-w-[22ch] font-fj-display text-[clamp(1.85rem,3.6vw,2.6rem)] font-extrabold leading-[1.06] tracking-[-0.028em] text-[#141414]"
               >
-                The ecommerce marketing agency that makes paid channels{' '}
-                <span style={{ color: '#B23E13' }}>pay for themselves</span>
+                Ecommerce marketing agency for US brands that sell online.
               </h1>
 
               <p className="mt-4 max-w-[46ch] font-fj-body text-[clamp(15.5px,1.5vw,17.5px)] leading-[1.6] text-[#3A3A38]">
-                Google Ads, Meta, TikTok, marketplace ads, product feeds, creative, and email and SMS. One senior in-house
-                team, one plan, and reporting that answers the only question that matters: did this make you money?
+                FactoryJet is an ecommerce marketing agency for US brands that sell from a catalog. We run Google Ads and
+                Google Shopping, Meta and TikTok ads, marketplace ads, product feeds, creative, and email and SMS. One senior
+                in-house team, one plan, and reporting that answers one question: did this make you money?
               </p>
 
               <div className="mt-6">
@@ -671,40 +761,47 @@ export default function EcommerceMarketingAgencyPage() {
               </div>
             </div>
 
-            <div className="relative">
-              <div className="overflow-hidden rounded-[20px] border border-[#EAEAE3] shadow-[0_30px_60px_-34px_rgba(20,20,30,0.5)]">
-                <img
-                  src="/images/us/shared/factoryjet-audit-call.webp"
-                  alt="A man in a blue shirt talking to the camera at a white desk, beside a laptop showing a dashboard with orange and green bar charts"
-                  width={1536}
-                  height={1024}
-                  className="block h-full w-full object-cover"
-                  loading="eager"
-                  fetchPriority="high"
-                  decoding="async"
-                />
-              </div>
-
-              {/* Channel mix chip. Illustrative label only, not a client claim. */}
-              <div
-                className="absolute bottom-3.5 left-3.5 rounded-[14px] border border-white/70 px-3.5 py-2.5 shadow-[0_10px_26px_-12px_rgba(20,20,30,0.42)]"
-                style={{ background: 'rgba(255,255,255,0.92)' }}
-              >
-                <span className="mb-1.5 block font-fj-mono text-[10.5px] uppercase tracking-[0.05em] text-[#4A4A45]">
-                  Channels we run
-                </span>
-                <span className="flex flex-wrap gap-1.5">
-                  {['Search', 'Shopping', 'Social', 'Marketplace', 'Email'].map((c) => (
+            {/* Hero card (2026-12-04): the program drawn from facts already on this page.
+                Channel and tool names come from CHANNELS and the platforms FAQ; the three
+                readings are the measurement layers in the dark section. */}
+            <div className="rounded-[20px] border border-[#EAEAE3] bg-white p-5 shadow-[0_24px_48px_-30px_rgba(20,20,30,0.32)] sm:p-6">
+              <p className="font-fj-mono text-[11px] uppercase tracking-[0.1em] text-[#4A4A45]">One program, one team</p>
+              <ul className="mt-3 grid list-none gap-1.5 p-0">
+                {HERO_PROGRAM.map((r) => (
+                  <li
+                    key={r.t}
+                    className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5 rounded-[10px] border border-[#EAEAE3] px-3.5 py-2.5"
+                    style={{ borderLeft: r.floor ? '1px solid #EAEAE3' : '3px solid #F05A28', background: r.floor ? '#F8F8F6' : '#FFFFFF' }}
+                  >
+                    <span className="font-fj-body text-[14.5px] font-semibold text-[#141414]">{r.t}</span>
+                    <span className="font-fj-mono text-[11.5px] text-[#4A4A45]">{r.d}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-5 border-t border-[#EAEAE3] pt-4 font-fj-mono text-[11px] uppercase tracking-[0.1em] text-[#4A4A45]">
+                How we read the results
+              </p>
+              <ol className="mt-2.5 grid list-none grid-cols-3 gap-1.5 p-0">
+                {HERO_READINGS.map((r, i) => (
+                  <li key={r.t} className="min-w-0">
                     <span
-                      key={c}
-                      className="rounded-full px-2 py-0.5 font-fj-mono text-[10.5px] font-semibold"
-                      style={{ color: '#B23E13', background: 'rgba(240,90,40,0.10)', border: '1px solid rgba(240,90,40,0.22)' }}
+                      aria-hidden="true"
+                      className="block h-1.5 rounded-full"
+                      style={{ background: i === HERO_READINGS.length - 1 ? '#F05A28' : '#E2E2DA' }}
+                    />
+                    <span
+                      className="mt-2 block font-fj-body text-[13px] font-semibold leading-snug"
+                      style={{ color: i === HERO_READINGS.length - 1 ? '#B23E13' : '#141414' }}
                     >
-                      {c}
+                      {r.t}
                     </span>
-                  ))}
-                </span>
-              </div>
+                    <span className="mt-0.5 block font-fj-body text-[12px] leading-snug text-[#4A4A45]">{r.d}</span>
+                  </li>
+                ))}
+              </ol>
+              <p className="mt-4 font-fj-body text-[13px] text-[#4A4A45]">
+                You keep every ad account, audience and creative asset.
+              </p>
             </div>
           </div>
         </section>
@@ -763,14 +860,14 @@ export default function EcommerceMarketingAgencyPage() {
             <SectionHeader
               eyebrow="Pick the right service"
               title="Marketing, SEO, growth, and development are four different jobs"
-              lead="Plenty of agencies blur these together and then report on whichever one happens to look best that month. We keep them separate. Here is the honest map so you can pick the one you actually need."
+              lead="Plenty of agencies sell themselves as a full-service ecommerce digital agency, blur these together, and then report on whichever one looks best that month. We keep them separate. Here is the map so you can pick the one you need."
             />
             <div className="grid gap-3.5 md:grid-cols-2">
               <div className={`${CARD} p-6`} style={{ borderColor: 'rgba(240,90,40,0.35)' }}>
                 <span className="font-fj-mono text-[11px] uppercase tracking-[0.12em] text-[#B23E13]">You are here</span>
                 <h3 className="mt-2 font-fj-display text-[18px] font-extrabold text-[#141414]">Ecommerce marketing</h3>
                 <p className="mt-2 font-fj-body text-[14.5px] leading-[1.6] text-[#4A4A45]">
-                  Buying demand and owning the customer relationship: paid search and shopping, paid social, marketplace ads,
+                  Ecommerce marketing services that buy demand and own the customer relationship: paid search and shopping, paid social, marketplace ads,
                   feeds, creative, email and SMS. Results arrive in days and stop when the spend stops.
                 </p>
               </div>
@@ -825,7 +922,7 @@ export default function EcommerceMarketingAgencyPage() {
           <div className={WRAP}>
             <SectionHeader
               eyebrow="What we run"
-              title="Every paid and owned channel, handled by one team"
+              title="Ecommerce digital marketing services: every channel, one team"
               lead="Most brands end up with a media buyer over here, a feed guy over there, and an email freelancer who has never seen an ad account. Nobody owns the number. We do."
             />
             <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-6">
@@ -869,7 +966,8 @@ export default function EcommerceMarketingAgencyPage() {
                       Product titles written the way people actually search, correct product types and identifiers,
                       supplemental feeds for the attributes your platform will not export cleanly, deduplicated conversion
                       events, and purchase values that match reality. This is where a surprising share of shopping performance
-                      is decided, and it is the first thing we look at.
+                      is decided, and it is the first thing we look at. Merchant Center, GA4 and your consent setup are the
+                      ecommerce marketing tools we open before any ad account.
                     </p>
                   </div>
                   <div className="flex flex-wrap gap-2">
@@ -965,8 +1063,8 @@ export default function EcommerceMarketingAgencyPage() {
                 <Sparkles size={20} strokeWidth={2} color="#FF7A45" aria-hidden="true" />
                 <p className="max-w-[78ch] font-fj-body text-[15px] leading-[1.65]" style={{ color: '#D6D6DE' }}>
                   A note on attribution models. Google Ads data driven attribution spreads conversion credit across the
-                  interactions on a path instead of handing everything to the last click, which is a genuine improvement over
-                  last click. Google is also clear that the model needs a meaningful volume of conversions and interactions in
+                  interactions on a path instead of handing everything to the last click, which is an improvement over last
+                  click. Google is also clear that the model needs a meaningful volume of conversions and interactions in
                   the account before it has enough data to work from, so smaller accounts should treat its output with care.
                   That is exactly why we keep the blended and contribution layers above it.{' '}
                   <a
@@ -1027,8 +1125,8 @@ export default function EcommerceMarketingAgencyPage() {
           <div className={WRAP}>
             <ComparisonTable
               eyebrow="COMPARE"
-              headline="FactoryJet vs an ads-only shop vs a freelance media buyer vs an in-house hire"
-              lead="Four honest options. None of them is wrong for every brand, and the right answer depends mostly on how many channels you need live at once."
+              headline="FactoryJet vs an ecommerce PPC management agency vs a freelancer vs an in-house hire"
+              lead="Four options. A freelance ecommerce PPC expert can be the right call for one channel, and an in-house team makes sense once spend justifies a specialist per channel. The right answer depends mostly on how many channels you need live at once."
               columns={[
                 { label: 'FactoryJet', isFactoryJet: true },
                 { label: 'Ads-only agency' },
@@ -1074,8 +1172,8 @@ export default function EcommerceMarketingAgencyPage() {
           <div className={WRAP}>
             <SectionHeader
               eyebrow="Who else is out there"
-              title="Ecommerce marketing agencies brands compare us with"
-              lead="There are good agencies in this space and pretending otherwise would be insulting. Here is where a few well known names fit, and where we fit."
+              title="Top ecommerce marketing agencies US brands compare"
+              lead="Here is where FactoryJet fits, and where three well known agencies in this space fit, so you can match each one to your stage and spend."
             />
             <div className="grid gap-3.5 md:grid-cols-2">
               {AGENCY_ALTERNATIVES.map((r, i) => (
@@ -1085,7 +1183,7 @@ export default function EcommerceMarketingAgencyPage() {
                     style={{ background: 'rgba(240,90,40,0.09)', color: '#B23E13' }}
                     aria-hidden="true"
                   >
-                    {i === AGENCY_ALTERNATIVES.length - 1 ? <Store size={17} strokeWidth={2.2} /> : <Megaphone size={17} strokeWidth={2.2} />}
+                    {i === 0 ? <Store size={17} strokeWidth={2.2} /> : <Megaphone size={17} strokeWidth={2.2} />}
                   </span>
                   <div>
                     <b className="font-fj-display text-[16.5px] font-bold text-[#141414]">{r.b}</b>
@@ -1120,7 +1218,7 @@ export default function EcommerceMarketingAgencyPage() {
                   Bhavesh Barot, Founder of FactoryJet
                 </h2>
                 <p className="font-fj-body text-[14.5px] leading-[1.6] text-[#4A4A45]">
-                  Twelve years building and growing commerce for more than 500 businesses across the US and UK. Every
+                  Twelve years building and growing commerce, with more than 500 commerce projects shipped since 2014. Every
                   marketing engagement is run by FactoryJet&rsquo;s senior in-house team, not passed to subcontractors. You talk
                   to the people who are actually in your ad accounts.
                 </p>

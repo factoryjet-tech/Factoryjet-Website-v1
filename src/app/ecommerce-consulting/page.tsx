@@ -12,24 +12,26 @@ import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
 
+const PAGE_TITLE = 'Ecommerce Consulting Firm for DTC and B2B Brands | FactoryJet';
+const PAGE_DESCRIPTION =
+  'Ecommerce consulting firm for US DTC and B2B brands: platform choice, replatforming and B2B plans, a fixed price per phase, then the same team builds it.';
+
 export const metadata: Metadata = {
-  title: 'E-Commerce Consulting Services for DTC & B2B | FactoryJet',
-  description:
-    'Ecommerce consulting for DTC and B2B brands: platform selection, migration planning, conversion and operations audits, and a scoped build plan you can act on.',
+  title: PAGE_TITLE,
+  description: PAGE_DESCRIPTION,
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',
-    title: 'E-Commerce Consulting Services for DTC & B2B | FactoryJet',
-    description:
-      'Ecommerce consulting for DTC and B2B brands: platform selection, migration planning, conversion and operations audits, ecommerce strategy, and a scoped build plan you can act on.',
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     url: 'https://factoryjet.com/ecommerce-consulting',
     images: [{ url: 'https://factoryjet.com/og-default.png', width: 1200, height: 630, alt: 'FactoryJet, e-commerce consulting services for DTC and B2B brands' }],
     locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'E-Commerce Consulting Services for DTC & B2B | FactoryJet',
-    description: 'Ecommerce consulting for DTC and B2B: platform selection, migration, conversion, operations, strategy, and a scoped build plan.',
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     images: ['https://factoryjet.com/og-default.png'],
   },
   alternates: { canonical: 'https://factoryjet.com/ecommerce-consulting' },
@@ -46,20 +48,83 @@ const FAQ_CATEGORIES = [
 const FAQ_ITEMS = [
   { category: 'what', question: 'What does an ecommerce consultant do?', answer: 'An ecommerce consultant helps you decide what to build and how: the right platform, a migration plan, the B2B and DTC model, integrations, and the fixes that move conversion and operations. FactoryJet does that, and then we can build it, so the plan does not sit on a shelf.' },
   { category: 'what', question: 'What is the difference between an ecommerce consulting firm and an agency?', answer: 'A consulting firm advises; an agency builds. FactoryJet is both. We give you a clear, scoped plan, and you can have us implement it or hand the plan to your own team. You are not paying for advice you then have to find someone else to act on.' },
-  { category: 'what', question: 'What is ecommerce strategy consulting?', answer: 'Ecommerce strategy consulting is the work of deciding where to sell and in what order: how to run DTC and B2B together, which marketplaces to add, how to connect inventory across channels, and what to sequence first for the best return. We put that into a written plan you can act on.' },
+  { category: 'what', question: 'What is ecommerce strategy consulting?', answer: 'Ecommerce strategy consulting is ecommerce strategic planning in practice: deciding where to sell and in what order: how to run DTC and B2B together, which marketplaces to add, how to connect inventory across channels, and what to sequence first for the best return. We put that into a written plan you can act on.' },
   { category: 'what', question: 'Can you audit our existing store?', answer: 'Yes. An ecommerce audit reviews your platform, conversion, operations, integrations, and channel setup, then gives you a prioritized list of what to fix and what to build next. It is the fastest way to see where you are losing sales and hours.' },
-  { category: 'what', question: 'Do you offer ecommerce business consulting beyond the tech?', answer: 'Yes. We advise on the commercial model as well as the build: catalog and pricing structure, trade versus retail, fulfillment and 3PL, and how the systems support the way you actually sell.' },
+  { category: 'what', question: 'Do you offer e-commerce business consulting beyond the tech?', answer: 'Yes. We advise on the commercial model as well as the build: catalog and pricing structure, trade versus retail, fulfillment and 3PL, and how the systems support the way you actually sell.' },
   { category: 'platforms', question: 'Can you help us choose between Shopify, Magento, and BigCommerce?', answer: 'Yes. We match the platform to your catalog size, B2B rules, integrations, and budget on a scoping call, and recommend the fit rather than pushing one platform. We consult across Shopify and Shopify Plus, Adobe Commerce (Magento), BigCommerce, WooCommerce, headless, and our own Commerceflo.' },
   { category: 'platforms', question: 'Do you provide ecommerce migration services?', answer: 'Yes. We plan and run replatforming and migration: a cutover that moves products, customers, orders, and B2B pricing to the new platform without losing SEO rankings or uptime. The plan comes first, so the migration has no surprises.' },
   { category: 'platforms', question: 'How does ecommerce replatforming work?', answer: 'We lock the target platform, map the data, plan redirects to protect SEO, rebuild the B2B rules and integrations, then cut over on a schedule that fits your business. Most brands replatform every five to seven years, so we scope the new platform to last that long.' },
   { category: 'platforms', question: 'Do you consult on selling across marketplaces?', answer: 'Yes. We plan how to sell on Amazon, Walmart, and your own store from one catalog and one live inventory, so channels stop drifting out of sync. This ties directly into an omnichannel commerce build if you want it.' },
+  {
+    category: 'platforms',
+    question: 'How do I replatform my ecommerce store without losing SEO traffic?',
+    answer: 'Give every old URL that earns traffic or links a permanent 301 redirect to its closest new page. Carry over product text, page titles, meta descriptions and structured data. Test the redirects on a staging copy, submit the new sitemap in Search Console on launch day, and watch the reports for 90 days. Google says to expect some ranking movement for a few weeks or more. Our guide to ecommerce replatforming without losing SEO covers each step.',
+    answerContent: (
+      <>
+        {'Give every old URL that earns traffic or links a permanent 301 redirect to its closest new page. Carry over product text, page titles, meta descriptions and structured data. Test the redirects on a staging copy, submit the new sitemap in Search Console on launch day, and watch the reports for 90 days. Google says to expect some ranking movement for a few weeks or more. Our '}
+        <Link href="/blog/ecommerce-replatforming-without-losing-seo-2026" className="font-semibold text-[#B23E13] underline">guide to ecommerce replatforming without losing SEO</Link>
+        {' covers each step.'}
+      </>
+    ),
+  },
+  {
+    category: 'platforms',
+    question: 'Which ecommerce agencies are good at replatforming from Salesforce Commerce Cloud or Magento to Shopify Plus?',
+    answer: 'FactoryJet moves stores to Shopify and Shopify Plus from Salesforce Commerce Cloud, Magento and other platforms, with a fixed price per phase in writing and a working draft on your own product data before you sign. Our list of Shopify migration agencies compares FactoryJet with 9 other firms by source platform. Each move has its own page: Salesforce Commerce Cloud to Shopify Plus, and Magento to Shopify Plus.',
+    answerContent: (
+      <>
+        {'FactoryJet moves stores to Shopify and Shopify Plus from Salesforce Commerce Cloud, Magento and other platforms, with a fixed price per phase in writing and a working draft on your own product data before you sign. Our '}
+        <Link href="/blog/best-shopify-migration-agencies-2026" className="font-semibold text-[#B23E13] underline">list of Shopify migration agencies</Link>
+        {' compares FactoryJet with 9 other firms by source platform. Each move has its own page: '}
+        <Link href="/replatforming/salesforce-commerce-cloud-to-shopify-plus" className="font-semibold text-[#B23E13] underline">Salesforce Commerce Cloud to Shopify Plus</Link>
+        {', and '}
+        <Link href="/replatforming/magento-to-shopify" className="font-semibold text-[#B23E13] underline">Magento to Shopify Plus</Link>
+        {'.'}
+      </>
+    ),
+  },
+  {
+    category: 'platforms',
+    question: 'Which ecommerce platform is best for B2B?',
+    answer: 'It depends on catalog size, B2B rules and budget. Shopify Plus suits DTC and B2B on one store, Adobe Commerce (Magento) suits deep native B2B and the largest catalogs, BigCommerce gives strong mid-market B2B value, and Commerceflo fits when one engine for every channel is the goal. Our guide to the best B2B ecommerce platform for manufacturers and distributors compares seven platforms side by side.',
+    answerContent: (
+      <>
+        {'It depends on catalog size, B2B rules and budget. Shopify Plus suits DTC and B2B on one store, Adobe Commerce (Magento) suits deep native B2B and the largest catalogs, BigCommerce gives strong mid-market B2B value, and Commerceflo fits when one engine for every channel is the goal. Our '}
+        <Link href="/blog/best-b2b-ecommerce-platform-manufacturers-distributors-2026" className="font-semibold text-[#B23E13] underline">guide to the best B2B ecommerce platform for manufacturers and distributors</Link>
+        {' compares seven platforms side by side.'}
+      </>
+    ),
+  },
   { category: 'how', question: 'How does an ecommerce consulting engagement work?', answer: 'We start with a discovery call, review what you run today, and deliver a scoped plan with priorities and a timeline. From there you can engage us to build, or take the plan in-house. No long retainer required to get value.' },
   { category: 'how', question: 'What do we get at the end of a consulting engagement?', answer: 'A clear, written plan: the recommended platform, a migration or build approach, the integrations and B2B model, a prioritized list of fixes, and a fixed proposal if you want us to build it.' },
   { category: 'how', question: 'How long does an ecommerce consulting engagement take?', answer: 'A focused scoping pass is usually days, not months. A deeper audit of a larger store takes a little longer. We agree the scope and timeline on the first call so you know what to expect before anything starts.' },
   { category: 'how', question: 'How much does ecommerce consulting cost?', answer: 'It depends on scope, so we scope it on a short call and send a fixed proposal before any work starts, rather than putting a number on a page. You approve the price before we begin.' },
-  { category: 'fit', question: 'Do you do B2B ecommerce consulting?', answer: 'Yes. B2B is a core focus: account pricing, net terms, quote and approval workflows, dealer and distributor portals, and ERP integration. We advise on the model and build it.' },
+  {
+    category: 'fit',
+    question: 'What does a B2B ecommerce consultant do?',
+    answer: 'A B2B ecommerce consultant plans how trade buyers will order online: account pricing, net terms, quote and approval workflows, dealer and distributor portals, and ERP integration. B2B is a core focus for FactoryJet. We advise on the model, then build it; our B2B ecommerce development page covers the build.',
+    answerContent: (
+      <>
+        {'A B2B ecommerce consultant plans how trade buyers will order online: account pricing, net terms, quote and approval workflows, dealer and distributor portals, and ERP integration. B2B is a core focus for FactoryJet. We advise on the model, then build it; our '}
+        <Link href="/b2b-ecommerce" className="font-semibold text-[#B23E13] underline">B2B ecommerce development</Link>
+        {' page covers the build.'}
+      </>
+    ),
+  },
   { category: 'fit', question: 'Do you do DTC ecommerce consulting?', answer: 'Yes. For DTC brands we focus on conversion, subscription and bundle logic, fulfillment, and the platform that will hold up as you scale, alongside the channel strategy across your store and marketplaces.' },
   { category: 'fit', question: 'Is consulting worth it if we already know we need to rebuild?', answer: 'Often yes, because scoping is where rebuilds go wrong. A short consulting pass locks the platform, the data migration, the B2B rules, and the integrations before code starts, which saves cost and rework later.' },
+  {
+    category: 'fit',
+    question: 'What consultancies can help an e-commerce business develop new AI-powered digital products?',
+    answer: 'FactoryJet does both the ecommerce consulting and the build. We start with one job in your store, such as product content, customer support or order exceptions, check whether a ready-made tool already does it, and if not build it on your own data. A working prototype on your data usually takes 3 to 5 weeks, and each phase has a fixed price in writing. Our custom AI development page covers how we build it, and our ecommerce AI agents page lists the jobs agents take on in a store.',
+    answerContent: (
+      <>
+        {'FactoryJet does both the ecommerce consulting and the build. We start with one job in your store, such as product content, customer support or order exceptions, check whether a ready-made tool already does it, and if not build it on your own data. A working prototype on your data usually takes 3 to 5 weeks, and each phase has a fixed price in writing. Our '}
+        <Link href="/services/ai-development" className="font-semibold text-[#B23E13] underline">custom AI development</Link>
+        {' page covers how we build it, and our ecommerce AI agents page lists the jobs agents take on in a store.'}
+      </>
+    ),
+  },
   { category: 'fit', question: 'What makes a good ecommerce consulting firm?', answer: 'One that has actually built and shipped stores, recommends the platform that fits rather than the one it resells, and can implement the plan or hand it over cleanly. Advice from a team that never builds tends to miss what breaks in practice.' },
   { category: 'fit', question: 'Do you work with US brands?', answer: 'Yes, most of the brands we work with are US-based, across DTC and B2B, and we bring a decade-plus of commerce builds to every engagement.' },
   { category: 'fit', question: 'What size of brand do you consult for?', answer: 'Growing DTC and B2B brands, from teams outgrowing a starter store to established sellers replatforming or unifying channels. If you are choosing a platform, planning a migration, or trying to run DTC and B2B on one system, it is a fit.' },
@@ -67,7 +132,7 @@ const FAQ_ITEMS = [
 
 // Freshness signal. Benchmark: 56% of AI-Overview-cited pages carry it.
 // Keep honest: bump when the page's content actually changes.
-const PAGE_MODIFIED = '2026-08-04';
+const PAGE_MODIFIED = '2026-12-04';
 const webPageSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
@@ -106,11 +171,19 @@ const BREADCRUMB_SCHEMA = {
   ],
 };
 
+// Real stat row (2026-12-04): confirmed house figures replace the word-only cards.
 const CREDS = [
-  { k: '10+ yrs', d: 'building and shipping commerce for DTC and B2B brands' },
+  { k: '500+', d: 'projects shipped since 2014' },
+  { k: '97%', d: 'of projects delivered on time or early' },
+  { k: '4.9', d: 'average client rating' },
   { k: '6 platforms', d: 'Shopify Plus, Adobe Commerce, BigCommerce, WooCommerce, headless, Commerceflo by FactoryJet' },
-  { k: 'DTC + B2B', d: 'retail and trade running on one system' },
-  { k: 'You own it', d: 'full code and data, no lock-in to us' },
+];
+
+// Hero card: confirmed build times on a shared 0 to 14 week scale.
+const BUILD_TIMES = [
+  { scope: 'Custom store', weeks: '3 to 5 weeks', from: 3, to: 5 },
+  { scope: 'Advanced, Plus, B2B or migration', weeks: '5 to 8 weeks', from: 5, to: 8 },
+  { scope: 'Headless or full replatform', weeks: '8 to 14 weeks', from: 8, to: 14 },
 ];
 
 const STATS = [
@@ -134,13 +207,15 @@ const STATS = [
   },
 ];
 
-const TOPICS = [
-  { k: 'Platform selection', d: 'Shopify Plus, Adobe Commerce (Magento), BigCommerce, WooCommerce, headless, or Commerceflo, matched to your catalog and B2B rules.' },
-  { k: 'Migration & replatforming', d: 'A cutover plan that moves products, customers, orders, and B2B pricing without losing SEO or uptime.' },
-  { k: 'DTC + B2B model', d: 'How to run retail and trade on one system with account pricing, net terms, and reordering.' },
-  { k: 'Conversion & operations', d: 'Where buyers drop off and where your team loses hours, with a prioritized list of fixes.' },
-  { k: 'Channels & marketplaces', d: 'How to sell on Amazon, Walmart, and your store from one catalog and one live inventory.' },
-  { k: 'Integrations & data', d: 'Connecting ERP, POS, 3PL, and marketplaces into one order and inventory layer.' },
+const TOPICS: { k: string; d: string; link?: { href: string; label: string } }[] = [
+  { k: 'Platform selection', d: 'Technical ecommerce consulting starts with the platform: Shopify Plus, Adobe Commerce (Magento), BigCommerce, WooCommerce, headless, or Commerceflo, matched to your catalog and B2B rules.' },
+  { k: 'Migration & replatforming', d: 'A cutover plan that moves products, customers, orders, and B2B pricing without losing SEO or uptime.', link: { href: '/replatforming', label: 'Ecommerce replatforming services' } },
+  { k: 'B2B ecommerce consulting', d: 'How to run retail and trade on one system with account pricing, net terms, and reordering.', link: { href: '/b2b-ecommerce', label: 'B2B ecommerce development' } },
+  { k: 'Conversion & operations', d: 'Where buyers drop off and where your team loses hours, with a prioritized list of fixes.', link: { href: '/services/ecommerce-audit', label: 'Ecommerce audit' } },
+  { k: 'Channels & marketplaces', d: 'How to sell on Amazon, Walmart, and your store from one catalog and one live inventory.', link: { href: '/omnichannel-commerce', label: 'Omnichannel commerce' } },
+  { k: 'Ecommerce technology consulting', d: 'Connecting ERP, POS, 3PL, and marketplaces into one order and inventory layer.', link: { href: '/services/ecommerce-erp-integration', label: 'Ecommerce ERP integration' } },
+  { k: 'Shopify consulting services', d: 'A Shopify ecommerce consultant from a registered Shopify Partner scopes the theme, apps, checkout and Shopify Plus choices before the build.', link: { href: '/services/shopify-development', label: 'Shopify development' } },
+  { k: 'Ecommerce marketing consulting', d: 'Ecommerce marketing consulting from the same team: an ecommerce PPC consultant plans paid search and shopping, and our e-commerce marketing consultants cover paid social, marketplace ads, and email and SMS retention. For organic search, an ecommerce SEO consultant works on collection and product pages through our ecommerce SEO service.', link: { href: '/services/ecommerce-marketing-agency', label: 'Ecommerce marketing' } },
 ];
 
 const BENEFITS = [
@@ -163,7 +238,7 @@ const USECASES = [
     img: '/images/us/omnichannel/wholesale-dtc.webp',
     alt: 'A warehouse team taping and packing cardboard boxes at long tables',
     t: 'B2B and wholesale sellers',
-    d: 'You need account pricing, net terms, quotes, and a dealer portal alongside retail. We model how B2B and DTC run on one system and connect it to your ERP.',
+    d: 'Consultants for B2B ecommerce need to know account pricing, net terms, quotes, and dealer portals as well as retail. Our B2B ecommerce consultants model how B2B and DTC run on one system and connect it to your ERP.',
   },
   {
     img: '/images/us/omnichannel/multi-location.webp',
@@ -223,16 +298,66 @@ export default function EcommerceConsultingPage() {
 
       <main className="bg-white font-fj-body text-[#14110F]">
         <section className="mx-auto max-w-[1180px] px-5 py-16 md:py-24">
-          <p className="font-fj-mono text-xs font-semibold uppercase tracking-[0.12em] text-[#B23E13]">E-commerce consulting</p>
-          <h1 className="mt-3 max-w-[20ch] font-fj-display text-4xl font-extrabold leading-[1.07] tracking-tight md:text-5xl">
-            E-commerce consulting that ends in a build, not a slide deck.
-          </h1>
-          <p className="mt-5 max-w-[660px] text-[17px] leading-relaxed text-[#46403B]">
-            FactoryJet is an ecommerce consulting firm for DTC and B2B brands. We help you choose the right platform, plan
-            a migration, fix conversion and operations, and scope the work, then we build it. Clear answers you can act on,
-            from a team that ships.
-          </p>
-          <HeroInlineForm source="us_consulting_hero" region="us" submitLabel="Book a consulting call" />
+          <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-12">
+            <div className="min-w-0">
+              <p className="font-fj-mono text-xs font-semibold uppercase tracking-[0.12em] text-[#B23E13]">E-commerce consulting</p>
+              <h1 className="mt-3 max-w-[20ch] font-fj-display text-4xl font-extrabold leading-[1.07] tracking-tight md:text-5xl">
+                Ecommerce consulting agency for US DTC and B2B brands.
+              </h1>
+              <p className="mt-5 max-w-[620px] text-[17px] leading-relaxed text-[#46403B]">
+                FactoryJet is an ecommerce consulting firm for US DTC and B2B brands. We help you choose the platform, plan
+                a migration, fix conversion and operations, and scope the work with a fixed price per phase in writing.
+                Then the same team builds it, and you own the code and every account.
+              </p>
+              <HeroInlineForm source="us_consulting_hero" region="us" submitLabel="Book a consulting call" />
+            </div>
+
+            {/* Plan-to-build card (2026-12-04). One bright element built from facts already
+                confirmed for this page: the three STEPS below and the house build times.
+                Week figures stay as text; bars are aria-hidden. */}
+            <aside aria-labelledby="plan-card-title" className="min-w-0 rounded-2xl border border-[#E7DED6] bg-white p-6 md:p-7">
+              <p id="plan-card-title" className="font-fj-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#6E635A]">
+                From plan to build
+              </p>
+              <ol className="mt-4 space-y-3">
+                {STEPS.map((step) => (
+                  <li key={step.n} className="flex gap-3">
+                    <span className="font-fj-mono text-[12px] font-bold leading-6 text-[#B23E13]">{step.n}</span>
+                    <span className="min-w-0">
+                      <span className="block text-[15px] font-semibold text-[#14110F]">{step.t}</span>
+                      <span className="block text-[13px] leading-snug text-[#6E635A]">{step.d}</span>
+                    </span>
+                  </li>
+                ))}
+              </ol>
+              <div aria-hidden="true" className="my-5 h-px bg-[#E7DED6]" />
+              <p className="text-[13px] font-semibold text-[#14110F]">If we build it</p>
+              <ul className="mt-1 divide-y divide-[#F0E9E2]">
+                {BUILD_TIMES.map((row) => (
+                  <li key={row.scope} className="py-3">
+                    <div className="flex items-baseline justify-between gap-4">
+                      <span className="min-w-0 text-[14px] text-[#14110F]">{row.scope}</span>
+                      <span className="shrink-0 font-fj-display text-[15px] font-bold tabular-nums text-[#B23E13]">{row.weeks}</span>
+                    </div>
+                    <span aria-hidden="true" className="relative mt-2 block h-[5px] rounded-full bg-[#F3EEE9]">
+                      <span
+                        className="absolute inset-y-0 rounded-full bg-[#F05A28]"
+                        style={{ left: `${(row.from / 14) * 100}%`, width: `${((row.to - row.from) / 14) * 100}%` }}
+                      />
+                    </span>
+                  </li>
+                ))}
+              </ul>
+              <div aria-hidden="true" className="mt-1 flex justify-between font-fj-mono text-[11px] tabular-nums text-[#6E635A]">
+                <span>Week 0</span>
+                <span>7</span>
+                <span>14</span>
+              </div>
+              <p className="mt-5 border-t border-[#E7DED6] pt-4 text-[13px] leading-relaxed text-[#46403B]">
+                Fixed price per phase in writing before work starts. Paid in milestones. You own the code and every account.
+              </p>
+            </aside>
+          </div>
 
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {CREDS.map((c) => (
@@ -253,7 +378,8 @@ export default function EcommerceConsultingPage() {
                 E-commerce consulting is expert help deciding what to build and how, before you spend the build budget.
                 A good ecommerce consultant looks at your catalog, channels, B2B rules, integrations, and conversion, then
                 gives you a clear, prioritized plan: the right platform, the migration approach, what to fix first, and
-                what it will take.
+                what it will take. The work covers ecommerce business strategy (what you sell, to whom, and on which
+                channels) and the technology that runs it.
               </p>
               <p>
                 The difference with FactoryJet is that the plan does not stop at advice. We are an ecommerce consulting
@@ -290,15 +416,20 @@ export default function EcommerceConsultingPage() {
         {/* What we consult on */}
         <section className="border-t border-[#E7DED6] bg-[#FFF8F5]">
           <div className="mx-auto max-w-[1180px] px-5 py-16 md:py-20">
-            <h2 className="font-fj-display text-3xl font-extrabold tracking-tight md:text-4xl">What we consult on</h2>
+            <h2 className="font-fj-display text-3xl font-extrabold tracking-tight md:text-4xl">Ecommerce consulting services we offer</h2>
             <p className="mt-4 max-w-[60ch] text-[16px] leading-relaxed text-[#46403B]">
-              Six areas cover most of what brands come to us for. We can go deep on one or scope all of them together.
+              Eight areas cover most of what brands come to us for. We can go deep on one or scope all of them together.
             </p>
-            <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {TOPICS.map((t) => (
                 <article key={t.k} className="rounded-2xl border border-[#E7DED6] bg-white p-6">
                   <h3 className="font-fj-display text-lg font-bold">{t.k}</h3>
                   <p className="mt-2 text-[15px] leading-relaxed text-[#46403B]">{t.d}</p>
+                  {t.link && (
+                    <Link href={t.link.href} className="mt-3 inline-block text-[14px] font-semibold text-[#B23E13] underline">
+                      {t.link.label}
+                    </Link>
+                  )}
                 </article>
               ))}
             </div>
@@ -323,10 +454,10 @@ export default function EcommerceConsultingPage() {
         {/* Use cases by business type */}
         <section className="border-t border-[#E7DED6] bg-[#FFF8F5]">
           <div className="mx-auto max-w-[1180px] px-5 py-16 md:py-20">
-            <h2 className="font-fj-display text-3xl font-extrabold tracking-tight md:text-4xl">Who we consult for</h2>
+            <h2 className="font-fj-display text-3xl font-extrabold tracking-tight md:text-4xl">Who our e-commerce consultants work with</h2>
             <p className="mt-4 max-w-[60ch] text-[16px] leading-relaxed text-[#46403B]">
-              The engagement looks different depending on where you are. Here is how ecommerce consulting plays out by
-              business type.
+              The engagement looks different depending on where you are, from DTC growth plans to B2B e-commerce
+              consulting for wholesale sellers. Here is how it plays out by business type.
             </p>
             <div className="mt-10 grid gap-6 md:grid-cols-2">
               {USECASES.map((u) => (
@@ -366,7 +497,7 @@ export default function EcommerceConsultingPage() {
         {/* Comparison */}
         <section className="border-t border-[#E7DED6] bg-white">
           <div className="mx-auto max-w-[1180px] px-5 py-16 md:py-20">
-            <h2 className="max-w-[28ch] font-fj-display text-3xl font-extrabold tracking-tight md:text-4xl">Consulting firm, build agency, or both?</h2>
+            <h2 className="max-w-[28ch] font-fj-display text-3xl font-extrabold tracking-tight md:text-4xl">Ecommerce consulting company, build agency, or both?</h2>
             <p className="mt-4 max-w-[62ch] text-[16px] leading-relaxed text-[#46403B]">
               Most brands end up hiring twice: a consulting firm to write the plan, then an agency to build it, and the
               plan gets lost in between. Here is how the options compare.
@@ -376,18 +507,18 @@ export default function EcommerceConsultingPage() {
                 <thead>
                   <tr className="border-b border-[#E7DED6]">
                     <th className="py-3 pr-4 font-fj-body font-semibold text-[#46403B]">What you want</th>
+                    <th className="px-4 py-3 font-fj-body font-semibold text-[#B23E13]">FactoryJet</th>
                     <th className="px-4 py-3 font-fj-body font-semibold text-[#6E635A]">Consulting-only firm</th>
                     <th className="px-4 py-3 font-fj-body font-semibold text-[#6E635A]">Build-only agency</th>
-                    <th className="px-4 py-3 font-fj-body font-semibold text-[#C94A1A]">FactoryJet</th>
                   </tr>
                 </thead>
                 <tbody>
                   {COMPARE.map((r) => (
                     <tr key={r.row} className="border-b border-[#F0E9E2]">
                       <td className="py-3 pr-4 font-medium text-[#14110F]">{r.row}</td>
+                      <td className="bg-[#FFF8F5] px-4 py-3"><Mark v={r.c} /></td>
                       <td className="px-4 py-3"><Mark v={r.a} /></td>
                       <td className="px-4 py-3"><Mark v={r.b} /></td>
-                      <td className="bg-[#FFF8F5] px-4 py-3"><Mark v={r.c} /></td>
                     </tr>
                   ))}
                 </tbody>
@@ -399,7 +530,11 @@ export default function EcommerceConsultingPage() {
         {/* When you need it */}
         <section className="border-t border-[#E7DED6] bg-[#FFF8F5]">
           <div className="mx-auto max-w-[820px] px-5 py-16 md:py-20">
-            <h2 className="font-fj-display text-3xl font-extrabold tracking-tight md:text-4xl">When ecommerce consulting pays off</h2>
+            <h2 className="font-fj-display text-3xl font-extrabold tracking-tight md:text-4xl">When e-commerce strategy consulting pays off</h2>
+            <p className="mt-4 text-[16px] leading-relaxed text-[#46403B]">
+              These are the five moments where ecommerce strategy consultants earn their fee. Each one ends in a written
+              ecommerce strategy plan: the platform, the channels, and the order of work.
+            </p>
             <ul className="mt-6 space-y-3">
               {WHEN.map((w) => (
                 <li key={w} className="flex gap-3 text-[15px] leading-relaxed text-[#46403B]">
@@ -416,7 +551,7 @@ export default function EcommerceConsultingPage() {
         {/* How it works */}
         <section className="border-t border-[#E7DED6] bg-white">
           <div className="mx-auto max-w-[1180px] px-5 py-16 md:py-20">
-            <h2 className="font-fj-display text-3xl font-extrabold tracking-tight md:text-4xl">How it works</h2>
+            <h2 className="font-fj-display text-3xl font-extrabold tracking-tight md:text-4xl">How our ecommerce advisory services work</h2>
             <div className="mt-10 grid gap-5 sm:grid-cols-3">
               {STEPS.map((s) => (
                 <article key={s.n} className="rounded-2xl border border-[#E7DED6] p-6">
@@ -458,7 +593,7 @@ export default function EcommerceConsultingPage() {
 
         <FAQ
           eyebrow="E-COMMERCE CONSULTING FAQ"
-          headline="What to expect from a consulting engagement."
+          headline="Questions buyers ask an e-commerce consultancy."
           lead="If your question is not below, send a short brief and answers usually come back inside 24 hours."
           categories={FAQ_CATEGORIES}
           items={FAQ_ITEMS}

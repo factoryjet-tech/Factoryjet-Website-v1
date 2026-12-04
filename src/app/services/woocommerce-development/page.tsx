@@ -22,25 +22,29 @@ import MidPageCTA from '@/components/v2/MidPageCTA';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /* ----------------------------------------------------------------------------─
-   SEO / Metadata
-   Primary:   "woocommerce developer" (1,000/mo)
-              "woocommerce development" (590/mo)
-              "woocommerce development services" (390/mo)
-   Secondary: "woocommerce developer for hire" · "woocommerce custom development"
-              "woocommerce plugin development" · "woocommerce store development"
-              "woocommerce expert" · "hire woocommerce developer"
+   SEO / Metadata (US volumes from the Dec 2026 research, all-terms-scored.csv)
+   Primary:   "woocommerce developer" (260/mo)
+              "woocommerce development services" (210/mo)
+              "woocommerce development company" (170/mo)
+   Secondary: "hire woocommerce developer" · "woocommerce development agency"
+              "woocommerce agency" · "woocommerce web design" · "woocommerce experts"
+              "woocommerce netsuite integration" · "woocommerce checkout customization"
+   Search Console phrases kept in title/H2s: "woocommerce development agency usa",
+              "woocommerce website developers in usa", "custom woocommerce development in usa"
 --------------------------------------------------------------------------─-- */
 
+const PAGE_TITLE = 'WooCommerce Development Agency USA: Custom Stores | FactoryJet';
+const PAGE_DESCRIPTION =
+  'WooCommerce development services for US stores: custom builds, B2B wholesale pricing, plugins and ERP sync. Most go live in 3 to 5 weeks, fixed quote upfront.';
+
 export const metadata: Metadata = {
-  title: 'WooCommerce Development Agency USA | FactoryJet',
-  description:
-    'Custom WooCommerce stores, plugins and B2B features for US businesses. Most stores live in 3 to 5 weeks, fixed quote upfront, 30 days of support included.',
+  title: PAGE_TITLE,
+  description: PAGE_DESCRIPTION,
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',
-    title: 'WooCommerce Development Agency USA | Hire WooCommerce Developers | FactoryJet',
-    description:
-      'Hire senior WooCommerce developers & experts. Custom store builds, store design, plugin development & integrations for US businesses. Fixed-price.',
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     url: 'https://factoryjet.com/services/woocommerce-development',
     images: [
       {
@@ -54,9 +58,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'WooCommerce Development Agency USA | Hire WooCommerce Developers | FactoryJet',
-    description:
-      'Hire WooCommerce developers & experts, custom stores, design, plugins & integrations. Fixed-price projects.',
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     images: ['https://factoryjet.com/og-default.png'],
   },
   alternates: {
@@ -82,7 +85,7 @@ export const metadata: Metadata = {
 
 // Freshness signal. Benchmark: 56% of AI-Overview-cited pages carry it.
 // Keep honest: bump when the page's content actually changes.
-const PAGE_MODIFIED = '2026-09-28';
+const PAGE_MODIFIED = '2026-12-04';
 const webPageSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
@@ -100,6 +103,7 @@ const serviceSchema = {
   description:
     'Custom WooCommerce store development, plugin development, theme customization, and integrations for US e-commerce businesses. Fixed-price projects, senior developers.',
   provider: { '@type': 'Organization', '@id': 'https://factoryjet.com/#organization', name: 'FactoryJet', url: 'https://factoryjet.com' },
+  areaServed: [{ '@type': 'Country', name: 'United States' }],
   serviceType: 'WooCommerce Development',
 };
 
@@ -172,7 +176,7 @@ const PROOF_CASES = [
   },
   {
     client: 'GPSUK',
-    market: 'Promotional products, United Kingdom',
+    market: 'Promotional products supplier',
     platform: 'Built on Commerceflo',
     what: 'A B2B storefront for a supplier whose buyers reorder branded stock. Trade accounts browse the catalogue, get account pricing, and move from quote to order online.',
     href: '/case-studies/gpsuk-promotional-products',
@@ -183,12 +187,24 @@ const PROOF_CASES = [
    showcase, which renders unverified "+38% / +52%" result stats on a dark band. */
 const WOO_SECTORS = [
   { name: 'Content-led brands', description: 'You already publish recipes, guides or reviews on WordPress and want the shop on the same site, so content and products share one login and one SEO footprint.' },
-  { name: 'B2B wholesalers', description: 'Role-based pricing, hidden retail prices, bulk order forms, purchase orders and net terms, built with hooks and filters so updates never undo them.' },
+  { name: 'WooCommerce B2B and wholesale stores', description: 'Role-based pricing, hidden retail prices, bulk order forms, purchase orders and net terms, built with hooks and filters so updates never undo them.' },
   { name: 'Subscription businesses', description: 'Replenishment products, boxes and memberships on WooCommerce Subscriptions, with pause, skip and upgrade flows your customers can run themselves.' },
   { name: 'Makers with complex products', description: 'Furniture, apparel and made-to-order goods with configurators, conditional options and pricing that changes with every choice.' },
-  { name: 'Stores leaving Shopify', description: 'Products, customers, orders and every old URL moved over with 301 redirects, and Shopify apps replaced with plugins or custom code.' },
+  { name: 'Stores leaving Shopify', description: 'A Shopify to WooCommerce migration moves products, customers, orders and every old URL over with 301 redirects, and replaces Shopify apps with plugins or custom code.' },
   { name: 'Slow or broken stores', description: 'An audit of hosting, caching, plugins and checkout, then a fixed-price list of fixes. Often cheaper than a rebuild.' },
 ] as const;
+
+/* Hero card data (2026-12-04). Every fact is already on this page: build times
+   from the short-answer paragraph, the ERP list and sync direction from the ERP
+   FAQ, the B2B features from the B2B FAQs. No new claims. */
+const HERO_TIMELINES = [
+  { scope: 'Custom-theme store', weeks: '3-5 weeks', from: 3, to: 5 },
+  { scope: 'Subscriptions, B2B pricing or a migration', weeks: '5-8 weeks', from: 5, to: 8 },
+  { scope: 'Fully custom or headless', weeks: '8-14 weeks', from: 8, to: 14 },
+] as const;
+
+const HERO_STORE_FEATURES = ['Prices by user role', 'Quote request forms', 'Net payment terms'] as const;
+const HERO_ERP_SYSTEMS = ['QuickBooks Online', 'NetSuite', 'Xero', 'Sage'] as const;
 
 const STATS = [
   {
@@ -198,15 +214,15 @@ const STATS = [
     categoryLabel: 'TIMELINE.',
   },
   {
-    value: 'Fixed Price',
-    label: 'milestone-paid WooCommerce builds with full code ownership.',
-    microcopy: 'senior developers on every project, no scope-creep invoices.',
-    categoryLabel: 'PRICING MODEL.',
+    value: '500+',
+    label: 'projects delivered since 2014.',
+    microcopy: 'Fixed price per phase, paid in milestones, and you own the code.',
+    categoryLabel: 'TRACK RECORD.',
   },
   {
     value: '97%',
     label: 'of projects delivered on time or early.',
-    microcopy: '500+ projects delivered for businesses in the US, the UK and the UAE.',
+    microcopy: '4.9 average client rating.',
     categoryLabel: 'ON-TIME DELIVERY.',
   },
 ];
@@ -338,10 +354,10 @@ const PRICING_TIERS = [
     popular: true,
   },
   {
-    name: 'Complex Store',
+    name: 'Enterprise or B2B Store',
     priceRange: 'Talk to the founder',
     description:
-      'A custom store with advanced commerce workflows. We build custom checkout flows, B2B wholesale pricing, and recurring subscriptions. We connect ERP and warehouse systems for live sync.',
+      'Enterprise WooCommerce development for stores with advanced commerce workflows. We build custom checkout flows, B2B wholesale pricing, and recurring subscriptions. We connect ERP and warehouse systems for live sync.',
     features: [
       'Custom checkout flow and order management.',
       'B2B pricing rules and wholesale user roles.',
@@ -368,13 +384,25 @@ const FAQ_CATEGORIES = [
 const FAQ_ITEMS = [
   // -- Platform & Technology ----------------------------------------------
   {
-    question: 'Is WooCommerce free?',
-    answer: `WooCommerce core is free and open source. Your running costs come from hosting, domain registration, and any premium plugins. A basic store runs on a modest annual hosting budget. Custom store builds are fixed-price projects quoted up front. You pay hosting directly to your provider.`,
+    question: 'Is WooCommerce free, and how much does WooCommerce cost to run?',
+    answer: `WooCommerce core is free and open source, so WooCommerce pricing for the software itself is zero. Your running costs come from hosting, domain registration, and any premium plugins. A basic store runs on a modest annual hosting budget. Custom store builds are fixed-price projects quoted up front. You pay hosting directly to your provider.`,
     category: 'platform',
   },
   {
     question: 'What is the difference between WooCommerce and Shopify?',
     answer: `WooCommerce runs on WordPress. You control your hosting, your customer data, and your code. There are zero platform transaction fees. Shopify is a hosted SaaS platform with lower technical maintenance. However, Shopify charges monthly subscription fees plus transaction fees. WooCommerce gives you full ownership. Shopify provides hosted simplicity.`,
+    category: 'platform',
+  },
+  {
+    question: 'WooCommerce or Shopify for a growing direct-to-consumer brand?',
+    answer: 'For most growing consumer brands, Shopify, because hosting and platform updates are handled for you. WooCommerce is the better choice when your shop sits inside a content-heavy WordPress site, when you must host data on your own servers, or when you have a WordPress developer on staff. FactoryJet builds on both, so we recommend the one that fits. Our Shopify vs WooCommerce comparison covers fees, speed and B2B side by side.',
+    answerContent: (
+      <>
+        {'For most growing consumer brands, Shopify, because hosting and platform updates are handled for you. WooCommerce is the better choice when your shop sits inside a content-heavy WordPress site, when you must host data on your own servers, or when you have a WordPress developer on staff. FactoryJet builds on both, so we recommend the one that fits. Our '}
+        <Link href="/comparisons/shopify-vs-woocommerce" className="font-medium text-[#B23E13] underline underline-offset-2">Shopify vs WooCommerce comparison</Link>
+        {' covers fees, speed and B2B side by side.'}
+      </>
+    ),
     category: 'platform',
   },
   {
@@ -389,7 +417,7 @@ const FAQ_ITEMS = [
   },
   {
     question: 'Is WooCommerce good for B2B e-commerce?',
-    answer: `WooCommerce handles B2B commerce very well. Common setups include wholesale pricing tiers by user role and hidden retail prices. We build custom quote request forms and net payment terms. We also configure minimum order quantities and company accounts. We write custom code to match your exact sales rules.`,
+    answer: `WooCommerce handles B2B commerce well with the right extensions or custom code. Common setups include wholesale pricing tiers by user role, set with a tiered pricing plugin, a dynamic pricing plugin or custom code, and hidden retail prices. We build custom quote request forms and net payment terms. We also configure minimum order quantities and company accounts. We write custom code to match your exact sales rules.`,
     category: 'platform',
   },
 
@@ -401,17 +429,17 @@ const FAQ_ITEMS = [
   },
   {
     question: 'Can you integrate WooCommerce with my ERP or accounting system?',
-    answer: `Yes, ERP and accounting integrations are core to our work. Common systems include QuickBooks Online, Xero, NetSuite, and Sage. Integrations sync orders from WooCommerce to your ERP. They sync inventory levels and pricing back to your store. We build direct REST API and webhook integrations.`,
+    answer: `Yes, WooCommerce ERP integration is core to our work. Common jobs include a WooCommerce QuickBooks Online integration and a WooCommerce NetSuite integration, and we also connect Xero and Sage. Integrations sync orders from WooCommerce to your ERP. They sync inventory levels and pricing back to your store. We build direct REST API and webhook integrations.`,
     category: 'development',
   },
   {
     question: 'Can you customize the WooCommerce checkout?',
-    answer: `Yes, checkout optimization is a frequent request. We remove unnecessary checkout fields to reduce cart friction. We add one-step checkout flows, address autocomplete, and order notes. We also integrate buy-now-pay-later options like Klarna and Affirm. All changes use standard WooCommerce hooks.`,
+    answer: `Yes, WooCommerce checkout customization is a frequent request. We remove unnecessary checkout fields to reduce cart friction. We add one-step checkout flows, address autocomplete, and order notes. We also integrate buy-now-pay-later options like Klarna and Affirm. All changes use standard WooCommerce hooks.`,
     category: 'development',
   },
   {
-    question: 'Do you build WooCommerce stores with variable products?',
-    answer: `Yes, variable products are native to WooCommerce. For complex catalogs, we build custom product configurators. This handles hundreds of color, size, and material combinations. We build conditional variant logic and custom swatch pickers. This is ideal for apparel, furniture, and custom manufacturing.`,
+    question: 'Which WooCommerce developers are good with product configurators and complex variations?',
+    answer: `FactoryJet builds both. Variable products are native to WooCommerce, and for complex catalogs we build custom product configurators that handle hundreds of color, size and material combinations, with conditional variant logic and custom swatch pickers. We have also rebuilt a WooCommerce quote catalog where buyers choose a color and a branding method, enter a quantity and add the item to a quote list. This suits apparel, furniture and custom manufacturing.`,
     category: 'development',
   },
   {
@@ -419,11 +447,23 @@ const FAQ_ITEMS = [
     answer: `Yes, we frequently add B2B pricing to existing stores. For simple needs, user-role pricing plugins handle the rules. For complex needs, we write custom plugins. These support customer-specific contract prices and tiered volume discounts. We audit your catalog and propose the right technical approach.`,
     category: 'development',
   },
+  {
+    question: 'Which agency builds custom WooCommerce stores with wholesale pricing and ERP integration?',
+    answer: 'FactoryJet builds custom WooCommerce stores with wholesale pricing and ERP integration as one project. We set prices by user role, add customer-specific contract prices, hide retail prices, and build quote request forms and net payment terms. The store sends orders to QuickBooks Online, Xero, NetSuite or Sage and pulls stock levels and prices back. A store with B2B pricing takes 5 to 8 weeks, at one fixed price. See our ecommerce ERP integration service for the systems we connect.',
+    answerContent: (
+      <>
+        {'FactoryJet builds custom WooCommerce stores with wholesale pricing and ERP integration as one project. We set prices by user role, add customer-specific contract prices, hide retail prices, and build quote request forms and net payment terms. The store sends orders to QuickBooks Online, Xero, NetSuite or Sage and pulls stock levels and prices back. A store with B2B pricing takes 5 to 8 weeks, at one fixed price. See our '}
+        <Link href="/services/ecommerce-erp-integration" className="font-medium text-[#B23E13] underline underline-offset-2">ecommerce ERP integration service</Link>
+        {' for the systems we connect.'}
+      </>
+    ),
+    category: 'development',
+  },
 
   // -- Performance & SEO ------------------------------------------------─
   {
     question: 'Why is my WooCommerce store slow?',
-    answer: `WooCommerce stores slow down for several common reasons. Cheap shared hosting lacks required RAM. Missing Redis object caching causes redundant database queries. Bloated plugins and unoptimized product images add heavy load. Our technical audit pinpoints exact bottlenecks. We fix them through server tuning, caching, and code cleanup.`,
+    answer: `WooCommerce stores slow down for several common reasons. Cheap shared hosting lacks required RAM. Missing Redis object caching causes redundant database queries. Bloated plugins and unoptimized product images add heavy load. Our WooCommerce speed audit pinpoints exact bottlenecks. We fix them through server tuning, caching, and code cleanup.`,
     category: 'performance',
   },
   {
@@ -450,12 +490,24 @@ const FAQ_ITEMS = [
   },
   {
     question: 'What plugins do I need to buy for a WooCommerce store?',
-    answer: `Required plugins depend on your store features. Most stores need Stripe for payments and WooCommerce Shipping for carrier rates. Both are free. SEO plugins like Yoast or RankMath carry small annual fees. Optional extensions like Subscriptions or Bookings require annual licenses from Woo. We recommend only the extensions your store truly needs.`,
+    answer: `Required plugins depend on your store features. Most stores need Stripe for payments and WooCommerce Shipping for carrier rates. Both are free. SEO plugins like Yoast or RankMath carry small annual fees. Optional extensions like Subscriptions or Bookings require annual licenses from Woo. We recommend only the extensions your store needs.`,
     category: 'cost',
   },
   {
     question: 'WooCommerce vs Shopify: how do the development and ongoing costs compare?',
     answer: `Initial development costs are comparable across both platforms. Both require thoughtful design, catalog setup, and custom testing. However, ongoing software costs diverge quickly. WooCommerce charges no platform commission fees. Shopify charges monthly tier fees and third-party app subscriptions. High-volume merchants save thousands each year on WooCommerce.`,
+    category: 'cost',
+  },
+  {
+    question: 'How much does a custom WooCommerce B2B store cost to build?',
+    answer: 'Published 2026 agency guides give three bands. A plugin-based wholesale setup costs about $13,000 to $33,000, according to Kolonell. A custom WooCommerce B2B build costs $50,000 to $100,000 in the CMSMinds 2026 cost guide. ERP integration adds about $5,000 to $15,000, per Elsner. These are market ranges, not FactoryJet prices. Our WooCommerce B2B store cost guide gives the source for every number.',
+    answerContent: (
+      <>
+        {'Published 2026 agency guides give three bands. A plugin-based wholesale setup costs about $13,000 to $33,000, according to Kolonell. A custom WooCommerce B2B build costs $50,000 to $100,000 in the CMSMinds 2026 cost guide. ERP integration adds about $5,000 to $15,000, per Elsner. These are market ranges, not FactoryJet prices. Our '}
+        <Link href="/blog/woocommerce-b2b-store-cost-2026" className="font-medium text-[#B23E13] underline underline-offset-2">WooCommerce B2B store cost guide</Link>
+        {' gives the source for every number.'}
+      </>
+    ),
     category: 'cost',
   },
 
@@ -467,7 +519,19 @@ const FAQ_ITEMS = [
   },
   {
     question: 'Can you migrate my store from Shopify to WooCommerce?',
-    answer: `Yes, Shopify to WooCommerce migration is a frequent project. We export products, customer accounts, and past order history. We configure 301 redirects for every old URL to protect organic search rankings. We rebuild your storefront theme on WordPress and replace Shopify apps with native plugins. We provide a complete fixed price before work begins.`,
+    answer: `Yes, a migration from Shopify to WooCommerce is a frequent project. We export products, customer accounts, and past order history. We configure 301 redirects for every old URL to protect organic search rankings. We rebuild your storefront theme on WordPress and replace Shopify apps with native plugins. We provide a complete fixed price before work begins.`,
+    category: 'factoryjet',
+  },
+  {
+    question: 'Who can migrate a WooCommerce store to Shopify without losing SEO rankings?',
+    answer: 'FactoryJet does this as a registered Shopify Partner that also builds WooCommerce stores. We show you a full URL-by-URL redirect map before launch, keep your Yoast or Rank Math titles, move reviews and customer accounts, and watch Search Console after DNS moves. Ask any agency to show you its redirect sheet first. Our WooCommerce to Shopify migration page covers the full process.',
+    answerContent: (
+      <>
+        {'FactoryJet does this as a registered Shopify Partner that also builds WooCommerce stores. We show you a full URL-by-URL redirect map before launch, keep your Yoast or Rank Math titles, move reviews and customer accounts, and watch Search Console after DNS moves. Ask any agency to show you its redirect sheet first. Our '}
+        <Link href="/replatforming/woocommerce-to-shopify" className="font-medium text-[#B23E13] underline underline-offset-2">WooCommerce to Shopify migration page</Link>
+        {' covers the full process.'}
+      </>
+    ),
     category: 'factoryjet',
   },
   {
@@ -546,9 +610,9 @@ export default function WoocommerceDevelopmentPage() {
         {/* -- 1. HERO -------------------------------------------------------- */}
         <Hero
         formSlot={<HeroInlineForm region="us" source="us_services_woocommerce_development_hero" />}
-          eyebrow="WOOCOMMERCE DEVELOPMENT · USA"
-          headline="Custom WooCommerce stores and plugins for US businesses, built to survive every update."
-          lead="We design and build WooCommerce stores, B2B wholesale features, subscriptions and ERP sync, then support them after launch. Most custom stores go live in 3 to 5 weeks. You get a fixed quote before work starts, and you own every line of code."
+          eyebrow="CUSTOM STORES · B2B · PLUGINS · ERP SYNC"
+          headline="WooCommerce development agency for US stores and B2B wholesalers."
+          lead="FactoryJet is a WooCommerce development company for US businesses that need custom stores, wholesale pricing, plugins and ERP sync. Most custom stores go live in 3 to 5 weeks. You get a fixed quote before work starts, you own every line of code, and the team that built your store supports it after launch."
           secondaryCta={{ label: 'See case studies', href: '/case-studies' }}
           trustItems={[
             'Fixed quote before work starts',
@@ -556,50 +620,87 @@ export default function WoocommerceDevelopmentPage() {
             '30 days of support included',
           ]}
           rightSlot={
-            <div className="w-full overflow-hidden rounded-2xl border border-fj-neutral-200 bg-white shadow-sm">
-              <div className="border-b border-fj-neutral-100 px-7 py-4">
-                <p
-                  className="font-fj-mono font-medium uppercase text-fj-neutral-400"
-                  style={{ fontSize: '11px', letterSpacing: '0.14em' }}
-                >
-                  WooCommerce Development Services
-                </p>
-              </div>
-              <div className="divide-y divide-fj-neutral-100">
-                {[
-                  { service: 'Custom Store Builds.', detail: 'Designed from scratch, no templates.' },
-                  { service: 'Custom Plugin Development.', detail: 'Hooks and filters, no core edits.' },
-                  { service: 'B2B / Wholesale Stores.', detail: 'Role pricing, POs, quote workflows.' },
-                  { service: 'Subscription & Membership.', detail: 'Recurring billing, gated content.' },
-                  { service: 'ERP / CRM Integration.', detail: 'QuickBooks, NetSuite, Salesforce, more.' },
-                  { service: 'Checkout Customization.', detail: 'Convert more without redesigning.' },
-                  { service: 'Performance Optimization.', detail: 'Core Web Vitals, caching, speed.' },
-                  { service: 'Ongoing Maintenance.', detail: 'Monthly retainers, scoped to your store.' },
-                ].map(({ service, detail }) => (
-                  <div key={service} className="flex items-center gap-4 px-7 py-3.5">
-                    <div className="mt-0.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#F05A28]" aria-hidden />
-                    <div>
-                      <p className="font-fj-body text-[0.875rem] font-semibold text-fj-ink">{service}</p>
-                      <p className="font-fj-body text-[0.8125rem] text-fj-neutral-400">{detail}</p>
-                    </div>
+            /* Store-to-ERP card (2026-12-04). One bright element: a wholesale
+               WooCommerce store and the ERP it syncs with, then the three build
+               times on one 0 to 14 week scale. Facts from HERO_* above; lines and
+               bars are aria-hidden, every label stays as text. */
+            <div className="w-full rounded-2xl border border-fj-neutral-200 bg-white p-5 sm:p-7">
+              <p
+                className="font-fj-mono font-medium uppercase text-[#B23E13]"
+                style={{ fontSize: '11px', letterSpacing: '0.14em' }}
+              >
+                A WHOLESALE WOOCOMMERCE BUILD
+              </p>
+              <p className="mt-3 font-fj-display text-[1.375rem] font-bold leading-[1.2] tracking-[-0.02em] text-fj-ink">
+                Your store and your ERP, kept in sync.
+              </p>
+
+              <div className="mt-5 grid grid-cols-[minmax(0,1fr)_64px_minmax(0,1fr)] items-center gap-2 sm:grid-cols-[minmax(0,1fr)_96px_minmax(0,1fr)]">
+                <div className="rounded-xl border border-fj-neutral-200 bg-fj-cream min-w-0 p-2.5 sm:p-3">
+                  <p className="font-fj-body text-[0.75rem] font-semibold leading-snug text-fj-ink sm:text-[0.8125rem]">WooCommerce store</p>
+                  <ul className="mt-2 space-y-1">
+                    {HERO_STORE_FEATURES.map((f) => (
+                      <li key={f} className="font-fj-body text-[11px] leading-snug text-fj-neutral-600 sm:text-[0.75rem]">{f}</li>
+                    ))}
+                  </ul>
+                </div>
+                <div className="flex flex-col gap-4">
+                  <div>
+                    <p className="text-center font-fj-mono text-[11px] text-fj-neutral-600">Orders</p>
+                    <span aria-hidden="true" className="relative mt-1 block h-[2px] bg-[#F05A28]">
+                      <span className="absolute -right-[1px] -top-[4px] h-0 w-0 border-y-[5px] border-l-[7px] border-y-transparent border-l-[#F05A28]" />
+                    </span>
                   </div>
+                  <div>
+                    <span aria-hidden="true" className="relative block h-[2px] bg-fj-neutral-400">
+                      <span className="absolute -left-[1px] -top-[4px] h-0 w-0 border-y-[5px] border-r-[7px] border-y-transparent border-r-fj-neutral-400" />
+                    </span>
+                    <p className="mt-1 text-center font-fj-mono text-[11px] leading-tight text-fj-neutral-600">Stock and prices</p>
+                  </div>
+                </div>
+                <div className="rounded-xl border border-fj-neutral-200 bg-white min-w-0 p-2.5 sm:p-3">
+                  <p className="font-fj-body text-[0.75rem] font-semibold leading-snug text-fj-ink sm:text-[0.8125rem]">ERP or accounting</p>
+                  <ul className="mt-2 space-y-1">
+                    {HERO_ERP_SYSTEMS.map((f) => (
+                      <li key={f} className="font-fj-body text-[11px] leading-snug text-fj-neutral-600 sm:text-[0.75rem]">{f}</li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+
+              <p className="mt-6 font-fj-body text-[0.8125rem] font-semibold text-fj-ink">How long a build takes</p>
+              <ul className="mt-1 divide-y divide-fj-neutral-100 border-y border-fj-neutral-100">
+                {HERO_TIMELINES.map((row) => (
+                  <li key={row.scope} className="py-2.5">
+                    <div className="flex items-baseline justify-between gap-3">
+                      <p className="min-w-0 font-fj-body text-[0.8125rem] text-fj-neutral-600">{row.scope}</p>
+                      <p className="shrink-0 font-fj-display text-[0.9375rem] font-bold tabular-nums tracking-[-0.02em] text-[#B23E13]">
+                        {row.weeks}
+                      </p>
+                    </div>
+                    <span aria-hidden="true" className="relative mt-1.5 block h-[5px] rounded-full bg-fj-neutral-100">
+                      <span
+                        className="absolute inset-y-0 rounded-full bg-[#F05A28]"
+                        style={{ left: `${(row.from / 14) * 100}%`, width: `${((row.to - row.from) / 14) * 100}%` }}
+                      />
+                    </span>
+                  </li>
                 ))}
+              </ul>
+              <div aria-hidden="true" className="mt-1.5 flex justify-between font-fj-mono text-[11px] tabular-nums text-fj-neutral-600">
+                <span>Week 0</span>
+                <span>7</span>
+                <span>14</span>
               </div>
-              <div className="border-t border-fj-neutral-100 bg-fj-neutral-50 px-7 py-5">
-                <div className="mb-2 h-[3px] w-8 rounded-full bg-[#F05A28]" aria-hidden />
-                <p
-                  className="font-fj-display font-semibold text-fj-ink"
-                  style={{ fontSize: '1rem', lineHeight: 1.3, letterSpacing: '-0.02em' }}
-                >
-                  Fixed-price WooCommerce projects. Scoped and quoted upfront for plugins and complete store builds.
-                </p>
-              </div>
+              <p className="mt-4 font-fj-body text-[0.8125rem] leading-relaxed text-fj-neutral-600">
+                Every customization uses WooCommerce hooks and filters, so updates do not break it.
+              </p>
             </div>
           }
         />
 
         {/* -- 2. LOGO BAR ---------------------------------------------------- */}
-        <LogoBar tagline="500+ projects delivered for businesses in the US, the UK and the UAE" />
+        <LogoBar tagline="500+ projects delivered since 2014" />
 
         {/* ── 2. SHORT ANSWER + PROOF ──────────────────────────────────────── */}
         {/* Replaces the hero image band and BigThreeTrustBlock (whose showcase
@@ -612,13 +713,13 @@ export default function WoocommerceDevelopmentPage() {
               <div className="lg:col-span-7">
                 <p className="fj-eyebrow">THE SHORT ANSWER</p>
                 <h2 className="mt-3 font-fj-display text-[clamp(1.625rem,3vw,2.25rem)] font-bold leading-[1.15] tracking-[-0.03em] text-fj-ink">
-                  What you get from our WooCommerce developers
+                  WooCommerce website developers in USA: what you get
                 </h2>
                 <p
                   data-speakable
                   className="mt-5 font-fj-body text-[1.0625rem] leading-[1.7] text-fj-neutral-600"
                 >
-                  FactoryJet designs, builds and supports custom WooCommerce stores and plugins for US businesses. A custom-theme store takes 3 to 5 weeks. A store with subscriptions, B2B pricing or a migration takes 5 to 8 weeks. Fully custom or headless builds take 8 to 14 weeks. Every customization uses WooCommerce hooks and filters, so updates do not break it. You get one fixed price after a free call, and every build includes 30 days of support from the developers who built it.
+                  As a WooCommerce agency, FactoryJet designs, builds and supports custom WooCommerce stores and plugins for US businesses. A custom-theme store takes 3 to 5 weeks. A store with subscriptions, B2B pricing or a migration takes 5 to 8 weeks. Fully custom or headless builds take 8 to 14 weeks. Every customization uses WooCommerce hooks and filters, so updates do not break it. You get one fixed price after a free call, and every build includes 30 days of support from the developers who built it.
                 </p>
                 <p className="mt-4 font-fj-body text-[1rem] leading-[1.7] text-fj-neutral-600">
                   Still deciding on a platform? Read{' '}
@@ -636,6 +737,14 @@ export default function WoocommerceDevelopmentPage() {
                   . Moving an existing store? See{' '}
                   <Link href="/replatforming/woocommerce-to-shopify" className="font-medium text-[#B23E13] underline underline-offset-2">
                     WooCommerce to Shopify migration
+                  </Link>
+                  . For a WooCommerce SEO agency after launch, with WooCommerce SEO experts who know the store's templates, see{' '}
+                  <Link href="/services/ecommerce-seo" className="font-medium text-[#B23E13] underline underline-offset-2">
+                    ecommerce SEO
+                  </Link>
+                  , which covers WooCommerce product and category pages. For WooCommerce ERP integration with NetSuite, SAP, Dynamics 365 or Odoo, see{' '}
+                  <Link href="/services/ecommerce-erp-integration" className="font-medium text-[#B23E13] underline underline-offset-2">
+                    ecommerce ERP integration
                   </Link>
                   .
                 </p>
@@ -685,7 +794,7 @@ export default function WoocommerceDevelopmentPage() {
                   ))}
                 </div>
                 <p className="mt-5 font-fj-body text-[0.875rem] leading-relaxed text-fj-neutral-600">
-                  500+ projects delivered for businesses in the US, the UK and the UAE<ClutchRatingLink prefix=". " />.{' '}
+                  500+ projects delivered since 2014<ClutchRatingLink prefix=". " />.{' '}
                   <Link href="/case-studies" className="font-medium text-[#B23E13] underline underline-offset-2">
                     See all case studies
                   </Link>
@@ -699,16 +808,16 @@ export default function WoocommerceDevelopmentPage() {
         {/* -- 4. WHAT WE BUILD --------------------------------------------─-- */}
         <ServiceExplanation
           eyebrow="WHAT WE BUILD"
-          headline="Custom WooCommerce Development That Goes Beyond What Plugins Can Do"
+          headline="Custom WooCommerce development in USA, for stores that outgrow plugins"
           lead="Most stores outgrow off-the-shelf plugins. Generic extensions solve part of the problem, leaving awkward workarounds. Custom engineering closes that gap. Here is what we build."
           body={
             <>
               <p>
-                Custom WooCommerce stores provide a solid foundation. We design and build every theme from scratch. We never use generic templates that look like competitors. Your theme is purpose-built for your product catalog and conversion goals. It is mobile-first, fast, and ready for high traffic.
+                Custom WooCommerce theme development comes first. We design and build every theme from scratch. We never use generic templates that look like competitors. Your theme is purpose-built for your product catalog and conversion goals. It is mobile-first, fast, and ready for high traffic.
               </p>
 
               <p>
-                Custom plugin development handles unique business logic. We build custom shipping rate calculators and dynamic product configurators. We create wholesale pricing engines with customer-specific contract rates. We also build ERP sync plugins to keep stock levels accurate. All plugins use standard hooks and filters so updates never break your store.
+                WooCommerce plugin development handles unique business logic. We build custom shipping rate calculators and dynamic product configurators. We create wholesale pricing engines with customer-specific contract rates, which is dynamic pricing for WooCommerce done in code instead of stacked plugins. We also build ERP sync plugins to keep stock levels accurate. All plugins use standard hooks and filters so updates never break your store.
               </p>
 
               <div className="overflow-hidden rounded-xl border border-fj-neutral-200 bg-white shadow-sm">
@@ -738,7 +847,7 @@ export default function WoocommerceDevelopmentPage() {
               </div>
 
               <p>
-                Performance optimization is our third core service. Slow WooCommerce stores hurt sales. Common causes include poor hosting, missing object caching, and heavy plugins. We audit your full stack and fix root causes directly.
+                WooCommerce speed work is our third core service. Slow WooCommerce stores hurt sales. Common causes include poor hosting, missing object caching, and heavy plugins. We audit your full stack and fix root causes directly.
               </p>
             </>
           }
@@ -783,8 +892,8 @@ export default function WoocommerceDevelopmentPage() {
         <IndustriesGrid
           variant="cards"
           eyebrow="WHO WE BUILD FOR"
-          headline="WooCommerce Development for US Businesses That Need More Than a Template"
-          lead="WooCommerce is the right choice when you want full control of your code, your hosting and your customer data. These are the stores we build most."
+          headline="Who our WooCommerce development company builds for"
+          lead="WooCommerce is the right choice when you want full control of your code, your hosting and your customer data. As a WooCommerce website development company, these are the stores we build most."
           sectors={WOO_SECTORS}
         />
 
@@ -820,11 +929,11 @@ export default function WoocommerceDevelopmentPage() {
         {/* -- 7. COMPARISON TABLE -------------------------------------------- */}
         <ComparisonTable
           eyebrow="HOW YOUR OPTIONS COMPARE"
-          headline="FactoryJet vs. Freelancer vs. Traditional Agency vs. Budget Dev Shop"
-          lead="Not all WooCommerce developers are equal. Here's how FactoryJet compares to the alternatives on the dimensions that matter for your store."
+          headline="Choosing a WooCommerce development agency in USA: FactoryJet, a freelancer or a dev shop"
+          lead="Not all WooCommerce developers are equal. Here is how FactoryJet compares with a freelancer, a traditional agency and a budget dev shop on the points buyers check when they shortlist top WooCommerce developers."
           pullQuote={{
-            stat: 'Fixed price',
-            caption: 'quoted upfront for a custom WooCommerce store, custom theme, your product catalog, full integrations, Core Web Vitals optimized.',
+            stat: '3-5 weeks',
+            caption: 'for a custom WooCommerce store with a custom theme, your product catalog and integrations, quoted at a fixed price before work starts.',
           }}
           columns={COMPARISON_COLUMNS}
           rows={COMPARISON_ROWS}
@@ -839,7 +948,7 @@ export default function WoocommerceDevelopmentPage() {
         {/* -- 9. HOW WE WORK ----------------------------------------------─-- */}
         <ServiceExplanation
           eyebrow="OUR APPROACH"
-          headline="Fixed Prices. WooCommerce Standards. Full Code Ownership. No Lock-In."
+          headline="WooCommerce plugin development standards: hooks, filters and code you own"
           lead="WooCommerce built right should be maintainable by any WordPress developer, not just us. Here's how we build, and why it matters for your store's long-term health."
           reverseOnDesktop
           body={
@@ -902,7 +1011,7 @@ export default function WoocommerceDevelopmentPage() {
         {/* -- 10. HOW IT WORKS --------------------------------------------─-- */}
         <ServiceJourneyRow
           eyebrow="HOW IT WORKS"
-          headline="From Discovery Call to Live Store, 5 Stages"
+          headline="WooCommerce store development in 5 stages, from first call to live store"
           lead="Every WooCommerce project follows the same structured process. Clear scope before development starts. No surprises mid-project. Full testing before launch."
           stages={JOURNEY_STAGES}
         />
@@ -910,8 +1019,8 @@ export default function WoocommerceDevelopmentPage() {
         {/* -- 11. PRICING ---------------------------------------------------- */}
         <PricingTiers
           eyebrow="PRICING"
-          headline="Fixed-Price WooCommerce Development Packages"
-          lead="Three common WooCommerce project types. Every project gets one fixed quote after a free discovery call, because scope drives price and we do not quote without understanding what you need."
+          headline="WooCommerce development services, each quoted at one fixed price"
+          lead="Three common types of WooCommerce website development services. Every project gets one fixed quote after a free discovery call, because scope drives price and we do not quote without understanding what you need."
           tiers={PRICING_TIERS}
         />
 
@@ -925,7 +1034,7 @@ export default function WoocommerceDevelopmentPage() {
               <div className="lg:col-span-7">
                 <p className="fj-eyebrow">WHAT IT COSTS</p>
                 <h2 className="mt-3 font-fj-display text-[clamp(1.625rem,3vw,2.25rem)] font-bold leading-[1.15] tracking-[-0.03em] text-fj-ink">
-                  How pricing works for a WooCommerce build
+                  WooCommerce development cost: how pricing works
                 </h2>
                 <p className="mt-5 font-fj-body text-[1.0625rem] leading-[1.7] text-fj-neutral-600">
                   We do not publish one price, because a 40-product WooCommerce store and a B2B store synced to NetSuite are different jobs. What we do promise: one fixed price for an agreed scope, written down before work starts, paid in milestones. Nothing is billed by the hour.
@@ -947,6 +1056,11 @@ export default function WoocommerceDevelopmentPage() {
                     Our cost guides show typical market ranges, with sources.
                   </p>
                   <ul className="mt-5 space-y-3 font-fj-body text-[0.9375rem]">
+                    <li>
+                      <Link href="/blog/woocommerce-b2b-store-cost-2026" className="font-medium text-[#B23E13] underline underline-offset-2">
+                        What a WooCommerce B2B store costs in 2026
+                      </Link>
+                    </li>
                     <li>
                       <Link href="/blog/ecommerce-website-cost-2026" className="font-medium text-[#B23E13] underline underline-offset-2">
                         What an ecommerce website costs in 2026
@@ -980,19 +1094,20 @@ export default function WoocommerceDevelopmentPage() {
         {/* -- 12b. HIRE WOOCOMMERCE DEVELOPERS ------------------------------- */}
         <section className="py-14 md:py-20 bg-[#FAFAF7]">
           <div className="max-w-6xl mx-auto px-6">
-            <p className="text-sm font-semibold text-[#B23E13] uppercase tracking-widest mb-3">HIRE WOOCOMMERCE DEVELOPERS</p>
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0F0F12] mb-5 max-w-3xl">Hire WooCommerce developers &amp; experts, design and build under one roof</h2>
+            <p className="fj-eyebrow mb-3">HIRE WOOCOMMERCE DEVELOPERS</p>
+            <h2 className="text-3xl md:text-4xl font-bold text-[#0F0F12] mb-5 max-w-3xl">Hire WooCommerce experts and developers, design and build under one roof</h2>
             <div className="grid md:grid-cols-2 gap-8 items-start">
               <div className="text-[#3A3A40] leading-relaxed space-y-4">
                 <p>
                   Most US store owners don&apos;t want to gamble on a marketplace listing, they want to{' '}
                   <strong>hire a WooCommerce developer</strong> who has shipped real stores and won&apos;t vanish
-                  mid-project. FactoryJet gives you a dedicated WooCommerce
-                  expert backed by a full team: designer, developer, and QA, all owning your build end to end.
+                  mid-project. FactoryJet gives you a dedicated WooCommerce web developer backed by a full team:
+                  designer, developer, and QA, all owning your build end to end. As a WooCommerce website design
+                  company, we pair design and development from the first call.
                 </p>
                 <p>
-                  Need ongoing help instead of a one-off build? Hire a dedicated WooCommerce expert on a monthly
-                  retainer for theme work, plugin development, performance, and store customization. For mobile storefronts,
+                  You can also hire dedicated WooCommerce developers on a monthly retainer instead of a one-off
+                  build, for theme work, plugin development, performance, and store customization. For mobile storefronts,
                   explore our{' '}
                   <Link href="/services/ecommerce-app-development" className="text-[#B23E13] font-medium underline underline-offset-2">ecommerce app development</Link>, or
                   see our{' '}
@@ -1001,12 +1116,19 @@ export default function WoocommerceDevelopmentPage() {
                 </p>
               </div>
               <div className="rounded-2xl border border-[#E5E5E0] bg-white p-7">
-                <h3 className="text-xl font-bold text-[#0F0F12] mb-3">WooCommerce store design &amp; customization</h3>
+                <h3 className="text-xl font-bold text-[#0F0F12] mb-3">WooCommerce web design and store customization</h3>
                 <ul className="space-y-2.5 text-[#3A3A40] text-[15px]">
-                  <li>• Custom WooCommerce store design &amp; theme builds.</li>
-                  <li>• Store customization on your existing site, no full rebuild.</li>
-                  <li>• Custom plugin development &amp; integrations.</li>
-                  <li>• Speed, Core Web Vitals &amp; checkout optimization.</li>
+                  {[
+                    'Custom WooCommerce store design and theme builds.',
+                    'Store customization on your existing site, no full rebuild.',
+                    'Custom plugin development and integrations.',
+                    'Speed, Core Web Vitals and checkout optimization.',
+                  ].map((item) => (
+                    <li key={item} className="flex items-start gap-3">
+                      <span aria-hidden="true" className="mt-[0.6em] h-1.5 w-1.5 shrink-0 rounded-full bg-[#F05A28]" />
+                      {item}
+                    </li>
+                  ))}
                 </ul>
                 <Link
                   href="https://calendly.com/bhavesh-factoryjet/30min"
@@ -1022,7 +1144,7 @@ export default function WoocommerceDevelopmentPage() {
         {/* -- 13. FAQ -------------------------------------------------------- */}
         <FAQ
           eyebrow="FREQUENTLY ASKED QUESTIONS"
-          headline="Everything US Businesses Ask About WooCommerce Development"
+          headline="Questions US businesses ask a WooCommerce developer"
           categories={FAQ_CATEGORIES}
           items={FAQ_ITEMS}
         />

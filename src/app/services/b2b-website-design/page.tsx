@@ -43,8 +43,12 @@ import MidPageCTA from '@/components/v2/MidPageCTA';
 
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
 const PAGE_URL = 'https://factoryjet.com/services/b2b-website-design';
-const REVIEWED_DATE = 'August 12, 2026';
-const PAGE_MODIFIED = '2026-08-12';
+const REVIEWED_DATE = 'December 4, 2026';
+const PAGE_MODIFIED = '2026-12-04';
+
+const TITLE = 'B2B Website Design Agency for US Companies | FactoryJet';
+const DESCRIPTION =
+  'B2B website design agency for US companies that sell to other businesses. Sites built for buying committees and procurement review, fixed price per phase.';
 
 const ORANGE = '#F05A28';
 const ORANGE_DARK = '#B23E13';
@@ -61,14 +65,14 @@ const LAV_SOFT = '#ECEAFB';
 ───────────────────────────────────────────────────────────────────────────── */
 
 export const metadata: Metadata = {
-  title: 'B2B Website Design: Sites for Buying Committees | FactoryJet',
-  description:
-    'B2B website design for US companies selling to businesses. Built for buying committees, procurement review, and high-conversion lead generation.',
+  title: TITLE,
+  description: DESCRIPTION,
   keywords: [
     'b2b website design',
     'b2b web design',
     'b2b website design agency',
     'b2b web design agency',
+    'b2b website',
     'b2b website design company',
     'b2b web design company',
     'b2b website design services',
@@ -89,9 +93,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',
-    title: 'B2B Website Design: Sites Built for Buying Committees | FactoryJet',
-    description:
-      'B2B website design for US companies selling to other companies. Buying committees, procurement review, gated versus ungated content, case studies that carry the sale, and pages your reps can send.',
+    title: TITLE,
+    description: DESCRIPTION,
     url: PAGE_URL,
     images: [
       {
@@ -105,9 +108,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'B2B Website Design: Sites Built for Buying Committees | FactoryJet',
-    description:
-      'Nobody buys on a B2B website. Its job is to get you shortlisted, survive procurement, and give your sales team something to send. We design for that.',
+    title: TITLE,
+    description: DESCRIPTION,
     images: ['https://factoryjet.com/images/us/b2b-website-design/hero.webp'],
   },
   alternates: {
@@ -240,7 +242,7 @@ const DELIVERABLES: ReadonlyArray<Deliverable> = [
     n: '08',
     title: 'Show the shape of your pricing',
     body:
-      'Nielsen Norman Group found buyers need realistic scenarios even when pricing is genuinely complex. You do not have to publish a rate card. You do have to say what drives the number and how you charge. Silence reads as expensive and evasive.',
+      'Nielsen Norman Group found buyers need realistic scenarios even when pricing is complex. You do not have to publish a rate card. You do have to say what drives the number and how you charge. Silence reads as expensive and evasive.',
   },
   {
     n: '09',
@@ -271,7 +273,7 @@ type CompRow = { label: string; fj: string; windmill: string; nmc: string; bop: 
 const COMPARISON_ROWS: ReadonlyArray<CompRow> = [
   {
     label: 'Position on this query',
-    fj: 'Not on page one. We are the challenger here',
+    fj: 'Listed first because this is our page',
     windmill: 'Ranks first with a B2B design examples page',
     nmc: 'Ranks second with a B2B web design page',
     bop: 'Ranks fifth with a B2B design agency page',
@@ -305,8 +307,8 @@ const COMPARISON_ROWS: ReadonlyArray<CompRow> = [
     bop: 'Agency team with named leadership',
   },
   {
-    label: 'Authority profile',
-    fj: 'Around fifty referring domains. Small and honest about it',
+    label: 'Track record',
+    fj: '500+ projects since 2014, 97% delivered on time or early, 4.9 average rating',
     windmill: 'Long-running domain',
     nmc: 'Long-running domain',
     bop: 'Long-running domain, large blog library',
@@ -327,6 +329,12 @@ const COMPARISON_ROWS: ReadonlyArray<CompRow> = [
 type Rival = { domain: string; note: string; detail: string };
 
 const RIVALS: ReadonlyArray<Rival> = [
+  {
+    domain: 'factoryjet.com',
+    note: 'Listed first: we wrote this page',
+    detail:
+      'A B2B website design agency that also builds the trade ordering side, kept as separate projects. The founder scopes the work, the price is fixed per phase in writing before work starts, and you own the code and every account. 500+ projects since 2014.',
+  },
   {
     domain: 'windmillstrategy.com',
     note: 'Top of this result, and a genuine specialist',
@@ -355,7 +363,7 @@ const RIVALS: ReadonlyArray<Rival> = [
     domain: 'superside.com',
     note: 'A roundup, not a competitor page',
     detail:
-      'Ranks seventh with a listicle of B2B web design agencies. Our own research this month found that being named in these roundups did not predict whether AI engines cited a company, so treat them as a starting list.',
+      'Ranks seventh with a listicle of B2B web design agencies. Use a roundup like this as a starting list, then open each firm’s own case studies before you shortlist anyone.',
   },
   {
     domain: 'hingemarketing.com',
@@ -366,7 +374,9 @@ const RIVALS: ReadonlyArray<Rival> = [
 ];
 
 /* ─────────────────────────────────────────────────────────────────────────────
-   FAQ data: 22 items across 5 categories, all grounded in live US PAA.
+   FAQ data: 26 items across 5 categories, grounded in live US PAA plus four
+   US AI buyer questions added 2026-12-04 (manufacturer agencies, Webflow
+   procurement review, WordPress or Next.js, choosing a company).
    Trimmed from 35 on 2026-08-12: the "What is B2B website design?" item duplicated
    the answer-first block verbatim, and the generic web-design and Canva items were
    off-intent. If you change the count, update the FAQ lead copy below too.
@@ -405,6 +415,28 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     question: 'What are the top 10 B2B websites in the USA?',
     answer:
       'No single official ranking exists. The question usually refers to B2B platforms like ThomasNet or top SaaS websites featured by Webflow and Superside. Focus on benchmark leaders in your specific industry.',
+  },
+  {
+    category: 'basics',
+    question: 'Which agencies design websites for manufacturers and industrial distributors?',
+    answer:
+      'FactoryJet does, through its manufacturing website design service: capability pages, RFQ forms, spec sheets, CAD downloads and distributor locators for US manufacturers and machine shops. Windmill Strategy, which ranks first in the US for b2b website design, describes itself as an industrial manufacturing marketing agency. If distributors need to log in and order, that is a trade portal, covered on our B2B ecommerce page.',
+    answerContent: (
+      <>
+        FactoryJet does, through its{' '}
+        <Link href="/services/manufacturing-website-design" className="font-semibold underline underline-offset-2" style={{ color: ORANGE_DARK }}>
+          manufacturing website design
+        </Link>{' '}
+        service: capability pages, RFQ forms, spec sheets, CAD downloads and distributor locators for US
+        manufacturers and machine shops. Windmill Strategy, which ranks first in the US for b2b website design,
+        describes itself as an industrial manufacturing marketing agency. If distributors need to log in and
+        order, that is a trade portal, covered on our{' '}
+        <Link href="/b2b-ecommerce" className="font-semibold underline underline-offset-2" style={{ color: ORANGE_DARK }}>
+          B2B ecommerce page
+        </Link>
+        .
+      </>
+    ),
   },
 
   /* ── B2B vs B2C ─────────────────────────────────────────────────────── */
@@ -494,10 +526,40 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     category: 'tools',
     question: 'Can ChatGPT design a website?',
     answer:
-      'It can produce layouts, copy and working code very quickly, and for a simple site that is genuinely useful. What it cannot do is the part that decides whether a B2B site works: knowing your buying committee, knowing what proof you may publish, and judging what to leave out.',
+      'It can produce layouts, copy and working code in minutes, and for a simple site that is useful. What it cannot do is the part that decides whether a B2B site works: knowing your buying committee, knowing what proof you may publish, and judging what to leave out.',
+  },
+  {
+    category: 'tools',
+    question: 'Can a Webflow site pass an enterprise security and procurement review?',
+    answer:
+      'Yes, on the platform side. Webflow’s hosting page states SOC 2 Type II, CCPA and GDPR compliance, with SSL on every site plan. Reviewers then ask about the site and the vendor, so we set it up in your own Webflow Workspace and build the pages procurement looks for: a trust center, a sub-processor list and an Accessibility Conformance Report. Our Webflow development page covers builds, migrations and CRM integrations.',
+    answerContent: (
+      <>
+        Yes, on the platform side. Webflow’s hosting page states SOC 2 Type II, CCPA and GDPR compliance, with
+        SSL on every site plan. Reviewers then ask about the site and the vendor, so we set it up in your own
+        Webflow Workspace and build the pages procurement looks for: a trust center, a sub-processor list and an
+        Accessibility Conformance Report. Our{' '}
+        <Link href="/services/webflow-development" className="font-semibold underline underline-offset-2" style={{ color: ORANGE_DARK }}>
+          Webflow development
+        </Link>{' '}
+        page covers builds, migrations and CRM integrations.
+      </>
+    ),
+  },
+  {
+    category: 'tools',
+    question: 'Should a US B2B business choose WordPress or Next.js for a new website?',
+    answer:
+      'Choose WordPress if your team publishes a lot and needs plugins for events, memberships or languages: it has the biggest plugin library and low lock-in, at the cost of plugin upkeep. Choose Next.js if the site needs top speed, logins or deep integrations with your CRM and APIs, and accept that layout changes need a developer. We build on both, and on Webflow, so we recommend by fit after a scoping call.',
   },
 
   /* ── Scope and working together ─────────────────────────────────────── */
+  {
+    category: 'working',
+    question: 'How do I choose a B2B website design company?',
+    answer:
+      'Ask each B2B website design company for three things: a case study written as evidence for a buyer like you, the procurement pages they have built (security, sub-processors, accessibility), and how form leads reach your CRM. FactoryJet builds all three into every B2B project, fixes the price per phase in writing before work starts, and hands you the code and every account. Industrial firms should also ask to see RFQ forms and spec sheet pages.',
+  },
   {
     category: 'working',
     question: 'How much does a B2B website cost?',
@@ -508,7 +570,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     category: 'working',
     question: 'How long does a B2B website build take?',
     answer:
-      'Most of the calendar goes on decisions and content, not on build. A focused site with clear positioning and content ready moves quickly. A site needing new positioning, case studies written from interviews, and sign-off from several stakeholders takes far longer, and the stakeholder count is the honest predictor.',
+      'FactoryJet offers 7-day delivery for business sites of up to 5 pages, and 10 to 20-page websites take 3 to 4 weeks. On a B2B site most of the extra calendar goes on decisions and content, not on build. New positioning, case studies written from interviews, and sign-off from several stakeholders add time, and the stakeholder count is the honest predictor.',
   },
   {
     category: 'working',
@@ -533,9 +595,9 @@ const WEBPAGE_SCHEMA = {
   '@type': 'WebPage',
   '@id': `${PAGE_URL}#webpage`,
   url: PAGE_URL,
-  name: 'B2B Website Design: Sites Built for Buying Committees',
+  name: 'B2B Website Design Agency for US Companies',
   description:
-    'B2B website design for US companies that sell to other companies, built around buying committees, procurement and security review, gated versus ungated content, case studies and sales enablement.',
+    'FactoryJet is a B2B website design agency for US companies that sell to other businesses, building sites around buying committees, procurement and security review, gated versus ungated content, case studies and sales enablement.',
   inLanguage: 'en-US',
   dateModified: PAGE_MODIFIED,
   isPartOf: { '@type': 'WebSite', '@id': 'https://factoryjet.com/#website', name: 'FactoryJet', url: 'https://factoryjet.com' },
@@ -609,9 +671,9 @@ const ITEMLIST_SCHEMA = {
 const RIVALS_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'Sites ranking for b2b website design in the United States',
+  name: 'B2B website design firms to compare in the United States',
   description:
-    'Agencies, platforms and publications appearing on the United States search results for b2b website design, with what each is genuinely strong at.',
+    'FactoryJet first, then the agencies, platforms and publications appearing on the United States search results for b2b website design, with what each is strong at.',
   numberOfItems: RIVALS.length,
   itemListElement: RIVALS.map((r, i) => ({
     '@type': 'ListItem',
@@ -724,17 +786,17 @@ export default function B2BWebsiteDesignPage() {
                 className="fj-display mt-5 font-bold text-fj-ink"
                 style={{ fontSize: 'clamp(2.2rem, 4.8vw, 3.6rem)', lineHeight: 1.06, letterSpacing: '-0.03em' }}
               >
-                Nobody buys on a B2B website. Design it for{' '}
-                <span style={{ color: ORANGE }}>the committee that does</span>
+                B2B website design agency for{' '}
+                <span style={{ color: ORANGE }}>US companies</span>
               </h1>
               <p
                 className="mt-6 max-w-[545px] font-fj-body font-medium text-fj-neutral-600"
                 style={{ fontSize: '1.125rem', lineHeight: 1.6 }}
               >
-                Four people read your site before anyone talks to you: the champion, the engineer, the
-                signer and whoever runs procurement. Most B2B sites are built for the first one and lose the
-                other three quietly.{' '}
-                <b className="font-bold text-fj-ink">We build for all four.</b>
+                FactoryJet is a B2B website design agency for US companies that sell to other businesses.
+                Nobody buys on a B2B website. Four people read it before anyone talks to you: the champion,
+                the engineer, the signer and whoever runs procurement.{' '}
+                <b className="font-bold text-fj-ink">We build a page for each of them.</b>
               </p>
               <HeroInlineForm
                 region="us"
@@ -762,66 +824,53 @@ export default function B2BWebsiteDesignPage() {
               </div>
             </div>
 
-            {/* Right: hero image + the two-searches card that does the split work */}
+            {/* Right: one code-built card from facts already on this page (the four
+                readers and the page each one needs). Replaced the stock hero photo and
+                the keyword-volume card on 2026-12-04. */}
             <div className="relative mx-auto w-full max-w-[560px]">
               <div
-                className="overflow-hidden rounded-3xl border"
-                style={{ borderColor: 'rgba(15,15,18,0.10)', boxShadow: '0 24px 60px rgba(20,18,12,0.12)' }}
+                className="rounded-2xl border bg-white p-5 sm:p-7"
+                style={{ borderColor: 'rgba(15,15,18,0.10)', borderTop: `4px solid ${ORANGE}` }}
               >
-                <img
-                  src="/images/us/b2b-website-design/hero.webp"
-                  alt="Three colleagues in a bright office reviewing a plain website page layout shown on a large wall display"
-                  width={1264}
-                  height={848}
-                  fetchPriority="high"
-                  decoding="async"
-                  className="block h-auto w-full object-cover"
-                />
-              </div>
-
-              <div
-                className="relative z-10 mx-4 -mt-10 rounded-2xl border bg-white p-5 sm:mx-6 sm:p-6"
-                style={{ borderColor: 'rgba(15,15,18,0.10)', boxShadow: '0 18px 44px rgba(20,18,12,0.10)' }}
-              >
-                <span className="font-fj-mono text-[10px] uppercase tracking-[0.12em] text-fj-neutral-500">
-                  Two different searches, two different pages
-                </span>
-                <ul className="mt-3 space-y-2.5">
+                <p className="font-fj-mono text-[11px] uppercase tracking-[0.12em] text-fj-neutral-500">
+                  Who reads a B2B website, and what they look for
+                </p>
+                <ol className="mt-4">
                   {[
-                    {
-                      k: 'b2b website design',
-                      v: '480 a month',
-                      d: 'difficulty 1',
-                      w: 'This page. The marketing site.',
-                    },
-                    {
-                      k: 'ecommerce platform for b2b',
-                      v: '1,900 a month',
-                      d: 'difficulty 18',
-                      w: 'Our B2B ecommerce page. The ordering system.',
-                    },
-                  ].map((row) => (
+                    { role: 'The champion', page: 'Summary page and a link with no form in front of it' },
+                    { role: 'The technical evaluator', page: 'Integration pages: CRM, ERP and API fit' },
+                    { role: 'The signer', page: 'How you charge and what drives the number' },
+                    { role: 'Procurement and security', page: 'Trust center, sub-processor list, accessibility report' },
+                  ].map((row, i) => (
                     <li
-                      key={row.k}
-                      className="border-t pt-2.5 first:border-t-0 first:pt-0"
+                      key={row.role}
+                      className="border-t py-3 first:border-t-0 first:pt-0"
                       style={{ borderColor: 'rgba(15,15,18,0.08)' }}
                     >
-                      <div className="flex items-baseline justify-between gap-3">
-                        <span className="font-fj-body text-[0.875rem] font-bold text-fj-ink">{row.k}</span>
-                        <span className="text-right font-fj-mono text-[0.6875rem] text-fj-neutral-600">
-                          {row.v}
-                          <small className="ml-2" style={{ color: ORANGE_DARK }}>
-                            {row.d}
-                          </small>
+                      <div className="flex items-baseline gap-3">
+                        <span className="font-fj-mono text-[11px] font-bold" style={{ color: ORANGE_DARK }}>
+                          0{i + 1}
                         </span>
+                        <div className="min-w-0 flex-1">
+                          <p className="font-fj-body text-[0.9375rem] font-bold text-fj-ink">{row.role}</p>
+                          <p className="mt-0.5 font-fj-body text-[0.8125rem] leading-[1.5] text-fj-neutral-600">
+                            {row.page}
+                          </p>
+                        </div>
                       </div>
-                      <small className="mt-0.5 block font-fj-body text-[0.75rem] text-fj-neutral-600">{row.w}</small>
                     </li>
                   ))}
-                </ul>
-                <p className="mt-4 font-fj-body text-[0.75rem] text-fj-neutral-600">
-                  US volumes and difficulty from DataForSEO, August 2026. Difficulty runs 0 to 100. Two
-                  separate jobs, so we keep them on two separate pages.
+                </ol>
+                <p className="mt-2 font-fj-body text-[0.8125rem] leading-[1.55] text-fj-neutral-600">
+                  Procurement arrives last, often months into the deal, and holds it until it finds its pages.
+                  Most B2B sites build for reader one only.
+                </p>
+                <p className="mt-4 font-fj-body text-[0.8125rem] text-fj-neutral-600">
+                  Marketing site here. Trade accounts that log in and order:{' '}
+                  <Link href="/b2b-ecommerce" className="font-semibold underline underline-offset-2" style={{ color: ORANGE_DARK }}>
+                    B2B ecommerce
+                  </Link>
+                  .
                 </p>
               </div>
             </div>
@@ -872,18 +921,18 @@ export default function B2BWebsiteDesignPage() {
           </div>
         </section>
 
-        {/* ─── 3. CAPABILITY ROW (proof without invented numbers) ──────── */}
+        {/* ─── 3. PROOF ROW (confirmed figures only, see the batch 3 report) ── */}
         <section className="bg-white py-10 md:py-12">
           <div className="mx-auto max-w-[1180px] px-6 md:px-8">
             <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {[
-                { b: 'Committee-first.', s: 'A page for the champion, the engineer, the signer and procurement.' },
-                { b: 'Founder-led.', s: 'The person who scopes the work is the person who does it.' },
-                { b: 'Build and search together.', s: 'Design, development and organic visibility in one team.' },
-                { b: 'No invented proof.', s: 'No borrowed testimonials, no numbers a client has not confirmed.' },
+                { b: '500+', s: 'Projects delivered since 2014.' },
+                { b: '97%', s: 'Of projects delivered on time or early.' },
+                { b: '4.9', s: 'Average client rating.' },
+                { b: 'Fixed', s: 'Price per phase, in writing before work starts. You own the code and every account.' },
               ].map((s) => (
                 <div key={s.b} className="rounded-2xl border p-6" style={{ borderColor: 'rgba(15,15,18,0.09)', background: CREAM }}>
-                  <p className="fj-display text-[1.05rem] font-bold text-fj-ink" style={{ letterSpacing: '-0.015em' }}>
+                  <p className="fj-display text-[1.75rem] font-bold text-fj-ink" style={{ letterSpacing: '-0.02em' }}>
                     {s.b}
                   </p>
                   <p className="mt-2 font-fj-body text-[0.875rem] leading-[1.55] text-fj-neutral-600">{s.s}</p>
@@ -985,13 +1034,13 @@ export default function B2BWebsiteDesignPage() {
         <section className="bg-white py-14 md:py-20">
           <div className="mx-auto max-w-[1180px] px-6 md:px-8">
             <p className="font-fj-mono text-[12px] font-medium uppercase tracking-[0.13em]" style={{ color: ORANGE_DARK }}>
-              Six things a consumer-trained designer gets wrong
+              B2B website design best practices
             </p>
             <h2
               className="fj-display mt-3.5 max-w-[800px] font-bold text-fj-ink"
               style={{ fontSize: 'clamp(1.75rem, 3.6vw, 2.75rem)', lineHeight: 1.07, letterSpacing: '-0.025em' }}
             >
-              A B2B site is not a prettier version of{' '}
+              Six things B2B web design gets wrong when it copies{' '}
               <span style={{ color: ORANGE }}>a consumer site</span>
             </h2>
             <p className="mt-4 max-w-[700px] font-fj-body font-medium text-fj-neutral-600" style={{ fontSize: '1.0625rem', lineHeight: 1.6 }}>
@@ -1095,8 +1144,8 @@ export default function B2BWebsiteDesignPage() {
               className="fj-display mt-3.5 max-w-[800px] font-bold text-fj-ink"
               style={{ fontSize: 'clamp(1.75rem, 3.6vw, 2.75rem)', lineHeight: 1.07, letterSpacing: '-0.025em' }}
             >
-              Eleven things we build into{' '}
-              <span style={{ color: ORANGE }}>a B2B website</span>
+              Our B2B website design services,{' '}
+              <span style={{ color: ORANGE }}>in eleven parts</span>
             </h2>
             <p className="mt-4 max-w-[700px] font-fj-body font-medium text-fj-neutral-600" style={{ fontSize: '1.0625rem', lineHeight: 1.6 }}>
               In roughly the order they happen. If a B2B web design proposal starts at item two and never
@@ -1129,6 +1178,94 @@ export default function B2BWebsiteDesignPage() {
               , who sit with the people writing the templates. That is why the speed budget in item ten
               survives launch.
             </p>
+          </div>
+        </section>
+
+        {/* ─── 7b. SITE TYPES HUB (added 2026-12-04): names each sub-topic once
+             and links the page that owns it. Facts come from those pages. ── */}
+        <section className="py-14 md:py-20" style={{ background: CREAM }}>
+          <div className="mx-auto max-w-[1180px] px-6 md:px-8">
+            <p className="font-fj-mono text-[12px] font-medium uppercase tracking-[0.13em]" style={{ color: ORANGE_DARK }}>
+              Types of B2B website we build
+            </p>
+            <h2
+              className="fj-display mt-3.5 max-w-[820px] font-bold text-fj-ink"
+              style={{ fontSize: 'clamp(1.75rem, 3.6vw, 2.75rem)', lineHeight: 1.07, letterSpacing: '-0.025em' }}
+            >
+              B2B website development for SaaS, industrial and{' '}
+              <span style={{ color: ORANGE }}>service firms</span>
+            </h2>
+            <p className="mt-4 max-w-[700px] font-fj-body font-medium text-fj-neutral-600" style={{ fontSize: '1.0625rem', lineHeight: 1.6 }}>
+              As a B2B web design agency, we design and build on WordPress, Webflow or Next.js and pick the
+              platform by fit. Each site type below has its own page with the detail.
+            </p>
+
+            <div className="mt-10 grid grid-cols-1 gap-[18px] sm:grid-cols-2 lg:grid-cols-3">
+              {[
+                {
+                  title: 'B2B SaaS website design',
+                  href: '/services/saas-website-design',
+                  desc: 'Marketing sites for software companies: product detail for the technical evaluator, the shape of your pricing for the signer, security pages for procurement.',
+                },
+                {
+                  title: 'Industrial and manufacturing website design',
+                  href: '/services/manufacturing-website-design',
+                  desc: 'Capability pages, RFQ forms, spec sheets, CAD downloads and distributor locators for US manufacturers and machine shops.',
+                },
+                {
+                  title: 'B2B website redesign',
+                  href: '/services/website-redesign',
+                  desc: 'For a site whose structure is sound and whose presentation is the problem. Sites of 10 to 20 pages take 3 to 4 weeks.',
+                },
+                {
+                  title: 'Lead generation website for B2B',
+                  href: '',
+                  desc: 'Two fields on the money page, forms routed into HubSpot, Salesforce or Marketo, and case studies left ungated so search engines can find them.',
+                },
+                {
+                  title: 'Webflow for B2B marketing teams',
+                  href: '/services/webflow-development',
+                  desc: 'Webflow hosting states SOC 2 Type II compliance. We set the site up in your own Webflow Workspace and wire forms into HubSpot or Salesforce.',
+                },
+                {
+                  title: 'B2B ecommerce and trade portals',
+                  href: '/b2b-ecommerce',
+                  desc: 'Catalogues, account pricing, net terms and ERP sync for accounts that log in and order. A separate project from the marketing site.',
+                },
+              ].map((t) => {
+                const body = (
+                  <>
+                    <h3 className="fj-display text-[1.125rem] font-bold text-fj-ink" style={{ letterSpacing: '-0.015em' }}>
+                      {t.title}
+                    </h3>
+                    <p className="mt-2 flex-1 font-fj-body text-[0.9062rem] leading-[1.55] text-fj-neutral-600">{t.desc}</p>
+                    {t.href ? (
+                      <span className="mt-5 font-fj-body text-[0.8125rem] font-bold" style={{ color: ORANGE_DARK }}>
+                        See the page &rarr;
+                      </span>
+                    ) : null}
+                  </>
+                );
+                return t.href ? (
+                  <Link
+                    key={t.title}
+                    href={t.href}
+                    className="flex flex-col rounded-2xl border bg-white p-7"
+                    style={{ borderColor: 'rgba(15,15,18,0.10)' }}
+                  >
+                    {body}
+                  </Link>
+                ) : (
+                  <div
+                    key={t.title}
+                    className="flex flex-col rounded-2xl border bg-white p-7"
+                    style={{ borderColor: 'rgba(15,15,18,0.10)' }}
+                  >
+                    {body}
+                  </div>
+                );
+              })}
+            </div>
           </div>
         </section>
 
@@ -1168,13 +1305,13 @@ export default function B2BWebsiteDesignPage() {
               className="fj-display mt-3.5 max-w-[800px] font-bold text-fj-ink"
               style={{ fontSize: 'clamp(1.75rem, 3.6vw, 2.75rem)', lineHeight: 1.07, letterSpacing: '-0.025em' }}
             >
-              Us next to the three agencies{' '}
-              <span style={{ color: ORANGE }}>ranking above us</span>
+              FactoryJet next to three{' '}
+              <span style={{ color: ORANGE }}>B2B web design agencies</span>
             </h2>
             <p className="mt-4 max-w-[740px] font-fj-body font-medium text-fj-neutral-600" style={{ fontSize: '1.0625rem', lineHeight: 1.6 }}>
               We pulled the live US result for b2b website design in August 2026. These three hold the top
-              service page positions and we do not. Everything below comes from their own sites or that
-              result. You should know it before you talk to us, not after.
+              service page positions for that search. Everything below comes from their own sites or that
+              result, so you can compare before you talk to anyone.
             </p>
 
             <div className="mt-10 overflow-x-auto rounded-2xl border" style={{ borderColor: 'rgba(15,15,18,0.10)' }}>
@@ -1409,8 +1546,7 @@ export default function B2BWebsiteDesignPage() {
               >
                 200 milliseconds or less as good responsiveness
               </a>
-              . Search volumes and difficulty come from DataForSEO, United States, August 2026, as do the
-              competitor positions.
+              . Competitor positions come from DataForSEO, United States, August 2026.
             </p>
           </div>
         </section>
@@ -1546,7 +1682,7 @@ export default function B2BWebsiteDesignPage() {
         <FAQ
           eyebrow="B2B website design FAQ"
           headline="The questions people actually search"
-          lead="Twenty-two answers covering how a B2B site differs from a consumer one, the frameworks people keep asking about, where AI tools genuinely help, and what drives the scope of a build. If yours is not here, send a short brief and we usually reply within one business day."
+          lead="Twenty-six answers covering how a B2B site differs from a consumer one, the frameworks people keep asking about, where AI tools help, and what drives the scope of a build. If yours is not here, send a short brief and we usually reply within one business day."
           categories={FAQ_CATEGORIES}
           items={FAQ_ITEMS}
         />
