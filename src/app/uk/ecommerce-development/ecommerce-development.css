@@ -532,3 +532,27 @@
   margin: 0;
   padding: 0;
 }
+
+/* ─── Hero build-plan card (2026-12-04) ─── */
+.uk-ecomdev .bp-card {padding:24px 24px 22px}
+.uk-ecomdev .bp-rows {margin-top:10px}
+.uk-ecomdev .bp-row {padding:13px 0;border-bottom:1px solid var(--n200)}
+.uk-ecomdev .bp-row-top {display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
+.uk-ecomdev .bp-label {font-size:15px;font-weight:600;color:var(--ink);line-height:1.35}
+.uk-ecomdev .bp-detail {font-size:13px;color:var(--n600);margin-top:2px;line-height:1.45}
+.uk-ecomdev .bp-weeks {flex-shrink:0;font-family:var(--fd);font-weight:800;font-size:16px;letter-spacing:-0.02em;color:#B23E13;font-variant-numeric:tabular-nums;white-space:nowrap}
+.uk-ecomdev .bp-track {position:relative;display:block;height:5px;margin-top:9px;border-radius:999px;background:var(--n100)}
+.uk-ecomdev .bp-fill {position:absolute;top:0;bottom:0;border-radius:999px;background:var(--orange2)}
+.uk-ecomdev .bp-scale {display:flex;justify-content:space-between;margin-top:8px;font-family:var(--fm);font-size:11px;color:var(--n600);font-variant-numeric:tabular-nums}
+.uk-ecomdev .bp-facts {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px;padding-top:16px;border-top:1px solid var(--n200)}
+.uk-ecomdev .bp-facts li {display:flex;flex-direction:column;gap:3px;min-width:0}
+.uk-ecomdev .bp-fact-v {font-family:var(--fd);font-weight:800;font-size:22px;letter-spacing:-0.02em;color:var(--ink);font-variant-numeric:tabular-nums}
+.uk-ecomdev .bp-fact-t {font-size:12px;line-height:1.4;color:var(--n600)}
+.uk-ecomdev .bp-foot {margin-top:16px;font-size:13px;line-height:1.55;color:var(--n600)}
+@media(max-width:480px) {
+  .uk-ecomdev .bp-card {padding:20px 18px}
+  .uk-ecomdev .bp-fact-v {font-size:19px}
+}
+/* Grid items default to min-width:auto, so a wide table card (min-width 560px) pushed the
+   timelines section past a 390px screen. Let columns shrink; the table card scrolls itself. */
+.uk-ecomdev .col-6040 > * {min-width:0}

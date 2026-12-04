@@ -28,7 +28,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
       FAQ renders. Never add a second list of questions. */
 
 const CANONICAL = 'https://factoryjet.com/uk/shopify-xero-integration';
-const UPDATED = '2026-11-30';
+const UPDATED = '2026-12-04';
 const READ_ON = '11 October 2026';
 /* Re-read on 2026-11-30: Xero App Store listing (price, rating, connect steps),
    Xero UK Shopify page, Xero UK pricing, Amaka pricing, A2X pricing, the Link
@@ -37,14 +37,19 @@ const READ_ON = '11 October 2026';
    on taxes. Amaka and A2X ratings were not readable that day and keep their
    11 October 2026 date. */
 const READ_ON_NOV = '30 November 2026';
+/* Re-read on 2026-12-04: the Xero App Store listings for Shopify by Xero and
+   Link My Books, A2X's Shopify pricing and Shopify-and-Xero pages, and the
+   Shopify App Store listing named Xero. Used by the two high-volume FAQs, the
+   cost FAQ and the connector cards. */
+const READ_ON_DEC = '4 December 2026';
 /* The bundles, discounts, stock and Cin7 Core / Unleashed facts were read on
    the makers' own pages on 2026-10-21 (Xero Developer and Cin7 Core help in a
    real browser, because they do not render for a plain fetch). */
 const READ_ON_STOCK = '21 October 2026';
-const TITLE = 'Shopify Xero Integration UK: Apps Compared, Set Up Right | FactoryJet';
-const H1 = 'Shopify Xero Integration for UK Sellers';
+const TITLE = 'Shopify Xero Integration UK: Apps or Custom | FactoryJet';
+const H1 = 'Shopify Xero integration for UK stores';
 const DESCRIPTION =
-  'Connect Shopify to Xero in five steps. Xero’s free app vs A2X, Link My Books and Amaka, VAT and payout matching, and when a custom link is worth it.';
+  'Shopify Xero integration for UK stores: Xero’s free app, A2X, Link My Books or a custom link, with VAT and payouts matched. Fixed price in writing first.';
 const IMG = '/images/uk/shopify-xero-integration';
 
 /* Design values, copied from ../ai-agents/ai-agents.css so inline styles stay
@@ -162,7 +167,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'basics',
     question: 'How do I connect Shopify to Xero?',
     answer:
-      'Xero’s instructions are short: log in to Xero, go to the Xero App Store, search for the Shopify integration by Xero and select Get this app. The decisions before that click matter more. Agree with your accountant whether sales post as daily summaries or single orders, which Xero accounts take sales, refunds, shipping and fees, and which Xero tax rate each Shopify tax maps to. Then connect, import a short period and check it against one real payout.',
+      'To link Shopify to Xero, follow Xero’s short instructions: log in to Xero, go to the Xero App Store, search for the Shopify integration by Xero and select Get this app. The decisions before that click matter more. Agree with your accountant whether sales post as daily summaries or single orders, which Xero accounts take sales, refunds, shipping and fees, and which Xero tax rate each Shopify tax maps to. Then connect, import a short period and check it against one real payout.',
   },
   {
     category: 'basics',
@@ -172,9 +177,9 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   },
   {
     category: 'basics',
-    question: 'What is the best accounting software to use with Shopify?',
+    question: 'What is the best accounting software for Shopify?',
     answer:
-      'For a UK store, the test is not a brand name. Pick software that HMRC lists as compatible with Making Tax Digital, and connect it to Shopify by a digital link such as an API. Xero, QuickBooks and Sage all connect to Shopify through apps. Xero’s UK plans listed £18 to £70 a month before VAT on 30 November 2026, with multiple currencies only on the two top plans. HMRC’s own software list on GOV.UK is the final word on compatibility. If your accountant already works in one package, that usually settles it.',
+      'For a UK store, the test is not a brand name. Pick software that HMRC lists as compatible with Making Tax Digital, and connect it to Shopify by a digital link such as an API. Shopify and accounting software such as Xero, QuickBooks and Sage connect through apps. Xero’s UK plans listed £18 to £70 a month before VAT on 30 November 2026, with multiple currencies only on the two top plans. HMRC’s own software list on GOV.UK is the final word on compatibility. If your accountant already works in one package, that usually settles it.',
   },
   {
     category: 'basics',
@@ -186,7 +191,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'basics',
     question: 'We use Sage 50. Should we connect Shopify to it or move to Xero?',
     answer:
-      'The posting questions do not change with the accounts package: sales split by VAT rate, refunds as credits, fees on their own line and payouts matched to the bank. If you are moving to Xero anyway, Xero’s UK switch page says its partner Movemybooks converts up to 24 months of Sage accounts for free, with extra years at £60 plus VAT each (read on 21 October 2026). Agree a cut-over date with your accountant so no Shopify sale posts to both systems.',
+      'A Sage 50 Shopify integration asks the same posting questions as a Xero one: sales split by VAT rate, refunds as credits, fees on their own line and payouts matched to the bank. If you are moving to Xero anyway, Xero’s UK switch page says its partner Movemybooks converts up to 24 months of Sage accounts for free, with extra years at £60 plus VAT each (read on 21 October 2026). Agree a cut-over date with your accountant so no Shopify sale posts to both systems.',
   },
   // Connector apps
   {
@@ -197,9 +202,21 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   },
   {
     category: 'apps',
+    question: 'Is the free Xero Shopify integration good enough for a UK store, or do I need a paid connector like A2X?',
+    answer:
+      'Yes, the free one is enough for a single UK store paid in pounds with simple VAT. Xero’s App Store listing says it is free on all Xero plans, syncs sales, payouts, fees and taxes, and brings in up to 90 days of history. A paid Xero Shopify connector earns its fee when you need more: A2X posts one entry per Shopify payout, splits UK from non-UK sales and lists 12 months of history on its Professional plan. Read on 4 December 2026. Test the free app on one real payout first.',
+  },
+  {
+    category: 'apps',
+    question: 'What’s the best way to connect Shopify to Xero for a UK store with thousands of orders a month?',
+    answer:
+      'Post summaries, never one invoice per order. The best way to integrate Shopify and Xero at that volume is a daily or per-payout summary split by VAT rate. Xero’s listing tells high-volume stores to choose its daily summary, and Xero says it is designed for up to 5,000 sales invoices a month. On 4 December 2026 Link My Books listed £263 a month for 30,000 orders on the Xero App Store, and A2X listed plans up to 250,000 orders a month, priced in US dollars. A custom link keeps order detail in a database you own.',
+  },
+  {
+    category: 'apps',
     question: 'How much does a Shopify Xero integration cost?',
     answer:
-      'List prices read on 30 November 2026: Xero’s own integration is free on all Xero plans. Amaka is free up to 60 orders a month, then US$18 a month billed annually up to 500 orders. Link My Books’ Xero App Store listing runs from £26 a month at 500 orders to £103 at 10,000, before tax. A2X starts at US$29 a month for up to 200 orders. For a custom link, FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo on your own data before you sign.',
+      'List prices read on 4 December 2026: Xero’s own integration is free on all Xero plans. Link My Books’ Xero App Store listing runs from £26 a month at 500 orders to £103 at 10,000 and £263 at 30,000, billed monthly. A2X starts at US$29 a month for up to 200 orders. Amaka, read on 30 November 2026, is free up to 60 orders a month, then US$18 a month billed annually up to 500 orders. For a custom link, FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo on your own data before you sign.',
   },
   {
     category: 'apps',
@@ -339,13 +356,13 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     category: 'custom',
     question: 'Can you connect WooCommerce to Xero as well?',
     answer:
-      'Yes. The same questions apply to WooCommerce: sales split by VAT rate, refunds as credits, gateway fees on their own line and payouts matched to the bank. Link My Books lists WooCommerce as a sales channel and Amaka’s Xero App Store entry names WooCommerce too. Where an app does not fit, for example trade pricing or stock led from another system, FactoryJet builds a custom WooCommerce to Xero link.',
+      'Yes. The same questions apply to WooCommerce: sales split by VAT rate, refunds as credits, gateway fees on their own line and payouts matched to the bank. Link My Books lists WooCommerce as a sales channel and Amaka’s Xero App Store entry names WooCommerce too. Where an app does not fit, for example trade pricing or a WooCommerce Xero inventory sync led from another system, FactoryJet builds a custom WooCommerce to Xero link.',
   },
   {
     category: 'custom',
-    question: 'When is a custom Shopify Xero link worth it?',
+    question: 'Should our UK business use an integration app or custom Shopify Xero sync?',
     answer:
-      'When the rule belongs to your business and no app has a setting for it. The usual cases: stock or prices led from Xero, a warehouse system or an ERP; wholesale orders that need named invoices with payment terms and a paid status sent back to the store; several stores or several sets of books; sales split by channel or region for management accounts; or another system in the chain, such as EDI orders or a HubSpot CRM.',
+      'Use an app unless the rule belongs to your business and no app has a setting for it. Then a custom sync is worth it. The usual cases: stock or prices led from Xero, a warehouse system or an ERP; wholesale orders that need named invoices with payment terms and a paid status sent back to the store; several stores or several sets of books; sales split by channel or region for management accounts; or another system in the chain, such as EDI orders or a HubSpot CRM.',
   },
   // Working with us
   {
@@ -440,11 +457,11 @@ const CONNECTORS: { name: string; maker: string; price: string; rating: string; 
     name: 'Shopify integration by Xero',
     maker: 'Xero',
     price: 'Free on all Xero plans',
-    rating: '4.71 out of 5 from 83 reviews, read on 30 November 2026',
+    rating: '4.71 out of 5 from 83 reviews, read on 4 December 2026',
     says: 'Sends sales, payouts, fees and taxes from Shopify into Xero, as a daily summary or one transaction per sale. Covers the online store and Shopify POS, and syncs up to 90 days of history. Xero says it has partnered with Amaka to help with set-up.',
     suits: 'One UK store that wants sales, fees and payouts in the books at no extra charge.',
     sources: ['xeroApp', 'xeroShopify'],
-    on: '11 October and 30 November 2026',
+    on: '11 October, 30 November and 4 December 2026',
   },
   {
     name: 'Amaka',
@@ -459,22 +476,22 @@ const CONNECTORS: { name: string; maker: string; price: string; rating: string; 
   {
     name: 'Link My Books',
     maker: 'Link My Books',
-    price: '£26 a month at 500 orders, £35 at 1,000, £58 at 5,000 and £103 at 10,000, billed monthly before tax, as shown on its Xero App Store listing',
-    rating: '4.99 out of 5 from 613 reviews, read on 30 November 2026',
+    price: '£26 a month at 500 orders, £35 at 1,000, £58 at 5,000, £103 at 10,000, £172 at 20,000 and £263 at 30,000, billed monthly, as shown on its Xero App Store listing',
+    rating: '4.99 out of 5 from 613 reviews, read on 4 December 2026',
     says: 'One summary invoice for each Shopify Payments payout, breaking down sales, refunds, fees and VAT, which it says matches the deposit in your bank. Groups products by standard, reduced and zero VAT rates, and says it needs read-only access to your store.',
     suits: 'UK sellers with mixed VAT rates who want payout summaries and a price in pounds.',
     sources: ['lmbShopifyXero', 'lmbXeroApp'],
-    on: '11 October and 30 November 2026',
+    on: '11 October, 30 November and 4 December 2026',
   },
   {
     name: 'A2X',
     maker: 'A2X',
-    price: 'US$29 a month up to 200 orders, US$49 up to 500, US$85 up to 2,000 and US$125 up to 5,000',
+    price: 'US$29 a month up to 200 orders, US$49 up to 500, US$85 up to 2,000 and US$125 up to 5,000, with Premium plans listed up to 250,000 orders a month',
     rating: '4.96 out of 5 from 942 reviews, read on 11 October 2026',
     says: 'One entry in Xero each time Shopify pays out. Says it separates 20% VAT and zero-rated products, splits UK sales from non-UK sales, and can post a cost of goods sold entry.',
     suits: 'Stores that sell outside the UK as well as in it, often working with an accountant.',
     sources: ['a2xShopifyXero', 'a2xPricing'],
-    on: '11 October and 30 November 2026',
+    on: '11 October, 30 November and 4 December 2026',
   },
 ];
 
@@ -492,8 +509,8 @@ const COMPARE: { feat: string; xero: string; amaka: string; lmb: string; a2x: st
     feat: 'List price',
     xero: 'Free on all Xero plans',
     amaka: 'Free, US$18 or US$49 a month, billed annually',
-    lmb: '£26 to £103 a month before tax, 500 to 10,000 orders',
-    a2x: 'US$29 to US$125 a month, up to 5,000 orders',
+    lmb: '£26 to £263 a month, 500 to 30,000 orders',
+    a2x: 'From US$29 a month at 200 orders, plans up to 250,000 orders',
     fj: 'Fixed price, quoted in writing after a scoping call',
   },
   {
@@ -629,14 +646,14 @@ export const metadata: Metadata = {
   alternates: { canonical: CANONICAL, languages: twinAlternates['shopify-xero-integration'] },
   openGraph: {
     title: TITLE,
-    description:
-      'How UK sellers connect Shopify to Xero: VAT by rate, refunds, fees and payouts matched to the bank line. Four connector apps with list prices, and when a custom link is the better job.',
+    description: DESCRIPTION,
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_GB',
     type: 'website',
     images: [{ url: `${IMG}/shopify-xero-og.webp`, width: 1200, height: 630, alt: 'A woman in a navy apron carries three plain cardboard parcels across a bright workroom towards an open door' }],
   },
+  twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION, images: [`${IMG}/shopify-xero-og.webp`] },
   robots: { index: true, follow: true },
 };
 
@@ -683,9 +700,9 @@ export default function ShopifyXeroIntegrationUKPage() {
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  A Shopify Xero integration puts every sale, refund, fee and payout from your store in your books,
-                  with VAT split out. Xero and Shopify connect through Xero’s free app or a paid connector app.
-                  FactoryJet sets this up for UK sellers: we agree with your accountant how each line should post,
+                  FactoryJet is a Shopify Xero integration company for UK stores. The link puts every sale, refund,
+                  fee and payout from Shopify in your books, with VAT split out. Xero and Shopify connect through
+                  Xero’s free app or a paid connector app. We agree with your accountant how each line should post,
                   set up the app that fits, and build a custom link when no app can follow your rules. You get a
                   fixed quote in writing, and you own what we build.
                 </p>
@@ -693,7 +710,7 @@ export default function ShopifyXeroIntegrationUKPage() {
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
                   <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
-                  <div className="upd">Last updated<br />{READ_ON_NOV}</div>
+                  <div className="upd">Last updated<br />{READ_ON_DEC}</div>
                 </div>
 
                 <div className={styles.heroForm} style={{ maxWidth: 560 }}>
@@ -708,19 +725,19 @@ export default function ShopifyXeroIntegrationUKPage() {
                   <span className="eyebrow">What reaches Xero for each payout</span>
                   <div className="scorecard-row">
                     <div><div className="scorecard-metric">Sales, split by VAT rate</div><div className="scorecard-note">standard, reduced and zero</div></div>
-                    <div className="scorecard-val" style={{ fontSize: 15 }}>20 / 5 / 0</div>
+                    <div className="scorecard-val" style={{ fontSize: 15 }}>20% / 5% / 0%</div>
                   </div>
                   <div className="scorecard-row">
-                    <div><div className="scorecard-metric">Refunds as credits</div><div className="scorecard-note">same rate as the original sale</div></div>
-                    <div className="scorecard-val" style={{ fontSize: 15 }}>Credited</div>
+                    <div><div className="scorecard-metric">Refunds as credits</div><div className="scorecard-note">same VAT rate, taken from the next payout</div></div>
+                    <div className="scorecard-val" style={{ fontSize: 15 }}>Next payout</div>
                   </div>
                   <div className="scorecard-row">
-                    <div><div className="scorecard-metric">Shopify fees on their own line</div><div className="scorecard-note">tax rate chosen by your accountant</div></div>
-                    <div className="scorecard-val" style={{ fontSize: 15 }}>Separate</div>
+                    <div><div className="scorecard-metric">Shopify fees on their own line</div><div className="scorecard-note">Shopify lists a 0% reverse charge in the UK</div></div>
+                    <div className="scorecard-val" style={{ fontSize: 15 }}>0% rate</div>
                   </div>
                   <div className="scorecard-row">
-                    <div><div className="scorecard-metric">Payout equals the bank line</div><div className="scorecard-note">through a clearing account</div></div>
-                    <div className="scorecard-val" style={{ color: T.green, fontSize: 15 }}>Matched</div>
+                    <div><div className="scorecard-metric">Payout equals the bank line</div><div className="scorecard-note">one transfer out of a clearing account</div></div>
+                    <div className="scorecard-val" style={{ color: T.green, fontSize: 15 }}>1 bank line</div>
                   </div>
                 </div>
               </div>
@@ -744,7 +761,7 @@ export default function ShopifyXeroIntegrationUKPage() {
 
             <div className="mt-12" style={{ maxWidth: 820 }} id="connect-shopify-to-xero">
               <span className="eyebrow">Set-up</span>
-              <h2>How to connect Shopify to Xero in five steps</h2>
+              <h2>How to integrate Shopify with Xero in five steps</h2>
               <p className="lead mt-4" data-speakable="true">
                 To connect Shopify to Xero, open the Xero App Store, find the Shopify integration by Xero, select
                 Get this app, log in to Xero and approve the link to your Shopify store. Then choose daily summaries
@@ -789,9 +806,9 @@ export default function ShopifyXeroIntegrationUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 780 }}>
               <span className="eyebrow">The apps</span>
-              <h2>Shopify Xero apps compared: Xero, A2X, Link My Books and Amaka</h2>
+              <h2>Xero for Shopify apps compared: Xero’s own app, A2X, Link My Books and Amaka</h2>
               <p className="lead mt-4" data-speakable="true">
-                Which Shopify Xero app is best depends on volume, VAT and currency. Xero’s own integration is free
+                Which Xero Shopify app is best depends on volume, VAT and currency. Xero’s own integration is free
                 and suits a low-volume store paid in pounds. Link My Books suits UK sellers on several channels
                 with mixed VAT rates. A2X suits payout-level settlements with UK and non-UK sales split. Amaka has a
                 free tier for small stores. A custom link covers rules no app has a setting for.
@@ -818,7 +835,7 @@ export default function ShopifyXeroIntegrationUKPage() {
               ))}
             </ul>
 
-            <h3 className="mt-12" style={{ maxWidth: 820 }}>Xero’s own integration, three connector apps and a custom link, side by side</h3>
+            <h3 className="mt-12" style={{ maxWidth: 820 }}>Xero Shopify integration cost and features: Xero’s own app, three connectors and a custom link</h3>
             <div className={`card mt-6 ${styles.tableBox}`} tabIndex={0} role="region" aria-label="Comparison table" style={{ padding: 0, overflowX: 'auto' }}><table className="cmp-table" style={{ minWidth: 980 }} data-columns={6}>
                 <thead>
                   <tr>
@@ -845,14 +862,14 @@ export default function ShopifyXeroIntegrationUKPage() {
               </table>
             </div>
             <p style={srcNote}>
-              List prices were re-read on {READ_ON_NOV}: Xero, Amaka and A2X on their own pages, and Link My
-              Books on its Xero App Store listing, because its own price calculator did not load for us that
-              day. Feature and history rows were read on {READ_ON}. Prices change, so read the linked page before
+              List prices were re-read on {READ_ON_DEC}: Xero and A2X on their own pages, and Link My Books on
+              its Xero App Store listing, because its own price calculator did not load for us on {READ_ON_NOV}.
+              Amaka was last re-read on {READ_ON_NOV}. Feature and history rows were read on {READ_ON}. Prices change, so read the linked page before
               you act on one. A2X and Amaka list their prices in US dollars.
             </p>
             <p className="mt-6" style={{ maxWidth: 780 }}>
-              One thing we saw while reading. On {READ_ON} the listing named Xero on the Shopify App Store read
-              ‘This app is not currently available on the Shopify App Store’. Xero’s own page tells you to start
+              One thing we saw while reading. On {READ_ON}, and again on {READ_ON_DEC}, the listing named Xero on the Shopify App
+              Store read ‘This app is not currently available on the Shopify App Store’. Xero’s own page tells you to start
               from the Xero App Store, so that is the place to look.
             </p>
             <Sources ids={['xeroAppSearch', 'shopifyAppXero', 'xeroShopify']} />
@@ -885,7 +902,7 @@ export default function ShopifyXeroIntegrationUKPage() {
             <div className="col-6040">
               <div>
                 <span className="eyebrow">Start with owners</span>
-                <h2>What syncs between Shopify and Xero, and which side owns each record</h2>
+                <h2>What syncs when you connect Shopify with Xero, and which side owns each record</h2>
                 <p className="lead mt-4" style={{ maxWidth: 560 }} data-speakable="true">
                   Sales in Shopify carry through to Xero as a daily summary invoice or one invoice per order,
                   depending on your settings. Payments post against a Shopify clearing account, and each payout
@@ -1078,7 +1095,7 @@ export default function ShopifyXeroIntegrationUKPage() {
             <div className="col-6040">
               <div>
                 <span className="eyebrow">Euros, dollars and pounds</span>
-                <h2>Selling in more than one currency: two plan limits to check first</h2>
+                <h2>Multi-currency payouts: two plan limits to check in Shopify and Xero</h2>
                 <div className="stack mt-6">
                   <p>
                     <b>Shopify.</b> Its help centre says stores on the Basic, Grow and Shopify plans can sell in
@@ -1207,9 +1224,10 @@ export default function ShopifyXeroIntegrationUKPage() {
                 the account and VAT rate your accountant chooses.
               </p>
 
-              <h3 className="mt-6">Xero Shopify inventory: how stock sync works when Xero has no stock webhook</h3>
+              <h3 className="mt-6">Shopify Xero inventory sync: how it works when Xero has no stock webhook</h3>
               <p>
-                Xero&rsquo;s webhooks cover contacts, credit notes, invoices, overpayments, prepayments and App
+                Xero Shopify inventory updates run on a timer, because Xero&rsquo;s webhooks cover contacts, credit
+                notes, invoices, overpayments, prepayments and App
                 Store subscriptions. There is no event for items or stock levels. A link that sends Xero stock to
                 Shopify therefore checks Xero on a timer, and can also re-read the items on any invoice the invoice
                 webhook reports. The timer sits inside Xero&rsquo;s API limits: 60 calls a minute and, on the
@@ -1329,8 +1347,6 @@ export default function ShopifyXeroIntegrationUKPage() {
               <a href="/uk/erp-ai-agents" style={inlineLink}>AI agents that draft bills and orders inside Xero</a>,
               and for other repeat back-office work, see{' '}
               <a href="/uk/ai-automation" style={inlineLink}>AI automation in the UK</a>.
-              If your books are in QuickBooks, see{' '}
-              <a href="/services/shopify-quickbooks-integration" style={inlineLink}>Shopify QuickBooks integration</a>.
             </p>
           </div>
         </section>
@@ -1382,7 +1398,8 @@ export default function ShopifyXeroIntegrationUKPage() {
                 Every price, rating, plan limit and tax rule on this page was read on the pages below on that day,
                 except the bundles, discounts, stock, Cin7 Core, Unleashed and Sage facts, which were read on{' '}
                 {READ_ON_STOCK}. App list prices, the Xero listing, Xero’s plans, HMRC’s digital platform rules and
-                Shopify’s tax help were re-read on {READ_ON_NOV}. App prices and ratings move, and tax rules are HMRC’s to change, so open the linked page before
+                Shopify’s tax help were re-read on {READ_ON_NOV}. The Xero and Link My Books listings, A2X’s
+                pricing and the Shopify App Store listing named Xero were read again on {READ_ON_DEC}. App prices and ratings move, and tax rules are HMRC’s to change, so open the linked page before
                 you act on a figure.
               </p>
             </div>

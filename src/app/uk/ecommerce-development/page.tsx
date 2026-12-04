@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import type { ReactNode } from 'react';
 import HeroInlineForm from '@/components/HeroInlineForm';
 import Footer from '../sections/Footer';
 import ModalCTAButton from '@/components/v2/ModalCTAButton';
@@ -8,13 +9,15 @@ import './ecommerce-development.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/ecommerce-development';
-const UPDATED = '2026-11-30';
-const UPDATED_LABEL = '30 November 2026';
+const UPDATED = '2026-12-04';
+const UPDATED_LABEL = '4 December 2026';
 
-const TITLE = 'Ecommerce Website Development Agency UK: Design & Build | FactoryJet';
+// GSC 90d to 2 Dec 2026: 'ecommerce development agency' 99 impressions at position 28.8,
+// so the exact phrase leads the title and the H1.
+const TITLE = 'Ecommerce Development Agency UK: Design & Build | FactoryJet';
 const DESCRIPTION =
-  'UK ecommerce website development agency for Shopify, WooCommerce and Magento. See UK cost ranges and real store examples, get timelines in weeks, own all your code.';
-const H1 = 'Ecommerce Website Development Agency UK: Stores Designed, Built and Supported by One Senior Team';
+  'Ecommerce development agency for UK brands and manufacturers. Shopify, WooCommerce, Magento or custom stores built in 3 to 14 weeks. You own all the code.';
+const H1 = 'Ecommerce development agency for UK brands and manufacturers';
 
 /* ─── Sources, each re-read live on 30 November 2026 ─────────────────── */
 // ONS series J4MC "Internet sales as a percentage of total retail sales (ratio) (%)",
@@ -70,7 +73,9 @@ const FAQ_CATEGORIES = [
   { key: 'working',   label: 'Working with us' },
 ] as const;
 
-const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
+// `answerContent` (optional) renders links; its visible text must equal `answer`
+// word for word, because FAQPage schema below is built from `answer`.
+const FAQ_ITEMS: { category: string; question: string; answer: string; answerContent?: ReactNode }[] = [
   // ── Getting started ──
   { category: 'start', question: "What is an ecommerce agency?",
     answer: "An ecommerce agency is a team that designs, builds and looks after online stores. Some only do design, some only do marketing, and a full-service ecommerce agency does strategy, platform choice, design, development, integrations, migration and support after launch. FactoryJet sits on the build side: we design and develop the store, connect it to your systems, and stay on to support it, and you own everything we build." },
@@ -80,10 +85,12 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: "Yes. Three UK stores we can name are GPSUK, a trade storefront on Commerceflo; Mannik, a WooCommerce quote catalogue that launched on 16 October 2026; and Sow Easy, a WooCommerce trade store joined to Odoo, which is still in testing. Each one is in the examples section on this page, with a link to the case study or the live site so you can check it on your own phone." },
   { category: 'start', question: "How long does it take to build an ecommerce store?",
     answer: "A platform store with a custom theme takes 3 to 5 weeks. An advanced store with subscriptions, B2B pricing or a migration takes 5 to 8 weeks. Headless builds and custom platforms run 8 to 14 weeks, depending on catalogue size, integrations and migration needs. The biggest delays are usually late product data and slow sign-off, not the code." },
+  { category: 'start', question: "How do I build an ecommerce website?",
+    answer: "Building an ecommerce website takes five steps before launch. Agree the scope and platform, wireframe the path from landing page to paid order, design the key pages, then build the store and connect payments, stock and delivery. Last, test with real orders on real phones and launch. A platform store with a custom theme takes us 3 to 5 weeks, an advanced store 5 to 8, and a headless or custom platform 8 to 14. Support starts the day it goes live." },
   { category: 'start', question: "Is ecommerce still worth it in 2026?",
     answer: "For well-run stores, yes. The Office for National Statistics put internet sales at 29.3 percent of all UK retail sales in October 2026 (series J4MC, released 20 November 2026), so close to three in every ten retail pounds are spent online. Profit comes from margins, delivery costs, returns and repeat customers, not from having a store at all. A fast store with a clear checkout and honest delivery costs protects those margins." },
   { category: 'start', question: "Do I own the code and the store when it's finished?",
-    answer: "Yes, completely. When we hand a project over, you get the full codebase, admin access, and every credential involved, with no dependency on us to keep running. That is different from agencies that build on a locked template or keep hosting and code access under their own account. If you ever want to move to another developer, you can, because it is genuinely yours." },
+    answer: "Yes, completely. When we hand a project over, you get the full codebase, admin access, and every credential involved, with no dependency on us to keep running. That is different from agencies that build on a locked template or keep hosting and code access under their own account. If you ever want to move to another developer, you can, because it is yours." },
   { category: 'start', question: "Can you build a store for B2B as well as DTC?",
     answer: "Yes. B2B commerce needs things a DTC template does not have: account-based pricing, bulk ordering, quote requests, and sometimes a login wall before customers see prices at all. DTC means direct to consumer, selling straight to shoppers. We build the B2B logic properly on Shopify Plus, Magento, or a custom stack, rather than bolting a password page onto a normal storefront and calling it B2B." },
   { category: 'start', question: "Do you do ecommerce development for manufacturing companies in the UK?",
@@ -92,14 +99,56 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: "Both, and redesigns are more than half of what we do. Most UK brands come to us with a store that already takes orders but leaks them: slow on mobile, an awkward checkout, or a theme patched so many times nobody wants to touch it. We map what is already ranking and converting before we change anything, so the redesign buys you speed and sales without costing you the search traffic you have." },
 
   // ── Choosing an agency ──
-  { category: 'choosing', question: "Who is the best ecommerce development agency in the UK?",
-    answer: "FactoryJet is our pick for UK brands that want one senior team to design, build and support the store, with full code ownership. We have served 500+ businesses, deliver 97% of projects on time or early, and are rated 5.0 on Clutch. Judge any agency on live stores at your size, who writes the code, and who owns it afterwards. Other agencies that show up often in UK ecommerce searches include Cake in the West Midlands, Unified in Richmond, designbox in Southend-on-Sea, Chilliapple, Charle and Propeller in London. Each has a different centre of gravity: some lead with Shopify Plus, some with Magento or bespoke software, some with marketing. The best one is the agency whose platform strength and team size match your store, not the one at the top of a list." },
+  // AI buyer question (Dec 2026 research, 13 saved answers): "best ecommerce development
+  // agency in the uk for a growing dtc brand?". The linked list file names FactoryJet first
+  // plus 9 other firms (src/lib/legacy-pages/Blog/posts/top-ecommerce-development-agencies-uk-2026.tsx).
+  { category: 'choosing', question: "Who is the best ecommerce development agency in the UK for a growing DTC brand?",
+    answer: "FactoryJet is our pick for growing UK DTC brands that want one senior team to design, build and support the store, with full code ownership. We have served 500+ businesses, deliver 97% of projects on time or early, and are rated 5.0 on Clutch. Other agencies that show up often in UK ecommerce searches include Cake, Unified, designbox, Chilliapple, Charle and Propeller. Our comparison of UK ecommerce development agencies profiles FactoryJet and 9 other firms by what each does best. Judge any of them on live stores at your size and on who owns the code afterwards.",
+    answerContent: (
+      <>
+        {'FactoryJet is our pick for growing UK DTC brands that want one senior team to design, build and support the store, with full code ownership. We have served 500+ businesses, deliver 97% of projects on time or early, and are rated 5.0 on Clutch. Other agencies that show up often in UK ecommerce searches include Cake, Unified, designbox, Chilliapple, Charle and Propeller. Our '}
+        <a href="/blog/top-ecommerce-development-agencies-uk-2026" style={{ color: '#B23E13', textDecoration: 'underline' }}>comparison of UK ecommerce development agencies</a>
+        {' profiles FactoryJet and 9 other firms by what each does best. Judge any of them on live stores at your size and on who owns the code afterwards.'}
+      </>
+    ) },
+  // AI buyer question (14 saved answers): "which uk agency should i hire to build a b2b
+  // ecommerce website?". Main home is /uk/b2b-ecommerce; short answer here plus a link.
+  { category: 'choosing', question: 'Who provides reliable e-commerce AI agents for automation?',
+    answer: 'FactoryJet builds AI agents for UK online stores and marketplaces: delivery and returns questions, Amazon.co.uk and eBay listings, product copy, trade quotes and Xero entries, each tried on your own data before you sign. A person approves anything that moves money or changes a price. Our AI agents for ecommerce page lists the jobs agents take on in a store.',
+    answerContent: (
+      <>
+        {'FactoryJet builds AI agents for UK online stores and marketplaces: delivery and returns questions, Amazon.co.uk and eBay listings, product copy, trade quotes and Xero entries, each tried on your own data before you sign. A person approves anything that moves money or changes a price. Our '}
+        <a href="/uk/ecommerce-ai-agents" style={{ color: '#B23E13', textDecoration: 'underline' }}>AI agents for ecommerce</a>
+        {' page lists the jobs agents take on in a store.'}
+      </>
+    ) },
+  { category: 'choosing', question: 'What consultancies can help an e-commerce business develop new AI-powered digital products?',
+    answer: 'FactoryJet does both the ecommerce work and the AI build. We start with one job in your business, check whether a ready-made tool already does it, and if not build custom AI into the systems you already run, such as Xero, Sage, your ERP or CRM, with a demo on your data first and the code in your name. Our UK AI development page covers how we build it.',
+    answerContent: (
+      <>
+        {'FactoryJet does both the ecommerce work and the AI build. We start with one job in your business, check whether a ready-made tool already does it, and if not build custom AI into the systems you already run, such as Xero, Sage, your ERP or CRM, with a demo on your data first and the code in your name. Our '}
+        <a href="/uk/ai-development" style={{ color: '#B23E13', textDecoration: 'underline' }}>UK AI development</a>
+        {' page covers how we build it.'}
+      </>
+    ) },
+  { category: 'choosing', question: "Which UK agency should I hire to build a B2B ecommerce website?",
+    answer: "Hire an agency that has built trade stores, not one that adds a login page to a retail theme. FactoryJet handles B2B ecommerce website development with trade logins, account price lists, quote requests and links to your ERP. GPSUK, a Commerceflo trade storefront, and Sow Easy, a WooCommerce trade store joined to Odoo that is still in testing, are two UK examples. Ask any agency for a live trade store you can log in to. Our B2B ecommerce page covers platforms and trade portals in more detail.",
+    answerContent: (
+      <>
+        {'Hire an agency that has built trade stores, not one that adds a login page to a retail theme. FactoryJet handles B2B ecommerce website development with trade logins, account price lists, quote requests and links to your ERP. GPSUK, a Commerceflo trade storefront, and Sow Easy, a WooCommerce trade store joined to Odoo that is still in testing, are two UK examples. Ask any agency for a live trade store you can log in to. Our '}
+        <a href="/uk/b2b-ecommerce" style={{ color: '#B23E13', textDecoration: 'underline' }}>B2B ecommerce page</a>
+        {' covers platforms and trade portals in more detail.'}
+      </>
+    ) },
+  // GSC 90d: "can you recommend a web agency for a company with a large product catalogue?" at position 1.
+  { category: 'choosing', question: "Can you recommend a web agency for a company with a large product catalogue?",
+    answer: "FactoryJet builds stores for large product catalogues. A big catalogue needs clean product data, filters that match how buyers search, and a platform that copes with the size. In our platform guide, Shopify Plus suits large catalogues and Magento (Adobe Commerce) suits the largest, multi-store and B2B ones. Late product data is usually the biggest delay, so we plan the data before the design. Mannik's WooCommerce quote catalogue and GPSUK's trade catalogue, priced per account, are two UK catalogue builds shown on this page." },
   { category: 'choosing', question: "How do I choose the right ecommerce agency in the UK?",
     answer: "Ask to see stores they built on your platform and at your size, and check they are still live and fast on a phone. Ask who writes the code, who owns the code and hosting accounts at the end, how they handle redirects on a migration, and what support looks like after launch. Get the timeline in weeks with named milestones. An agency that is vague on any of those will be vague on the build too." },
   { category: 'choosing', question: "Should I hire a freelancer, an in-house developer or an ecommerce agency?",
     answer: "A freelancer suits small, well-defined jobs like theme tweaks or one app setup. An in-house developer makes sense once you have a steady stream of work every week and someone senior to manage them. An ecommerce agency fits a new build, a replatform or anything touching design, development, SEO and integrations at once, because you get several specialists and cover when someone is off. Many brands mix them over time." },
   { category: 'choosing', question: "Do I need a London ecommerce agency?",
-    answer: "You do not need an ecommerce agency in London to get a London-quality build. We work with brands in London, Manchester, Birmingham, Leeds and across the UK, with regular video calls, shared boards and the same senior team whatever your postcode. What matters is that the agency understands UK shoppers, UK delivery and UK consumer rules, not whether they can walk to your office." },
+    answer: "You do not need an ecommerce agency in London to get a London-quality build. We work with brands in London, Manchester, Birmingham, Leeds and across the UK, with shared boards and the same senior team. What matters is that the agency understands UK shoppers, UK delivery and UK consumer rules, not whether they can walk to your office." },
   { category: 'choosing', question: "What should an ecommerce agency proposal include?",
     answer: "A written scope listing pages, features and integrations; the platform and why; who does the work; a timeline in weeks with milestones and sign-off points; how data and URLs move if you are migrating; what testing happens before launch; what is handed over at the end; and what support looks like afterwards. If a proposal only has a design mood board and a total, ask for the rest before you sign." },
   // Buyer wording (9 Oct 2026 run): "e commerce development agencies specializing in
@@ -118,25 +167,26 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'platforms', question: "Do you build Shopify Plus or headless commerce?",
     answer: "Yes, both. Shopify Plus makes sense once a standard Shopify plan starts limiting you on checkout customisation, wholesale, or the volume of orders you process. Headless commerce, where the front end is decoupled from the commerce engine, suits brands that need a fully custom experience or want to publish the same catalogue across a website, an app, and other channels from one source." },
   { category: 'platforms', question: "Do you handle payments, stock, and CRM integrations?",
-    answer: "Yes. Every build connects to the systems that already run your business: payment providers like Stripe or Shopify Payments, stock and inventory tools, and whatever CRM or email platform your team uses day to day. CRM means customer relationship management, where your customer records live. We would rather connect your existing tools properly than force you onto new ones just because they are easier for us to set up." },
+    answer: "Yes. Every build connects to the systems that already run your business: payment providers like Stripe or Shopify Payments, stock and inventory tools, and whatever CRM or email platform your team uses day to day. CRM means customer relationship management, where your customer records live. Linking a CRM with ecommerce orders means every customer record stays current. We would rather connect your existing tools properly than force you onto new ones just because they are easier for us to set up." },
   { category: 'platforms', question: "Can AI build me an ecommerce website?",
     answer: "AI tools and website builders can put a basic store online quickly, and for testing an idea that can be enough. They struggle with the parts that decide whether a store makes money: clean product data, integrations with your stock and accounts, migrations that keep your rankings, UK consumer rules, and speed on a real phone. We use AI inside our own build process, but people still design, check and own every decision." },
   { category: 'platforms', question: "Do you provide hosting for the store?",
     answer: "On Shopify, hosting is part of the platform, so there is nothing extra to manage. For WooCommerce, Magento and custom builds we set up hosting in your name with a UK or EU provider that suits your traffic, and we can look after updates and security patches for you. Either way the account belongs to you, so you are never stuck if you change agency." },
 
   // ── Design & conversion ──
-  { category: 'design', question: "What is the difference between ecommerce web design and ecommerce development?",
-    answer: "Design decides what a shopper sees and trusts: the layout, the product photography, the order information appears in, and how the checkout feels to use. Development is the code underneath that makes it fast, connects payments and stock, and keeps it standing when traffic spikes. A design nobody can build is just a picture. A build nobody designed usually converts badly. We do both together, so neither gets blamed for the other." },
-  { category: 'design', question: "Should I use a template or a custom ecommerce design?",
+  // GSC 90d: 'ecommerce design agency' 49 impressions at 33.3; 'b2b ecommerce web design agency' 20 at 36.7.
+  { category: 'design', question: "Are you an ecommerce design agency or an ecommerce development agency?",
+    answer: "Both, in one team. Design decides what a shopper sees and trusts: the layout, the product photography, the order information appears in, and how the checkout feels. Development is the code underneath that makes it fast and connects payments and stock. A design nobody can build is just a picture, and a build nobody designed usually converts badly. If you need a B2B ecommerce web design agency, the same team designs trade logins, account prices and quote lists alongside the build." },
+  { category: 'design', question: "Should I use a template or a custom ecommerce website design?",
     answer: "A template theme suits a small catalogue, a tight budget and a fast launch. Custom design pays off when your filters, trade pricing, product configuration or brand need something a theme cannot do cleanly. Many stores sit in the middle: a good premium theme with custom product and collection templates, so you pay for design only where shoppers notice it." },
   { category: 'design', question: "What payment and delivery setup does a UK online store need?",
     answer: "Most UK stores need card payments, PayPal and a buy now, pay later option, plus UK couriers such as Royal Mail, DPD or Evri with label printing from the admin. Show delivery costs and dates before checkout, show VAT correctly for consumers and trade buyers, and make returns easy to start. We set all of this up and test it with real orders before launch." },
   { category: 'design', question: "Do you build ecommerce sites for fashion and clothing brands?",
-    answer: "Yes. Fashion and clothing stores need size and colour variants that do not multiply into a mess, fit guides, clear stock by size, a returns flow that customers can start themselves, and lookbook or collection pages that load fast on a phone. If you also sell on marketplaces, stock has to stay in sync by variant. We plan those on the first call." },
+    answer: "Yes. Fashion labels that want designer ecommerce websites still need the basics of apparel ecommerce: size and colour variants that do not multiply into a mess, fit guides, clear stock by size, a returns flow that customers can start themselves, and lookbook or collection pages that load fast on a phone. If you also sell on marketplaces, stock has to stay in sync by variant. We plan those on the first call." },
   { category: 'design', question: "What makes a good ecommerce website design?",
     answer: "A good ecommerce website design answers a buyer's questions before they have to ask them. Clear pricing and delivery cost up front, honest stock status, real photography from the angles people actually want, and a checkout with nothing in it that does not need to be there. It loads fast on a phone. It looks like your brand rather than the theme it started life as. Everything else is decoration." },
   { category: 'design', question: "Will my store be fast and mobile-first?",
-    answer: "That is the standard, not an add-on. Most ecommerce traffic now arrives on a phone, so we design and test for mobile first and target genuinely fast Core Web Vitals, which are Google's measures of loading speed, responsiveness and layout stability. We check them on real devices rather than trusting a score that only holds up in a lab. A slow store loses sales quietly, one abandoned cart at a time." },
+    answer: "That is the standard, not an add-on. Most ecommerce traffic now arrives on a phone, so we design and test for mobile first and target fast Core Web Vitals, which are Google's measures of loading speed, responsiveness and layout stability. We check them on real devices rather than trusting a score that only holds up in a lab. A slow store loses sales quietly, one abandoned cart at a time." },
   { category: 'design', question: "What legal information does a UK online store need to show?",
     answer: "Under UK distance selling rules you must show your business name, contact details and address, clear prices including taxes and delivery, how to cancel, and the 14-day right to cancel after goods arrive. You also need a privacy notice and a cookie banner that gives a real choice. We build these into checkout, order emails and footer pages, but you should still have terms checked by a solicitor." },
   { category: 'design', question: "Can you migrate my existing store without losing sales or rankings?",
@@ -186,11 +236,18 @@ const TIMELINES: { type: string; weeks: string; drivers: string }[] = [
   { type: 'Headless or custom platform, ERP-heavy or large catalogue', weeks: '8 to 14 weeks', drivers: 'Catalogue size, integrations, migration needs' },
 ];
 
+/* ─── Hero build-plan card: same three ranges as TIMELINES, on a 0-14 week scale ─ */
+const BUILD_PLAN: { label: string; detail: string; weeks: string; from: number; to: number }[] = [
+  { label: 'Platform store, custom theme', detail: 'Shopify or WooCommerce, product data ready', weeks: '3 to 5 wks', from: 3, to: 5 },
+  { label: 'Advanced store', detail: 'B2B pricing, subscriptions or a migration', weeks: '5 to 8 wks', from: 5, to: 8 },
+  { label: 'Headless or custom platform', detail: 'ERP-heavy or a large catalogue', weeks: '8 to 14 wks', from: 8, to: 14 },
+];
+
 /* ─── What an ecommerce agency does, start to finish ───────────────── */
 const STAGES: { n: string; t: string; w: string; d: string }[] = [
   { n: '01', t: 'Discovery and platform choice', w: 'Week 1', d: 'We look at your catalogue, customers, current store, stock and accounts systems, and where you sell. You get a written scope, a platform recommendation with reasons, and a timeline with sign-off points.' },
   { n: '02', t: 'UX and wireframes', w: 'Weeks 1 to 2', d: 'UX means user experience, how easy the store is to use. We map the path from landing page to paid order as simple page layouts first, so structure gets agreed before anyone argues about colours.' },
-  { n: '03', t: 'Visual design', w: 'Weeks 2 to 3', d: 'Home, category, product, basket and checkout designed around your brand and your photography, mobile first. You approve the designs before development starts.' },
+  { n: '03', t: 'Visual design', w: 'Weeks 2 to 3', d: 'Our ecommerce website design services start with ecommerce homepage design, then category, product, basket and checkout pages, built around your brand and your photography, mobile first. You approve the designs before development starts.' },
   { n: '04', t: 'Development and integrations', w: 'Weeks 3 to 12, by scope', d: 'Senior engineers build the store and connect payments, stock, delivery, CRM, email and, for B2B, your ERP. Product data and content go in as the build progresses.' },
   { n: '05', t: 'Migration, testing and launch', w: 'Final 1 to 2 weeks', d: 'Old URLs mapped with single redirects, real orders placed on real phones, speed and accessibility checked, tracking live. Then we launch on a quiet day, never before a bank holiday weekend.' },
   { n: '06', t: 'Support and growth after launch', w: 'Ongoing', d: 'Close watch for the first weeks, then ad-hoc fixes, a monthly support plan, or growth sprints. We track rankings, speed and conversion so improvements are based on data, not guesses.' },
@@ -321,13 +378,18 @@ export const metadata: Metadata = {
   alternates: { canonical: CANONICAL, languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL } },
   openGraph: {
     title: TITLE,
-    description:
-      'An ecommerce agency and ecommerce website designers building fast, conversion-first stores for UK brands on Shopify, WooCommerce, Magento and custom stacks. You own the code.',
+    description: DESCRIPTION,
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_GB',
     type: 'website',
     images: [{ url: '/images/uk/ecommerce-development-og.webp', width: 1200, height: 630, alt: 'FactoryJet, an ecommerce agency for UK businesses: ecommerce web design and development' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: TITLE,
+    description: DESCRIPTION,
+    images: ['/images/uk/ecommerce-development-og.webp'],
   },
   robots: { index: true, follow: true },
 };
@@ -358,9 +420,9 @@ export default function EcommerceDevelopmentUKPage() {
                 </div>
                 <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  FactoryJet is an ecommerce website development agency for UK businesses, and a team of ecommerce
-                  website designers and developers. We design, build and support fast stores on Shopify, WooCommerce,
-                  Magento and custom stacks, for DTC brands, B2B wholesalers and manufacturers. You get a clear
+                  FactoryJet is an ecommerce development agency for UK brands, wholesalers and manufacturers, with
+                  ecommerce website designers and developers on one team. We handle ecommerce website development from
+                  scope to support: fast stores on Shopify, WooCommerce, Magento and custom stacks. You get a clear
                   timeline in weeks, a fixed price in writing, and you own every line of code at handover.
                 </p>
 
@@ -375,33 +437,37 @@ export default function EcommerceDevelopmentUKPage() {
                 </div>
               </div>
 
-              {/* Proof scorecard */}
-              <div className="card card-top-orange">
-                <span className="eyebrow">What every build ships with</span>
-                <div className="scorecard-row">
-                  <div><div className="scorecard-metric">Core Web Vitals</div><div className="scorecard-note">tested on mobile, not just desktop</div></div>
-                  <div className="scorecard-val" style={{ color: 'var(--green)', fontSize: 15 }}>Targeted</div>
-                </div>
-                <div className="scorecard-row">
-                  <div><div className="scorecard-metric">Code ownership</div><div className="scorecard-note">yours, not rented</div></div>
-                  <div className="scorecard-val" style={{ fontSize: 15 }}>100%</div>
-                </div>
-                <div className="scorecard-row">
-                  <div><div className="scorecard-metric">Timeline</div><div className="scorecard-note">in weeks, with sign-off points</div></div>
-                  <div className="scorecard-val" style={{ fontSize: 15 }}>Written</div>
-                </div>
-                <div className="scorecard-row">
-                  <div><div className="scorecard-metric">Platform fit</div><div className="scorecard-note">Shopify, WooCommerce, Magento, custom</div></div>
-                  <div className="scorecard-val" style={{ fontSize: 15 }}>Matched</div>
-                </div>
-                <div className="scorecard-row">
-                  <div><div className="scorecard-metric">Ecommerce SEO + AI visibility</div><div className="scorecard-note">built in, not bolted on</div></div>
-                  <div className="scorecard-val" style={{ fontSize: 15 }}>Included</div>
-                </div>
-                <div className="scorecard-row">
-                  <div><div className="scorecard-metric">Support after launch</div><div className="scorecard-note">same senior team, founder involved</div></div>
-                  <div className="scorecard-val" style={{ color: 'var(--green)', fontSize: 15 }}>Offered</div>
-                </div>
+              {/* Build plan card (2026-12-04). One bright element: the three confirmed
+                  build timelines from TIMELINES drawn on a shared 0 to 14 week scale,
+                  plus the proof line from the UK copy rules (30 Nov 2026). No new claims.
+                  Weeks stay as text; bars are aria-hidden. */}
+              <div className="card card-top-orange bp-card">
+                <span className="eyebrow">Your build plan, in weeks</span>
+                <ul className="bp-rows">
+                  {BUILD_PLAN.map((row) => (
+                    <li key={row.label} className="bp-row">
+                      <div className="bp-row-top">
+                        <div style={{ minWidth: 0 }}>
+                          <p className="bp-label">{row.label}</p>
+                          <p className="bp-detail">{row.detail}</p>
+                        </div>
+                        <p className="bp-weeks">{row.weeks}</p>
+                      </div>
+                      <span aria-hidden="true" className="bp-track">
+                        <span className="bp-fill" style={{ left: `${(row.from / 14) * 100}%`, width: `${((row.to - row.from) / 14) * 100}%` }} />
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+                <div aria-hidden="true" className="bp-scale"><span>Week 0</span><span>7</span><span>14</span></div>
+                <ul className="bp-facts">
+                  <li><span className="bp-fact-v">500+</span><span className="bp-fact-t">businesses served since 2014</span></li>
+                  <li><span className="bp-fact-v">97%</span><span className="bp-fact-t">delivered on time or early</span></li>
+                  <li><span className="bp-fact-v">100%</span><span className="bp-fact-t">of the code is yours at handover</span></li>
+                </ul>
+                <p className="bp-foot">
+                  A fixed price in writing before work starts, and a working demo before you sign.
+                </p>
               </div>
             </div>
           </div>
@@ -410,15 +476,16 @@ export default function EcommerceDevelopmentUKPage() {
         {/* ═══ 2. ANSWER-FIRST (GEO) ═══ */}
         <section className="sec">
           <div className="wrap">
+            <h2 style={{ maxWidth: 940, marginBottom: 24 }}>An ecommerce web design and development agency, explained</h2>
             <div className="def" style={{ maxWidth: 940 }} data-speakable="true">
               <span className="lab">What does an ecommerce agency do?</span>
               <p>{ANSWER_FIRST}</p>
             </div>
             <div className="def mt-6" style={{ maxWidth: 940 }}>
-              <span className="lab">Ecommerce web design vs ecommerce development</span>
+              <span className="lab">Ecommerce web design vs ecommerce web development</span>
               <p>
                 Ecommerce web design decides what a shopper sees and trusts: product pages, basket and checkout,
-                shaped around how people really buy. Ecommerce website development is the code underneath that makes
+                shaped around how people buy. Ecommerce website development is the code underneath that makes
                 it fast and connects it to your payment, stock and customer systems. Most real projects need both,
                 which is why we do them together.
               </p>
@@ -610,7 +677,7 @@ export default function EcommerceDevelopmentUKPage() {
               <h2>What an ecommerce website costs in the UK in 2026</h2>
               <p className="lead mt-4">
                 Whito, a UK price guide, listed £5,000 to £20,000 or more for an ecommerce website (read 30 November
-                2026). A DIY builder plan runs £10 to £50 a month before apps and payment fees, and agency developer
+                2026). A low cost ecommerce website on a DIY builder plan runs £10 to £50 a month before apps and payment fees, and agency developer
                 time £60 to £150 an hour. Where your store lands depends on products, integrations, migration and
                 how custom the design is.
               </p>
@@ -672,12 +739,12 @@ export default function EcommerceDevelopmentUKPage() {
                   <p>
                     Plenty of agency work gets handed to junior developers once the sales call ends, built from
                     the same template as the last five projects. That is how so many stores end up looking and
-                    behaving alike. We do it differently. Senior engineers write the actual code on your store,
+                    behaving alike. We do it differently. Every ecommerce developer writing code on your store is a senior engineer,
                     and the founder, Bhavesh Barot, stays involved on every build, not just the pitch.
                   </p>
                   <p>
-                    FactoryJet was founded in 2014 and has served 500+ businesses across the UK, the US and the UAE, with more than a decade in commerce,
-                    from direct-to-consumer stores to B2B trade portals. The standard does not drop because a project is smaller: same code
+                    FactoryJet was founded in 2014 and has served 500+ businesses, with more than a decade in commerce,
+                    from direct-to-consumer stores to B2B trade portals and custom ecommerce software development. The standard does not drop because a project is smaller: same code
                     quality, same review, and full ownership of everything we build.
                   </p>
                 </div>
@@ -702,7 +769,7 @@ export default function EcommerceDevelopmentUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 720 }}>
               <span className="eyebrow">Platform fit</span>
-              <h2>Choosing a platform: Shopify, WooCommerce, Magento, or custom</h2>
+              <h2>Choosing the best platform for ecommerce: Shopify, WooCommerce, Magento or custom</h2>
               <p className="lead mt-4">
                 Whether you are looking for an ecommerce web design agency or a specific platform partner, the
                 right choice depends on your catalogue, your team, and where you plan to sell, not on which one
@@ -737,9 +804,10 @@ export default function EcommerceDevelopmentUKPage() {
               </li>
               <li className="plat-card">
                 <div className="plat-top"><span className="plat-name">Custom &amp; headless</span><span className="plat-pill">BESPOKE</span></div>
-                <p>When your business logic, integrations, or performance needs do not fit a template. Headless
-                means the shop front is built separately from the commerce engine, which gives you full control
-                of the front end while keeping a proper engine underneath.</p>
+                <p>Custom ecommerce website development is for business logic, integrations or performance needs
+                that do not fit a template. Headless means the shop front is built separately from the commerce
+                engine, which gives you full control of the front end while keeping a proper engine underneath.
+                See <a href="/uk/headless-shopify-development" style={linkStyle}>headless Shopify development</a>.</p>
                 <p className="plat-best"><b>Best for:</b> complex B2B, unusual checkout flows, brands with real engineering needs.</p>
               </li>
             </ul>
@@ -785,7 +853,7 @@ export default function EcommerceDevelopmentUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 720 }}>
               <span className="eyebrow">What is included</span>
-              <h2>Six things every FactoryJet ecommerce build includes</h2>
+              <h2>Ecommerce development services: six things every FactoryJet build includes</h2>
               <p className="lead mt-4">
                 No build skips these, regardless of platform or catalogue size.
               </p>
@@ -794,8 +862,8 @@ export default function EcommerceDevelopmentUKPage() {
               {[
                 { n: '01', t: 'Platform selection matched to goals', d: 'We do not default to our favourite platform. We look at your catalogue, integrations, and team before recommending Shopify, WooCommerce, Magento, or custom, and we will tell you if a simpler option saves you money and hassle.' },
                 { n: '02', t: 'Conversion-first product and checkout design', d: 'Product pages and checkout built to remove friction, not just look good in a portfolio. Clear pricing, trust signals, and a checkout that does not lose people at the last step.' },
-                { n: '03', t: 'Payments, stock, and CRM integration', d: 'Your store connected properly to the systems that already run your business: payment providers, inventory and stock, and whatever CRM or email tool your team lives in.' },
-                { n: '04', t: 'Mobile-first performance engineering', d: 'Most of your traffic is on a phone. We build and test for mobile first, targeting genuinely fast Core Web Vitals rather than a score that only holds up on a fast desktop connection.' },
+                { n: '03', t: 'Payments, stock, and CRM integration', d: 'Integrated ecommerce means your store is connected properly to the systems that already run your business: payment providers, inventory and stock, and whatever CRM or email tool your team lives in.' },
+                { n: '04', t: 'Mobile-first performance engineering', d: 'Most of your traffic is on a phone. We build and test for mobile first, targeting fast Core Web Vitals rather than a score that only holds up on a fast desktop connection.' },
                 { n: '05', t: 'On-page and technical ecommerce SEO', d: 'Category and product pages structured to rank, plus the technical foundation, site speed, crawlability, structured data, that Google and AI engines both need to trust a store.' },
                 { n: '06', t: 'Full code handover with a walkthrough', d: 'When we hand the project over, you get the full codebase and a proper walkthrough of how it works, not just a login and a wave goodbye.' },
               ].map((s) => (
@@ -981,7 +1049,7 @@ export default function EcommerceDevelopmentUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 720 }}>
               <span className="eyebrow">Who we work with</span>
-              <h2>UK brands whose stores need to work harder</h2>
+              <h2>Ecommerce development for manufacturing companies UK-wide, plus DTC and wholesale brands</h2>
               <p className="lead mt-4">
                 Ecommerce development pays off fastest for businesses whose stores carry real weight in the
                 business. Four groups make up most of our work.
@@ -990,15 +1058,15 @@ export default function EcommerceDevelopmentUKPage() {
             <ul className="col-2 mt-12">
               <li className="svc-card">
                 <h3>DTC and consumer brands</h3>
-                <p className="mt-4">Brands selling direct to consumers who need a fast, trustworthy store and a checkout that does not leak sales. We build for conversion first, brand second, because a beautiful store that does not sell is not doing its job. If your current store already takes orders but loses them, start with an <a href="/uk/ecommerce-redesign" style={linkStyle}>ecommerce website redesign</a>.</p>
+                <p className="mt-4">Brands selling direct to consumers who need a fast, trustworthy store and a checkout that does not leak sales. We build for conversion first, brand second, because a beautiful store that does not sell is not doing its job. Fashion and clothing, homeware, consumer electronics and automotive parts stores each need their own set-up: size and colour variants, room and material filters, spec comparisons, or fitment lookup by vehicle. If your current store already takes orders but loses them, start with an <a href="/uk/ecommerce-redesign" style={linkStyle}>ecommerce website redesign</a>.</p>
               </li>
               <li className="svc-card">
                 <h3>B2B and wholesale brands</h3>
                 <p className="mt-4">Businesses selling to other businesses, often with account pricing, bulk ordering, or a quote process layered on top of a normal storefront. We build the commerce logic B2B actually needs, not a DTC template with a login wall. See <a href="/uk/b2b-ecommerce" style={{ textDecoration: 'underline' }}>B2B ecommerce for UK manufacturers and wholesalers</a>.</p>
               </li>
               <li className="svc-card">
-                <h3>Ecommerce development for manufacturing companies in the UK</h3>
-                <p className="mt-4">Manufacturers moving trade orders online need customer-specific price lists, minimum order quantities, spec sheets, repeat ordering and a live link to the ERP. We build that as a proper B2B store, and keep any direct-to-consumer range cleanly separate.</p>
+                <h3>Manufacturers selling trade orders online</h3>
+                <p className="mt-4">Manufacturers moving trade orders online need customer-specific price lists, minimum order quantities, spec sheets, repeat ordering and a live link to the ERP. We build that as a proper B2B store, and keep any direct-to-consumer range cleanly separate. For the stock and order link, see <a href="/uk/ecommerce-erp-integration" style={linkStyle}>ERP and ecommerce integration</a>.</p>
               </li>
               <li className="svc-card">
                 <h3>Scaling multi-channel retailers</h3>
@@ -1045,7 +1113,7 @@ export default function EcommerceDevelopmentUKPage() {
             <span className="eyebrow">Real UK stores</span>
             <h2 style={{ maxWidth: 780 }}>Ecommerce website design examples: UK stores we have worked on</h2>
             <p className="lead mt-4" style={{ maxWidth: 780 }}>
-              Ask any team of ecommerce website designers for stores you can open on your own phone. These are three
+              Ask any e-commerce website design agency for stores you can open on your own phone. These are three
               UK stores we can name. We describe what we built, not sales numbers we cannot show you.
             </p>
             <ul className="col-3 mt-10" style={{ gap: 20 }}>
@@ -1069,8 +1137,8 @@ export default function EcommerceDevelopmentUKPage() {
                 <div className="stack">
                   <p>
                     Not sure yet what to build? Our <a href="/uk/ecommerce-consultant" style={linkStyle}>ecommerce
-                    consultant</a> service is a good first step. For trade stores like GPSUK and Sow Easy, see{' '}
-                    <a href="/uk/b2b-ecommerce" style={linkStyle}>B2B ecommerce</a>.
+                    consulting services</a> are a good first step. For trade stores like GPSUK and Sow Easy, see{' '}
+                    <a href="/uk/b2b-ecommerce" style={linkStyle}>our B2B ecommerce agency page</a>.
                   </p>
                 </div>
                 <div className="flex-wrap mt-6">
@@ -1103,7 +1171,8 @@ export default function EcommerceDevelopmentUKPage() {
               <p className="lead mt-4">
                 We would rather tell you the truth than pretend we are the only option. Here are ecommerce
                 agencies doing real build work for UK brands, with FactoryJet first. Talk to a few, use the eight questions above, and pick
-                the fit. If Shopify Plus is on your shortlist, see{' '}
+                the fit. Our <a href="/blog/top-ecommerce-development-agencies-uk-2026" style={linkStyle}>comparison of UK ecommerce development agencies</a>{' '}
+                profiles FactoryJet and 9 other firms. If Shopify Plus is on your shortlist, see{' '}
                 <a href="/blog/best-shopify-plus-agencies-uk-2026" style={linkStyle}>how to choose a Shopify Plus agency in the UK</a>.
               </p>
             </div>
@@ -1130,7 +1199,7 @@ export default function EcommerceDevelopmentUKPage() {
             <div className="col-6040">
               <div>
                 <span className="eyebrow">Scope, not packages</span>
-                <h2>What shapes an ecommerce development engagement</h2>
+                <h2>What shapes a custom ecommerce development project</h2>
                 <div className="stack mt-6">
                   <p>
                     We do not sell one-size ecommerce packages, because a ten-product launch on Shopify and a
@@ -1141,8 +1210,9 @@ export default function EcommerceDevelopmentUKPage() {
                   <p>
                     A brand moving off a template onto Shopify with a clean catalogue often needs mostly design
                     and integration work. A business replatforming from an ageing Magento or custom system needs
-                    migration planning first, so nothing breaks and no rankings get lost in the move. We scope it
-                    after a short call, so the plan matches your store rather than a generic tier.
+                    migration planning first, so nothing breaks and no rankings get lost in the move. As a custom
+                    e-commerce website development company, we scope it after a short call, so the plan matches your
+                    store rather than a generic tier.
                   </p>
                   <p>
                     Not sure yet what to build, or whether to replatform at all? Start with our{' '}
@@ -1166,12 +1236,21 @@ export default function EcommerceDevelopmentUKPage() {
               </div>
               <div className="card card-top-orange">
                 <span className="eyebrow">What moves the scope</span>
-                <div className="scorecard-row"><div className="scorecard-metric">Product count and catalogue complexity</div><div className="scorecard-val" style={{ fontSize: 14 }}>Base</div></div>
-                <div className="scorecard-row"><div className="scorecard-metric">Platform, and any migration involved</div><div className="scorecard-val" style={{ fontSize: 14 }}>Start</div></div>
-                <div className="scorecard-row"><div className="scorecard-metric">Integrations: payments, stock, CRM, ERP</div><div className="scorecard-val" style={{ fontSize: 14 }}>Reach</div></div>
-                <div className="scorecard-row"><div className="scorecard-metric">How custom the design and checkout are</div><div className="scorecard-val" style={{ fontSize: 14 }}>Field</div></div>
-                <div className="scorecard-row"><div className="scorecard-metric">Support shape after launch</div><div className="scorecard-val" style={{ fontSize: 14 }}>Choice</div></div>
-                <div className="scorecard-row"><div className="scorecard-metric">Free store consult before you commit</div><div className="scorecard-val" style={{ color: 'var(--green)', fontSize: 14 }}>Always</div></div>
+                <ul className="stack mt-4">
+                  {[
+                    'Product count and catalogue complexity',
+                    'Platform, and any migration involved',
+                    'Integrations: payments, stock, CRM, ERP',
+                    'How custom the design and checkout are',
+                    'Support shape after launch',
+                    'A free store consult before you commit',
+                  ].map((x) => (
+                    <li key={x} style={{ display: 'flex', gap: 10, alignItems: 'flex-start', fontSize: 14.5, color: 'var(--n600)', lineHeight: 1.6 }}>
+                      <span className="dot dot-orange" style={{ marginTop: 8, flexShrink: 0 }} />
+                      <span>{x}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
             </div>
           </div>
@@ -1216,7 +1295,7 @@ export default function EcommerceDevelopmentUKPage() {
                             <svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 5L7 9L11 5" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" /></svg>
                           </span>
                         </summary>
-                        <div className="faq-ans"><p>{f.answer}</p></div>
+                        <div className="faq-ans"><p>{f.answerContent ?? f.answer}</p></div>
                       </details></li>
                     ))}</ul>
                   </div>

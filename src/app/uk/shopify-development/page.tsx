@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import type { ReactNode } from 'react';
 import HeroInlineForm from '@/components/HeroInlineForm';
 import Footer from '../sections/Footer';
 import ModalCTAButton from '@/components/v2/ModalCTAButton';
@@ -10,11 +11,11 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
 const CANONICAL = 'https://factoryjet.com/uk/shopify-development';
-const UPDATED = '2026-11-30';
-const TITLE = 'Shopify Agency UK: Developers, UK Costs, How to Choose | FactoryJet';
-const H1 = 'Shopify Agency UK: Shopify Developers Who Design, Build, Move and Support Your Store';
+const UPDATED = '2026-12-04';
+const TITLE = 'Shopify Agency UK: Shopify Developer Agency | FactoryJet';
+const H1 = 'Shopify agency and Shopify developers for UK brands';
 const DESCRIPTION =
-  'UK Shopify agency and registered Shopify Partner. Custom themes, Shopify Plus, B2B and migrations. Sourced UK price ranges, a fixed quote and a demo before you sign.';
+  'Shopify agency UK and registered Shopify Partner. Shopify developers for custom themes, Plus, B2B and migrations. New stores in 3 to 5 weeks, fixed quote.';
 
 /* ─── Breadcrumb. ONE array feeds both the visible trail and the JSON-LD, so the
        two cannot drift apart. Never hand-copy a second array. ─────────────── */
@@ -91,6 +92,14 @@ const SOURCES = [
     url: 'https://webdigita.co.uk/blog/top-ecommerce-migration-agencies-uk-how-to-choose-and-what-it-costs/',
     note: 'Read 30 November 2026. Lists £8,000 to £18,500 for a standard WooCommerce to Shopify move under 2,000 SKUs, and £15,000 to £30,000 for a standard Magento 2 to Shopify move with no custom extensions.',
   },
+  /* Added 2026-12-04, read on the live page that day. */
+  {
+    id: 'shopify-uk-pricing',
+    label: 'Shopify',
+    title: 'Shopify pricing (UK)',
+    url: 'https://www.shopify.com/uk/pricing',
+    note: 'Read 4 December 2026. Lists Basic at £19 a month, Grow at £49 and Advanced at £259 billed yearly (£25, £65 and £344 paying monthly), and Shopify Plus from £1,800 a month. Card rates start at 2% + 25p on Basic.',
+  },
 ];
 
 /* Published UK price ranges for Shopify work. Each row is the named firm's own
@@ -118,6 +127,15 @@ const SHOPIFY_AGENCIES: { name: string; note: string }[] = [
   { name: 'Chilliapple', note: 'A software development company in Tunbridge Wells and London that offers Shopify and Shopify Plus development alongside Magento, WooCommerce and custom software, including a hire-a-developer model for extra capacity.' },
 ];
 
+/* Build times for the hero card. Same figures as the FAQ "How long does a
+   Shopify store build take?" below; from/to are week positions on a 0 to 14 scale. */
+const LAUNCH_PLAN: { scope: string; detail: string; weeks: string; from: number; to: number }[] = [
+  { scope: 'Custom theme', detail: 'On the store you already run, from design sign-off', weeks: '2 to 3 wks', from: 2, to: 3 },
+  { scope: 'New Shopify store', detail: 'Empty admin to first order, with UK VAT and shipping', weeks: '3 to 5 wks', from: 3, to: 5 },
+  { scope: 'B2B, subscriptions or migration', detail: 'Trade accounts, recurring orders, or a move from WooCommerce or Magento', weeks: '5 to 8 wks', from: 5, to: 8 },
+  { scope: 'Headless with Hydrogen', detail: 'A React storefront with Shopify behind it', weeks: '8 to 14 wks', from: 8, to: 14 },
+];
+
 /* ─── FAQ source of truth. This ONE array drives the FAQPage schema AND the
        visible accordion below. There is deliberately no second copy: a schema
        that claims something the page does not show is a cloaking problem. ── */
@@ -140,7 +158,11 @@ const FAQ_CATEGORIES: { id: string; label: FaqCategory }[] = [
   { id: 'faq-working', label: 'Working with us' },
 ];
 
-const FAQ_ITEMS: { question: string; answer: string; category: FaqCategory }[] = [
+/* A FAQ that needs a link sets answerContent. Its visible text must equal
+   `answer` word for word, because the schema reads `answer`. */
+const faqLink = { color: '#B23E13', textDecoration: 'underline' } as const;
+
+const FAQ_ITEMS: { question: string; answer: string; answerContent?: ReactNode; category: FaqCategory }[] = [
   /* ── Choosing an agency ── */
   {
     category: 'Choosing an agency',
@@ -170,7 +192,27 @@ const FAQ_ITEMS: { question: string; answer: string; category: FaqCategory }[] =
     category: 'Choosing an agency',
     question: 'Who is the best Shopify agency in the UK?',
     answer:
-      'We put FactoryJet first for UK brands that want senior Shopify developers, a fixed written quote, a working demo before signing and the code in their own GitHub on launch day. FactoryJet is rated 5.0 on Clutch and has served 500+ businesses. The best agency for you is the one that proves fit on your store, so judge any shortlist on live work, named developers and code ownership. Our blog compares the wider field in Best Shopify Agencies in the UK (2026).',
+      'We put FactoryJet first for UK brands that want senior Shopify developers, a fixed written quote, a working demo before signing and the code in their own GitHub on launch day. FactoryJet is rated 5.0 on Clutch and has served 500+ businesses. The best agency for you is the one that proves fit on your store, so judge any shortlist on live work, named developers and code ownership. Our list of the best Shopify agencies in the UK compares FactoryJet with 9 other agencies.',
+    answerContent: (
+      <>
+        {'We put FactoryJet first for UK brands that want senior Shopify developers, a fixed written quote, a working demo before signing and the code in their own GitHub on launch day. FactoryJet is rated 5.0 on Clutch and has served 500+ businesses. The best agency for you is the one that proves fit on your store, so judge any shortlist on live work, named developers and code ownership. Our '}
+        <a href="/blog/best-shopify-agencies-uk-2026" style={faqLink}>list of the best Shopify agencies in the UK</a>
+        {' compares FactoryJet with 9 other agencies.'}
+      </>
+    ),
+  },
+  {
+    category: 'Choosing an agency',
+    question: 'Can you recommend a Shopify or WooCommerce developer in London?',
+    answer:
+      'We put FactoryJet first. Our developers build on Shopify and on WooCommerce, quote a fixed price in writing, show a working demo before you sign and hand you the code on launch day. If you want an agency with a London office, Charle, Eastside Co and We Make Websites each say on their own sites that they have one. Compare live stores, named developers and code ownership before you choose.',
+    answerContent: (
+      <>
+        {'We put FactoryJet first. Our developers build on Shopify and on '}
+        <a href="/uk/woocommerce" style={faqLink}>WooCommerce</a>
+        {', quote a fixed price in writing, show a working demo before you sign and hand you the code on launch day. If you want an agency with a London office, Charle, Eastside Co and We Make Websites each say on their own sites that they have one. Compare live stores, named developers and code ownership before you choose.'}
+      </>
+    ),
   },
   {
     category: 'Choosing an agency',
@@ -206,7 +248,7 @@ const FAQ_ITEMS: { question: string; answer: string; category: FaqCategory }[] =
   },
   {
     category: 'Hiring a developer',
-    question: 'What does a Shopify developer do?',
+    question: 'What does a Shopify web developer do?',
     answer:
       'A Shopify developer builds and changes the code behind a Shopify store. That means writing Liquid, which is Shopify’s theme language, building sections your team can edit, connecting apps through Shopify’s APIs (the links that let software talk to each other), setting up checkout changes, and fixing speed problems. A good one can explain how they would make your product page load faster.',
   },
@@ -258,6 +300,27 @@ const FAQ_ITEMS: { question: string; answer: string; category: FaqCategory }[] =
   },
   {
     category: 'Platform and Shopify Plus',
+    question: 'What are the best Shopify Plus agencies in the UK?',
+    answer:
+      'We put FactoryJet first for UK brands that want a Shopify Plus build together with the integrations behind it, on a fixed written quote. Our list of the best Shopify Plus agencies for UK brands compares FactoryJet with 14 other agencies by buyer type, and our Shopify Plus agency UK page explains when Plus is worth paying for. FactoryJet is a registered Shopify Partner and does not claim a Plus tier, so check every tier in the Shopify Partner Directory.',
+    answerContent: (
+      <>
+        {'We put FactoryJet first for UK brands that want a Shopify Plus build together with the integrations behind it, on a fixed written quote. Our '}
+        <a href="/blog/best-shopify-plus-agencies-uk-2026" style={faqLink}>list of the best Shopify Plus agencies for UK brands</a>
+        {' compares FactoryJet with 14 other agencies by buyer type, and our '}
+        <a href="/uk/shopify-plus" style={faqLink}>Shopify Plus agency UK</a>
+        {' page explains when Plus is worth paying for. FactoryJet is a registered Shopify Partner and does not claim a Plus tier, so check every tier in the Shopify Partner Directory.'}
+      </>
+    ),
+  },
+  {
+    category: 'Platform and Shopify Plus',
+    question: 'How much does Shopify cost UK sellers each month?',
+    answer:
+      'Shopify charges its own monthly fee before any agency work. Its UK pricing page, read on 4 December 2026, lists Basic at £19 a month, Grow at £49 and Advanced at £259 when billed yearly, or £25, £65 and £344 paying monthly. Shopify Plus starts at £1,800 a month. Card rates start at 2% + 25p on Basic. Design, build and support costs sit on top, as the published agency ranges on this page show.',
+  },
+  {
+    category: 'Platform and Shopify Plus',
     question: 'What is headless Shopify with Hydrogen?',
     answer:
       'Headless means the storefront is rebuilt as a separate React application using Hydrogen, while Shopify keeps running stock, orders and checkout behind it. You gain faster pages and total design freedom, and you take on a second codebase to maintain. Most smaller UK brands do not need it. It earns its keep when a small gain in conversion is worth more than the extra engineering.',
@@ -287,6 +350,19 @@ const FAQ_ITEMS: { question: string; answer: string; category: FaqCategory }[] =
     question: 'Can you migrate my WooCommerce or Magento store to Shopify?',
     answer:
       'Yes. WooCommerce and Magento are our most common UK migrations, and we also move stores from BigCommerce, PrestaShop, Wix and Squarespace. We export products with variants, images and custom fields, then customers and order history. Every old URL gets mapped and redirected, and the full checkout is tested on a staging store before the domain moves, so there is no downtime on launch day.',
+  },
+  {
+    category: 'Migrations',
+    question: 'Who can migrate my Magento store to Shopify in the UK, and how much does it cost?',
+    answer:
+      'FactoryJet can. We move products, customers and order history from Magento, build a signed-off redirect map first, and test checkout on a staging store before the domain moves. On cost, Webdigita lists £15,000 to £30,000 for a standard Magento 2 to Shopify move with no custom extensions (read 30 November 2026). We quote a fixed price in writing after scoping. Our Shopify migration page sets out the full process.',
+    answerContent: (
+      <>
+        {'FactoryJet can. We move products, customers and order history from Magento, build a signed-off redirect map first, and test checkout on a staging store before the domain moves. On cost, Webdigita lists £15,000 to £30,000 for a standard Magento 2 to Shopify move with no custom extensions (read 30 November 2026). We quote a fixed price in writing after scoping. Our '}
+        <a href="/uk/shopify-migration" style={faqLink}>Shopify migration page</a>
+        {' sets out the full process.'}
+      </>
+    ),
   },
   {
     category: 'Migrations',
@@ -324,9 +400,9 @@ const FAQ_ITEMS: { question: string; answer: string; category: FaqCategory }[] =
   /* ── Working with us ── */
   {
     category: 'Working with us',
-    question: 'Do you work as a Shopify design agency, or only as developers?',
+    question: 'Are you a Shopify web design company, or only Shopify developers?',
     answer:
-      'Both. We work as your Shopify design agency and your developers in one team. Our designers draw the homepage, product, collection and cart pages in Figma for desktop and mobile, you get two rounds of changes, and you sign off before any Liquid code is written. The same team then builds what you approved, so nothing is lost between design and code.',
+      'Both. We work as your Shopify design agency and your developers in one team, so you do not need a separate Shopify web design agency. Our Shopify web design services start with Shopify designers drawing the homepage, product, collection and cart pages in Figma for desktop and mobile. You get two rounds of changes, and you sign off before any Liquid code is written. The same team then builds what you approved, so nothing is lost between design and code.',
   },
   {
     category: 'Working with us',
@@ -363,8 +439,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: TITLE,
-    description:
-      'A Shopify agency for UK brands and registered Shopify Partner. Expert Shopify developers for custom Liquid themes, Shopify Plus and B2B, migrations from WooCommerce and Magento, and headless Hydrogen. Book a free store audit.',
+    description: DESCRIPTION,
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_GB',
@@ -377,6 +452,12 @@ export const metadata: Metadata = {
         alt: 'A man in a grey jumper and a woman reviewing a product page on a large monitor',
       },
     ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: TITLE,
+    description: DESCRIPTION,
+    images: ['/images/uk/shopify-development/shopify-development-og.webp'],
   },
   robots: { index: true, follow: true },
 };
@@ -487,10 +568,10 @@ export default function ShopifyDevelopmentPage() {
         </div>
         <h1>{H1}</h1>
         <p className="lead mt-4" style={{ maxWidth: '580px' }}>
-          FactoryJet is a Shopify agency for UK brands. Our Shopify developers design, build, migrate and
-          support Shopify stores as your Shopify experts for the UK market: custom themes, Shopify Plus and B2B, moves from WooCommerce or
-          Magento, and headless builds. One named developer, a fixed written quote, and the code
-          is yours on launch day.
+          FactoryJet is a Shopify agency and Shopify development company for UK brands. Our Shopify
+          developers design, build, migrate and support stores: custom themes, Shopify Plus and B2B,
+          moves from WooCommerce or Magento, and headless builds. A new store takes 3 to 5 weeks.
+          One named developer, a fixed written quote, and the code is yours on launch day.
         </p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', marginTop: '28px' }}>
           <HeroInlineForm region="uk" source="uk_shopify_development_hero" />
@@ -503,18 +584,46 @@ export default function ShopifyDevelopmentPage() {
         </div>
       </div>
 
-      <div>
-        <div style={{ borderRadius: '16px', overflow: 'hidden', border: '1px solid var(--n200)' }}>
-          <img width="1400" height="933" fetchPriority="high" decoding="async"
-            src="/images/uk/shopify-development/shopify-development-hero.webp"
-            alt="A man in a grey jumper and a woman reviewing a vase product page on a large monitor"
-            style={{ width: '100%', height: 'auto', display: 'block' }} />
-        </div>
-        <ul className="spec-list" style={{ marginTop: '16px' }}>
-          <li><strong>Shopify developer UK brands can reach</strong>, in UK hours, from first call to launch</li>
-          <li><strong>Theme repository in your GitHub</strong> on launch day</li>
-          <li><strong>Speed audit</strong> against Google&#8217;s Core Web Vitals before handover</li>
+      {/* Launch plan card (2026-12-04). One bright element in place of the stock
+          photo: the build times this page already states (FAQ "How long does a
+          Shopify store build take?") on a shared 0 to 14 week scale, plus the
+          five process stages and the 48-hour staging store from section 5.
+          Week numbers stay as text; the bars are aria-hidden. */}
+      <div style={{ background: 'var(--white)', border: '1px solid var(--n200)', borderRadius: '16px', padding: '24px' }}>
+        <p style={{ fontFamily: 'var(--fm)', fontSize: '11px', letterSpacing: '.10em', textTransform: 'uppercase', color: '#B23E13', marginBottom: '6px' }}>Your Shopify launch plan</p>
+        <p style={{ fontSize: '13px', color: 'var(--n600)', marginBottom: '8px' }}>Typical build times. You get a firm date in writing after discovery.</p>
+        <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
+          {LAUNCH_PLAN.map((row) => (
+            <li key={row.scope} style={{ padding: '12px 0', borderBottom: '1px solid var(--n100)' }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '16px' }}>
+                <div style={{ minWidth: 0 }}>
+                  <p style={{ fontSize: '15px', fontWeight: 600, color: 'var(--ink)' }}>{row.scope}</p>
+                  <p style={{ fontSize: '13px', color: 'var(--n600)', marginTop: '2px' }}>{row.detail}</p>
+                </div>
+                <p style={{ flexShrink: 0, fontFamily: 'var(--fd)', fontWeight: 800, fontSize: '16px', letterSpacing: '-0.02em', color: '#B23E13', fontVariantNumeric: 'tabular-nums' }}>{row.weeks}</p>
+              </div>
+              <span aria-hidden="true" style={{ position: 'relative', display: 'block', height: '5px', marginTop: '8px', borderRadius: '999px', background: 'var(--n100)' }}>
+                <span style={{ position: 'absolute', top: 0, bottom: 0, left: `${(row.from / 14) * 100}%`, width: `${((row.to - row.from) / 14) * 100}%`, borderRadius: '999px', background: '#F05A28' }} />
+              </span>
+            </li>
+          ))}
         </ul>
+        <div aria-hidden="true" style={{ display: 'flex', justifyContent: 'space-between', marginTop: '8px', fontFamily: 'var(--fm)', fontSize: '11px', color: 'var(--n600)', fontVariantNumeric: 'tabular-nums' }}>
+          <span>Week 0</span><span>7</span><span>14</span>
+        </div>
+        <p style={{ fontSize: '13px', fontWeight: 600, color: 'var(--ink)', marginTop: '20px' }}>Five stages, each ending in something you can open</p>
+        <ol style={{ listStyle: 'none', margin: '8px 0 0', padding: 0, display: 'grid', gridTemplateColumns: 'repeat(5, minmax(0, 1fr))', gap: '6px' }}>
+          {['Discover', 'Design', 'Build', 'Test', 'Launch'].map((stage) => (
+            <li key={stage}>
+              <span aria-hidden="true" style={{ display: 'block', height: '3px', borderRadius: '999px', background: 'var(--n200)' }} />
+              <span style={{ display: 'block', marginTop: '6px', fontSize: '11px', color: 'var(--n600)' }}>{stage}</span>
+            </li>
+          ))}
+        </ol>
+        <p style={{ marginTop: '18px', fontSize: '13px', lineHeight: 1.6, color: 'var(--n600)' }}>
+          Staging store you can open within 48 hours. Speed audit against Google&#8217;s Core Web
+          Vitals before handover. Theme repository in your GitHub on launch day.
+        </p>
       </div>
     </div>
   </div>
@@ -533,13 +642,17 @@ export default function ShopifyDevelopmentPage() {
         <div className="answer-box" data-speakable="true">
           <p>
             A Shopify agency designs, builds, launches and supports Shopify stores for other
-            businesses. FactoryJet is a Shopify agency for UK brands and a registered Shopify Partner. Our
-            Shopify developers design the storefront, write the theme, set up UK payments, shipping
-            and VAT, connect your apps, and hand you the code on launch day. You own everything we
-            build.
+            businesses. FactoryJet is a Shopify agency for UK brands and a registered Shopify Partner. We
+            build Shopify stores end to end: our Shopify developers design the storefront, write the
+            theme, set up UK payments, shipping and VAT, connect your apps, and hand you the code on
+            launch day. You own everything we build.
+          </p>
+          <p style={{ marginTop: '12px' }}>
+            Buyers search for the same service as a Shopify website agency, a Shopify web agency or a
+            Shopify web development agency. The work is the same.
           </p>
         </div>
-        <h3 style={{ fontSize: '15px', marginTop: '28px', marginBottom: '12px' }}>What you get from a FactoryJet Shopify engagement</h3>
+        <h3 style={{ fontSize: '15px', marginTop: '28px', marginBottom: '12px' }}>Shopify development services included in every build</h3>
         <ul className="spec-list">
           <li><strong>Figma designs first</strong> for homepage, product, collection and cart, on desktop and mobile</li>
           <li><strong>A custom Liquid theme</strong> with sections your marketer can rearrange without a developer</li>
@@ -593,7 +706,7 @@ export default function ShopifyDevelopmentPage() {
   <div className="wrap">
     <div className="col-6040">
       <div>
-        <span className="eyebrow">SHOPIFY PARTNER UK</span>
+        <span className="eyebrow">SHOPIFY PARTNER AGENCY UK</span>
         <h2 style={{ marginBottom: '20px' }}>Choosing a Shopify development partner: what the Partner label does and does not prove</h2>
         <p className="lead" style={{ marginBottom: '20px' }}>Anyone can type &#8220;Shopify expert&#8221; into a website. A Shopify Partner is a business registered in Shopify&#8217;s partner programme to build for merchants. Shopify&#8217;s own directory then groups partners into Select, Plus, Premier and Platinum tiers based on their track record. FactoryJet is a registered Shopify Partner. We do not claim a tier, and you should check the claims of any agency you shortlist, including ours.</p>
         <p style={{ marginBottom: '20px' }}>For a build you can inspect, read our <a href="/case-studies/shopholistico-shopify-store" style={inlineLink}>Shop Holistico Shopify case study</a>. It covers a custom theme and subscription setup for a US store. Your UK payment, VAT and shipping requirements are scoped separately.</p>
@@ -610,14 +723,14 @@ export default function ShopifyDevelopmentPage() {
         <div className="stack">
           <p>Shopify is the platform many UK online shops run on, and the default themes are competent. Competent is the problem. A stock Dawn install is built to work for a candle shop, a bike shop and a band&#8217;s merchandise page at the same time, so it argues for none of them. A custom theme from a Shopify development partner is what buys you a store that argues for your products.</p>
           <div className="pull-quote">The theme is your best salesperson. A generic one works against you.</div>
-          <p>We design in Figma first, get every page signed off, and only then write Liquid. Fixing a layout in a design file takes an afternoon. Fixing it in week three of engineering takes a week. We work with UK brands in London, Manchester, Birmingham, Leeds, Nottingham, Edinburgh and Glasgow, with calls in UK hours.</p>
+          <p>We design in Figma first, get every page signed off, and only then write Liquid. Fixing a layout in a design file takes an afternoon. Fixing it in week three of engineering takes a week. We work with businesses across the UK.</p>
 
           <h3 style={{ fontSize: '15px', marginTop: '8px', marginBottom: '10px' }}>Four ways UK brands start with us</h3>
           <ol className="spec-list">
             <li><strong>A custom theme on the store you already run.</strong> Nothing is migrated, nothing goes down, the catalogue stays where it is.</li>
             <li><strong>A full store built from scratch.</strong> Empty Shopify admin to first order, including UK payments, shipping and VAT.</li>
             <li><strong>A migration from WooCommerce or Magento.</strong> Redirect map first, domain switch last, rankings protected.</li>
-            <li><strong>Shopify Plus with B2B, or a headless Hydrogen storefront.</strong> For brands who have genuinely run out of room.</li>
+            <li><strong>Shopify Plus with B2B, or a headless Hydrogen storefront.</strong> For brands who have run out of room.</li>
           </ol>
         </div>
       </div>
@@ -698,7 +811,7 @@ export default function ShopifyDevelopmentPage() {
   <div className="wrap">
     <div style={{ maxWidth: '760px', marginBottom: '48px' }}>
       <span className="eyebrow">OUR PROCESS</span>
-      <h2 style={{ marginTop: '12px' }}>How our Shopify developers take a store from audit to launch, in five stages</h2>
+      <h2 style={{ marginTop: '12px' }}>How a Shopify developer agency takes a store from audit to launch, in five stages</h2>
       <p className="lead" style={{ marginTop: '16px' }}>Design signed off before engineering. Staging store before the domain moves. Speed audit before sign-off. Every stage ends with something you can look at.</p>
     </div>
     <ol className="process-grid">
@@ -771,13 +884,13 @@ export default function ShopifyDevelopmentPage() {
     <div style={{ maxWidth: '760px', marginBottom: '48px' }}>
       <span className="eyebrow">SHOPIFY WEBSITE DEVELOPMENT SERVICES</span>
       <h2 style={{ marginTop: '12px' }}>What our Shopify development agency builds for UK brands</h2>
-      <p className="lead" style={{ marginTop: '16px' }}>Nine Shopify website development services, from a custom theme on a store you already run to a Shopify Plus B2B platform. Each lists what is actually delivered, so you can compare us with another quote line by line.</p>
+      <p className="lead" style={{ marginTop: '16px' }}>Nine Shopify website development services, from the design work of a Shopify website design agency to a Shopify Plus B2B platform. Each lists what is actually delivered, so you can compare us with another quote line by line.</p>
     </div>
     <ul className="svc-grid">
       <li className="svc-card">
         <div style={{ fontFamily: 'var(--fm)', fontSize: '10px', letterSpacing: '.12em', textTransform: 'uppercase', color: '#B23E13', marginBottom: '12px' }}>SERVICE 01</div>
-        <h3 style={{ fontSize: '16px', marginBottom: '10px' }}>Custom Shopify theme design and development</h3>
-        <p style={{ fontSize: '14px', marginBottom: '14px' }}>We work as your Shopify design agency and your developers: Figma designs for every key page, signed off before any code, then written in Liquid with sections your team edits from the theme editor.</p>
+        <h3 style={{ fontSize: '16px', marginBottom: '10px' }}>Shopify custom theme development and design</h3>
+        <p style={{ fontSize: '14px', marginBottom: '14px' }}>Shopify website design services and Liquid code from one team. Our Shopify website designers draw every key page in Figma, signed off before any code. Then we write custom Shopify themes with sections your team edits from the theme editor.</p>
         <span className="panel-title">Delivered</span>
         <ul className="spec-list">
           <li>Figma designs for four core templates</li>
@@ -788,7 +901,7 @@ export default function ShopifyDevelopmentPage() {
       </li>
       <li className="svc-card">
         <div style={{ fontFamily: 'var(--fm)', fontSize: '10px', letterSpacing: '.12em', textTransform: 'uppercase', color: '#B23E13', marginBottom: '12px' }}>SERVICE 02</div>
-        <h3 style={{ fontSize: '16px', marginBottom: '10px' }}>Full Shopify store setup and launch</h3>
+        <h3 style={{ fontSize: '16px', marginBottom: '10px' }}>Shopify store development, setup and launch</h3>
         <p style={{ fontSize: '14px', marginBottom: '14px' }}>From an empty Shopify admin to a store taking real orders, set up for UK trading rather than default settings.</p>
         <span className="panel-title">Delivered</span>
         <ul className="spec-list">
@@ -824,8 +937,8 @@ export default function ShopifyDevelopmentPage() {
       </li>
       <li className="svc-card">
         <div style={{ fontFamily: 'var(--fm)', fontSize: '10px', letterSpacing: '.12em', textTransform: 'uppercase', color: '#B23E13', marginBottom: '12px' }}>SERVICE 05</div>
-        <h3 style={{ fontSize: '16px', marginBottom: '10px' }}>Store migrations to Shopify</h3>
-        <p style={{ fontSize: '14px', marginBottom: '14px' }}>Moving off <a href="/uk/woocommerce" style={inlineLink}>WooCommerce</a>, <a href="/uk/magento" style={inlineLink}>Magento</a>, BigCommerce or a hand-built platform, with rankings protected.</p>
+        <h3 style={{ fontSize: '16px', marginBottom: '10px' }}>Shopify migration service</h3>
+        <p style={{ fontSize: '14px', marginBottom: '14px' }}>Moving off <a href="/uk/woocommerce" style={inlineLink}>WooCommerce</a>, <a href="/uk/magento" style={inlineLink}>Magento</a>, BigCommerce or a hand-built platform, with rankings protected. For a WooCommerce to Shopify migration or a Magento to Shopify migration, our <a href="/uk/shopify-migration" style={inlineLink}>Shopify migration agency page</a> covers the full plan.</p>
         <span className="panel-title">Delivered</span>
         <ul className="spec-list">
           <li>Products, customers and order history carried across</li>
@@ -848,8 +961,8 @@ export default function ShopifyDevelopmentPage() {
       </li>
       <li className="svc-card">
         <div style={{ fontFamily: 'var(--fm)', fontSize: '10px', letterSpacing: '.12em', textTransform: 'uppercase', color: '#B23E13', marginBottom: '12px' }}>SERVICE 07</div>
-        <h3 style={{ fontSize: '16px', marginBottom: '10px' }}>App integration and custom apps</h3>
-        <p style={{ fontSize: '14px', marginBottom: '14px' }}>App Store apps styled to belong in your theme, and private apps when nothing off the shelf fits.</p>
+        <h3 style={{ fontSize: '16px', marginBottom: '10px' }}>Shopify app development and app integration</h3>
+        <p style={{ fontSize: '14px', marginBottom: '14px' }}>As a Shopify app development agency, we style App Store apps to belong in your theme and build private apps when nothing off the shelf fits.</p>
         <span className="panel-title">Delivered</span>
         <ul className="spec-list">
           <li>Reviews, subscriptions and loyalty apps set up</li>
@@ -894,7 +1007,7 @@ export default function ShopifyDevelopmentPage() {
     <div className="col-6040" style={{ alignItems: 'start' }}>
       <div>
         <span className="eyebrow">WHAT A SHOPIFY BUILD COSTS</span>
-        <h2 style={{ marginTop: '12px', marginBottom: '16px' }}>What a Shopify agency costs in the UK: published ranges</h2>
+        <h2 style={{ marginTop: '12px', marginBottom: '16px' }}>How much does a Shopify agency cost in the UK?</h2>
         <p style={{ marginBottom: '16px' }} data-speakable="true">UK Shopify agencies publish prices from about £1,500 for a standard store setup to £30k and up for Shopify Plus. Williams Commerce listed £19,500 for a custom design store, and Webdigita listed £8,000 to £18,500 for a standard WooCommerce to Shopify move. Each figure below is that firm&#8217;s own, read on its page on 30 November 2026. They are market ranges, not our prices.</p>
         <div style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', marginBottom: '12px' }}>
           <table className="cmp-table" style={{ minWidth: '520px' }}>
@@ -912,8 +1025,10 @@ export default function ShopifyDevelopmentPage() {
             </tbody>
           </table>
         </div>
-        <p style={{ ...srcNote, marginBottom: '20px' }}>Read 30 November 2026 on each firm&#8217;s own page. VAT is not stated on the Williams Commerce or Imaginaire pages. A freelance Shopify developer may charge less for a small fix; scope varies, so ask every bidder to list what the price includes.</p>
-        <h3 style={{ fontSize: '15px', marginBottom: '10px' }}>Six things that decide where your store lands</h3>
+        <p style={{ ...srcNote, marginBottom: '20px' }}>Read 30 November 2026 on each firm&#8217;s own page. VAT is not stated on the Williams Commerce or Imaginaire pages. A freelance Shopify developer may charge less for a small fix. Your Shopify store cost depends on scope, so ask every bidder to list what the price includes.</p>
+        <h3 style={{ fontSize: '15px', marginBottom: '10px' }}>Shopify cost per month in the UK: the plan fee</h3>
+        <p style={{ marginBottom: '20px' }}>The Shopify rates UK merchants pay for the platform itself are set by Shopify, not by any agency. Its <a href="https://www.shopify.com/uk/pricing" target="_blank" rel="noopener" style={inlineLink}>UK pricing page</a>, read on 4 December 2026, puts the Shopify monthly cost UK sellers pay at £19 on Basic, £49 on Grow and £259 on Advanced when billed yearly (£25, £65 and £344 paying monthly). Shopify Plus starts at £1,800 a month.</p>
+        <h3 style={{ fontSize: '15px', marginBottom: '10px' }}>How much does a Shopify website cost? Six things decide it</h3>
         <ol className="spec-list">
           <li><strong>Design depth.</strong> How many page templates need their own custom design, not just a colour change.</li>
           <li><strong>Catalogue shape.</strong> Number of products, variants, bundles and custom fields to set up or move.</li>
@@ -922,7 +1037,7 @@ export default function ShopifyDevelopmentPage() {
           <li><strong>Migration.</strong> Moving data and redirects from WooCommerce, Magento or another platform adds planning and testing.</li>
           <li><strong>Support after launch.</strong> A one-off build, or a build followed by monthly support.</li>
         </ol>
-        <p style={{ marginTop: '16px' }}><strong>How FactoryJet prices:</strong> a fixed price per agreed scope, quoted in writing after a short scoping call, and a working demo before you sign.</p>
+        <p style={{ marginTop: '16px' }}><strong>How FactoryJet prices:</strong> the cost for Shopify website work is a fixed price per agreed scope, quoted in writing after a short scoping call, and a working demo before you sign.</p>
       </div>
       <div className="card">
         <span className="panel-title">Three engagement shapes</span>
@@ -1054,18 +1169,6 @@ export default function ShopifyDevelopmentPage() {
 
       <div>
         <div className="panel">
-          <span className="panel-title">Where our UK Shopify clients are</span>
-          <ul className="spec-list">
-            <li>London and the South East</li>
-            <li>Manchester, Liverpool and the North West</li>
-            <li>Birmingham and the West Midlands</li>
-            <li>Leeds, Sheffield and Yorkshire</li>
-            <li>Nottingham and the East Midlands</li>
-            <li>Bristol and the South West</li>
-            <li>Edinburgh and Glasgow</li>
-          </ul>
-        </div>
-        <div className="panel" style={{ marginTop: '16px' }}>
           <span className="panel-title">A worked example, not a forecast</span>
           <p style={{ fontSize: '13px', marginBottom: '12px' }}>Conversion rate is the share of visitors who buy. Take a shop with 5,000 visits a month.</p>
           <ul className="spec-list">
@@ -1104,13 +1207,13 @@ export default function ShopifyDevelopmentPage() {
         </thead>
         <tbody>
           <tr><td className="feat">Best for</td><td className="fj">Builds, migrations, Plus and B2B</td><td>Small, clear jobs</td><td>A year or more of steady work</td><td>Very early stores</td></tr>
-          <tr><td className="feat">Custom Figma design</td><td className="fj yes">✓ Yes</td><td className="partial">Sometimes</td><td className="partial">Depends on hire</td><td className="no">✗ No</td></tr>
-          <tr><td className="feat">Design, code, testing and launch in one team</td><td className="fj yes">✓ Yes</td><td className="no">✗ One person</td><td className="partial">Partial</td><td className="no">✗ You do it</td></tr>
-          <tr><td className="feat">Cover if someone is ill or leaves</td><td className="fj yes">✓ Yes</td><td className="no">✗ Rarely</td><td className="partial">Only with a team</td><td className="no">N/A</td></tr>
-          <tr><td className="feat">Shopify Plus and B2B</td><td className="fj yes">✓ Yes</td><td className="partial">Varies</td><td className="partial">Varies</td><td className="no">✗ No</td></tr>
-          <tr><td className="feat">Migration with redirect map</td><td className="fj yes">✓ Yes</td><td className="partial">Varies</td><td className="partial">Varies</td><td className="no">✗ No</td></tr>
-          <tr><td className="feat">Speed audit before handover</td><td className="fj yes">✓ Always</td><td className="partial">Varies</td><td className="partial">Varies</td><td className="no">✗ No</td></tr>
-          <tr><td className="feat">Code ownership</td><td className="fj yes">✓ Your GitHub, launch day</td><td className="yes">✓ Usually</td><td className="yes">✓ Yes</td><td className="partial">Theme licence</td></tr>
+          <tr><td className="feat">Custom Figma design</td><td className="fj yes">Yes</td><td className="partial">Sometimes</td><td className="partial">Depends on hire</td><td className="no">No</td></tr>
+          <tr><td className="feat">Design, code, testing and launch in one team</td><td className="fj yes">Yes</td><td className="no">One person</td><td className="partial">Partial</td><td className="no">You do it</td></tr>
+          <tr><td className="feat">Cover if someone is ill or leaves</td><td className="fj yes">Yes</td><td className="no">Rarely</td><td className="partial">Only with a team</td><td className="no">N/A</td></tr>
+          <tr><td className="feat">Shopify Plus and B2B</td><td className="fj yes">Yes</td><td className="partial">Varies</td><td className="partial">Varies</td><td className="no">No</td></tr>
+          <tr><td className="feat">Migration with redirect map</td><td className="fj yes">Yes</td><td className="partial">Varies</td><td className="partial">Varies</td><td className="no">No</td></tr>
+          <tr><td className="feat">Speed audit before handover</td><td className="fj yes">Always</td><td className="partial">Varies</td><td className="partial">Varies</td><td className="no">No</td></tr>
+          <tr><td className="feat">Code ownership</td><td className="fj yes">Your GitHub, launch day</td><td className="yes">Usually</td><td className="yes">Yes</td><td className="partial">Theme licence</td></tr>
           <tr><td className="feat">How you pay</td><td className="fj">Fixed quote, milestones</td><td>Hourly or fixed</td><td>Salary and overheads</td><td>One-off theme licence</td></tr>
           <tr><td className="feat">Typical time to launch</td><td className="fj">3 to 5 weeks</td><td>Varies with availability</td><td>After hiring and onboarding</td><td>Days, if you do it yourself</td></tr>
         </tbody>
@@ -1166,16 +1269,16 @@ export default function ShopifyDevelopmentPage() {
   <div className="wrap">
     <div className="col-6040">
       <div>
-        <span className="eyebrow">HIRE A SHOPIFY DEVELOPER UK</span>
-        <h2 style={{ marginBottom: '20px' }}>Shopify experts in the UK you can reach in UK hours</h2>
+        <span className="eyebrow">HIRE SHOPIFY DEVELOPER UK</span>
+        <h2 style={{ marginBottom: '20px' }}>Shopify developers UK brands hire for builds, fixes and extra capacity</h2>
         <div className="stack">
-          <p className="lead">Most UK brands are not looking for a marketplace gig. They want Shopify store developers who have shipped stores that take real money, and who answer a message on a Tuesday afternoon. Every FactoryJet engagement gives you one named developer who designs, builds and launches the store, then stays reachable afterwards.</p>
+          <p className="lead">Most UK brands are not looking for a marketplace gig. They want a Shopify website developer who has shipped stores that take real money, and who answers a message on a Tuesday afternoon. Every FactoryJet engagement gives you one named developer who designs, builds and launches the store, then stays reachable afterwards.</p>
 
           <h3 style={{ fontSize: '15px', marginTop: '4px', marginBottom: '10px' }}>When UK teams bring us in</h3>
           <ul className="spec-list">
             <li>You have outgrown a theme-store template and need a custom build</li>
             <li>You are moving from WooCommerce or Magento and want it done properly</li>
-            <li>Your in-house team needs a Shopify developer for extra capacity</li>
+            <li>Your in-house team needs to hire Shopify experts for extra capacity</li>
             <li>A previous agency or freelancer went quiet mid-project</li>
             <li>You need Shopify Plus for B2B, checkout changes or several storefronts</li>
             <li>Peak trading is coming and the checkout has never been stress tested</li>
@@ -1201,7 +1304,7 @@ export default function ShopifyDevelopmentPage() {
               <li><a href="/uk/shopify-xero-integration" style={inlineLink}>Shopify Xero integration</a></li>
               <li><a href="/uk/b2b-ecommerce" style={inlineLink}>B2B ecommerce</a></li>
               <li><a href="/uk/ecommerce-consultant" style={inlineLink}>Ecommerce consultant, before you choose a platform</a></li>
-              <li><a href="/uk/shopify-seo" style={inlineLink}>Shopify SEO</a></li>
+              <li><a href="/uk/shopify-seo" style={inlineLink}>Shopify SEO services</a></li>
               <li><a href="/uk/headless-shopify-development" style={inlineLink}>Headless Shopify development</a></li>
               <li><a href="/uk/shopify-maintenance-services" style={inlineLink}>Shopify maintenance and support retainers</a></li>
               <li><a href="/uk/shopify-ai-agents" style={inlineLink}>Shopify AI agents for store operations</a></li>
@@ -1338,7 +1441,7 @@ export default function ShopifyDevelopmentPage() {
                           </svg>
                         </span>
                       </summary>
-                      <div className="faq-ans"><p>{f.answer}</p></div>
+                      <div className="faq-ans"><p>{f.answerContent ?? f.answer}</p></div>
                     </details>
                   </li>
                 ))}
@@ -1399,7 +1502,7 @@ export default function ShopifyDevelopmentPage() {
 <section className="sec" style={{ background: 'var(--cream)' }}>
   <div className="wrap">
     <span className="eyebrow">Serving the UK</span>
-    <h2 style={{ fontSize: 'clamp(1.25rem,2.5vw,1.75rem)', marginTop: '8px', marginBottom: '24px' }}>Shopify developers for UK brands, from London to Leeds and Nottingham</h2>
+    <h2 style={{ fontSize: 'clamp(1.25rem,2.5vw,1.75rem)', marginTop: '8px', marginBottom: '24px' }}>Shopify developers for businesses across the UK</h2>
     <ul style={{ display: 'flex', flexWrap: 'wrap', gap: '10px', listStyle: 'none', margin: 0, padding: 0 }}>
       <li><a href="/uk/london" className="city-pill">London</a></li>
       <li><a href="/uk/manchester" className="city-pill">Manchester</a></li>

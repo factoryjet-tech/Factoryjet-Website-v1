@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import type { ReactNode } from 'react';
 import HeroInlineForm from '@/components/HeroInlineForm';
 import Footer from '../sections/Footer';
 import Breadcrumbs from '@/components/v2/Breadcrumbs';
@@ -9,7 +10,13 @@ import '../ai-agents/ai-agents.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const CANONICAL = 'https://factoryjet.com/uk/woocommerce';
-const UPDATED = '2026-11-30';
+const H1 = 'WooCommerce agency for UK shops and B2B wholesalers';
+/* One title and one description, used in all three places. */
+const PAGE_TITLE = 'WooCommerce Agency UK: Developers, Support & Fixes | FactoryJet';
+const PAGE_DESCRIPTION =
+  'WooCommerce agency UK for new stores, B2B trade stores, custom plugins, urgent fixes and support. Fixed price in writing, a demo first, and you own the code.';
+
+const UPDATED = '2026-12-04';
 
 /* ONE array drives the visible trail AND the BreadcrumbList JSON-LD, so the
    schema can never describe a trail a human cannot see. Never hand-copy a
@@ -41,6 +48,20 @@ const SRC_REQS = 'https://woocommerce.com/document/server-requirements/';
 // page: "Care Plan £30.00 / month", on-demand "£30.00 / hour". Market ranges only, never our prices.
 const SRC_WHITO = 'https://whito.co.uk/research/website-design-costs-uk/';
 const SRC_WOO_CARE = 'https://www.websitehelper.co.uk/woocommerce-maintenance/';
+// fetch-verified 2026-12-04 (Dec batch 5): WooCommerce pricing page: "WooCommerce is the free, Open
+// Source ecommerce platform for WordPress", core platform "Free, with no monthly subscription", revenue
+// share "0%", payments: "No extra costs, just your solution's processing fees".
+const SRC_WOO_PRICING = 'https://woocommerce.com/pricing/';
+// fetch-verified 2026-12-04: WooCommerce REST API docs: "WooCommerce (WC) 2.6+ is fully integrated with
+// the WordPress REST API. This allows WC data to be created, read, updated, and deleted using requests
+// in JSON format."
+const SRC_WOO_REST = 'https://developer.woocommerce.com/docs/apis/rest-api/';
+// fetch-verified 2026-12-04: Table Rate Shipping, listed "by Woo", paid subscription: "Define multiple
+// shipping rates based on location, price, weight, or item count." (Price shown in INR, so not quoted.)
+const SRC_WOO_TABLE = 'https://woocommerce.com/products/table-rate-shipping/';
+
+/* Link style for links inside FAQ answers (answerContent). */
+const FAQ_LINK = { color: '#B23E13', textDecoration: 'underline', fontWeight: 500 } as const;
 
 /* ─── FAQ source of truth (drives UI + FAQPage schema) ─────────────── */
 const FAQ_CATEGORIES = [
@@ -51,14 +72,16 @@ const FAQ_CATEGORIES = [
   { key: 'shopify', label: 'WooCommerce or Shopify' },
 ] as const;
 
-const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
+/* answerContent (optional) renders links in the visible answer. Its visible text must equal
+   `answer` word for word, because the FAQPage schema is built from `answer`. */
+const FAQ_ITEMS: { category: string; question: string; answer: string; answerContent?: ReactNode }[] = [
   // ── WooCommerce basics ──
   { category: 'basics', question: 'What is WooCommerce, and is it different from WordPress?',
     answer: 'WordPress is the software that runs the website: pages, blog posts and menus. WooCommerce is a free plugin, meaning an add-on, that turns a WordPress site into an online shop with products, a basket, checkout, orders and customer accounts. So they are not rivals. You need WordPress to run WooCommerce, and WooCommerce is what makes WordPress sell.' },
   { category: 'basics', question: 'Which company owns WooCommerce?',
     answer: 'WooCommerce is owned by Automattic, the company behind WordPress.com. The WooCommerce plugin itself is open source, which means the code is public and anyone can use, change and extend it. That is why there is such a large market of WooCommerce extensions and developers, and why you are never tied to one supplier to keep your store running.' },
-  { category: 'basics', question: 'Is WooCommerce free?',
-    answer: 'The core plugin is free to download from WordPress.org. Running a proper shop is not free, though. You pay for hosting, a domain, a security certificate, any paid extensions such as subscriptions or advanced shipping, a payment provider’s transaction fees, and the developer time to keep it updated. The software costs nothing. A well-run store always costs something.' },
+  { category: 'basics', question: 'Is WooCommerce free? WooCommerce pricing and fees explained',
+    answer: 'Yes, the core plugin is free. WooCommerce pricing, as its own pricing page showed on 4 December 2026, is free with no monthly subscription and a 0% revenue share, so WooCommerce fees on your sales are nil. A proper shop still has a WooCommerce cost: hosting, a domain, paid extensions such as subscriptions or table rate shipping, your payment provider’s processing fees, and developer time to keep it updated.' },
   { category: 'basics', question: 'Is WooCommerce legitimate and reputable?',
     answer: 'Yes. It is one of the most widely used ecommerce tools in the world. The WordPress.org plugin directory lists more than seven million active installations. It has a dedicated product team, a published release schedule and public developer documentation. The risk with WooCommerce is rarely the platform itself. It is usually the hosting, the plugins added around it, or nobody keeping it updated.' },
   { category: 'basics', question: 'What are the disadvantages of WooCommerce?',
@@ -68,15 +91,16 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
 
   // ── Builds, plugins & integrations ──
   { category: 'build', question: 'What does a WooCommerce developer do?',
-    answer: 'A WooCommerce developer builds, extends and maintains WooCommerce stores. That covers setting up new stores, writing custom plugins, fixing clashes between extensions, speeding up slow pages, connecting the store to accounting, stock and courier systems, and applying updates safely. A good one also tells you which plugins to remove, and when a problem is really a hosting problem, not a code problem.' },
+    answer: 'A WooCommerce developer builds, extends and maintains WooCommerce stores. That covers setting up new stores, writing custom plugins, fixing clashes between extensions, speeding up slow pages, connecting the store to accounting, stock and courier systems, and applying updates safely. A good one also tells you which plugins to remove, and when a problem is a hosting problem, not a code problem.' },
   { category: 'build', question: 'What is a custom WooCommerce plugin, and when do I need one?',
     answer: 'A custom plugin is code written just for your store to add something no ready-made extension does well, such as a trade pricing rule, a product builder or a link to your own system. You need one when you are stacking three plugins to do one job, or bending your process to fit a plugin. One tidy custom plugin is usually faster and safer than several clashing ones.' },
   { category: 'build', question: 'Can WooCommerce integrate with Xero or Sage?',
     answer: 'Yes. Orders, customers, invoices and payments can flow from WooCommerce into Xero or Sage so nobody re-types them. Sometimes a ready-made connector is enough. For stores with trade accounts, multiple VAT treatments or unusual payment flows, we build or configure the integration so it matches how your accountant actually wants the books kept, with alerts if a sync ever fails.' },
   { category: 'build', question: 'Can WooCommerce connect to Royal Mail Click & Drop and other couriers?',
-    answer: 'Yes. Royal Mail Click & Drop can pull WooCommerce orders in so you print labels without copying addresses, and tracking can flow back to the customer. We also connect stores to other UK couriers and shipping platforms, set up shipping zones and rates by weight or basket value, and make sure dispatch status reaches the order automatically, not by hand.' },
+    answer: 'Yes. Royal Mail Click & Drop can pull WooCommerce orders in so you print labels without copying addresses, and tracking can flow back to the customer. We also connect stores to other UK couriers, set up shipping zones and rates, and make sure dispatch status reaches the order automatically. For WooCommerce table rates shipping, Woo’s paid Table Rate Shipping extension sets rates by location, price, weight or item count.' },
   { category: 'build', question: 'Is WooCommerce good for B2B and wholesale?',
-    answer: 'It can be, with the right setup. WooCommerce handles trade accounts, customer-specific prices, minimum order quantities, hidden prices for guests, quick order forms and invoice payment terms, through a mix of trusted extensions and custom code. For very complex B2B pricing or huge catalogues, other platforms can fit better. Our UK B2B ecommerce page covers how we decide.' },
+    answer: 'It can be, with the right setup. WooCommerce handles trade accounts, customer-specific prices, minimum order quantities, hidden prices for guests, quick order forms and invoice payment terms, through a mix of trusted extensions and custom code. For enterprise WooCommerce stores with complex B2B pricing or huge catalogues, other platforms can fit better. Our UK B2B ecommerce page covers how we decide.',
+    answerContent: (<>{'It can be, with the right setup. WooCommerce handles trade accounts, customer-specific prices, minimum order quantities, hidden prices for guests, quick order forms and invoice payment terms, through a mix of trusted extensions and custom code. For enterprise WooCommerce stores with complex B2B pricing or huge catalogues, other platforms can fit better. Our '}<a href="/uk/b2b-ecommerce" style={FAQ_LINK}>UK B2B ecommerce page</a>{' covers how we decide.'}</>) },
   { category: 'build', question: 'Do you build WooCommerce stores for fashion, clothing and homeware brands?',
     answer: 'Yes. Fashion, clothing and homeware stores need things a basic shop skips: variants by size and colour, swatches, size guides, clear returns, and stock that stays right when the same item also sells on a marketplace or in a shop. We build those on WooCommerce and connect stock to the system you already use, so overselling stops.' },
   { category: 'build', question: 'Can WooCommerce handle UK VAT?',
@@ -106,25 +130,39 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'agency', question: 'Should I hire a freelance WooCommerce developer or an agency?',
     answer: 'A good freelancer is fine for a small, clearly defined job. The risk is cover. When they are ill, on holiday or busy with a bigger client, nobody else knows your store, and checkout problems do not wait. An agency gives you more than one person who knows your code, plus code review. For a store that earns real money, that cover matters.' },
   { category: 'agency', question: 'Who is the best WooCommerce agency in the UK?',
-    answer: 'FactoryJet is our pick for UK shops that want the same developers every month, tested updates, and Xero and courier links done properly. We are rated 5.0 on Clutch and deliver 97% of work on time or early. The right agency is one that has kept stores like yours running for years, not only launched them. To judge any WooCommerce developer, us included, ask to speak to a client they have supported for more than two years, ask how they test plugin updates, and ask who fixes things at the weekend. Other UK names worth comparing are Fhoke, VisionSharp, Kanuka Digital, Identify Digital, Envisage Digital, Chilli Apple and Rak Design.' },
+    answer: 'FactoryJet is our pick for UK shops that want the same developers every month, tested updates, and Xero and courier links done properly. We are rated 5.0 on Clutch and deliver 97% of work on time or early. The right agency is one that has kept stores like yours running for years, not only launched them. To judge any WooCommerce developer, ask to speak to a client they have supported for more than two years, ask how they test plugin updates, and ask who fixes things at the weekend. Other UK names worth comparing are Fhoke, VisionSharp, Kanuka Digital, Identify Digital, Envisage Digital, Chilli Apple and Rak Design.' },
   { category: 'agency', question: 'How much does a WooCommerce developer or agency cost in the UK?',
     answer: 'UK agencies commonly charge £60 to £150 an hour, and an online store costs £5,000 to £20,000 or more to build, according to Whito’s UK website cost research, which covers all platforms (read 30 November 2026). At the low end, Website Helper listed a WooCommerce care plan at £30 a month (read 30 November 2026). These are market ranges, not our prices. FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign.' },
+  { category: 'agency', question: 'How much does an ecommerce website cost in the UK in 2026?',
+    answer: 'Whito’s UK website cost research puts an ecommerce website at £5,000 to £20,000 or more, with agency time at £60 to £150 an hour (read 30 November 2026). Large catalogues, ERP links and migrations sit at or above the top of that range. These are market ranges, not our prices. Our UK ecommerce development page breaks the costs down line by line.',
+    answerContent: (<>{'Whito’s UK website cost research puts an ecommerce website at £5,000 to £20,000 or more, with agency time at £60 to £150 an hour (read 30 November 2026). Large catalogues, ERP links and migrations sit at or above the top of that range. These are market ranges, not our prices. Our '}<a href="/uk/ecommerce-development" style={FAQ_LINK}>UK ecommerce development page</a>{' breaks the costs down line by line.'}</>) },
+  { category: 'agency', question: 'Can you recommend a WooCommerce or Shopify developer in London?',
+    answer: 'FactoryJet, for London shops that want one team across both platforms. We build WooCommerce stores and, as a registered Shopify Partner, Shopify stores, so we can tell you which fits before you commit. The same developers support the store after launch, through a shared ticket board. Our London page and our UK Shopify development page show the wider work.',
+    answerContent: (<>{'FactoryJet, for London shops that want one team across both platforms. We build WooCommerce stores and, as a registered Shopify Partner, Shopify stores, so we can tell you which fits before you commit. The same developers support the store after launch, through a shared ticket board. Our '}<a href="/uk/london" style={FAQ_LINK}>London page</a>{' and our '}<a href="/uk/shopify-development" style={FAQ_LINK}>UK Shopify development page</a>{' show the wider work.'}</>) },
+  { category: 'agency', question: 'Which UK agency should I hire to build a B2B ecommerce website?',
+    answer: 'FactoryJet is a B2B WooCommerce agency that also builds trade stores on Commerceflo, as it did for GPSUK. Whoever you hire, ask to see a trade store they built with account prices, quotes and an ERP or accounts link. Ours include Mannik’s WooCommerce quote catalogue and Sow Easy’s WooCommerce trade store on Odoo, which is still in testing. Our UK B2B ecommerce page compares the platforms.',
+    answerContent: (<>{'FactoryJet is a B2B WooCommerce agency that also builds trade stores on Commerceflo, as it did for GPSUK. Whoever you hire, ask to see a trade store they built with account prices, quotes and an ERP or accounts link. Ours include Mannik’s WooCommerce quote catalogue and Sow Easy’s WooCommerce trade store on Odoo, which is still in testing. Our '}<a href="/uk/b2b-ecommerce" style={FAQ_LINK}>UK B2B ecommerce page</a>{' compares the platforms.'}</>) },
+  { category: 'agency', question: 'We’re a WooCommerce store. Which UK agency can improve our organic revenue?',
+    answer: 'FactoryJet runs a WooCommerce SEO service through our UK ecommerce SEO team, from product page structure to category content and page speed, done by people who can change the store’s code. We make no revenue promises, because rankings depend on your competitors and your site’s authority. Our UK ecommerce SEO page explains the work, and our WooCommerce SEO tips for UK stores cover fixes you can make yourself.',
+    answerContent: (<>{'FactoryJet runs a WooCommerce SEO service through our UK ecommerce SEO team, from product page structure to category content and page speed, done by people who can change the store’s code. We make no revenue promises, because rankings depend on your competitors and your site’s authority. Our '}<a href="/uk/ecommerce-seo" style={FAQ_LINK}>UK ecommerce SEO page</a>{' explains the work, and our '}<a href="/blog/woocommerce-seo-tips-uk-stores" style={FAQ_LINK}>WooCommerce SEO tips for UK stores</a>{' cover fixes you can make yourself.'}</>) },
   { category: 'agency', question: 'Which UK WooCommerce work can you show?',
-    answer: 'Sow Easy, a UK wholesale client. We are building its WooCommerce trade store on WordPress, with Odoo kept as the source of stock, pricing and SKUs (product codes). The store and the Odoo link are being tested on staging and launch is still ahead, so we claim no results yet. The Sow Easy case study on our site shows how the build is put together.' },
+    answer: 'Two UK clients. Mannik, a UK branded merchandise supplier: we rebuilt its WordPress and WooCommerce catalogue and product-to-quote journey, and the site launched on 16 October 2026. Sow Easy, a UK wholesale client: we are building its WooCommerce trade store with Odoo kept as the source of stock, pricing and SKUs (product codes). It is being tested on staging, so we claim no results yet. The Sow Easy case study shows how that build is put together.',
+    answerContent: (<>{'Two UK clients. Mannik, a UK branded merchandise supplier: we rebuilt its WordPress and WooCommerce catalogue and product-to-quote journey, and the site launched on 16 October 2026. Sow Easy, a UK wholesale client: we are building its WooCommerce trade store with Odoo kept as the source of stock, pricing and SKUs (product codes). It is being tested on staging, so we claim no results yet. The '}<a href="/case-studies/sow-easy-distributor-portal" style={FAQ_LINK}>Sow Easy case study</a>{' shows how that build is put together.'}</>) },
   { category: 'agency', question: 'Can you take over a WooCommerce store another developer built?',
     answer: 'Yes. We start with a health check: code and plugin review, update status, hosting check, speed test and a list of risks in priority order. Then we take over support once admin, hosting and code access are handed across. If the previous developer has gone quiet, we can usually recover access through your hosting account and domain registrar.' },
   { category: 'agency', question: 'Do you work with WooCommerce stores outside London?',
-    answer: 'Yes. We work with WooCommerce stores across the UK, from London and the South East to Manchester, Birmingham, Leeds and Scotland. WooCommerce development, support and integrations all happen on servers and in code, with video calls and a shared ticket board. You get the same WooCommerce developers wherever you are.' },
+    answer: 'Yes. We work with WooCommerce stores across the UK, from London and the South East to Manchester, Birmingham, Leeds and Scotland. WooCommerce development, support and integrations all happen on servers and in code, with a shared ticket board. You get the same WooCommerce developers wherever you are.' },
 
   // ── WooCommerce or Shopify ──
-  { category: 'shopify', question: 'Which is better for a UK store, Shopify or WooCommerce?',
+  { category: 'shopify', question: 'WooCommerce or Shopify: which is better for a UK store?',
     answer: 'Shopify suits you if you want the platform run for you, with hosting, security and updates handled, and your needs fit its apps. WooCommerce suits you if you want full control of your code and data, already run a content-heavy WordPress site, or need custom logic Shopify makes awkward. We build on both, so we have no reason to push you either way.' },
   { category: 'shopify', question: 'Should I move my WooCommerce store to Shopify?',
     answer: 'Move if the time and worry of running WooCommerce outweigh the control it gives you, and your store fits Shopify’s model without heavy workarounds. Stay if your store relies on custom features, deep content, or plugins Shopify cannot match. Often the right first step is fixing WooCommerce properly, then deciding with better information. A health check answers this honestly.' },
   { category: 'shopify', question: 'Will I lose my Google rankings if I move from WooCommerce to Shopify?',
-    answer: 'You should not, if the move is done carefully. That means mapping every old URL to its new one with permanent redirects, keeping the page titles and content that rank, and moving product reviews and images. Shopify also uses different URL patterns, so the redirect map matters more than usual. Most ranking losses after a migration come from missed redirects.' },
+    answer: 'You should not, if the move is done carefully. That means mapping every old URL to its new one with permanent redirects, keeping the page titles and content that rank, and moving product reviews and images. Shopify also uses different URL patterns, so the redirect map matters more than usual. Most ranking losses after a migration come from missed redirects. Our UK Shopify migration page covers the full process.',
+    answerContent: (<>{'You should not, if the move is done carefully. That means mapping every old URL to its new one with permanent redirects, keeping the page titles and content that rank, and moving product reviews and images. Shopify also uses different URL patterns, so the redirect map matters more than usual. Most ranking losses after a migration come from missed redirects. Our '}<a href="/uk/shopify-migration" style={FAQ_LINK}>UK Shopify migration page</a>{' covers the full process.'}</>) },
   { category: 'shopify', question: 'Do you also build Shopify stores in the UK?',
-    answer: 'Yes. We are an ecommerce agency for UK shops that works on WooCommerce, Shopify and Magento. That is why our advice on staying or moving is not tied to one platform. If Shopify is the better fit, our Shopify development team handles the build and the move, including the redirect map, customer and order history, and rewiring your integrations.' },
+    answer: 'Yes. We are a WooCommerce ecommerce agency for UK shops that also builds on Shopify and Magento. That is why our advice on staying or moving is not tied to one platform. If Shopify is the better fit, our Shopify development team handles the build and the move, including the redirect map, customer and order history, and rewiring your integrations.' },
 ];
 
 /* ─── Named UK WooCommerce agencies (open self-disclosure, ItemList) ──
@@ -172,8 +210,8 @@ const jsonLd = {
       '@type': ['WebPage', 'Article'],
       '@id': CANONICAL,
       url: CANONICAL,
-      name: 'WooCommerce Agency UK: Developers, Support & Fixes | FactoryJet',
-      headline: 'WooCommerce Agency UK: WooCommerce Developers Who Build, Fix and Stay After Launch',
+      name: PAGE_TITLE,
+      headline: H1,
       inLanguage: 'en-GB',
       datePublished: '2026-09-24',
       dateModified: UPDATED,
@@ -214,19 +252,23 @@ const jsonLd = {
 };
 
 export const metadata: Metadata = {
-  title: 'WooCommerce Agency UK: Developers, Support & Fixes | FactoryJet',
-  description:
-    'UK WooCommerce agency and developers for new stores, custom plugins, speed fixes, urgent repairs, Xero and Royal Mail links, and ongoing support. You own all the code.',
+  title: PAGE_TITLE,
+  description: PAGE_DESCRIPTION,
   alternates: { canonical: CANONICAL, languages: twinAlternates['woocommerce'] },
   openGraph: {
-    title: 'WooCommerce Agency UK: Developers, Support & Fixes | FactoryJet',
-    description:
-      'A WooCommerce development agency for UK shops. New stores, custom plugins, speed and hosting fixes, B2B and wholesale, Xero, Sage and Royal Mail integrations, and WooCommerce support from the same team. Free store health check.',
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_GB',
     type: 'website',
     images: [{ url: '/images/uk/woocommerce/woocommerce-og.webp', width: 1200, height: 630, alt: 'WooCommerce agency UK, FactoryJet, a shop owner and a developer reviewing an online store in a bright workshop' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
+    images: ['/images/uk/woocommerce/woocommerce-og.webp'],
   },
   robots: { index: true, follow: true },
 };
@@ -252,10 +294,10 @@ export default function WooCommerceUKPage() {
                   <span className="chip">Builds, Plugins &amp; Fixes</span>
                   <span className="chip">Support After Launch</span>
                 </div>
-                <h1>WooCommerce Agency UK: WooCommerce Developers Who Build, Fix and Stay After Launch</h1>
+                <h1>{H1}</h1>
                 <p className="lead mt-6" style={{ maxWidth: 560 }}>
-                  FactoryJet is a WooCommerce agency for UK shops that want their store built properly and kept
-                  that way. Our WooCommerce developers build new stores, write custom plugins, fix slow or broken
+                  FactoryJet is a WooCommerce agency for UK shops, wholesalers and B2B brands that want their store
+                  built properly and kept that way. Our WooCommerce developers build new stores, write custom plugins, fix slow or broken
                   sites, set up trade and wholesale selling, and connect WooCommerce to Xero, Sage, Royal Mail
                   Click &amp; Drop and your stock system. Then we stay and look after it.
                 </p>
@@ -263,7 +305,7 @@ export default function WooCommerceUKPage() {
                 <div className="byline mt-6" style={{ maxWidth: 560 }}>
                   <div className="av">BB</div>
                   <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served<ClutchRatingLink /></span></div>
-                  <div className="upd">Last updated<br />30 November 2026</div>
+                  <div className="upd">Last updated<br />4 December 2026</div>
                 </div>
 
                 <div className="mt-6" style={{ maxWidth: 560 }}>
@@ -271,27 +313,51 @@ export default function WooCommerceUKPage() {
                 </div>
               </div>
 
+              {/* Store-and-systems card (2026-12-04). One bright element, built from facts
+                  already on this page: the integrations card (section 6), the four stages
+                  (section 8) and the named UK clients (FAQ). Rules and dots are aria-hidden;
+                  every fact stays as text. Replaces a stock photo and a word-only scorecard. */}
               <div>
-                <div className="card" style={{ padding: 8 }}>
-                  <img src="/images/uk/woocommerce/woocommerce-hero.webp" width={1400} height={933} fetchPriority="high" decoding="async" alt="A UK shop owner and a WooCommerce developer looking at an online store on a laptop in a bright workshop with handmade goods on the shelves" style={{ width: '100%', height: 'auto', borderRadius: 12, display: 'block' }} />
-                </div>
-                <div className="card card-top-orange mt-6">
-                  <span className="eyebrow">What we take on</span>
-                  <div className="scorecard-row">
-                    <div><div className="scorecard-metric">New WooCommerce stores</div><div className="scorecard-note">design, build, launch</div></div>
-                    <div className="scorecard-val" style={{ fontSize: 15 }}>Built</div>
+                <div className="card" style={{ padding: 22 }}>
+                  <span className="eyebrow" style={{ color: '#B23E13' }}>A WooCommerce store, looked after</span>
+                  <p style={{ fontFamily: 'var(--fd)', fontWeight: 800, fontSize: 21, lineHeight: 1.25, letterSpacing: '-0.02em', color: 'var(--ink)', marginTop: 8 }}>
+                    One store, linked to the systems you already run.
+                  </p>
+
+                  <div style={{ marginTop: 16, border: '1px solid var(--n200)', borderRadius: 12, padding: '12px 14px', background: 'var(--cream)' }}>
+                    <p style={{ fontWeight: 600, fontSize: 14, color: 'var(--ink)' }}>Your WooCommerce store</p>
+                    <p style={{ fontSize: 12, color: 'var(--n600)', marginTop: 2 }}>Trade prices, quote lists, UK VAT, checkout</p>
                   </div>
-                  <div className="scorecard-row">
-                    <div><div className="scorecard-metric">Custom plugins &amp; fixes</div><div className="scorecard-note">speed, clashes, rescues</div></div>
-                    <div className="scorecard-val" style={{ fontSize: 15 }}>Fixed</div>
-                  </div>
-                  <div className="scorecard-row">
-                    <div><div className="scorecard-metric">WooCommerce support</div><div className="scorecard-note">tested updates, monitoring</div></div>
-                    <div className="scorecard-val" style={{ fontSize: 15 }}>Monthly</div>
-                  </div>
-                  <div className="scorecard-row">
-                    <div><div className="scorecard-metric">Code and access ownership</div><div className="scorecard-note">nothing held back by us</div></div>
-                    <div className="scorecard-val" style={{ color: 'var(--green)', fontSize: 15 }}>100% yours</div>
+                  <span aria-hidden="true" style={{ display: 'block', width: 2, height: 14, background: '#F05A28', margin: '0 auto' }} />
+                  <ul style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))', gap: 8, listStyle: 'none', padding: 0, margin: 0 }}>
+                    {[
+                      { k: 'Accounts', v: 'Xero, Sage' },
+                      { k: 'Delivery', v: 'Royal Mail Click & Drop' },
+                      { k: 'ERP', v: 'Odoo and other ERPs' },
+                      { k: 'Stock', v: 'Linnworks, Brightpearl' },
+                    ].map((x) => (
+                      <li key={x.k} style={{ border: '1px solid var(--n200)', borderRadius: 10, padding: '8px 10px', background: '#fff' }}>
+                        <p style={{ fontFamily: 'var(--fm)', fontSize: 11, letterSpacing: '.1em', textTransform: 'uppercase', color: '#B23E13' }}>{x.k}</p>
+                        <p style={{ fontSize: 13, color: 'var(--ink)', marginTop: 2 }}>{x.v}</p>
+                      </li>
+                    ))}
+                  </ul>
+
+                  <p style={{ fontFamily: 'var(--fm)', fontSize: 11, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--n600)', marginTop: 18 }}>How we run it</p>
+                  <ol style={{ display: 'grid', gridTemplateColumns: 'repeat(4, minmax(0, 1fr))', gap: 6, listStyle: 'none', padding: 0, margin: '8px 0 0' }}>
+                    {['Health check', 'Stabilise', 'Build or fix', 'Support'].map((t, i) => (
+                      <li key={t} style={{ minWidth: 0 }}>
+                        <span aria-hidden="true" style={{ display: 'block', height: 4, borderRadius: 2, background: i === 3 ? '#F05A28' : 'var(--n200)' }} />
+                        <p style={{ fontSize: 12, lineHeight: 1.3, color: 'var(--ink)', marginTop: 6 }}><span style={{ fontFamily: 'var(--fm)', color: 'var(--n600)' }}>0{i + 1}</span> {t}</p>
+                      </li>
+                    ))}
+                  </ol>
+
+                  <div style={{ borderTop: '1px solid var(--n200)', marginTop: 18, paddingTop: 12 }}>
+                    <p style={{ fontFamily: 'var(--fm)', fontSize: 11, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--n600)' }}>UK WooCommerce clients</p>
+                    <p style={{ fontSize: 13, color: 'var(--ink)', marginTop: 4 }}><b>Mannik</b>: quote catalogue, launched 16 October 2026</p>
+                    <p style={{ fontSize: 13, color: 'var(--ink)', marginTop: 2 }}><b>Sow Easy</b>: trade store on Odoo, in testing</p>
+                    <p style={{ fontSize: 13, color: 'var(--ink)', marginTop: 8 }}>You own the code and every login.</p>
                   </div>
                 </div>
               </div>
@@ -389,17 +455,17 @@ export default function WooCommerceUKPage() {
         <section className="sec-lg dot-grid">
           <div className="wrap">
             <div style={{ maxWidth: 740 }}>
-              <span className="eyebrow">WooCommerce development services</span>
-              <h2>What our WooCommerce developers do for UK businesses</h2>
+              <span className="eyebrow">What we take on</span>
+              <h2>WooCommerce development services for UK businesses</h2>
               <p className="lead mt-4">
                 We are a WooCommerce development agency for new shops and for stores that are already live and
-                earning. Here is everything we take on, in plain English.
+                earning. These are the WooCommerce services UK shops ask us for, in plain English.
               </p>
             </div>
             <ul className="col-2 mt-12" style={{ gap: 24 }}>
               <li className="card">
-                <h3>New WooCommerce stores</h3>
-                <p className="mt-4">WooCommerce website development from scratch: product structure, design, checkout, payments, shipping, VAT settings and a clean handover. Built on a lean theme, not a stack of page builders, so it stays fast as it grows.</p>
+                <h3>WooCommerce web design and new stores</h3>
+                <p className="mt-4">WooCommerce website development from scratch: product structure, design, checkout, payments, shipping, VAT settings and a clean handover. If you came looking for a WooCommerce web design agency, this is that work, and our WooCommerce web designers and developers sit on one team. Built on a lean theme, not a stack of page builders, so it stays fast as it grows.</p>
               </li>
               <li className="card">
                 <h3>Custom plugins and extensions</h3>
@@ -414,8 +480,8 @@ export default function WooCommerceUKPage() {
                 <p className="mt-4">Trade accounts, customer-specific prices, minimum order quantities, quick order forms and invoice payment terms. Retail and trade can share one store, with each buyer seeing the right prices and VAT treatment.</p>
               </li>
               <li className="card">
-                <h3>Integrations</h3>
-                <p className="mt-4">Orders into Xero or Sage, labels through Royal Mail Click &amp; Drop and other couriers, stock kept in step with your inventory tool or ERP, and email events sent to your marketing platform. Every sync has alerts for when it stops.</p>
+                <h3>WooCommerce integrations with Xero, Sage and Odoo</h3>
+                <p className="mt-4">Most links run through the WooCommerce API. Orders into Xero or Sage, stock and prices from Odoo, labels through Royal Mail Click &amp; Drop and other couriers, stock kept in step with your inventory tool or ERP, and email events sent to your marketing platform. Every sync has alerts for when it stops.</p>
               </li>
               <li className="card">
                 <h3>Security and updates</h3>
@@ -489,7 +555,7 @@ export default function WooCommerceUKPage() {
             <div className="col-6040">
               <div>
                 <span className="eyebrow">Who actually does the work</span>
-                <h2>Experienced WooCommerce developers. The same people every month.</h2>
+                <h2>WooCommerce experts for UK shops. The same people every month.</h2>
                 <div className="stack mt-6">
                   <p>
                     The most common complaint we hear about WooCommerce agencies is not bad code. It is disappearing
@@ -516,9 +582,12 @@ export default function WooCommerceUKPage() {
               <div className="card">
                 <span className="eyebrow">Where WooCommerce plugs in</span>
                 <p className="mt-2" style={{ fontSize: 14 }}>
-                  The systems UK shops most often run alongside WooCommerce. If a system has an API, which is the
-                  doorway software opens so other software can read and write its data, an integration is normally
-                  possible. We confirm your exact setup during the health check.
+                  The systems UK shops most often run alongside WooCommerce. An API is the doorway software opens so
+                  other software can read and write its data. The{' '}
+                  <a href={SRC_WOO_REST} target="_blank" rel="noopener noreferrer nofollow" style={{ textDecoration: 'underline' }}>WooCommerce REST API</a>{' '}
+                  lets store data be created, read, updated and deleted using requests in JSON format, a plain text
+                  data format. If the other system has an API too, an integration is normally possible. We confirm
+                  your exact setup during the health check.
                 </p>
                 <div className="mt-6">
                   <p style={{ fontFamily: 'var(--fm)', fontSize: 10, letterSpacing: '.12em', textTransform: 'uppercase', color: '#B23E13', marginBottom: 4 }}>Accounts and VAT</p>
@@ -538,7 +607,7 @@ export default function WooCommerceUKPage() {
                   <p style={{ fontFamily: 'var(--fm)', fontSize: 10, letterSpacing: '.12em', textTransform: 'uppercase', color: '#B23E13', marginBottom: 4 }}>Stock, ERP and marketing</p>
                   <ul className="int-group">
                     <li><b>Stock and inventory tools.</b> Linnworks, Brightpearl and similar tools kept in step across WooCommerce and marketplaces.</li>
-                    <li><b>ERP systems.</b> An ERP runs finance, stock and orders in one place. We connect WooCommerce so prices and stock come from it. Our <a href="/uk/ecommerce-erp-integration">UK ecommerce ERP integration</a> page covers how those syncs are built.</li>
+                    <li><b>ERP systems.</b> An ERP runs finance, stock and orders in one place. We connect WooCommerce so prices and stock come from it, as we are doing with WooCommerce and Odoo for Sow Easy. Our <a href="/uk/ecommerce-erp-integration">UK ecommerce ERP integration</a> page covers how those syncs are built.</li>
                     <li><b>Email and payments.</b> Klaviyo events for email flows, plus setting up and debugging payment gateways such as Stripe and PayPal.</li>
                   </ul>
                 </div>
@@ -661,7 +730,7 @@ export default function WooCommerceUKPage() {
               <p>
                 If moving is right, we plan it properly: a full redirect map to protect your Google rankings,
                 customers, orders and reviews moved across, and integrations rewired. Read how we run a{' '}
-                <a href="https://factoryjet.com/replatforming/woocommerce-to-shopify">WooCommerce to Shopify migration</a>,
+                <a href="/uk/shopify-migration">WooCommerce to Shopify migration for UK stores</a>,
                 see our <a href="https://factoryjet.com/uk/shopify-development">UK Shopify development</a> service, or
                 look at our wider <a href="https://factoryjet.com/uk/ecommerce-development">UK ecommerce development</a> work.
               </p>
@@ -721,7 +790,7 @@ export default function WooCommerceUKPage() {
               </li>
               <li className="svc-card">
                 <h3>Wholesalers and trade suppliers</h3>
-                <p className="mt-4">Trade accounts, customer prices, minimum quantities and invoice terms, often alongside a retail shop on the same site. Tied to Xero, Sage or an ERP and a stock system. Sow Easy, a UK wholesale client, is one: we are building its WooCommerce trade store with Odoo as the source of stock, pricing and SKUs. It is on staging and has not launched yet (<a href="/case-studies/sow-easy-distributor-portal">read the case study</a>). Our <a href="/uk/b2b-ecommerce">UK B2B ecommerce</a> page goes deeper.</p>
+                <p className="mt-4">Trade accounts, customer prices, minimum quantities and invoice terms, often alongside a retail shop on the same site. Tied to Xero, Sage or an ERP and a stock system. Sow Easy, a UK wholesale client, is one: we are building its WooCommerce trade store with Odoo as the source of stock, pricing and SKUs. It is on staging and has not launched yet (<a href="/case-studies/sow-easy-distributor-portal">read the case study</a>). Mannik, a UK branded merchandise supplier, is another: we rebuilt its WooCommerce catalogue so buyers pick a colour, a branding method and a quantity, then add the item to a quote list. Our <a href="/uk/b2b-ecommerce">UK B2B ecommerce</a> page goes deeper.</p>
               </li>
               <li className="svc-card">
                 <h3>Content-led brands</h3>
@@ -744,7 +813,7 @@ export default function WooCommerceUKPage() {
                 <h2>We do not sell hosting. Here is what good WooCommerce hosting needs.</h2>
                 <div className="stack mt-6">
                   <p>
-                    A lot of people searching for WooCommerce support are really dealing with a hosting problem: a
+                    A lot of people searching for WooCommerce support are dealing with a hosting problem: a
                     store that falls over during a sale, or an admin area that takes ages to load. We are not a
                     hosting company and we do not resell servers. We work with your existing host, or help you move
                     to a better one if yours is the problem.
@@ -781,15 +850,14 @@ export default function WooCommerceUKPage() {
         <section className="sec-lg dot-grid">
           <div className="wrap">
             <span className="eyebrow">WooCommerce agency London and UK-wide</span>
-            <h2 style={{ maxWidth: 780 }}>Looking for a WooCommerce agency in London? We work across the UK</h2>
+            <h2 style={{ maxWidth: 780 }}>Looking for a WooCommerce agency UK-wide or in London?</h2>
             <div className="mt-8" style={{ maxWidth: 780 }}>
               <div>
                 <div className="stack">
                   <p>
                     Plenty of people look for a WooCommerce agency in London, and a lot of UK ecommerce is run from
                     there. But WooCommerce development does not need anyone in your office. Builds, updates, custom
-                    plugins and integrations all happen on servers and in code, with video calls and a shared ticket
-                    board.
+                    plugins and integrations all happen on servers and in code, with a shared ticket board.
                   </p>
                   <p>
                     So we work with WooCommerce stores in London, the South East, Manchester, Birmingham, Leeds,
@@ -798,8 +866,8 @@ export default function WooCommerceUKPage() {
                     seen your code before.
                   </p>
                   <p>
-                    Whether you searched for a WooCommerce developer UK-wide, a WooCommerce development company near
-                    you, or a WooCommerce development agency UK shops recommend, ask the same three things: who will
+                    Whether you searched for WooCommerce developers UK-wide, a WooCommerce website designer, a
+                    WooCommerce development company near you, or a WooCommerce website agency UK shops recommend, ask the same three things: who will
                     actually work on my store, how do you test updates, and do I own everything at the end?
                   </p>
                   <p>
@@ -893,16 +961,15 @@ export default function WooCommerceUKPage() {
               </div>
               <div className="card card-top-orange">
                 <span className="eyebrow">What moves the scope</span>
-                <div className="scorecard-row"><div className="scorecard-metric">Number and quality of plugins</div><div className="scorecard-val" style={{ fontSize: 14 }}>Count</div></div>
-                <div className="scorecard-row"><div className="scorecard-metric">How far behind on updates</div><div className="scorecard-val" style={{ fontSize: 14 }}>Gap</div></div>
-                <div className="scorecard-row"><div className="scorecard-metric">Custom code nobody documented</div><div className="scorecard-val" style={{ fontSize: 14 }}>Depth</div></div>
-                <div className="scorecard-row"><div className="scorecard-metric">Systems connected to the store</div><div className="scorecard-val" style={{ fontSize: 14 }}>Reach</div></div>
-                <div className="scorecard-row"><div className="scorecard-metric">Free health check before you commit</div><div className="scorecard-val" style={{ color: 'var(--green)', fontSize: 14 }}>Always</div></div>
+                <div className="scorecard-row"><div className="scorecard-metric">Number and quality of plugins</div></div>
+                <div className="scorecard-row"><div className="scorecard-metric">How far behind on updates</div></div>
+                <div className="scorecard-row"><div className="scorecard-metric">Custom code nobody documented</div></div>
+                <div className="scorecard-row"><div className="scorecard-metric">Systems connected to the store</div></div>
+                <div className="scorecard-row"><div className="scorecard-metric">A free health check before you commit</div></div>
               </div>
             </div>
             <p className="mt-8" style={{ maxWidth: 820 }}>
-              Outside the UK? Our <a href="/services/woocommerce-development">WooCommerce development services</a> page
-              covers how we work with stores in the US and elsewhere. Ready to talk now? <a href="/contact">Contact us</a> directly.
+              Ready to talk now? <a href="/contact">Contact us</a> directly.
             </p>
           </div>
         </section>
@@ -946,7 +1013,7 @@ export default function WooCommerceUKPage() {
                             <svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 5L7 9L11 5" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" /></svg>
                           </span>
                         </summary>
-                        <div className="faq-ans"><p>{f.answer}</p></div>
+                        <div className="faq-ans"><p>{f.answerContent ?? f.answer}</p></div>
                       </details></li>
                     ))}</ul>
                   </div>
@@ -960,7 +1027,7 @@ export default function WooCommerceUKPage() {
         <section className="dark-sec">
           <div className="wrap" style={{ textAlign: 'center', maxWidth: 640 }}>
             <span className="eyebrow">Ready when you are</span>
-            <h2>Find out what state your WooCommerce store is really in</h2>
+            <h2>Find out what state your WooCommerce store is in</h2>
             <p className="mt-4">
               Send your name and work email. The founder replies within one business day to arrange a free WooCommerce
               health check: your update status, the plugins putting you at risk, speed and hosting, and what to fix
