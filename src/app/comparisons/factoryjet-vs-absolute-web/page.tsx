@@ -12,7 +12,7 @@ const comparison = {
   "rows": [
     {
       "topic": "B2B ecommerce scope",
-      "factoryjet": "The evidence used here is Exaco’s Shopify/accounting connection and GPSUK’s Commerceflo build.",
+      "factoryjet": "The evidence used here is Exaco’s Shopify connection to QuickBooks Enterprise and GPSUK’s Commerceflo build.",
       "competitor": "Its B2B service covers wholesale storefronts, account features and systems integration.",
       "source": "https://absoluteweb.com/b2b-ecommerce-services/"
     },
@@ -64,7 +64,7 @@ const comparison = {
     "The Swanson Vitamins and Open Farm entries are useful starting points for inspecting different delivery scopes. Ask which part of the proposed team did the relevant work and whether you can review an implementation comparable to yours. We have not audited the portfolio’s reported results and do not repeat its percentages here."
   ],
   "factoryjetFit": [
-    "FactoryJet is a relevant conversation when the accounting connection is central to your Shopify build. Exaco / European Garden is live with Shopify connected to QuickBooks Enterprise. Ask us about that delivered connection and bring an anonymized order that shows the accounting handoff you need.",
+    "FactoryJet is a relevant conversation when the accounting connection is central to your Shopify build. Exaco’s European Garden store is live, with Shopify connected to QuickBooks Enterprise. Ask us about that delivered connection and bring an anonymized order that shows the accounting handoff you need.",
     "For a Commerceflo comparison, GPSUK supplies a separately named build reference. Keep that evidence on its own terms. Neither GPSUK nor Exaco establishes Shopify Plus, a NetSuite deployment or every rule a new wholesale portal might require.",
     "If you want to accept one defined phase before buying the next, compare our phase and ownership terms with the Absolute Web proposal. Write down the deliverable, who approves it and which later changes remain optional. You should be able to compare responsibilities even where the commercial models differ."
   ],
