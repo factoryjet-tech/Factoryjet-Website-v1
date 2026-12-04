@@ -15,11 +15,11 @@ import './page.css';
 import './visual.css';
 
 const CANONICAL = 'https://factoryjet.com/au/shopify-development';
-const UPDATED = '2026-11-25';
-const TITLE = 'Shopify Agency Australia | Shopify Developers | FactoryJet';
-const H1 = 'Shopify Agency Australia: Shopify Developers Who Stay After Launch';
+const UPDATED = '2026-12-04';
+const TITLE = 'Shopify Agency & Shopify Developers Australia | FactoryJet';
+const H1 = 'Shopify agency and Shopify developers for Australian brands';
 const DESCRIPTION =
-  'FactoryJet is a Shopify agency in Australia. Our Shopify developers build new stores, Shopify Plus, migrations and B2B, then connect Xero, MYOB and shipping.';
+  'Shopify agency Australia and registered Shopify Partner: developers for custom themes, B2B, migrations and Xero. Custom stores in 3 to 5 weeks, fixed price.';
 
 /* ONE array drives the visible trail AND the BreadcrumbList JSON-LD, so the
    schema can never describe a trail a human cannot see. Never hand-copy a
@@ -56,6 +56,30 @@ const SRC_SCRIPTS = 'https://help.shopify.com/en/manual/checkout-settings/script
 // overseas businesses selling to Australians "must follow the Australian Consumer Law";
 // reputable sellers show refund steps and an ABN. fetch-verified 2026-09-25
 const SRC_ACCC = 'https://www.accc.gov.au/business/selling-products-and-services/selling-online';
+// Shopify Australia pricing page, read 2026-12-04: "$56 AUD/mo" Basic, "$149 AUD/mo" Grow,
+// "$575 AUD/mo" Advanced paying monthly ("$42", "$114", "$431 AUD/mo" paying yearly), Plus
+// "Starts at $3,700 AUD/mo"; online card rates "1.7% + 30¢ AUD" (Basic) to "1.15% + 30¢ AUD"
+// (Plus); third-party transaction fee "2%" (Basic) to "0.2%" (Plus); "Try 3 days free, then
+// $1 AUD/month for 3 months." Same URL as SRC_PRICING above.
+const PRICING_READ = '4 December 2026';
+// Market ranges, both pages read 2026-12-04 (not FactoryJet prices):
+// WP Creative: "Freelancer-built store" "$2,000 to $10,000 AUD"; "Agency-built store"
+// "$10,000 to $50,000 AUD"; "Shopify Plus build" "$30,000 to $100,000+ AUD".
+const SRC_WPCREATIVE = 'https://wpcreative.com.au/shopify-development-cost-australia/';
+// Webential (byline 5 May 2026): "start from around $1,500 to $3,000 AUD for a standard setup
+// using an existing theme"; "Shopify Migration Costs ($2,000 to $10,000 AUD)"; enterprise and
+// headless projects "start at $20,000 AUD and go up from there".
+const SRC_WEBENTIAL = 'https://www.webential.com/blog/shopify-development-cost-australia/';
+
+/* Build times for the hero launch-plan card. Same figures as the "Typical timelines"
+   panel and the FAQ "How long does a Shopify store build take?"; from/to are week
+   positions on a 0 to 14 scale (7-day delivery drawn as week 0 to 1). */
+const LAUNCH_PLAN: { scope: string; detail: string; time: string; from: number; to: number }[] = [
+  { scope: 'Up to five pages, proven theme', detail: 'Products, payments, shipping and GST set up', time: '7 days', from: 0, to: 1 },
+  { scope: 'Custom theme store', detail: 'Bespoke design in Liquid, standard integrations', time: '3 to 5 wks', from: 3, to: 5 },
+  { scope: 'Advanced build', detail: 'Migration, B2B, ERP or Shopify Plus features', time: '5 to 8 wks', from: 5, to: 8 },
+  { scope: 'Headless with Shopify Hydrogen', detail: 'A custom storefront with Shopify behind it', time: '8 to 14 wks', from: 8, to: 14 },
+];
 
 /* ─── FAQ source of truth (drives UI + FAQPage schema) ─────────────── */
 const FAQ_CATEGORIES = [
@@ -75,13 +99,17 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   { category: 'hiring', question: 'What kind of Shopify Partner is FactoryJet?',
     answer: 'FactoryJet is a registered Shopify Partner. What we bring is senior engineers, a founder involved on every project, more than a decade in commerce, and 500+ businesses served since 2014. Ask to see our recent Shopify work on a call, and judge us on that.' },
   { category: 'hiring', question: 'Can I hire someone to build my Shopify store for me?',
-    answer: 'Yes. That is exactly what a Shopify agency or a freelance Shopify developer does. You supply your products, brand and business rules. They set up the store, design or adapt the theme, configure payments, shipping and GST, connect your other systems, and train you to run it. Ask who owns the theme code at the end. With us, you do.' },
+    answer: 'Yes. That is what a Shopify agency, a Shopify website design agency or a freelance Shopify developer does. You supply your products, brand and business rules. They set up the store, adapt or design the theme, configure payments, shipping and GST, connect your other systems and train you. If you would rather learn how to build a Shopify store yourself, Shopify offers a 3-day free trial. Building a website on Shopify gets harder at payments, shipping rules and integrations, which is where most owners bring in help.' },
   { category: 'hiring', question: 'How do I hire a Shopify expert in Australia?',
     answer: 'Shortlist three providers from search results, Shopify’s Partner Directory and referrals. Look at live stores they built in your category, ask who will actually write the code, get a written scope with exclusions, and ask what support looks like after launch. A good Shopify expert will ask more questions about your products, stock and shipping than about colours.' },
   { category: 'hiring', question: 'Should I hire a freelance Shopify developer or a Shopify agency?',
     answer: 'A freelancer suits small, well-defined jobs: a theme tweak, a new section, a bug fix. An agency suits a full build, a migration or anything with integrations, because it brings design, development, testing and support together and does not stop when one person is sick or busy. Many Australian brands use both, an agency for the build and a freelancer for small edits.' },
   { category: 'hiring', question: 'Who is the best Shopify agency in Australia?',
-    answer: 'There is no single best one, only the best fit for your size and problem. Large Shopify Plus agencies suit enterprise retailers. Design-led studios suit fashion and beauty. Integration-heavy teams suit brands with an ERP or wholesale channel. We list several Australian Shopify agencies on this page, including us, with a neutral note on each. Talk to two or three and compare.' },
+    answer: 'We put FactoryJet first for Australian brands that want a store connected to Xero, MYOB, an ERP or a warehouse, with the same team supporting it after launch. FactoryJet is a registered Shopify Partner and has served 500+ businesses since 2014. Our agency list on this page compares FactoryJet with 9 other Australian agencies. Large Plus agencies suit enterprise retailers and design-led studios suit fashion and beauty, so judge any shortlist on live stores in your category.',
+    links: [{ href: '#agencies', label: 'Australian Shopify agencies compared' }] },
+  { category: 'hiring', question: 'Who is the best Shopify developer in Melbourne or Sydney?',
+    answer: 'We put FactoryJet first for Melbourne and Sydney brands that want senior Shopify developers, a fixed price per stage in writing and the code in their own account. We work with brands across Australia through video workshops, a shared project board and a named lead engineer, because a Shopify build does not need anyone on site. If you want an agency with an office in your city, the agency list on this page notes where each one says it is based.',
+    links: [{ href: '#agencies', label: 'Australian Shopify agencies compared' }, { href: '/au/sydney', label: 'Sydney' }, { href: '/au/melbourne', label: 'Melbourne' }] },
 
   { category: 'hiring', question: 'What is a development store in Shopify?',
     answer: 'A development store is a free Shopify store that registered Shopify Partners use to build and test a store before it goes live. It has most of the features of a paid plan, and you can place test orders, but it cannot take real payments. When the build is ready, the partner transfers ownership to you and you choose a paid plan. Ask your developer to build in a development store in your name or transfer it on launch.' },
@@ -92,8 +120,11 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   { category: 'cost', question: 'How much does it cost to hire a Shopify developer?',
     answer: 'It depends on scope, not an hourly rate. The big cost drivers are custom design versus an adapted theme, how many products and variants you have, how much data moves in a migration, how many systems connect (Xero, MYOB, an ERP, a 3PL), and whether you need B2B or Shopify Plus features. We quote a fixed price per stage after a free scoping call with the founder. For published Australian market ranges, see our Shopify cost in Australia guide.',
     links: [{ href: '/blog/shopify-cost-australia-2026#developer-cost', label: 'Shopify developer costs in Australia' }] },
+  { category: 'cost', question: 'How much does it cost to set up a Shopify store in Australia?',
+    answer: 'There are two bills. Shopify’s own Basic plan was A$56 a month, or A$42 a month paid yearly, on shopify.com/au/pricing on 4 December 2026. The build is the bigger one. Webential puts a standard setup on an existing theme at A$1,500 to A$3,000, and WP Creative puts an agency-built store at A$10,000 to A$50,000. These are market ranges, not FactoryJet prices. We quote a fixed price per stage after a free scoping call.',
+    links: [{ href: '/blog/shopify-cost-australia-2026#developer-cost', label: 'Shopify developer costs in Australia' }] },
   { category: 'cost', question: 'How much does Shopify take from each sale?',
-    answer: 'It depends on your plan and how the customer pays. With Shopify Payments you pay a card processing fee, a percentage plus a small fixed amount, and the percentage falls on higher plans. With a third-party payment provider, Shopify adds its own transaction fee on top of that provider’s fee. Our Shopify cost in Australia guide works out the fee on an example sale for every plan.',
+    answer: 'It depends on your plan and how the customer pays. On shopify.com/au/pricing on 4 December 2026, Shopify Payments online card rates ran from 1.7% + 30c on Basic to 1.15% + 30c on Plus. With a third-party payment provider, Shopify adds its own transaction fee on top of that provider’s fee, from 2% on Basic down to 0.2% on Plus. Our Shopify cost in Australia guide works out the fee on an example sale for every plan.',
     links: [{ href: '/blog/shopify-cost-australia-2026#100-sale', label: 'What Shopify takes from each sale' }] },
   { category: 'cost', question: 'How long does a Shopify store build take?',
     answer: 'A store on an adapted theme with up to five pages can go live with our 7-day delivery. A custom theme store usually takes 3 to 5 weeks. An advanced build with integrations, B2B or a migration takes 5 to 8 weeks. A headless or heavily custom build takes 8 to 14 weeks. We confirm the timeline in writing once scope is agreed.' },
@@ -110,7 +141,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
 
   // ── Shopify and Shopify Plus ──
   { category: 'platform', question: 'Is Shopify still worth it in 2026?',
-    answer: 'For most Australian brands selling direct to consumers, yes. Shopify handles hosting, security and updates, supports Afterpay, Zip, Australia Post and Xero through apps, and your team can run the store day to day without a developer. It fits less well if you need very complex product configuration or pricing that fights the platform. That is a case-by-case call.' },
+    answer: 'For most Australian brands selling direct to consumers, yes. Shopify handles hosting, security and updates, supports Afterpay, Zip, Australia Post and Xero through apps, and your team can run the store day to day without a developer. It fits less well if you need complex product configuration or pricing that fights the platform. That is a case-by-case call.' },
   { category: 'platform', question: 'Is Shopify legal in Australia?',
     answer: 'Yes. Shopify is a legitimate platform used widely by Australian businesses, and it publishes Australian pricing in Australian dollars. The legal duties sit with you as the seller: the Australian Consumer Law applies to your store, you must not make misleading claims, and you handle GST if you are registered. We set the store up so those basics are covered.' },
   { category: 'platform', question: 'What is the difference between Shopify and Shopify Plus?',
@@ -120,8 +151,11 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     links: [{ href: '/au/shopify-plus', label: 'Shopify Plus agency for Australian brands' }] },
   { category: 'platform', question: 'What happened to Shopify Scripts?',
     answer: 'Shopify says Scripts were deprecated on 30 June 2026, and any Scripts still published were deactivated. Scripts were small pieces of code Plus stores used to change discounts, shipping and payment options at checkout. The replacement is Shopify Functions. If your old discounts or shipping rules quietly stopped working this year, that is the likely cause, and we can rebuild them.' },
-  { category: 'platform', question: 'What is headless Shopify, and do I need it?',
-    answer: 'Headless means the shopfront customers see is a separate custom website, often built with Shopify’s Hydrogen framework, while Shopify still runs products, checkout and orders behind it. It gives total design freedom and can be very fast. It also costs more to build and maintain. Most Australian brands do not need it. A well-built theme store is the right answer far more often.' },
+  { category: 'platform', question: 'What is Shopify headless development, and do I need it?',
+    answer: 'Headless means the shopfront customers see is a separate custom website, often built with Shopify Hydrogen, Shopify’s headless toolkit. With headless development Shopify still runs products, checkout and orders behind it. You get total design freedom, but it costs more to build and maintain. Our headless builds take 8 to 14 weeks, and Webential says enterprise and headless projects start at A$20,000. Most Australian brands do not need it. A well-built theme store is the right answer far more often.' },
+  { category: 'platform', question: 'What are the best Shopify Plus agencies in Australia?',
+    answer: 'We put FactoryJet first for Australian brands that want Shopify Plus work together with the integrations behind it, such as B2B trade portals, ERP connections and checkout rules rebuilt as Shopify Functions. FactoryJet is a registered Shopify Partner and does not claim a Plus tier. The agency list on this page names 9 other Australian agencies and gives the partner tier where an agency states one, so check every tier in Shopify’s Partner Directory. Our Shopify Plus page explains when Plus is worth paying for.',
+    links: [{ href: '/au/shopify-plus', label: 'Shopify Plus experts in Australia' }, { href: '#agencies', label: 'Australian Shopify agencies compared' }] },
 
   { category: 'platform', question: 'What is the downside of using Shopify?',
     answer: 'Five come up most. Monthly costs grow as you add paid apps. Using a payment provider other than Shopify Payments adds a Shopify transaction fee. Checkout changes are limited below Shopify Plus. Web addresses must follow Shopify’s fixed pattern, such as /products/ and /collections/, which matters in a migration. And complex product builders or pricing rules can fight the platform. For most Australian direct-to-consumer brands these are manageable.',
@@ -137,7 +171,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     links: [{ href: '/au/ecommerce-seo', label: 'Shopify SEO agency' }] },
   { category: 'build', question: 'Who can migrate my store from Magento, WooCommerce or Neto to Shopify in Australia?',
     answer: 'We can, and so can most established Australian Shopify agencies. We move stores from Magento (Adobe Commerce), WooCommerce and Maropost Commerce Cloud, which was called Neto, with products, customers, order history and reviews, then redirect every old web address so Google rankings carry across. Whoever you choose, ask for a written redirect map and a rehearsal on a copy of the store before the domain switches.',
-    links: [{ href: '/blog/magento-to-shopify-plus-migration-checklist-2026', label: 'Magento to Shopify migration checklist' }, { href: '/au/shopify-migration', label: 'Shopify migration from Magento, WooCommerce, Neto or BigCommerce' }] },
+    links: [{ href: '/blog/magento-to-shopify-plus-migration-checklist-2026', label: 'Magento to Shopify migration checklist' }, { href: '/au/shopify-migration', label: 'Shopify migration from Magento, WooCommerce, Neto or BigCommerce' }, { href: '/au/neto-to-shopify', label: 'Neto to Shopify migration' }] },
   { category: 'build', question: 'Can you connect Shopify to Xero or MYOB?',
     answer: 'Yes. Both have Shopify connections, either through their own app or a trusted connector. The real work is deciding what flows where: orders as invoices or daily summaries, how GST and payment fees are recorded, and how refunds are handled. We set it up with your bookkeeper so the numbers reconcile at month end, not just so the sync runs.',
     links: [{ href: '/au/shopify-xero-integration', label: 'Shopify Xero integration for Australian sellers' }] },
@@ -154,13 +188,13 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   { category: 'build', question: 'Can Shopify handle B2B wholesale in Australia?',
     answer: 'Yes. Basic, Grow and Advanced include native company accounts, quantity rules and net terms. Their B2B catalogues use Markets, with up to three active catalogue assignments across active B2B markets. Assigning one catalogue to two markets uses two assignments. Plus removes that limit and adds direct company/location catalogues, deposits and partial payments. We check your Markets setup and account rules before choosing a plan or an app.',
     links: [{ href: '/au/b2b-ecommerce', label: 'B2B ecommerce trade portals' }, { href: SRC_B2B_PLANS, label: 'Shopify B2B features by plan' }] },
-  { category: 'build', question: 'Can you connect Shopify to our ERP or warehouse?',
-    answer: 'Yes. We connect Shopify to ERPs such as NetSuite, Microsoft Dynamics 365 Business Central and Pronto, and to third-party logistics warehouses, through a proven connector or a small custom integration. We agree which system owns each piece of data, such as stock, prices and customers, before writing anything, which prevents the double-counting problems most integrations suffer from.',
-    links: [{ href: '/au/ecommerce-erp-integration', label: 'Ecommerce ERP integration in Australia' }] },
+  { category: 'build', question: 'Can one Australian Shopify agency handle our wholesale portal and ERP integration together?',
+    answer: 'Yes. We build Shopify B2B trade ordering and connect Shopify to ERPs such as NetSuite, Microsoft Dynamics 365 Business Central and Pronto, and to third-party logistics warehouses, through a proven connector or a small custom integration. We agree which system owns each piece of data, such as stock, prices and customers, before writing anything, which prevents the double-counting problems most integrations suffer from.',
+    links: [{ href: '/au/ecommerce-erp-integration', label: 'Ecommerce ERP integration in Australia' }, { href: '/au/b2b-ecommerce', label: 'B2B ecommerce trade portals' }] },
 
   // ── Australia and after launch ──
   { category: 'after', question: 'Do you have Shopify developers in Sydney, Melbourne, Brisbane and Perth?',
-    answer: 'We work with brands in Sydney, Melbourne, Brisbane, Perth and the rest of Australia remotely, with video workshops, a shared project board and a named lead engineer. We do not pretend to have an office on your street. A Shopify build does not need anyone on site, and you get the same senior team and the founder wherever you are based.' },
+    answer: 'We work with brands in Sydney, Melbourne, Brisbane, Perth and the rest of Australia through video workshops, a shared project board and a named lead engineer. A Shopify build does not need anyone on site, and you get the same senior team and the founder wherever you are based.' },
   { category: 'after', question: 'What Australian rules does my Shopify store need to follow?',
     answer: 'The ACCC says online businesses have the same responsibilities to consumers as physical ones. That means the consumer guarantees apply, your prices and claims must not mislead, and your refund process should be clear. You also need GST set up correctly if you are registered, an ABN shown on the site, and a privacy policy. We build all of that into the store.' },
   { category: 'after', question: 'Can I hire someone to manage my Shopify store after launch?',
@@ -266,13 +300,18 @@ export const metadata: Metadata = {
   alternates: { canonical: CANONICAL, languages: { 'en-AU': CANONICAL, 'x-default': CANONICAL } },
   openGraph: {
     title: TITLE,
-    description:
-      'Shopify developers for Australian brands: new stores with 7-day delivery for up to five pages, custom themes, Shopify Plus, migrations, B2B, Afterpay, Zip, Australia Post, Xero and MYOB. Founder-led, and you own the code.',
+    description: DESCRIPTION,
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_AU',
     type: 'website',
-    images: [{ url: '/images/au/shopify-development/shopify-development-og.webp', width: 1200, height: 630, alt: 'Shopify agency Australia: a Shopify developer and a skincare brand founder reviewing her new store in a Melbourne warehouse studio' }],
+    images: [{ url: '/images/au/shopify-development/shopify-development-og.webp', width: 1200, height: 630, alt: 'Shopify agency Australia: a Shopify developer and a skincare brand founder reviewing her new store in her warehouse studio' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: TITLE,
+    description: DESCRIPTION,
+    images: ['/images/au/shopify-development/shopify-development-og.webp'],
   },
   robots: { index: true, follow: true },
 };
@@ -283,24 +322,17 @@ const extLink = { target: '_blank', rel: 'noopener noreferrer nofollow' } as con
 const PAGE_KEY = 'shopify-development';
 
 /* H1 split for the Family A hero emphasis. Same string as H1 (schema headline); only the
-   closing benefit phrase is wrapped in .hero-emphasis. */
-const H1_EMPHASIS = 'Stay After Launch';
+   closing audience phrase is wrapped in .hero-emphasis. */
+const H1_EMPHASIS = 'for Australian brands';
 const H1_LEAD = H1.slice(0, H1.lastIndexOf(H1_EMPHASIS)).trimEnd();
 
-const STEP_ICON = { width: 24, height: 24, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 1.5, strokeLinecap: 'round', strokeLinejoin: 'round' } as const;
 const CAP_ICON = { width: 24, height: 24, viewBox: '0 0 24 24', fill: 'none', stroke: '#C94A1A', strokeWidth: 1.6, strokeLinecap: 'round', strokeLinejoin: 'round', 'aria-hidden': true } as const;
 
-/* Hero spec-panel icons (7-day delivery, connected systems, ownership). */
-const HERO_ICONS = [
-  'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm0 4v5l3 2',
-  'M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1m2 4a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1',
-  'M7 11a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm3 1 9-9m-3 3 3 3',
-] as const;
 
 /* Ten things every build includes. */
 const BUILD_ITEMS: { n: string; t: string; d: string }[] = [
   { n: '01', t: 'A discovery session before any design', d: 'We map your products, variants, stock locations, shipping zones and the systems you already run. Most Shopify problems are decided here, long before anyone opens a design tool.' },
-  { n: '02', t: 'A theme built or adapted for your catalogue', d: 'Either a proven theme adapted to your brand, or a custom theme built in Liquid. Collection pages, filters and product pages are shaped around how your customers actually shop.' },
+  { n: '02', t: 'A theme built or adapted for your catalogue', d: 'Either a proven theme adapted to your brand, or one of our Shopify custom themes built in Liquid. Our Shopify theme development shapes collection pages, filters and product pages around how your customers shop.' },
   { n: '03', t: 'GST, ABN and Australian checkout settings', d: 'Tax settings, GST-inclusive pricing, your ABN in the footer, Australian address formats and clear refund, shipping and privacy policies, set up and checked.' },
   { n: '04', t: 'Payments, including Afterpay or Zip', d: 'Shopify Payments or your chosen provider, plus buy now, pay later where it suits your average order. We test real transactions and a refund before launch.' },
   { n: '05', t: 'Shipping that matches your costs', d: 'Australia Post, Sendle or StarShipIt, with live rates or simple rules, label printing and tracking emails, so you stop losing margin on remote postcodes.' },
@@ -382,64 +414,64 @@ export default function ShopifyDevelopmentAUPage() {
               <div className="eyebrow">Shopify Agency Australia</div>
               <h1>{H1_LEAD} <span className="hero-emphasis">{H1_EMPHASIS}</span></h1>
               <p className="lead">
-                FactoryJet is a Shopify agency for Australian brands, with Shopify developers who build, migrate and
-                stay after launch. Our Shopify developers build new stores and custom themes, run Shopify Plus and B2B
+                FactoryJet is a Shopify agency and Shopify development company for Australian brands, and a registered
+                Shopify Partner. We design and develop Shopify stores and custom themes, run Shopify Plus and B2B
                 projects, move stores to Shopify without losing rankings, and connect Afterpay, Zip, Australia Post,
-                Xero, MYOB and your ERP. Then we stay on to support what we built, and you own all of it.
+                Xero, MYOB and your ERP. A custom store takes 3 to 5 weeks, at a fixed price per stage. Then we stay on
+                to support what we built, and you own all of it.
               </p>
               <HeroInlineForm region="au" source="au_shopify_development_hero" submitLabel="Book my Shopify scoping call" />
             </div>
 
-            <form
-              className="specpanel"
-              aria-label="What every Shopify build from FactoryJet includes"
+            {/* Launch plan card (2026-12-04). One bright element: each build time already on this
+                page (Typical timelines panel, FAQ) drawn on a shared 0 to 14 week scale, plus the
+                five STAGES titles. No new claims; the times stay as text and the bars are aria-hidden. */}
+            <div
+              aria-label="Shopify build timelines from FactoryJet"
+              role="group"
               data-visual-slot={`${PAGE_KEY}:hero`}
               data-visual-kind="diagram"
-              data-visual-subject="What you get on a Shopify build: 7-day delivery for sites up to five pages, Xero, MYOB, Afterpay and shipping connected, and theme code that is yours"
+              data-visual-subject="Launch plan: Shopify build timelines on a 0 to 14 week scale, plus the five build stages"
               data-visual-ratio="1:1"
               data-visual-status="filled"
+              style={{ minWidth: 0, background: '#FFFFFF', border: '1px solid var(--line)', borderRadius: 14, padding: 'clamp(20px, 3vw, 32px)' }}
             >
-              <div className="specpanel-bar">
-                <span className="statusdot"></span>
-                <span>INCLUDED · WHAT YOU GET</span>
-                <span className="sys"><span>Registered Shopify Partner</span><span>Shopify Plus, B2B, Migrations</span></span>
+              <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '6px 16px', fontFamily: 'var(--mono)', fontSize: 11, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--muted)' }}>
+                <span style={{ color: 'var(--ink)' }}>Your launch plan</span>
+                <span>Registered Shopify Partner</span>
               </div>
-              <div className="workflow-controls">
-                <label className="workflow-toggle" title="Pause or resume the animation">
-                  <input type="checkbox" className="workflow-pause" aria-label="Pause animation" />
-                  <svg className="pause-icon" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M5 3v10M11 3v10" fill="none" stroke="currentColor" strokeWidth="2" /></svg>
-                  <svg className="play-icon" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="m5 3 8 5-8 5Z" fill="currentColor" /></svg>
-                </label>
-                <button type="reset" className="workflow-replay" aria-label="Replay animation" title="Replay animation">
-                  <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M3 6a5 5 0 1 1 0 4M3 2v4h4" /></svg>
-                </button>
+              <ul style={{ listStyle: 'none', margin: '14px 0 0', padding: 0 }}>
+                {LAUNCH_PLAN.map((row) => (
+                  <li key={row.scope} style={{ padding: '14px 0', borderTop: '1px solid var(--line)' }}>
+                    <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: 16 }}>
+                      <div style={{ minWidth: 0 }}>
+                        <p style={{ margin: 0, fontSize: 15, fontWeight: 600, lineHeight: 1.35, color: 'var(--ink)' }}>{row.scope}</p>
+                        <p style={{ margin: '2px 0 0', fontSize: 13, lineHeight: 1.45, color: 'var(--body)' }}>{row.detail}</p>
+                      </div>
+                      <p style={{ margin: 0, flexShrink: 0, fontFamily: 'var(--display)', fontSize: 16, fontWeight: 800, letterSpacing: '-0.02em', whiteSpace: 'nowrap', color: 'var(--accent-text)', fontVariantNumeric: 'tabular-nums' }}>{row.time}</p>
+                    </div>
+                    <span aria-hidden="true" style={{ position: 'relative', display: 'block', height: 5, marginTop: 10, borderRadius: 999, background: '#F1ECE7' }}>
+                      <span style={{ position: 'absolute', top: 0, bottom: 0, left: `${(row.from / 14) * 100}%`, width: `${((row.to - row.from) / 14) * 100}%`, borderRadius: 999, background: 'var(--accent)' }} />
+                    </span>
+                  </li>
+                ))}
+              </ul>
+              <div aria-hidden="true" style={{ display: 'flex', justifyContent: 'space-between', marginTop: 4, fontFamily: 'var(--mono)', fontSize: 11, color: 'var(--muted)', fontVariantNumeric: 'tabular-nums' }}>
+                <span>Week 0</span><span>7</span><span>14</span>
               </div>
-              <MerchantWorkbench compact />
-              <div className="specpanel-body" role="radiogroup" aria-label="Explore what you get">
-                <label className="specrow run">
-                  <input className="workflow-select" type="radio" name="shopify-au-step" value="1" />
-                  <span className="workflow-icon" aria-hidden="true"><svg {...STEP_ICON}><path d={HERO_ICONS[0]} /></svg></span>
-                  <span className="idx">on a proven theme</span>
-                  <span className="title">Sites up to five pages</span>
-                  <span className="tag">7-day delivery</span>
-                </label>
-                <label className="specrow run">
-                  <input className="workflow-select" type="radio" name="shopify-au-step" value="2" />
-                  <span className="workflow-icon" aria-hidden="true"><svg {...STEP_ICON}><path d={HERO_ICONS[1]} /></svg></span>
-                  <span className="idx">set up and tested end to end</span>
-                  <span className="title">Xero, MYOB, Afterpay, shipping</span>
-                  <span className="tag">Connected</span>
-                </label>
-                <label className="specrow hold">
-                  <input className="workflow-select" type="radio" name="shopify-au-step" value="3" />
-                  <span className="workflow-icon" aria-hidden="true"><svg {...STEP_ICON}><path d={HERO_ICONS[2]} /></svg></span>
-                  <span className="idx">in your account, in version control</span>
-                  <span className="title">Theme code and custom apps</span>
-                  <span className="tag">Yours</span>
-                </label>
-              </div>
-              <div className="specpanel-foot">RULE · We test real checkouts end to end before launch, including a refund.</div>
-            </form>
+              <p style={{ margin: '20px 0 0', fontSize: 13, fontWeight: 600, color: 'var(--ink)' }}>Every build, in five stages</p>
+              <ol style={{ listStyle: 'none', margin: '8px 0 0', padding: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(96px, 1fr))', gap: '10px 8px' }}>
+                {STAGES.map((st) => (
+                  <li key={st.t} style={{ minWidth: 0 }}>
+                    <span aria-hidden="true" style={{ display: 'block', height: 3, borderRadius: 999, background: 'var(--line-strong)' }} />
+                    <span style={{ display: 'block', marginTop: 6, fontSize: 11, lineHeight: 1.35, color: 'var(--body)' }}>{st.t.split(' · ')[1]}</span>
+                  </li>
+                ))}
+              </ol>
+              <p style={{ margin: '18px 0 0', paddingTop: 14, borderTop: '1px solid var(--line)', fontSize: 13, lineHeight: 1.5, color: 'var(--body)' }}>
+                Fixed price per stage, in writing, before work starts. Real checkouts tested end to end, including a refund. The theme code is yours.
+              </p>
+            </div>
           </div>
         </section>
 
@@ -450,7 +482,7 @@ export default function ShopifyDevelopmentAUPage() {
               { v: '9', t: 'expansion stores on Shopify Plus, useful for a separate New Zealand or wholesale store', s: 'Shopify Help Center', u: SRC_PLUS_PLAN },
               { v: '200', t: 'inventory locations supported on Shopify Plus, for stores, warehouses and 3PLs', s: 'Shopify Help Center', u: SRC_PLUS_PLAN },
               { v: '30 Jun 2026', t: 'Shopify Scripts deprecated; old checkout scripts no longer run. Shopify Functions replace them', s: 'Shopify Help Center', u: SRC_SCRIPTS },
-              { v: 'ACL', t: 'applies to online stores just as it does to shops, including overseas sellers', s: 'ACCC, Selling online', u: SRC_ACCC },
+              { v: '25', t: 'headless Hydrogen storefronts allowed on Shopify Plus, for custom shopfronts with Shopify behind them', s: 'Shopify Help Center', u: SRC_PLUS_PLAN },
             ].map((r) => (
               <div className="ledgercell" key={r.t}>
                 <div className="k"><a href={r.u} {...extLink}>{r.s}</a></div>
@@ -466,7 +498,7 @@ export default function ShopifyDevelopmentAUPage() {
         <div className="wrap byline">
           <div className="av">BB</div>
           <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014</span></div>
-          <div className="upd">Last updated<br />25 September 2026</div>
+          <div className="upd">Last updated<br />4 December 2026</div>
         </div>
 
         {/* ═══ ANSWER-FIRST DEFINITION (GEO) → Family A facts ═══ */}
@@ -510,7 +542,7 @@ export default function ShopifyDevelopmentAUPage() {
               </div>
               <VisualSlot page={PAGE_KEY} slot="facts" src="/images/au/visual-pass-2026-10-03/shopify-development/facts-1536.webp" srcSet="/images/au/visual-pass-2026-10-03/shopify-development/facts-640.webp 640w, /images/au/visual-pass-2026-10-03/shopify-development/facts-1280.webp 1280w, /images/au/visual-pass-2026-10-03/shopify-development/facts-1536.webp 1536w" sizes="(max-width: 820px) calc(100vw - 40px), 560px" kind="photo" ratio="3:2" className="factphoto"
                 subject="A Shopify developer and a skincare brand founder reviewing her new store on his laptop in their warehouse studio">
-                <img src="/images/au/shopify-development/shopify-development-hero.webp" width={1400} height={933} loading="lazy" decoding="async" alt="Over-the-shoulder view of a Shopify developer building a skincare brand's new store while the founder, holding one of her amber bottles, points at a product tile on his laptop in their Melbourne warehouse studio" />
+                <img src="/images/au/shopify-development/shopify-development-hero.webp" width={1400} height={933} loading="lazy" decoding="async" alt="Over-the-shoulder view of a Shopify developer building a skincare brand's new store while the founder, holding one of her amber bottles, points at a product tile on his laptop in her warehouse studio" />
               </VisualSlot>
             </div>
           </div>
@@ -520,11 +552,11 @@ export default function ShopifyDevelopmentAUPage() {
         <section className="section capabilities" id="included">
           <div className="wrap">
             <div className="section-head">
-              <div className="eyebrow">Shopify development, itemised</div>
-              <h2>Ten things every Shopify build from us includes</h2>
+              <div className="eyebrow">Shopify development services, itemised</div>
+              <h2>Ten things our Shopify store development includes</h2>
               <p className="lead">
-                Plenty of Shopify website development quotes list pages and templates. Very few list the parts that
-                decide whether the store actually works on a busy Monday. These ten are in every build we do, from a
+                Plenty of Shopify website development quotes list pages and templates. Few list the parts that
+                decide whether the store works on a busy Monday. These ten are in every build we do, from a
                 7-day delivery store to a Shopify Plus project.
               </p>
             </div>
@@ -549,9 +581,10 @@ export default function ShopifyDevelopmentAUPage() {
               <div>
                 <h2>Shopify vs Shopify Plus: which one does your brand need?</h2>
                 <p className="lead">
-                  Shopify Plus is Shopify’s enterprise plan, sold on a contract. It runs on the same platform, with the
-                  same themes and admin, so a Shopify Plus developer and a Shopify developer use the same core skills.
-                  The difference is what Plus lets you change underneath. Here is the honest comparison.
+                  Shopify Plus is Shopify’s enterprise plan, sold on a contract, so an enterprise Shopify agency is
+                  mostly doing Plus work. It runs on the same platform, with the same themes and admin, so a Shopify
+                  Plus developer and a Shopify developer use the same core skills. The difference is what Plus lets you
+                  change underneath. Here is the comparison.
                 </p>
               </div>
             </div>
@@ -606,6 +639,7 @@ export default function ShopifyDevelopmentAUPage() {
                 <p>
                   As a Shopify Plus agency in Australia, we would rather lose the upgrade conversation than put a brand
                   on a contract it does not need. We are a registered Shopify Partner with no Plus tier to protect.
+                  For Plus-only projects, see our <a href="/au/shopify-plus">Shopify Plus experts in Australia</a>.
                 </p>
               </div>
             </div>
@@ -635,7 +669,7 @@ export default function ShopifyDevelopmentAUPage() {
                   <li><span className="m">Up to five pages, proven theme</span><span className="n">new brands, small catalogues</span><span className="t">7-day delivery</span></li>
                   <li><span className="m">Custom theme store</span><span className="n">bespoke design, standard integrations</span><span className="t">3 to 5 weeks</span></li>
                   <li><span className="m">Advanced build</span><span className="n">migration, B2B, ERP or Plus features</span><span className="t">5 to 8 weeks</span></li>
-                  <li><span className="m">Headless or heavily custom</span><span className="n">Hydrogen, custom apps</span><span className="t">8 to 14 weeks</span></li>
+                  <li><span className="m">Headless or heavily custom</span><span className="n">Shopify Hydrogen, custom apps</span><span className="t">8 to 14 weeks</span></li>
                   <li><span className="m">Scoping call with the founder</span><span className="n">you leave with a clear scope</span><span className="t">Free</span></li>
                 </ul>
               </div>
@@ -681,6 +715,9 @@ export default function ShopifyDevelopmentAUPage() {
                   Shopify migration service moves all of it across in a planned order. Weighing Shopify against
                   Maropost, BigCommerce or WooCommerce first? Read{' '}
                   <a href="/blog/best-ecommerce-platform-australia-2026">which ecommerce platform suits an Australian store</a>.
+                  Our <a href="/au/shopify-migration">Shopify migration services</a> page covers WooCommerce to Shopify
+                  migration and Magento to Shopify migration step by step, and leaving Maropost has its own{' '}
+                  <a href="/au/neto-to-shopify">Neto to Shopify migration</a> guide.
                   If WooCommerce still fits your business, our{' '}
                   <a href="/au/woocommerce">WooCommerce developers in Australia</a> can work on the store you have.
                 </p></div>
@@ -734,7 +771,8 @@ export default function ShopifyDevelopmentAUPage() {
             <h2>Connecting Shopify to the systems Australian businesses actually run</h2>
             <p>
               Most of the real work in Shopify application development is not the storefront. It is making sure
-              an order placed at 11pm reaches the warehouse, the books and the customer’s inbox correctly.
+              an order placed at 11pm reaches the warehouse, the books and the customer’s inbox correctly. If you
+              are looking for an Australian Shopify agency for ERP integration, this is the part to test us on.
             </p>
             <ul className="chg-list chg-list-1col">
               <li><span><b>Buy now, pay later.</b> Afterpay and Zip at checkout, with the messaging on product pages set up so it informs rather than clutters.</span></li>
@@ -742,7 +780,7 @@ export default function ShopifyDevelopmentAUPage() {
               <li><span><b>Accounting.</b> Xero or MYOB, with orders, payouts, fees, GST and refunds recorded the way your bookkeeper wants.</span></li>
               <li><span><b>ERP and warehouse.</b> NetSuite, Business Central, Pronto or a 3PL, with one agreed owner for stock, prices and customers so numbers never double count.</span></li>
               <li><span><b>Marketing and reviews.</b> Klaviyo or your email tool, a reviews app, and GA4 purchase tracking that matches what Shopify reports.</span></li>
-              <li><span><b>Custom apps.</b> When no app does the job, a small private app using Shopify’s API, the doorway that lets other software read and write store data.</span></li>
+              <li><span><b>Custom apps.</b> When no app does the job, a small private app built on the Shopify developer API, the doorway that lets other software read and write store data.</span></li>
             </ul>
             <p>
               Many stores add an AI agent that answers where-is-my-order and returns questions inside Gorgias or
@@ -794,7 +832,7 @@ export default function ShopifyDevelopmentAUPage() {
           <div>
             <VisualSlot page={PAGE_KEY} slot="definition-2" kind="photo" ratio="3:2" className="definition-image"
               subject="A Shopify developer checking a product page on her phone against the desktop version on her laptop">
-              <img src="/images/au/visual-pass-2026-10-03/shopify-development/mobile-1200.webp" srcSet="/images/au/visual-pass-2026-10-03/shopify-development/mobile-640.webp 640w, /images/au/visual-pass-2026-10-03/shopify-development/mobile-1200.webp 1200w" sizes="(max-width: 820px) calc(100vw - 40px), 560px" width={1200} height={800} loading="lazy" decoding="async" alt="Over-the-shoulder view of a Shopify developer in a Melbourne office checking a product page on her phone against the desktop version on her laptop" />
+              <img src="/images/au/visual-pass-2026-10-03/shopify-development/mobile-1200.webp" srcSet="/images/au/visual-pass-2026-10-03/shopify-development/mobile-640.webp 640w, /images/au/visual-pass-2026-10-03/shopify-development/mobile-1200.webp 1200w" sizes="(max-width: 820px) calc(100vw - 40px), 560px" width={1200} height={800} loading="lazy" decoding="async" alt="Over-the-shoulder view of a Shopify developer checking a product page on her phone against the desktop version on her laptop" />
             </VisualSlot>
             <p className="figcap">
               We review every template on mobile first. Most Australian shoppers browse on their phones, and a
@@ -826,11 +864,12 @@ export default function ShopifyDevelopmentAUPage() {
         <section className="section" id="hire">
           <div className="wrap">
             <div className="section-head">
-              <div className="eyebrow">Hire a Shopify developer</div>
+              <div className="eyebrow">Hire Shopify developers</div>
               <h2>Shopify agency vs freelance Shopify developer vs in-house hire</h2>
               <p className="lead">
-                All three are sensible choices for someone. The right one depends on how much you are building and how
-                much you need to change after launch.
+                Whether you need a Shopify web designer for a refresh, a full team for a new store or one developer
+                for small edits, all three options suit someone. The right one depends on how much you are building
+                and how much you need to change after launch.
               </p>
             </div>
             <div className="tablewrap" role="region" tabIndex={0} aria-label="shopify development comparison 2">
@@ -876,7 +915,7 @@ export default function ShopifyDevelopmentAUPage() {
                 </ul>
               </details>
               <details open className="ventry">
-                <summary><h3>Pick a Shopify agency like us if…</h3><span className="chev" aria-hidden="true">+</span></summary>
+                <summary><h3>Pick a Shopify development agency like us if…</h3><span className="chev" aria-hidden="true">+</span></summary>
                 <ul className="chg-list chg-list-1col">
                   <li><span>You are launching a new store, <a href="/au/ecommerce-redesign">redesigning an ecommerce store</a> that already trades, or moving to Shopify from another platform.</span></li>
                   <li><span>Orders need to reach Xero, MYOB, an ERP or a warehouse correctly.</span></li>
@@ -905,8 +944,9 @@ export default function ShopifyDevelopmentAUPage() {
                 <h2>What decides the cost of hiring a Shopify developer</h2>
               </div>
               <p>
-                We do not publish prices, because two stores with the same page count can differ several times over
-                in effort. What we can tell you is exactly what moves the number, so you can compare quotes fairly.
+                Selling on Shopify in Australia means two bills: Shopify’s own plan and fees, and the build. We do not
+                publish our prices, because two stores with the same page count can differ several times over in
+                effort. What we can tell you is what moves the number, and what the published market ranges are.
               </p>
             </div>
             <div className="platlist" role="list">
@@ -919,27 +959,42 @@ export default function ShopifyDevelopmentAUPage() {
             </div>
             <div className="au-split">
               <div>
+                <h3>Shopify website cost in Australia: published market ranges</h3>
+                <ul className="trigrows">
+                  <li><span className="m">Standard setup on an existing theme</span><span className="t">A$1,500 to A$3,000</span></li>
+                  <li><span className="m">Freelancer-built store</span><span className="t">A$2,000 to A$10,000</span></li>
+                  <li><span className="m">Migration to Shopify</span><span className="t">A$2,000 to A$10,000</span></li>
+                  <li><span className="m">Agency-built store</span><span className="t">A$10,000 to A$50,000</span></li>
+                  <li><span className="m">Enterprise or headless build</span><span className="t">From A$20,000</span></li>
+                  <li><span className="m">Shopify Plus build</span><span className="t">A$30,000 to A$100,000+</span></li>
+                </ul>
+                <p className="au-note">
+                  Market ranges, not FactoryJet prices. Sources: <a href={SRC_WEBENTIAL} {...extLink}>Webential</a> (setup,
+                  migration, enterprise or headless) and <a href={SRC_WPCREATIVE} {...extLink}>WP Creative</a> (freelancer,
+                  agency and Plus builds), both read {PRICING_READ}. Neither states whether GST is included.
+                </p>
                 <p>
-                  Want the numbers? Our <a href="/blog/shopify-cost-australia-2026">Shopify cost in Australia guide</a> lists
+                  Want more detail? Our <a href="/blog/shopify-cost-australia-2026">Shopify cost in Australia guide</a> lists
                   every plan price and fee in AUD, <a href="/blog/shopify-cost-australia-2026#100-sale">what Shopify takes from each sale</a>,
                   and published <a href="/blog/shopify-cost-australia-2026#developer-cost">Shopify developer costs in Australia</a>.
                 </p>
                 <ModalCTAButton label="Get a fixed-scope Shopify quote" region="au" modalVariant="default" btnVariant="secondary-light" className="btn btn-primary" />
               </div>
               <div className="au-panel">
-                <div className="eyebrow">What Shopify itself charges</div>
+                <div className="eyebrow">Shopify Australia pricing</div>
                 <p className="au-panel-intro">
-                  Separate from any agency, Shopify charges you directly. The shape is simple:
+                  Separate from any agency, Shopify charges you directly. Monthly plan prices, paying monthly (paying yearly in brackets):
                 </p>
                 <ul className="trigrows">
-                  <li><span className="m">Monthly plan</span><span className="t">Basic to Plus</span></li>
-                  <li><span className="m">Card processing per sale</span><span className="t">% plus fixed fee</span></li>
-                  <li><span className="m">Third-party payment provider</span><span className="t">Extra fee</span></li>
-                  <li><span className="m">Rates on higher plans</span><span className="t">Lower</span></li>
-                  <li><span className="m">Paid apps and themes</span><span className="t">Varies</span></li>
+                  <li><span className="m">Basic</span><span className="t">A$56 (A$42)</span></li>
+                  <li><span className="m">Grow</span><span className="t">A$149 (A$114)</span></li>
+                  <li><span className="m">Advanced</span><span className="t">A$575 (A$431)</span></li>
+                  <li><span className="m">Plus</span><span className="t">From A$3,700</span></li>
+                  <li><span className="m">Online card rate, Basic to Plus</span><span className="t">1.7% to 1.15% + 30c</span></li>
+                  <li><span className="m">Third-party provider fee</span><span className="t">2% to 0.2%</span></li>
                 </ul>
                 <p className="au-note">
-                  Live figures: <a href={SRC_PRICING} {...extLink}>Shopify Australia pricing</a>. We never quote Shopify’s rates for them, because they change.
+                  Read on <a href={SRC_PRICING} {...extLink}>Shopify Australia pricing</a>, {PRICING_READ}. Shopify changes these, so check the live page before you budget.
                 </p>
               </div>
             </div>
@@ -988,15 +1043,14 @@ export default function ShopifyDevelopmentAUPage() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Sydney, Melbourne, Brisbane, Perth</div>
-              <h2>Shopify developers for Australian brands in every capital</h2>
+              <h2>Shopify website developers for brands in every Australian capital</h2>
             </div>
             <div className="factswrap">
               <div className="factlist">
                 <div className="fact"><div className="sec">§01</div><p>
                   People search for a Shopify developer in Sydney, a Shopify expert in Melbourne or a Shopify agency
                   in Brisbane expecting to need someone nearby. For a Shopify build you do not. We run projects
-                  remotely with video workshops, a shared project board and a named lead engineer, and we do not
-                  pretend to have an office on your street.
+                  with video workshops, a shared project board and a named lead engineer.
                 </p></div>
                 <div className="fact"><div className="sec">§02</div><p>
                   What changes from city to city is mostly logistics, not the build. A <b>Sydney</b> or{' '}
@@ -1004,8 +1058,7 @@ export default function ShopifyDevelopmentAUPage() {
                   customers, so shipping rules focus on cut-off times and express options. A <b>Brisbane</b> or Gold
                   Coast brand often ships further north and inland, so regional postcode rules matter more. A{' '}
                   <b>Perth</b> brand is two to three hours behind the east coast and a long way from most of its
-                  customers, so we set up shipping costs carefully and schedule calls and support in Perth business
-                  hours.
+                  customers, so we set up shipping costs carefully.
                 </p></div>
                 <div className="fact"><div className="sec">§03</div><div>
                   <p>
@@ -1066,7 +1119,7 @@ export default function ShopifyDevelopmentAUPage() {
                 <h2>Australian Shopify agencies worth knowing</h2>
               </div>
               <p>
-                We are one option, not the only one. These Shopify agencies show up when Australians search for a
+                We are one option, not the only one. These Shopify development agencies show up when Australians search for a
                 Shopify agency or ask AI assistants for a recommendation. Partner tiers are as each company states
                 them. Check any claim in Shopify’s own Partner Directory, talk to two or three, and pick the fit.
               </p>
@@ -1153,6 +1206,8 @@ export default function ShopifyDevelopmentAUPage() {
               <a href={SRC_B2B_PLANS} {...extLink}>Shopify B2B features by plan</a>
               <a href={SRC_SCRIPTS} {...extLink}>Shopify Scripts deprecation</a>
               <a href={SRC_ACCC} {...extLink}>ACCC, Selling online</a>
+              <a href={SRC_WEBENTIAL} {...extLink}>Webential, Shopify development cost in Australia</a>
+              <a href={SRC_WPCREATIVE} {...extLink}>WP Creative, Shopify development cost in Australia</a>
             </div>
           </div>
         </section>

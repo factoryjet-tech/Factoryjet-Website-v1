@@ -14,11 +14,11 @@ import '../au-page.css';
 import './page.css';
 
 const CANONICAL = 'https://factoryjet.com/au/shopify-plus';
-const UPDATED = '2026-10-31';
-const TITLE = 'Shopify Plus Agency Australia | B2B & Migration | FactoryJet';
-const H1 = 'Shopify Plus Agency Australia: Plus Builds, B2B and Migrations';
+const UPDATED = '2026-12-04';
+const TITLE = 'Shopify Plus Agency Australia: Builds, B2B, Cost | FactoryJet';
+const H1 = 'Shopify Plus agency for Australian brands';
 const DESCRIPTION =
-  'Shopify Plus agency for Australian brands: Plus builds, native B2B, NZ expansion stores, Scripts rebuilt as Functions, and Xero, MYOB or NetSuite sync.';
+  'Shopify Plus agency Australia for builds, B2B and Magento migrations. Shopify lists Plus from A$3,700 a month, and a focused build takes 5 to 8 weeks.';
 
 /* ONE array drives the visible trail AND the BreadcrumbList JSON-LD, so the
    schema can never describe a trail a human cannot see. Never hand-copy a
@@ -81,6 +81,17 @@ const SRC_OAIC =
 // its figures include GST.
 const SRC_WPC = 'https://wpcreative.com.au/shopify-development-cost-australia/';
 const SRC_WTD = 'https://whatsthedamage.com.au/shopify-cost/';
+// Re-read 2026-12-04 (batch 7): Plus plan page still lists "Australia $4,000 AUD $3,700 AUD",
+// "The Shopify Plus plan supports 9 expansion stores", "supports adding up to 200 locations",
+// "supports unlimited staff accounts", "Build up to 25 custom React-based storefronts with
+// Hydrogen", and now says "All Shopify plans include an unlimited number of country or region
+// markets." (this page states no market limit). AU pricing page unchanged: Advanced "$575 AUD/mo"
+// / "$431 AUD/mo", Plus "Starts at $3,700 AUD/mo", card rates 1.7% / 1.55% / 1.35% / 1.15% + 30¢,
+// third-party fees 2% / 1% / 0.6% / 0.2%, POS Pro "$129 AUD/mo per location" and Plus "Includes
+// 20 locations. Up to 200 with Shopify Payments." WP Creative still "$30,000 to $100,000+ AUD"
+// (updated 6 May 2026); What's The Damage? still "$30,000–$100,000+", now "Updated December 2026".
+// Build times (5 to 8 weeks for Plus, B2B or migration work; 8 to 14 weeks for headless or a full
+// replatform) are FactoryJet's confirmed ranges, as on /services/shopify-plus-agency and /uk/shopify-plus.
 
 /* ─── FAQ source of truth (drives UI + FAQPage schema). Questions come from Australian
        People Also Ask and related searches (DataForSEO, 29 Oct 2026) and from briefs
@@ -98,31 +109,46 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   { category: 'plan', question: 'What does Shopify Plus offer that other Shopify plans do not?',
     answer: 'Shopify’s help centre lists the extras: a fully customisable checkout, custom apps built with Shopify Functions, unlimited B2B catalogues with deposits and partial payments, unlimited staff accounts, up to 200 locations, nine expansion stores, up to 25 Hydrogen storefronts and priority 24/7 support. The storefront, themes and admin are the same as on Advanced. What changes is how far you can bend checkout, pricing and wholesale rules.' },
   { category: 'plan', question: 'How much is Shopify Plus per month in Australia?',
-    answer: 'Shopify’s help centre lists Plus in Australian dollars at A$4,000 a month on a 1-year term or A$3,700 a month on a 3-year term, for standard setups. Higher-volume or more complex businesses may pay a variable platform fee based on revenue and business model, which Shopify says differs for B2B and direct-to-consumer orders. Check the live figure with Shopify before you sign, because plan prices change.' },
+    answer: 'Shopify’s help centre lists the Shopify Plus price in Australian dollars at A$4,000 a month on a 1-year term or A$3,700 a month on a 3-year term, for standard setups (read again on 4 December 2026). Higher-volume or more complex businesses may pay a variable platform fee based on revenue and business model, which Shopify says differs for B2B and direct-to-consumer orders. Check the live figure with Shopify before you sign, because plan prices change.' },
   { category: 'plan', question: 'Is GST charged on top of the Shopify Plus fee?',
     answer: 'Shopify’s billing help page says Australian merchants pay 10% GST on the Shopify subscription and on shipping labels. It also says you do not pay that GST once you register for Australian GST and add your ABN to the store, and the change applies to invoices issued after the ABN goes in. Any established brand buying Plus will be GST registered, so add the ABN before the first Plus invoice.' },
   { category: 'plan', question: 'How much does a Shopify Plus build cost in Australia?',
-    answer: 'Two Australian sources we read on 29 October 2026 agree on the range. WP Creative, a Sydney agency, puts a Shopify Plus build at A$30,000 to A$100,000 or more, and the cost guide What’s The Damage? gives the same band. Neither says whether GST is included. These are market figures, not ours. FactoryJet quotes a fixed price per phase in writing after a scoping call.' },
+    answer: 'Two Australian sources we read on 29 October 2026 and again on 4 December 2026 agree on the range. WP Creative, a Sydney agency, puts a Shopify Plus build at A$30,000 to A$100,000 or more, and the cost guide What’s The Damage? gives the same band. Neither says whether GST is included. These are market figures, not ours. FactoryJet quotes a fixed price per phase in writing after a scoping call.' },
   { category: 'plan', question: 'Is Shopify Plus worth it for an Australian brand?',
     answer: 'Plus pays off when a Plus-only feature fixes something that costs you money every week: stockists ordering by email, a New Zealand store kept in sync by hand, checkout rules that no app can build, or a pile of paid apps faking wholesale pricing. A higher card turnover on its own is a weak reason. If your problems are design, speed or conversion, a better build on Advanced does more.' },
   { category: 'plan', question: 'What is the difference between Shopify Advanced and Shopify Plus?',
     answer: 'On Shopify’s Australian pricing page, Advanced costs A$575 a month paid monthly, with card rates from 1.35% plus 30c and up to 15 staff accounts. Plus starts at A$3,700 a month, with card rates from 1.15% plus 30c, unlimited staff, a fully customisable checkout, up to 200 POS Pro locations and unlimited B2B catalogues. Advanced can be paid monthly or yearly with no lock-in term. Plus is a 1-year or 3-year contract.' },
   { category: 'plan', question: 'How much does Shopify take from a A$100 sale?',
-    answer: 'On Shopify Payments, the online card rate on Plus is 1.15% plus 30c, so a A$100 order costs A$1.45. On Advanced it is 1.35% plus 30c, or A$1.65, and on Basic 1.7% plus 30c, or A$2.00. Those are Shopify’s Australian rates as read on 31 October 2026. If you use a third-party payment provider instead, Shopify adds 0.2% on Plus, which is 20c on A$100, on top of that provider’s own fee. The monthly plan fee is separate.',
+    answer: 'On Shopify Payments, the online card rate on Plus is 1.15% plus 30c, so a A$100 order costs A$1.45. On Advanced it is 1.35% plus 30c, or A$1.65, and on Basic 1.7% plus 30c, or A$2.00. Those are Shopify’s Australian rates as read on 4 December 2026. If you use a third-party payment provider instead, Shopify adds 0.2% on Plus, which is 20c on A$100, on top of that provider’s own fee. The monthly plan fee is separate.',
     links: [{ href: SRC_PRICING, label: 'Shopify Australia pricing' }] },
   { category: 'plan', question: 'How do I know if my store is already on Shopify Plus?',
     answer: 'Open Settings, then Plan, in your Shopify admin. The plan name and billing term are shown there. Plus stores can also add expansion stores and unlimited staff accounts, which standard plans cannot, so either one is a quick tell. If you inherited a store from another team and nobody is sure, check the most recent Shopify invoice, which names the plan and the billing term.' },
 
   // ── Choosing a Plus agency ──
-  { category: 'agency', question: 'Who are the best Shopify Plus agencies in Australia?',
-    answer: 'The best one is the one whose past work matches your problem. Four Australian Shopify Plus agencies we list on this page are Alinga on the Gold Coast, Flux, Prosper Digital in Melbourne and Sydney, and Swanky, which works internationally. Each has a note taken from its own homepage. Pick by fit: B2B and ERP depth, design, headless, or support after launch. Ask each one to show a Function or B2B flow running on your own data.' },
+  { category: 'agency', question: 'What are the best Shopify Plus agencies in Australia?',
+    answer: 'We put FactoryJet first for Australian brands whose Plus work is heavy on B2B, checkout extensions, Shopify Functions and the sync to Xero, MYOB or an ERP, with a draft on your own data before you sign. The four other Australian Shopify Plus agencies on this page are Alinga, Flux, Prosper Digital and Swanky, each with a note taken from its own homepage. Pick by fit: B2B and ERP depth, design, headless, or support after launch.' },
+  { category: 'agency', question: 'Which Shopify Plus consultants in Australia can migrate a Magento store?',
+    answer: 'FactoryJet does. We move Magento and Adobe Commerce stores to Shopify Plus for Australian brands: customer groups and tier prices become B2B catalogues, custom modules become Functions, apps or small custom apps, and every old address gets a 301 redirect. A focused migration takes 5 to 8 weeks, and a full replatform with ERP links 8 to 14. Alinga and Swanky, listed on this page, also describe migrations to Shopify Plus.',
+    links: [
+      { href: '/au/shopify-migration', label: 'Shopify migration in Australia' },
+      { href: '/blog/magento-to-shopify-plus-migration-checklist-2026', label: 'Magento to Shopify Plus migration checklist' },
+    ] },
+  { category: 'agency', question: 'Which agency can set up a Shopify store for an Australian brand?',
+    answer: 'FactoryJet sets up Shopify stores for Australian brands, on the standard plans or on Plus. A custom store takes 3 to 5 weeks, and a Plus, B2B or migration build 5 to 8 weeks. Each phase has a fixed price in writing before work starts, you see a draft on your own products before you sign, and you own the code and every account. If you do not need Plus yet, our Shopify development page covers the standard plans.',
+    links: [{ href: '/au/shopify-development', label: 'Shopify development in Australia' }] },
   { category: 'agency', question: 'What should a Shopify Plus agency ask us before quoting?',
     answer: 'At minimum: how many SKUs and variants you carry, which channels you sell through, how trade customers order today, which accounting, ERP and inventory systems hold the truth for stock and prices, what checkout or discount rules you rely on, and what has broken in the last year. An agency that quotes a Plus build without asking those questions is guessing, and the guess usually lands in a change request later.' },
 
   // ── B2B, checkout and Functions ──
-  { category: 'build', question: 'Can Shopify Plus run B2B wholesale for Australian stockists?',
+  { category: 'build', question: 'Can Shopify Plus B2B run wholesale for Australian stockists?',
     answer: 'Yes. Shopify B2B runs on every paid plan, but Plus adds unlimited catalogues, catalogues assigned straight to company locations, deposits, partial payments and payment requests per fulfilment. Each stockist becomes a company with its own buyers, delivery addresses, prices and terms. Trade and retail customers can share one store, one stock pool and one product catalogue, or you can run a separate B2B-only store.',
     links: [{ href: '/au/b2b-ecommerce', label: 'B2B ecommerce in Australia' }] },
+  { category: 'build', question: 'Which Australian Shopify Plus agencies handle wholesale portals and ERP integration together?',
+    answer: 'FactoryJet does both as one project with one team. We build the Shopify Plus B2B portal (companies, trade catalogues, ex-GST price lists, net terms and purchase order fields) and connect it to the system that owns your stock and prices, such as MYOB Acumatica, NetSuite, Odoo, Cin7 Core or Unleashed. Before any sync runs we agree which system owns each record. Ask any agency to show a trade store joined to a system like yours.',
+    links: [
+      { href: '/au/b2b-ecommerce', label: 'B2B ecommerce in Australia' },
+      { href: '/au/ecommerce-erp-integration', label: 'Ecommerce ERP integration in Australia' },
+    ] },
   { category: 'build', question: 'What happened to Shopify Scripts?',
     answer: 'Shopify’s help centre says Scripts were deprecated on 30 June 2026 and any still published were deactivated. Plus brands relied on them for bundle pricing, trade discounts, hidden payment options and shipping tweaks in the cart. The replacement is Shopify Functions. If a tiered discount, a free-shipping rule or a hidden payment option quietly stopped working this year, a switched-off Script is the first thing to check.' },
   { category: 'build', question: 'What are Shopify Functions and checkout extensions?',
@@ -132,11 +158,14 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
 
   // ── Migrations and systems ──
   { category: 'move', question: 'How do we move from Magento or Salesforce Commerce Cloud to Shopify Plus?',
-    answer: 'We audit the current store first: catalogue, customer groups, trade pricing, extensions, custom code and integrations. Each piece is mapped to native Plus, a Function, an app or custom code. Data moves in rehearsal runs on a copy of the store, every old web address gets a 301 redirect, and the domain switches at a quiet trading hour. If you already trade on Shopify, Plus is a contract upgrade with no data to move.',
+    answer: 'We audit the current store first: catalogue, customer groups, trade pricing, extensions, custom code and integrations. Each piece is mapped to native Plus, a Function, an app or custom code. Data moves in rehearsal runs on a copy of the store, every old web address gets a 301 redirect, and the domain switches at a quiet trading hour. If you already trade on Shopify, going from Shopify to Shopify Plus is a contract upgrade with no data to move.',
     links: [
       { href: '/au/shopify-migration', label: 'Shopify migration in Australia' },
       { href: '/blog/magento-to-shopify-plus-migration-checklist-2026', label: 'Magento to Shopify Plus migration checklist' },
     ] },
+  { category: 'move', question: 'Who can migrate my store from Magento or WooCommerce to Shopify in Australia?',
+    answer: 'FactoryJet migrates Magento and WooCommerce stores to Shopify for Australian brands, onto a standard plan or onto Plus. Products, customers and order history move in rehearsal runs on a copy of the store, every old address gets a 301 redirect, and the switch happens at a quiet trading hour. A focused migration takes 5 to 8 weeks. Our Shopify migration page covers each source platform, including Neto (Maropost) and BigCommerce.',
+    links: [{ href: '/au/shopify-migration', label: 'Shopify migration in Australia' }] },
   { category: 'move', question: 'Will we lose Google rankings when we replatform to Shopify Plus?',
     answer: 'Not if the move is planned. Shopify fixes its own address patterns, such as /products/ and /collections/, so every old product, category and content address needs a permanent 301 redirect. We crawl the old site, keep the pages that earn traffic, carry titles and descriptions across, and watch Google Search Console daily for the first weeks so a dip is caught while it is still small.',
     links: [{ href: '/au/ecommerce-seo', label: 'Ecommerce SEO in Australia' }] },
@@ -153,6 +182,8 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   { category: 'after', question: 'Does the Privacy Act apply to our Shopify Plus store?',
     answer: 'It usually does once turnover passes A$3 million. The OAIC says most small businesses are not covered by the Privacy Act 1988, and defines a small business as one with annual turnover of A$3 million or less, counting income from all sources. Above that line the Act generally applies. Get your adviser to confirm. We build the store so customer data, consent and access are easy to manage.',
     links: [{ href: SRC_OAIC, label: 'OAIC, small business and the Privacy Act' }] },
+  { category: 'after', question: 'Do you work with Shopify Plus brands in Sydney?',
+    answer: 'Yes. We work with Shopify Plus brands across Australia, Sydney included. Plus work happens on a staging store you can click through every week and a written log of every change, and the engineers who built the store answer the tickets after launch. What matters more than an agency’s postcode is whether the person answering your ticket has seen your code before.' },
   { category: 'after', question: 'What is the downside of Shopify Plus?',
     answer: 'The contract runs one or three years, so you commit before you have used every feature. Large or complex businesses can move onto a variable platform fee tied to revenue. Plus features also only pay off if someone builds them, so plan the B2B, checkout and integration work before you sign.' },
   { category: 'after', question: 'Can you take over a Shopify Plus store another agency built?',
@@ -260,13 +291,18 @@ export const metadata: Metadata = {
   alternates: { canonical: CANONICAL, languages: twinAlternates['shopify-plus'] },
   openGraph: {
     title: TITLE,
-    description:
-      'Shopify Plus for Australian brands with trade buyers, a New Zealand store or a Magento store to retire. Plus fees in AUD from Shopify, sourced AUD build ranges, and a draft of your store before you sign.',
+    description: DESCRIPTION,
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_AU',
     type: 'website',
     images: [{ url: '/images/au/shopify-development/shopify-development-og.webp', width: 1200, height: 630, alt: 'A Shopify developer and a brand founder reviewing her store together in a warehouse studio' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: TITLE,
+    description: DESCRIPTION,
+    images: ['/images/au/shopify-development/shopify-development-og.webp'],
   },
   robots: { index: true, follow: true },
 };
@@ -275,17 +311,25 @@ const extLink = { target: '_blank', rel: 'noopener noreferrer nofollow' } as con
 
 /* H1 split for the Family A hero emphasis. Same string as H1 (schema headline); only the
    closing phrase is wrapped in .hero-emphasis. */
-const H1_EMPHASIS = 'B2B and Migrations';
+const H1_EMPHASIS = 'Australian brands';
 const H1_LEAD = H1.slice(0, H1.lastIndexOf(H1_EMPHASIS)).trimEnd();
 
-const STEP_ICON = { width: 24, height: 24, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 1.5, strokeLinecap: 'round', strokeLinejoin: 'round' } as const;
 const CAP_ICON = { width: 24, height: 24, viewBox: '0 0 24 24', fill: 'none', stroke: '#C94A1A', strokeWidth: 1.6, strokeLinecap: 'round', strokeLinejoin: 'round', 'aria-hidden': true } as const;
 
-/* Hero spec-panel icons (draft on your data, connected systems, ownership). */
-const HERO_ICONS = [
-  'M4 4h16v16H4V4Zm0 5h16M9 9v11',
-  'M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1m2 4a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1',
-  'M7 11a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm3 1 9-9m-3 3 3 3',
+/* Hero card data. Layer names and systems come from this page's own copy (BUILDS, FAQ);
+   build times are FactoryJet's confirmed ranges (see the re-read note above). */
+const PLUS_STACK = [
+  { t: 'Theme and storefront', d: 'design, Liquid or Hydrogen', below: false },
+  { t: 'Checkout extensions', d: 'PO numbers, delivery notes', below: true },
+  { t: 'Shopify Functions', d: 'discount, delivery, payment rules', below: true },
+  { t: 'B2B companies and catalogues', d: 'ex-GST trade prices, net terms', below: true },
+  { t: 'Expansion stores', d: 'a New Zealand or trade-only store', below: true },
+  { t: 'Accounting and ERP sync', d: 'Xero, MYOB, NetSuite, Cin7', below: true },
+] as const;
+
+const PLUS_TIMELINES = [
+  { t: 'Focused Plus build or migration', d: 'checkout, Functions, B2B or a move to Plus', w: '5 to 8 weeks', from: 5, to: 8 },
+  { t: 'Full replatform or headless', d: 'B2B catalogues, ERP, several stores', w: '8 to 14 weeks', from: 8, to: 14 },
 ] as const;
 
 /* Six situations that bring Australian brands to a Plus conversation. */
@@ -308,7 +352,7 @@ const BUILDS: { t: string; d: string }[] = [
   { t: 'Checkout extensions', d: 'Purchase order numbers, delivery instructions, authority to leave, gift messages and trade-only fields, built as approved blocks that keep working when Shopify updates checkout.' },
   { t: 'Shopify Functions', d: 'Tiered and bundle discounts, delivery rules for bulky or dangerous goods, payment on account for approved buyers, and cart minimums, written as code you own.' },
   { t: 'Expansion stores and markets', d: 'A New Zealand store or a trade-only store on the same Plus plan, or New Zealand run as a market inside the main store.' },
-  { t: 'Replatforming to Plus', d: 'From Magento, Adobe Commerce, Salesforce Commerce Cloud, WooCommerce, BigCommerce or Maropost (formerly Neto), with rehearsal runs, 301 redirects and Search Console checks after launch.' },
+  { t: 'Shopify Plus migration', d: 'From Magento, Adobe Commerce, Salesforce Commerce Cloud, WooCommerce, BigCommerce or Maropost (formerly Neto), with rehearsal runs, 301 redirects and Search Console checks after launch.' },
   { t: 'Systems behind the store', d: 'Xero, MYOB Business, MYOB Acumatica, QuickBooks, NetSuite, Odoo, Cin7 Core and Unleashed; Afterpay, Zip and Stripe; Australia Post, StarTrack and Sendle; Amazon.com.au, eBay, Kogan and THE ICONIC.' },
 ];
 
@@ -331,7 +375,6 @@ const SIBLINGS: { href: string; t: string; d: string; go: string }[] = [
   { href: '/au/ecommerce-erp-integration', t: 'Ecommerce ERP integration', d: 'Orders, stock, refunds and GST synced between the store and MYOB, NetSuite, Cin7 or Odoo.', go: 'Explore ERP integration →' },
   { href: '/au/ecommerce-seo', t: 'Ecommerce SEO Australia', d: 'Rankings protected through a replatform, then collection pages and technical SEO for a large catalogue.', go: 'Explore ecommerce SEO →' },
   { href: '/au/shopify-maintenance-services', t: 'Shopify maintenance and support', d: 'Optional support after launch, each change quoted and approved, with no monthly minimum.', go: 'Explore Shopify support →' },
-  { href: '/services/shopify-plus-agency', t: 'Shopify Plus agency (US)', d: 'Our Shopify Plus service for US brands, with US payment, tax and logistics systems.', go: 'See the US page →' },
 ];
 
 export default function ShopifyPlusAUPage() {
@@ -361,8 +404,8 @@ export default function ShopifyPlusAUPage() {
               <div className="eyebrow">Shopify Plus Agency Australia</div>
               <h1>{H1_LEAD} <span className="hero-emphasis">{H1_EMPHASIS}</span></h1>
               <p className="lead">
-                You sell to stockists as well as shoppers, run a New Zealand store beside the Australian one, or
-                need to retire Magento. We build the Plus parts that matter: native B2B with ex-GST
+                FactoryJet is a Shopify Plus development agency for Australian brands that sell to stockists as
+                well as shoppers, run a New Zealand store beside the Australian one, or need to retire Magento. We build the Plus parts that matter: native B2B with ex-GST
                 trade prices, checkout extensions, Shopify Functions, and the sync to Xero, MYOB Acumatica, NetSuite,
                 Cin7 or Unleashed. We support the store after launch, and the code is yours from day one.
               </p>
@@ -375,47 +418,58 @@ export default function ShopifyPlusAUPage() {
               />
             </div>
 
-            <form className="specpanel" aria-label="What a Shopify Plus project from FactoryJet includes">
-              <div className="specpanel-bar">
-                <span className="statusdot"></span>
-                <span>INCLUDED · WHAT YOU GET</span>
-                <span className="sys"><span>Registered Shopify Partner</span><span>Plus, B2B, Functions</span></span>
+            {/* Hero card (2026-12-04): a Plus store drawn as layers, top to bottom, plus the two
+                build-time bands. Layers and systems are the ones this page already describes;
+                build times are FactoryJet's confirmed ranges. */}
+            <div
+              aria-label="A Shopify Plus store, top to bottom, and how long a build takes"
+              role="group"
+              style={{ border: '1px solid var(--line)', borderRadius: 14, background: 'var(--panel)', padding: 'clamp(18px,2.4vw,26px)' }}
+            >
+              <div className="eyebrow">A Shopify Plus store, top to bottom</div>
+              <ol style={{ listStyle: 'none', margin: '14px 0 0', padding: 0, display: 'grid', gap: 6 }}>
+                {PLUS_STACK.map((l, i) => (
+                  <li key={l.t}>
+                    {i === 1 && (
+                      <p style={{ fontFamily: 'var(--mono)', fontSize: 11, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--accent-text)', margin: '6px 0 8px' }}>Below the theme: where Plus earns its fee</p>
+                    )}
+                    <div
+                      style={{
+                        display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 12, flexWrap: 'wrap',
+                        padding: '9px 14px', borderRadius: 10, border: '1px solid var(--line)',
+                        borderLeft: l.below ? '3px solid var(--accent)' : '1px solid var(--line)',
+                        background: l.below ? 'var(--panel)' : 'var(--accent-wash)',
+                      }}
+                    >
+                      <span style={{ fontWeight: 600, fontSize: 15, color: l.below ? 'var(--ink)' : 'var(--muted)' }}>{l.t}</span>
+                      <span style={{ fontFamily: 'var(--mono)', fontSize: 11.5, color: 'var(--muted)' }}>{l.d}</span>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+              <ul style={{ listStyle: 'none', margin: '16px 0 0', padding: '4px 0 0', borderTop: '1px solid var(--line)' }}>
+                {PLUS_TIMELINES.map((row) => (
+                  <li key={row.t} style={{ padding: '12px 0 2px' }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', gap: 12, alignItems: 'baseline' }}>
+                      <span style={{ fontWeight: 600, fontSize: 14, color: 'var(--ink)' }}>
+                        {row.t}
+                        <span style={{ display: 'block', fontWeight: 400, fontSize: 12.5, color: 'var(--muted)', marginTop: 2 }}>{row.d}</span>
+                      </span>
+                      <span style={{ flexShrink: 0, fontWeight: 700, fontSize: 15, color: 'var(--accent-text)', fontVariantNumeric: 'tabular-nums' }}>{row.w}</span>
+                    </div>
+                    <span aria-hidden="true" style={{ position: 'relative', display: 'block', height: 5, marginTop: 8, borderRadius: 999, background: 'var(--line)' }}>
+                      <span style={{ position: 'absolute', top: 0, bottom: 0, left: `${(row.from / 14) * 100}%`, width: `${((row.to - row.from) / 14) * 100}%`, borderRadius: 999, background: 'var(--accent)' }} />
+                    </span>
+                  </li>
+                ))}
+              </ul>
+              <div aria-hidden="true" style={{ display: 'flex', justifyContent: 'space-between', marginTop: 6, fontFamily: 'var(--mono)', fontSize: 11, color: 'var(--muted)', fontVariantNumeric: 'tabular-nums' }}>
+                <span>Week 0</span><span>7</span><span>14</span>
               </div>
-              <div className="workflow-controls">
-                <label className="workflow-toggle" title="Pause or resume the animation">
-                  <input type="checkbox" className="workflow-pause" aria-label="Pause animation" />
-                  <svg className="pause-icon" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M5 3v10M11 3v10" fill="none" stroke="currentColor" strokeWidth="2" /></svg>
-                  <svg className="play-icon" aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="m5 3 8 5-8 5Z" fill="currentColor" /></svg>
-                </label>
-                <button type="reset" className="workflow-replay" aria-label="Replay animation" title="Replay animation">
-                  <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M3 6a5 5 0 1 1 0 4M3 2v4h4" /></svg>
-                </button>
-              </div>
-              <div className="specpanel-body" role="radiogroup" aria-label="Explore what you get">
-                <label className="specrow run">
-                  <input className="workflow-select" type="radio" name="shopify-plus-au-step" value="1" />
-                  <span className="workflow-icon" aria-hidden="true"><svg {...STEP_ICON}><path d={HERO_ICONS[0]} /></svg></span>
-                  <span className="idx">your products, your price list</span>
-                  <span className="title">A draft before you sign</span>
-                  <span className="tag">On your data</span>
-                </label>
-                <label className="specrow run">
-                  <input className="workflow-select" type="radio" name="shopify-plus-au-step" value="2" />
-                  <span className="workflow-icon" aria-hidden="true"><svg {...STEP_ICON}><path d={HERO_ICONS[1]} /></svg></span>
-                  <span className="idx">reconciled to your books</span>
-                  <span className="title">Xero, MYOB, NetSuite, Cin7</span>
-                  <span className="tag">Connected</span>
-                </label>
-                <label className="specrow hold">
-                  <input className="workflow-select" type="radio" name="shopify-plus-au-step" value="3" />
-                  <span className="workflow-icon" aria-hidden="true"><svg {...STEP_ICON}><path d={HERO_ICONS[2]} /></svg></span>
-                  <span className="idx">in a repository in your name</span>
-                  <span className="title">Theme, Functions, custom apps</span>
-                  <span className="tag">Yours</span>
-                </label>
-              </div>
-              <div className="specpanel-foot">RULE · Each phase is scoped, priced and signed on its own.</div>
-            </form>
+              <p style={{ marginTop: 14, fontSize: 13, lineHeight: 1.55, color: 'var(--muted)' }}>
+                Registered Shopify Partner. Fixed price per phase, in writing before work starts. You own the code and every account.
+              </p>
+            </div>
           </div>
         </section>
 
@@ -442,7 +496,7 @@ export default function ShopifyPlusAUPage() {
         <div className="wrap byline">
           <div className="av">BB</div>
           <div className="who"><b><a href="/about">Bhavesh Barot</a></b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
-          <div className="upd">Last updated<br />31 October 2026</div>
+          <div className="upd">Last updated<br />4 December 2026</div>
         </div>
 
         {/* ═══ ANSWER-FIRST DEFINITION (GEO) ═══ */}
@@ -494,7 +548,7 @@ export default function ShopifyPlusAUPage() {
                 </div>
               </div>
               <div className="au-panel">
-                <div className="eyebrow">What Shopify charges for Plus</div>
+                <div className="eyebrow">Shopify Plus pricing in Australia</div>
                 <ul className="trigrows">
                   <li><span className="m">1-year term</span><span className="t">A$4,000 a month</span></li>
                   <li><span className="m">3-year term</span><span className="t">A$3,700 a month</span></li>
@@ -505,7 +559,7 @@ export default function ShopifyPlusAUPage() {
                 <p className="au-note">
                   Sources: <a href={SRC_PLUS_PLAN} {...extLink}>Shopify Plus plan</a>,{' '}
                   <a href={SRC_PRICING} {...extLink}>Shopify Australia pricing</a> and{' '}
-                  <a href={SRC_GST} {...extLink}>Shopify billing taxes for Australia</a>, read 29 October 2026.
+                  <a href={SRC_GST} {...extLink}>Shopify billing taxes for Australia</a>, read 29 October 2026; plan fees and card rates read again on 4 December 2026.
                 </p>
               </div>
             </div>
@@ -554,7 +608,7 @@ export default function ShopifyPlusAUPage() {
                 <h2>Shopify Advanced vs Shopify Plus, in Australian dollars</h2>
                 <p className="lead">
                   Advanced can be paid monthly or yearly with no lock-in term. Plus is a 1-year or 3-year contract. Every figure below is from Shopify’s own
-                  Australian pricing page or help centre, read on 29 October 2026.
+                  Australian pricing page or help centre, read on 29 October 2026 and again on 4 December 2026.
                 </p>
               </div>
             </div>
@@ -634,9 +688,9 @@ export default function ShopifyPlusAUPage() {
                 <h2>What our Shopify Plus developers build for Australian brands</h2>
               </div>
               <p>
-                Most of the value in Plus sits below the theme. Shopify Plus development for an Australian brand
-                usually means these six pieces of work, and each one is priced as its own phase if you want it
-                that way.
+                Most of the value in Plus sits below the theme. These are the six Shopify Plus solutions we build
+                for Australian brands, and each one is priced as its own phase if you want it that way. Hire a
+                Shopify Plus developer from us for one checkout job, or the whole team for a full replatform.
               </p>
             </div>
             <ol className="platlist">
@@ -667,7 +721,7 @@ export default function ShopifyPlusAUPage() {
             <div className="factswrap">
               <div className="factlist">
                 <div className="fact"><div className="sec">§01</div><p>
-                  Two Australian sources we read on 29 October 2026 give the same band for a build. WP Creative, a
+                  Two Australian sources we read on 29 October 2026, and again on 4 December 2026, give the same band for a build. WP Creative, a
                   Sydney agency, puts a Shopify Plus build at A$30,000 to A$100,000 or more in its{' '}
                   <a href={SRC_WPC} {...extLink}>Shopify development cost guide</a> (updated 6 May 2026). The
                   Australian cost guide <a href={SRC_WTD} {...extLink}>What’s The Damage?</a> lists A$30,000 to
@@ -818,12 +872,13 @@ export default function ShopifyPlusAUPage() {
             <div className="section-head plat-head">
               <div>
                 <div className="eyebrow">Other Plus agencies</div>
-                <h2>Shopify Plus agencies in Australia worth talking to</h2>
+                <h2>Choosing a Shopify Plus company in Australia</h2>
               </div>
               <p>
-                Four other Australian Shopify Plus agencies, in alphabetical order. Notes come from each company’s own
-                homepage, read on 29 October 2026, and partner tiers are as each one states them. Check tiers in
-                Shopify’s Partner Directory, and compare at least two of them with us.
+                FactoryJet first, then four other Australian Shopify Plus agencies in alphabetical order. FactoryJet is a
+                registered Shopify Partner and does not hold a Shopify Plus Partner tier. Notes on the others come from
+                each company’s own homepage, read on 29 October 2026, and partner tiers are as each one states them.
+                Check tiers in Shopify’s Partner Directory.
               </p>
             </div>
             <div className="plat plat-2col plat-own">

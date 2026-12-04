@@ -16,13 +16,15 @@ import '../au-hub.css';
 import './visual.css';
 
 const CANONICAL = 'https://factoryjet.com/au/ecommerce-development';
-const UPDATED = '2026-10-31';
-const TITLE = 'Ecommerce Agency & Development Australia | FactoryJet';
+const UPDATED = '2026-12-04';
+const TITLE = 'Ecommerce Agency Australia: Ecommerce Development | FactoryJet';
 const DESCRIPTION =
-  'FactoryJet is an ecommerce agency for Australia. Ecommerce design, development and support for Shopify, WooCommerce, Adobe Commerce and B2B stores. You own it.';
-/* Shortened 2026-09-26 so the hero form sits in the first desktop screen; "DTC and B2B brands" and
-   "ecommerce development" stay in the hero lead, which already says we stay on after launch. */
-const H1 = 'Ecommerce Agency Australia: Development for DTC and B2B Brands';
+  'Ecommerce agency for Australian DTC and B2B brands: ecommerce development on Shopify, WooCommerce or headless. Most stores launch in 3 to 5 weeks. You own it.';
+/* 2026-12-04: H1 names the category in buyers' words plus who it is for, then the confirmed build time
+   (same shape as the ecommerce development hero in commit 8c44b35). "DTC and B2B" and
+   "ecommerce development company" sit in the hero lead's first sentence. Kept short so the hero form
+   stays in the first desktop screen. */
+const H1 = 'Ecommerce agency for Australian brands. Most stores go live in 3 to 5 weeks.';
 
 /* ONE array drives the visible trail AND the BreadcrumbList JSON-LD, so the
    schema can never describe a trail a human cannot see. Never hand-copy a
@@ -30,7 +32,7 @@ const H1 = 'Ecommerce Agency Australia: Development for DTC and B2B Brands';
 const crumbs = [
   { name: 'FactoryJet', url: 'https://factoryjet.com' },
   { name: 'Australia', url: 'https://factoryjet.com/au' },
-  { name: 'Ecommerce Development', url: CANONICAL },
+  { name: 'Ecommerce Development Australia', url: CANONICAL },
 ];
 
 /* ─── External sources, each fetch-verified 2026-09-25 (HTTP 200, claim
@@ -75,6 +77,13 @@ const SRC_BGA_ECOM = 'https://business.gov.au/online-and-digital/ecommerce';
 // partial payments. fetch-verified 2026-09-26
 const SRC_SHOPIFY_B2B = 'https://help.shopify.com/en/manual/b2b/getting-started/plan-features';
 
+// Keen to Design, "How Much Does a Website Cost in Australia" (Last Updated on: April 12, 2026), read
+// 2026-12-04: "Typical cost: $8,000 to $25,000+ for a custom build. Platform fees apply on top and recur monthly."
+const SRC_KEEN_COST = 'https://keentodesign.com.au/web-design-cost/';
+// WP Creative, "How much does a website cost in Australia" (Updated on: 28 August 2026), read 2026-12-04:
+// eCommerce Website cost range "AUD $10,000" to "$50,000+" (dash in the original). Market ranges only, never FactoryJet prices.
+const SRC_WPC_COST = 'https://wpcreative.com.au/how-much-does-a-website-cost-in-australia/';
+
 /* ─── Answer-first block (drives visible block) ───────────────────── */
 const ANSWER_FIRST =
   'An ecommerce agency plans, designs, builds and supports online stores. A good Australian ecommerce agency picks the right platform, designs product pages and checkout that sell, connects payments, stock, Xero or MYOB and delivery, moves your old store without losing Google rankings, follows Australian Consumer Law, and stays on after launch to fix and grow it.';
@@ -99,8 +108,8 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     answer: 'Ecommerce web development is the technical work of building an online store: the storefront customers see, the cart and checkout, and the connections to payments, stock, delivery and accounts behind it. It sits on a platform such as Shopify, WooCommerce, Adobe Commerce or BigCommerce, or on custom code. Ecommerce website development usually also covers migration from an old store and the testing before launch.' },
   { category: 'basics', question: 'What is the difference between ecommerce web design and ecommerce development?',
     answer: 'Ecommerce web design decides what a shopper sees and trusts: layout, product pages, the order information appears in, and how checkout feels. Ecommerce development is the code underneath that makes it fast, takes payments, syncs stock and holds up on a busy sale day. A design nobody can build is just a picture. A build nobody designed usually converts badly. We do both as one team.' },
-  { category: 'basics', question: 'How much does it cost to have an ecommerce website built in Australia?',
-    answer: 'There is no honest single figure, because a small DTC launch and a B2B catalogue with ERP integration are different jobs. The drivers are product count, the platform and its apps, custom design, how many systems you connect, any migration, and B2B pricing rules. We quote a fixed price per stage after a free call. Published Australian ranges for online stores are in our website cost guide.',
+  { category: 'basics', question: 'How much does an ecommerce website cost in Australia?',
+    answer: 'Published Australian guides put a custom ecommerce build at $8,000 to $25,000 or more (Keen to Design, updated April 2026) and an ecommerce website at $10,000 to $50,000 or more (WP Creative, updated August 2026). Neither says whether GST is included, and platform fees come on top every month. These are market ranges, not FactoryJet prices. Product count, integrations, migration and B2B pricing rules move ecommerce development cost the most. We quote a fixed price per stage after a free call.',
     links: [
       { href: '/blog/website-cost-australia-2026#wordpress-ecommerce', label: 'Website cost guide' },
       { href: '/blog/shopify-cost-australia-2026', label: 'Shopify cost in Australia' },
@@ -121,7 +130,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     answer: 'The ones we fix most often: delivery costs that only appear at checkout, product descriptions copied from the supplier, category pages with no words on them, too many apps slowing the store, a checkout that forces account creation, and a replatform with no redirects that wipes out Google rankings overnight. Under Australian Consumer Law, a no refunds line or a price that excludes unavoidable fees is a legal problem as well as a sales one.' },
   { category: 'basics', question: 'Do I need an ABN for eCommerce?',
     answer: 'If you are running an online store as a business, yes, you should get one. An ABN is free from the Australian Business Register, you need it to register for GST once your turnover reaches the GST threshold, and the ACCC notes that reputable online sellers display their ABN. Without one, some business customers must withhold tax from what they pay you. Selling a few personal items as a hobby is different.' },
-  { category: 'basics', question: 'How to start an e-commerce business in Australia?',
+  { category: 'basics', question: 'How to start an ecommerce business in Australia?',
     answer: 'Validate demand before you build. Check that people search for what you sell and that you can land it with a healthy margin after delivery and returns. Then register an ABN and business name, pick a platform that fits your catalogue, set up payments, GST, Australia Post or courier rates and a refund policy that follows the Australian Consumer Law. Launch with a small range, measure what sells, and grow from there.' },
   { category: 'basics', question: 'What is the 80/20 rule in ecommerce?',
     answer: 'It is the observation that a small share of your products, customers or pages usually brings in most of the revenue, often quoted as 20% producing 80%. The exact split varies. The useful part is acting on it: check your own sales report, then put your best photography, copy, stock planning and ad budget behind the products and categories that actually sell, rather than spreading effort evenly across the whole catalogue.' },
@@ -129,12 +138,12 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   // ── Choosing an agency ──
   { category: 'choosing', question: 'How do I choose an ecommerce agency in Australia?',
     answer: 'Look at live stores they built on your platform and at your size, on your own phone. Ask who writes the code, who owns the code and accounts at the end, how they handle redirects in a migration, and what support looks like after launch. Get the timeline in weeks with named milestones. Check they know GST, Australia Post and courier rates, Afterpay and Zip, and Australian Consumer Law.' },
-  { category: 'choosing', question: 'Who are the top ecommerce agencies in Australia?',
-    answer: 'Agencies that show up often in Australian ecommerce searches and AI answers include 23 Digital, Acidgreen, OSE, Aligent, Convert Digital, Prosper Digital, Overdose, Shakewell and Stone Digital, plus FactoryJet. Each has a different centre of gravity: some lead with Shopify Plus, some with Adobe Commerce or B2B integration, some with marketing. We list them further up this page with a neutral note on each.' },
+  { category: 'choosing', question: 'What are the best ecommerce development agencies in Australia?',
+    answer: 'Our list starts with FactoryJet, which designs, builds and supports stores on Shopify, WooCommerce, Adobe Commerce, BigCommerce and headless stacks, with a strong B2B and integration side. It then names nine other Australian agencies: 23 Digital, Acidgreen, OSE, Aligent, Convert Digital, Prosper Digital, Overdose, Shakewell and Stone Digital. Some lead with Shopify Plus, some with Adobe Commerce or B2B integration, some with marketing. Each has a note further up this page, based on its own website.' },
   { category: 'choosing', question: 'Should I hire a freelancer, an in-house developer or an ecommerce agency?',
     answer: 'A freelancer suits small, well-defined jobs such as theme tweaks or setting up one app. An in-house developer makes sense once you have steady work every week and someone senior to manage them. An ecommerce agency fits a new build, a replatform, or anything touching design, development, integrations and SEO at once, because you get several specialists and cover when someone is away.' },
-  { category: 'choosing', question: 'Do I need an ecommerce agency in Sydney or Melbourne, or can we work remotely?',
-    answer: 'You do not need an agency down the road. We work remotely with brands in Sydney, Melbourne, Brisbane, Perth, Adelaide and the Gold Coast, using video calls, shared boards and a staging store you can click through at any time. What matters is that the agency understands Australian shoppers, Australian delivery and Australian consumer rules, and that senior people turn up to the calls.' },
+  { category: 'choosing', question: 'Do I need an ecommerce agency in my own city?',
+    answer: 'No. An ecommerce build does not need anyone on site. Projects run on video calls, a shared board and a staging store you can click through at any time, for brands in every capital city and regional Australia. What matters is that the agency understands Australian shoppers, Australian delivery and Australian consumer rules, and that senior people turn up to the calls.' },
   { category: 'choosing', question: 'What should an ecommerce website proposal include?',
     answer: 'A written scope listing pages, features and integrations; the platform and why; who does the work; a timeline in weeks with sign-off points; how products, customers, orders and URLs move if you are migrating; what testing happens before launch; what is handed over; and what support looks like afterwards. If a proposal is a mood board and a total, ask for the rest before you sign.' },
 
@@ -152,7 +161,10 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   { category: 'platforms', question: 'When does Adobe Commerce (Magento) make sense?',
     answer: 'Adobe Commerce, the paid version of Magento, earns its place with large catalogues, several stores or brands on one back end, and complex B2B rules such as company accounts, negotiated quotes and approval chains. It needs specialist developers, proper hosting and regular upkeep. For a small or mid-sized DTC brand it is usually more platform than the job needs.' },
   { category: 'platforms', question: 'What is headless ecommerce, and do I need it?',
-    answer: 'Headless ecommerce means the storefront customers see is built separately from the commerce engine that holds products, prices and orders. It gives full design freedom, top speed, and one catalogue feeding a website, an app and other channels. It also adds build and maintenance work. Most Australian brands do not need it on day one. It makes sense when a standard theme is clearly holding you back.' },
+    answer: 'Headless ecommerce (also called headless commerce) means the storefront customers see is built separately from the commerce engine that holds products, prices and orders. Shopify headless builds keep Shopify as that engine behind a custom storefront. It gives full design freedom, top speed, and one catalogue feeding a website, an app and other channels. It also adds build and maintenance work. Most Australian brands do not need it on day one. It makes sense when a standard theme is clearly holding you back.' },
+  { category: 'platforms', question: 'What should I check before hiring a headless ecommerce development agency in Australia?',
+    answer: 'Ask to see a live headless store they built and open it on your phone. Ask which commerce engine sits behind it, who hosts the storefront, how product previews and content editing work for your team, and who fixes it when Shopify or another platform changes its API. Expect 8 to 14 weeks for a headless build. If a standard theme already does what you need, a good agency will say so.',
+    links: [{ href: '/blog/how-to-choose-headless-commerce-agency-2026', label: 'How to choose a headless commerce agency' }] },
   { category: 'platforms', question: 'What is Commerceflo?',
     answer: 'Commerceflo is FactoryJet’s own AI commerce operator, currently in early access. It runs a DTC store, B2B portals and marketplace listings on one data model, with AI agents that propose fixes for stock, pricing and content and act only after you approve. We built Belle Maison’s DTC store on it. We still build on Shopify, WooCommerce, Adobe Commerce and BigCommerce, and recommend Commerceflo only when it fits.' },
 
@@ -166,15 +178,23 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     answer: 'Yes. We connect Australia Post and couriers such as StarTrack, Sendle or your 3PL (third-party logistics warehouse) so shoppers see real delivery prices and times at checkout, and your team prints labels without copying addresses. We also set sensible rules for bulky items, remote postcodes and free shipping thresholds, so delivery costs do not quietly eat your margin.' },
   { category: 'build', question: 'Can you migrate our store without losing Google rankings?',
     answer: 'Yes, and this is where a lot of DIY migrations go wrong. We map every old URL to its new address with one permanent (301) redirect, keep the product and category structure Google already trusts, carry over structured data and reviews, and test on a staging store first. After launch we watch rankings and traffic so anything that slips gets fixed early.' },
+  { category: 'build', question: 'Who can migrate my store from Magento or WooCommerce to Shopify in Australia?',
+    answer: 'FactoryJet does. We move Australian stores to Shopify from Magento, WooCommerce and Maropost (Neto), carrying over products, customers, order history and reviews, with one 301 redirect for every old URL. An advanced store or migration usually takes 5 to 8 weeks. Every redirect is tested on a staging store before launch, and the same team supports the store afterwards. Our Shopify migration page covers the full process.',
+    links: [
+      { href: '/au/shopify-migration', label: 'Shopify migration in Australia' },
+      { href: '/au/neto-to-shopify', label: 'Neto to Shopify migration' },
+      { href: '/au/woocommerce', label: 'WooCommerce development in Australia' },
+    ] },
   { category: 'build', question: 'Do you build B2B ecommerce and trade portals?',
-    answer: 'Yes. B2B ecommerce needs trade logins, account-specific prices, quick order by SKU, bulk upload, quotes, pay on account with credit limits, and prices shown ex-GST for trade buyers. We build it on Shopify Plus, Adobe Commerce, BigCommerce or WooCommerce, connected to your ERP or accounts software. We built this kind of B2B ordering for Bombay Petals.',
+    answer: 'Yes. B2B ecommerce needs trade logins, account-specific prices, quick order by SKU, bulk upload, quotes, pay on account with credit limits, and prices shown ex-GST for trade buyers. We build it on Shopify Plus, Adobe Commerce, BigCommerce or WooCommerce, connected to your ERP or accounts software. We built a retail and trade storefront for Belle Maison on Commerceflo, with per-account trade pricing and quote-to-order.',
     links: [{ href: '/au/b2b-ecommerce', label: 'B2B ecommerce for wholesalers and manufacturers' }] },
   { category: 'build', question: 'Which Australian agency should I hire to build a B2B ecommerce website?',
-    answer: 'Hire one that has built a live trade portal connected to an ERP, not just DTC stores. Ask to log in to a B2B store they built, ask how they sync customer prices and credit limits from your ERP, and ask who supports it after launch. FactoryJet builds B2B stores for Australian wholesalers and manufacturers, working remotely. Compare us with the agencies listed on this page.' },
-  { category: 'build', question: 'What is B2B ecommerce?',
+    answer: 'Hire one that has built a live trade portal connected to an ERP, not just DTC stores. Ask to log in to a B2B store they built, ask how they sync customer prices and credit limits from your ERP, and ask who supports it after launch. FactoryJet builds B2B stores for Australian wholesalers and manufacturers, connected to Xero, MYOB or your ERP, and supports them after launch. Compare us with the agencies listed on this page.',
+    links: [{ href: '/au/b2b-ecommerce', label: 'B2B ecommerce in Australia' }] },
+  { category: 'build', question: 'What is B2B e-commerce?',
     answer: 'B2B ecommerce is selling to other businesses online instead of to the public. Trade buyers log in, see their own prices and payment terms, reorder quickly by SKU and pay on account. Behind the store, orders, stock and credit usually come from an ERP or accounting system. For wholesalers it replaces orders taken by phone, email and PDF with orders that arrive complete.' },
   { category: 'build', question: 'Can Shopify be used for B2B?',
-    answer: 'Yes. Shopify says its B2B features work on the Basic, Grow, Advanced and Shopify Plus plans. Every plan gets company profiles with locations, net payment terms, minimum and maximum order quantities, quantity price breaks, saved cards and draft orders with PO numbers. Plus adds unlimited B2B catalogues, prices set per company, deposits and partial payments. Very complex quoting or pricing logic may still need an app or custom work.',
+    answer: 'Yes. Shopify says its B2B features work on the Basic, Grow, Advanced and Shopify Plus plans. Every plan gets company profiles with locations, net payment terms, minimum and maximum order quantities, quantity price breaks, saved cards and draft orders with PO numbers. Plus adds unlimited B2B catalogues, prices set per company, deposits and partial payments. Complex quoting or pricing logic may still need an app or custom work.',
     links: [{ href: SRC_SHOPIFY_B2B, label: 'Shopify Help: B2B features by plan' }] },
   { category: 'build', question: 'Is Shopify B2B worth it?',
     answer: 'For many Australian wholesalers, yes, especially if you already sell DTC on Shopify and want trade buyers in the same store and stock pool. It is less suited if every customer has a negotiated price across thousands of SKUs on a non-Plus plan, since those plans allow three active B2B catalogues. We check your price lists, payment terms and ERP before recommending it.' },
@@ -202,7 +222,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     answer: 'We stay close for the first weeks after launch, when real customers on real phones surface things a test store never does. After that you choose the shape: ad-hoc fixes when you need them, a monthly support plan covering updates, security patches and small improvements, or planned growth sprints for new features. The same engineers who built the store look after it. For WooCommerce and Shopify stores, our monthly website maintenance plan covers tested updates, checkout testing and backups.',
     links: [{ href: '/au/website-maintenance', label: 'Monthly website maintenance plan' }] },
   { category: 'working', question: 'Who actually does the work?',
-    answer: 'Senior engineers do the work, with the founder, Bhavesh Barot, involved in scoping every project. FactoryJet was founded in 2014 and has served 500+ businesses. We work with Australian brands remotely, with calls booked at times that suit your business day, a shared project board, and a staging store you can review whenever you like. There is no handoff to juniors after the sales call.' },
+    answer: 'Senior engineers do the work, with the founder, Bhavesh Barot, involved in scoping every project. FactoryJet was founded in 2014 and has served 500+ businesses, and 97% of projects are delivered on time or early. You get regular calls, a shared project board, and a staging store you can review whenever you like. There is no handoff to juniors after the sales call.' },
   { category: 'working', question: 'Can you also help with SEO and AI search after launch?',
     answer: 'Yes. Every store we build ships with clean URLs, product structured data and fast pages, which is the foundation for both. For ongoing work, our SEO service for Australian businesses handles rankings and content, and our AI SEO service focuses on getting your brand named in ChatGPT, Perplexity and Google AI Overviews. Nobody can guarantee a ranking or an AI mention, so we never promise one.' },
   { category: 'working', question: 'How do we get started?',
@@ -247,17 +267,19 @@ const STAGES: { n: string; t: string; w: string; d: string; get: string }[] = [
 ];
 
 /* ─── Typical timelines (our own project ranges, not promises) ──────── */
-const TIMELINES: { type: string; weeks: string; drivers: string }[] = [
-  { type: 'Platform store with a custom theme (Shopify, WooCommerce, BigCommerce)', weeks: '3 to 5 weeks', drivers: 'Product data ready, few integrations' },
-  { type: 'Advanced store: subscriptions, B2B pricing, Xero or MYOB sync, or a migration', weeks: '5 to 8 weeks', drivers: 'Trade pricing, data migration, redirects' },
-  { type: 'Headless, custom or ERP-heavy build, or a very large catalogue', weeks: '8 to 14 weeks', drivers: 'Catalogue size, integrations, migration needs' },
+/* from/to drive a decorative range bar on a shared 0-14 week scale (2026-12-04, same idea as the
+   ecommerce development hero, commit 8c44b35). The weeks text stays the fact. */
+const TIMELINES: { type: string; weeks: string; drivers: string; from: number; to: number }[] = [
+  { type: 'Platform store with a custom theme (Shopify, WooCommerce, BigCommerce)', weeks: '3 to 5 weeks', drivers: 'Product data ready, few integrations', from: 3, to: 5 },
+  { type: 'Advanced store: subscriptions, B2B pricing, Xero or MYOB sync, or a migration', weeks: '5 to 8 weeks', drivers: 'Trade pricing, data migration, redirects', from: 5, to: 8 },
+  { type: 'Headless, custom or ERP-heavy build, or a large catalogue', weeks: '8 to 14 weeks', drivers: 'Catalogue size, integrations, migration needs', from: 8, to: 14 },
 ];
 
 /* ─── Platform comparison (drives the platform table) ─────────────── */
 const PLATFORMS: { name: string; href: string; fit: string; b2b: string; runs: string; watch: string }[] = [
   { name: 'Shopify', href: '/au/shopify-development', fit: 'Most DTC brands and growing catalogues', b2b: 'Built in on every plan, up to 3 trade catalogues', runs: 'Shopify hosts and patches it', watch: 'App fees and app bloat add up' },
   { name: 'Shopify Plus', href: '/au/shopify-development', fit: 'High-volume, multi-store and wholesale brands', b2b: 'Unlimited catalogues and per-company prices', runs: 'Shopify hosts and patches it', watch: 'Only worth it once standard plans limit you' },
-  { name: 'WooCommerce', href: '', fit: 'Content-heavy brands already on WordPress', b2b: 'Via plugins', runs: 'You, or us, on your hosting', watch: 'Needs real speed and security upkeep' },
+  { name: 'WooCommerce', href: '/au/woocommerce', fit: 'Content-heavy brands already on WordPress', b2b: 'Via plugins', runs: 'You, or us, on your hosting', watch: 'Needs real speed and security upkeep' },
   { name: 'BigCommerce', href: '', fit: 'Larger catalogues that want a hosted platform', b2b: 'B2B Edition available', runs: 'BigCommerce hosts it', watch: 'Check your apps and connectors exist' },
   { name: 'Adobe Commerce (Magento)', href: '', fit: 'Complex, multi-brand and B2B catalogues', b2b: 'Strong: accounts, quotes, approvals', runs: 'You, or us, on your hosting', watch: 'Needs specialist developers and upkeep' },
   { name: 'Headless or custom', href: '', fit: 'Unusual logic, many channels, top speed', b2b: 'Built exactly to your rules', runs: 'You, or us, on your hosting', watch: 'Most engineering, so only when needed' },
@@ -387,14 +409,14 @@ export const metadata: Metadata = {
   alternates: { canonical: CANONICAL, languages: { 'en-AU': CANONICAL, 'x-default': CANONICAL } },
   openGraph: {
     title: TITLE,
-    description:
-      'Ecommerce development for Australian DTC and B2B brands: platform choice, ecommerce website design, Xero, MYOB and courier integrations, trade portals, migration and support after launch.',
+    description: DESCRIPTION,
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_AU',
     type: 'website',
     images: [{ url: '/images/au/ecommerce-development/ecommerce-development-og.webp', width: 1200, height: 630, alt: 'Ecommerce agency Australia: a Melbourne homewares brand owner reviewing her online store on a laptop' }],
   },
+  twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION },
   robots: { index: true, follow: true },
 };
 
@@ -403,8 +425,8 @@ const extLink = { target: '_blank', rel: 'noopener noreferrer nofollow' } as con
 /* Visual slot page key (route without /au/). */
 const PAGE_KEY = 'ecommerce-development';
 
-/* H1 split for the Family A hero emphasis. Same string as H1 (schema headline). */
-const H1_SPLIT = H1.indexOf(': ');
+/* H1 split for the Family A hero emphasis (second sentence in accent colour). Same string as H1 (schema headline). */
+const H1_SPLIT = H1.indexOf('. ');
 const H1_LEAD = H1.slice(0, H1_SPLIT + 1);
 const H1_EMPHASIS = H1.slice(H1_SPLIT + 2);
 
@@ -461,13 +483,13 @@ export default function EcommerceDevelopmentAUPage() {
         <section className="hero" id="hero">
           <div className="wrap hero-grid">
             <div className="hero-copy">
-              <div className="eyebrow">Australian Ecommerce Agency</div>
+              <div className="eyebrow">Shopify · WooCommerce · Adobe Commerce · Headless</div>
               <h1>{H1_LEAD} <span className="hero-emphasis">{H1_EMPHASIS}</span></h1>
               <p className="lead">
-                FactoryJet is an ecommerce agency for Australian DTC and B2B brands. Our ecommerce development team designs,
-                builds and supports online stores on Shopify, WooCommerce, Adobe Commerce, BigCommerce and headless
-                stacks, connected to Xero or MYOB, Australia Post and your couriers, Afterpay and Zip. Then we stay
-                on after launch, and you own everything we build.
+                FactoryJet is an ecommerce agency and ecommerce development company for Australian DTC and B2B brands. We design
+                and build online stores on Shopify, WooCommerce, Adobe Commerce, BigCommerce and headless stacks,
+                connected to Xero or MYOB, Australia Post and your couriers, Afterpay and Zip. Then we stay on after
+                launch, and you own everything we build.
               </p>
               <HeroInlineForm region="au" source="au_ecommerce_development_hero" submitLabel="Talk to the Founder" />
             </div>
@@ -548,7 +570,7 @@ export default function EcommerceDevelopmentAUPage() {
         <div className="wrap byline">
           <div className="av">BB</div>
           <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
-          <div className="upd">Last updated<br />26 September 2026</div>
+          <div className="upd">Last updated<br />4 December 2026</div>
         </div>
 
         {/* ═══ ANSWER-FIRST DEFINITION (GEO) → Family A facts ═══ */}
@@ -578,7 +600,7 @@ export default function EcommerceDevelopmentAUPage() {
                 <div className="fact">
                   <div className="sec">§03</div>
                   <p>
-                    Here is why this matters. The Australian Bureau of Statistics reported that online sales made up 12.7% of
+                    Here is why this matters for ecommerce in Australia. The Australian Bureau of Statistics reported that online sales made up 12.7% of
                     all Australian retail in June 2025, up from 11.6% a year before, and 19.0% of non-food retail. Your
                     customers already buy online. The question is whether your store is the one they trust enough to finish
                     the checkout.
@@ -598,9 +620,9 @@ export default function EcommerceDevelopmentAUPage() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Ecommerce services in Australia</div>
-              <h2>Everything we do for Australian online stores, in one place</h2>
+              <h2>Custom ecommerce development services for Australian online stores</h2>
               <p className="lead">
-                This page is the overview. Two services have their own detailed pages: Shopify development, for brands
+                This page is the overview of our ecommerce development services. Two have their own detailed pages: Shopify development, for brands
                 on Shopify or moving to it, and AI SEO, for stores that want to be named when shoppers ask ChatGPT or
                 Google for a recommendation. Pick the one that matches where you are, or read on for the full picture.
               </p>
@@ -674,7 +696,7 @@ export default function EcommerceDevelopmentAUPage() {
               <VisualSlot page={PAGE_KEY} slot="process" src="/images/au/visual-pass-2026-10-03/ecommerce-development/process-1536.webp" srcSet="/images/au/visual-pass-2026-10-03/ecommerce-development/process-640.webp 640w, /images/au/visual-pass-2026-10-03/ecommerce-development/process-1280.webp 1280w, /images/au/visual-pass-2026-10-03/ecommerce-development/process-1536.webp 1536w" sizes="(max-width: 820px) calc(100vw - 40px), 560px" kind="photo" ratio="3:2" captionClassName="figcap"
                 subject="A designer sketching mobile product page wireframes in a paper sketchbook, a phone and closed laptop beside him"
                 caption="Structure before colour. We sketch how a shopper moves from a search to a paid order as simple boxes on a phone-sized page, then design around that path.">
-                <img src="/images/au/ecommerce-development/ecommerce-development-planning.webp" width={1200} height={800} loading="lazy" decoding="async" alt="A designer in a Sydney studio sketching mobile product page wireframes in a paper sketchbook, seen over his shoulder, with a phone and closed laptop beside him" />
+                <img src="/images/au/ecommerce-development/ecommerce-development-planning.webp" width={1200} height={800} loading="lazy" decoding="async" alt="A designer sketching mobile product page wireframes in a paper sketchbook, seen over his shoulder, with a phone and closed laptop beside him" />
               </VisualSlot>
             </div>
             <div className="timeline timeline-4 timeline-3">
@@ -698,12 +720,22 @@ export default function EcommerceDevelopmentAUPage() {
                 </thead>
                 <tbody>
                   {TIMELINES.map((r) => (
-                    <tr key={r.type}><th scope="row">{r.type}</th><td className="fj">{r.weeks}</td><td>{r.drivers}</td></tr>
+                    <tr key={r.type}>
+                      <th scope="row">{r.type}</th>
+                      <td className="fj">
+                        {r.weeks}
+                        {/* Range bar on a 0-14 week scale. Decorative: the weeks text carries the fact. */}
+                        <span aria-hidden="true" style={{ display: 'block', position: 'relative', height: 6, minWidth: 96, marginTop: 8, borderRadius: 3, background: '#EDE9E3' }}>
+                          <span style={{ position: 'absolute', top: 0, bottom: 0, left: `${(r.from / 14) * 100}%`, width: `${((r.to - r.from) / 14) * 100}%`, borderRadius: 3, background: '#F05A28' }} />
+                        </span>
+                      </td>
+                      <td>{r.drivers}</td>
+                    </tr>
                   ))}
                 </tbody>
               </table>
             </div>
-            <p className="tablenote">Our own project ranges, not promises. Late product data and slow sign-offs move dates more than code does.</p>
+            <p className="tablenote">Bars show each range on a 0 to 14 week scale. Our own project ranges, not promises. Late product data and slow sign-offs move dates more than code does.</p>
           </div>
         </section>
 
@@ -791,7 +823,7 @@ export default function EcommerceDevelopmentAUPage() {
             <div className="factswrap">
               <div className="factlist">
                 <div className="fact"><div className="sec">§01</div><p>
-                  Good ecommerce website design is not decoration. It is the order in which a shopper gets answers.
+                  When a brief asks for website ecommerce design, we start with the order in which a shopper gets answers.
                   What does it cost, including delivery? When will it arrive? Can I pay with Afterpay? What if it does
                   not fit? A product page that answers those four questions near the top sells more than one with a
                   bigger hero image.
@@ -800,7 +832,8 @@ export default function EcommerceDevelopmentAUPage() {
                   We design mobile first, because that is where most shoppers arrive, and we test on a mid-range phone
                   on a normal connection, not a fast laptop in an office. We aim for strong Core Web Vitals, which are
                   Google’s measures of how quickly a page loads, how fast it responds and whether it jumps around while
-                  loading. A slow store loses sales quietly, one abandoned cart at a time.
+                  loading. A slow store loses sales quietly, one abandoned cart at a time, so speed is part of the
+                  development of ecommerce pages from the first sprint, not a fix after launch.
                 </p></div>
                 <div className="fact"><div className="sec">§03</div><div>
                   <h3>Product pages that sell</h3>
@@ -827,7 +860,7 @@ export default function EcommerceDevelopmentAUPage() {
         <div className="au-midcta">
           <MidPageCTA
             headline={'Planning a new store or a replatform?'}
-            sub={'Tell us what you sell, where you sell it and what is not working. On a short call the founder will tell you which platform fits, what drives the cost, and how long it will really take.'}
+            sub={'Tell us what you sell, where you sell it and what is not working. On a short call the founder will tell you which platform fits, what drives the cost, and how long it will take.'}
             label={'Talk to the Founder'}
           />
         </div>
@@ -884,7 +917,8 @@ export default function EcommerceDevelopmentAUPage() {
                   What a trade portal needs is different from a DTC shop. Account approval before prices show.
                   Price lists per customer. Quick order by SKU and bulk upload. Quotes for large orders. Credit limits
                   read from your ERP. And prices shown ex-GST, which the ACCC allows when prices are displayed only to
-                  other businesses. We built this kind of B2B ordering for Bombay Petals.
+                  other businesses. We built a retail and trade storefront for Belle Maison on Commerceflo, with
+                  per-account trade pricing and quote-to-order.
                 </p></div>
                 <div className="fact"><div className="sec">§03</div><div>
                   <h3>Which Australian agency should I hire to build a B2B ecommerce website?</h3>
@@ -897,10 +931,9 @@ export default function EcommerceDevelopmentAUPage() {
                     supports the portal after launch, and how fast do they reply?
                   </p>
                   <p>
-                    FactoryJet designs, builds and supports B2B stores for Australian wholesalers and manufacturers. We
-                    work remotely, with calls booked in your business day. If you would rather
-                    sit across a table, the <a href="#agencies">Australian ecommerce agencies listed below</a> include
-                    several with B2B and ERP integration teams in Brisbane, Sydney and Melbourne.
+                    FactoryJet designs, builds and supports B2B stores for Australian wholesalers and manufacturers, and
+                    our <a href="/au/b2b-ecommerce">B2B ecommerce page for Australia</a> covers trade portals in depth.
+                    To compare options, see the <a href="#agencies">Australian ecommerce agencies listed below</a>.
                   </p>
                 </div></div>
                 <div className="fact"><div className="sec">§04</div><div>
@@ -992,7 +1025,9 @@ export default function EcommerceDevelopmentAUPage() {
                       <p>{s.d}</p>
                       {i === MIGRATION_STEPS.length - 1 ? (
                         <p>
-                          Moving to Shopify? See <a href="/au/shopify-migration">Shopify migration in Australia</a>.
+                          Moving to Shopify? See <a href="/au/shopify-migration">Shopify migration in Australia</a>,
+                          or <a href="/au/neto-to-shopify">Neto to Shopify migration</a> if you are leaving Maropost.
+                          Staying on WordPress? See <a href="/au/woocommerce">WooCommerce development in Australia</a>.
                           For other platform-specific moves, see our <a href="/replatforming">replatforming guides</a>{' '}
                           and the <a href="/blog/magento-to-shopify-plus-migration-checklist-2026">Magento to Shopify Plus migration checklist</a>.
                         </p>
@@ -1004,7 +1039,7 @@ export default function EcommerceDevelopmentAUPage() {
               <VisualSlot page={PAGE_KEY} slot="facts-4" kind="photo" ratio="3:2" className="factphoto" captionClassName="figcap"
                 subject="Two ecommerce engineers checking a redirect map on one monitor against the new store on another, a phone on a stand for mobile testing"
                 caption="Old addresses on the left, new store on the right. Every line on that map becomes one 301 redirect, and each one is tested on the staging store before launch.">
-                <img src="/images/au/visual-pass-2026-10-03/ecommerce-development/migration-1200.webp" srcSet="/images/au/visual-pass-2026-10-03/ecommerce-development/migration-640.webp 640w, /images/au/visual-pass-2026-10-03/ecommerce-development/migration-1200.webp 1200w" sizes="(max-width: 820px) calc(100vw - 40px), 560px" width={1200} height={800} loading="lazy" decoding="async" alt="Two ecommerce engineers in a bright Adelaide office checking a redirect map on one monitor against the new store on another, with a phone on a stand for mobile testing" />
+                <img src="/images/au/visual-pass-2026-10-03/ecommerce-development/migration-1200.webp" srcSet="/images/au/visual-pass-2026-10-03/ecommerce-development/migration-640.webp 640w, /images/au/visual-pass-2026-10-03/ecommerce-development/migration-1200.webp 1200w" sizes="(max-width: 820px) calc(100vw - 40px), 560px" width={1200} height={800} loading="lazy" decoding="async" alt="Two ecommerce engineers in a bright office checking a redirect map on one monitor against the new store on another, with a phone on a stand for mobile testing" />
               </VisualSlot>
             </div>
           </div>
@@ -1165,6 +1200,12 @@ export default function EcommerceDevelopmentAUPage() {
                   <li><span className="m">Data and URLs to move</span><span className="t">Migration</span></li>
                   <li><span className="m">First call with the founder</span><span className="t">Free</span></li>
                 </ul>
+                <p>
+                  Published Australian market ranges, not FactoryJet prices: $8,000 to $25,000 or more for a custom
+                  ecommerce build (<a href={SRC_KEEN_COST} {...extLink}>Keen to Design</a>, updated April 2026) and
+                  $10,000 to $50,000 or more for an ecommerce website (<a href={SRC_WPC_COST} {...extLink}>WP Creative</a>,
+                  updated August 2026). Neither source says whether GST is included.
+                </p>
               </div>
             </div>
           </div>
@@ -1189,14 +1230,14 @@ export default function EcommerceDevelopmentAUPage() {
             <p>
               Most people look for ecommerce website design in Sydney, ecommerce web development in Melbourne, or
               an ecommerce developer in Brisbane or Perth, expecting to need someone nearby. For this kind of work
-              you do not. We run projects remotely with video calls, a shared board and a staging store, for
-              brands in every capital city and regional Australia.
+              you do not. Projects run on video calls, a shared board and a staging store, for brands in every
+              capital city and regional Australia.
             </p>
             <p>
               What matters more than a postcode is who turns up. At FactoryJet the founder is involved in scoping
               every project, and the senior engineers who build your online store are the ones who support it.
-              FactoryJet has worked in commerce since 2014 and served 500+ businesses, from B2B sellers such as
-              Bombay Petals to DTC brands such as Belle Maison.
+              FactoryJet has worked in commerce since 2014 and served 500+ businesses, including Belle Maison, whose
+              retail and trade storefront we built on Commerceflo.
             </p>
             <ul className="city-list">
               <li><a href="/au">FactoryJet Australia</a></li>

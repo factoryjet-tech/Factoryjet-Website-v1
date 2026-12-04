@@ -13,11 +13,11 @@ import '@/components/v2/AiAgentDevelopmentSections.css';
 import '../au-page.css';
 
 const CANONICAL = 'https://factoryjet.com/au/woocommerce';
-const UPDATED = '2026-10-31';
-const TITLE = 'WooCommerce Developers & Agency Australia | FactoryJet';
-const H1 = 'WooCommerce Development for Australian Businesses on Xero, MYOB and a Warehouse';
+const UPDATED = '2026-12-04';
+const TITLE = 'WooCommerce Australia: Developers & Web Development | FactoryJet';
+const H1 = 'WooCommerce developers for Australian stores on Xero, MYOB and a warehouse';
 const DESCRIPTION =
-  'WooCommerce developers for established Australian stores: rebuilds, B2B trade portals, Xero, MYOB and Cin7 sync, Afterpay, Zip and Australia Post.';
+  'WooCommerce development Australia: custom stores, B2B trade portals and Xero, MYOB or Cin7 sync. A draft on your data before you sign, fixed price per phase.';
 
 /* ONE array drives the visible trail AND the BreadcrumbList JSON-LD, so the
    schema can never describe a trail a human cannot see. Never hand-copy a
@@ -65,6 +65,10 @@ const SRC_OAIC_NDB = 'https://www.oaic.gov.au/privacy/notifiable-data-breaches/a
 // "AUD $25,000 – $100,000+" for "Established businesses & eCommerce brands built to scale". The page
 // does not say whether figures include GST. Never add FactoryJet prices or running costs here.
 const SRC_WPCREATIVE = 'https://wpcreative.com.au/how-much-does-a-website-cost-in-australia/';
+// WooCommerce pricing page, fetched 2026-12-04: "WooCommerce is free to download and use"; "Free, with no
+// monthly subscription."; "There’s no revenue share"; "No extra costs, just your solution’s processing fees."
+// Its extension and hosting figures are in USD, so they are not used on this AU page.
+const SRC_WOO_PRICING = 'https://woocommerce.com/pricing/';
 
 /* ─── FAQ source of truth (drives UI + FAQPage schema) ─────────────── */
 const FAQ_CATEGORIES = [
@@ -86,6 +90,14 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   { category: 'hiring', question: 'How much does WooCommerce development cost in Australia?',
     answer: 'Published Australian ranges are wide. WP Creative, a Sydney WordPress agency, puts an ecommerce website at AUD $10,000 to $50,000 or more, and a premium build for established ecommerce brands at AUD $25,000 to $100,000 or more (updated 28 August 2026; the guide does not say whether GST is included). Integrations, trade pricing and data migration push a store up those bands. FactoryJet quotes a fixed price per phase in writing. Changes are quoted and approved per request, with no monthly minimum.',
     links: [{ href: SRC_WPCREATIVE, label: 'WP Creative website cost guide' }] },
+  { category: 'hiring', question: 'Is WooCommerce free? WooCommerce pricing explained',
+    answer: 'The software is free. WooCommerce’s pricing page says it is free to download and use, with no monthly subscription and no revenue share, so the only per-sale cost is your payment provider’s processing fee. What you pay for is everything around it: hosting, paid extensions, premium plugin licences and developer time. On an established store, developer time on integrations and clean-up is usually the largest of those.',
+    links: [{ href: SRC_WOO_PRICING, label: 'WooCommerce pricing' }] },
+  { category: 'hiring', question: 'How much does an ecommerce website cost in Australia?',
+    answer: 'WP Creative, a Sydney WordPress agency, puts an ecommerce website at AUD $10,000 to $50,000 or more in its guide updated 28 August 2026, without saying whether GST is included. The platform shifts the running costs more than the build: WooCommerce software is free but needs hosting you manage, while Shopify charges a monthly plan and runs hosting for you. Our Australian ecommerce development page compares the platforms.',
+    links: [{ href: '/au/ecommerce-development', label: 'Ecommerce development in Australia' }] },
+  { category: 'hiring', question: 'Do you work with WooCommerce stores across Australia?',
+    answer: 'Yes. We work with WooCommerce stores across Australia, from Sydney, Melbourne and Brisbane to Adelaide, Perth and the Gold Coast. WooCommerce development, updates and integrations all happen on servers and in code, with progress on a board you can open any time. You get one named lead engineer who knows your store, wherever your business is.' },
   { category: 'hiring', question: 'Our previous WooCommerce developer has gone quiet. Can you take over?',
     answer: 'Yes. This is a common way our WooCommerce work starts. First we confirm that the hosting account, the domain and the payment gateway logins sit in your company’s name, because nobody can work safely without them. Then a written health check covers plugins and premium licences, custom code, the staging setup, speed and the Xero or MYOB sync, with risks ranked by what can stop orders. Urgent fixes come before anything new.' },
 
@@ -106,6 +118,9 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   // ── Trade, GST and marketplaces ──
   { category: 'b2b', question: 'Is WooCommerce good for B2B wholesale in Australia?',
     answer: 'For many distributors and manufacturers, yes. A WooCommerce trade portal can hide prices from guests, give each account its own price list, show trade prices ex-GST, enforce minimum quantities, accept purchase order numbers and offer pay on account. Where it gets hard is a large catalogue with thousands of customer-specific prices. Then the prices should live in your ERP or inventory system and the store should read them.',
+    links: [{ href: '/au/b2b-ecommerce', label: 'B2B ecommerce in Australia' }] },
+  { category: 'b2b', question: 'Which Australian agency should I hire to build a B2B ecommerce website?',
+    answer: 'FactoryJet, if you want the trade portal and the systems behind it built as one project. We build on WooCommerce and Shopify, so we can recommend either. A trade portal hides prices from guests, shows each account its own ex-GST price list, enforces minimum quantities and accepts purchase order numbers. You see a draft on your own data before you sign, and each phase has a fixed price in writing.',
     links: [{ href: '/au/b2b-ecommerce', label: 'B2B ecommerce in Australia' }] },
   { category: 'b2b', question: 'How should GST be set up in WooCommerce?',
     answer: 'WooCommerce tax settings cover the 10% GST rate, GST-free products, and whether prices are entered and shown including or excluding tax. Retail stores usually show GST-inclusive prices. Trade portals often show ex-GST prices to logged-in business buyers. The setting is easy. What breaks is the hand-off to accounting, so we agree the tax codes with your bookkeeper and check that Xero or MYOB receives the same totals the order shows.' },
@@ -133,17 +148,20 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     links: [{ href: SRC_OAIC_NDB, label: 'OAIC, Notifiable Data Breaches scheme' }] },
 
   // ── WooCommerce or Shopify ──
-  { category: 'platform', question: 'Is WooCommerce or Shopify better for an Australian business?',
+  { category: 'platform', question: 'Shopify or WooCommerce: which is better for an Australian business?',
     answer: 'Start with where your stock and prices live. If Cin7, Unleashed or an ERP owns them, either platform can read them, and the choice comes down to who runs the software. WooCommerce keeps the code and database in your hands and sits well beside a large WordPress content site. Shopify runs hosting and checkout for you, with trade pricing through Shopify Plus or apps. FactoryJet builds on both platforms, so neither answer earns us more.',
     links: [{ href: '/au/shopify-development', label: 'Shopify development in Australia' }] },
   { category: 'platform', question: 'Should we move from WooCommerce to Shopify?',
     answer: 'List what the store connects to first: Afterpay, Zip, Xero or MYOB, Australia Post or Sendle, and your inventory system. Check that each has a working Shopify connection that handles your GST setup and trade accounts. If every one does, and WordPress hosting and plugins drain your attention, moving is reasonable. If the trade portal or checkout depends on custom code, a health check on the current store usually gives a clearer answer.',
     links: [{ href: '/au/shopify-migration', label: 'Shopify migration in Australia' }] },
+  { category: 'platform', question: 'Who can migrate my store from Magento or WooCommerce to Shopify in Australia?',
+    answer: 'FactoryJet does, as a registered Shopify Partner that also builds WooCommerce stores. A WooCommerce to Shopify migration starts with a list of what the store connects to, such as Afterpay, Zip, Xero or MYOB and Australia Post, then a map of every old URL to its new one with a 301 redirect. Magento (now Adobe Commerce) moves follow the same plan. Our Shopify migration page covers the full process.',
+    links: [{ href: '/au/shopify-migration', label: 'Shopify migration in Australia' }] },
   { category: 'platform', question: 'Will we lose Google rankings if we rebuild or migrate a WooCommerce store?',
     answer: 'Not if the move is planned around your web addresses. We crawl the current site, list every URL that earns traffic, keep titles and content that rank, and map each old address to its new one with a 301 redirect, the permanent forwarding rule search engines follow. Shopify uses fixed URL patterns such as /products/, so a move to Shopify, or off Magento (now Adobe Commerce), needs a fuller map. We watch Search Console daily for the first weeks.',
     links: [{ href: '/au/ecommerce-seo', label: 'Ecommerce SEO in Australia' }] },
-  { category: 'platform', question: 'Do you do SEO for WooCommerce stores?',
-    answer: 'Yes. WooCommerce SEO on an established store is mostly category pages, product data and speed. Category pages need their own copy instead of a bare product grid. Product titles and attributes need to match what buyers type. Slow plugins and heavy images get fixed, because speed affects both rankings and checkout. When URLs change in a rebuild, every old address gets a redirect so rankings carry across.',
+  { category: 'platform', question: 'Do you offer a WooCommerce SEO service?',
+    answer: 'Yes. Our WooCommerce SEO service on an established store is mostly category pages, product data and speed. Category pages need their own copy instead of a bare product grid. Product titles and attributes need to match what buyers type. Slow plugins and heavy images get fixed, because speed affects both rankings and checkout. When URLs change in a rebuild, every old address gets a redirect so rankings carry across. Ask any WooCommerce SEO company you compare how it handles both.',
     links: [{ href: '/au/ecommerce-seo', label: 'Ecommerce SEO in Australia' }] },
 ];
 
@@ -214,14 +232,14 @@ export const metadata: Metadata = {
   alternates: { canonical: CANONICAL, languages: twinAlternates['woocommerce'] },
   openGraph: {
     title: TITLE,
-    description:
-      'WooCommerce development for established Australian businesses: rebuilds, rescues, B2B trade portals and integrations with Xero, MYOB, Cin7 and Unleashed. A draft on your data before you sign, fixed price per phase, and you own the code.',
+    description: DESCRIPTION,
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_AU',
     type: 'website',
     images: [{ url: '/images/au/ecommerce-development/ecommerce-development-og.webp', width: 1200, height: 630, alt: 'A business owner reviewing her online store on a laptop' }],
   },
+  twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION },
   robots: { index: true, follow: true },
 };
 
@@ -229,15 +247,23 @@ const extLink = { target: '_blank', rel: 'noopener noreferrer nofollow' } as con
 
 /* H1 split for the Family A hero emphasis. Same string as H1 (schema headline); only the
    closing phrase is wrapped in .hero-emphasis. */
-const H1_EMPHASIS = 'Xero, MYOB and a Warehouse';
+const H1_EMPHASIS = 'Xero, MYOB and a warehouse';
 const H1_LEAD = H1.slice(0, H1.lastIndexOf(H1_EMPHASIS)).trimEnd();
 
 const CAP_ICON = { width: 24, height: 24, viewBox: '0 0 24 24', fill: 'none', stroke: '#C94A1A', strokeWidth: 1.6, strokeLinecap: 'round', strokeLinejoin: 'round', 'aria-hidden': true } as const;
 
+/* Hero system map rows. Facts from the field map panel and JOBS 02, 03, 05 and 06 on this page. */
+const HERO_SYSTEMS: { what: string; systems: string; dir: string }[] = [
+  { what: 'Invoices and GST', systems: 'Xero or MYOB', dir: 'Orders out' },
+  { what: 'Stock and trade prices', systems: 'Cin7, Unleashed or an ERP', dir: 'Store reads' },
+  { what: 'Payments', systems: 'Afterpay, Zip and Stripe', dir: 'Refund tested' },
+  { what: 'Labels and tracking', systems: 'Australia Post, StarTrack, Sendle', dir: 'Written back' },
+];
+
 /* Eight jobs, each one a situation an established Australian store brings to us. */
 const JOBS: { n: string; t: string; d: string; icon: string; link?: { href: string; label: string } }[] = [
-  { n: '01', t: 'Steady a store that breaks on every update', d: 'A health check, a staging copy, then fixes in order of what can stop orders. Clashing plugins get replaced by one small piece of code you own.', icon: 'M12 3 4 7v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7l-8-4Zm-3 9 2 2 4-4' },
-  { n: '02', t: 'Orders into Xero or MYOB the way your bookkeeper wants', d: 'Per-order invoices or daily summaries, Afterpay and Stripe fees to the right accounts, refunds that reverse cleanly. Signed off by the person who reconciles it.', icon: 'M5 3h14v18H5V3Zm3 4h8m-8 4h2m4 0h2m-8 4h2m4 0h2' },
+  { n: '01', t: 'Steady a store that breaks on every update', d: 'A health check, a staging copy, then fixes in order of what can stop orders. Clashing plugins get replaced by one small piece of code you own: WooCommerce plugin development for your store alone.', icon: 'M12 3 4 7v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7l-8-4Zm-3 9 2 2 4-4' },
+  { n: '02', t: 'WooCommerce and Xero or MYOB, set up the way your bookkeeper wants', d: 'Per-order invoices or daily summaries, Afterpay and Stripe fees to the right accounts, refunds that reverse cleanly. Signed off by the person who reconciles it.', icon: 'M5 3h14v18H5V3Zm3 4h8m-8 4h2m4 0h2m-8 4h2m4 0h2' },
   { n: '03', t: 'Stock and prices from Cin7, Unleashed, Odoo or NetSuite', d: 'One system owns each field, written down before any code. The store reads stock and price, sends orders back, and alerts someone when a sync fails.', icon: 'M4 7h16v12H4V7Zm4-4h8v4H8V3Zm-1 9h4m-4 3h7' },
   { n: '04', t: 'A trade portal for stockists and account customers', d: 'Hidden prices for guests, account price lists shown ex-GST, minimum quantities, purchase order numbers and pay on account for approved buyers.', icon: 'M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6' },
   { n: '05', t: 'Checkout with Afterpay, Zip and Stripe', d: 'Each payment method tested with a real order and a refund, with the instalment message on product pages kept to one short line.', icon: 'M3 6h18v12H3V6Zm0 4h18M7 15h4' },
@@ -264,7 +290,6 @@ const SIBLINGS: { href: string; t: string; d: string; go: string }[] = [
   { href: '/au/website-maintenance', t: 'Website maintenance Australia', d: 'Tested updates, backups and checkout checks for WordPress and WooCommerce stores.', go: 'Explore maintenance →' },
   { href: '/au/ecommerce-seo', t: 'Ecommerce SEO Australia', d: 'Category pages, product data and technical SEO for stores that need more organic orders.', go: 'Explore ecommerce SEO →' },
   { href: '/au/ai-customer-service', t: 'AI customer service', d: 'An AI agent that answers order status and returns questions from your WooCommerce data.', go: 'Explore AI customer service →' },
-  { href: '/services/woocommerce-development', t: 'WooCommerce development (US)', d: 'Our main WooCommerce development page for stores in the United States.', go: 'See the US page →' },
 ];
 
 export default function WooCommerceAUPage() {
@@ -291,47 +316,46 @@ export default function WooCommerceAUPage() {
         <section className="hero" id="hero">
           <div className="wrap hero-grid">
             <div className="hero-copy">
-              <div className="eyebrow">WooCommerce Development Australia</div>
+              <div className="eyebrow">WooCommerce Australia · Build, fix and support</div>
               <h1>{H1_LEAD} <span className="hero-emphasis">{H1_EMPHASIS}</span></h1>
               <p className="lead">
-                Your WooCommerce store takes real orders. Staff still re-key some of them into Xero or MYOB, stock in
+                FactoryJet is a WooCommerce development company for established Australian businesses that run
+                Xero or MYOB, a stock system and trade accounts. Your WooCommerce store takes real orders. Staff still re-key some of them into Xero or MYOB, stock in
                 Cin7 or Unleashed drifts away from what the website shows, trade customers email their orders, and
-                every plugin update feels like a gamble. FactoryJet’s WooCommerce developers fix stores like that for established
-                Australian businesses, from one broken sync to a full rebuild, and you own every line of code.
+                every plugin update feels like a gamble. Our WooCommerce developers fix stores like that, from one broken
+                sync to a full rebuild, and you own every line of code.
               </p>
               <HeroInlineForm region="au" source="au_woocommerce_hero" submitLabel="See a draft of my store"
                 trustText="Working software on your own data before you sign. Founder replies within one business day." />
             </div>
 
-            <div className="specpanel" aria-label="How a WooCommerce project with FactoryJet works">
-              <div className="specpanel-bar">
+            {/* System map card (2026-12-04). One bright element: the WooCommerce store and the four
+                systems around it, with the direction each record moves. Every fact is already on this
+                page (field map panel, JOBS, integrations section). Connector line is aria-hidden. */}
+            <div className="specpanel" aria-label="What a WooCommerce store connects to">
+              <div className="specpanel-bar" style={{ fontSize: 11 }}>
                 <span className="statusdot"></span>
-                <span>TERMS · HOW WE WORK</span>
-                <span className="sys"><span>WooCommerce on WordPress</span><span>Xero, MYOB, Cin7, Unleashed</span></span>
+                <span>SYSTEM MAP · ONE OWNER PER FIELD</span>
               </div>
-              <div className="specpanel-body">
-                <div className="specrow run">
-                  <span className="idx">Before signing</span>
-                  <span className="title">A draft on your own data</span>
-                  <span className="tag">Demo first</span>
+              <div style={{ padding: '22px clamp(14px,4vw,24px)', background: 'white' }}>
+                <div style={{ border: '1px solid var(--line)', borderLeft: '3px solid #F05A28', borderRadius: 10, padding: '12px 14px', background: 'var(--accent-wash)' }}>
+                  <p style={{ margin: 0, fontFamily: 'var(--mono)', fontSize: 11, letterSpacing: '.06em', textTransform: 'uppercase', color: '#B23E13' }}>Your WooCommerce store</p>
+                  <p style={{ margin: '4px 0 0', fontSize: 14, lineHeight: 1.45, color: 'var(--ink)', fontWeight: 600 }}>Owns orders, product copy and images</p>
                 </div>
-                <div className="specrow run">
-                  <span className="idx">Per phase</span>
-                  <span className="title">Fixed price per phase</span>
-                  <span className="tag">In writing</span>
-                </div>
-                <div className="specrow run">
-                  <span className="idx">Build price</span>
-                  <span className="title">Defect cover after launch</span>
-                  <span className="tag">Included</span>
-                </div>
-                <div className="specrow hold">
-                  <span className="idx">Your name</span>
-                  <span className="title">Code and accounts</span>
-                  <span className="tag">Yours</span>
-                </div>
+                <span aria-hidden="true" style={{ display: 'block', width: 2, height: 16, margin: '0 0 0 22px', background: 'var(--line-strong)' }} />
+                <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: 8 }}>
+                  {HERO_SYSTEMS.map((r) => (
+                    <li key={r.what} style={{ display: 'grid', gridTemplateColumns: 'minmax(0,1fr) auto', alignItems: 'center', gap: 10, border: '1px solid var(--line)', borderRadius: 10, padding: '10px 12px', background: 'white' }}>
+                      <span style={{ minWidth: 0 }}>
+                        <span style={{ display: 'block', fontSize: 13, lineHeight: 1.4, fontWeight: 600, color: 'var(--ink)' }}>{r.what}</span>
+                        <span style={{ display: 'block', fontSize: 13, lineHeight: 1.4, color: 'var(--muted)' }}>{r.systems}</span>
+                      </span>
+                      <span style={{ fontFamily: 'var(--mono)', fontSize: 11, letterSpacing: '.04em', textTransform: 'uppercase', color: 'var(--body)', whiteSpace: 'nowrap' }}>{r.dir}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
-              <div className="specpanel-foot">RULE · One system owns each field: stock, price, customer. Written down before any code.</div>
+              <div className="specpanel-foot" style={{ fontSize: 11 }}>RULE · Each field gets one owner, written down before any code. A failed sync alerts a named person.</div>
             </div>
           </div>
         </section>
@@ -359,7 +383,7 @@ export default function WooCommerceAUPage() {
         <div className="wrap byline">
           <div className="av">BB</div>
           <div className="who"><b><a href="https://www.linkedin.com/in/bhavesh-ai-gtm-expert/" {...extLink}>Bhavesh Barot</a></b>, Founder<br /><span>500+ businesses served since 2014.<ClutchRatingLink prefix=" " /></span></div>
-          <div className="upd">Last updated<br />31 October 2026</div>
+          <div className="upd">Last updated<br />4 December 2026</div>
         </div>
 
         {/* ═══ ANSWER-FIRST DEFINITION (GEO) ═══ */}
@@ -412,9 +436,10 @@ export default function WooCommerceAUPage() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">WooCommerce development, itemised</div>
-              <h2>Eight WooCommerce jobs established stores bring to us</h2>
+              <h2>WooCommerce development services: eight jobs established stores bring to us</h2>
               <p className="lead">
-                These jobs usually start behind the storefront: an order that never reached the warehouse, a refund
+                Custom WooCommerce development here means code written for your store, kept in a small plugin or a
+                child theme so updates do not undo it. WooCommerce website development usually starts behind the storefront: an order that never reached the warehouse, a refund
                 booked twice in Xero, a stockist who gave up and phoned, or an update that took checkout down.
               </p>
             </div>
@@ -435,7 +460,7 @@ export default function WooCommerceAUPage() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Integrations</div>
-              <h2>Connecting WooCommerce to the systems Australian businesses run</h2>
+              <h2>Enterprise WooCommerce integrations with Xero, MYOB, Cin7 and NetSuite</h2>
             </div>
             <div className="factswrap">
               <div className="factlist">
@@ -531,7 +556,7 @@ export default function WooCommerceAUPage() {
               <div className="eyebrow">Briefs and RFPs</div>
               <h2>What to put in a WooCommerce brief so quotes can be compared</h2>
               <p className="lead">
-                Two Australian agencies given the same vague brief will quote two different jobs. These six items
+                Two WooCommerce web development companies given the same vague brief will quote two different jobs. These six items
                 make the quotes line up, whether you send them to us or to anyone else.
               </p>
             </div>
@@ -552,15 +577,13 @@ export default function WooCommerceAUPage() {
                 <ModalCTAButton label="Send my brief or RFP" region="au" modalVariant="default" btnVariant="secondary-light" className="btn btn-primary" />
               </div>
               <div className="au-panel">
-                <div className="eyebrow">Recent WooCommerce work</div>
+                <div className="eyebrow">Track record</div>
                 <ul className="trigrows">
-                  <li><span className="m">Sow Easy</span><span className="n">WooCommerce trade store with stock, pricing and SKUs from Odoo</span><span className="t">In progress</span></li>
-                  <li><span className="m">Mannik</span><span className="n">WooCommerce store plus an AI search project</span><span className="t">Store</span></li>
+                  <li><span className="m">500+</span><span className="n">businesses served since 2014</span><span className="t">Delivered</span></li>
+                  <li><span className="m">97%</span><span className="n">of projects delivered on time or early</span><span className="t">On time</span></li>
+                  <li><span className="m">Per phase</span><span className="n">scope and price in writing before work starts</span><span className="t">Fixed price</span></li>
                 </ul>
-                <p className="au-note">
-                  Read the <a href="/case-studies/sow-easy-distributor-portal">Sow Easy case study</a> for the
-                  one-owner-per-field pattern we use with any ERP.
-                </p>
+                <p className="au-note">You own the code, the hosting account and every admin login when the project ends.</p>
               </div>
             </div>
           </div>
@@ -637,7 +660,7 @@ export default function WooCommerceAUPage() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Running the store</div>
-              <h2>Hosting, updates and customer data on an Australian WooCommerce store</h2>
+              <h2>WooCommerce support and maintenance: hosting, updates and customer data</h2>
             </div>
             <div className="factlist">
               <div className="fact"><div className="sec">§01</div><p>
@@ -671,26 +694,27 @@ export default function WooCommerceAUPage() {
             <div className="au-split">
               <div>
                 <div className="eyebrow">Sydney, Melbourne, Brisbane and the rest</div>
-                <h2>WooCommerce developers for Australian businesses in every capital</h2>
+                <h2>WooCommerce website developers for businesses across Australia</h2>
                 <p>
-                  A WooCommerce project does not need anyone in the room. Workshops happen over video, and progress
-                  sits on a board you can open any time.
+                  WooCommerce web development does not need anyone in your office. Builds, updates, custom plugins
+                  and integrations all happen on servers and in code, and progress sits on a board you can open any
+                  time. So we work with stores in <a href="/au/sydney">Sydney</a>, <a href="/au/melbourne">Melbourne</a>,{' '}
+                  <a href="/au/brisbane">Brisbane</a>, <a href="/au/adelaide">Adelaide</a>, Perth and the Gold Coast,
+                  with one named lead engineer who knows your store.
                 </p>
                 <p style={{ marginTop: 16 }}>
-                  You get one named lead engineer, and calls are booked in your business hours. That holds in{' '}
-                  <a href="/au/sydney">Sydney</a>, <a href="/au/melbourne">Melbourne</a>,{' '}
-                  <a href="/au/brisbane">Brisbane</a>, <a href="/au/adelaide">Adelaide</a> or Perth.
+                  Whether you searched for a WooCommerce developer Sydney retailers recommend or a WooCommerce web
+                  developer for a Brisbane wholesaler, ask the same three questions before you compare prices.
                 </p>
               </div>
               <div className="au-panel">
-                <div className="eyebrow">Call hours follow your clock</div>
+                <div className="eyebrow">Three questions for any WooCommerce developer</div>
                 <ul className="trigrows">
-                  <li><span className="m">Sydney, Melbourne, Canberra</span><span className="n">AEST, AEDT in summer</span><span className="t">Your hours</span></li>
-                  <li><span className="m">Brisbane</span><span className="n">AEST all year</span><span className="t">Your hours</span></li>
-                  <li><span className="m">Adelaide</span><span className="n">ACST, ACDT in summer</span><span className="t">Your hours</span></li>
-                  <li><span className="m">Perth</span><span className="n">AWST all year</span><span className="t">Your hours</span></li>
+                  <li><span className="m">Show us a store</span><span className="n">connected to accounting or stock software</span><span className="t">Proof</span></li>
+                  <li><span className="m">Plugin updates</span><span className="n">tested on staging before the live store</span><span className="t">Process</span></li>
+                  <li><span className="m">Code, hosting, logins</span><span className="n">in your company’s name at the end</span><span className="t">Ownership</span></li>
                 </ul>
-                <p className="au-note">Workshops, reviews and launch checks are all booked in your local time.</p>
+                <p className="au-note">An agency that answers all three plainly is worth a scoping call.</p>
               </div>
             </div>
           </div>
@@ -718,7 +742,7 @@ export default function WooCommerceAUPage() {
             </div>
             <ul className="platlist" style={{ listStyle: 'none', margin: 0, padding: 0 }}>
               <li className="plat plat-2col"><span className="capid">01</span><div className="plat-name"><h3>Licences</h3></div><p className="plat-build">Premium plugin and theme licences held in your account, with renewal dates in the handover so updates never stop quietly.</p></li>
-              <li className="plat plat-2col"><span className="capid">02</span><div className="plat-name"><h3>Child theme</h3></div><p className="plat-build">Custom templates kept in a child theme or a small plugin, so a theme update cannot overwrite them.</p></li>
+              <li className="plat plat-2col"><span className="capid">02</span><div className="plat-name"><h3>Child theme</h3></div><p className="plat-build">Custom templates kept in a child theme or a small plugin, so a theme update cannot overwrite them. This is the WooCommerce theme developer side of the job.</p></li>
               <li className="plat plat-2col"><span className="capid">03</span><div className="plat-name"><h3>Staging</h3></div><p className="plat-build">A private copy of the store on your hosting, refreshed before each batch of updates and each new feature.</p></li>
               <li className="plat plat-2col"><span className="capid">04</span><div className="plat-name"><h3>Changes</h3></div><p className="plat-build">Trade features, speed work and campaign pages ahead of EOFY or Click Frenzy, each quoted and approved before work starts.</p></li>
             </ul>

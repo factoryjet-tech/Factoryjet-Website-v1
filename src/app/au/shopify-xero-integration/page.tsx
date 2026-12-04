@@ -36,14 +36,20 @@ import '../au-page.css';
       visible FAQ renders. Never add a second list of questions. */
 
 const CANONICAL = 'https://factoryjet.com/au/shopify-xero-integration';
-const UPDATED = '2026-10-31';
+const UPDATED = '2026-12-04';
 const READ_ON = '29 October 2026';
-const TITLE = 'Shopify Xero Integration AU | GST & Payouts | FactoryJet';
-const H1_LEAD = 'Shopify Xero Integration for Australian Sellers:';
-const H1_EMPHASIS = 'GST, Payouts, Afterpay and Stock That Reconcile';
+/* Re-read on 2026-12-04: the Xero App Store AU listings for Shopify by Xero
+   and Link My Books (AUD prices), Xero AU's Shopify page and pricing page,
+   A2X's Shopify pricing (USD only, no AUD shown) and Shopify-and-Xero pages,
+   and the Shopify App Store listing named Xero. Used by the hero panel, the
+   app FAQs, the cost FAQ, the routes table and the cost panel. */
+const READ_ON_DEC = '4 December 2026';
+const TITLE = 'Shopify Xero Integration Australia: GST & Payouts | FactoryJet';
+const H1_LEAD = 'Shopify Xero integration';
+const H1_EMPHASIS = 'for Australian stores';
 const H1 = `${H1_LEAD} ${H1_EMPHASIS}`;
 const DESCRIPTION =
-  'Shopify Xero integration for established Australian stores: GST mapped per line, Shopify and Afterpay payouts cleared to the cent, stock owned by one system.';
+  'Shopify Xero integration for Australian stores: Xero’s free app, A2X, Link My Books or a custom link, with GST and payouts matched. Demo on your data first.';
 
 /* ONE array drives the visible trail AND the BreadcrumbList JSON-LD. */
 const crumbs = [
@@ -72,8 +78,10 @@ const SRC = {
   atoEinvoicing: { label: 'ATO: About eInvoicing', url: 'https://www.ato.gov.au/businesses-and-organisations/einvoicing/about-einvoicing' },
   // "This integration is free on all Xero plans"; "Daily summary" for high-volume stores or "Per-sale
   // transactions"; Online Store and POS; tax mapping; "up to 90 days of historical data"; Amaka partnership.
+  // Re-read 4 Dec 2026: same wording; "4.71 out of 5 stars", "83 reviews"; no mention of currencies.
   xeroApp: { label: 'Xero App Store AU: Shopify, by Xero', url: 'https://apps.xero.com/au/app/shopify' },
   // "Automatically match payouts from Shopify Payments and other gateways to your bank account".
+  // Re-read 4 Dec 2026: "Plans from $37 per month".
   xeroShopify: { label: 'Xero AU: Integrate Shopify with Xero', url: 'https://www.xero.com/au/partnerships/shopify/' },
   // Concurrent 5 and 60 calls per minute, per organisation per app. Daily cap not quoted on the page
   // because the per-day figure varies by the app's developer tier; reviewer could not confirm it here.
@@ -89,11 +97,28 @@ const SRC = {
   // "Cin7 Core does not support Xero inventory tracking. Turn off inventory tracking in Xero."
   cin7Xero: { label: 'Cin7 Core Help: Sync products with Xero', url: 'https://help.core.cin7.com/hc/en-us/articles/13000990556431-Sync-products-with-Xero' },
   // "A2X will create a Shopify payments entry every time you're paid out"; "A2X can create a COGS entry
-  // in Xero"; plans depend on "Shopify order volume and desired functionality".
+  // in Xero"; plans depend on "Shopify order volume and desired functionality". Re-read 4 Dec 2026: free
+  // trial imports "your first 3 Shopify payout summaries" into Xero.
   a2x: { label: 'A2X: Shopify and Xero', url: 'https://www.a2xaccounting.com/integrations/shopify/xero' },
   // Hatchet (Perth), 8 Sep 2026, Matt Hare: "Each integration typically adds $5,000 to $20,000, depending
   // on the quality of the API and how much data mapping is involved." GST treatment not stated.
   hatchet: { label: 'Hatchet: custom software cost in Australia, 2026', url: 'https://hatchet.com.au/blog/how-much-does-custom-software-cost-in-australia-2026-guide/' },
+  // Read 4 Dec 2026. AUD, "exclusive of tax", billed monthly: Starter 500 Lite 50.00, 1K Lite 68.00, 5K Plus
+  // 112.00, 10K Pro 199.00, 20K Pro 332.00, 30K Premium 508.00. "Automatically apply VAT (UK), Sales Tax (US)
+  // and GST (AU) rules to each transaction." Multi-currency settlements posted in the original currency, which
+  // needs a Xero plan with multi-currency enabled. 4.99 out of 5 from 613 reviews.
+  lmbXeroApp: { label: 'Xero App Store AU: Link My Books', url: 'https://apps.xero.com/au/app/link-my-books' },
+  // Read 4 Dec 2026. "Pricing shown in USD": Mini US$29 up to 200 orders, 3 months history; Basic US$49 up to
+  // 500, 6 months; Professional US$85 up to 2000, 12 months; Premium 5k US$125 ... Premium 250k US$1599 up to
+  // 250000 orders a month. No AUD price shown.
+  a2xPricing: { label: 'A2X: Shopify pricing', url: 'https://www.a2xaccounting.com/shopify/pricing' },
+  // Read 4 Dec 2026. Prices "in AUD and include GST": Comprehensive $107, Ultimate 10 $143, Ultimate 20 $180,
+  // Ultimate 50 $250 a month; "Use multiple currencies | Included" on all four. Xero AU Shopify page: "Plans
+  // from $37 per month". Cheaper plans did not render in the fetch, so the page says nothing about them.
+  xeroPricing: { label: 'Xero AU: pricing plans', url: 'https://www.xero.com/au/pricing-plans/' },
+  // Read 4 Dec 2026: "This app is not currently available on the Shopify App Store. If you have support
+  // questions, contact Xero directly."
+  shopifyAppXero: { label: 'Shopify App Store: Xero listing', url: 'https://apps.shopify.com/xero' },
 } as const;
 
 type SrcKey = keyof typeof SRC;
@@ -116,13 +141,19 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   { category: 'basics', question: 'Does Shopify integrate with Xero in Australia?',
     answer: 'Yes. Xero’s own Shopify app has an Australian App Store listing, covers both the Shopify online store and Shopify POS, and costs nothing on any Xero plan. What it does not decide for you is Australian bookkeeping: which GST rate each line takes, how Afterpay deposits match their sales, and how the BAS figures add up. A2X and Amaka give more posting options. Trade invoices on terms, or stock kept in Cin7 Core, usually call for a custom build.' },
   { category: 'basics', question: 'How do I connect Shopify to Xero?',
-    answer: 'The install takes minutes from the Xero App Store. The work is the agreement with your bookkeeper first. Pick a start date at the beginning of a BAS period so no quarter is split between two methods. Write down the GST map: taxable lines, GST-free lines, exports and fees, each against a Xero tax rate. Choose summary or per-sale posting. Then let the first week post and have your bookkeeper tick the deposits off in the bank feed.' },
+    answer: 'Start from the Xero App Store: on 4 December 2026 the Shopify App Store listing named Xero said the app is not currently available there. The real work is the agreement with your bookkeeper first. Pick a start date at the beginning of a BAS period so no quarter is split between two methods. Write down the GST map: taxable lines, GST-free lines, exports and fees, each against a Xero tax rate. Choose summary or per-sale posting. Then let the first week post and have your bookkeeper tick the deposits off in the bank feed.' },
   { category: 'basics', question: 'Should we post a daily summary or every Shopify order to Xero?',
     answer: 'For retail volume, a daily summary, which is the option Xero’s listing points busy stores towards. Posting each sale gives Xero a record per buyer and per product, which suits trade accounts you invoice and chase by name. You can run both: retail orders as one summary a day, wholesale orders as individual invoices with payment terms and the buyer’s ABN.' },
   { category: 'basics', question: 'How much Shopify history can the Xero integration bring across?',
-    answer: 'Xero’s listing says it can sync up to 90 days of historical data. That covers one quarter, roughly a BAS period, but not a financial year. If you are catching up further back, or moving from MYOB or spreadsheets part way through the year, agree a cut-over date with your accountant and bring older periods in as journals, so no sale is counted twice.' },
-  { category: 'basics', question: 'Is Xero’s free Shopify integration enough for a larger store?',
-    answer: 'For plain retail sales it often is. It strains when a store has several payment gateways, GST-free and taxable items in the same cart, more than one Shopify store, marketplace sales, or stock held in Cin7 Core, Unleashed or an ERP. Those are rule problems, and order count has little to do with them. The extra rules live in a connector app or a custom link.' },
+    answer: 'Xero’s listing says it can sync up to 90 days of historical data. That covers one quarter, roughly a BAS period, but not a financial year. If you are catching up further back, or moving from MYOB or spreadsheets part way through the year, agree a cut-over date with your accountant and bring older periods in as journals from a Shopify Xero export, so no sale is counted twice.' },
+  { category: 'basics', question: 'Is the free Xero Shopify integration enough, or do I need a paid connector like A2X?',
+    answer: 'For one store with plain retail sales, the free one is often enough. Xero’s Australian App Store listing says it is free on all Xero plans and syncs up to 90 days of history. A paid Xero Shopify connector earns its fee when GST-free and taxable items share carts, or when you sell on several gateways or channels. A2X posts one entry per Shopify payout and lists 12 months of history on its Professional plan, up to 2,000 orders a month. Link My Books applies GST rules per transaction. Read on 4 December 2026.' },
+  { category: 'basics', question: 'What is the best Shopify Xero integration for an Australian store?',
+    answer: 'The best Shopify Xero integration is the lightest one that follows your GST and payout rules. One store, every line taxable, Shopify Payments plus PayPal: start with the free Shopify integration by Xero. Mixed GST-free and taxable lines, several channels or a year of history to catch up: a connector such as A2X or Link My Books. Trade invoices, stock outside Shopify or several entities: a custom link from FactoryJet. The best way to integrate Shopify and Xero starts with your bookkeeper signing off the GST map.' },
+  { category: 'basics', question: 'What’s the best way to connect Shopify to Xero for a store with thousands of orders a month?',
+    answer: 'Post summaries, never one invoice per order. Xero’s listing tells high-volume stores to choose its daily summary. On 4 December 2026, Link My Books’ Australian Xero App Store listing showed A$199 a month for 10,000 orders and A$508 for 30,000, before tax, and A2X listed plans up to 250,000 orders a month, priced in US dollars only. A custom link can post the same summaries while keeping order-level detail in your own accounts, which suits stores that need margin by channel.' },
+  { category: 'basics', question: 'What is the best accounting software for Shopify in Australia?',
+    answer: 'Pick the accounting software Shopify and your bookkeeper can both work with, because accounting for Shopify sales in Australia comes down to GST mapping and payout matching. Xero offers its Shopify integration free on all plans, and its Australian Shopify page lists plans from $37 a month. MYOB’s developer site says AccountRight, Essentials and MYOB Business all work with its API, so a link can be built. If your accountant already works in one package, that usually settles it.' },
 
   // ── GST and tax invoices ──
   { category: 'gst', question: 'How does GST on Shopify sales show up in Xero?',
@@ -149,10 +180,12 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     answer: 'A refund issued after a payout has gone out comes off a later payout, and Shopify Help says chargebacks take the payment amount plus any dispute fee from your account. Post refunds against the same tax rate as the original sale so the GST reverses, and post chargeback fees as an expense. If the sync cannot tell a refund from a fee, the clearing account never reaches zero.' },
   { category: 'payouts', question: 'Can one Xero file handle several Shopify stores and marketplaces?',
     answer: 'Yes, with care. Each Shopify store has its own payouts, and each marketplace, whether Amazon.com.au, eBay, Kogan, Bunnings Marketplace or THE ICONIC, settles on its own terms with its own fees. Give every channel its own clearing account and a channel tag on its sales, so you can see margin by channel and reconcile each settlement separately. A custom link is often the simplest way to keep those streams apart.' },
+  { category: 'payouts', question: 'Can the Shopify Xero integration handle multi-currency sales?',
+    answer: 'Yes, if your Xero plan allows it. Link My Books’ Australian Xero App Store listing says it posts multi-currency settlements in their original currency, which needs a Xero plan with multiple currencies switched on. Xero’s Australian pricing page lists multiple currencies as included on its Comprehensive plan ($107 a month including GST) and its Ultimate plans, read on 4 December 2026. Xero’s own Shopify listing does not mention currencies, so test one foreign payout before you rely on it.' },
 
   // ── Stock, MYOB and other systems ──
   { category: 'stock', question: 'Should stock live in Shopify, Xero or our inventory system?',
-    answer: 'In one of them, never two. Cin7 Core’s help centre asks you to switch off Xero inventory tracking, because Cin7 Core will not work with it. If you run Cin7 Core or Unleashed for stock, Xero receives the financial entries and Shopify receives the available quantity. We write down which system owns stock, prices and product data before anything is connected.' },
+    answer: 'In one of them, never two. Xero Shopify inventory counts drift the moment two systems both keep stock. Cin7 Core’s help centre asks you to switch off Xero inventory tracking, because Cin7 Core will not work with it. If you run Cin7 Core or Unleashed for stock, Xero receives the financial entries and Shopify receives the available quantity. We write down which system owns stock, prices and product data before anything is connected.' },
   { category: 'stock', question: 'How does cost of goods sold get into Xero from Shopify?',
     answer: 'It has to come from wherever your unit costs live. A2X says it can post a cost of goods sold entry to Xero from SKU costs you upload. Cin7 Core and Unleashed carry cost from purchasing. A custom link can read cost from your inventory system or ERP. Without a cost entry, Xero shows sales but not gross margin, and stock on the balance sheet drifts.' },
   { category: 'stock', question: 'Can you build a Shopify MYOB integration instead of Xero?',
@@ -162,8 +195,10 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     answer: 'If NetSuite or Odoo already holds your general ledger, Shopify should post there and Xero usually drops out of the order flow. Where a group keeps Xero for one entity and an ERP for another, each Shopify store posts to the books of the entity that sells. Either way the posting rules are the same, and we agree them with your finance team first.' },
 
   // ── Cost and working with us ──
+  { category: 'working', question: 'Should our Australian business use an integration app or a custom Shopify Xero sync?',
+    answer: 'Use an app unless a rule belongs to your business and no app has a setting for it. Xero’s free integration covers the Shopify online store and POS, and A2X and Link My Books add payout summaries and GST rules. A custom sync earns its cost for trade invoices with the buyer’s ABN, stock in Cin7 Core or Unleashed, several stores or entities, or marketplace settlements. Test your awkward cases first: A2X’s free trial imports your first three Shopify payout summaries into Xero.' },
   { category: 'working', question: 'How much does a Shopify Xero integration cost in Australia?',
-    answer: 'Xero’s own integration is free on all Xero plans, per its listing. Connector apps charge by volume: A2X says its plans depend on Shopify order volume and features. For custom work, Perth software company Hatchet wrote in September 2026 that each integration typically adds $5,000 to $20,000 to a build (see the cost section). FactoryJet quotes a fixed price in writing after a short scoping call.',
+    answer: 'Xero’s own integration is free on all Xero plans, per its listing. Connector apps charge by volume: on 4 December 2026 Link My Books’ Australian Xero listing ran from A$50 a month at 500 orders to A$508 at 30,000, before tax, and A2X’s cheapest plan covered up to 200 orders, priced in US dollars only. For custom work, Perth software company Hatchet wrote in September 2026 that each integration typically adds $5,000 to $20,000 to a build (see the cost section). FactoryJet quotes a fixed price in writing after a short scoping call.',
     links: [{ href: '/au/shopify-development', label: 'Shopify development in Australia' }] },
   { category: 'working', question: 'Does Xero have an API for a custom Shopify integration?',
     answer: 'Yes. Custom Xero integrations use Xero’s API (application programming interface, the door one system uses to read and write data in another). Xero allows each connected app 60 calls a minute for each organisation, five at a time, plus a daily cap, so a big sale day needs queued, batched writes. A custom link earns its cost when your rules have no app setting: trade invoices with the buyer’s ABN, stock in Cin7 Core or an ERP, several entities, or marketplace settlements.' },
@@ -172,7 +207,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   { category: 'working', question: 'What should our brief or RFP include?',
     answer: 'The systems you run (Shopify plan, Xero or MYOB, inventory system, 3PL), monthly order volume, every payment gateway, the sales channels and marketplaces, the number of entities, which products are GST-free, and what goes wrong at month end today. Name your bookkeeper or accountant too. A one-page brief is enough. The second step of the form on this page takes a PDF or Word file.' },
   { category: 'working', question: 'How do we get started?',
-    answer: 'Leave your name and work email in the form on this page. Within one business day Bhavesh Barot, the founder, writes back to set up a call. We look at one recent month of payouts against your Xero file, then show you the link working on a copy of your own data before you sign anything. We work with Australian businesses remotely and schedule calls in Australian business hours.' },
+    answer: 'Leave your name and work email in the form on this page. Within one business day Bhavesh Barot, the founder, writes back to set up a call. We look at one recent month of payouts against your Xero file, then show you the link working on a copy of your own data before you sign anything.' },
 ];
 
 /* Where Shopify and Xero disagree: the six problems the link exists to fix. */
@@ -211,7 +246,7 @@ const SIBLINGS: { href: string; t: string; d: string; go: string }[] = [
   { href: '/au/amazon-agency', t: 'Amazon agency Australia', d: 'Selling on Amazon.com.au, with Amazon payouts reconciled in Xero alongside your Shopify payouts.', go: 'Explore Amazon →' },
   { href: '/au/accounts-payable-automation', t: 'Accounts payable automation', d: 'The other side of the books: supplier invoices read into Xero or MYOB, matched to purchase orders and routed for approval.', go: 'Explore AP automation →' },
   { href: '/au/ai-agents', t: 'AI agents for Australian businesses', d: 'Agents we build to answer order questions, chase payout exceptions in Xero and update records across Shopify and your back office.', go: 'Explore AI agents →' },
-  { href: '/au/woocommerce', t: 'WooCommerce development Australia', d: 'Stores on WooCommerce face the same WooCommerce Xero questions: GST per line, one clearing account per gateway, one owner for stock.', go: 'Explore WooCommerce →' },
+  { href: '/au/woocommerce', t: 'WooCommerce development Australia', d: 'A Xero ecommerce integration on WooCommerce asks the same questions: GST per line, one clearing account per gateway, one owner for stock.', go: 'Explore WooCommerce →' },
   { href: '/au/website-maintenance', t: 'Website and store maintenance', d: 'Ongoing care for the store and the integrations behind it, quoted per change.', go: 'Explore maintenance →' },
 ];
 
@@ -283,13 +318,13 @@ export const metadata: Metadata = {
   openGraph: {
     images: [{ url: 'https://factoryjet.com/og-default.png', width: 1200, height: 630, alt: 'FactoryJet' }],
     title: TITLE,
-    description:
-      'Shopify to Xero for Australian sellers: GST split per line, Shopify Payments and Afterpay payouts cleared to the cent, trade tax invoices, and one owner for stock. Demo on your own data before you sign.',
+    description: DESCRIPTION,
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_AU',
     type: 'website',
   },
+  twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION, images: ['https://factoryjet.com/og-default.png'] },
   robots: { index: true, follow: true },
 };
 
@@ -342,9 +377,12 @@ export default function ShopifyXeroIntegrationAUPage() {
               <div className="eyebrow">Shopify Xero Integration Australia</div>
               <h1>{H1_LEAD} <span className="hero-emphasis">{H1_EMPHASIS}</span></h1>
               <p className="lead">
-                You sell on Shopify, your books are in Xero, and month end still means a spreadsheet. Shopify
+                FactoryJet is a Shopify Xero integration company for Australian stores. You sell on Shopify,
+                your books are in Xero, and month end still means a spreadsheet. Shopify
                 Payments, Afterpay, Zip and PayPal each pay on their own schedule, GST-free lines sit in taxable
-                carts, and Cin7 Core or Unleashed disagrees with Xero about stock. We connect Shopify to Xero so every payout clears to the cent and your bookkeeper signs off the BAS without rework.
+                carts, and Cin7 Core or Unleashed disagrees with Xero about stock. We connect Shopify to Xero
+                through Xero’s free app, a connector or a custom link, so every payout clears to the cent and your
+                bookkeeper signs off the BAS without rework.
               </p>
               <HeroInlineForm region="au" source="au_shopify_xero_integration_hero" submitLabel="See it on my data" />
             </div>
@@ -372,26 +410,26 @@ export default function ShopifyXeroIntegrationAUPage() {
                 <label className="specrow run">
                   <input className="workflow-select" type="radio" name="shopify-xero-au-step" value="1" />
                   <span className="workflow-icon" aria-hidden="true"><svg {...STEP_ICON}><path d={HERO_ICONS[0]} /></svg></span>
-                  <span className="idx">taxable, GST-free and export lines</span>
-                  <span className="title">GST mapped per line, ready for the BAS</span>
-                  <span className="tag">GST</span>
+                  <span className="idx" style={{ fontSize: 11 }}>ATO: 10% GST on most goods sold</span>
+                  <span className="title">Taxable, GST-free and export lines mapped apart for the BAS</span>
+                  <span className="tag" style={{ fontSize: 11 }}>10% GST</span>
                 </label>
                 <label className="specrow run">
                   <input className="workflow-select" type="radio" name="shopify-xero-au-step" value="2" />
                   <span className="workflow-icon" aria-hidden="true"><svg {...STEP_ICON}><path d={HERO_ICONS[1]} /></svg></span>
-                  <span className="idx">Shopify Payments, Afterpay, Zip, PayPal</span>
-                  <span className="title">One clearing account per gateway</span>
-                  <span className="tag">Payouts</span>
+                  <span className="idx" style={{ fontSize: 11 }}>Afterpay pays up to 5 business days later</span>
+                  <span className="title">One clearing account per gateway: Shopify Payments, Afterpay, Zip, PayPal</span>
+                  <span className="tag" style={{ fontSize: 11 }}>5 days</span>
                 </label>
                 <label className="specrow hold">
                   <input className="workflow-select" type="radio" name="shopify-xero-au-step" value="3" />
                   <span className="workflow-icon" aria-hidden="true"><svg {...STEP_ICON}><path d={HERO_ICONS[2]} /></svg></span>
-                  <span className="idx">Cin7 Core, Unleashed, NetSuite or Shopify</span>
-                  <span className="title">One system owns stock and cost</span>
-                  <span className="tag">Stock</span>
+                  <span className="idx" style={{ fontSize: 11 }}>Xero’s free app syncs up to 90 days of history</span>
+                  <span className="title">Free app, connector or custom link, matched to your rules</span>
+                  <span className="tag" style={{ fontSize: 11 }}>90 days</span>
                 </label>
               </div>
-              <div className="specpanel-foot">RULE · Working software on your own data before you sign. Founder replies within one business day.</div>
+              <div className="specpanel-foot" style={{ fontSize: 11 }}>Figures: ATO, Afterpay and Xero App Store pages, linked below. RULE · Working software on your own data before you sign. Founder replies within one business day.</div>
             </form>
           </div>
         </section>
@@ -402,7 +440,7 @@ export default function ShopifyXeroIntegrationAUPage() {
             {[
               { v: '10%', t: 'GST on most goods sold in Australia, with GST-free exceptions such as most basic food and exports', s: 'ATO, How GST works', u: SRC.atoGst.url },
               { v: '$75,000', t: 'GST turnover at which a business must register for GST', s: 'ATO, Registering for GST', u: SRC.atoRegister.url },
-              { v: 'Taxed fees', t: 'Shopify adds tax to Shopify Payments processing fees for businesses operating from Australia', s: 'Shopify Help Center', u: SRC.shopifyFees.url },
+              { v: '28 days', t: 'to supply a tax invoice a customer asks for, unless the sale is $82.50 including GST or less', s: 'ATO, Tax invoices', u: SRC.atoInvoices.url },
               { v: '5 days', t: 'Afterpay typically pays online sales up to five business days after purchase, after setting off its fee', s: 'Afterpay, merchant fees', u: SRC.afterpayFees.url },
             ].map((r) => (
               <div className="ledgercell" key={r.t}>
@@ -419,7 +457,7 @@ export default function ShopifyXeroIntegrationAUPage() {
         <div className="wrap byline">
           <div className="av">BB</div>
           <div className="who"><b>Bhavesh Barot</b>, Founder<br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
-          <div className="upd">Last updated<br />31 October 2026</div>
+          <div className="upd">Last updated<br />{READ_ON_DEC}</div>
         </div>
 
         {/* ═══ ANSWER-FIRST DEFINITION (GEO) ═══ */}
@@ -495,9 +533,9 @@ export default function ShopifyXeroIntegrationAUPage() {
             <div className="section-head head-split">
               <div className="eyebrow">Apps or a custom link</div>
               <div>
-                <h2>Xero’s own integration, a connector app, or a custom link</h2>
+                <h2>Xero for Shopify: Xero’s free app, A2X or Link My Books, or a custom link</h2>
                 <p className="lead">
-                  Start with the cheapest route that matches your rules. We recommend Xero’s own integration when it
+                  Start with the cheapest Shopify and Xero integration route that matches your rules. We recommend Xero’s own integration when it
                   fits, and we say so on the first call.
                 </p>
               </div>
@@ -508,13 +546,13 @@ export default function ShopifyXeroIntegrationAUPage() {
                 <thead>
                   <tr>
                     <th>What you need</th>
-                    <th>Xero’s own Shopify integration</th>
-                    <th>Connector app (A2X, Amaka)</th>
+                    <th>Shopify integration by Xero</th>
+                    <th>Connector app (A2X, Link My Books, Amaka)</th>
                     <th className="fj">Custom link (FactoryJet)</th>
                   </tr>
                 </thead>
                 <tbody>
-                  <tr><th scope="row">Price</th><td>Free on all Xero plans</td><td>Monthly, by order volume</td><td className="fj">Fixed build price, quoted in writing</td></tr>
+                  <tr><th scope="row">Price</th><td>Free on all Xero plans</td><td>Monthly, by order volume: Link My Books A$50 to A$508 before tax; A2X priced in US dollars</td><td className="fj">Fixed build price, quoted in writing</td></tr>
                   <tr><th scope="row">Posting format</th><td>Daily summary or per-sale</td><td>Summary per payout, other formats by app</td><td className="fj">Whatever your bookkeeper signs off, per channel</td></tr>
                   <tr><th scope="row">Shopify tax to Xero tax rate</th><td>Mapped in settings</td><td>Rules per transaction type</td><td className="fj">Per line, including GST-free and export</td></tr>
                   <tr><th scope="row">Afterpay, Zip, PayPal deposits</th><td>Gateways matched to the bank</td><td>Depends on the app</td><td className="fj">Own clearing account each, fees split out</td></tr>
@@ -529,7 +567,11 @@ export default function ShopifyXeroIntegrationAUPage() {
             <p className="tablenote">
               Xero column from the <a href={SRC.xeroApp.url} {...extLink}>Xero App Store AU listing</a> and{' '}
               <a href={SRC.xeroShopify.url} {...extLink}>Xero’s Australian Shopify page</a>; A2X from{' '}
-              <a href={SRC.a2x.url} {...extLink}>A2X’s Shopify and Xero page</a>. Read on {READ_ON}. Features change, so
+              <a href={SRC.a2x.url} {...extLink}>A2X’s Shopify and Xero page</a>, read on {READ_ON}. Prices from the{' '}
+              <a href={SRC.lmbXeroApp.url} {...extLink}>Link My Books Xero App Store AU listing</a> and{' '}
+              <a href={SRC.a2xPricing.url} {...extLink}>A2X’s Shopify pricing</a> (US dollars only), read on {READ_ON_DEC}.
+              On the same day the <a href={SRC.shopifyAppXero.url} {...extLink}>Shopify App Store listing named Xero</a>{' '}
+              said the app is not currently available there, so start from the Xero App Store. Features change, so
               check the listing before you choose.
             </p>
             <div className="au-split">
@@ -617,7 +659,7 @@ export default function ShopifyXeroIntegrationAUPage() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">GST, BAS and trade invoices</div>
-              <h2>GST rules the sync has to follow, line by line</h2>
+              <h2>GST and BAS reporting: the rules a Shopify Xero sync follows line by line</h2>
             </div>
             <div className="factswrap">
               <div className="factlist">
@@ -669,12 +711,12 @@ export default function ShopifyXeroIntegrationAUPage() {
             <div className="section-head plat-head">
               <div>
                 <div className="eyebrow">Stock, cost and the rest of the stack</div>
-                <h2>One owner for stock, and Xero gets the money side</h2>
+                <h2>Shopify Xero inventory sync: one owner for stock, Xero gets the money side</h2>
               </div>
               <p>
                 Cin7 Core’s own help centre tells users to switch off Xero inventory tracking, which Cin7 Core
                 does not work with (<a href={SRC.cin7Xero.url} {...extLink}>Cin7 Core Help</a>). That is the right
-                instinct for any seller with an inventory tool: Shopify shows what is available, the
+                instinct for any Shopify Xero inventory integration: Shopify shows what is available, the
                 inventory system counts it and costs it, and Xero records the value.
               </p>
             </div>
@@ -757,15 +799,18 @@ export default function ShopifyXeroIntegrationAUPage() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Cost</div>
-              <h2>What a Shopify Xero integration costs in Australia</h2>
+              <h2>Shopify Xero integration cost in Australia: free app, connectors or custom</h2>
             </div>
             <div className="factswrap">
               <div className="factlist">
                 <div className="fact"><div className="sec">§01</div><p>
                   Xero’s own Shopify integration is free on all Xero plans, according to its{' '}
                   <a href={SRC.xeroApp.url} {...extLink}>Australian App Store listing</a>. Connector apps charge a monthly
-                  subscription; <a href={SRC.a2x.url} {...extLink}>A2X</a> says its plans depend on your Shopify order
-                  volume and the features you need.
+                  subscription by order volume. On {READ_ON_DEC},{' '}
+                  <a href={SRC.lmbXeroApp.url} {...extLink}>Link My Books’ Australian Xero listing</a> showed A$50 a month
+                  at 500 orders, A$199 at 10,000 and A$508 at 30,000, before tax.{' '}
+                  <a href={SRC.a2xPricing.url} {...extLink}>A2X</a> listed plans from 200 to 250,000 orders a month and
+                  showed prices in US dollars only, with no Australian dollar prices.
                 </p></div>
                 <div className="fact"><div className="sec">§02</div><p>
                   For custom work, Hatchet, a Perth software company that describes itself as a Xero Development
@@ -783,10 +828,11 @@ export default function ShopifyXeroIntegrationAUPage() {
                 </p></div>
               </div>
               <div className="au-panel">
-                <div className="eyebrow">Market reference, AUD</div>
+                <div className="eyebrow">Market reference, read {READ_ON_DEC}</div>
                 <ul className="trigrows">
                   <li><span className="m">Xero’s own Shopify integration</span><span className="t">Free on Xero plans</span></li>
-                  <li><span className="m">Connector apps</span><span className="t">Monthly, by volume</span></li>
+                  <li><span className="m">Link My Books, 500 to 30,000 orders</span><span className="t">A$50 to A$508 a month, ex tax</span></li>
+                  <li><span className="m">A2X, 200 to 250,000 orders</span><span className="t">Priced in US dollars only</span></li>
                   <li><span className="m">Each custom integration (Hatchet, Perth)</span><span className="t">$5,000 to $20,000</span></li>
                 </ul>
                 <ModalCTAButton label="Get a fixed-price quote" region="au" modalVariant="default" btnVariant="secondary-light" className="btn btn-primary" />
@@ -855,7 +901,7 @@ export default function ShopifyXeroIntegrationAUPage() {
         {/* ═══ SOURCES → references ═══ */}
         <section className="section referencesSection references" id="references">
           <div className="wrap">
-            <div className="eyebrow">Sources, read on {READ_ON}</div>
+            <div className="eyebrow">Sources, read on {READ_ON}; app prices and Xero plans re-read on {READ_ON_DEC}</div>
             <div className="refs">
               {SOURCE_KEYS.map((k) => (
                 <a key={k} href={SRC[k].url} {...extLink}>{SRC[k].label}</a>
