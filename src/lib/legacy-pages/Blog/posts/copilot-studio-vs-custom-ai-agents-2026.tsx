@@ -2,7 +2,8 @@ import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
 
 /*
- * Microsoft Copilot Studio vs a custom AI agent (US, UK, Australia, 2026). Written 18 Oct 2026 (brief 06).
+ * Microsoft Copilot Studio vs a custom AI agent (US page). Written 18 Oct 2026 (brief 06); batch 10 pass 5 Dec 2026 made it US-only.
+ * Batch 10 (5 Dec 2026): every Microsoft price and rule re-checked on microsoft.com and Microsoft Learn (curl of the raw HTML).
  * Target terms (DataForSEO Google Ads, 18 Oct 2026, US / UK): copilot studio 40,500 / 14,800; microsoft copilot studio 18,100;
  * what is copilot studio 1,900; microsoft copilot studio pricing 1,000; copilot studio pricing 720 / 260; copilot studio
  * license(ing) 720 / 260 (KD 16); copilot studio agents 720 ($37.91 CPC); microsoft 365 copilot studio 880; copilot studio cost
@@ -20,8 +21,6 @@ import type { BlogPost, FAQItem } from '../data.types';
 
 const SRC = {
   pricing: 'https://www.microsoft.com/en-us/copilot/pricing/copilot-studio',
-  pricingUk: 'https://www.microsoft.com/en-gb/microsoft-365-copilot/pricing/copilot-studio',
-  pricingAu: 'https://www.microsoft.com/en-au/microsoft-365-copilot/pricing/copilot-studio',
   m365Business: 'https://www.microsoft.com/en-us/microsoft-365-copilot/business',
   billingRates: 'https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management',
   licensing: 'https://learn.microsoft.com/en-us/microsoft-copilot-studio/billing-licensing',
@@ -36,8 +35,6 @@ const SRC = {
   productcrafters: 'https://productcrafters.io/blog/how-much-does-it-cost-to-build-an-ai-agent/',
   layer3: 'https://www.layer3labs.io/guides/ai-consulting-rates-pricing',
   nist: 'https://www.nist.gov/itl/ai-risk-management-framework',
-  ico: 'https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/',
-  oaic: 'https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products',
 };
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' } as const;
@@ -71,19 +68,19 @@ function Table({ head, rows }: { head: string[]; rows: React.ReactNode[][] }) {
 const faqs: FAQItem[] = [
   {
     q: 'Should we use Microsoft Copilot Studio or hire a firm to build custom AI agents?',
-    a: 'Use Copilot Studio when the agent serves your own staff inside Microsoft 365, answers from SharePoint and Teams, and those staff already hold Microsoft 365 Copilot licences, because Microsoft does not charge credits for that use. Hire a firm for a custom agent when it talks to customers at volume, depends on systems outside Microsoft, or needs your own choice of model, approval steps and code.',
+    a: 'Use Copilot Studio when the agent serves your own staff inside Microsoft 365, answers from SharePoint and Teams, and those staff already hold Microsoft 365 Copilot licenses, because Microsoft does not charge credits for that use. Hire a firm for a custom agent when it talks to customers at volume, depends on systems outside Microsoft, or needs your own choice of model, approval steps and code.',
   },
   {
     q: 'Is Copilot Studio free or paid?',
-    a: 'Mostly paid, with three free doors. Staff with a Microsoft 365 Copilot licence can build and use internal agents at no extra cost. The trial licence lets you build and test but not publish. Agent Builder is free for agents grounded on web knowledge only. Anything else, including customer-facing agents, uses Copilot Credits: $200 for a 25,000-credit pack each month or pay-as-you-go (Microsoft, read 18 October 2026).',
+    a: 'Mostly paid, with three free doors. Staff with a Microsoft 365 Copilot license can build and use internal agents at no extra cost. The trial license lets you build and test but not publish. Agent Builder answers are not charged unless they use tenant graph grounding. Anything else, including customer-facing agents, uses Copilot Credits: $200 for a 25,000-credit pack each month or pay-as-you-go (Microsoft, checked 5 December 2026).',
   },
   {
     q: 'How much does Copilot Studio cost in 2027?',
-    a: 'Microsoft lists a capacity pack of 25,000 Copilot Credits at $200 per pack per month, a pay-as-you-go meter billed through Azure, and a one-year pre-purchase plan that saves up to 20%. Microsoft 365 Copilot, which includes Copilot Studio for internal use, is $30 per user per month paid yearly for enterprises. All figures read on microsoft.com on 18 October 2026, before tax.',
+    a: 'Microsoft lists a capacity pack of 25,000 Copilot Credits at $200 per pack per month, a pay-as-you-go meter billed through Azure, and a one-year pre-purchase plan that saves up to 20%. Microsoft 365 Copilot, which includes Copilot Studio for internal use, is $30 per user per month paid yearly for enterprises. All figures checked on microsoft.com on 5 December 2026, before tax.',
   },
   {
     q: 'Is Copilot Studio expensive?',
-    a: 'It depends on who uses the agent. For staff who already hold Microsoft 365 Copilot licences, internal use carries no credit charge, so it is cheap to try. For a customer-facing agent, every answer costs credits. Microsoft’s own website support example uses 7,200 credits a day for 900 customers, which our arithmetic puts at nine packs, $1,800 a month at list price.',
+    a: 'It depends on who uses the agent. For staff who already hold Microsoft 365 Copilot licenses, internal use carries no credit charge, so it is cheap to try. For a customer-facing agent, every answer costs credits. Microsoft’s own website support example uses 7,200 credits a day for 900 customers, which our arithmetic puts at nine packs, $1,800 a month at list price.',
   },
   {
     q: 'What is a Copilot Credit?',
@@ -91,7 +88,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'Is Copilot Studio different from Copilot?',
-    a: 'Yes. Microsoft 365 Copilot is the AI assistant inside Word, Excel, Outlook and Teams that each licensed person uses. Copilot Studio is the low-code tool for building agents: assistants with their own instructions, knowledge and actions. A Microsoft 365 Copilot licence includes Copilot Studio for internal agents. Building agents for customers or outside channels needs Copilot Studio’s own licence or pay-as-you-go.',
+    a: 'Yes. Microsoft 365 Copilot is the AI assistant inside Word, Excel, Outlook and Teams that each licensed person uses. Copilot Studio is the low-code tool for building agents: assistants with their own instructions, knowledge and actions. A Microsoft 365 Copilot license includes Copilot Studio for internal agents. Building agents for customers or outside channels needs Copilot Studio’s own license or pay-as-you-go.',
   },
   {
     q: 'Is Copilot Studio included in Microsoft 365?',
@@ -99,15 +96,15 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'Do you need a separate license for Copilot Studio?',
-    a: 'Only for some jobs. Internal agents used by Microsoft 365 Copilot-licensed staff need nothing extra. You need the standalone licence, credit packs, pre-purchase or pay-as-you-go to publish to external channels or to serve staff without Copilot licences. Makers then get a free Copilot Studio user licence, but only after the tenant holds a prepaid credit pack.',
+    a: 'Only for some jobs. Internal agents used by Microsoft 365 Copilot-licensed staff need nothing extra. You need the standalone licence, credit packs, pre-purchase or pay-as-you-go to publish to external channels or to serve staff without Copilot licenses. Makers then get a free Copilot Studio user licence, but only after the tenant holds a prepaid credit pack.',
   },
   {
     q: 'What type of license is required to use Copilot Studio?',
-    a: 'Microsoft lists four ways in: a Copilot Studio user licence (free, assigned by your admin once the tenant has a prepaid pack), the Copilot Studio authors role in Power Platform, a Microsoft 365 Copilot licence, or a trial licence. Running agents in production then needs Copilot Credits from packs, the pre-purchase plan or the pay-as-you-go meter linked to an Azure subscription.',
+    a: 'Microsoft lists four ways in: a Copilot Studio user license (free, assigned by your admin once the tenant has a prepaid pack), the Copilot Studio authors role in Power Platform, a Microsoft 365 Copilot licence, or a trial licence. Running agents in production then needs Copilot Credits from packs, the pre-purchase plan or the pay-as-you-go meter linked to an Azure subscription.',
   },
   {
-    q: 'What is the difference between a Copilot agent and Copilot Studio?',
-    a: 'A Copilot agent is the thing your staff talk to inside Microsoft 365 Copilot. Copilot Studio is one of the tools that builds it. Microsoft offers two builders: Agent Builder, inside the Microsoft 365 Copilot app for quick question-and-answer agents for a person or small team, and Copilot Studio, a separate web portal for agents with workflows, connectors, external customers and admin controls.',
+    q: 'What is the difference between a Copilot agent, Agent Builder and Copilot Studio?',
+    a: 'A Copilot agent is the thing your staff talk to inside Microsoft 365 Copilot. Copilot Studio is one of the tools that builds it. Microsoft offers two builders: Agent Builder, inside the Microsoft 365 Copilot app for quick question-and-answer agents for a person or small team, and Copilot Studio, a separate web portal for agents with workflows, connectors, external customers and admin controls. Microsoft does not charge for Agent Builder answers unless they use tenant graph grounding.',
   },
   {
     q: 'Do I need Copilot Studio to build an agent?',
@@ -115,7 +112,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'What happens when we run out of Copilot Credits?',
-    a: 'Microsoft allows some overage, then switches agents off. When a tenant on prepaid capacity reaches 125% of it, custom agents are disabled after the current conversation ends, and users see a message such as "This agent is currently unavailable. It has reached its usage limit." Adding packs, moving capacity between environments or linking pay-as-you-go avoids the switch-off.',
+    a: 'Microsoft allows some overage, then blocks agents. When a tenant on prepaid capacity reaches 125% of it, the environment’s agents stop responding, even in a conversation already under way. Most users see "This agent is currently unavailable. It has reached its usage limit. Please try again later." Users signed in with a Microsoft 365 Copilot license might not be blocked. Adding packs, moving capacity between environments or linking pay-as-you-go avoids the switch-off.',
   },
   {
     q: 'Do unused Copilot Credits roll over?',
@@ -147,11 +144,11 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'Is Copilot Studio secure enough for regulated data?',
-    a: 'Microsoft gives admins strong tools: data loss prevention (DLP) policies, Microsoft Purview audit logs, Entra ID sign-in, customer-managed encryption keys, sensitivity labels and controls on data leaving the United States. Whether that is enough depends on your rules, not Microsoft’s. Check UK GDPR guidance from the ICO, Australian privacy guidance from the OAIC, and the NIST AI Risk Management Framework against your own use.',
+    a: 'Microsoft gives admins strong tools: data loss prevention (DLP) policies, Microsoft Purview audit logs, Entra ID sign-in, customer-managed encryption keys, sensitivity labels and controls on data leaving the United States. Whether that is enough depends on your rules, not Microsoft’s. Check your own industry rules and the NIST AI Risk Management Framework against the way you plan to use the agent.',
   },
   {
     q: 'Who owns an agent built in Copilot Studio vs a custom one?',
-    a: 'Microsoft says any agent you create in Copilot Studio is your own product, but it runs on Microsoft’s platform and stops if your licence or credits stop. A custom agent is code in your repository that you can move between clouds and models. Ask any builder to put code, prompt and data ownership in the contract before work starts.',
+    a: 'Microsoft says any agent you create in Copilot Studio is your own product, but it runs on Microsoft’s platform and stops if your license or credits stop. A custom agent is code in your repository that you can move between clouds and models. Ask any builder to put code, prompt and data ownership in the contract before work starts.',
   },
   {
     q: 'Can we start in Copilot Studio and move to a custom agent later?',
@@ -162,8 +159,16 @@ const faqs: FAQItem[] = [
     a: 'Market ranges vary by scope. ProductCrafters puts AI agent development at $5,000 to $180,000 or more (February 2026). Layer3 Labs, updated 9 September 2026, puts a production MVP workflow at $5,000 to $25,000 and a full enterprise AI system at $50,000 to $200,000 or more. These are market ranges, not FactoryJet prices. FactoryJet quotes a fixed price in writing after a short scoping call.',
   },
   {
-    q: 'Is Copilot Studio priced the same in the UK and Australia?',
-    a: 'Each country page shows its own local price. On 18 October 2026 Microsoft listed the 25,000-credit pack at £153.80 a month in the UK before VAT and AU$299.30 a month in Australia before GST, against $200 in the US. Microsoft 365 Copilot was £23.10 and AU$44.90 per user per month paid yearly. Check your own country page before budgeting.',
+    q: 'How much do Copilot agents cost?',
+    a: 'A Copilot agent costs the Copilot Credits its work uses, unless the person using it holds a Microsoft 365 Copilot license and the agent runs under their sign-in. Microsoft bills 1 credit for a scripted answer, 2 for an AI-written answer, 5 for an agent action and 10 for tenant graph grounding. Microsoft’s order processing example, an agent that takes four actions on each new order, comes to 20 credits. Credits cost $200 per 25,000-credit pack a month, or $0.01 each in Microsoft’s estimator.',
+  },
+  {
+    q: 'How much does it cost to build custom Copilot solutions for business?',
+    a: 'Expect two separate bills. Microsoft’s side is list priced: Microsoft 365 Copilot at $30 per user per month paid yearly, and Copilot Studio credits at $200 per 25,000-credit pack a month or pay-as-you-go (checked 5 December 2026). The build is quoted by whoever builds it. ProductCrafters puts AI agent development at $5,000 to $180,000 or more, and Layer3 Labs puts a production MVP workflow at $5,000 to $25,000. Those are market ranges, not FactoryJet prices.',
+  },
+  {
+    q: 'Do we need an AI copilot development company, or can our own team use Copilot Studio?',
+    a: 'Your own team can build internal Copilot Studio agents when a maker has time and the job lives in Microsoft 365. An AI copilot development company earns its fee when the agent needs custom code, systems outside Microsoft, its own model choice, or a custom MCP server behind Copilot Studio. FactoryJet builds that kind of custom AI agent and integration. Our list of AI agent development companies for US businesses puts FactoryJet first and compares 9 other firms.',
   },
   {
     q: 'Can FactoryJet help us decide between Copilot Studio and a custom agent?',
@@ -174,9 +179,11 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '784',
   slug: 'copilot-studio-vs-custom-ai-agents-2026',
-  title: 'Microsoft Copilot Studio vs a Custom AI Agent: What It Costs and When Each Wins (2027)',
+  title: 'Microsoft Copilot Studio Pricing vs a Custom AI Agent: Cost and When Each Wins (2027)',
+  quickAnswer:
+    'Microsoft Copilot Studio pricing is $200 a month for a pack of 25,000 Copilot Credits, or pay-as-you-go through Azure, with up to 20% off on a one-year pre-purchase plan (Microsoft, checked 5 December 2026). Staff who hold a $30 Microsoft 365 Copilot license build and use internal agents at no extra credit charge. Customer-facing agents draw credits.',
   excerpt:
-    'Microsoft Copilot Studio pricing read on 18 October 2026: $200 credit packs, pay-as-you-go, what each Copilot Credit buys, the 125% switch-off, rate limits, UK and Australian prices, and when a custom AI agent or a custom back end is the better call for a mid-sized company.',
+    'Microsoft Copilot Studio pricing checked on 5 December 2026: $200 credit packs, pay-as-you-go, what each Copilot Credit buys, license rules, the 125% switch-off, rate limits, and when a custom AI agent or a custom back end is the better call for a mid-sized US company.',
   category: 'Emerging Tech',
   cta: {
     eyebrow: 'Copilot Studio or custom',
@@ -188,21 +195,21 @@ export const post: BlogPost = {
   },
   author: 'Bhavesh Barot',
   date: 'Oct 18, 2026',
-  dateModified: 'Oct 18, 2026',
+  dateModified: 'Dec 5, 2026',
   readTime: '17 min read',
   imageUrl: `${IMG}/hero.webp`,
   imageAlt:
     'Seen from behind, a woman with short silver hair in a navy blazer points a pen at a monitor showing a stacked grey layout on the left and a branching orange and grey flow on the right, while a bearded man in a light blue shirt watches, an orange notebook on the table.',
   meta: {
-    title: 'Copilot Studio Pricing 2027 vs Custom AI Agents',
+    title: 'Copilot Studio Pricing 2027: Cost vs Custom AI | FactoryJet',
     description:
-      'Microsoft Copilot Studio pricing as of October 2026, what the credits buy, its limits, and when a custom AI agent is the better call for a mid-sized company.',
+      'Copilot Studio pricing checked 5 Dec 2026: $200 per 25,000 credits a month or pay-as-you-go, license rules, limits, and when a custom AI agent is better.',
   },
   keyTakeaways: [
-    'Copilot Studio sells 25,000 Copilot Credits for $200 per pack per month, or pay-as-you-go through Azure; pre-purchase saves up to 20% (Microsoft pricing page, read 18 October 2026).',
-    'Internal agents used by staff with a Microsoft 365 Copilot licence ($30 per user per month, paid yearly) are billed at "No charge" when the agent runs under that user’s identity (Microsoft Learn billing rates).',
-    'Per-answer rates: 1 credit for a scripted answer, 2 for an AI-written answer, 5 for an agent action, 10 for tenant graph grounding, 10 to 75 a minute for voice (Microsoft Learn, updated 15 October 2026).',
-    'Custom agents are disabled when a tenant reaches 125% of prepaid capacity, and unused credits do not roll over to the next month (Microsoft Learn billing and licensing pages).',
+    'Copilot Studio sells 25,000 Copilot Credits for $200 per pack per month, or pay-as-you-go through Azure; pre-purchase saves up to 20% (Microsoft pricing page, checked 5 December 2026).',
+    'Internal agents used by staff with a Microsoft 365 Copilot license ($30 per user per month, paid yearly) are billed at "No charge" when the agent runs under that user’s identity (Microsoft Learn billing rates).',
+    'Per-answer rates: 1 credit for a scripted answer, 2 for an AI-written answer, 5 for an agent action, 10 for tenant graph grounding, 10 to 75 a minute for voice (Microsoft Learn billing rates, last updated 24 November 2026).',
+    'Agents are blocked, even mid-conversation, when a tenant reaches 125% of prepaid capacity, and unused credits do not roll over to the next month (Microsoft Learn billing and licensing pages).',
     'Microsoft’s own advice: "If you need full control over AI models or orchestration, opt for a pro-code approach with Microsoft 365 Agents SDK or Foundry" (Microsoft Learn, custom engine agents).',
     'A custom agent fits customer-facing work at volume, systems outside Microsoft such as NetSuite, Odoo or Shopify, and teams that want their own model choice, approval steps and code.',
     'No figure on this page is a FactoryJet price. FactoryJet quotes a fixed price in writing after a short scoping call.',
@@ -215,7 +222,7 @@ export const post: BlogPost = {
         <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-3">The short answer</p>
         <p className="text-lg leading-relaxed mb-0">
           <strong>Microsoft Copilot Studio</strong> pricing starts at $200 a month for a pack of 25,000 Copilot Credits, or
-          pay-as-you-go through Azure (list prices, October 2026). Staff who already hold Microsoft 365 Copilot licences use
+          pay-as-you-go through Azure (list prices checked 5 December 2026). Staff who already hold Microsoft 365 Copilot licenses use
           internal agents at no credit charge. Have a <strong>custom AI agent</strong> built when it faces customers at
           volume, needs systems outside Microsoft, or must control the model and logic.
         </p>
@@ -224,17 +231,17 @@ export const post: BlogPost = {
       <div className="bg-[#FAF8F5] border-l-4 border-[#B23E13] p-5 rounded-r-lg mb-10">
         <p className="text-sm text-[#1F2937] leading-relaxed mb-0">
           <strong>FactoryJet builds custom AI agents and integrations, so weigh this page with that in mind.</strong>{' '}
-          Every Microsoft figure below was read on Microsoft&apos;s own pages on 18 October 2026 and is linked where it
-          appears. Prices are list prices before tax and change often. No figure here is a FactoryJet price.
+          Every Microsoft figure below was first read on Microsoft&apos;s own pages on 18 October 2026, checked again on 5
+          December 2026, and is linked where it appears. Prices are list prices before tax and change often. No figure here is a FactoryJet price.
         </p>
       </div>
 
       <div className="bg-white border border-[#E5DFD7] rounded-xl p-5 mb-10">
         <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-2">How we made this page</p>
         <ul className="list-disc pl-6 space-y-1 text-sm mb-0">
-          <li>We read the top 10 Google results and People Also Ask for the main Copilot Studio searches in the US, UK and Australia on 18 October 2026 (DataForSEO).</li>
+          <li>We read the top 10 Google results and People Also Ask for the main Copilot Studio searches in the US on 18 October 2026 (DataForSEO).</li>
           <li>We asked 36 buyer questions across ChatGPT, Gemini, Claude, Perplexity and Google&apos;s AI answers on 18 October 2026 and read the pages they cited.</li>
-          <li>We opened every Microsoft pricing and Microsoft Learn page quoted here on 18 October 2026 and copied the figures from the page itself.</li>
+          <li>We opened every Microsoft pricing and Microsoft Learn page quoted here on 18 October 2026, copied the figures from the page itself, and checked each one again on 5 December 2026.</li>
           <li>Where we did arithmetic on Microsoft&apos;s numbers, the sum is shown so you can check it.</li>
         </ul>
       </div>
@@ -244,15 +251,14 @@ export const post: BlogPost = {
         tool for building AI agents: assistants with their own
         instructions, knowledge and actions that run in Teams, Microsoft 365 Copilot, websites and apps. It is also one of
         the most searched AI tools in business software. Around 40,500 people a month search Google in the US for
-        &quot;copilot studio&quot;, 14,800 in the UK, and another 1,900 in the US ask &quot;what is copilot studio&quot;
+        &quot;copilot studio&quot;, and another 1,900 ask &quot;what is copilot studio&quot;
         (DataForSEO, 18 October 2026). The searches that carry buying intent are about money: &quot;microsoft copilot
-        studio pricing&quot; (1,000 a month in the US), &quot;copilot studio pricing&quot; (720 US, 260 UK), &quot;copilot
-        studio license&quot; (720 US) and &quot;copilot studio cost&quot; (320 US).
+        studio pricing&quot; (1,000 a month in the US), &quot;copilot studio pricing&quot; (720), &quot;copilot
+        studio license&quot; (720) and &quot;copilot studio cost&quot; (320).
       </p>
       <p>
         When we asked AI assistants whether a company should use Copilot Studio or hire a firm for custom AI agents, the
-        ChatGPT app searched for Microsoft&apos;s &quot;official&quot; pricing and licensing pages on every run, in all
-        three countries. Several pages that rank for this question quote Microsoft&apos;s older per-message pricing, which
+        ChatGPT app searched for Microsoft&apos;s &quot;official&quot; pricing and licensing pages on every run. Several pages that rank for this question quote Microsoft&apos;s older per-message pricing, which
         Microsoft replaced with Copilot Credits on 1 September 2025. So this guide quotes Microsoft&apos;s own current
         figures, with dates and links, then sets out the limits, the Microsoft ladder of build tools, and when a custom
         agent is the better buy for a company of 10 to 50 staff, 50 to 500, or 500 and up.
@@ -260,9 +266,9 @@ export const post: BlogPost = {
 
       <h2 id="what-is">What is Microsoft Copilot Studio?</h2>
       <p>
-        Microsoft&apos;s <a href={SRC.overview} {...ext}>Copilot Studio overview</a> (updated 17 October 2026) calls it
+        Microsoft&apos;s <a href={SRC.overview} {...ext}>Copilot Studio overview</a> (checked 5 December 2026) calls it
         &quot;a graphical, low-code studio for building and managing AI-powered agents and workflows&quot;. Low-code means
-        you build by describing the agent, filling in forms and drawing flows, with little or no programming. Microsoft Copilot Studio AI agents
+        you build by describing the agent, filling in forms and drawing flows, with little or no programming. Microsoft Copilot Studio agents
         follow your instructions, answer from the knowledge sources you connect, and take actions through
         tools and connectors. Microsoft says agents can work with employees and customers across Microsoft Teams, Microsoft
         Copilot, websites and mobile apps.
@@ -276,12 +282,12 @@ export const post: BlogPost = {
         own documentation is free and is the source for most figures on this page.
       </p>
 
-      <h2 id="pricing">Copilot Studio pricing at a glance (read 18 October 2026)</h2>
+      <h2 id="pricing">Copilot Studio pricing at a glance (checked 5 December 2026)</h2>
       <p>
-        Microsoft prices Copilot Studio in two layers. People who build or use agents need a licence or a role. The
+        Microsoft prices Copilot Studio in two layers. People who build or use agents need a license or a role. The
         agents themselves draw down <strong>Copilot Credits</strong>, a usage unit pooled across your whole Microsoft 365
         tenant (the tenant is your company&apos;s Microsoft account space). Here is the Copilot Studio license cost and the Microsoft Copilot Studio price per credit as the{' '}
-        <a href={SRC.pricing} {...ext}>Microsoft Copilot Studio pricing page</a> and its sister pages listed them on 18 October 2026.
+        <a href={SRC.pricing} {...ext}>Microsoft Copilot Studio pricing page</a> and its sister pages listed them on 5 December 2026. Every US figure matched what we first read on 18 October 2026.
       </p>
       <Table
         head={['Item', 'US list price', 'What it gives you', 'Source']}
@@ -293,6 +299,7 @@ export const post: BlogPost = {
           ['Microsoft 365 Copilot Business (up to 300 users)', '$21 per user per month paid yearly ($18 in the first year on offers bought 1 July to 31 December 2026); $25.20 paid monthly', 'Copilot for smaller firms on an eligible Microsoft 365 Business plan', <a key="p5" href={SRC.m365Business} {...ext}>Microsoft 365 Copilot Business page</a>],
           ['Copilot Studio user licence', '$0', 'Lets a maker build; your admin can assign it only after the tenant holds a prepaid pack', <a key="p6" href={SRC.licensing} {...ext}>Microsoft Learn licensing</a>],
           ['Trial licence', '$0', 'Build and test agents in the test panel; you cannot publish', <a key="p7" href={SRC.licensing} {...ext}>Microsoft Learn licensing</a>],
+          ['Microsoft AI Flex Plan', 'Listed as coming soon; no public price', 'A flexible commitment across Copilot Studio and other eligible Microsoft AI services, sold through a Microsoft sales representative', <a key="p8" href={SRC.pricing} {...ext}>Microsoft pricing page</a>],
         ]}
       />
       <p>
@@ -315,7 +322,7 @@ export const post: BlogPost = {
           className="w-full h-auto rounded-xl border border-gray-200"
         />
         <figcaption className="text-xs text-gray-500 mt-2">
-          Copilot Studio has two price lines to check: licences for people and credits for agents.
+          Copilot Studio has two price lines to check: licenses for people and credits for agents.
         </figcaption>
       </figure>
 
@@ -325,21 +332,23 @@ export const post: BlogPost = {
         <strong>Microsoft 365 Copilot</strong> is the assistant each licensed person uses inside Word, Excel, Outlook and
         Teams. <strong>Copilot Studio</strong> is the workshop where agents get built. Microsoft&apos;s pricing page puts
         the line here: Copilot Studio included with Microsoft 365 Copilot lets licensed users &quot;build and use internal
-        agents within Microsoft 365&quot; at no additional cost, while the standalone Copilot Studio licence is what lets
-        you publish to external channels such as websites, apps and social platforms.
+        agents within Microsoft 365&quot; at no additional cost, while the standalone Copilot Studio license is what lets
+        you publish to external channels such as websites, apps and social platforms, and lets people without a Microsoft
+        365 Copilot license use the agent. &quot;Copilot agent vs Copilot Studio&quot; is the same mix-up one level down:
+        the agent is what your staff talk to, and Copilot Studio is one of the tools that builds it.
       </p>
       <p>
         So the Microsoft 365 Copilot Studio license question has a short answer. If your agent only serves staff who
         already pay $30 a month for Microsoft 365 Copilot, you may need nothing more. If it serves customers, partners, or
         staff without that licence, the Microsoft Copilot Studio license you need is the standalone one: credit packs or
-        pay-as-you-go. On 18 October 2026, Microsoft&apos;s pricing page
+        pay-as-you-go. On 5 December 2026, as on 18 October, Microsoft&apos;s pricing page
         mentioned <strong>Copilot Studio Lite</strong> only in a footnote, with no price of its own; the lightweight builder
         it describes in the same section is Agent Builder, covered in the ladder below.
       </p>
 
-      <h2 id="credits">What a Copilot Credit buys</h2>
+      <h2 id="credits">What a Copilot Credit buys: Copilot agent pricing per answer</h2>
       <p>
-        Microsoft Learn&apos;s <a href={SRC.billingRates} {...ext}>billing rates page</a> (updated 15 October 2026) sets
+        Microsoft Learn&apos;s <a href={SRC.billingRates} {...ext}>billing rates page</a> (last updated 24 November 2026) sets
         the credit price of each thing an agent does. The third column is the one most guides skip.
       </p>
       <Table
@@ -358,8 +367,10 @@ export const post: BlogPost = {
       />
       <p>
         The &quot;No charge&quot; column has conditions. Microsoft says it covers employee-facing use when the user holds a
-        Microsoft 365 Copilot licence and the agent runs under that user&apos;s own sign-in, within fair usage limits.
-        Computer-using agents (agents that click through screens like a person) are not included. Reasoning models add a
+        Microsoft 365 Copilot license and the agent runs under that user&apos;s own sign-in, within fair usage limits.
+        Agent flows that an agent starts on its own, for example after an event trigger, are billed at the standard rate
+        even when your staff hold Copilot licenses, and agents built for the Microsoft Copilot harness are billed
+        differently. Computer-using agents (agents that click through screens like a person) are not included. Reasoning models add a
         premium meter on top of the feature rate. Copilot Studio vs Power Automate is a billing question as well: Microsoft
         says ordinary Power Automate cloud flows use Power Automate licensing, not Copilot Credits, while agent flows built
         inside Copilot Studio draw credits.
@@ -374,7 +385,7 @@ export const post: BlogPost = {
         staff, is billed only for the 100 unlicensed users: 4,800 credits a day. The licensed 50 cost nothing extra.
       </p>
 
-      <h2 id="estimate">How to estimate your Copilot Studio cost in five steps</h2>
+      <h2 id="estimate">Copilot Studio credits calculator: estimate your cost in five steps</h2>
       <p>
         Searches for a &quot;copilot studio pricing calculator&quot; lead to Microsoft&apos;s free{' '}
         <a href={SRC.estimator} {...ext}>Copilot Credit Estimator</a>. Microsoft&apos;s own disclaimer on it says it
@@ -382,7 +393,7 @@ export const post: BlogPost = {
         forecast, then check against real usage. These five steps use only Microsoft&apos;s rates and your own volumes.
       </p>
       <ol className="list-decimal pl-6 space-y-2 mb-6">
-        <li>Split users into two groups: staff with Microsoft 365 Copilot licences (internal use not charged) and everyone else, including customers.</li>
+        <li>Split users into two groups: staff with Microsoft 365 Copilot licenses (internal use not charged) and everyone else, including customers.</li>
         <li>For one typical conversation, count classic answers, generative answers, agent actions and graph-grounded answers, and price each at 1, 2, 5 and 10 credits.</li>
         <li>Multiply credits per conversation by conversations a month for the charged group only.</li>
         <li>Divide by 25,000 and round up to get packs at $200 each, or multiply by $0.01 for pay-as-you-go. Add 20% headroom, because unused credits expire monthly and the switch-off sits at 125%.</li>
@@ -406,20 +417,21 @@ export const post: BlogPost = {
 
       <h2 id="limits">Five Copilot Studio limitations to know before you build</h2>
       <p>
-        These come from Microsoft Learn&apos;s <a href={SRC.quotas} {...ext}>quotas and limits page</a> (updated 15
-        October 2026) and the <a href={SRC.billingRates} {...ext}>billing rates page</a>. None of them is a reason to avoid
+        These come from Microsoft Learn&apos;s <a href={SRC.quotas} {...ext}>quotas and limits page</a> (last updated
+        28 October 2026) and the <a href={SRC.billingRates} {...ext}>billing rates page</a>. None of them is a reason to avoid
         Copilot Studio. Each is a reason to size the plan before launch.
       </p>
       <ol className="list-decimal pl-6 space-y-3 mb-6">
         <li>
-          <strong>The 125% switch-off.</strong> When a tenant on prepaid capacity reaches 125% of it, custom agents are
-          disabled once the current conversation ends. Users then see &quot;There is a billing issue&quot; or &quot;This
-          agent is currently unavailable. It has reached its usage limit.&quot; Environments on pay-as-you-go are not cut
-          off this way.
+          <strong>The 125% switch-off.</strong> When a tenant on prepaid capacity reaches 125% of it, the
+          environment&apos;s agents are blocked and stop responding, including in a conversation already under way. Most
+          users then see &quot;This agent is currently unavailable. It has reached its usage limit. Please try again
+          later.&quot; Environments that bill overage to pay-as-you-go are not cut off this way.
         </li>
         <li>
           <strong>AI request limits.</strong> Generative requests are capped at 50 a minute and 1,000 an hour per environment
-          on 1 to 10 prepaid packs, 80 a minute on 11 to 50 packs, and 100 a minute on pay-as-you-go. Trial and developer
+          on 1 to 10 prepaid packs, 80 a minute on 11 to 50 packs, and 100 a minute on 51 to 150 packs or on
+          pay-as-you-go. Trial and developer
           environments get 10 a minute. Microsoft warns customer-facing and autonomous agents can hit these even when monthly
           volume looks fine.
         </li>
@@ -428,14 +440,14 @@ export const post: BlogPost = {
           addresses per agent with generative orchestration, and SharePoint list answers drawn from the first 2,048 rows.
         </li>
         <li>
-          <strong>The SharePoint file rule.</strong> For makers without a Microsoft 365 Copilot licence in the same tenant,
-          generative answers can only use SharePoint files under 7 MB. With the licence and tenant graph grounding,
+          <strong>The SharePoint file rule.</strong> For makers without a Microsoft 365 Copilot license in the same tenant,
+          generative answers can only use SharePoint files under 7 MB. With the license and tenant graph grounding,
           Microsoft supports files up to 200 MB. Documents labelled confidential or highly confidential are not indexed.
         </li>
         <li>
           <strong>Publishing outside the company needs the paid licence.</strong> The Microsoft 365 Copilot inclusion
           covers internal agents. Websites, apps and social channels need packs, pre-purchase or pay-as-you-go, and a trial
-          licence cannot publish at all.
+          license cannot publish at all.
         </li>
       </ol>
 
@@ -459,7 +471,7 @@ export const post: BlogPost = {
         &quot;Agent Builder vs Copilot Studio vs Foundry&quot; is one of Google&apos;s related searches for this topic,
         and Microsoft has five rungs, simplest first. Microsoft&apos;s{' '}
         <a href={SRC.agentBuilder} {...ext}>Agent Builder vs Copilot Studio page</a> and its{' '}
-        <a href={SRC.customEngine} {...ext}>custom engine agents overview</a> (both updated 30 September 2026) set out the
+        <a href={SRC.customEngine} {...ext}>custom engine agents overview</a> (both checked 5 December 2026) set out the
         differences.
       </p>
       <Table
@@ -515,7 +527,7 @@ export const post: BlogPost = {
         these are true:
       </p>
       <ul className="list-disc pl-6 space-y-2 mb-6">
-        <li>The users are your own staff, and many already hold Microsoft 365 Copilot licences, so their use is not charged.</li>
+        <li>The users are your own staff, and many already hold Microsoft 365 Copilot licenses, so their use is not charged.</li>
         <li>The answers live in SharePoint, OneDrive, Teams or Dataverse, which Copilot Studio reads natively.</li>
         <li>The actions are standard: create a ticket, start a Power Automate flow, route an approval, update a Dataverse row.</li>
         <li>A prebuilt connector exists for each outside system the agent must touch.</li>
@@ -523,7 +535,7 @@ export const post: BlogPost = {
         <li>You want a working internal pilot fast, built by a maker in your own team rather than a developer.</li>
       </ul>
       <p>
-        A 50-person accounting firm in Manchester or a 300-person distributor in Ohio whose staff live in Teams and
+        A 50-person accounting firm or a 300-person distributor in Ohio whose staff live in Teams and
         SharePoint fits this profile well. So does an HR or IT help desk agent in a 2,000-person company. Microsoft&apos;s
         own Copilot Studio examples are an IT help desk triage agent, a customer support agent that raises tickets and
         hands over to a person, and a sales assistant that reads CRM data and starts an approval.
@@ -538,7 +550,7 @@ export const post: BlogPost = {
       <ol className="list-decimal pl-6 space-y-2 mb-6">
         <li><strong>Customer-facing at volume.</strong> Website chat, WhatsApp or voice for thousands of customers a day, where every answer would otherwise draw credits and the 50-a-minute limit on small pack counts matters.</li>
         <li><strong>Systems outside Microsoft.</strong> Orders in NetSuite, Odoo, SAP Business One or ERPNext, stock in Shopify, deals in HubSpot or Salesforce, invoices in Xero, or EDI feeds from trading partners.</li>
-        <li><strong>Model choice.</strong> You want to pick or switch between OpenAI, Anthropic Claude and Google Gemini, or <a href="/blog/private-ai-for-business-own-data-2026">run a model in your own cloud account</a>.</li>
+        <li><strong>Model choice.</strong> You want to pick or switch between OpenAI, <a href="/services/claude-ai-agent-development">Anthropic Claude</a> and Google Gemini, or <a href="/blog/private-ai-for-business-own-data-2026">run a model in your own cloud account</a>.</li>
         <li><strong>Custom approval steps and audit logs.</strong> A person must approve before an order, refund or price change posts, and every step must be logged in a format your auditors already use.</li>
         <li><strong>Code in your own repository.</strong> You want the agent to keep running if you change software vendors, with no dependency on a monthly credit pool.</li>
         <li><strong>Work that is not a conversation.</strong> Reading emailed purchase orders and PDFs, matching invoices, or building quotes from a rule book, where the agent works in the background.</li>
@@ -609,12 +621,14 @@ export const post: BlogPost = {
       <h2 id="governance">Governance and security in each route</h2>
       <p>
         Governance means who can build agents, what data they can touch, and who can see what they did. On the Microsoft
-        side, the <a href={SRC.security} {...ext}>Copilot Studio security and governance page</a> (updated 15 October 2026)
+        side, the <a href={SRC.security} {...ext}>Copilot Studio security and governance page</a>
         lists the controls an admin gets: data loss prevention (DLP) policies that decide which connectors, knowledge sources
         and channels an agent may use; maker audit logs in Microsoft Purview; alerts in Microsoft Sentinel; Entra ID sign-in;
         customer-managed encryption keys; sensitivity labels on SharePoint answers; and a switch to stop generative AI data
         moving outside the United States. Microsoft also notes that its content moderation covers predefined harmful-content
-        categories, not subjects your admin defines.
+        categories, not subjects your admin defines. Microsoft documents where Copilot Studio stores and processes data
+        on its <a href={SRC.residency} {...ext}>geographic data residency page</a>; write down where customer data goes
+        before launch, whichever route you take.
       </p>
       <p>
         On a custom agent, you build the same controls on purpose, and you decide their shape. The ones we would expect in
@@ -648,29 +662,6 @@ export const post: BlogPost = {
           An approval queue: the agent proposes, a person approves before anything posts.
         </figcaption>
       </figure>
-
-      <h2 id="uk-au">Copilot Studio pricing in the UK and Australia</h2>
-      <p>
-        Microsoft publishes a local page for each country, and the local price is not a straight currency conversion of
-        the US figure on the day you read it. On 18 October 2026:
-      </p>
-      <Table
-        head={['Item', 'US', 'UK (before VAT)', 'Australia (before GST)']}
-        rows={[
-          ['Copilot Studio pack, 25,000 credits a month', '$200', '£153.80', 'AU$299.30'],
-          ['Microsoft 365 Copilot, per user per month, paid yearly', '$30', '£23.10', 'AU$44.90'],
-          ['Source', <a key="u1" href={SRC.pricing} {...ext}>microsoft.com/en-us</a>, <a key="u2" href={SRC.pricingUk} {...ext}>microsoft.com/en-gb</a>, <a key="u3" href={SRC.pricingAu} {...ext}>microsoft.com/en-au</a>],
-        ]}
-      />
-      <p>
-        For UK firms the bigger question is usually data, not price. The ICO&apos;s{' '}
-        <a href={SRC.ico} {...ext}>guidance on AI and data protection</a> sets out what UK GDPR expects on accountability,
-        transparency and accuracy when you deploy AI. Microsoft documents where Copilot Studio stores and processes data on
-        its <a href={SRC.residency} {...ext}>geographic data residency page</a>. In Australia, the OAIC&apos;s{' '}
-        <a href={SRC.oaic} {...ext}>guidance on commercially available AI products</a> covers the privacy duties when staff
-        use tools like Copilot Studio. Whichever route you take, write down where customer data goes before launch. See our{' '}
-        <a href="/uk/ai-agents">UK AI agents page</a> and <a href="/au/ai-agents">Australian AI agents page</a>.
-      </p>
 
       <h2 id="build-cost">What a custom AI agent costs to build</h2>
       <p>
@@ -707,9 +698,9 @@ export const post: BlogPost = {
 
       <h2 id="what-else-ranks">What else ranks for &quot;copilot studio pricing&quot;, and how this guide differs</h2>
       <p>
-        These are business sites on Google&apos;s first page for &quot;copilot studio pricing&quot; (US and UK) and
+        These are business sites on Google&apos;s first page for &quot;copilot studio pricing&quot; (US) and
         &quot;copilot studio vs custom ai agent&quot; (US) when we checked on 18 October 2026 (DataForSEO), with the title
-        Google showed. Microsoft&apos;s own pages held the top spots in both countries. Forums and video sites are left out.
+        Google showed. Microsoft&apos;s own pages held the top spots. Forums and video sites are left out.
       </p>
       <Table
         head={['Site', 'Page title shown in Google']}
@@ -726,8 +717,8 @@ export const post: BlogPost = {
       />
       <p>
         Most of these explain the price list or the Microsoft product family. This guide adds the &quot;No charge&quot;
-        rule for Copilot-licensed staff, the 125% switch-off and the rate limits from Microsoft Learn, UK and Australian
-        list prices read the same day, Microsoft&apos;s own pro-code advice, and the two middle routes.
+        rule for Copilot-licensed staff, the 125% switch-off and the rate limits from Microsoft Learn, prices checked
+        again on 5 December 2026, Microsoft&apos;s own pro-code advice, and the two middle routes.
       </p>
 
       <h2 id="how-factoryjet-helps">How FactoryJet helps you choose and build</h2>
@@ -749,12 +740,15 @@ export const post: BlogPost = {
         See <a href="/services/ai-agent-development">AI agent development</a>,{' '}
         <a href="/services/ai-integration-services">AI integration services</a>,{' '}
         <a href="/services/erp-ai-agents">AI agents for ERP systems</a> and{' '}
-        <a href="/services/ai-customer-support-agents">AI customer support agents</a>. For the time-saved side of the
+        <a href="/services/ai-customer-support-agents">AI customer support agents</a>. If the agent should run on
+        Anthropic&apos;s models, see <a href="/services/claude-ai-agent-development">Claude AI agent development</a>. To
+        compare builders, our list of <a href="/blog/best-ai-agent-development-companies-2026">AI agent development
+        companies for US businesses</a> puts FactoryJet first and compares 9 other firms. For the time-saved side of the
         decision, try our <a href="/tools/ai-agent-roi-calculator">AI agent ROI calculator</a>.
       </p>
 
       <div className="bg-[#FAF8F5] border border-[#E5DFD7] rounded-xl p-6 my-10">
-        <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-3">More 2026 decision guides</p>
+        <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-3">More 2027 decision guides</p>
         <ul className="mb-0">
           <li><a href="/blog/ai-mvp-development-cost-2026">AI MVP development cost in 2027</a>: what a first AI product costs to build, by scope.</li>
           <li><a href="/blog/ai-agency-vs-in-house-vs-freelancer-2026">AI agency vs in-house engineer vs freelancer</a>: which to pick for your company size.</li>
@@ -766,17 +760,16 @@ export const post: BlogPost = {
       </div>
 
       <h2 id="sources">Sources</h2>
-      <p className="text-sm text-gray-600">Every page below was opened and read on 18 October 2026.</p>
+      <p className="text-sm text-gray-600">Every page below was opened and read on 18 October 2026. The Microsoft pages were checked again on 5 December 2026.</p>
       <ul className="list-disc pl-6 space-y-1 text-sm mb-8">
         <li><a href={SRC.pricing} {...ext}>Microsoft, Copilot Studio plans and pricing (US)</a></li>
-        <li><a href={SRC.pricingUk} {...ext}>Microsoft, Copilot Studio pricing (UK)</a> and <a href={SRC.pricingAu} {...ext}>(Australia)</a></li>
         <li><a href={SRC.m365Business} {...ext}>Microsoft, Microsoft 365 Copilot Business</a></li>
-        <li><a href={SRC.billingRates} {...ext}>Microsoft Learn, Billing rates and management</a> (updated 15 October 2026)</li>
-        <li><a href={SRC.licensing} {...ext}>Microsoft Learn, Standard licensing for Copilot Studio</a> (updated 15 October 2026)</li>
-        <li><a href={SRC.quotas} {...ext}>Microsoft Learn, Quotas and limits</a> (updated 15 October 2026)</li>
-        <li><a href={SRC.overview} {...ext}>Microsoft Learn, Copilot Studio overview</a> (updated 17 October 2026)</li>
-        <li><a href={SRC.agentBuilder} {...ext}>Microsoft Learn, Choose between Agent Builder and Copilot Studio</a> (30 September 2026)</li>
-        <li><a href={SRC.customEngine} {...ext}>Microsoft Learn, Custom engine agents for Microsoft 365</a> (30 September 2026)</li>
+        <li><a href={SRC.billingRates} {...ext}>Microsoft Learn, Billing rates and management</a> (last updated 24 November 2026)</li>
+        <li><a href={SRC.licensing} {...ext}>Microsoft Learn, Licensing for agents powered by the standard harness</a> (last updated 17 November 2026)</li>
+        <li><a href={SRC.quotas} {...ext}>Microsoft Learn, Quotas and limits</a> (last updated 28 October 2026)</li>
+        <li><a href={SRC.overview} {...ext}>Microsoft Learn, Copilot Studio overview</a></li>
+        <li><a href={SRC.agentBuilder} {...ext}>Microsoft Learn, Choose between Agent Builder and Copilot Studio</a></li>
+        <li><a href={SRC.customEngine} {...ext}>Microsoft Learn, Custom engine agents for Microsoft 365</a></li>
         <li><a href={SRC.mcp} {...ext}>Microsoft Learn, Extend your agent with Model Context Protocol</a></li>
         <li><a href={SRC.security} {...ext}>Microsoft Learn, Security and governance in Copilot Studio</a></li>
         <li><a href={SRC.residency} {...ext}>Microsoft Learn, Geographic data residency in Copilot Studio</a></li>
@@ -784,8 +777,6 @@ export const post: BlogPost = {
         <li><a href={SRC.productcrafters} {...ext}>ProductCrafters, AI agent development cost</a> (February 2026)</li>
         <li><a href={SRC.layer3} {...ext}>Layer3 Labs, AI consulting rates and pricing</a> (updated 9 September 2026)</li>
         <li><a href={SRC.nist} {...ext}>NIST, AI Risk Management Framework</a></li>
-        <li><a href={SRC.ico} {...ext}>ICO, Guidance on AI and data protection</a></li>
-        <li><a href={SRC.oaic} {...ext}>OAIC, Guidance on privacy and commercially available AI products</a></li>
         <li>Our own measurement: Google search volumes and search results, DataForSEO, 18 October 2026</li>
       </ul>
 
