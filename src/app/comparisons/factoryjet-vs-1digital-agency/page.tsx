@@ -96,7 +96,7 @@ const comparison = {
     },
     {
       "question": "Does QuickBooks work with Shopify, and which edition do we need?",
-      "answer": "A Shopify connection to QuickBooks Enterprise is established by Exaco’s live project. That does not make Enterprise, Desktop and Online interchangeable. Start with the exact product and version you use, then agree the records and exceptions the connection must handle. A supplier should explain the proposed connector or custom approach against that scope.",
+      "answer": "It can, but the edition decides how. Exaco’s live project connects Shopify to QuickBooks Enterprise. That does not make Enterprise, Desktop and Online interchangeable. Start with the exact product and version you use, then agree the records and exceptions the connection must handle. A supplier should explain the proposed connector or custom approach against that scope.",
       "category": "decision"
     },
     {
