@@ -32,7 +32,7 @@ export const post: BlogPost = {
     },
     {
       q: 'How much does a Shopify store cost to build vs. a custom website?',
-      a: "A professionally built Shopify store costs $2,500–$6,000 for agency development plus $79–$299/month for Shopify subscription. A custom e-commerce site costs $8,000–$25,000 for agency development plus $30–$80/month for hosting. Over three years, Shopify's total cost of ownership is typically lower for businesses under $300K/year in revenue. Above $500K/year, Shopify's transaction fees ($2,500–$10,000/year) can make custom builds more economical.",
+      a: "A professionally built Shopify store costs $2,500–$6,000 for agency development plus $89 to $359 a month for the Shopify subscription (Grow to Advanced, billed yearly). A custom e-commerce site costs $8,000–$25,000 for agency development plus $30–$80/month for hosting. Over three years, Shopify's total cost of ownership is typically lower for businesses under $300K/year in revenue. Above $500K/year, Shopify's transaction fees ($2,500–$10,000/year) can make custom builds more economical.",
     },
     {
       q: 'Is Shopify bad for SEO compared to a custom website?',

@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     q: 'How much does Shopify cost per month?',
-    a: 'Checked on shopify.com/pricing on 25 August 2026: Basic is $39 a month, or $29 billed yearly. Grow is $105, or $79 yearly. Advanced is $399, or $299 yearly. Plus starts at $2,300. Published online card rates start at 2.9% plus 30 cents on Basic, 2.7% on Grow, and 2.25% on Plus. Apps are separate and are usually the reason a real bill does not match those numbers.',
+    a: 'Checked on shopify.com/pricing on 5 December 2026: Basic is $39 a month, or $29 billed yearly. Grow is $105, or $89 yearly. Advanced is $399, or $359 yearly. Plus starts at $2,300. Published online card rates start at 2.9% plus 30 cents on Basic, 2.7% on Grow, and 2.25% on Plus. Apps are separate and are usually the reason a real bill does not match those numbers.',
   },
   {
     q: 'Why is my Shopify bill higher than the plan price?',

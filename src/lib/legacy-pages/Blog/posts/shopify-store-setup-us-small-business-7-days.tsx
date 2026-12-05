@@ -33,7 +33,7 @@ export const post: BlogPost = {
     },
     {
       q: 'How much does it cost to set up a Shopify store for a US small business?',
-      a: 'Professional Shopify store setup by an agency costs $2,500–$8,000 for a standard US SMB store (up to 50 products, custom theme, payment setup, core apps). DIY Shopify costs $29–$299/month in platform fees plus $200–$400 for a theme, but "DIY" typically results in suboptimal performance and missing technical SEO. US domestic agencies charge $8,000–$20,000 for the same scope. FactoryJet\'s Shopify setup includes 7-day delivery, Lighthouse 95+, and full product loading, at a fixed price quoted in writing after a short scoping call.',
+      a: 'Professional Shopify store setup by an agency costs $2,500–$8,000 for a standard US SMB store (up to 50 products, custom theme, payment setup, core apps). DIY Shopify costs $29 to $359 a month in platform fees (billed yearly) plus $200–$400 for a theme, but "DIY" typically results in suboptimal performance and missing technical SEO. US domestic agencies charge $8,000–$20,000 for the same scope. FactoryJet\'s Shopify setup includes 7-day delivery, Lighthouse 95+, and full product loading, at a fixed price quoted in writing after a short scoping call.',
     },
     {
       q: 'What is included in a professional 7-day Shopify store setup?',

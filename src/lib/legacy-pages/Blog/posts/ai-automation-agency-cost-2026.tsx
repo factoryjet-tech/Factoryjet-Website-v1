@@ -161,7 +161,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'How much does ecommerce AI automation cost?',
-    a: 'CMARIX puts AI chatbot development for retail and ecommerce at $20,000 to $80,000 or more (updated 2 September 2026), covering jobs such as order tracking and customer service. Order and back-office workflows fall inside Layer3 Labs’ single-workflow and multi-workflow bands. The store platform is a separate fee: Shopify lists Basic at $29, Grow at $79 and Advanced at $299 a month paid yearly.',
+    a: 'CMARIX puts AI chatbot development for retail and ecommerce at $20,000 to $80,000 or more (updated 2 September 2026), covering jobs such as order tracking and customer service. Order and back-office workflows fall inside Layer3 Labs’ single-workflow and multi-workflow bands. The store platform is a separate fee: Shopify lists Basic at $29, Grow at $89 and Advanced at $359 a month paid yearly (pricing page, 5 December 2026).',
   },
   // Drivers and risk
   {
@@ -438,7 +438,7 @@ export const post: BlogPost = {
             'Ecommerce (order questions, returns, catalogue and order workflows)',
             '$20,000 to $80,000+ for a retail and ecommerce AI chatbot',
             <a key="s4" href={SRC.cmarix} {...ext}>CMARIX</a>,
-            'Shopify Basic $29, Grow $79, Advanced $299 a month paid yearly',
+            'Shopify Basic $29, Grow $89, Advanced $359 a month paid yearly',
           ],
         ]}
       />
@@ -485,7 +485,7 @@ export const post: BlogPost = {
           [<a key="p5" href={SRC.claude} {...ext}>Claude (Anthropic)</a>, 'Pro $17 a month billed annually or $20 monthly; Team $20 a seat billed annually or $25 monthly', 'Team premium seat $100 or $125. Enterprise $20 a seat a month plus usage, 20-seat minimum'],
           [<a key="p6" href={SRC.hubspot} {...ext}>HubSpot Sales Hub</a>, 'Free for up to 2 users; Professional from $90 to $100 a seat a month by billing option; Enterprise from $150', 'Required one-time onboarding: $1,500 Professional, $3,500 Enterprise. Extra HubSpot Credits $0.010 each'],
           [<a key="p7" href={SRC.salesCloud} {...ext}>Salesforce Sales Cloud</a>, 'Starter Suite $25, Pro Suite $100 a user a month; Core $195, Advanced $395, Max $550 billed annually', <span key="p7n"><a href={SRC.agentforce} {...ext}>Agentforce</a>: $2 per conversation, Flex Credits (credits used up per AI action) $500 per 100,000, add-ons from $150 a user a month (29 Nov 2026)</span>],
-          [<a key="p8" href={SRC.shopify} {...ext}>Shopify</a>, 'Basic $29, Grow $79, Advanced $299 a month paid yearly; Plus $2,300 a month on a three-year term', 'From Shopify’s US cost guide; the pricing page showed local currency to us'],
+          [<a key="p8" href="https://www.shopify.com/pricing" {...ext}>Shopify</a>, 'Basic $29, Grow $89, Advanced $359 a month paid yearly; Plus from $2,300 a month on a three-year term', 'From Shopify’s US pricing page (5 Dec 2026)'],
         ]}
       />
       <p>
@@ -689,6 +689,7 @@ export const post: BlogPost = {
         <li><a href={SRC.chatgptBusiness} {...ext}>OpenAI, ChatGPT Business overview</a>; <a href={SRC.claude} {...ext}>Claude pricing</a></li>
         <li><a href={SRC.hubspot} {...ext}>HubSpot Sales Hub pricing</a>; <a href={SRC.salesCloud} {...ext}>Salesforce Sales Cloud pricing</a>; <a href={SRC.agentforce} {...ext}>Agentforce pricing</a></li>
         <li><a href={SRC.shopify} {...ext}>Shopify, Ecommerce Website Cost: Full Guide for 2026</a></li>
+        <li><a href="https://www.shopify.com/pricing" {...ext}>Shopify, Pricing (US), checked 5 December 2026</a></li>
         <li><a href={SRC.nist} {...ext}>NIST, AI Risk Management Framework</a>; <a href={SRC.ico} {...ext}>ICO, Guidance on AI and data protection</a>; <a href={SRC.oaic} {...ext}>OAIC, Guidance on commercially available AI products</a></li>
         <li>Our own measurements: Google results and People Also Ask boxes for six US cost searches via DataForSEO on 21 October 2026, and answers from ChatGPT, Gemini, Claude, Perplexity and Google&apos;s AI answers on 18 October 2026</li>
       </ul>

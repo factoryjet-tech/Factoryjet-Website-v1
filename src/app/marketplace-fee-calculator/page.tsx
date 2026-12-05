@@ -102,7 +102,7 @@ const FAQ_ITEMS = [
     category: 'fees',
     question: 'Are there monthly recurring subscription fees on each marketplace?',
     answer:
-      'Amazon charges $39.99 a month for a Professional account, or $0.99 per item sold on the Individual plan. Walmart says it has no setup, monthly or hidden fees. Faire earns through commission on orders. Target Plus sets terms in its partner agreement. Your own Shopify store costs $29 to $299 a month on yearly billing, or $2,300 a month for Shopify Plus on a three-year term.',
+      'Amazon charges $39.99 a month for a Professional account, or $0.99 per item sold on the Individual plan. Walmart says it has no setup, monthly or hidden fees. Faire earns through commission on orders. Target Plus sets terms in its partner agreement. Your own Shopify store costs $29 to $359 a month on yearly billing, or $2,300 a month for Shopify Plus on a three-year term.',
   },
   {
     category: 'fees',

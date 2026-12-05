@@ -45,7 +45,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'How much does Shopify B2B cost?',
-    a: 'Shopify says B2B features are included at no extra cost on Basic, Grow, Advanced and Plus, so you pay the plan fee. Shopify’s US blog, updated 6 November 2026, lists Basic at $29, Grow at $79 and Advanced at $299 a month paid yearly, and Plus at $2,300 a month on a three-year term. Shopify also notes that B2B and retail orders can carry different variable platform fee rates.',
+    a: 'Shopify says B2B features are included at no extra cost on Basic, Grow, Advanced and Plus, so you pay the plan fee. Shopify’s US pricing page, checked on 5 December 2026, lists Basic at $29, Grow at $89 and Advanced at $359 a month paid yearly, and Plus from $2,300 a month on a three-year term. Shopify also notes that B2B and retail orders can carry different variable platform fee rates.',
   },
   {
     q: 'Which Shopify plans include B2B?',
@@ -184,7 +184,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Which Shopify plans include B2B, and what does Shopify B2B cost?</h2>
       <p className="mb-4">
-        Shopify B2B is included at no extra cost on Basic, Grow, Advanced and Shopify Plus, according to <a href="https://help.shopify.com/en/manual/b2b/getting-started/considerations" className={link} {...ext}>Shopify&rsquo;s B2B requirements page</a>. It is not available on Starter or Retail. Shopify&rsquo;s US blog, updated 6 November 2026, lists Basic at $29, Grow at $79 and Advanced at $299 a month paid yearly, and Shopify Plus at $2,300 a month on a three-year term. B2B and retail orders can carry different variable platform fee rates; Shopify Support quotes yours.
+        Shopify B2B is included at no extra cost on Basic, Grow, Advanced and Shopify Plus, according to <a href="https://help.shopify.com/en/manual/b2b/getting-started/considerations" className={link} {...ext}>Shopify&rsquo;s B2B requirements page</a>. It is not available on Starter or Retail. Shopify&rsquo;s US pricing page, checked on 5 December 2026, lists Basic at $29, Grow at $89 and Advanced at $359 a month paid yearly, and Shopify Plus from $2,300 a month on a three-year term. B2B and retail orders can carry different variable platform fee rates; Shopify Support quotes yours.
       </p>
       <p className="mb-4">
         So the real Shopify B2B pricing question is which plan your price lists need. Most Shopify B2B features are on every eligible plan; this table holds the differences that change a setup, from <a href="https://help.shopify.com/en/manual/b2b/getting-started/plan-features" className={link} {...ext}>Shopify&rsquo;s B2B features by plan</a>, read {READ_ON}.

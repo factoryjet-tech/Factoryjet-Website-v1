@@ -39,7 +39,7 @@ export const post: BlogPost = {
     'Clutch says most web design projects it reviewed cost under $10,000, and US firms bill $100 to $149 an hour (updated 21 Sep 2026).',
     'A WordPress freelancer runs $500 to $5,000 and a WordPress agency $3,000 to $100,000, per WebFX.',
     'Upkeep for a small business site runs $35 to $100 a month and $125 to $500 for a larger SMB site, per WebFX.',
-    'Shopify lists Basic at $29, Grow at $79 and Advanced at $299 a month, billed yearly.',
+    'Shopify lists Basic at $29, Grow at $89 and Advanced at $359 a month, billed yearly (pricing page, 5 December 2026).',
     'Get every quote itemized: page count, copy, images, revision rounds, hosting and what happens after launch.',
     'FactoryJet offers 7-day delivery for sites of 5 pages or fewer and quotes a fixed price in writing after a short scoping call.',
   ],
@@ -98,11 +98,11 @@ export const post: BlogPost = {
     },
     {
       q: 'How much does an ecommerce website cost for a small business in the USA?',
-      a: 'BigCommerce puts a small store on a ready-made theme at $1,000 to $5,000, a store with custom design and integrations at $5,000 to $25,000, and mid-market or enterprise builds at $25,000 to $250,000+. Shopify\'s own guide puts custom development at $2,000 to $20,000 or more. On top come platform fees: Shopify Basic is $29 a month, Grow $79 and Advanced $299, all billed yearly.',
+      a: 'BigCommerce puts a small store on a ready-made theme at $1,000 to $5,000, a store with custom design and integrations at $5,000 to $25,000, and mid-market or enterprise builds at $25,000 to $250,000+. Shopify\'s own guide puts custom development at $2,000 to $20,000 or more. On top come platform fees: Shopify Basic is $29 a month, Grow $89 and Advanced $359, all billed yearly.',
     },
     {
       q: 'How much does a Shopify store cost per month?',
-      a: 'Shopify\'s ecommerce cost guide, updated 3 September 2026, lists Basic at $29 a month, Grow at $79 and Advanced at $299, all paid yearly. Shopify Plus is $2,300 a month on a three-year term. Paid apps, a premium theme (Shopify lists prebuilt themes at $0 to $500) and payment processing fees come on top, so total the apps you plan to use before you compare plans.',
+      a: 'Shopify\'s US pricing page, checked on 5 December 2026, lists Basic at $29 a month, Grow at $89 and Advanced at $359, all paid yearly ($39, $105 and $399 paid monthly). Shopify Plus is $2,300 a month on a three-year term. Paid apps, a premium theme (Shopify lists prebuilt themes at $0 to $500) and payment processing fees come on top, so total the apps you plan to use before you compare plans.',
     },
     {
       q: 'How much does it cost to redesign a website?',
@@ -328,7 +328,7 @@ export const post: BlogPost = {
             <tr className="bg-[#FAFAF7]">
               <td className="border p-3 font-semibold">Custom design and integrations</td>
               <td className="border p-3">$5,000 to $25,000</td>
-              <td className="border p-3">Shopify Grow $79 or Advanced $299 a month, billed yearly</td>
+              <td className="border p-3">Shopify Grow $89 or Advanced $359 a month, billed yearly</td>
               <td className="border p-3"><a href={SRC.bigcommerce} {...ext}>BigCommerce</a>, <a href={SRC.shopify} {...ext}>Shopify</a></td>
             </tr>
             <tr className="bg-white">

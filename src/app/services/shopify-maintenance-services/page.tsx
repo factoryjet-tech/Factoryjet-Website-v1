@@ -333,7 +333,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     category: 'cost',
     question: 'How much does a Shopify store cost to run each month?',
     answer:
-      'Shopify lists its Basic, Grow and Advanced plans at $29, $79 and $299 a month billed yearly, and Shopify Plus at $2,300 a month on a three-year term, according to Shopify’s 2026 cost guide. Then add payment processing, third-party transaction fees if you use a provider other than Shopify Payments, app subscriptions, and developer time for upkeep. App subscriptions are the line that creeps up, so we review every app during onboarding.',
+      'Shopify lists its Basic, Grow and Advanced plans at $29, $89 and $359 a month billed yearly, and Shopify Plus from $2,300 a month on a three-year term, according to Shopify’s US pricing page on 5 December 2026. Then add payment processing, third-party transaction fees if you use a provider other than Shopify Payments, app subscriptions, and developer time for upkeep. App subscriptions are the line that creeps up, so we review every app during onboarding.',
   },
   {
     category: 'choosing',
