@@ -12,6 +12,11 @@ import type { BlogPost, FAQItem } from '../data.types';
  * ProductCrafters cost breakdown (dated 24 Feb 2026), Intercom Fin pricing, Salesforce Agentforce pricing.
  * Market ranges and vendor list prices only: no FactoryJet prices, and no running, hosting, model or maintenance
  * figures for a custom agent. The faqs array below is the single source for the visible FAQ and FAQPage JSON-LD.
+ * 5 Dec 2026 (batch 9): keyword and buyer-question pass against
+ * pipeline/research/data/content-program-2026-12 (US terms, saved buyer questions) and 90 days of Search Console.
+ * Added Zendesk list price (read 5 Dec 2026), Clutch US hourly range (MARKET-PRICE-RANGES-2026-09-30.md row 9) and
+ * chatbot and voice list figures quoted from our own ai-chatbot-cost-2026 and voice cost comparison posts.
+ * Upkeep wording follows the house rule: no running, hosting, maintenance or retainer figures for a custom agent.
  */
 
 const SRC = {
@@ -19,6 +24,8 @@ const SRC = {
   productcrafters: 'https://productcrafters.io/blog/how-much-does-it-cost-to-build-an-ai-agent/',
   fin: 'https://fin.ai/pricing',
   agentforce: 'https://www.salesforce.com/agentforce/pricing/',
+  zendesk: 'https://www.zendesk.com/pricing/',
+  clutch: 'https://clutch.co/developers/artificial-intelligence/pricing',
   gartner40: 'https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027',
 };
 
@@ -50,9 +57,57 @@ function Table({ head, rows }: { head: string[]; rows: React.ReactNode[][] }) {
   );
 }
 
+/* Build cost ladder: the Layer3 Labs rows from the market range table below, drawn on a $0 to $200,000 scale. */
+const LADDER: { label: string; range: string; from: number; to: number }[] = [
+  { label: 'Workflow discovery', range: '$2,000 to $5,000', from: 2000, to: 5000 },
+  { label: 'Single-workflow MVP', range: '$5,000 to $15,000', from: 5000, to: 15000 },
+  { label: 'Workflow on a legacy ERP', range: '$15,000 to $25,000', from: 15000, to: 25000 },
+  { label: 'Multi-workflow platform', range: '$25,000 to $75,000', from: 25000, to: 75000 },
+  { label: 'Enterprise AI system', range: '$50,000 to $200,000+', from: 50000, to: 200000 },
+];
+
+function CostLadder() {
+  return (
+    <figure className="bg-white border border-[#E7DED6] rounded-xl p-5 sm:p-6 mb-10 mx-0">
+      <figcaption>
+        <span className="block font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-1">
+          AI agent build cost ladder
+        </span>
+        <span className="block text-sm text-[#6E635A] mb-4">
+          One-time build cost, Layer3 Labs market ranges updated 15 November 2026. Not FactoryJet prices.
+        </span>
+      </figcaption>
+      <ul className="list-none pl-0 m-0 space-y-3">
+        {LADDER.map((r) => (
+          <li key={r.label} className="m-0 p-0">
+            <div className="flex flex-wrap justify-between gap-x-3 text-sm">
+              <span className="font-semibold text-[#14110F]">{r.label}</span>
+              <span className="font-fj-mono text-[#B23E13] whitespace-nowrap">{r.range}</span>
+            </div>
+            <div aria-hidden="true" className="relative h-2 mt-1.5 rounded-full bg-[#FFF8F5] border border-[#E7DED6]">
+              <span
+                className="absolute top-0 bottom-0 rounded-full bg-[#F05A28]"
+                style={{
+                  left: `${(r.from / 200000) * 100}%`,
+                  width: `max(6px, ${((r.to - r.from) / 200000) * 100}%)`,
+                }}
+              />
+            </div>
+          </li>
+        ))}
+      </ul>
+      <div aria-hidden="true" className="flex justify-between font-fj-mono text-[11px] text-[#6E635A] mt-2">
+        <span>$0</span>
+        <span>$100K</span>
+        <span>$200K+</span>
+      </div>
+    </figure>
+  );
+}
+
 const faqs: FAQItem[] = [
   {
-    q: 'How much does it cost to build an AI agent?',
+    q: 'How much does it cost to build a custom AI agent?',
     a: 'Published market ranges put a custom AI agent build at roughly $5,000 to $25,000 for a production MVP on one workflow and $50,000 to $200,000 or more for an enterprise system, per Layer3 Labs (updated 15 November 2026). ProductCrafters puts most mid-sized company projects at $15,000 to $100,000. Where yours lands depends on how many systems the agent connects to and how clean the data is.',
   },
   {
@@ -77,39 +132,55 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'What does AI implementation cost for a business?',
-    a: 'AI implementation costs for a business run from a $2,000 to $5,000 discovery engagement up to $50,000 to $200,000 or more for a multi-system enterprise deployment, according to the Layer3 Labs pricing guide updated 15 November 2026. The same guide notes quotes for the same project can differ by more than 400% between a freelancer and a large consultancy, so compare scope line by line.',
+    a: 'AI development cost and implementation cost for a business run from a $2,000 to $5,000 discovery engagement up to $50,000 to $200,000 or more for a multi-system enterprise deployment, according to the Layer3 Labs pricing guide updated 15 November 2026. The same guide notes quotes for the same project can differ by more than 400% between a freelancer and a large consultancy, so compare scope line by line.',
   },
   {
     q: 'Is an AI agent free?',
     a: 'No. Open-source frameworks such as LangChain are free to download, and several platforms offer a free tier for testing. What is never free is the work that makes an agent safe on real systems: connecting it through APIs, setting permissions, logging every action, testing it on your past cases and having a person review its escalations. That work is what the build price pays for.',
   },
   {
-    q: 'Does it cost money to have an AI agent?',
-    a: 'Yes, one way or another. You either rent an agent from a vendor and pay per result, such as $0.99 per Fin outcome at Intercom, or pay once to have one built and connected to your systems. A built agent also uses an AI model and hosting; at FactoryJet those accounts sit in your name and you pay the providers at cost.',
+    q: 'How much does it cost to have your own AI agent?',
+    a: 'Having your own AI agent built and connected to your systems costs about $5,000 to $25,000 for one workflow and $50,000 to $200,000 or more for an enterprise system, per Layer3 Labs (updated 15 November 2026). Renting one instead bills per result, such as $0.99 per Fin outcome at Intercom. For upkeep, FactoryJet quotes build and support as fixed prices in writing after scoping and keeps managing the servers, AI, APIs and maintenance.',
   },
   {
     q: 'How much does an AI agent cost per month?',
-    a: 'A rented agent is billed monthly by usage on the vendor list price. For example, 1,200 resolved Fin conversations at $0.99 each is $1,188 before seat prices or minimum commitments. A custom agent has no standard monthly fee: the AI model and hosting are billed by the providers on your own accounts, and support is a choice you make, not a fixed minimum.',
+    a: 'A rented agent is billed monthly by usage on the vendor list price. Intercom lists Fin at $0.99 per resolved conversation, before seat prices or minimum commitments. For a custom agent we publish no monthly figure: FactoryJet quotes build and support as fixed prices in writing after scoping and keeps managing the servers, AI, APIs and maintenance.',
+  },
+  {
+    q: 'What does it cost to maintain an AI agent each month?',
+    a: 'FactoryJet does not publish a monthly maintenance figure, because upkeep depends on which systems the agent connects to and how much work it handles. We quote build and support as fixed prices in writing after scoping, and our team keeps managing the servers, AI, APIs and maintenance, including re-testing the agent when a connected system changes. Whoever you hire, ask for the support price in writing before you sign.',
   },
   {
     q: 'How much does a ChatGPT agent cost?',
     a: 'OpenAI includes agent features in its ChatGPT subscription plans rather than selling agents one at a time, and the plan line-up changes often, so check OpenAI\'s pricing page on the day you budget. A ChatGPT subscription does not connect an agent to your helpdesk, ERP or CRM with your permissions. For that, the agent has to be built and connected to those systems.',
   },
   {
-    q: 'Can I build my own AI agent for free?',
-    a: 'You can prototype one cheaply. A developer can wire a model to one tool with an open-source framework in a few days. What costs money is turning that prototype into something safe to run on real orders or invoices: permissions, retries that never repeat an action, logs, an evaluation set and someone watching the escalations. That gap is most of any build budget.',
+    q: 'How much does it cost to build my own AI agent?',
+    a: 'A prototype is the quick part: a developer can wire a model to one tool with an open-source framework such as LangChain in a few days. The money goes on turning that prototype into something safe to run on real orders or invoices: permissions, retries that never repeat an action, logs, an evaluation set and someone watching the escalations. Layer3 Labs puts that production step at $5,000 to $15,000 for a single workflow with two or three system connections.',
   },
   {
     q: 'Are AI agents worth it?',
     a: 'An AI agent is worth it when it owns a queue you can count: at least a few hundred similar items a month, a rule a person could write down, and data the agent can reach. Gartner predicts over 40% of agentic AI projects will be canceled by the end of 2027 over cost, unclear value or weak risk controls, so prove the value on one queue first.',
   },
   {
-    q: 'How much does an AI chatbot cost compared with an AI agent?',
-    a: 'A chatbot costs less because it only answers questions and does not act on your systems, so there is no integration or permissions work to pay for. Layer3 Labs prices a simple workflow on standard SaaS tools at $5,000 to $8,000. Once the software must issue a refund, change an order or book a meeting, you are pricing an agent and the integration work that comes with it.',
+    q: 'How much does it cost to develop an AI chatbot compared with an AI agent?',
+    a: 'A chatbot costs less because it only answers questions and does not act on your systems. Layer3 Labs prices a simple workflow on standard SaaS tools at $5,000 to $8,000, and CMARIX puts an AI chatbot with one to three system connections at $30,000 to $80,000; our AI chatbot cost guide compares the full set. Once the software must issue a refund, change an order or book a meeting, you are pricing an agent and its integration work.',
   },
   {
     q: 'How much does an AI agent cost per hour?',
-    a: 'AI agents are not billed by the hour. A rented agent bills per result, such as $0.99 per Fin outcome or $0.10 per Agentforce action. A custom build is priced as a project. Where hourly rates do appear is the people building it: Layer3 Labs lists AI consultants from $75 an hour for freelancers to $500 an hour at enterprise consulting firms.',
+    a: 'AI agents themselves are not billed by the hour. A rented agent bills per result, such as $0.99 per Fin outcome or $0.10 per Agentforce action. A custom build is priced as a project. Where hourly rates do appear is the people building it: Layer3 Labs lists AI consultants from $75 an hour for freelancers to $500 an hour at enterprise consulting firms.',
+  },
+  {
+    q: 'How much does it cost to hire AI agent developers?',
+    a: 'Rates vary more by type of firm than by skill. Layer3 Labs lists AI consultants from $75 an hour for freelancers to $500 an hour at enterprise consulting firms, and the Clutch AI pricing guide (updated 21 September 2026) shows US AI development companies at $50 to $99 an hour. FactoryJet does not bill by the hour: it quotes a fixed price per phase in writing after scoping, paid in milestones.',
+  },
+  {
+    q: 'Is a no-code AI agent platform cheaper than hiring developers?',
+    a: 'To start, yes. A no-code builder such as Zapier or n8n can run a short workflow without a developer. Developers become the cheaper route once the agent has to act safely on your own systems: writing and testing the tools it calls, setting permissions, logging every action and making sure a retry never repeats a refund. Price the platform at your monthly volume against a one-time build for that queue, then pick the cheaper one.',
+  },
+  {
+    q: 'What does agentic AI cost?',
+    a: 'Agentic AI cost follows the same rule as any agent build: you pay for the systems it connects to, not the label. Layer3 Labs (updated 15 November 2026) puts a production MVP on one workflow at $5,000 to $25,000 and an enterprise system at $50,000 to $200,000 or more. The ProductCrafters 2026 breakdown spans $5,000 to more than $180,000 for one agent build. Gartner estimates only about 130 of the thousands of agentic AI vendors are real and calls the rest "agent washing".',
   },
   {
     q: 'Can a small or mid-sized business afford an AI agent?',
@@ -158,16 +229,18 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Sep 19, 2026',
-  dateModified: 'Nov 29, 2026',
+  dateModified: 'Dec 5, 2026',
   readTime: '16 min read',
   imageUrl: '/blog-images/what-is-an-ai-agent-cost-2026.webp',
   imageAlt:
     'A desk with a laptop showing a support ticket queue beside a printed integration diagram and a calculator, representing the cost of renting or building an AI agent',
   meta: {
-    title: 'How Much Does It Cost to Build an AI Agent? (2026)',
+    title: 'AI Agent Pricing 2026: Cost to Build an AI Agent | FactoryJet',
     description:
-      'AI agent cost in 2026 from published market ranges: $5,000 to $25,000 for a one-workflow MVP, $50,000 to $200,000+ for enterprise, plus rented agent prices.',
+      'How much does it cost to build an AI agent? 2026 market ranges: $5,000 to $25,000 for a one-workflow MVP, $50,000 to $200,000+ for an enterprise build.',
   },
+  quickAnswer:
+    'Building a custom AI agent costs roughly $5,000 to $25,000 for a production MVP on one workflow and $50,000 to $200,000 or more for a multi-system enterprise agent, per the Layer3 Labs pricing guide updated 15 November 2026. ProductCrafters puts most mid-sized company projects at $15,000 to $100,000. Integration and testing take most of the budget.',
   keyTakeaways: [
     'Market ranges, not quotes: Layer3 Labs (updated 15 Nov 2026) puts a production MVP workflow at $5,000 to $25,000 and an enterprise AI system at $50,000 to $200,000+.',
     'ProductCrafters puts AI agent implementation at $15,000 to $100,000 for most mid-sized companies, with integration the largest single phase.',
@@ -190,11 +263,13 @@ export const post: BlogPost = {
         </p>
       </div>
 
+      <CostLadder />
+
       <div className="bg-[#FAF8F5] border-l-4 border-[#B23E13] p-5 rounded-r-lg mb-10">
         <p className="text-sm text-[#1F2937] leading-relaxed mb-0">
           <strong>We design, build and support custom AI agents, so weigh this page with that in mind.</strong> The build
           ranges are other firms&apos; published market figures, not FactoryJet prices. Vendor prices and the market
-          ranges were read on the publishers&apos; own pages on 18 October 2026 and re-checked on 29 November 2026. Search figures are our own DataForSEO
+          ranges were read on the publishers&apos; own pages on 18 October 2026 and re-checked on 29 November 2026; the Zendesk price was read on 5 December 2026. Search figures are our own DataForSEO
           measurement for the US on 17 and 18 October 2026.
         </p>
       </div>
@@ -209,7 +284,7 @@ export const post: BlogPost = {
         thousands of agentic AI vendors are real, calling the rest &quot;agent washing&quot;.
       </p>
 
-      <h2 id="market-ranges">How much does it cost to build an AI agent? The published market ranges</h2>
+      <h2 id="market-ranges">Custom AI agent development cost: the published market ranges</h2>
       <p>
         Two development firms publish ranges detailed enough to use. Both sell builds, so read them as a seller&apos;s
         ranges rather than a quote. They agree on the shape: one workflow is a five-figure project, and the price climbs
@@ -234,7 +309,16 @@ export const post: BlogPost = {
         published estimates.
       </p>
 
-      <h3 id="phases">Where the money goes: the build phases</h3>
+      <h3 id="ai-system">How much does it cost to build an AI system with several workflows?</h3>
+      <p>
+        The price climbs with each workflow and system it joins. Layer3 Labs puts a multi-workflow platform, four to eight
+        connected workflows plus staff training, at $25,000 to $75,000, and an enterprise AI system with several systems,
+        enterprise sign-on and governance at $50,000 to $200,000 or more. ProductCrafters titles its 2026 breakdown
+        &quot;$5K to $180K+&quot; for AI agent development cost, which covers the same span from one small agent to a
+        large one.
+      </p>
+
+      <h3 id="phases">How much does AI agent development cost, phase by phase?</h3>
       <p>
         <a href={SRC.productcrafters} {...ext}>ProductCrafters</a> breaks a build into phases. The largest is not the AI
         model. It is plugging the agent into everything else.
@@ -253,7 +337,7 @@ export const post: BlogPost = {
         or invoices that arrive as phone photos, is a data project before it is an AI project.
       </p>
 
-      <h2 id="tiers">What pushes the cost of an AI agent up a tier</h2>
+      <h2 id="tiers">How much do AI agents cost? It depends on the tier</h2>
       <p>
         &quot;AI agent&quot; covers three different projects under one label, which is why the ranges are wide. Which
         tier yours lands in decides where in the range it sits.
@@ -281,14 +365,15 @@ export const post: BlogPost = {
         to score the agent&apos;s answers against them. Skipping it is how demos turn into incidents. The model choice
         rarely moves the price much. The systems, the data and the approval rules do. For a larger company that needs
         audit logs, approval steps and a security review, see our guide to{' '}
-        <a href="/blog/enterprise-ai-agent-cost-2026">enterprise AI agent cost</a> in 2026. For what agencies charge to automate a workflow, see our <a href="/blog/ai-automation-agency-cost-2026">AI automation agency cost guide</a>.
+        <a href="/blog/enterprise-ai-agent-cost-2026">enterprise AI agent development cost</a> in 2026. For what agencies charge to automate a workflow, see our <a href="/blog/ai-automation-agency-cost-2026">AI automation agency cost guide</a>.
       </p>
 
-      <h2 id="rent">How much does an AI agent cost to rent instead?</h2>
+      <h2 id="rent">AI agent pricing models: what a rented agent costs</h2>
       <p>
         You do not have to build at all. Helpdesk and CRM vendors rent agents by the result, which turns the cost into a
-        price per ticket you can hold up against a build quote. Both prices below were read on the vendors&apos; own
-        pricing pages on 18 October 2026 and re-checked on 29 November 2026.
+        price per ticket you can hold up against a build quote. The Intercom and Salesforce prices below were read on the
+        vendors&apos; own pricing pages on 18 October 2026 and re-checked on 29 November 2026; the Zendesk price was read
+        on 5 December 2026.
       </p>
       <ul className="list-disc pl-6 space-y-2 mb-6">
         <li>
@@ -302,6 +387,11 @@ export const post: BlogPost = {
           and a standard Agentforce action uses 20 credits, which is $0.10 an action. Voice actions use 30 credits. Salesforce
           also lists per-conversation and per-user options; check the page on the day you budget, because they change.
         </li>
+        <li>
+          <strong>Zendesk AI agent pricing:</strong> Zendesk includes AI agents in every Suite and Support plan and bills
+          per automated resolution, a customer request the AI agent resolved. <a href={SRC.zendesk} {...ext}>Pay-as-you-go
+          resolutions are listed at US$2.00 each</a> on the Zendesk pricing page (5 December 2026).
+        </li>
       </ul>
       <p>
         Say a rented agent fully resolves 1,200 tickets in a month. Fin&apos;s bill is 1,200 x $0.99 = $1,188 before
@@ -310,6 +400,15 @@ export const post: BlogPost = {
         or when per-result fees at your volume would pass the cost of a one-time build. Our{' '}
         <a href="/blog/agentforce-pricing-vs-custom-ai-agent-2026">Agentforce pricing vs a custom agent</a> guide works
         through that comparison for Salesforce shops.
+      </p>
+
+      <h3 id="voice-cost">How much does an AI voice agent cost per month?</h3>
+      <p>
+        Rented voice platforms bill by the minute on their list prices. Retell AI lists $0.07 to $0.31 a minute, and Vapi
+        lists $0.05 a minute for its platform with the models passed through at cost, both read on the vendors&apos; pages
+        on 21 October 2026. Your monthly bill is that rate times your call minutes, plus any platform fee. Our{' '}
+        <a href="/blog/ai-voice-agents-vs-human-answering-services-cost-comparison-2026">AI voice agents vs answering
+        services cost comparison</a> puts ten vendor price lists side by side.
       </p>
 
       <div className="bg-gray-50 border border-gray-200 p-6 rounded-lg my-8">
@@ -329,11 +428,18 @@ export const post: BlogPost = {
         </a>
       </div>
 
-      <h2 id="chatbot-cost">AI chatbot cost vs AI agent cost</h2>
+      <h2 id="chatbot-cost">AI chatbot development cost vs AI agent cost</h2>
       <p>
         A chatbot that answers questions from your help docs costs less than an agent for one
         reason: it does not act on your systems. No integration, no permissions work, no refund tool
-        to make safe. The difference is in the build.
+        to make safe. The difference is in the build. Clutch says a simple chatbot proof of concept often starts around
+        $10,000, and CMARIX puts an AI chatbot with one to three system connections at $30,000 to $80,000; our{' '}
+        <a href="/blog/ai-chatbot-cost-2026">AI chatbot cost guide</a> compares every published range.
+      </p>
+      <p>
+        A tool-using assistant sits between the two (it is the third row in the table further down). The cost to build an
+        AI assistant rises with every tool it may call, because each tool needs the same permissions, error handling and
+        tests as an agent&apos;s.
       </p>
       <p>
         If all you need is answers on your website, <a href="/services/ai-chatbot-development">a
@@ -656,6 +762,20 @@ export const post: BlogPost = {
         <li>
           <a href={SRC.agentforce} {...ext}>Salesforce, Agentforce pricing</a>, read 18 October 2026 and re-checked 29 November 2026: $500 per 100,000
           Flex Credits, 20 credits per standard action, 30 per voice action.
+        </li>
+        <li>
+          <a href={SRC.zendesk} {...ext}>Zendesk, pricing</a>, read 5 December 2026: AI agents included in every Suite and
+          Support plan, pay-as-you-go automated resolutions at US$2.00.
+        </li>
+        <li>
+          <a href={SRC.clutch} {...ext}>Clutch, AI development pricing guide</a>, updated 21 September 2026: US AI
+          development companies at $50 to $99 an hour.
+        </li>
+        <li>
+          Chatbot and voice figures: quoted from our own <a href="/blog/ai-chatbot-cost-2026">AI chatbot cost</a> guide
+          (Clutch, 11 October 2026; CMARIX, 2 September 2026) and{' '}
+          <a href="/blog/ai-voice-agents-vs-human-answering-services-cost-comparison-2026">voice agent cost comparison</a>{' '}
+          (vendor list prices read 21 October 2026), where each source is linked.
         </li>
         <li>
           <a href={SRC.gartner40} {...ext}>Gartner, 25 June 2025</a>: over 40% of agentic AI projects predicted to be

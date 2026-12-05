@@ -5,9 +5,10 @@ import type { BlogPost, FAQItem } from '../data.types';
 const SLUG = 'how-long-to-implement-an-ai-agent-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const IMG = `/images/blog/${SLUG}`;
-const TITLE = 'How Long Does It Take to Implement an AI Agent? Timelines From 11 Firms Compared (2026)';
+const TITLE = 'How Long Does It Take to Build an AI Agent? AI Agent Timelines From 11 Firms (2026)';
+const META_TITLE = 'How Long Does It Take to Build an AI Agent? | FactoryJet';
 const META_DESCRIPTION =
-  'A pilot AI agent takes 2 to 6 weeks and a production agent 6 to 12. We compared timelines from 11 firms by agent type, plus what slows a project down.';
+  'How long does it take to build an AI agent? A pilot takes 2 to 6 weeks and a production agent 6 to 12, per 11 firms, with timelines by agent type and stage.';
 
 // Every timeline below was read on the publisher's own page on 24 October 2026
 // and each quote was matched word for word against the live page text. Every
@@ -53,7 +54,7 @@ const GARTNER_AGENTIC_URL = 'https://www.gartner.com/en/newsroom/press-releases/
 const GARTNER_POC_URL = 'https://www.gartner.com/en/newsroom/press-releases/2024-07-29-gartner-predicts-30-percent-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025';
 const RAND_URL = 'https://www.rand.org/pubs/research_reports/RRA2680-1.html';
 const PRODUCTCRAFTERS_URL = 'https://productcrafters.io/blog/how-much-does-it-cost-to-build-an-ai-agent/';
-const PAGE_MODIFIED = '2026-10-31';
+const PAGE_MODIFIED = '2026-12-05';
 
 const FAQS: FAQItem[] = [
   {
@@ -69,8 +70,8 @@ const FAQS: FAQItem[] = [
     a: 'Between two and six weeks in the timelines we read. Braincuber says 2 weeks, Attract Group 2 to 4 weeks, Master of Code 30 days, Pedowitz 2 to 6 weeks and Anyreach 4 to 6 weeks for an enterprise proof of concept. A pilot proves the agent can do the job on real data. It is not yet safe to run unsupervised.',
   },
   {
-    q: 'How long does it take to put an AI agent into production?',
-    a: 'Six to twelve weeks is the most common published range for one production agent with its integrations: Pedowitz and Attract Group both say 6 to 12 weeks, and Braincuber 8 weeks for a production MVP. Klevere AI says 3 to 8 weeks for a small business’s first agent. Anyreach, which sells to enterprises, says 3 to 6 months.',
+    q: 'How quickly can a company build a production-ready AI agent?',
+    a: 'In 6 to 12 weeks, the most common published range for one production agent with its integrations: Pedowitz and Attract Group both say 6 to 12 weeks, and Braincuber 8 weeks for a production MVP. Klevere AI says 3 to 8 weeks for a small business’s first agent. Anyreach, which sells to enterprises, says 3 to 6 months.',
   },
   {
     q: 'How long does an enterprise AI agent rollout take?',
@@ -93,6 +94,18 @@ const FAQS: FAQItem[] = [
     a: 'WizeB puts a phone voice agent that answers and routes calls and books appointments at 6 to 10 weeks. Telephony setup and testing on real calls add the time. FactoryJet’s healthcare page says most practices go live with a phone agent in four to six weeks, with more time for large record systems such as Epic.',
   },
   {
+    q: 'How long does implementation of customer service AI agents usually take?',
+    a: 'WizeB puts a customer support or email agent at 6 to 10 weeks from kickoff to working unsupervised on most tickets. FactoryJet’s AI customer support agents page says most of its builds take 3 to 5 weeks to set up an AI customer service agent: a week of queue audit, two weeks of connectors, then shadow mode and a gradual rollout one ticket type at a time. Several systems or five or more ticket types push it to the long end.',
+  },
+  {
+    q: 'How long to set up AI sales?',
+    a: 'WizeB puts a sales or lead follow-up agent at 4 to 7 weeks. FactoryJet’s AI SDR page says a working AI SDR (sales development rep), connected to your lead sources, CRM, data tools and calendar, takes 3 to 4 weeks: week one maps your ideal customer and qualification rules, weeks two and three build the connections and email setup, and week four tests it on real past leads.',
+  },
+  {
+    q: 'Can a custom AI agent for document review and intake be live in 3 weeks?',
+    a: 'A pilot can, if the scope is one document type filed to one system. Layer3 Labs’ 2026 guide to US agency pricing, quoted on FactoryJet’s document intake page, puts a single-workflow build at two to four weeks, and FactoryJet’s own pilot figure is 2 to 4 weeks. Mixed packets, handwriting and several systems take longer. A sample of real documents and a test login in week one keep it on pace.',
+  },
+  {
     q: 'Is a ready-made AI agent faster than a custom one?',
     a: 'Yes, when your job matches what the product does. Moveworks, which sells a platform, says a custom agent can take several months while a platform with prebuilt connections can go live in a few weeks or days. The catch is fit: if your workflow or systems are not covered, the time saved goes into workarounds.',
   },
@@ -109,8 +122,8 @@ const FAQS: FAQItem[] = [
     a: 'A pilot shows the agent can do the job on real examples, usually with a person checking every result. A production agent adds the parts that make it safe to rely on: permissions, logging, approval steps for risky actions, monitoring and a way to roll back. That extra work is why published production figures, 6 to 12 weeks, run about twice the 2 to 6 weeks published for a pilot.',
   },
   {
-    q: 'How long does a proof of concept take before production?',
-    a: 'Published figures run 2 to 6 weeks. Gartner predicted that at least 30% of generative AI projects would be abandoned after proof of concept by the end of 2025, so plan the pilot to answer one question: does the agent do this job well enough on real data to justify the production work?',
+    q: 'What’s the typical timeline from AI agent pilot to production deployment?',
+    a: 'A pilot or proof of concept runs 2 to 6 weeks in published plans, and one production agent runs 6 to 12 weeks from kickoff. Braincuber, for example, times a pilot at 2 weeks and a production MVP at 8. Gartner predicted that at least 30% of generative AI projects would be abandoned after proof of concept by the end of 2025, so plan the pilot to answer one question: does the agent do this job well enough on real data to justify the production work?',
   },
   {
     q: 'What is an example of an AI agent implementation?',
@@ -141,8 +154,8 @@ const FAQS: FAQItem[] = [
     a: 'Time and price move together. ProductCrafters, an agent development firm, puts a simple agent at $15,000 to $30,000 over 4 to 6 weeks and a complex multi-agent build at $50,000 to $150,000 over 8 to 16 weeks (read 31 October 2026). FactoryJet does not publish its own prices. Ask any firm for a fixed price per phase, quoted in writing.',
   },
   {
-    q: 'How long does FactoryJet take to implement an AI agent?',
-    a: 'FactoryJet’s published figures: a pilot on one narrow workflow usually takes two to four weeks, and a production agent with permissions, logging, approvals and monitoring usually takes six to twelve weeks. Healthcare phone agents usually go live in four to six weeks. Timelines stretch when an agent touches several systems or has many edge cases.',
+    q: 'How long does it take an AI automation agency to get the first AI agent working in a business?',
+    a: 'Klevere AI, an agent development firm, says 3 to 8 weeks from signed proposal to go-live for a first agent. FactoryJet’s published figures: a pilot on one narrow workflow usually takes two to four weeks, and a production agent with permissions, logging, approvals and monitoring usually takes six to twelve weeks. Healthcare phone agents usually go live in four to six weeks. Timelines stretch when an agent touches several systems or has many edge cases.',
   },
   {
     q: 'Who should own an AI agent project inside the company?',
@@ -163,15 +176,17 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 24, 2026',
-  dateModified: 'Oct 31, 2026',
+  dateModified: 'Dec 5, 2026',
   readTime: '16 min read',
   imageUrl: `${IMG}/hero.webp`,
   imageAlt:
     'A woman with short grey hair in a rust blouse and a man with a red beard in a navy sweater stick coloured notes in columns on a long sheet of paper on an office wall',
   meta: {
-    title: 'How Long Does a Customer Service AI Agent Take? 2026',
+    title: META_TITLE,
     description: META_DESCRIPTION,
   },
+  quickAnswer:
+    'Building an AI agent takes 2 to 6 weeks for a pilot on one narrow job and 6 to 12 weeks for a production agent with permissions, logging and approvals, on timelines 11 agencies and vendors publish. Programs with many agents across many systems take 3 to 18 months. Slow access to your systems is the most common delay.',
   keyTakeaways: [
     'A pilot on one narrow job takes 2 to 6 weeks in the timelines we read. A production agent takes 6 to 12 weeks. Enterprise programs take 3 to 18 months.',
     'Every publisher we read sells what it is timing, so treat each figure as the seller’s own plan rather than a measured average.',
@@ -227,8 +242,29 @@ export const post: BlogPost = {
         A few terms in plain English. An <strong>AI agent</strong>{' '}is software that understands a request and takes an action in your systems, such as drafting an order. A <strong>pilot</strong>{' '}or <strong>proof of concept</strong>{' '}tests whether it can do one job on real data. <strong>Production</strong>{' '}means it runs every day on real work. A <strong>parallel run</strong>{' '}means the agent works alongside people, who approve its output, before it acts alone.
       </p>
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">AI agent implementation timelines, side by side</h2>
-      <p className="mb-4">Each row is copied from the publisher&rsquo;s own page, read on 24 October 2026.</p>
+      <figure className="fj-timeline-scale not-prose" aria-labelledby="fj-scale-caption">
+        <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-1">Published ranges, in weeks</p>
+        <p id="fj-scale-caption" className="text-gray-800 mb-4">How long one AI agent takes, from 11 firms&rsquo; published plans</p>
+        <ol className="fj-scale-rows">
+          {[
+            { label: 'Pilot on one narrow job', range: '2 to 6 weeks', from: 2, to: 6 },
+            { label: 'Production agent with approvals', range: '6 to 12 weeks', from: 6, to: 12 },
+            { label: 'Agent that moves money across systems (WizeB)', range: '10 to 16 weeks', from: 10, to: 16 },
+          ].map((r) => (
+            <li key={r.label} className="fj-scale-row">
+              <p className="fj-scale-label"><strong>{r.label}</strong><span>{r.range}</span></p>
+              <div className="fj-scale-track" aria-hidden="true">
+                <span className="fj-scale-bar" style={{ left: `${(r.from / 16) * 100}%`, width: `${((r.to - r.from) / 16) * 100}%` }} />
+              </div>
+            </li>
+          ))}
+        </ol>
+        <div className="fj-scale-axis" aria-hidden="true"><span>0</span><span>4</span><span>8</span><span>12</span><span>16 weeks</span></div>
+        <p className="text-sm text-gray-600 mt-4 mb-0">Programs with many agents across many systems run 3 to 18 months, past the end of this scale.</p>
+      </figure>
+
+      <h2 className="text-2xl font-bold mt-10 mb-4">AI agent implementation timeline: 11 firms side by side</h2>
+      <p className="mb-4">The table shows how long to implement AI agents at three scopes: a pilot, one production agent and a program of many agents. Each row is copied from the publisher&rsquo;s own page, read on 24 October 2026.</p>
       <p className="md:hidden text-xs text-gray-600 mb-2">Swipe sideways to see every column.</p>
       <div tabIndex={0} className="fj-timeline-table overflow-x-auto mb-4 not-prose" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
         <table className="w-full border-collapse text-sm" style={{ minWidth: '640px' }}>
@@ -256,7 +292,7 @@ export const post: BlogPost = {
         <strong>How to read this.</strong>{' '}Pilot figures cluster at 2 to 6 weeks. Production figures for one agent cluster at 6 to 12 weeks, with Klevere AI lower for small businesses and Anyreach higher for enterprises. The long tail, 12 to 18 months, is for many agents across many systems. Glean&rsquo;s row measures time to a positive return, not build time.
       </p>
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">How long it takes to build each type of AI agent</h2>
+      <h2 className="text-2xl font-bold mt-10 mb-4">How long does AI agent development take for each type of agent?</h2>
       <p className="mb-4">
         Building an AI agent takes 3 to 16 weeks from kickoff to unsupervised work, depending on the job it does, per WizeB.{' '}
         <a href={WIZEB_URL} className={link} rel="noopener" target="_blank">WizeB&rsquo;s timeline page</a>, dated 16 October 2026, is the only one we read that breaks the time down by the kind of agent. Its figures run from kickoff to the agent working unsupervised on most of the volume.
@@ -282,6 +318,10 @@ export const post: BlogPost = {
       <p className="mb-6">
         The pattern follows risk. An agent that only answers questions from your documents can be wrong cheaply. An agent that writes orders, issues refunds or moves money needs approval steps, logging and a rollback plan before anyone lets it act, and that is where the extra weeks go.
       </p>
+      <h3 className="text-xl font-bold mt-8 mb-3">Customer service, sales and document intake agents</h3>
+      <p className="mb-6">
+        FactoryJet&rsquo;s own service pages give shorter figures for single-system builds. Most <a href="/services/ai-customer-support-agents" className={link}>AI customer support agent</a>{' '}builds take 3 to 5 weeks, from queue audit to live tickets. A working <a href="/services/ai-sdr" className={link}>AI SDR</a>{' '}(an agent that researches and follows up with sales leads) takes 3 to 4 weeks. For <a href="/services/document-intake-ai-agents" className={link}>document intake agents</a>, Layer3 Labs&rsquo; 2026 guide to US agency pricing puts a single-workflow build at two to four weeks. More systems and more ticket or document types push each one longer.
+      </p>
 
       <figure className="my-8 not-prose">
         <picture className="fj-timeline-picture">
@@ -292,7 +332,7 @@ export const post: BlogPost = {
         <figcaption className="text-sm text-gray-600 mt-2">A pilot answers one question: does the agent do this job well enough on real data? Everything after that is making it safe to rely on.</figcaption>
       </figure>
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">The stages of an AI agent implementation, week by week</h2>
+      <h2 className="text-2xl font-bold mt-10 mb-4">From AI agent pilot to production deployment, week by week</h2>
       <p className="mb-4">
         <a href={KLEVERE_URL} className={link} rel="noopener" target="_blank">Klevere AI</a>{' '}publishes the most detailed phase plan we read, for a small or mid-sized business&rsquo;s first agent. We use its timings and add what each stage produces.
       </p>

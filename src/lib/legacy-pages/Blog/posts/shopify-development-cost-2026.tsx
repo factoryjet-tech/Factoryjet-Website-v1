@@ -5,29 +5,31 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 export const post: BlogPost = {
   id: '227',
   slug: 'shopify-development-cost-2026',
-  title: 'Shopify Development Cost in 2026: What a Store Really Costs',
+  title: 'Shopify Development Cost in 2026: What a Store, an App or a Shopify Expert Costs',
   excerpt:
     "Short answer: a DIY Shopify store costs $468 to $1,068 in year one. A professional setup on a ready-made theme costs about $1,000 to $5,000, and custom design with integrations $5,000 to $25,000 (BigCommerce). CartCoders puts a full custom build at $8,000 to $35,000, and Shopify Plus builds at $40,000 or more. Ranges come from Shopify's own pricing and published 2026 agency data.",
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Jun 7, 2026',
-  dateModified: 'Nov 29, 2026',
-  readTime: '11 min read',
+  dateModified: 'Dec 5, 2026',
+  readTime: '12 min read',
   imageUrl: '/blog-images/shopify-development-cost-2026.webp',
   imageAlt:
     'Shopify development cost breakdown chart showing pricing tiers from DIY to enterprise for 2026',
   meta: {
-    title: 'Shopify Development Cost 2026: Real Numbers | FactoryJet',
+    title: 'Shopify Development Cost 2026: Developer Rates | FactoryJet',
     description:
-      'Shopify development cost 2026: $468 to $1,068 DIY, $1,000 to $5,000 for a pro theme setup, $5,000 to $25,000 custom, $40K+ for Plus. Sourced ranges.',
+      'Shopify development cost in 2026: $1,000 to $5,000 for a theme setup, $8,000 to $35,000 custom, $120 to $200 an hour for US developers. Named sources.',
   },
+  quickAnswer:
+    "Shopify development costs about $1,000 to $5,000 for a professional setup on a ready-made theme and $5,000 to $25,000 for custom design with integrations, according to BigCommerce. CartCoders puts a full custom build at $8,000 to $35,000 and US Shopify developers at $120 to $200 an hour. Shopify's monthly plan fee comes on top.",
   keyTakeaways: [
-    'A DIY store with a free theme costs $468–$1,068 in Year 1. A professional setup on a ready-made theme costs $1,000–$5,000 and custom design with integrations $5,000–$25,000 (BigCommerce), plus $39–$105/month.',
+    'A DIY store with a free theme costs $468 to $1,068 in Year 1. A professional setup on a ready-made theme costs $1,000 to $5,000 and custom design with integrations $5,000 to $25,000 (BigCommerce), plus $39 to $105/month.',
     'Shopify has four cost buckets: platform fee (ongoing), theme (one-time), development/setup (one-time), and apps (ongoing). Most owners budget only for platform fees and get surprised by the other three.',
-    'US/Canadian agency rates run $120–$200/hour. Mid-level developers run $45–$90/hour. For a contained task, the freelancer makes sense. For a full store build with integrations, agency delivery is more predictable.',
-    'Content ready at kickoff (photography, copy, brand assets) cuts developer setup time by 30–50%. That is real money when developers bill hourly.',
-    'Shopify Plus development costs $40,000–$120,000+ on top of the $2,300/month plan. It makes financial sense when annual revenue is above $1 million.',
-    'Headless Shopify (custom Next.js/React frontend) costs $60,000–$200,000+. The math works at $500,000+ annual revenue when performance and design flexibility justify the investment.',
+    'US/Canadian agency rates run $120 to $200/hour. Mid-level developers run $45 to $90/hour. For a contained task, the freelancer makes sense. For a full store build with integrations, agency delivery is more predictable.',
+    'Content ready at kickoff (photography, copy, brand assets) cuts developer setup time by 30 to 50%. That is real money when developers bill hourly.',
+    'Shopify Plus development costs $40,000 to $120,000+ on top of the $2,300/month plan. It makes financial sense when annual revenue is above $1 million.',
+    'Headless Shopify (custom Next.js/React frontend) costs $60,000 to $200,000+. The math works at $500,000+ annual revenue when performance and design flexibility justify the investment.',
   ],
   faqs: [
     {
@@ -47,12 +49,12 @@ export const post: BlogPost = {
       a: "A small store on a ready-made theme (homepage, product page, collection page, about, contact) costs about $1,000 to $5,000 to have set up professionally, according to BigCommerce's ecommerce cost guide. The spread depends on how many products you load and how much the theme is changed. On timing, FactoryJet gives stores of up to 5 pages 7-day delivery.",
     },
     {
-      q: 'What does a custom Shopify theme cost?',
+      q: 'How much does a custom Shopify theme cost?',
       a: 'A fully custom Shopify theme built from scratch costs $3,000 to $15,000 one-time. Theme customization of an existing paid theme costs $1,500 to $8,000 depending on scope. Source: Ogresto, June 2026.',
     },
     {
-      q: 'How much does Shopify app development cost?',
-      a: 'Building a custom Shopify app runs $5,000 to $35,000+ depending on complexity. Simple checkout extensions cost $2,000 to $7,000. Complex custom apps with their own admin UI and third-party API integrations run $15,000 to $35,000+.',
+      q: 'How much does it cost to build a Shopify app?',
+      a: 'Shopify app development cost for a custom app runs $5,000 to $35,000+ depending on complexity. Simple checkout extensions cost $2,000 to $7,000. Complex custom apps with their own admin UI and third-party API integrations run $15,000 to $35,000+. Shopify app development pricing moves most with the number of outside systems the app has to call.',
     },
     {
       q: 'What does WooCommerce to Shopify migration cost?',
@@ -68,7 +70,7 @@ export const post: BlogPost = {
     },
     {
       q: 'How much does a dedicated Shopify developer cost per month?',
-      a: 'A dedicated Shopify developer working full-time costs $3,000 to $6,000/month for remote talent outside the US and $7,000 to $12,000/month for US or European developers. This model suits growing brands with a continuous stream of development work. Source: CartCoders, March 2026.',
+      a: 'A dedicated Shopify developer working full-time costs $3,000 to $6,000/month for developers based outside the US and $7,000 to $12,000/month for US or European developers. This model suits growing brands with a continuous stream of development work. Source: CartCoders, March 2026.',
     },
     {
       q: 'Can I build a Shopify store myself?',
@@ -107,12 +109,8 @@ export const post: BlogPost = {
       a: "Headless Shopify means building a completely custom frontend (typically in Next.js or React) that connects to Shopify's commerce backend via API. The store looks and performs however you design it. Cost range: $60,000 to $200,000+. It makes sense at $500,000+ annual revenue when performance and design flexibility justify the investment. Source: CartCoders, March 2026.",
     },
     {
-      q: 'How do I know if I need Shopify Plus?',
-      a: "Around $1 million a year in revenue is where Plus features start to matter: custom checkout logic, B2B alongside DTC, or more than one store. That is not where the fee pays for itself. On card fees alone the break-even against Advanced sits near $760,000 a month in online card sales. Below that, the $2,300/month plan is justified only when Plus features earn more than the upgrade costs.",
-    },
-    {
-      q: 'How much does it cost to hire a Shopify developer?',
-      a: "In the US and Canada, Shopify developers typically charge $120 to $200 an hour, according to CartCoders' 2026 rate guide. A small fix may take a few hours. A full custom store build runs $8,000 to $35,000 on the same source. Ask for a fixed price per phase so the hours cannot run on without a ceiling.",
+      q: 'How much does it cost to hire a Shopify expert?',
+      a: "In the US and Canada, Shopify experts and developers typically charge $120 to $200 an hour, according to CartCoders' 2026 rate guide, and mid-level developers $45 to $90 an hour. A small fix may take a few hours. A full custom store build runs $8,000 to $35,000 on the same source. Ask for a fixed price per phase so the hours cannot run on without a ceiling.",
     },
     {
       q: 'How much does it cost to have someone set up a Shopify store?',
@@ -124,23 +122,39 @@ export const post: BlogPost = {
     },
     {
       q: 'Is Shopify Plus worth it?',
-      a: "On card fees alone, Plus pays for itself against Advanced at about $760,000 a month in online standard card sales, based on Shopify's published US rates. Below that, buy Plus for features you will use: full checkout customization, unlimited B2B catalogs, up to 10x API limits on select APIs for heavy ERP sync, unlimited staff accounts or expansion stores. Our Shopify Plus cost guide shows the full sum.",
+      a: "On card fees alone, Plus pays for itself against Advanced at about $760,000 a month in online standard card sales, based on Shopify's published US rates. Plus features start to matter at around $1 million a year in revenue: custom checkout logic, B2B alongside DTC, or more than one store. Below the break-even, buy Plus for features you will use: full checkout customization, unlimited B2B catalogs, up to 10x API limits on select APIs for heavy ERP sync, unlimited staff accounts or expansion stores. Our Shopify Plus cost guide shows the full sum.",
     },
     {
       q: 'Does Shopify include hosting?',
       a: "Yes. All Shopify plans include secure hosting, SSL certificates, and unlimited bandwidth. You don't pay separately for hosting. This is one of the real advantages of Shopify over self-hosted platforms like WooCommerce, where hosting costs add $5 to $200+/month depending on traffic.",
     },
+    {
+      q: 'How much should I budget for apps, themes, and development when launching a Shopify store?',
+      a: "Budget four lines. The Shopify plan costs $29 to $105 a month on Basic or Grow. A paid theme from the Shopify Theme Store costs $0 to $200 one-time. A professional setup on a ready-made theme costs about $1,000 to $5,000, according to BigCommerce. A basic app stack for reviews, email and upsells runs $50 to $250 a month. Added up, Year 1 for an agency basic setup lands at $2,068 to $7,400.",
+    },
+    {
+      q: 'How much does it cost to hire a Shopify store designer?',
+      a: "A fully original store design adds $2,000 to $8,000 for the design work alone, before any development. Turning that design into a fully custom Shopify theme costs $3,000 to $15,000 one-time, and customizing an existing paid theme costs $1,500 to $8,000 (Ogresto, June 2026). For small template changes, a mid-level freelancer at $45 to $90 an hour, per CartCoders, is usually enough.",
+    },
+    {
+      q: 'How much does a Shopify Plus migration cost?',
+      a: "A Shopify Plus migration runs from $15,000 to $40,000 for a mid-market WooCommerce store to $200,000 to $500,000 or more for an enterprise Salesforce Commerce Cloud store, on the Elogic Commerce index (updated 3 November 2026). Magento and Adobe Commerce have the widest spread. The Plus plan fee of $2,300 a month on a three-year term comes on top. Our Shopify Plus migration cost guide breaks it down by platform.",
+    },
+    {
+      q: 'How much does it cost to integrate Shopify with an ERP like NetSuite or SAP Business One?',
+      a: "Pre-built connector apps cost about $199 to $600 a month, according to Eightx, or $100 to $500 a month for SAP Business One connectors, according to OneCart. iPaaS platforms such as Celigo cost $800 to $1,800 a month plus $15,000 to $50,000 to implement, per Eightx. Custom middleware runs $10,000 to $50,000 or more for a first build, per OneCart. Our Shopify ERP integration cost guide splits the cost by ERP.",
+    },
   ],
   content: (
     <>
       <p className="text-sm text-gray-500 mb-6">
-        By Bhavesh Barot | Published June 7, 2026 | Updated November 29, 2026 | 11 min read
+        By Bhavesh Barot | Published June 7, 2026 | Updated December 5, 2026 | 12 min read
       </p>
 
       <div className="bg-[#FFF3EE] border-l-4 border-[#F05A28] p-5 rounded-r-xl mb-8">
-        <p className="font-semibold text-gray-900 mb-2">Quick Answer</p>
+        <p className="font-semibold text-gray-900 mb-2">Cost ranges at a glance</p>
         <p className="text-gray-700">
-          Shopify development costs $0 to $200,000+ depending on scope. A DIY store with a free
+          Shopify development cost runs from $0 to $200,000+ depending on scope. A DIY store with a free
           theme runs $468 to $1,068 in Year 1. A professional setup on a ready-made theme costs
           about $1,000 to $5,000, and custom design with integrations $5,000 to $25,000, according
           to BigCommerce&apos;s ecommerce cost guide. Add $39 to $105 a month for the platform. Enterprise
@@ -182,8 +196,9 @@ export const post: BlogPost = {
         $100,000&rdquo; tells you nothing about what you actually need to budget.
       </p>
       <p className="mb-8">
-        FactoryJet has served 500+ businesses across web, commerce and AI work, and Shopify builds
-        are a big part of that.<ClutchRatingLink prefix=" " />. Here are the real numbers, organized
+        FactoryJet is a Shopify development company and registered Shopify Partner. Across web,
+        commerce and AI work it has delivered 500+ projects since 2014, 97% of them on time or
+        early.<ClutchRatingLink prefix=" " />. Here are the real numbers, organized
         by what you&apos;re actually buying, checked against Shopify&apos;s own pricing and
         published 2026 market data.
       </p>
@@ -191,7 +206,7 @@ export const post: BlogPost = {
       <hr className="my-8 border-gray-200" />
 
       <h2 className="text-2xl font-bold mt-8 mb-4">
-        The Short Answer: What Shopify Development Actually Costs
+        How much does it cost to build a Shopify website? The short answer
       </h2>
       <p className="mb-4">
         Before getting into the breakdown, here&apos;s the honest answer most agencies won&apos;t
@@ -228,9 +243,54 @@ export const post: BlogPost = {
         buckets apply to you.
       </p>
 
+      <div className="not-prose my-8 rounded-2xl border border-[#E5DFD7] bg-white p-5 md:p-6">
+        <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#B23E13] mb-1">
+          Shopify cost ladder, 2026
+        </p>
+        <p className="text-sm text-slate-600 mb-5">
+          Market ranges from the sources named in this guide. Every row is a one-time build cost
+          except the first, which is a year of plan fees. The bars use a log scale so a $1,000 job
+          and a $200,000 job fit on one line.
+        </p>
+        <ul className="space-y-4">
+          {[
+            { label: 'DIY store, Year 1 plan fees', range: '$468 to $1,068', src: 'Shopify', l: 6.6, w: 12.3 },
+            { label: 'Professional setup on a ready-made theme', range: '$1,000 to $5,000', src: 'BigCommerce', l: 17.9, w: 23.9 },
+            { label: 'Custom design with integrations', range: '$5,000 to $25,000', src: 'BigCommerce', l: 41.8, w: 24.0 },
+            { label: 'Full custom store build', range: '$8,000 to $35,000', src: 'CartCoders', l: 48.8, w: 22.0 },
+            { label: 'Shopify Plus build', range: '$40,000 to $120,000+', src: 'CartCoders', l: 72.8, w: 16.3 },
+            { label: 'Headless Shopify build', range: '$60,000 to $200,000+', src: 'CartCoders', l: 78.8, w: 17.9 },
+          ].map((row) => (
+            <li key={row.label}>
+              <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5 mb-1.5">
+                <span className="text-sm font-semibold text-slate-900">{row.label}</span>
+                <span className="text-sm text-slate-700">
+                  {row.range}{' '}
+                  <span className="font-mono text-[11px] uppercase tracking-wide text-slate-500">
+                    {row.src}
+                  </span>
+                </span>
+              </div>
+              <div aria-hidden="true" className="relative h-2 rounded-full bg-[#F1EDE7]">
+                <div
+                  className="absolute top-0 h-2 rounded-full bg-[#F05A28]"
+                  style={{ left: `${row.l}%`, width: `${row.w}%` }}
+                />
+              </div>
+            </li>
+          ))}
+        </ul>
+        <div aria-hidden="true" className="mt-3 flex justify-between font-mono text-[11px] text-slate-500">
+          <span>$300</span>
+          <span>$3K</span>
+          <span>$30K</span>
+          <span>$250K</span>
+        </div>
+      </div>
+
       <hr className="my-8 border-gray-200" />
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">What a Shopify build costs by project size</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">Shopify store development cost by project size</h2>
       <p className="mb-4">
         Most quotes fall into one of four project sizes. The cost column is a market range from a
         named source, never a FactoryJet price. The timeline column is how long FactoryJet takes to
@@ -361,10 +421,10 @@ export const post: BlogPost = {
         platform fee and get surprised by the other three.
       </p>
 
-      <h3 className="text-xl font-bold mt-6 mb-3">1. Platform Fees (Ongoing)</h3>
+      <h3 className="text-xl font-bold mt-6 mb-3">1. Platform fees: Shopify pricing plans per month</h3>
       <p className="mb-4">
-        This is what you pay Shopify every month regardless of who builds your store. US
-        prices checked on November 29, 2026 on{' '}
+        This is the Shopify monthly cost you pay regardless of who builds your store, and it is
+        what most people mean when they ask how much does Shopify cost. US prices checked on November 29, 2026 on{' '}
         <a
           href="https://www.shopify.com/pricing"
           target="_blank"
@@ -414,11 +474,14 @@ export const post: BlogPost = {
         </table>
       </div>
       <p className="mb-8">
-        Most new stores start on Basic. The Grow plan makes sense when your monthly revenue is above
+        On the three standard plans, the answer to how much is Shopify per month is $29 to $399,
+        depending on the plan and whether you pay yearly. Transaction fees Shopify charges (the last column) apply
+        only when you use a payment provider other than Shopify Payments. For most new stores, Shopify
+        cost per month is the Basic fee: $29 billed yearly or $39 billed monthly. The Grow plan makes sense when your monthly revenue is above
         $5,000 to $10,000 and the reduced transaction fee pays for the plan upgrade.
       </p>
 
-      <h3 className="text-xl font-bold mt-6 mb-3">2. Theme Cost (One-Time)</h3>
+      <h3 className="text-xl font-bold mt-6 mb-3">2. Theme cost (one-time)</h3>
       <p className="mb-4">
         Your theme is a one-time purchase that determines how your store looks and what layout
         options you have. Three tiers:
@@ -433,13 +496,19 @@ export const post: BlogPost = {
           official pricing. Independent niche-specific themes run a similar range.
         </li>
         <li>
-          <strong>Custom-designed theme from scratch:</strong> $3,000 to $15,000. Only justified
+          <strong>Custom-designed theme from scratch:</strong> $3,000 to $15,000. Shopify custom
+          theme development service pricing sits in that band on Ogresto&apos;s June 2026 figures,
+          and our{' '}
+          <a href="/services/shopify-theme-development" className="text-[#B23E13] hover:underline">
+            Shopify theme development
+          </a>{' '}
+          page covers that job. Only justified
           when your brand has requirements no existing theme can meet, such as complex product
           configurators or heavily branded visual identity.
         </li>
       </ul>
 
-      <h3 className="text-xl font-bold mt-6 mb-3">3. Development and Setup Cost (One-Time)</h3>
+      <h3 className="text-xl font-bold mt-6 mb-3">3. Shopify website development cost (one-time)</h3>
       <p className="mb-4">
         This is where the range widens and where most guides fail. The breakdown by project type:
       </p>
@@ -485,7 +554,7 @@ export const post: BlogPost = {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-[#B23E13] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#9A3510] transition-colors shadow-sm"
           >
-            Schedule 30-Min Shopify Scoping →
+            Schedule 30-Min Shopify Scoping
           </a>
           <a
             href="/services/shopify-development"
@@ -496,7 +565,7 @@ export const post: BlogPost = {
         </div>
       </div>
 
-      <h3 className="text-xl font-bold mt-6 mb-3">4. Apps and Ongoing Costs (Monthly)</h3>
+      <h3 className="text-xl font-bold mt-6 mb-3">4. Shopify app pricing and ongoing costs (monthly)</h3>
       <p className="mb-4">
         This is the category that surprises most store owners after launch. Some common apps and
         what they cost:
@@ -547,9 +616,13 @@ export const post: BlogPost = {
 
       <hr className="my-8 border-gray-200" />
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">Year 1 Total Cost by Store Type</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">
+        Realistic total cost to build a new Shopify website in Year 1
+      </h2>
       <p className="mb-4">
-        This is the table no agency puts on their website. Based on verified 2026 market data:
+        For a small ecommerce business that pays an agency for a basic setup, Year 1 lands at $2,068
+        to $7,400 on the table below. Each row adds the one-time build to 12 months of platform and
+        app fees, based on 2026 market data:
       </p>
       <div className="overflow-x-auto mb-4">
         <table className="min-w-full border-collapse border border-gray-300 text-sm">
@@ -649,13 +722,23 @@ export const post: BlogPost = {
           . All sources updated Q1/Q2 2026.
         </em>
       </p>
+      <p className="mb-8">
+        This table counts build cost. For what a finished store costs to own and run, our guide{' '}
+        <a href="/blog/shopify-website-cost" className="text-[#B23E13] hover:underline">
+          How much does a Shopify website cost in 2026
+        </a>{' '}
+        covers plan fees, apps and upkeep line by line.
+      </p>
 
       <hr className="my-8 border-gray-200" />
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">What Shopify Developers Actually Charge</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">
+        How much do Shopify developers charge? Hourly rates in 2026
+      </h2>
       <p className="mb-4">
-        If you&apos;re hiring a developer or agency directly, here are current 2026 hourly rates by
-        experience level, sourced from{' '}
+        Shopify developer cost starts with the hourly rate. The Shopify developer hourly rate
+        depends on experience and on whether you hire a freelancer or an agency. Current 2026 rates,
+        sourced from{' '}
         <a
           href="https://cartcoders.com/blog/shopify-development/shopify-developer-cost-hourly-rate-project-pricing/"
           target="_blank"
@@ -699,11 +782,32 @@ export const post: BlogPost = {
         </table>
       </div>
       <p className="mb-8">
-        US and Canadian agencies typically bill $120 to $200/hour. UK and Western European firms run
-        $90 to $160/hour. The quality gap between a $45/hour mid-level developer and a $140/hour
+        US and Canadian agencies typically bill $120 to $200/hour. The quality gap between a $45/hour mid-level developer and a $140/hour
         agency is real: agencies include project management, QA, and structured delivery. For a
         contained task like a homepage section update, the freelancer makes sense. For a full store
         build or integration project, the agency model produces more predictable outcomes.
+      </p>
+
+      <h3 className="text-xl font-bold mt-6 mb-3">
+        How much does it cost to hire a Shopify expert?
+      </h3>
+      <p className="mb-4">
+        Multiply the rate by the hours. A freelance Shopify developer at the mid-level rate of $45
+        to $90 an hour suits one contained fix. To hire a dedicated Shopify developer full time,
+        CartCoders puts US or European talent at $7,000 to $12,000 a month. A full custom store
+        build from an agency runs $8,000 to $35,000 on the same source. A Shopify app developer is
+        priced by project: custom apps run $5,000 to $35,000+ on the figures in the FAQ below.
+      </p>
+      <p className="mb-4">
+        Shopify web designer cost is a separate line: an original design made before development
+        starts adds $2,000 to $8,000 (see what drives cost up, below).
+      </p>
+      <p className="mb-8">
+        If you want to{' '}
+        <a href="/services/shopify-development" className="text-[#B23E13] hover:underline">
+          hire a Shopify developer for a whole store
+        </a>
+        , ask for a fixed price per phase in writing. FactoryJet quotes that way, paid in milestones.
       </p>
 
       <hr className="my-8 border-gray-200" />
@@ -739,7 +843,7 @@ export const post: BlogPost = {
       <div className="bg-gray-50 border border-gray-200 p-6 rounded-lg mb-8">
         <h3 className="text-lg font-bold mb-3">Want a real number for your build?</h3>
         <p className="mb-4">Every quote above is a range because scope is what moves the price. FactoryJet scopes Shopify builds on a short call and puts the figure in writing before any work starts, so you are comparing like for like rather than guessing.</p>
-        <a href="/services/shopify-development" className="inline-block bg-[#B23E13] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#9A3510] transition-colors">See Shopify development &rarr;</a>
+        <a href="/services/shopify-development" className="inline-block bg-[#B23E13] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#9A3510] transition-colors">See Shopify development</a>
       </div>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">What Drives Cost Down</h2>
@@ -788,11 +892,9 @@ export const post: BlogPost = {
         weeks.
       </p>
       <p className="mb-4">
-        UK businesses planning a Shopify build go through the same scoping conversation. Visit{' '}
-        <a href="/uk/ecommerce-development" className="text-[#B23E13] hover:underline">
-          our UK ecommerce development service
-        </a>{' '}
-        to see how we structure builds and timelines for that market.
+        Every quote is a fixed price per phase, in writing, paid in milestones. You see a working
+        draft on your own data before you sign, you own the code and every account, and the same
+        team supports the store after launch.
       </p>
       <p className="mb-8">
         If you&apos;re evaluating Shopify for your business or want a scope estimate for your
@@ -814,8 +916,8 @@ export const post: BlogPost = {
         What to Ask Any Shopify Developer Before Hiring
       </h2>
       <p className="mb-4">
-        <strong>Do you charge fixed price or hourly?</strong> Hourly with no ceiling is a financial
-        risk. Fixed-price projects give you budget certainty.
+        <strong>Do you charge fixed price or hourly?</strong> Shopify developer pricing comes in
+        those two forms. Hourly with no ceiling is a financial risk. Fixed-price projects give you budget certainty.
       </p>
       <p className="mb-4">
         <strong>Who owns the code after delivery?</strong> You should own everything. Some agencies
@@ -869,7 +971,15 @@ export const post: BlogPost = {
       </p>
       <p className="mb-8">
         <strong>Platform migration:</strong> If you&apos;re moving from another platform, see the
-        migration costs in the FAQ section below.
+        migration costs in the FAQ section below and our{' '}
+        <a href="/blog/shopify-plus-migration-cost-2026" className="text-[#B23E13] hover:underline">
+          Shopify Plus migration cost guide
+        </a>
+        . Connecting the store to NetSuite, SAP Business One or another ERP is priced in our{' '}
+        <a href="/blog/shopify-erp-integration-cost-2026" className="text-[#B23E13] hover:underline">
+          Shopify ERP integration cost guide
+        </a>
+        .
       </p>
 
       <hr className="my-8 border-gray-200" />

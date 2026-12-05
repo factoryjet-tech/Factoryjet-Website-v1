@@ -156,3 +156,66 @@
     }
   }
 }
+
+/* Timeline scale card: bars are decorative, each range is also printed as text. */
+.fj-agent-timeline .fj-timeline-scale {
+  margin-block: 1.5rem 2rem;
+  padding: clamp(1.25rem, 3vw, 1.75rem);
+  border: 1px solid #E5E7EB;
+  border-radius: 16px;
+  background: #FFFFFF;
+}
+
+.fj-agent-timeline .fj-scale-rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.fj-agent-timeline .fj-scale-rows > li.fj-scale-row {
+  margin: 0;
+  padding: 0.75rem 0;
+  border-top: 1px solid #E5E7EB;
+}
+
+.fj-agent-timeline .fj-scale-label {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  margin: 0 0 0.5rem;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.fj-agent-timeline .fj-scale-label span {
+  color: #B23E13;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.fj-agent-timeline .fj-scale-track {
+  position: relative;
+  height: 10px;
+  border-radius: 999px;
+  background: #F3F4F6;
+}
+
+.fj-agent-timeline .fj-scale-bar {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: 999px;
+  background: #F05A28;
+}
+
+.fj-agent-timeline .fj-scale-axis {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #E5E7EB;
+  font-family: var(--font-geist-mono, ui-monospace, monospace);
+  font-size: 0.75rem;
+  color: #4B5563;
+}
