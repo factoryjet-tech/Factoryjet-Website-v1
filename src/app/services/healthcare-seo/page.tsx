@@ -689,7 +689,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'basics',
-    question: 'Is SEO still worth it for healthcare in 2026?',
+    question: 'Is SEO still worth it for healthcare in 2027?',
     answer:
       'Yes, and the goal is wider than rankings now. In a 2026 rater8 survey of US patients who searched for a doctor, 36% named AI tools as an influence, 34% named Google search and 32% named doctor recommendations. AI answers and search results both draw on public web pages, so strong SEO supports both. What no longer works is thin content with no real expertise behind it.',
   },
@@ -985,7 +985,7 @@ function FactsSection() {
         <div className="max-w-[720px]">
           <p className="fj-eyebrow">WHAT THE DATA SAYS</p>
           <h2 className="fj-display font-semibold text-fj-ink mt-3" style={H2_STYLE}>
-            Four facts that shape healthcare SEO in 2026.
+            Four facts that shape healthcare SEO in 2027.
           </h2>
           <p className="mt-4 font-fj-body text-fj-neutral-600" style={LEAD_STYLE}>
             We only use numbers we could check at the source. Each card links to where the figure comes from.

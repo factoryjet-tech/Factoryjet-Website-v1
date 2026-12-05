@@ -285,7 +285,7 @@ export default function WebDesignUKPage() {
               <span className="lab">What is website design in the UK?</span>
               <p>
                 Website design in the UK is the work of planning, designing and building a site for British buyers so
-                they can find what they need and act on it. In 2026 it is one job: visual design, mobile-first
+                they can find what they need and act on it. In 2027 it is one job: visual design, mobile-first
                 engineering and on-page SEO shipped together. A web design agency UK businesses can hold to a number
                 scopes the work in writing, builds for green Core Web Vitals, and hands over the code at launch.
               </p>
@@ -393,7 +393,7 @@ export default function WebDesignUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 720 }}>
               <span className="eyebrow">The standard</span>
-              <h2>What good web design includes in 2026</h2>
+              <h2>What good web design includes in 2027</h2>
               <p className="lead mt-4">
                 A modern website is judged on more than how it looks. These are the parts that decide whether a site
                 ranks, loads, and turns visitors into customers. Every FactoryJet build covers all eight.

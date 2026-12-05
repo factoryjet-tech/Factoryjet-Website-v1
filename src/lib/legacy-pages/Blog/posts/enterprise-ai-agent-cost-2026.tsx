@@ -2,7 +2,7 @@ import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
 
 /*
- * Enterprise AI agent cost (2026). Written 18 Oct 2026 from brief 08 (pipeline/research/page-briefs/).
+ * Enterprise AI agent cost (2027). Written 18 Oct 2026 from brief 08 (pipeline/research/page-briefs/).
  * Sweep questions N25 (enterprise AI agent project cost) and N11 (who builds enterprise agents with security,
  * audit logs and human approval steps), US, UK and Australia.
  * Target terms (DataForSEO Labs, 18 Oct 2026): enterprise ai agent US 2,400 KD 12 (Ads spike unconfirmed, so no
@@ -70,7 +70,7 @@ function Table({ head, rows }: { head: string[]; rows: React.ReactNode[][] }) {
 
 const faqs: FAQItem[] = [
   {
-    q: 'How much does an enterprise AI agent cost in 2026?',
+    q: 'How much does an enterprise AI agent cost in 2027?',
     a: "Published 2026 estimates put a production enterprise AI agent between about $50,000 and $300,000 to build. Quokka Labs gives $50,000 to $125,000 for one production workflow and $125,000 to $300,000 for an agent that works across CRM, ERP and data systems. Layer3 Labs puts a full enterprise AI system at $50,000 to $200,000 or more. Regulated or multi-agent platforms can pass $1 million. These are firms' estimates, not FactoryJet prices.",
   },
   {
@@ -78,8 +78,8 @@ const faqs: FAQItem[] = [
     a: 'An enterprise AI agent is software that reads a request, decides the steps, and takes actions inside your business systems, such as NetSuite, SAP, Salesforce or ServiceNow, under controls a large company needs. Those controls are sign-in through your identity provider, role-based permissions, a person approving risky actions, a log of every action, a test set the agent must pass, and a way to roll back. The controls are what separate it from a chatbot.',
   },
   {
-    q: 'How much does it cost to build or develop an AI agent in 2026?',
-    a: "ProductCrafters puts AI agent development cost at $5,000 to $180,000 or more in 2026, depending on the type of agent: $20,000 to $35,000 for a simple rule-based agent, $40,000 to $70,000 for one with memory, $80,000 to $120,000 for an autonomous agent that plans and uses tools, and $100,000 to $200,000 for a domain-specific agent in a regulated field. Add integrations and approval steps on top for enterprise work.",
+    q: 'How much does it cost to build or develop an AI agent in 2027?',
+    a: "ProductCrafters puts AI agent development cost at $5,000 to $180,000 or more in 2027, depending on the type of agent: $20,000 to $35,000 for a simple rule-based agent, $40,000 to $70,000 for one with memory, $80,000 to $120,000 for an autonomous agent that plans and uses tools, and $100,000 to $200,000 for a domain-specific agent in a regulated field. Add integrations and approval steps on top for enterprise work.",
   },
   {
     q: 'How much does an AI agent proof of concept cost?',
@@ -174,7 +174,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '780',
   slug: 'enterprise-ai-agent-cost-2026',
-  title: 'How Much Does an Enterprise AI Agent Cost in 2026?',
+  title: 'How Much Does an Enterprise AI Agent Cost in 2027?',
   excerpt:
     "Enterprise AI agent cost in 2026 from five firms' published estimates, read on 18 October 2026: build ranges by stage, what audit logs, human approval steps and security review add to scope, platform list prices for Agentforce, Copilot Studio, AWS Bedrock AgentCore and Gemini Enterprise Agent Platform, and an eight-point checklist for choosing who builds it.",
   category: 'Emerging Tech',
@@ -186,7 +186,7 @@ export const post: BlogPost = {
   imageAlt:
     'In a glass-walled meeting room above an open-plan office, a woman in a green blazer and a bald man in a white shirt compare two thick printed proposal binders of grey bar charts at a high table.',
   meta: {
-    title: 'Enterprise AI Agent Cost 2026: Build Ranges and Drivers',
+    title: 'Enterprise AI Agent Cost 2027: Build Ranges and Drivers',
     description:
       'What an enterprise AI agent costs to build in 2026, from named sources, and what audit logs, human approval, SSO and security review add to scope.',
   },
@@ -206,7 +206,7 @@ export const post: BlogPost = {
       <div className="bg-white border-2 border-[#E5DFD7] rounded-xl p-6 sm:p-8 mb-10">
         <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-3">The short answer</p>
         <p className="text-lg leading-relaxed mb-0">
-          An <strong>enterprise AI agent</strong> typically costs $50,000 to $200,000 or more to build in 2026,
+          An <strong>enterprise AI agent</strong> typically costs $50,000 to $200,000 or more to build in 2027,
           according to Layer3 Labs, and Quokka Labs puts agents that work across CRM, ERP and data systems at $125,000
           to $300,000. The spread comes from integrations, security review, audit logging and human approval steps,
           which take more of the build than the AI model itself.
@@ -246,7 +246,7 @@ export const post: BlogPost = {
         platforms list, and how to choose who builds it.
       </p>
 
-      <h2 id="at-a-glance">Enterprise AI agent cost at a glance (2026)</h2>
+      <h2 id="at-a-glance">Enterprise AI agent cost at a glance (2027)</h2>
       <p>
         These are build ranges published by development firms, grouped by project stage. Each row names its source. They
         are the firms&apos; own estimates, and they disagree, which is useful: the gap between them tells you where scope
@@ -758,7 +758,7 @@ export const post: BlogPost = {
       <div className="bg-[#FAF8F5] border border-[#E5DFD7] rounded-xl p-6 my-10">
         <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-3">More 2026 decision guides</p>
         <ul className="mb-0">
-          <li><a href="/blog/ai-mvp-development-cost-2026">AI MVP development cost in 2026</a>: what a first AI product costs to build, by scope.</li>
+          <li><a href="/blog/ai-mvp-development-cost-2026">AI MVP development cost in 2027</a>: what a first AI product costs to build, by scope.</li>
           <li><a href="/blog/ai-agency-vs-in-house-vs-freelancer-2026">AI agency vs in-house engineer vs freelancer</a>: which to pick for your company size.</li>
           <li><a href="/blog/questions-to-ask-ai-development-company-2026">15 questions to ask an AI development company</a>: and the red flags in the answers.</li>
           <li><a href="/blog/ai-agent-development-contract-checklist-2026">AI agent development contract checklist</a>: 14 clauses on data, ownership and support.</li>

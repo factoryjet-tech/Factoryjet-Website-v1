@@ -131,7 +131,7 @@ const faqs: FAQItem[] = [
     a: 'Shopify SEO costs depend on catalogue size, how much technical clean-up the store needs, and how much content you want written. Some stores need a one-off fix of titles, collections and site structure. Others need monthly content and link work. Our SEO cost guide for Australia lists published market ranges, and our ecommerce SEO page explains what the work includes for Shopify stores.',
   },
   {
-    q: 'Is Shopify still worth it in 2026?',
+    q: 'Is Shopify still worth it in 2027?',
     a: 'Yes for most stores. In 2026 Shopify still lists four Australian plans, AUD card rates from 1.7% + 30c on Basic down to 1.15% + 30c on Plus, and new features such as selling in AI chat channels on every plan. The things to watch are app costs and plan prices, which change over time. Recheck shopify.com/au/pricing before you budget, because it is the only number that counts.',
   },
 ];
@@ -139,7 +139,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '467',
   slug: 'shopify-cost-australia-2026',
-  title: 'Shopify Pricing Australia 2026: Plans, Fees, Apps and Developer Costs in AUD',
+  title: 'Shopify Pricing Australia 2027: Plans, Fees, Apps and Developer Costs in AUD',
   excerpt:
     'Shopify costs A$56 a month on Basic in Australia (A$42 billed yearly), up to A$575 on Advanced, and from A$3,700 on Shopify Plus. Every plan price and card fee here was read from shopify.com/au on 26 September 2026, with a A$100 sale worked out on each plan, GST explained, and sourced Australian ranges for apps, themes, developers and agencies.',
   category: 'E-Commerce Development',
@@ -150,7 +150,7 @@ export const post: BlogPost = {
   imageAlt:
     'An Australian online store owner at a timber packing bench in a bright Melbourne studio, looking at her store on a laptop beside handmade ceramic cups and kraft mailer boxes',
   meta: {
-    title: 'Shopify Pricing Australia 2026: Fees and Costs | FactoryJet',
+    title: 'Shopify Pricing Australia 2027: Fees and Costs | FactoryJet',
     description:
       'Shopify pricing in Australia, checked 26 Sept 2026: plans from A$56 a month, card fees from 1.7% + 30c, Plus, GST, apps, and developer costs in AUD.',
   },

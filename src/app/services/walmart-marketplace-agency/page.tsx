@@ -105,7 +105,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'basics',
-    question: 'Is Walmart Marketplace worth it for brands in 2026?',
+    question: 'Is Walmart Marketplace worth it for brands in 2027?',
     answer: 'Yes, it is a high-growth channel for US brands. Walmart buyers have strong purchasing intent. The marketplace has lower seller competition than Amazon. This dynamic allows faster organic ranking. It works best as part of an omnichannel sales mix.',
   },
   {

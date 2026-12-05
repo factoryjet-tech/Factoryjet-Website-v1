@@ -124,7 +124,7 @@ const FAQS: FAQItem[] = [
 export const post: BlogPost = {
   id: '865',
   slug: SLUG,
-  title: 'How to Set Up Shopify B2B in 2026: Step by Step',
+  title: 'How to Set Up Shopify B2B in 2027: Step by Step',
   excerpt:
     'Shopify B2B setup in admin order, from customer accounts and companies to catalogs, net terms and a test order, with what each plan includes and the traps that break wholesale stores. Checked against Shopify’s Help Center on 24 November 2026.',
   category: 'E-Commerce Development',
@@ -145,7 +145,7 @@ export const post: BlogPost = {
   imageAlt:
     'A woman in her 40s with short dark hair and a navy cardigan works on a laptop showing simple grey blocks at a pale warehouse office desk beside an orange mug.',
   meta: {
-    title: 'How to Set Up Shopify B2B in 2026: Step-by-Step Guide',
+    title: 'How to Set Up Shopify B2B in 2027: Step-by-Step Guide',
     description:
       'Set up Shopify B2B in 9 steps: companies, catalogs, net terms, quantity rules and a test order. What each plan includes, checked 24 Nov 2026.',
   },

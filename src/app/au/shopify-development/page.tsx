@@ -140,7 +140,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     answer: 'The recurring costs are known if you ask early: the Shopify plan, card or transaction fees, paid apps, a paid theme licence if you use one, domain and email, and any support plan. App fees are the one that creeps. We keep app count low and list every paid app in the handover, so you can see the monthly total before you commit.' },
 
   // ── Shopify and Shopify Plus ──
-  { category: 'platform', question: 'Is Shopify still worth it in 2026?',
+  { category: 'platform', question: 'Is Shopify still worth it in 2027?',
     answer: 'For most Australian brands selling direct to consumers, yes. Shopify handles hosting, security and updates, supports Afterpay, Zip, Australia Post and Xero through apps, and your team can run the store day to day without a developer. It fits less well if you need complex product configuration or pricing that fights the platform. That is a case-by-case call.' },
   { category: 'platform', question: 'Is Shopify legal in Australia?',
     answer: 'Yes. Shopify is a legitimate platform used widely by Australian businesses, and it publishes Australian pricing in Australian dollars. The legal duties sit with you as the seller: the Australian Consumer Law applies to your store, you must not make misleading claims, and you handle GST if you are registered. We set the store up so those basics are covered.' },

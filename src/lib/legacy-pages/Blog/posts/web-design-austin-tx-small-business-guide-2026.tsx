@@ -26,7 +26,7 @@ const tdCls = 'border p-3 align-top';
 export const post: BlogPost = {
   id: '145',
   slug: 'web-design-austin-tx-small-business-guide-2026',
-  title: 'Web Design in Austin TX: A Small Business Guide for 2026',
+  title: 'Web Design in Austin TX: A Small Business Guide for 2027',
   excerpt:
     'Most Austin small business websites fall inside the $1,000 to $48,000 band WebFX publishes for US small business sites, with small agencies at $6,000 to $12,000. This guide covers what drives the price, the Texas rules that touch a new site (assumed names, sales tax on web services, ADA), local SEO for Austin, and how to vet any studio.',
   category: 'Web Design & Strategy',
@@ -37,7 +37,7 @@ export const post: BlogPost = {
   imageUrl: '/blog-images/web-design-austin-tx-small-business-guide-2026-hero.webp',
   imageAlt: 'A bike shop owner at his counter reviews his new small business website on a laptop, with bikes on the walls and daylight from the front windows',
   meta: {
-    title: 'Austin Web Design for Small Business: 2026 Cost Guide',
+    title: 'Austin Web Design for Small Business: 2027 Cost Guide',
     description:
       'What Austin small business websites cost in 2026, Texas rules that touch a new site (assumed names, sales tax, ADA), local SEO, and how to vet a studio.',
   },
@@ -72,7 +72,7 @@ export const post: BlogPost = {
       a: 'A five-page brochure site can go live in one to two weeks when copy, logo and photos are ready at kickoff. Larger sites with custom design, booking, or a product catalog usually take four to twelve weeks. Content is the most common delay, not code. FactoryJet offers 7-day delivery for sites of 5 pages or fewer, measured from the day it receives your content.',
     },
     {
-      q: 'Is web design still worth it in 2026 for an Austin small business?',
+      q: 'Is web design still worth it in 2027 for an Austin small business?',
       a: 'Yes. A website is the one channel you own, and it is what Google and AI assistants read when someone asks who does your kind of work in Austin. Social profiles and directories can change their rules overnight. The question is how much site you need: a five-page service site is enough for many trades, while a store or clinic with online booking needs more.',
     },
     {
@@ -154,7 +154,7 @@ export const post: BlogPost = {
         <h2 className="text-lg font-bold mb-3 text-gray-900">Table of Contents</h2>
         <ul className="list-disc pl-5 space-y-1 text-gray-800">
           <li>Austin by the numbers</li>
-          <li>What web design costs in Austin in 2026</li>
+          <li>What web design costs in Austin in 2027</li>
           <li>Three Texas rules that touch a new website</li>
           <li>What Austin small business sites need</li>
           <li>Local SEO essentials for Austin</li>
@@ -214,7 +214,7 @@ export const post: BlogPost = {
         </table>
       </div>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4 text-gray-900">What web design costs in Austin in 2026</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4 text-gray-900">What web design costs in Austin in 2027</h2>
       <p className="mb-4 text-gray-700 leading-relaxed">
         No public body tracks Austin web design prices, so use a national benchmark and adjust for scope. WebFX&apos;s
         small business pricing guide gives these bands:

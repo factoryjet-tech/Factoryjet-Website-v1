@@ -75,7 +75,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'Work in this order. First, fix the basics: a fast site on your own domain, Google Search Console set up, and no pages blocked from Google. Second, complete your Google Business Profile and start asking every happy customer for a review. Third, write one page for each main service and each area you serve, using the words customers type. Fourth, earn links and mentions from real local and industry websites. Then measure enquiries, not just rankings.' },
   { category: 'basics', question: 'What is the 80/20 rule in SEO?',
     answer: 'It is the idea that a small share of the work produces most of the results. For a small business, the few jobs that usually matter most are a site Google can crawl, a complete Google Business Profile with steady reviews, and strong service pages for the searches that bring buyers. Get those right before paying for blog posts, social media or long directory lists.' },
-  { category: 'basics', question: 'Is SEO still worth it in 2026?',
+  { category: 'basics', question: 'Is SEO still worth it in 2027?',
     answer: 'Yes. People still search on Google before they call a plumber, book a dentist or hire an accountant, and AI assistants such as ChatGPT and Google’s AI Overviews draw on the same websites that rank well. What has changed is that thin pages written for keywords do worse. Clear pages that answer real questions, backed by reviews and genuine mentions, now help you in both classic search and AI answers.' },
 
   // ── Buying ──
@@ -610,7 +610,7 @@ export default function SmallBusinessSeoAUPage() {
             </div>
             <p className="tablenote">
               For typical Australian market prices at each level, with sources and GST notes, see{' '}
-              <a href="/blog/seo-cost-australia-2026">how much SEO costs in Australia (2026)</a>. We do not publish a
+              <a href="/blog/seo-cost-australia-2026">how much SEO costs in Australia (2027)</a>. We do not publish a
               price list: we scope each stage after a free review, with a fixed price for one-off work.
             </p>
           </div>

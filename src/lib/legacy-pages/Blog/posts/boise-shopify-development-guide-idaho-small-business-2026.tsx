@@ -4,9 +4,9 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '211',
   slug: 'boise-shopify-development-guide-idaho-small-business-2026',
-  title: 'Boise Shopify Development Guide: What Idaho Small Businesses Need to Know in 2026',
+  title: 'Boise Shopify Development Guide: What Idaho Small Businesses Need to Know in 2027',
   excerpt:
-    "Boise has quietly become one of the most interesting Shopify markets in the Mountain West: an outdoor-recreation economy, a fast-growing downtown, a craft food and beverage scene, and a tech-fluent customer base that buys from local DTC brands on mobile. This guide breaks down what Idaho small businesses actually need from a Shopify build in 2026, from Treasure Valley pickup logistics to BSU football season traffic spikes to when custom Shopify development beats an off-the-shelf theme.",
+    "Boise has quietly become one of the most interesting Shopify markets in the Mountain West: an outdoor-recreation economy, a fast-growing downtown, a craft food and beverage scene, and a tech-fluent customer base that buys from local DTC brands on mobile. This guide breaks down what Idaho small businesses actually need from a Shopify build in 2027, from Treasure Valley pickup logistics to BSU football season traffic spikes to when custom Shopify development beats an off-the-shelf theme.",
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'May 29, 2026',
@@ -28,7 +28,7 @@ export const post: BlogPost = {
   ],
   faqs: [
     {
-      q: 'Is Shopify the right ecommerce platform for a Boise small business in 2026?',
+      q: 'Is Shopify the right ecommerce platform for a Boise small business in 2027?',
       a: "For most Boise and Treasure Valley brands between $500K and $5M in annual revenue, yes, Shopify is the right default and it is not particularly close. Idaho's 6% flat statewide sales tax configures cleanly through Shopify Tax, native Local Pickup handles the in-town buyers from Downtown, Boise Bench, North End, Eagle, and Meridian who would otherwise abandon a checkout because shipping feels excessive across the Treasure Valley, and the app ecosystem covers subscriptions, bundles, and Google Shopping feeds without custom development. WooCommerce makes sense if you already run a content-heavy WordPress site or sell more than 500 SKUs with complex attributes. Squarespace and Wix Commerce cap out fast, fine for a 10-SKU side project, the wrong call for an ambitious Boise outdoor or craft food brand.",
     },
     {
@@ -56,7 +56,7 @@ export const post: BlogPost = {
       a: "Boise has a three-cycle annual traffic pattern that most generic Shopify themes do not handle gracefully. Outdoor recreation peaks May through September, hiking, mountain biking, rafting, climbing, and an outdoor gear brand can do 50%+ of annual revenue in that window. BSU football season runs late August through November and pulls in tourism traffic, alumni gift purchases, and a noticeable bump for any Boise apparel or local-pride brand. The post-holiday slowdown runs January through March. A well-built Shopify store ships with scheduled sections and scheduled collections from day one, homepage hero swaps, featured-collection rotations, and seasonal-banner workflows that flip automatically on dates you set in advance, instead of someone manually rebuilding the homepage every six weeks. The platform recommendation does not change because of seasonality, but the implementation choices do.",
     },
     {
-      q: 'What does a complete Boise Shopify build actually include in 2026?',
+      q: 'What does a complete Boise Shopify build actually include in 2027?',
       a: "A complete build for a Boise small business should include: theme customization on Shopify Online Store 2.0 with brand colors, fonts, and a homepage architecture that supports scheduled seasonal swaps; up to 50 products loaded with SEO-optimized titles, descriptions, and 1000×1000px+ images; Shopify Payments (or Stripe / PayPal where applicable) with US fraud protection enabled; Idaho 6% sales tax plus multi-state nexus configured through Shopify Tax; local pickup for your Downtown, Boise Bench, North End, Eagle, Meridian, or Garden City location; shipping zones configured for USPS Priority (the price-competitive default for Treasure Valley sub-2-pound packages), UPS Ground, and FedEx Ground; Product and Organization JSON-LD schema; Google Analytics 4 and Search Console connected; Klaviyo abandoned cart sequence wired up; and Lighthouse mobile Performance above 90 on launch. Anything less and the store will leave revenue on the table within the first quarter.",
     },
   ],
@@ -86,7 +86,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-8 mb-4">Why Boise Is Having Its Ecommerce Moment</h2>
       <p className="mb-4">
-        A few converging realities make Boise more interesting than the typical mid-size US city for online commerce in 2026. The outdoor recreation customer base is national but identifies strongly with Idaho-made brands: a Boise outdoor gear company can credibly ship to Denver, Portland, and Salt Lake without losing its local positioning. The craft food and drink scene has matured to the point where Garden City, Boise Bench, and Meridian producers are running real DTC subscription businesses, not weekend-market side projects. Inbound migration has imported a customer mindset that expects fast, Apple-clean storefronts and mobile checkout that works in three taps.
+        A few converging realities make Boise more interesting than the typical mid-size US city for online commerce in 2027. The outdoor recreation customer base is national but identifies strongly with Idaho-made brands: a Boise outdoor gear company can credibly ship to Denver, Portland, and Salt Lake without losing its local positioning. The craft food and drink scene has matured to the point where Garden City, Boise Bench, and Meridian producers are running real DTC subscription businesses, not weekend-market side projects. Inbound migration has imported a customer mindset that expects fast, Apple-clean storefronts and mobile checkout that works in three taps.
       </p>
       <p className="mb-4">
         At the same time, the Boise agency market is built around $15K-plus engagements and 6–14 week build cycles. For a Boise SMB doing $500K to $5M and wanting to launch or relaunch a Shopify store this quarter, the math frequently does not work locally, and that is the gap FactoryJet was built to fill.
@@ -103,7 +103,7 @@ export const post: BlogPost = {
         <strong>The North End and Hyde Park</strong> lean boutique, home goods, and lifestyle, well-established customer base, gift purchasing, and the highest bidirectional traffic in Boise between physical storefronts and the ecommerce site. A well-built Shopify store here should treat the website as a discovery and gift-shipping surface for a customer who often prefers to buy in person.
       </p>
       <p className="mb-4">
-        <strong>Boise Bench, Garden City, and Vista</strong> are where the maker economy lives in 2026, small-batch DTC brands, food and beverage producers, craft goods, and a long tail of weekend-market sellers professionalizing into real ecommerce. Subscription products and build-your-own-box flows are common here, which is where custom Shopify development starts to earn its cost.
+        <strong>Boise Bench, Garden City, and Vista</strong> are where the maker economy lives in 2027, small-batch DTC brands, food and beverage producers, craft goods, and a long tail of weekend-market sellers professionalizing into real ecommerce. Subscription products and build-your-own-box flows are common here, which is where custom Shopify development starts to earn its cost.
       </p>
       <p className="mb-4">
         <strong>Eagle and Meridian</strong> bring a different customer, higher household incomes, more time spent shopping online, and a real appetite for premium outdoor gear, home, and lifestyle products. Eagle in particular is a strong market for higher-priced DTC brands shipping nationally from a Treasure Valley base.
@@ -148,7 +148,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-8 mb-4">What a Real Boise Shopify Build Includes</h2>
       <p className="mb-4">
-        A complete Shopify build for a Boise small business in 2026 should ship with all of the following on launch day, not as phase-two add-ons that get quietly dropped from the scope.
+        A complete Shopify build for a Boise small business in 2027 should ship with all of the following on launch day, not as phase-two add-ons that get quietly dropped from the scope.
       </p>
       <p className="mb-4">
         <strong>Theme customization on Shopify Online Store 2.0</strong> with brand colors, fonts, and a homepage architecture that supports scheduled section and collection swaps. <strong>Up to 50 products loaded</strong> with SEO-optimized titles, descriptions, and image alt text. <strong>Payment gateway setup</strong>, Shopify Payments is the right default for Boise businesses under roughly $1M/year because it carries zero Shopify transaction fees and instant setup; Stripe or PayPal layer in cleanly when needed. <strong>Idaho sales tax</strong> configured at 6% flat statewide through Shopify Tax, plus multi-state nexus tracking enabled from day one. <strong>Shipping zones</strong> configured for USPS Priority (the price-competitive default for Treasure Valley sub-2-pound packages), UPS Ground, and FedEx Ground, with carrier rates negotiated through Shopify Shipping. <strong>Local pickup</strong> for your Downtown, Boise Bench, North End, Eagle, Meridian, or Garden City location. <strong>Product and Organization JSON-LD schema</strong> for Google Shopping rich results. <strong>Google Analytics 4 and Search Console</strong> connected and verified. <strong>Klaviyo</strong> with an abandoned cart sequence wired up: the single highest-ROI app for US DTC brands. <strong>Lighthouse mobile Performance above 90</strong> on launch, verifiable at pagespeed.web.dev.

@@ -194,9 +194,9 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '796',
   slug: 'ai-automation-agency-cost-2026',
-  title: 'How Much Does an AI Automation Agency Cost in 2026? Project vs Retainer Pricing, by Company Size and Job',
+  title: 'How Much Does an AI Automation Agency Cost in 2027? Project vs Retainer Pricing, by Company Size and Job',
   excerpt:
-    'What US businesses pay an AI automation agency in 2026: project and retainer ranges from named 2026 guides, a table by company size and by job (support, sales ops, back office, ecommerce), the list prices of n8n, Zapier, Make, ChatGPT, Claude, HubSpot, Salesforce and Shopify read on 21 October 2026, what moves a quote, red flags, and UK and Australia notes.',
+    'What US businesses pay an AI automation agency in 2027: project and retainer ranges from named 2026 guides, a table by company size and by job (support, sales ops, back office, ecommerce), the list prices of n8n, Zapier, Make, ChatGPT, Claude, HubSpot, Salesforce and Shopify read on 21 October 2026, what moves a quote, red flags, and UK and Australia notes.',
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 22, 2026',
@@ -207,9 +207,9 @@ export const post: BlogPost = {
   imageAlt:
     'In a cabinet workshop office with a glass wall onto the shop floor, an older man in a work apron and a younger woman in a cream sweater compare two printed quotes beside a laptop showing two grey columns, one outlined in orange.',
   meta: {
-    title: 'AI Automation Agency Cost in 2026: Projects vs Retainers',
+    title: 'AI Automation Agency Cost in 2027: Projects vs Retainers',
     description:
-      'AI automation agency cost in 2026: $5,000 to $75,000 a project, $3,000 to $20,000 a month on retainer. By company size and job, with platform prices.',
+      'AI automation agency cost in 2027: $5,000 to $75,000 a project, $3,000 to $20,000 a month on retainer. By company size and job, with platform prices.',
   },
   keyTakeaways: [
     'US AI automation agencies charge $5,000 to $75,000 a project and $3,000 to $20,000 a month on retainer, according to Layer3 Labs (updated 2 July 2026).',
@@ -227,7 +227,7 @@ export const post: BlogPost = {
       <div className="bg-white border-2 border-[#E5DFD7] rounded-xl p-6 sm:p-8 mb-10">
         <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-3">The short answer</p>
         <p className="text-lg leading-relaxed mb-0">
-          In the US in 2026, an AI automation agency charges <strong>$5,000 to $75,000 for a project</strong> and{' '}
+          In the US in 2027, an AI automation agency charges <strong>$5,000 to $75,000 for a project</strong> and{' '}
           <strong>$3,000 to $20,000 a month on retainer</strong>, according to{' '}
           <a href={SRC.layer3} {...ext}>Layer3 Labs</a> (updated 2 July 2026). One workflow is $5,000 to $15,000.
           Three to six connected workflows are $15,000 to $50,000. Automating a whole function, such as finance or

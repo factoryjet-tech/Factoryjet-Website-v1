@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     canonical: CANONICAL_URL,
   },
   openGraph: {
-    title: 'AI Agent Cost & ROI Calculator 2026 | FactoryJet',
+    title: 'AI Agent Cost & ROI Calculator 2027 | FactoryJet',
     description:
       'Model custom AI agent development payback, automated ticket deflection, and the value of team hours freed across Zendesk, HubSpot, NetSuite, and Shopify.',
     url: CANONICAL_URL,
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AI Agent Cost & ROI Calculator 2026 | FactoryJet',
+    title: 'AI Agent Cost & ROI Calculator 2027 | FactoryJet',
     description:
       'Calculate custom AI agent development payback periods and team hours freed with our interactive model.',
     images: ['https://factoryjet.com/og-default.png'],

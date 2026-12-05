@@ -84,7 +84,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     answer: 'A clear headline that says what you do and where, your main services, proof such as reviews and real photos, an easy way to contact you on a phone, your business details and ABN where relevant, a privacy policy if you collect personal information, and fast load times. Behind the scenes it needs page titles, analytics that count enquiries, and a secure connection (the padlock in the browser).' },
   { category: 'choosing', question: 'What are the five golden rules of a website?',
     answer: 'There is no official list, but most designers agree on these five. Make the purpose obvious in five seconds. Make it easy to use on a phone. Keep it fast. Write for customers, in plain words, with the most important information first. And give every page one clear next step, such as call, book or get a quote.' },
-  { category: 'choosing', question: 'Is web design still worth it in 2026?',
+  { category: 'choosing', question: 'Is web design still worth it in 2027?',
     answer: 'Yes, for most small businesses. People still check a business’s website before they call, and AI assistants such as ChatGPT and Google’s AI Overviews read websites to decide which businesses to mention. A social page or directory listing helps, but you do not control it. A simple, fast site you own is the one place your full offer, reviews and contact details live together.' },
   { category: 'choosing', question: 'Can ChatGPT build me a website?',
     answer: 'ChatGPT can draft text, suggest a page structure and write code for a simple page, and website builders now include AI that produces a first draft in minutes. What it cannot do on its own is know your customers, check your claims are true, register your domain, set up hosting, test on real phones or keep the site secure. AI is a good starting tool; a working business website still needs someone to finish and own it.' },
@@ -92,12 +92,12 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   // ── Cost ──
   { category: 'cost', question: 'What is the average cost of a website design for a small business?',
     answer: 'It depends on the scope far more than on the designer. The biggest drivers are custom design or a template, the number of unique pages, who writes the words, features such as booking or payments, and moving content from an old site. Our website cost guide for Australia lists typical market ranges from several published sources, with dates and GST notes. We quote a fixed price after a short call.',
-    links: [{ href: '/blog/website-cost-australia-2026', label: 'Website cost in Australia (2026)' }] },
+    links: [{ href: '/blog/website-cost-australia-2026', label: 'Website cost in Australia (2027)' }] },
   { category: 'cost', question: 'What should a small business website design package include?',
     answer: 'At minimum: design for phones and desktops, a set number of pages, the words on those pages or help writing them, contact or quote forms that email you, basic SEO setup, analytics, a secure connection and a handover session. Check what is not included just as carefully: copywriting, photos, extra revisions, email accounts, hosting after year one and changes after launch are the usual extras.' },
   { category: 'cost', question: 'How much do small business website design packages cost in Australia?',
     answer: 'Keen to Design, a Sydney agency, published these typical ranges in April 2026: a landing page $1,500 to $3,500, a small business site of 5 to 8 pages $3,500 to $7,000, a mid-range custom WordPress site $7,000 to $15,000, and an ecommerce site $8,000 to $25,000 or more. Those are market ranges, not our prices, and the guide does not say whether GST is included. We quote a fixed price for your scope after a short call.',
-    links: [{ href: SRC_KEEN, label: 'Keen to Design: web design cost (Apr 2026)' }, { href: '/blog/website-cost-australia-2026', label: 'Website cost in Australia (2026)' }] },
+    links: [{ href: SRC_KEEN, label: 'Keen to Design: web design cost (Apr 2026)' }, { href: '/blog/website-cost-australia-2026', label: 'Website cost in Australia (2027)' }] },
   { category: 'cost', question: 'Is affordable website design for small business worth it?',
     answer: 'Sometimes. A low-cost template site is fine to test an idea or to get a basic online presence quickly. It becomes expensive when the domain is not in your name, the site is slow, nobody answers after launch, or you have to rebuild within a year. Judge an affordable quote by what you own at the end and what happens in month two, not only the launch price.' },
   { category: 'cost', question: 'Is there a monthly fee to have a website?',
@@ -609,7 +609,7 @@ export default function SmallBusinessWebDesignAUPage() {
               $8,000 to $25,000 or more. It does not say whether GST is included.
             </p>
             <p className="tablenote">
-              Want more numbers? Our <a href="/blog/website-cost-australia-2026">website cost guide for Australia (2026)</a>{' '}
+              Want more numbers? Our <a href="/blog/website-cost-australia-2026">website cost guide for Australia (2027)</a>{' '}
               lists typical market ranges from several published Australian sources, with dates and GST notes, plus
               a worksheet to estimate your own site. Selling products? See the{' '}
               <a href="/blog/shopify-cost-australia-2026">Shopify cost guide</a> instead.
@@ -694,7 +694,7 @@ export default function SmallBusinessWebDesignAUPage() {
             </p>
           </div>
           <div className="definition-copy">
-            <div className="eyebrow">Web design and AI in 2026</div>
+            <div className="eyebrow">Web design and AI in 2027</div>
             <h2>Is web design still worth it when ChatGPT and website builders can make a site?</h2>
             <p>
               For a small business, yes, and AI is part of the reason. Website builders now produce a draft site from

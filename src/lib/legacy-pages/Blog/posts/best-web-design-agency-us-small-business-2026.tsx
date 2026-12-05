@@ -28,9 +28,9 @@ const extLinkProps = { target: '_blank', rel: 'noopener noreferrer', className: 
 export const post: BlogPost = {
   id: '104',
   slug: 'best-web-design-agency-us-small-business-2026',
-  title: 'Best Web Design Agencies for US Small Businesses (2026)',
+  title: 'Best Web Design Agencies for US Small Businesses (2027)',
   excerpt:
-    'Six US web design agencies a small business can shortlist in 2026, checked on each agency\'s own site on 22 October 2026: WebFX, Thrive Internet Marketing Agency, New Media, Thrive Design, EZMarketing and FactoryJet. Published prices where they exist, who each one suits, and the five checks to run before you sign.',
+    'Six US web design agencies a small business can shortlist in 2027, checked on each agency\'s own site on 22 October 2026: WebFX, Thrive Internet Marketing Agency, New Media, Thrive Design, EZMarketing and FactoryJet. Published prices where they exist, who each one suits, and the five checks to run before you sign.',
   category: 'Web Design & Strategy',
   author: 'Bhavesh Barot',
   date: 'May 13, 2026',
@@ -38,11 +38,11 @@ export const post: BlogPost = {
   readTime: '15 min read',
   imageUrl: '/blog-images/best-web-design-agency-us-small-business-2026-hero.webp',
   meta: {
-    title: 'Best Web Design Agencies for US Small Businesses (2026)',
+    title: 'Best Web Design Agencies for US Small Businesses (2027)',
     description: '6 US web design agencies for small businesses, checked on their own sites on 22 Oct 2026, with published prices, who each suits and 5 checks to run.',
   },
   keyTakeaways: [
-    'Shortlist for 2026, checked on each agency\'s own site on 22 Oct 2026: WebFX, Thrive Internet Marketing Agency, New Media, Thrive Design, EZMarketing and FactoryJet.',
+    'Shortlist for 2027, checked on each agency\'s own site on 22 Oct 2026: WebFX, Thrive Internet Marketing Agency, New Media, Thrive Design, EZMarketing and FactoryJet.',
     'Only two of the six publish prices: WebFX web design starts at $8,000 a site, and Thrive Design\'s basic package is $7,500 delivered in 6 to 8 weeks.',
     'Market range: WebFX puts small business websites at $1,000 to $48,000, with small agencies at $6,000 to $12,000. Clutch lists US web designers at $100 to $149 an hour.',
     'Run the agency\'s live client sites through PageSpeed Insights yourself. Google\'s "good" Largest Contentful Paint is 2.5 seconds or less.',
@@ -60,7 +60,7 @@ export const post: BlogPost = {
       a: 'Pick the agency whose smallest package matches your scope rather than the biggest name. Thrive Design publishes a $7,500 basic package, and WebFX starts web design at $8,000 a site. Below that, small studios and freelancers compete. FactoryJet quotes a fixed price in writing after a short scoping call, with 7-day delivery for sites of 5 pages or fewer. Ask each one for an itemized quote before comparing.',
     },
     {
-      q: 'How much should a US small business pay a web design agency in 2026?',
+      q: 'How much should a US small business pay a web design agency in 2027?',
       a: 'WebFX\'s small business guide puts websites at $1,000 to $48,000, with small agencies at $6,000 to $12,000 and large agencies up to $48,000. Its pricing page puts basic small business web design at $6,500 to $15,000. Clutch says most web design projects it reviews cost under $10,000. Page count, custom design, integrations and who writes the copy move your quote within those bands.',
     },
     {
@@ -124,7 +124,7 @@ export const post: BlogPost = {
       a: 'Fixed price for the build, hourly for changes after launch. A fixed price only protects you when the scope is written down: page count, revision rounds, what counts as a revision versus new work, and who supplies copy and images. Hourly billing for a first build makes sense only when requirements are still unknown, such as a custom web application.',
     },
     {
-      q: 'Is web design still in demand in 2026?',
+      q: 'Is web design still in demand in 2027?',
       a: 'Yes, though the work has moved up. AI tools and builders absorbed much of the template-and-logo end. What small businesses still pay agencies for is speed on real phones, accessibility, conversion work and connecting the site to the tools they already run, such as booking, CRM and payments. Clutch still reviews thousands of web design projects and publishes pricing for them.',
     },
     {
@@ -155,7 +155,7 @@ export const post: BlogPost = {
         <ul className="list-disc pl-5 space-y-1 text-blue-700">
           <li>The Shortlist: Six US Agencies Checked on 22 Oct 2026</li>
           <li>Why Most Agency Selection Processes Fail Small Businesses</li>
-          <li>The Five Non-Negotiable Criteria for 2026</li>
+          <li>The Five Non-Negotiable Criteria for 2027</li>
           <li>Performance Standards: The PageSpeed Test</li>
           <li>Accessibility: The Legal and Commercial Case for WCAG 2.2</li>
           <li>Pricing Models: Fixed vs. Hourly vs. Retainer</li>
@@ -237,7 +237,7 @@ export const post: BlogPost = {
         The agencies that build the best-performing small business sites are often not the most polished in their own marketing. They are engineering-first teams with tidy workflows and a process that looks dull on a portfolio page and fast on a real phone. Finding them takes different signals than portfolio looks.
       </p>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">The Five Non-Negotiable Criteria for 2026</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">The Five Non-Negotiable Criteria for 2027</h2>
       <p className="mb-4">
         Every agency you seriously consider should pass these five gates, however good the portfolio looks.
       </p>

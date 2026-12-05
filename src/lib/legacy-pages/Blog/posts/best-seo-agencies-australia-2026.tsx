@@ -77,7 +77,7 @@ const FIRMS: Firm[] = [
     based: '15 Darling Street, Carrington (Newcastle), with offices in Surry Hills, Melbourne and Brisbane',
     type: 'Digital marketing agency with an ecommerce focus',
     terms: 'No price list; its enquiry form starts at an “Under $1,000” monthly budget',
-    what: 'Two friends founded it in 2010, and its about page says it is now a team of 25+ specialists. Its SEO page describes a written roadmap that says which tasks you do and which it does, real-time reporting, and structured data work for ecommerce sites. Its homepage says its Google Ads team holds Google Premier Partner status. It publishes an ecommerce marketing calendar for 2026.',
+    what: 'Two friends founded it in 2010, and its about page says it is now a team of 25+ specialists. Its SEO page describes a written roadmap that says which tasks you do and which it does, real-time reporting, and structured data work for ecommerce sites. Its homepage says its Google Ads team holds Google Premier Partner status. It publishes an ecommerce marketing calendar for 2027.',
     bestFor: 'Online stores and growing businesses that want SEO and Google Ads planned together.',
     ask: 'Which tasks on the roadmap are yours, and how many hours a month they expect from your team.',
   },
@@ -281,7 +281,7 @@ const FAQS: FAQItem[] = [
 export const post: BlogPost = {
   id: '840',
   slug: 'best-seo-agencies-australia-2026',
-  title: 'Best SEO Agencies in Australia for Small Business (2026): 10 Compared',
+  title: 'Best SEO Agencies in Australia for Small Business (2027): 10 Compared',
   excerpt:
     'Ten Australian SEO agencies for small and mid-size businesses, checked on their own websites on 22 October 2026: where each is based, the contract terms, published prices copied exactly, and who each one suits. Four more get a short entry. FactoryJet wrote this list, lists itself first and says so.',
   category: 'Emerging Tech',
@@ -293,7 +293,7 @@ export const post: BlogPost = {
   imageAlt:
     'Over the shoulder of a tile showroom owner with a short black bob in a navy polo, looking at a simple map with three orange pins on her laptop at the sales counter',
   meta: {
-    title: 'Best SEO Agencies in Australia 2026: 10 Compared',
+    title: 'Best SEO Agencies in Australia 2027: 10 Compared',
     description:
       'Ten Australian SEO agencies for small business compared: where each is based, contract terms, published prices in AUD and who it suits. Checked 22 Oct 2026.',
   },
@@ -316,7 +316,7 @@ export const post: BlogPost = {
               '@type': 'WebPage',
               '@id': PAGE_URL,
               url: PAGE_URL,
-              name: 'Best SEO Agencies in Australia for Small Business (2026): 10 Compared',
+              name: 'Best SEO Agencies in Australia for Small Business (2027): 10 Compared',
               description:
                 'Ten Australian SEO agencies for small business compared: where each is based, contract terms, published prices in AUD and who it suits. Checked 22 Oct 2026.',
               inLanguage: 'en-AU',

@@ -5,7 +5,7 @@ export const post: BlogPost = {
   id: '213',
   slug: 'austin-ecommerce-checkout-optimization-2026',
   title:
-    'Austin Ecommerce: Checkout Optimization and Conversion Tactics for Texas DTC Brands and Boutiques in 2026',
+    'Austin Ecommerce: Checkout Optimization and Conversion Tactics for Texas DTC Brands and Boutiques in 2027',
   excerpt:
     'Austin DTC brands and boutiques get heavy mobile traffic from SXSW, F1, UT, and South Congress weekend crowds, and then watch most of it bounce at checkout. This is the 2026 playbook for Austin Shopify and WooCommerce operators: eight checkout-optimization wins, conversion-tracking hygiene that survives festival spikes, and the boutique-specific UX details that turn browsers into buyers.',
   category: 'E-Commerce Development',
@@ -14,7 +14,7 @@ export const post: BlogPost = {
   readTime: '10 min read',
   imageUrl: '/blog-images/austin-ecommerce-checkout-optimization-2026.webp',
   meta: {
-    title: 'Austin Ecommerce Checkout Optimization Tactics 2026',
+    title: 'Austin Ecommerce Checkout Optimization Tactics 2027',
     description:
       '8 checkout fixes for Austin DTC brands on Shopify and WooCommerce, tracking that survives SXSW, F1 and UT traffic spikes, and Texas sales tax automation.',
   },
@@ -29,7 +29,7 @@ export const post: BlogPost = {
   ],
   faqs: [
     {
-      q: 'What is the single biggest checkout-optimization win for an Austin Shopify store in 2026?',
+      q: 'What is the single biggest checkout-optimization win for an Austin Shopify store in 2027?',
       a: "Turning on express payment: Apple Pay, Google Pay, and Shop Pay, at the cart and product page. For Austin stores with mobile-heavy traffic from SXSW, F1, ACL, and South Congress weekend browsing, express payment typically lifts mobile checkout completion by 15–35% relative to forcing customers through a full address-and-card flow. It is a one-toggle change on Shopify (Shop Pay is on by default in most regions, Apple Pay and Google Pay activate through your payment provider settings), and the gain compounds with every other checkout improvement.",
     },
     {

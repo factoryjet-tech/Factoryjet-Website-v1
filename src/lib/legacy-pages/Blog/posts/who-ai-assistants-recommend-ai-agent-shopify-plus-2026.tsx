@@ -4,7 +4,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const SLUG = 'who-ai-assistants-recommend-ai-agent-shopify-plus-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
-const TITLE = 'Who AI Assistants Recommend for AI Agent Development and Shopify Plus Work (2026 Study)';
+const TITLE = 'Who AI Assistants Recommend for AI Agent Development and Shopify Plus Work (2027 Study)';
 const META_DESCRIPTION =
   '923 answers from ChatGPT, Claude, Gemini, Perplexity and Google AI, 29 Nov 2026: which firms AI names, how often engines agree, and where cited sources come from.';
 const COLLECTED = '29 November 2026';
@@ -146,7 +146,7 @@ const FAQS: FAQItem[] = [
     a: 'For "Which companies build custom AI agents in the UK?", Faculty was named in 8 of 14 answers, Neurons Lab in 7 and OpenKit in 5. Across all four UK questions (55 answers), Faculty was named in 26, Steer73 in 13 and Datatonic in 12.',
   },
   {
-    q: 'What are the top AI consultancies in London in 2026?',
+    q: 'What are the top AI consultancies in London in 2027?',
     a: 'Asked "Top AI consultancies in London 2026", the assistants named Deloitte in 10 of 14 answers, Faculty in 9 and Datatonic in 8. Large firms and specialist AI studios sit side by side in these answers, so decide first whether you want a big programme or a small team that builds one agent.',
   },
   {

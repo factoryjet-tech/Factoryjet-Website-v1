@@ -143,7 +143,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '773',
   slug: 'ai-agents-for-customer-service-mid-sized-companies-2026',
-  title: 'AI Agents for Customer Service: What They Resolve, What They Hand to a Person (2026)',
+  title: 'AI Agents for Customer Service: What They Resolve, What They Hand to a Person (2027)',
   excerpt:
     'How mid-sized companies should use AI agents for customer service: which ticket types an agent can resolve and which go to a person, the systems each needs, rent or build, a good handoff, how to measure it, and Gartner\'s forecast for agentic AI in service.',
   category: 'Emerging Tech',
@@ -155,7 +155,7 @@ export const post: BlogPost = {
   imageAlt:
     'Seen over her shoulder, a support agent with curly dark hair in a mustard sweater and a headset works through a list of conversations marked with green dots and one orange dot, an orange mug on her desk.',
   meta: {
-    title: 'AI Agents for Customer Service: What They Resolve (2026)',
+    title: 'AI Agents for Customer Service: What They Resolve (2027)',
     description:
       'AI agents for customer service at mid-sized companies: which tickets they resolve, what goes to a person, rent vs build, handoffs and how to measure.',
   },

@@ -139,7 +139,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'Participants choose their own supports, so the job is to be easy to find and easy to trust. Build a short website that says exactly what you do, where and when, and your qualifications and screening. Set up a Google Business Profile for your service area, ask happy clients for reviews without offering anything in return, and introduce yourself to support coordinators and plan managers in your area with a one-page summary.' },
   { category: 'marketing', question: 'What does an NDIS marketing agency do?',
     answer: 'It helps a provider get found and chosen: website design, SEO so your pages show up for local searches like ‘occupational therapy NDIS Parramatta’, Google Business Profile, content for support coordinators, and sometimes ads and social media. A good one knows the NDIS logo rules, the Code of Conduct limits on inducements and pricing, and accessibility.' },
-  { category: 'marketing', question: 'Is SEO still worth it in 2026?',
+  { category: 'marketing', question: 'Is SEO still worth it in 2027?',
     answer: 'For NDIS providers, yes, if it is done for people rather than for tricks. Families and support coordinators search for a support plus a suburb, and Google often shows an AI Overview that pulls from clear, specific pages. Clear pages for each support and area, with accurate details and plain answers, are what Google and AI assistants tend to cite.' },
 
   // ── Working ──

@@ -4,7 +4,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: 'best-b2b-ecommerce-platform-manufacturers-distributors-2026',
   slug: 'best-b2b-ecommerce-platform-manufacturers-distributors-2026',
-  title: 'Best B2B Ecommerce Platform for Manufacturers and Distributors (2026)',
+  title: 'Best B2B Ecommerce Platform for Manufacturers and Distributors (2027)',
   excerpt:
     "There is no single best B2B ecommerce platform. The right one depends on your ERP, how your buyers order and whether you also sell to consumers. We compared OroCommerce, Shopify Plus, BigCommerce B2B Edition, Adobe Commerce, Sana Commerce, SAP Commerce Cloud and commercetools against each vendor's own documentation.",
   category: 'E-Commerce Development',
@@ -27,7 +27,7 @@ export const post: BlogPost = {
   imageAlt:
     'A distribution warehouse aisle with tall racks of shrink-wrapped pallets and a forklift at the far end',
   meta: {
-    title: 'Best Ecommerce Platform for B2B: 7 Compared 2026 | FactoryJet',
+    title: 'Best Ecommerce Platform for B2B: 7 Compared 2027 | FactoryJet',
     description:
       'Best ecommerce platform for B2B manufacturers and distributors: Shopify, BigCommerce, Adobe, Oro, Sana, SAP and commercetools, checked against vendor docs.',
   },

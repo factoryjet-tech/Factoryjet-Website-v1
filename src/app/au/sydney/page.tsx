@@ -445,7 +445,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     answer: 'A store on a platform such as Shopify or WooCommerce with a custom theme takes 3 to 5 weeks. A store with subscriptions, B2B pricing or a migration takes 5 to 8 weeks. Headless, custom or ERP-heavy builds take 8 to 14 weeks. Product data and sign-offs that arrive late move the date more than the code does, so we flag early which items sit with you.' },
 
   // ---------- Platforms ----------
-  { category: 'platforms', question: 'Is Shopify still worth it in 2026?',
+  { category: 'platforms', question: 'Is Shopify still worth it in 2027?',
     answer: 'For most small and mid-sized stores, yes. Shopify describes itself as one place to sell online and in person, with payments and fulfilment run from one place. It stops fitting when pricing, quoting or ordering rules are unusual enough that apps pile up to work around the platform. If three or more apps exist only to bend the checkout, compare a custom build.' },
   { category: 'platforms', question: 'Who is Shopify’s biggest competitor?',
     answer: 'It depends on the store. For a business already on WordPress it is WooCommerce, which is open source and built on WordPress. For large catalogues and complex B2B rules it is Adobe Commerce, which many people still call Magento. Sydney search data puts the three close together: about 90 monthly searches for a WooCommerce developer, 50 for Shopify developers and 40 for a Magento developer.',
@@ -479,7 +479,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   { category: 'selling', question: 'Do you need an ABN for ecommerce?',
     answer: 'If you are running a business, in practice yes. business.gov.au says registration is free and that an ABN lets you claim GST credits and register a .au domain name. NSW Fair Trading requires your ABN or ACN on proof of transaction, which can be a digital receipt. The ATO requires GST registration once GST turnover reaches $75,000, and you need an ABN before you can register.',
     links: [{ href: 'https://business.gov.au/registrations/register-for-an-australian-business-number-abn', label: 'business.gov.au: register for an ABN' }] },
-  { category: 'selling', question: 'Is e-commerce worth it in 2026?',
+  { category: 'selling', question: 'Is e-commerce worth it in 2027?',
     answer: 'It is worth it when you can deliver the product at a healthy margin after freight and returns, and when people already search for it. Greater Sydney had 5,638,830 residents at 30 June 2025 on the ABS count. ABS figures also show retail trade businesses grew 0.1 per cent in 2025–26, against 4.9 per cent for transport, postal and warehousing. Start with a small range and measure what sells.' },
 
   // ---------- Website design ----------
@@ -492,7 +492,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     answer: 'It is a rule of thumb that visitors leave a page that has not shown them something useful within about three seconds. Google’s published mark is stricter. It asks for the largest piece of content to appear within 2.5 seconds of the page starting to load. Measure your own pages before changing anything. Often the first fix is the size of the images that load first.' },
   { category: 'websites', question: 'What are the 7 steps in web design?',
     answer: 'Lists vary. Ours for a Sydney store runs: a free review, a working demo, a written scope with a fixed price, a workshop to decide which system owns stock and price, design for the phone first, build and test with real orders, then launch and handover. The order matters more than the count. Settling the data before the design saves the most rework.' },
-  { category: 'websites', question: 'Is web design still in demand in 2026?',
+  { category: 'websites', question: 'Is web design still in demand in 2027?',
     answer: 'Yes. About 2,400 searches a month are for website design in Sydney and its close variants. Google showed no AI Overview for “web design sydney” or “small business web design sydney” when we checked on 11 October 2026, so the ordinary results and the Maps pack still take the click on those searches. What has changed is the standard buyers expect on a phone.' },
 
   // ---------- AI ----------

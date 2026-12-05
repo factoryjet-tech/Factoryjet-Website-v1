@@ -187,7 +187,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'hydrogen',
-    question: 'What is Shopify Hydrogen in 2026?',
+    question: 'What is Shopify Hydrogen in 2027?',
     answer:
       'Hydrogen is Shopify\'s headless toolkit. Version 2026-10 handles the Shopify-specific parts that are easy to get wrong: the cart, variant selection, collection filtering, analytics, and the routes that apps and checkout depend on. It plugs into frameworks that run server code, including Next.js, React Router, Nuxt, Astro and SvelteKit, and leaves routing and UI to them.',
   },
@@ -746,7 +746,7 @@ export default function ShopifyPlusVsHeadlessNextjsPage() {
                 <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#F05A28] block mb-2">
                   ARCHITECTURAL PROFILE // HYDROGEN &amp; OXYGEN
                 </span>
-                <h2 className="text-2xl font-bold text-[#14110F] mb-4">Where Hydrogen and Oxygen Fit in 2026</h2>
+                <h2 className="text-2xl font-bold text-[#14110F] mb-4">Where Hydrogen and Oxygen Fit in 2027</h2>
                 <p className="text-base text-[#46403B] leading-relaxed mb-4">
                   Hydrogen used to be a separate framework you picked instead of Next.js. Since version 2026-10 it is a
                   toolkit that sits inside your framework and handles the Shopify parts: cart, variant selection,

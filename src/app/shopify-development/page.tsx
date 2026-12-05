@@ -317,7 +317,7 @@ const SHOPIFY_QUESTIONS = [
     sources: [SRC.shopifyPricing, SRC.razorpay],
   },
   {
-    q: 'Is Shopify still worth it in 2026?',
+    q: 'Is Shopify still worth it in 2027?',
     a: [
       'For most Indian D2C brands, yes. Shopify runs hosting, security, checkout and updates, so your team spends time on products and marketing instead of servers. It is less suited to a business that needs deep custom logic on every order, or one that wants no monthly fee at all. The real question is fit: count your channels, catalogue size, B2B needs and the apps you would pay for, then compare the total with WooCommerce or a custom build.',
     ],

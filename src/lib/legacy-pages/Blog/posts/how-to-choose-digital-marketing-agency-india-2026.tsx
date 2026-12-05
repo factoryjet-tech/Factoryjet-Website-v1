@@ -36,7 +36,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'What are the 7 types of digital marketing services?',
-    a: 'These map to the seven channels above, packaged as services: search engine optimization, content creation, social media management, paid advertising, email and messaging campaigns, influencer campaigns, and analytics and reporting. In 2026 add two newer ones worth asking about: GEO (getting recommended by AI tools like ChatGPT) and AEO (getting picked for instant answers such as Google AI Overviews). You rarely need all of them at once. A good agency tells you which two or three will move your number first.',
+    a: 'These map to the seven channels above, packaged as services: search engine optimization, content creation, social media management, paid advertising, email and messaging campaigns, influencer campaigns, and analytics and reporting. In 2027 add two newer ones worth asking about: GEO (getting recommended by AI tools like ChatGPT) and AEO (getting picked for instant answers such as Google AI Overviews). You rarely need all of them at once. A good agency tells you which two or three will move your number first.',
   },
   {
     q: 'What are the big 4 companies for digital marketing?',
@@ -107,7 +107,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '311',
   slug: 'how-to-choose-digital-marketing-agency-india-2026',
-  title: 'How to Choose the Best Digital Marketing Agency in India (2026 Guide)',
+  title: 'How to Choose the Best Digital Marketing Agency in India (2027 Guide)',
   excerpt:
     'A plain-language, buyer-first guide to choosing a digital marketing agency in India. The exact checks, questions, and red flags that separate a real partner from a good pitch, with real agencies named openly (yes, we are on the list).',
   category: 'Web Design & Strategy',
@@ -118,7 +118,7 @@ export const post: BlogPost = {
   imageAlt:
     'A business owner reviewing marketing analytics and reports with a digital marketing team in a bright Indian office',
   meta: {
-    title: 'How to Choose a Digital Marketing Agency in India (2026)',
+    title: 'How to Choose a Digital Marketing Agency in India (2027)',
     description:
       'A plain-English guide to choosing a digital marketing agency in India: checks, questions to ask, red flags, real agencies named and 24 buyer FAQs.',
   },
@@ -143,7 +143,7 @@ export const post: BlogPost = {
               '@id':
                 'https://factoryjet.com/blog/how-to-choose-digital-marketing-agency-india-2026#webpage',
               url: 'https://factoryjet.com/blog/how-to-choose-digital-marketing-agency-india-2026',
-              name: 'How to Choose the Best Digital Marketing Agency in India (2026 Guide)',
+              name: 'How to Choose the Best Digital Marketing Agency in India (2027 Guide)',
               description:
                 'A plain-language, buyer-first guide to choosing a digital marketing agency in India: the checks, the questions to ask, the red flags, and real agencies named honestly.',
               inLanguage: 'en-IN',
@@ -459,7 +459,7 @@ export const post: BlogPost = {
             </tr>
             <tr className="bg-white">
               <td className="p-3 border font-semibold text-gray-900">Only talks about old-style SEO</td>
-              <td className="p-3 border text-gray-800">In 2026, ignoring AI search leaves you invisible where buyers now look.</td>
+              <td className="p-3 border text-gray-800">In 2027, ignoring AI search leaves you invisible where buyers now look.</td>
             </tr>
           </tbody>
         </table>

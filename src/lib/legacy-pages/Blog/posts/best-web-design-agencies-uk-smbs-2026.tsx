@@ -5,7 +5,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 export const post: BlogPost = {
   id: '106',
   slug: "best-web-design-agencies-uk-smbs-2026",
-  title: "10 Best Web Design Agencies in the UK for Small Businesses in 2026",
+  title: "10 Best Web Design Agencies in the UK for Small Businesses in 2027",
   excerpt: "Ten UK web design agencies for small businesses, each checked on its own website on 29 Nov 2026: where they are, who they serve, what they publish on price and delivery, plus UK cost ranges from two named 2026 price guides.",
   category: "Web Design & Strategy",
   author: 'Bhavesh Barot',
@@ -14,7 +14,7 @@ export const post: BlogPost = {
   readTime: '13 min read',
   imageUrl: "/blog-images/best-web-design-agencies-uk-smbs-2026-hero.webp",
   meta: {
-    title: "10 Best UK Web Design Agencies for Small Business (2026)",
+    title: "10 Best UK Web Design Agencies for Small Business (2027)",
     description: "10 UK web design agencies for small businesses, checked on their own sites on 29 Nov 2026. Locations, platforms, published prices and sourced UK cost ranges.",
   },
   cta: {
@@ -36,7 +36,7 @@ export const post: BlogPost = {
     "Before you sign, get the scope, page count, payment milestones and who owns the domain, hosting and code written into the quote.",
   ],
   faqs: [
-    { q: "How much does a small business website cost in the UK in 2026?", a: "Most UK businesses pay £3,000 to £6,000 for a professionally built website, according to Whito's UK price guide, updated 27 November 2026. ExpertSure's UK guide (prices verified October 2026) gives a wider spread: £500 to £10,000 with a freelancer, or £3,000 to £30,000 or more with an agency. These are market ranges. FactoryJet quotes a fixed price per phase in writing after a short scoping call." },
+    { q: "How much does a small business website cost in the UK in 2027?", a: "Most UK businesses pay £3,000 to £6,000 for a professionally built website, according to Whito's UK price guide, updated 27 November 2026. ExpertSure's UK guide (prices verified October 2026) gives a wider spread: £500 to £10,000 with a freelancer, or £3,000 to £30,000 or more with an agency. These are market ranges. FactoryJet quotes a fixed price per phase in writing after a short scoping call." },
     { q: "How much should a simple 5-page website cost?", a: "A 5-page brochure site costs £1,500 to £3,000 from a freelancer and £3,000 to £5,000 from an agency, according to Whito's UK price guide. The gap comes down to who does the work, how much design is bespoke, and what is bundled in, such as copywriting, hosting or SEO set-up. Ask every supplier to price the same written scope so the quotes compare like for like." },
     { q: "Should I hire a freelancer or an agency for my business website?", a: "Freelancers usually cost less per hour. Whito lists UK freelancer rates at £40 to £70 an hour and agency rates at £60 to £150 an hour. An agency gives you more people to cover design, build, testing and support, and more cover if one person is off. A freelancer suits a small brochure site with a clear brief. An agency suits a site with ecommerce, bookings or integrations." },
     { q: "How much does an ecommerce website cost in the UK?", a: "Ecommerce websites range from £5,000 to £20,000 or more, according to Whito's UK price guide. ExpertSure puts a small WooCommerce build at £3,000 to £10,000 and says a custom WooCommerce build with 500 products can run £10,000 to £35,000. Product count, payment options, delivery rules and links to stock or accounting software move the price most." },
@@ -69,14 +69,14 @@ export const post: BlogPost = {
           <li>The 10 best UK web design agencies for small businesses</li>
           <li>Comparison table: location, platforms, prices, delivery</li>
           <li>How we chose these agencies</li>
-          <li>What a small business website costs in the UK in 2026</li>
+          <li>What a small business website costs in the UK in 2027</li>
           <li>Five checks before you sign with any agency</li>
         </ul>
       </div>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">The short answer</h2>
       <p className="text-lg leading-relaxed mb-6">
-        The best web design agencies in the UK for small businesses in 2026 are FactoryJet, which quotes a fixed price per phase in writing after a short scoping call and delivers websites of up to 5 pages in 7 days, then Red Website Design in Widnes, Fat Cow Media and Dot it Media in London, and MadeByShape in Manchester.
+        The best web design agencies in the UK for small businesses in 2027 are FactoryJet, which quotes a fixed price per phase in writing after a short scoping call and delivers websites of up to 5 pages in 7 days, then Red Website Design in Widnes, Fat Cow Media and Dot it Media in London, and MadeByShape in Manchester.
       </p>
       <p className="mb-6 text-sm text-gray-600">FactoryJet wrote this list and lists itself first. Every fact about the other nine agencies comes from that agency&apos;s own website, checked on 29 Nov 2026.</p>
 
@@ -229,7 +229,7 @@ export const post: BlogPost = {
       </ol>
       <p className="mb-4">What we did not do: we did not run speed or Lighthouse tests on any agency&apos;s site, and we did not contact the agencies. Review counts are the agencies&apos; own figures.</p>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">What a small business website costs in the UK in 2026</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">What a small business website costs in the UK in 2027</h2>
       <p className="mb-4">These are UK market ranges from two price guides we read on 29 Nov 2026. They are not FactoryJet prices. FactoryJet quotes a fixed price per phase in writing after a short scoping call.</p>
       <div className="overflow-x-auto mb-6 max-w-full" style={{ maxWidth: '100%', contain: 'inline-size' }}>
         <table className="min-w-full border-collapse border border-gray-300">

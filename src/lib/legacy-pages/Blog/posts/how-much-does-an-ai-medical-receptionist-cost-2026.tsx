@@ -6,18 +6,18 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: 'how-much-does-an-ai-medical-receptionist-cost-2026',
   slug: 'how-much-does-an-ai-medical-receptionist-cost-2026',
-  title: 'How Much Does an AI Medical Receptionist Cost in 2026? EHR Integration, HIPAA Compliance & ROI Breakdown',
+  title: 'How Much Does an AI Medical Receptionist Cost in 2027? EHR Integration, HIPAA Compliance & ROI Breakdown',
   excerpt:
-    'Call volume, EHR integration and compliance scope drive what an AI medical receptionist costs in 2026. This guide covers each one, and when an off-the-shelf product is the better buy.',
+    'Call volume, EHR integration and compliance scope drive what an AI medical receptionist costs in 2027. This guide covers each one, and when an off-the-shelf product is the better buy.',
   date: 'September 1, 2026',
   readTime: '14 min read',
   author: 'Bhavesh Barot',
   category: 'Emerging Tech',
   imageUrl: '/images/healthcare/healthcare-ai-receptionist-desk.jpg',
   meta: {
-    title: 'AI Medical Receptionist Cost in 2026',
+    title: 'AI Medical Receptionist Cost in 2027',
     description:
-      'What drives AI medical receptionist cost in 2026: call volume, EHR integration and compliance scope, plus when an off-the-shelf product is the better buy.',
+      'What drives AI medical receptionist cost in 2027: call volume, EHR integration and compliance scope, plus when an off-the-shelf product is the better buy.',
   },
   faqs: [
     {
@@ -125,7 +125,7 @@ export const post: BlogPost = {
         In private practice economics, an unanswered phone call is lost clinical revenue. When a prospective patient with acute toothache or a family seeking a pediatric consultation reaches a busy signal, over 70% immediately hang up and dial a competing clinic down the road.
       </p>
       <p>
-        Modern healthcare AI voice receptionists have evolved far beyond frustrating touch-tone IVRs. Powered by sub-500 millisecond conversational voice models and direct Electronic Health Record (EHR) API integrations, these systems answer calls on the first ring, verify insurance eligibility, and schedule appointments directly on provider calendars. But what does it actually cost to engineer and deploy a HIPAA-compliant medical AI receptionist in 2026?
+        Modern healthcare AI voice receptionists have evolved far beyond frustrating touch-tone IVRs. Powered by sub-500 millisecond conversational voice models and direct Electronic Health Record (EHR) API integrations, these systems answer calls on the first ring, verify insurance eligibility, and schedule appointments directly on provider calendars. But what does it actually cost to engineer and deploy a HIPAA-compliant medical AI receptionist in 2027?
       </p>
 
       <h2>The Four Structural Layers of Healthcare AI Agent Cost</h2>
@@ -338,7 +338,7 @@ export const post: BlogPost = {
 
       <h2>Conclusion: Converting Fixed Overhead into Practice Revenue Growth</h2>
       <p>
-        In 2026, an AI medical receptionist is no longer an experimental luxury; it is a foundational competitive advantage for American healthcare and dental practices. By capturing 100% of inbound patient phone inquiries, eliminating hold times, and scheduling appointments directly inside your EHR 24 hours a day, practices recover tens of thousands of dollars in lost patient revenue while liberating human clinical coordinators to deliver exceptional in-person patient care.
+        In 2027, an AI medical receptionist is no longer an experimental luxury; it is a foundational competitive advantage for American healthcare and dental practices. By capturing 100% of inbound patient phone inquiries, eliminating hold times, and scheduling appointments directly inside your EHR 24 hours a day, practices recover tens of thousands of dollars in lost patient revenue while liberating human clinical coordinators to deliver exceptional in-person patient care.
       </p>
 
     </article>

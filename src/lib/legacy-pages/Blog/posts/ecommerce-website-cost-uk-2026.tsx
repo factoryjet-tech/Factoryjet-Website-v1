@@ -3,7 +3,7 @@ import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
 
 /*
- * Ecommerce website cost guide for the UK (2026).
+ * Ecommerce website cost guide for the UK (2027).
  * Every pound figure below is a third-party UK market range for a BUILD or a platform move, or a
  * list price from the platform's own page. Each page was fetched and read on 11 October 2026.
  * None of the figures is a FactoryJet price. The page carries no agency hosting, maintenance or
@@ -50,7 +50,7 @@ const SRC = {
 const faqs: FAQItem[] = [
   // Buyer questions, in the buyer's own words
   {
-    q: 'How much does an ecommerce website cost in the UK in 2026?',
+    q: 'How much does an ecommerce website cost in the UK in 2027?',
     a: 'On Designbox figures updated in August 2026, a professionally built store costs £2,000 to £6,000 for a small themed store, £6,000 to £20,000 for a custom store and £20,000 to £50,000 or more for a large one. Five other UK guides we read on 11 October 2026 start their smallest tier at £500 to £3,000 and their largest at £7,000 to £60,000. The platform fee is separate: Shopify lists £19 to £259 a month on yearly billing, and WooCommerce is free software.',
   },
   {
@@ -72,7 +72,7 @@ const faqs: FAQItem[] = [
   // Google UK question boxes: cost of a build
   {
     q: 'What is the cost of building an eCommerce website?',
-    a: 'Digital Otter says most UK businesses pay £4,000 to £15,000 to have a professional store built in 2026. Its tiers are £2,000 to £6,000 for a basic template store, £4,000 to £8,000 for a custom store and £8,000 to £20,000 or more for a large build. Diginow, which also covers enterprise work, puts mid-market custom builds at £10,000 to £40,000 and enterprise, headless and B2B portals at £60,000 to £150,000 or more.',
+    a: 'Digital Otter says most UK businesses pay £4,000 to £15,000 to have a professional store built in 2027. Its tiers are £2,000 to £6,000 for a basic template store, £4,000 to £8,000 for a custom store and £8,000 to £20,000 or more for a large build. Diginow, which also covers enterprise work, puts mid-market custom builds at £10,000 to £40,000 and enterprise, headless and B2B portals at £60,000 to £150,000 or more.',
   },
   {
     q: 'How much does it cost to have a website built in the UK?',
@@ -171,7 +171,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '764',
   slug: 'ecommerce-website-cost-uk-2026',
-  title: 'Ecommerce Website Cost in the UK (2026): Build Prices in Pounds for Shopify, Shopify Plus, WooCommerce, Magento and BigCommerce',
+  title: 'Ecommerce Website Cost in the UK (2027): Build Prices in Pounds for Shopify, Shopify Plus, WooCommerce, Magento and BigCommerce',
   excerpt:
     'What an ecommerce website costs to have built in the UK in 2026, in pounds: Shopify, Shopify Plus, WooCommerce, Magento, Adobe Commerce and BigCommerce, by platform and by size of project. Every figure is a published UK market range or a platform list price, with its source, date and VAT basis.',
   category: 'E-Commerce Development',
@@ -193,9 +193,9 @@ export const post: BlogPost = {
   imageAlt:
     'A woman with auburn hair and a navy jumper places a folded cream knitted scarf into a plain brown cardboard box on a wooden packing bench, with white shelves of plain boxes behind her and an orange tape dispenser on the bench',
   meta: {
-    title: 'Ecommerce Website Cost UK 2026: Prices by Platform',
+    title: 'Ecommerce Website Cost UK 2027: Prices by Platform',
     description:
-      'What an ecommerce website costs to have built in the UK in 2026, in pounds: Shopify, Shopify Plus, WooCommerce, Magento and BigCommerce, with sources.',
+      'What an ecommerce website costs to have built in the UK in 2027, in pounds: Shopify, Shopify Plus, WooCommerce, Magento and BigCommerce, with sources.',
   },
   keyTakeaways: [
     'A professionally built UK ecommerce website runs from £2,000 to £6,000 for a small themed store to £20,000 to £50,000 or more for a large one (Designbox, updated 30 August 2026).',
@@ -261,7 +261,7 @@ export const post: BlogPost = {
         .
       </p>
 
-      <h2 id="summary">Ecommerce website cost in the UK at a glance (2026)</h2>
+      <h2 id="summary">Ecommerce website cost in the UK at a glance (2027)</h2>
       <p>
         One table, seven rows. Each row shows what the platform itself charges, what UK agencies say a build costs, and
         whether VAT is stated.

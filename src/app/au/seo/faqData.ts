@@ -304,7 +304,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   // ==== AI and the future of search ====
   {
     category: 'ai',
-    question: 'Is SEO still worth it in 2026?',
+    question: 'Is SEO still worth it in 2027?',
     answer:
       'Yes, particularly for local services in Australia. When we measured 24 Australian SEO search results in September 2026, an AI Overview appeared on only 2 of the 14 city searches, while a Google map pack appeared on most of them. National and informational searches showed AI Overviews far more often. So local rankings still earn the click, while national content needs to be written so AI summaries can cite it.',
   },

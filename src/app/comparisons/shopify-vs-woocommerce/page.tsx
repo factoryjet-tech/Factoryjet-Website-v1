@@ -9,7 +9,7 @@ import '@/components/v2/PlatformPage.css';
 
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
 const PAGE_MODIFIED = '2026-10-22';
-const PAGE_TITLE = 'Shopify vs WooCommerce: Real Costs and Trade-offs (2026)';
+const PAGE_TITLE = 'Shopify vs WooCommerce: Real Costs and Trade-offs (2027)';
 const PAGE_DESCRIPTION =
   'Shopify vs WooCommerce for US stores: Shopify plan prices, WooPayments and Shopify Payments rates, hosting needs and upkeep. Vendor sources checked 22 Oct 2026.';
 
@@ -82,7 +82,7 @@ const FAQ_ITEMS = [
   },
   {
     category: 'tco',
-    question: 'How much does Shopify cost per month in 2026?',
+    question: 'How much does Shopify cost per month in 2027?',
     answer:
       'Shopify lists Basic at $29 a month billed yearly or $39 month to month, Grow at $89 or $105, Advanced at $359 or $399, and Plus from $2,300 a month. Shopify also offers a free 3-day trial, and says most plans then cost $1 a month for the first 3 months. Every plan includes unlimited web hosting and a free SSL certificate.',
   },
@@ -204,7 +204,7 @@ const FAQ_ITEMS = [
   },
   {
     category: 'migration',
-    question: 'Is Shopify still worth it in 2026 for a growing store?',
+    question: 'Is Shopify still worth it in 2027 for a growing store?',
     answer:
       'For most growing consumer brands, yes. The case is strongest when you use Shopify Payments, which avoids the third-party fee, and when you have no in-house developer to manage WordPress updates. It is weaker if you depend on a processor Shopify charges a fee on, or your store is mainly a content site where WordPress already does the heavy lifting.',
   },

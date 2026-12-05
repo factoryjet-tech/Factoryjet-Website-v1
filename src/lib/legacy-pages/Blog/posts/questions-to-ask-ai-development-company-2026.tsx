@@ -181,7 +181,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '783',
   slug: 'questions-to-ask-ai-development-company-2026',
-  title: '15 Questions to Ask an AI Development Company Before You Hire or Sign, and the Red Flags (2026)',
+  title: '15 Questions to Ask an AI Development Company Before You Hire or Sign, and the Red Flags (2027)',
   excerpt:
     'The 15 questions to ask an AI development company or AI automation agency before you hire or sign, what a good answer sounds like, twelve red flags, a weighted scorecard for three firms, reference-call questions, and the NIST, OWASP, ICO and OAIC checks for the US, UK and Australia.',
   category: 'Emerging Tech',
@@ -750,13 +750,13 @@ export const post: BlogPost = {
       <div className="bg-[#FAF8F5] border border-[#E5DFD7] rounded-xl p-6 my-10">
         <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-3">More 2026 decision guides</p>
         <ul className="mb-0">
-          <li><a href="/blog/ai-automation-agency-cost-2026">AI automation agency cost in 2026</a>: project and retainer ranges by company size and job.</li>
-          <li><a href="/blog/ai-mvp-development-cost-2026">AI MVP development cost in 2026</a>: what a first AI product costs to build, by scope.</li>
+          <li><a href="/blog/ai-automation-agency-cost-2026">AI automation agency cost in 2027</a>: project and retainer ranges by company size and job.</li>
+          <li><a href="/blog/ai-mvp-development-cost-2026">AI MVP development cost in 2027</a>: what a first AI product costs to build, by scope.</li>
           <li><a href="/blog/ai-agency-vs-in-house-vs-freelancer-2026">AI agency vs in-house engineer vs freelancer</a>: which to pick for your company size.</li>
           <li><a href="/blog/ai-agent-development-contract-checklist-2026">AI agent development contract checklist</a>: 14 clauses on data, ownership and support.</li>
           <li><a href="/blog/why-ai-agent-projects-fail-2026">Why AI agent projects fail</a>: what the research found and how to avoid it.</li>
           <li><a href="/blog/copilot-studio-vs-custom-ai-agents-2026">Copilot Studio vs a custom AI agent</a>: pricing and when each wins.</li>
-          <li><a href="/blog/enterprise-ai-agent-cost-2026">Enterprise AI agent cost in 2026</a>: build ranges and what drives them.</li>
+          <li><a href="/blog/enterprise-ai-agent-cost-2026">Enterprise AI agent cost in 2027</a>: build ranges and what drives them.</li>
         </ul>
       </div>
 

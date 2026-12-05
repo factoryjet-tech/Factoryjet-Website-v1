@@ -489,7 +489,7 @@ const FAQS: FAQItem[] = [
 export const post: BlogPost = {
   id: '763',
   slug: 'best-shopify-plus-agencies-uk-2026',
-  title: 'Best Shopify Plus Agencies for UK Brands (2026): 15 Compared by Buyer Type',
+  title: 'Best Shopify Plus Agencies for UK Brands (2027): 15 Compared by Buyer Type',
   excerpt:
     'A fact-checked guide to Shopify Plus agencies for UK brands. The tier Shopify shows for each firm, where each one is based, who it suits, which platforms it works with, what it publishes about price, and how to choose. FactoryJet is on the list and says so.',
   category: 'E-Commerce Development',
@@ -500,7 +500,7 @@ export const post: BlogPost = {
   imageAlt:
     'A woman in a navy jumper holding an orange folder and a man in a grey shirt stand at a wooden table with three blank white cards laid in a row, in front of a clothes rail and shelves of brown boxes',
   meta: {
-    title: 'Shopify Plus Agency UK: Best Agencies for 2026 | FactoryJet',
+    title: 'Shopify Plus Agency UK: Best Agencies for 2027 | FactoryJet',
     description:
       'Compare 15 Shopify Plus agencies for UK brands: the tier Shopify shows for each, where each is based, who it suits and the prices they publish.',
   },
@@ -523,7 +523,7 @@ export const post: BlogPost = {
               '@type': 'WebPage',
               '@id': PAGE_URL,
               url: PAGE_URL,
-              name: 'Best Shopify Plus Agencies for UK Brands (2026): 15 Compared by Buyer Type',
+              name: 'Best Shopify Plus Agencies for UK Brands (2027): 15 Compared by Buyer Type',
               description:
                 'Compare 15 Shopify Plus agencies for UK brands: the tier Shopify shows for each, where each is based, who it suits and the prices they publish.',
               inLanguage: 'en-GB',
@@ -540,7 +540,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'Shopify Plus agencies for UK brands compared (2026)',
+              name: 'Shopify Plus agencies for UK brands compared (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((a, i) => ({

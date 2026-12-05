@@ -535,7 +535,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'ai',
-    question: 'Is SEO dead for HVAC in 2026?',
+    question: 'Is SEO dead for HVAC in 2027?',
     answer:
       'No. Homeowners still search for AC and furnace repair every day, and the map pack still takes most of those calls. What changed is that AI answers now appear for many questions, which rewards companies whose sites answer those questions clearly.',
   },

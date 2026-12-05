@@ -141,7 +141,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '777',
   slug: 'ai-agents-for-finance-accounting-teams-2026',
-  title: 'AI Agents for Finance and Accounting Teams: AP, Cash Application, Collections and Close (2026)',
+  title: 'AI Agents for Finance and Accounting Teams: AP, Cash Application, Collections and Close (2027)',
   excerpt:
     'What AI agents can take on for finance and accounting teams at mid-sized companies: invoice capture and three-way match, cash application, collections reminders, statement reconciliation, bookkeeping and close preparation, with Gartner\'s 2025 finance AI adoption data and the controls that keep payments with people.',
   category: 'Emerging Tech',
@@ -153,7 +153,7 @@ export const post: BlogPost = {
   imageAlt:
     'Seen over her shoulder, a woman in a plum blazer reviews two monitors, a table with two rows tinted orange and a grey bar chart, beside a desk calculator and an orange pen.',
   meta: {
-    title: 'AI Agents for Finance and Accounting Teams (2026)',
+    title: 'AI Agents for Finance and Accounting Teams (2027)',
     description:
       'AI agents for finance and accounting teams: invoice matching, cash application, collections, reconciliation and close, with Gartner 2025 data and controls.',
   },

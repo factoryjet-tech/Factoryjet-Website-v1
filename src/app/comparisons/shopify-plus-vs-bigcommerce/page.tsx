@@ -12,7 +12,7 @@ import '@/components/v2/PlatformPage.css';
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
 const IMG = '/images/us/marketplace';
 const PAGE_MODIFIED = '2026-10-22';
-const PAGE_TITLE = 'BigCommerce vs Shopify Plus: Fees, B2B and APIs (2026)';
+const PAGE_TITLE = 'BigCommerce vs Shopify Plus: Fees, B2B and APIs (2027)';
 const PAGE_DESCRIPTION =
   'BigCommerce vs Shopify Plus: Performance vs Plus pricing, gateway fees, B2B quoting, API rate limits and headless options. Vendor sources checked 22 Oct 2026.';
 
@@ -192,7 +192,7 @@ const FAQ_ITEMS = [
   },
   {
     category: 'decision',
-    question: 'Is Shopify still worth it in 2026?',
+    question: 'Is Shopify still worth it in 2027?',
     answer:
       'For most consumer brands, yes. Shopify says it has shipped over 100 product updates every 6 months since 2020 and reports 99.99% average uptime during the biggest sales events of the year. Those are Shopify’s own claims on its Plus pricing page. The case weakens if you sell mostly through your own gateway, where the 0.2% third-party fee adds up.',
   },

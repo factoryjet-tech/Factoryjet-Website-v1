@@ -924,8 +924,8 @@ export default function SmallBusinessWebDesignPage() {
 
       <RelatedGuides
         links={[
-          { href: '/blog/best-web-design-agencies-uk-smbs-2026', label: 'Best web design agencies for small business (2026)' },
-          { href: '/blog/website-cost-small-business-usa-2026', label: 'How much a small business website costs in 2026' },
+          { href: '/blog/best-web-design-agencies-uk-smbs-2026', label: 'Best web design agencies for small business (2027)' },
+          { href: '/blog/website-cost-small-business-usa-2026', label: 'How much a small business website costs in 2027' },
         ]}
       />
       <SiteFooter linkColumns={US_FOOTER_COLUMNS} />

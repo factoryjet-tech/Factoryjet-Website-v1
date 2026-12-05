@@ -5,7 +5,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 const SLUG = 'best-ai-agent-companies-financial-services';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const IMG = `/images/blog/${SLUG}`;
-const TITLE = 'Best AI Agent Companies for Financial Services (2026)';
+const TITLE = 'Best AI Agent Companies for Financial Services (2027)';
 const META_DESCRIPTION =
   'Nine AI agent companies for banks, credit unions, lenders and fintechs: platforms, custom builders and bank consultants, with systems and addresses.';
 
@@ -307,7 +307,7 @@ export const post: BlogPost = {
   imageAlt:
     'A man in his forties with a shaved head and a burgundy sweater compares two printed proposals side by side at a standing desk by a window, beside an orange folder',
   meta: {
-    title: 'AI Agent Companies for Financial Services 2026 | FactoryJet',
+    title: 'AI Agent Companies for Financial Services 2027 | FactoryJet',
     description: META_DESCRIPTION,
   },
   keyTakeaways: [
@@ -342,7 +342,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'AI agent companies for financial services compared (2026)',
+              name: 'AI agent companies for financial services compared (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((f, i) => ({

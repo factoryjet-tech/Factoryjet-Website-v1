@@ -3,7 +3,7 @@ import type { BlogPost, FAQItem } from '../data.types';
 
 const SLUG = 'best-bigcommerce-b2b-agencies-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
-const TITLE = 'Best BigCommerce B2B Edition Agencies (2026): 11 Compared for Distributors and Manufacturers';
+const TITLE = 'Best BigCommerce B2B Edition Agencies (2027): 11 Compared for Distributors and Manufacturers';
 const META_DESCRIPTION =
   'Compare 11 agencies that build on BigCommerce B2B Edition for US distributors and manufacturers. Directory tier, named B2B work, ERPs and published prices, re-checked 29 Nov 2026.';
 const READ_DATE = '16 Nov 2026';
@@ -364,7 +364,7 @@ export const post: BlogPost = {
   imageAlt:
     'A man holding a clipboard and a woman in an orange safety vest stand in a warehouse aisle as she points at plain cardboard cartons stacked on a pallet',
   meta: {
-    title: 'Best BigCommerce B2B Agencies 2026: 11 Compared',
+    title: 'Best BigCommerce B2B Agencies 2027: 11 Compared',
     description: META_DESCRIPTION,
   },
   keyTakeaways: [
@@ -399,7 +399,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'BigCommerce B2B Edition agencies compared (2026)',
+              name: 'BigCommerce B2B Edition agencies compared (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((f, i) => ({
@@ -655,7 +655,7 @@ export const post: BlogPost = {
       </p>
 
       <p className="text-sm text-gray-600 mt-8">
-        Related: <a href="/services/bigcommerce-b2b" className={link}>BigCommerce B2B Edition development</a> | <a href="/blog/best-bigcommerce-agencies-2026" className={link}>Best BigCommerce agencies (2026)</a> | <a href="/comparisons/shopify-plus-vs-bigcommerce" className={link}>Shopify Plus vs BigCommerce</a>
+        Related: <a href="/services/bigcommerce-b2b" className={link}>BigCommerce B2B Edition development</a> | <a href="/blog/best-bigcommerce-agencies-2026" className={link}>Best BigCommerce agencies (2027)</a> | <a href="/comparisons/shopify-plus-vs-bigcommerce" className={link}>Shopify Plus vs BigCommerce</a>
       </p>
     </>
   ),

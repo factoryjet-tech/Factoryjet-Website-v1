@@ -838,7 +838,7 @@ export default function AiReceptionistUKPage() {
                 Health information about a caller is special category data under UK GDPR, so a practice should
                 expect a DPIA, a clear AI disclosure in the greeting and a written retention period for recordings.
                 For UK market prices for AI receptionists, see the receptionist section of our{' '}
-                <a href="/blog/ai-cost-uk-2026#ai-receptionist-cost" style={{ textDecoration: 'underline', color: T.ink, fontWeight: 600 }}>AI cost in the UK (2026) guide</a>.
+                <a href="/blog/ai-cost-uk-2026#ai-receptionist-cost" style={{ textDecoration: 'underline', color: T.ink, fontWeight: 600 }}>AI cost in the UK (2027) guide</a>.
               </p>
             </div>
             <p style={srcNote}>

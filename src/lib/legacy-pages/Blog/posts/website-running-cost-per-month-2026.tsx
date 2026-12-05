@@ -110,7 +110,7 @@ export const post: BlogPost = {
   imageAlt:
     'An empty office desk with a laptop showing a hosting billing dashboard, a stack of printed invoices and a calculator beside it',
   meta: {
-    title: 'What a Website Costs to Run Per Month (2026)',
+    title: 'What a Website Costs to Run Per Month (2027)',
     description:
       'What a business website costs to run every month: the lines that recur, verified Shopify pricing, and the costs that only show up in year two.',
   },
@@ -330,7 +330,7 @@ export const post: BlogPost = {
         small sites and the last one anybody makes. If you want a number on what your current speed
         is costing you in lost conversions, the{' '}
         <a href="/ecommerce-speed-calculator">ecommerce speed calculator</a> puts one on it, and{' '}
-        <a href="/blog/core-web-vitals-optimization-service">Core Web Vitals in 2026</a> covers
+        <a href="/blog/core-web-vitals-optimization-service">Core Web Vitals in 2027</a> covers
         which metrics actually move.
       </p>
 

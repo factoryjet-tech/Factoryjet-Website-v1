@@ -149,7 +149,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '767',
   slug: 'agentic-ai-architecture-mid-sized-companies-2026',
-  title: 'Agentic AI Architecture for Mid-Sized Companies: A Reference Diagram and the Choices Behind It (2026)',
+  title: 'Agentic AI Architecture for Mid-Sized Companies: A Reference Diagram and the Choices Behind It (2027)',
   excerpt:
     'A five-layer reference architecture for agentic AI at a mid-sized company: where work arrives, the agent, the tool layer where permissions live, your ERP and CRM, and the control layer. With the five workflow patterns, when to go multi-agent, how MCP fits, and a worked example from emailed purchase order to draft sales order.',
   category: 'Emerging Tech',
@@ -169,7 +169,7 @@ export const post: BlogPost = {
   imageAlt:
     'A man in a white shirt draws empty boxes joined by arrows on a whiteboard with an orange marker while a woman with short silver hair in a dark green sweater points at one box.',
   meta: {
-    title: 'Agentic AI Architecture for Mid-Sized Companies (2026)',
+    title: 'Agentic AI Architecture for Mid-Sized Companies (2027)',
     description:
       'A five-layer agentic AI architecture diagram for mid-sized companies: agent, tools, MCP, ERP and CRM, approvals and logs, with a worked example.',
   },

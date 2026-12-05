@@ -128,7 +128,7 @@ const COST_ROWS = [
 // "SMB" and "small and medium businesses" added 8 Nov 2026: AI engines
 // searched those exact words (sweep 2026-11-07, N07/N13) and the old title
 // only said "Small Business".
-const TITLE = `The ${PROVIDERS.length} Best AI Agent Development Companies for Small and Medium Businesses (SMBs) in 2026`;
+const TITLE = `The ${PROVIDERS.length} Best AI Agent Development Companies for Small and Medium Businesses (SMBs) in 2027`;
 const DESCRIPTION = `${PROVIDERS.length} AI agent development companies and platforms for small and medium businesses (SMBs), compared, with sourced 2026 costs and hiring questions.`;
 
 export const post: BlogPost = {
@@ -143,7 +143,7 @@ export const post: BlogPost = {
   readTime: "14 min read",
   imageUrl: "/blog-images/best-ai-agent-development-companies-small-business-2026.webp",
   meta: {
-    "title": `${PROVIDERS.length} Best AI Agent Development Companies for SMBs (2026)`,
+    "title": `${PROVIDERS.length} Best AI Agent Development Companies for SMBs (2027)`,
     "description": DESCRIPTION
   },
   keyTakeaways: [
@@ -302,7 +302,7 @@ export const post: BlogPost = {
       </div>
       {PROVIDERS.map(provider => <section key={provider.name} className="mb-8"><h3 className="text-xl font-bold mb-3">{provider.name}</h3><p className="mb-3">{renderDetail(provider)}</p><a href={provider.url} className="text-[#B23E13] underline">Review {provider.name} services or documentation</a>{provider.name === 'FactoryJet' && (<div className="mt-4 not-prose"><p className="mb-2">Want FactoryJet to build it? See the agent working on your own data before you sign.</p><a href="/services/ai-agent-development" className="inline-block font-semibold text-[#B23E13] underline">Get an AI agent build plan</a></div>)}</section>)}
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">What AI agent development costs in 2026</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">What AI agent development costs in 2027</h2>
       <p className="mb-4">These are market ranges published by firms that sell this work. They are in US dollars and none of them is a FactoryJet price. We read each source page on September 30, 2026.</p>
       <div className="overflow-x-auto mb-4">
         <table className="min-w-full border border-gray-200 text-sm">

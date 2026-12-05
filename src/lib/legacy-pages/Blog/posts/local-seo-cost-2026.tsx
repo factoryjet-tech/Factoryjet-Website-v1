@@ -135,7 +135,7 @@ const TD = 'p-3 border border-gray-200';
 export const post: BlogPost = {
   id: '449',
   slug: 'local-seo-cost-2026',
-  title: 'How Much Does Local SEO Cost in the USA? 2026 Pricing, Itemized',
+  title: 'How Much Does Local SEO Cost in the USA? 2027 Pricing, Itemized',
   excerpt:
     'Agency guides put local SEO retainers at $500 to $3,000 a month, yet 43% of the smallest US businesses in one survey spend $100 to $500. The gap is scope. Here is every piece of local SEO work, and whether you pay for it once or every month.',
   category: 'Web Design & Strategy',
@@ -146,9 +146,9 @@ export const post: BlogPost = {
   imageAlt:
     'A local shop owner hands a customer a paper bag across the counter of a small independent store',
   meta: {
-    title: 'Local SEO Cost 2026: Pricing, Itemized for Small Businesses',
+    title: 'Local SEO Cost 2027: Pricing, Itemized for Small Businesses',
     description:
-      'What local SEO costs a US small business in 2026, itemized: Google Business Profile, reviews, citations, location pages and links. One-time vs monthly.',
+      'What local SEO costs a US small business in 2027, itemized: Google Business Profile, reviews, citations, location pages and links. One-time vs monthly.',
   },
   keyTakeaways: [
     'There is no list price. WebFX\'s 2026 guide puts local SEO retainers at $500 to $3,000 a month and one-time projects at $500 to $5,000.',
@@ -564,7 +564,7 @@ export const post: BlogPost = {
       </ul>
       <p>
         For the same math on a full program, see{' '}
-        <a href="/blog/seo-cost-small-business-2026" className={LINK}>what SEO costs a small business in 2026</a>.
+        <a href="/blog/seo-cost-small-business-2026" className={LINK}>what SEO costs a small business in 2027</a>.
       </p>
 
       {/* Section 7 */}

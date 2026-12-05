@@ -6,9 +6,9 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 const SLUG = 'best-shopify-plus-agencies-usa-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const IMG = `/images/blog/${SLUG}`;
-const TITLE = 'Best Shopify Plus Agencies for US Brands (2026): 14 Compared by Buyer Type, Including Us';
+const TITLE = 'Best Shopify Plus Agencies for US Brands (2027): 14 Compared by Buyer Type, Including Us';
 const META_DESCRIPTION =
-  'Compare 14 Shopify Plus agencies for US brands in 2026: consumer brands, replatforming and B2B wholesale. Shopify tier, base, systems and published prices.';
+  'Compare 14 Shopify Plus agencies for US brands in 2027: consumer brands, replatforming and B2B wholesale. Shopify tier, base, systems and published prices.';
 
 // Every fact about every firm below was read on that firm's own website and on
 // its Shopify Partner Directory profile on 11 October 2026 and re-checked on
@@ -423,7 +423,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'Is a Shopify Platinum partner always the best choice?',
-    a: 'No. The Shopify tiering guide says credentials are waived for 2026 and only commercial activity is evaluated, so a tier shows how much Shopify business a partner brings in. It does not show whether the firm has built your kind of store or connected your ERP. A Platinum firm that names $50M brands as its clients can be the wrong size for a $5M wholesaler. Use the tier to confirm scale, then ask for a project like yours.',
+    a: 'No. The Shopify tiering guide says credentials are waived for 2027 and only commercial activity is evaluated, so a tier shows how much Shopify business a partner brings in. It does not show whether the firm has built your kind of store or connected your ERP. A Platinum firm that names $50M brands as its clients can be the wrong size for a $5M wholesaler. Use the tier to confirm scale, then ask for a project like yours.',
   },
   {
     q: 'How do I check the partner tier of a Shopify agency?',
@@ -498,7 +498,7 @@ export const post: BlogPost = {
   slug: SLUG,
   title: TITLE,
   excerpt:
-    'A fact-checked guide to Shopify Plus agencies for US brands in 2026, grouped by buyer: consumer brands, mid-market replatforms and B2B wholesale. Where each is based, its Shopify partner tier, the systems it names, what it publishes about price and how to choose. FactoryJet is on the list and says so.',
+    'A fact-checked guide to Shopify Plus agencies for US brands in 2027, grouped by buyer: consumer brands, mid-market replatforms and B2B wholesale. Where each is based, its Shopify partner tier, the systems it names, what it publishes about price and how to choose. FactoryJet is on the list and says so.',
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Oct 11, 2026',
@@ -508,13 +508,13 @@ export const post: BlogPost = {
   imageAlt:
     'A woman in a mustard sweater and a man in a navy overshirt stand at a wooden table in a clothing studio sorting blank white cards into three piles beside an orange mug',
   meta: {
-    title: 'Best Shopify Plus Agencies USA 2026: 14 Compared',
+    title: 'Best Shopify Plus Agencies USA 2027: 14 Compared',
     description: META_DESCRIPTION,
   },
   keyTakeaways: [
     'No single Shopify Plus agency is best for every US brand. Match the firm to what you sell: consumer goods, a mid-market replatform, or B2B wholesale tied to an ERP.',
     'Every fact about every firm was read on its own website and its Shopify partner directory profile on 11 October 2026 and re-checked on 29 November 2026. Nobody paid to be listed. FactoryJet wrote this list and lists itself first; the order of the others is not a ranking.',
-    'Shopify replaced its old Plus Partner program with one Partner Program. It has five tiers in 2026, and the Shopify tiering guide says only commercial activity is evaluated this year. From 1 January 2027 the tiers become Registered, Silver, Gold, Platinum and Diamond. A tier tells you about scale and leaves fit for you to check.',
+    'Shopify replaced its old Plus Partner program with one Partner Program. It has five tiers in 2027, and the Shopify tiering guide says only commercial activity is evaluated this year. From 1 January 2027 the tiers become Registered, Silver, Gold, Platinum and Diamond. A tier tells you about scale and leaves fit for you to check.',
     'On 11 October 2026 the Shopify directory showed 55 Platinum, 49 Premier, 304 Plus and 443 Select partners with the United States filter on.',
     'Three of the 13 other firms publish prices: Uncap ($7,500 planning step, builds typically $25,000 to $150,000), Anatta ($2,500 migration audit) and ECommerce Partners (Plus builds from $40,000 to $300,000+ by complexity).',
     'You do not always need Shopify Plus for wholesale. The Shopify B2B help page says B2B runs on the Basic, Grow, Advanced and Plus plans, and Plus adds unlimited catalogs, deposits and partial payments.',
@@ -547,7 +547,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'Shopify Plus agencies for US brands compared (2026)',
+              name: 'Shopify Plus agencies for US brands compared (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((f, i) => ({
@@ -663,7 +663,7 @@ export const post: BlogPost = {
         </table>
       </div>
       <p className="mb-4">
-        Shopify uses the stronger of the two revenue figures, and a partner must also meet the merchant count. Tiers update on the first day of January, April, July and October. The guide also says credentials are waived for 2026 and only commercial activity is evaluated.
+        Shopify uses the stronger of the two revenue figures, and a partner must also meet the merchant count. Tiers update on the first day of January, April, July and October. The guide also says credentials are waived for 2027 and only commercial activity is evaluated.
       </p>
       <p className="mb-4">
         In plain words, a tier shows how much Shopify business a partner brings in and keeps. That is a fair sign of scale. It does not show whether a firm has built a store like yours or connected the systems you run, so check the tier first and the work second.

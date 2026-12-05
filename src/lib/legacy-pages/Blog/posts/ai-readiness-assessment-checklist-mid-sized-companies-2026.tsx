@@ -143,7 +143,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '772',
   slug: 'ai-readiness-assessment-checklist-mid-sized-companies-2026',
-  title: 'AI Readiness Assessment for Mid-Sized Companies: A 25-Question Scorecard (2026)',
+  title: 'AI Readiness Assessment for Mid-Sized Companies: A 25-Question Scorecard (2027)',
   excerpt:
     'A practical AI readiness assessment for companies of 100 to 2,000 people: five pillars (data, systems, process, people, governance), 25 scored statements, result bands, what to fix first, and a free editable scorecard to download.',
   category: 'Emerging Tech',
@@ -155,7 +155,7 @@ export const post: BlogPost = {
   imageAlt:
     'A grey-haired woman in a green blazer marks a large printed sheet on a standing table while a bearded man in a blue shirt and a woman with a black bob holding an orange clipboard look on.',
   meta: {
-    title: 'AI Readiness Assessment: 25-Question Scorecard (2026)',
+    title: 'AI Readiness Assessment: 25-Question Scorecard (2027)',
     description:
       'AI readiness assessment for mid-sized companies: five pillars, 25 scored questions, result bands, what to fix first. Free editable scorecard.',
   },

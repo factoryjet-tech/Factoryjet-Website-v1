@@ -809,7 +809,7 @@ export default function AccountsPayableAutomationAUPage() {
               </table>
             </div>
             <p className="tablenote">
-              Market price ranges are in our <a href="/blog/ai-cost-australia-2026#ai-agent-cost">AI cost guide for Australia (2026)</a>.
+              Market price ranges are in our <a href="/blog/ai-cost-australia-2026#ai-agent-cost">AI cost guide for Australia (2027)</a>.
               Built-in features are described from <a href={SRC_XERO_AP_GUIDE} {...extLink}>Xero’s AP automation guide</a> and{' '}
               <a href={SRC_MYOB_SUPPLIER} {...extLink}>MYOB’s supplier invoice automation help</a>.
             </p>

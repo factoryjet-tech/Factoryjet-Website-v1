@@ -95,7 +95,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; answerCon
     answer: 'Upgrade when you hit a real limit, not a revenue milestone. Common triggers are B2B beyond 3 catalogues per market, custom checkout logic, needing more than one store for different regions or brands, needing more locations than your plan allows, or wanting priority support during big trading peaks like Black Friday. If none of those apply, spend the money on the store instead.' },
   { category: 'basics', question: 'Shopify Plus vs Shopify Advanced: what is the difference?',
     answer: 'Advanced is the top standard plan: better reports, more staff accounts and lower card rates than the plans below it. Plus is a separate enterprise plan on a contract. Plus adds custom checkout work, custom Shopify Functions in your own apps, unlimited B2B catalogues with deposits and partial payments, expansion stores, unlimited staff accounts and priority support. Check Shopify’s current plan table for exact limits.' },
-  { category: 'basics', question: 'Is Shopify still worth it in 2026?',
+  { category: 'basics', question: 'Is Shopify still worth it in 2027?',
     answer: 'For most UK direct-to-consumer brands, yes. Shopify runs the hosting, security and updates, the app ecosystem is huge, and your team can change most things without a developer. It fits less well if you need highly complex product configuration or pricing logic that fights the platform. That is a case-by-case call, and it is exactly what a scoping call is for.' },
 
   // ── Shopify Plus cost ──

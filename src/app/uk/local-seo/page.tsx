@@ -92,7 +92,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'Most of them. We implement local schema markup and location pages on WordPress and WooCommerce, on Shopify, and on custom builds in Next.js and React. If your site sits somewhere unusual we work with your developer. Local SEO rarely needs a replatforming project, and we will say so.' },
 
   // ── Local SEO vs AI search ──
-  { category: 'ai-search', question: 'Is SEO dead or evolving in 2026?',
+  { category: 'ai-search', question: 'Is SEO dead or evolving in 2027?',
     answer: 'Evolving. Ofcom reports that about 30% of UK searches now show an AI overview, and that more than half of UK adults see those summaries often. Pew Research Center found, in the United States, that a link was clicked on 8% of visits with a summary against 15% without. The map pack still gets clicks.' },
   { category: 'ai-search', question: 'Can ChatGPT do SEO?',
     answer: 'Partly. ChatGPT can draft a profile description or suggest review replies. It cannot merge a duplicate listing, verify your address with Google, or earn you a real review. We use AI tools to move faster on writing and analysis, then do the work no chatbot can touch.' },
@@ -336,7 +336,7 @@ export default function LocalSeoUKPage() {
               <p>
                 Local SEO services are the work of getting a business found in the map pack and in &quot;near me&quot;
                 searches for the area it serves. That covers your Google Business Profile, your listings on UK
-                directories, your reviews, and pages written for the places you actually cover. In 2026 it also
+                directories, your reviews, and pages written for the places you actually cover. In 2027 it also
                 covers being the business an AI assistant names when someone nearby asks for a recommendation.
               </p>
             </div>

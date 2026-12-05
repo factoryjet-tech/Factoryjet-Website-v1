@@ -44,7 +44,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '228',
   slug: 'best-ai-seo-agencies-uk',
-  title: 'The 10 Best AI SEO and GEO Agencies in the UK (2026)',
+  title: 'The 10 Best AI SEO and GEO Agencies in the UK (2027)',
   excerpt:
     'A UK-only list. ChatGPT logged 1.8 billion UK visits in the first eight months of 2025, and UK buyers now ask it which agency to hire. We checked 10 UK AI SEO agencies on their own websites and compared what each can actually verify. Yes, we are on the list, with full disclosure.',
   category: 'Emerging Tech',
@@ -56,7 +56,7 @@ export const post: BlogPost = {
   meta: {
     // 51 chars. Covers both the "agencies" and "companies" phrasings, which GSC shows are
     // separate query families in the UK, not synonyms Google resolves for us.
-    title: '10 Best AI SEO & GEO Agencies in the UK (2026)',
+    title: '10 Best AI SEO & GEO Agencies in the UK (2027)',
     description:
       'The best AI SEO agencies, companies and consultancies in the UK, each re-verified on its own site on 29 November 2026 and compared on GEO, AEO and AI search.',
   },
@@ -142,7 +142,7 @@ export const post: BlogPost = {
       a: 'GEO, generative engine optimisation, targets engines that write answers: ChatGPT, Perplexity, Claude and Gemini. AEO, answer engine optimisation, targets anything returning a direct answer, including Google AI Overviews and featured snippets. The work overlaps almost completely, so judge on the work, not the acronym.',
     },
     {
-      q: 'Why does AI SEO matter for UK businesses in 2026?',
+      q: 'Why does AI SEO matter for UK businesses in 2027?',
       a: 'Ofcom reports ChatGPT took 1.8 billion UK visits in the first eight months of 2025, up from 368 million a year earlier, and that about 30 percent of keyword searches return an AI Overview. Pew Research found users who see an AI Overview are roughly half as likely to click a link.',
     },
     {
@@ -320,7 +320,7 @@ export const post: BlogPost = {
         <li><strong>What no label tells you.</strong> Which engines get reported separately, who executes, and the notice period. Those three decide the outcome.</li>
       </ul>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">What the UK numbers say about AI search in 2026</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">What the UK numbers say about AI search in 2027</h2>
       <ul className="list-disc pl-6 mb-6 space-y-2">
         <li>ChatGPT took <strong>1.8 billion UK visits</strong> in the first eight months of 2025, up from 368 million in the same period of 2024.</li>
         <li>ChatGPT had <strong>252 million UK web visits in August 2025</strong>, up 156 percent year on year, making it the second-largest search service in the UK.</li>

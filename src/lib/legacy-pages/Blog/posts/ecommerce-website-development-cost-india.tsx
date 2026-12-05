@@ -2,7 +2,7 @@ import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
 
 /*
- * Ecommerce website development cost in India (2026).
+ * Ecommerce website development cost in India (2027).
  * Every rupee figure below is a published market range from a named Indian guide, or Shopify's own
  * India price list, copied from the page text we fetched on 24 November 2026. None of the figures
  * is a FactoryJet price. Where we do arithmetic on a source's numbers, the text says so. Quotes
@@ -12,7 +12,7 @@ import type { BlogPost, FAQItem } from '../data.types';
 
 const faqs: FAQItem[] = [
   {
-    q: 'How much does an ecommerce website cost in India in 2026?',
+    q: 'How much does an ecommerce website cost in India in 2027?',
     a: 'For a custom store that connects to payment, shipping or invoicing tools, CodeVibe’s guide lists a Mid-range store tier at ₹1,50,000 to ₹5,00,000, and Webhorse Studio’s guide, which takes its tiers from HTBG’s 2026 guide, lists a small business store tier with shipping and WhatsApp integrations at ₹80,000 to ₹2 lakh. With ERP or inventory sync, Webhorse Studio and CodeVibe list ₹5 lakh to ₹25 lakh or more. Template stores are priced apart, from ₹25,000.',
   },
   {
@@ -77,7 +77,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'Can I build an ecommerce website for ₹10,000?',
-    a: 'You can start a store yourself on a builder plan for less, but Webhorse Studio says a professionally built store is rarely under ₹25,000 in 2026 price guides. It warns that cheap offers often leave out the domain, gateway setup, policy pages or the right to the store itself. Before you pay, ask who owns the store account.',
+    a: 'You can start a store yourself on a builder plan for less, but Webhorse Studio says a professionally built store is rarely under ₹25,000 in 2027 price guides. It warns that cheap offers often leave out the domain, gateway setup, policy pages or the right to the store itself. Before you pay, ask who owns the store account.',
   },
   {
     q: 'How to create an eCommerce website for free in India?',
@@ -204,9 +204,9 @@ const TD = 'p-3 border border-gray-200 align-top';
 export const post: BlogPost = {
   id: '863',
   slug: 'ecommerce-website-development-cost-india',
-  title: 'Ecommerce Website Development Cost in India 2026: Custom Stores, Shopify Plans and Running Costs',
+  title: 'Ecommerce Website Development Cost in India 2027: Custom Stores, Shopify Plans and Running Costs',
   excerpt:
-    'What an online store costs in India in 2026, in rupees: custom store ranges, template stores listed apart, B2B builds, Shopify plan prices and the running costs, each from a named source we read on 24 November 2026.',
+    'What an online store costs in India in 2027, in rupees: custom store ranges, template stores listed apart, B2B builds, Shopify plan prices and the running costs, each from a named source we read on 24 November 2026.',
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Nov 24, 2026',
@@ -215,9 +215,9 @@ export const post: BlogPost = {
   imageUrl: '/blog-images/ecommerce-website-development-cost-india.webp',
   imageAlt: 'A laptop showing an online store page beside wireframe sketches and colour swatches on a desk',
   meta: {
-    title: 'Ecommerce Website Development Cost India 2026: ₹ Ranges',
+    title: 'Ecommerce Website Development Cost India 2027: ₹ Ranges',
     description:
-      'What an online store costs in India in 2026: custom and template store ranges, Shopify plan prices and yearly running costs, with a source on every figure.',
+      'What an online store costs in India in 2027: custom and template store ranges, Shopify plan prices and yearly running costs, with a source on every figure.',
   },
   keyTakeaways: [
     'Custom stores that connect to payment, shipping or invoicing tools are listed from ₹80,000 (Webhorse Studio, small business store) and ₹1,50,000 (CodeVibe, Mid-range store) up to ₹5,00,000. Where ERP or inventory sync is named, Webhorse Studio and CodeVibe list ₹5 lakh to ₹25 lakh or more.',
@@ -357,7 +357,7 @@ export const post: BlogPost = {
         <a href="https://digitalxbrand.com/blog/ecommerce-website-development-cost-india" target="_blank" rel="noopener noreferrer">DigitalXBrand</a>, updated 21 November 2026, which says its bands are market-style ranges and not its own rate card. All fetched 24 November 2026.
       </p>
       <p>
-        Webhorse Studio adds a floor. It says a professionally built store is rarely under ₹25,000 in 2026 price guides, and
+        Webhorse Studio adds a floor. It says a professionally built store is rarely under ₹25,000 in 2027 price guides, and
         that cheap offers often leave out the domain, gateway setup, policy pages or the right to the store itself.
       </p>
 

@@ -147,7 +147,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '769',
   slug: 'enterprise-ai-agents-mid-sized-companies-buy-or-build-2026',
-  title: 'Enterprise AI Agents for Mid-Sized Companies: What to Buy, What to Build (2026)',
+  title: 'Enterprise AI Agents for Mid-Sized Companies: What to Buy, What to Build (2027)',
   excerpt:
     'How a company of 100 to 2,000 people should choose AI agents: Gartner\'s rule for agents vs automation vs assistants, when to rent the agent inside Salesforce, Microsoft or your help desk, when to build custom, the middle route, how to spot agent washing, and what each route costs in the market.',
   category: 'Emerging Tech',
@@ -159,7 +159,7 @@ export const post: BlogPost = {
   imageAlt:
     'A white-bearded man in a navy sweater points at the one orange card among three columns of grey cards on a wall display while three seated colleagues watch from a meeting table.',
   meta: {
-        title: 'Enterprise AI Agents: Buy or Build? (Mid-Sized Guide 2026)',
+        title: 'Enterprise AI Agents: Buy or Build? (Mid-Sized Guide 2027)',
     description:
       'Enterprise AI agents for mid-sized companies: when to rent the agent in Salesforce or Microsoft, when to build custom, agent washing, and market costs.',
   },

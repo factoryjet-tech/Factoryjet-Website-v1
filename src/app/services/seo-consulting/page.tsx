@@ -426,7 +426,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   /* ── AI search & the 2026 reality ───────────────────────────────────── */
   {
     category: 'ai',
-    question: 'Is SEO dead or evolving in 2026?',
+    question: 'Is SEO dead or evolving in 2027?',
     answer:
       'Evolving, and the change is real rather than hype. AI Overviews and assistant-style answers now resolve a meaningful share of informational queries before anyone clicks, so raw impressions can rise while clicks fall. What survives is the underlying job: being the source an engine trusts enough to cite, and being the page a buyer lands on when they are ready to act. The tactics that changed are the ones that were always shallow. Clear expertise, clean technical foundations, and genuine authority still work.',
   },

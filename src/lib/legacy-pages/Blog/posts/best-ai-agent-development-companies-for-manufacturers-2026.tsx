@@ -6,9 +6,9 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 const SLUG = 'best-ai-agent-development-companies-for-manufacturers-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const IMG = `/images/blog/${SLUG}`;
-const TITLE = 'Best AI Agent Development Companies for Manufacturers (2026): 17 AI Manufacturing Companies Compared';
+const TITLE = 'Best AI Agent Development Companies for Manufacturers (2027): 17 AI Manufacturing Companies Compared';
 const META_DESCRIPTION =
-  'The best AI agent development companies for manufacturers in 2026: 17 firms grouped by plant-floor AI, quote and order software or custom agents. Checked 29 Nov.';
+  'The best AI agent development companies for manufacturers in 2027: 17 firms grouped by plant-floor AI, quote and order software or custom agents. Checked 29 Nov.';
 
 // Every fact about every company below was read on that company's own website
 // on 8 November 2026 and re-checked on 29 November 2026 (ThirdEye Data's site
@@ -504,7 +504,7 @@ export const post: BlogPost = {
   imageAlt:
     'A woman in safety glasses at a steel bench in a machine shop holds a small machined aluminium bracket up to the light, with three more brackets, a calliper and an orange mug on the bench',
   meta: {
-    title: 'Best AI Agent Development Companies for Manufacturers 2026',
+    title: 'Best AI Agent Development Companies for Manufacturers 2027',
     description: META_DESCRIPTION,
   },
   keyTakeaways: [
@@ -542,7 +542,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'AI agent development companies for manufacturers compared (2026)',
+              name: 'AI agent development companies for manufacturers compared (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((f, i) => ({

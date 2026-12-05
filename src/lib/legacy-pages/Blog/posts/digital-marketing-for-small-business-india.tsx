@@ -125,7 +125,7 @@ export const post: BlogPost = {
       a: 'Two clear shifts. First, more buyers will start their research inside AI tools like ChatGPT and Google’s AI answer, so being named there (GEO and AEO) becomes as important as ranking on Google is today. Second, short video and messaging apps like WhatsApp will keep growing as places to buy, not just browse. A small business that has a clean, well-structured website and real reviews is already set up to win both shifts.',
     },
     {
-      q: 'What marketing trends should a small business in India care about in 2026?',
+      q: 'What marketing trends should a small business in India care about in 2027?',
       a: 'Four practical ones. AI search visibility: getting your business named by ChatGPT and Google’s AI answer. Short video: a phone and honest clips beat polished ads for reach. WhatsApp commerce: buyers want to ask and pay in the same chat. And reviews and trust signals: real reviews now decide clicks as much as ranking does. You do not need to chase every trend. Pick the one closest to where your buyers already are.',
     },
     {

@@ -75,7 +75,7 @@ export const FAQS = [
   },
   {
     q: "Can ChatGPT do SEO, and will AI replace SEO?",
-    a: "ChatGPT can draft copy, suggest page titles and list keyword ideas. It cannot fix your site's technical faults, verify your Google Business Profile or earn links from real West Midlands sites. AI is not replacing SEO: assistants such as ChatGPT and Google's AI answers still draw on pages that rank and state their facts clearly. So SEO in 2026 is changing rather than dying. The same work, meaning clear pages, accurate business facts, structured data that matches the page and a site crawlers can read, now feeds both the ordinary results and the AI answers. A Birmingham firm that does it well has a better chance of being named in both.",
+    a: "ChatGPT can draft copy, suggest page titles and list keyword ideas. It cannot fix your site's technical faults, verify your Google Business Profile or earn links from real West Midlands sites. AI is not replacing SEO: assistants such as ChatGPT and Google's AI answers still draw on pages that rank and state their facts clearly. So SEO in 2027 is changing rather than dying. The same work, meaning clear pages, accurate business facts, structured data that matches the page and a site crawlers can read, now feeds both the ordinary results and the AI answers. A Birmingham firm that does it well has a better chance of being named in both.",
   },
   {
     q: "How do I know the SEO work is actually happening?",

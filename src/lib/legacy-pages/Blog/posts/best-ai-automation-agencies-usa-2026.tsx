@@ -6,9 +6,9 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 const SLUG = 'best-ai-automation-agencies-usa-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const IMG = `/blog-images/${SLUG}`;
-const TITLE = 'Best AI Automation Agencies for Small Business in the US (2026): 14 Compared, Including Us';
+const TITLE = 'Best AI Automation Agencies for Small Business in the US (2027): 14 Compared, Including Us';
 const META_DESCRIPTION =
-  'Compare 14 US AI automation agencies for 2026: small business, mid-size, ecommerce and white-label. Where each is based, tools, published prices, how to choose.';
+  'Compare 14 US AI automation agencies for 2027: small business, mid-size, ecommerce and white-label. Where each is based, tools, published prices, how to choose.';
 
 // Every fact about every firm below was read on that firm's own website on
 // 9 October 2026 and re-checked on 29 November 2026 (URL in `source`, plus `hqSource` where the location came
@@ -451,7 +451,7 @@ export const post: BlogPost = {
   slug: SLUG,
   title: TITLE,
   excerpt:
-    'A fair, fact-checked guide to AI and workflow automation agencies in the US for 2026, grouped by buyer: small business, mid-size company, online store and digital agency. Where each is based, which tools it names, what it publishes about price, when a freelancer is the better pick, and how to choose. FactoryJet is on the list and says so.',
+    'A fair, fact-checked guide to AI and workflow automation agencies in the US for 2027, grouped by buyer: small business, mid-size company, online store and digital agency. Where each is based, which tools it names, what it publishes about price, when a freelancer is the better pick, and how to choose. FactoryJet is on the list and says so.',
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 9, 2026',
@@ -460,7 +460,7 @@ export const post: BlogPost = {
   imageAlt:
     'Over-the-shoulder view of a woman at a desk in the back office of a plumbing supply business, looking at a laptop that shows eight coloured cards, three of them marked with a green dot',
   meta: {
-    title: 'Best AI Automation Agencies USA 2026: 14 Compared',
+    title: 'Best AI Automation Agencies USA 2027: 14 Compared',
     description: META_DESCRIPTION,
   },
   quickAnswer:
@@ -500,7 +500,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'AI automation agencies in the US compared (2026)',
+              name: 'AI automation agencies in the US compared (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((f, i) => ({
@@ -700,7 +700,7 @@ export const post: BlogPost = {
         <strong>How to read this.</strong> The low figures buy a few hours of an engineer or one scoped setup. The high figures buy a workflow that crosses several systems, with testing and handover. Epiphany Dynamics says on its pricing page that it does not publish a price list and quotes a fixed price after a free audit. E2M Solutions sells monthly plans. The other six firms show no price for their work on the pages we read.
       </p>
       <p className="mb-6">
-        Two costs sit outside most of these figures: the subscription for the automation tool, and AI usage paid to the model provider. For day rates and what consultants charge, read our <a href="/blog/ai-consultant-cost-2026" className={link}>AI consultant cost guide</a>. For the build side, see our breakdown of <a href="/blog/ai-automation-agency-cost-2026" className={link}>what an AI automation agency costs in 2026</a>. FactoryJet does not publish a rate card; we give a fixed quote in writing after a short scoping call.
+        Two costs sit outside most of these figures: the subscription for the automation tool, and AI usage paid to the model provider. For day rates and what consultants charge, read our <a href="/blog/ai-consultant-cost-2026" className={link}>AI consultant cost guide</a>. For the build side, see our breakdown of <a href="/blog/ai-automation-agency-cost-2026" className={link}>what an AI automation agency costs in 2027</a>. FactoryJet does not publish a rate card; we give a fixed quote in writing after a short scoping call.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">We want to add AI automation to our business. Which agency can help?</h2>

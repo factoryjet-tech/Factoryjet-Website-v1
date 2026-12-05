@@ -4,7 +4,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '254',
   slug: 'multi-agent-workflows-langgraph-n8n-enterprise-erp-2026',
-  title: 'Multi-Agent Workflows in Production: How to Orchestrate LangGraph and n8n with Enterprise ERPs (2026)',
+  title: 'Multi-Agent Workflows in Production: How to Orchestrate LangGraph and n8n with Enterprise ERPs (2027)',
   excerpt:
     'A 3,400-word engineering guide on orchestrating multi-agent systems in production: combining n8n deterministic webhook pipelines with LangGraph cyclical state machines, Model Context Protocol (MCP) tool calling, and NetSuite/SAP ERP integrations.',
   category: 'Emerging Tech',
@@ -15,7 +15,7 @@ export const post: BlogPost = {
   meta: {
     title: 'Multi-Agent Workflows with LangGraph & n8n in Production',
     description:
-      'How to build production multi-agent systems in 2026: orchestrating LangGraph state graphs and n8n middleware with NetSuite and SAP enterprise ERPs.',
+      'How to build production multi-agent systems in 2027: orchestrating LangGraph state graphs and n8n middleware with NetSuite and SAP enterprise ERPs.',
   },
   keyTakeaways: [
     'Single-agent architectures fail on complex multi-step enterprise operations: multi-agent systems divide workflows into specialized roles (Ingestion, Validation, Tool Execution, Compliance Review).',

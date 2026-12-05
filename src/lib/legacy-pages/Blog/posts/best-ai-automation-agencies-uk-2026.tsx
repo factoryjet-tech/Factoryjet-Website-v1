@@ -5,7 +5,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const PAGE_URL = 'https://factoryjet.com/blog/best-ai-automation-agencies-uk-2026';
 const IMG = '/images/blog/best-ai-automation-agencies-uk-2026';
-const TITLE = 'Best AI Automation Agencies in the UK (2026): 13 Compared, Including Us';
+const TITLE = 'Best AI Automation Agencies in the UK (2027): 13 Compared, Including Us';
 const META_DESCRIPTION =
   'Compare 13 AI automation agencies for UK small and mid-size businesses: where each is based, tools, published project prices and how to choose.';
 
@@ -414,7 +414,7 @@ export const post: BlogPost = {
   imageAlt:
     'A woman with auburn hair in a green jumper sorts blank pastel cards into five groups on an oak table, with a joinery workshop visible through the doorway behind her',
   meta: {
-    title: 'Best AI Automation Agencies UK 2026: 13 Compared',
+    title: 'Best AI Automation Agencies UK 2027: 13 Compared',
     description: META_DESCRIPTION,
   },
   keyTakeaways: [
@@ -452,7 +452,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'AI automation agencies in the UK compared (2026)',
+              name: 'AI automation agencies in the UK compared (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((a, i) => ({
@@ -686,7 +686,7 @@ export const post: BlogPost = {
         <strong>How to read this.</strong> The small figures buy one workflow between two or three tools. The larger ones buy a discovery phase, a proof of concept on your own data or a system in production. Only two of the eight pages say where VAT stands: Antek Automation quotes prices excluding VAT, and OpScaling adds VAT to its hourly rate. GOV.UK gives the <a href="https://www.gov.uk/vat-rates" className="text-[#B23E13] underline" rel="noopener" target="_blank">standard VAT rate as 20%</a>, so ask the other six before you compare totals.
       </p>
       <p className="mb-6">
-        For sourced market ranges covering agents, chatbots, receptionists and consulting day rates, read our <a href="/blog/ai-cost-uk-2026" className="text-[#B23E13] underline">AI cost guide for the UK (2026)</a>. For project and retainer ranges by company size and job, see our <a href="/blog/ai-automation-agency-cost-2026" className="text-[#B23E13] underline">AI automation agency cost guide</a>. FactoryJet does not publish a rate card. We quote the build, and any support you choose, as fixed prices in writing after a short scoping call.
+        For sourced market ranges covering agents, chatbots, receptionists and consulting day rates, read our <a href="/blog/ai-cost-uk-2026" className="text-[#B23E13] underline">AI cost guide for the UK (2027)</a>. For project and retainer ranges by company size and job, see our <a href="/blog/ai-automation-agency-cost-2026" className="text-[#B23E13] underline">AI automation agency cost guide</a>. FactoryJet does not publish a rate card. We quote the build, and any support you choose, as fixed prices in writing after a short scoping call.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Which kind of UK automation firm fits your business?</h2>

@@ -3,7 +3,7 @@ import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
 
 /*
- * AI chatbot cost guide for the United States (2026).
+ * AI chatbot cost guide for the United States (2027).
  * Two kinds of figure only, each opened and read on 11 October 2026:
  *   1. the list price of a named chatbot product, from that vendor's own pricing page;
  *   2. a published market range for having a custom chatbot BUILT, from a named source.
@@ -174,9 +174,9 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '759',
   slug: 'ai-chatbot-cost-2026',
-  title: 'How Much Does an AI Chatbot Cost in 2026? US Chatbot Pricing and Build Costs, With Sources',
+  title: 'How Much Does an AI Chatbot Cost in 2027? US Chatbot Pricing and Build Costs, With Sources',
   excerpt:
-    'What an AI chatbot costs US businesses in 2026, in two parts. First, the list prices of 16 named chatbot products, each read on the vendor pricing page on 11 October 2026. Second, what it costs to have a custom chatbot built, from 14 published guides and our own tally of 58 US chatbot firms on Clutch. Every figure carries its source and date.',
+    'What an AI chatbot costs US businesses in 2027, in two parts. First, the list prices of 16 named chatbot products, each read on the vendor pricing page on 11 October 2026. Second, what it costs to have a custom chatbot built, from 14 published guides and our own tally of 58 US chatbot firms on Clutch. Every figure carries its source and date.',
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 11, 2026',
@@ -186,7 +186,7 @@ export const post: BlogPost = {
   imageAlt:
     'A woman with dark curly hair in a mustard cardigan sits at a pale wood desk, seen over her shoulder, with grey and orange chat bubbles on her laptop screen and an orange mug beside it.',
   meta: {
-    title: 'Chatbot Pricing 2026: AI Chatbot Cost in the US, Sourced',
+    title: 'Chatbot Pricing 2027: AI Chatbot Cost in the US, Sourced',
     description:
       'AI chatbot cost in the US, 2026: list prices of 16 chatbot products read on 11 October, and custom build ranges from $10,000 to $250,000. All sourced.',
   },
@@ -208,7 +208,7 @@ export const post: BlogPost = {
           The short answer
         </p>
         <p className="text-lg leading-relaxed text-[#1F2937] mb-0">
-          In the US in 2026, a ready-made AI chatbot starts at <strong>$5 to $200 a month</strong> on the 14 monthly
+          In the US in 2027, a ready-made AI chatbot starts at <strong>$5 to $200 a month</strong> on the 14 monthly
           price lists we read on 11 October 2026, or <strong>$0.99 to $2.00</strong> for each conversation the AI handles
           at Intercom, Zendesk and Salesforce. Having a custom chatbot built starts around <strong>$10,000</strong> for a
           proof of concept and reaches <strong>$250,000</strong> for an enterprise build, according to Clutch.
@@ -253,7 +253,7 @@ export const post: BlogPost = {
         sell custom builds, so we are one of the options in part two.
       </p>
 
-      <h2 id="summary">AI chatbot cost in the US at a glance (2026)</h2>
+      <h2 id="summary">AI chatbot cost in the US at a glance (2027)</h2>
       <p>
         The table below is the one to screenshot. The top four rows are products you rent. The bottom six are builds you
         own.
@@ -1077,7 +1077,7 @@ export const post: BlogPost = {
       <p>
         For the wider version of this choice, covering agents that do work as well as bots that answer, see{' '}
         <a href="/blog/ai-agent-build-vs-buy-2026">build versus buy for AI agents</a>. For what the people who build
-        these systems charge, see <a href="/blog/ai-consultant-cost-2026">AI consultant cost in 2026</a>.
+        these systems charge, see <a href="/blog/ai-consultant-cost-2026">AI consultant cost in 2027</a>.
       </p>
 
       <figure className="my-8">
@@ -1113,7 +1113,7 @@ export const post: BlogPost = {
         <a href="/services/ai-chatbot-development">AI chatbot development</a>,{' '}
         <a href="/services/ai-customer-support-agents">AI customer support agents</a> and{' '}
         <a href="/services/ai-agent-development">AI agent development</a>. For what a full AI agent costs to build, see{' '}
-        <a href="/blog/what-is-an-ai-agent-cost-2026">AI agent development cost in 2026</a>.
+        <a href="/blog/what-is-an-ai-agent-cost-2026">AI agent development cost in 2027</a>.
       </p>
 
       <h2 id="sources">Sources</h2>

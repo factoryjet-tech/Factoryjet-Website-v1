@@ -3,7 +3,7 @@ import type { BlogPost, FAQItem } from '../data.types';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const PAGE_URL = 'https://factoryjet.com/blog/top-ecommerce-development-agencies-uk-2026';
-const TITLE = 'Ecommerce Agency UK: 10 Development Agencies Compared (2026)';
+const TITLE = 'Ecommerce Agency UK: 10 Development Agencies Compared (2027)';
 const link = 'text-blue-600 underline hover:text-blue-800 transition-colors';
 
 // 2026-10-29 refresh. Every fact about the nine outside firms below was read
@@ -158,7 +158,7 @@ const FAQS: FAQItem[] = [
   { q: 'What does an e-commerce consultant do?', a: 'An ecommerce consultant audits a store and tells you what to fix first. That usually covers the platform, site speed, checkout, product pages, marketplaces, B2B ordering, integrations and search. A good one ranks the fixes by expected sales impact and effort. Some consultants only advise; others, like our UK ecommerce consultancy, can also build the fixes.' },
   { q: 'How do I verify an ecommerce agency’s UK client claims?', a: 'Ask for named contacts you can ring. A list of company names is not enough. Open the live stores on your phone and run them through Google PageSpeed Insights. Check the agency in Shopify’s partner directory if it builds on Shopify. Search the client name with the agency name to find the case study. A firm that will not name a reference is telling you something.' },
   { q: 'Should I hire a London ecommerce agency?', a: 'Hire on the work, not the postcode. A London agency may suit you if in-person workshops matter. An agency elsewhere can be just as senior. Either way, ask who writes the code, open their live stores, and get the build and support prices in writing. FactoryJet works with clients across the UK and schedules calls in UK business hours.' },
-  { q: 'What payment integrations should a UK e-commerce site support in 2026?', a: 'Card payments through Shopify Payments, Stripe or a similar provider, plus PayPal, Apple Pay and Google Pay. Klarna or Clearpay add buy now, pay later. Trade stores need invoice payment, payment terms and bank transfer. Confirm the provider handles 3D Secure and PCI DSS, and check the card rate: Stripe lists 1.5 per cent plus 20p for standard UK cards.' },
+  { q: 'What payment integrations should a UK e-commerce site support in 2027?', a: 'Card payments through Shopify Payments, Stripe or a similar provider, plus PayPal, Apple Pay and Google Pay. Klarna or Clearpay add buy now, pay later. Trade stores need invoice payment, payment terms and bank transfer. Confirm the provider handles 3D Secure and PCI DSS, and check the card rate: Stripe lists 1.5 per cent plus 20p for standard UK cards.' },
   { q: 'Do UK e-commerce agencies handle GDPR compliance and cookie consent?', a: 'Reputable agencies set up a cookie banner that blocks tracking until consent, a privacy policy page and consent flows for marketing email, and they sign a data processing agreement with you. They should configure payments so the store holds as little card data as possible. If UK GDPR is not in the proposal, ask why before you sign.' },
 ];
 
@@ -194,7 +194,7 @@ export const post: BlogPost = {
             '@context': 'https://schema.org',
             '@type': 'ItemList',
             '@id': `${PAGE_URL}#agencies`,
-            name: 'UK ecommerce development agencies compared (2026)',
+            name: 'UK ecommerce development agencies compared (2027)',
             itemListOrder: 'https://schema.org/ItemListUnordered',
             numberOfItems: FIRMS.length,
             itemListElement: FIRMS.map((a, i) => ({
@@ -223,7 +223,7 @@ export const post: BlogPost = {
           <li>Ecommerce agency UK: 10 development agencies compared</li>
           <li>Do you need a Shopify Plus agency?</li>
           <li>What else ranks for &quot;ecommerce agency uk&quot;</li>
-          <li>What UK SMBs Actually Need from an E-Commerce Agency in 2026</li>
+          <li>What UK SMBs Actually Need from an E-Commerce Agency in 2027</li>
           <li>Platform Decision Framework: WooCommerce vs Shopify vs Custom</li>
           <li>UK E-Commerce Agency Pricing Models Decoded</li>
           <li>Evaluating Technical Capabilities: Beyond Portfolio Screenshots</li>
@@ -331,8 +331,8 @@ export const post: BlogPost = {
         Most of these are agency home pages, and one is a top-12 list. When we opened junoecommerce.com on 11 October 2026 it redirected to the Tryzens site, so names on older lists move. This guide groups ten firms by the kind of buyer each suits, cites the page behind every claim, and puts published UK prices next to the shortlist.
       </p>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">What UK SMBs Actually Need from an E-Commerce Agency in 2026</h2>
-      <p className="mb-4">UK SMBs need an e-commerce agency that delivers measurable performance. A pretty storefront on its own will not sell. The baseline expectation in 2026 is mobile-first design with Lighthouse Performance scores of 85 or higher and page load times under three seconds. Payment integration must cover what customers expect: card payments through Shopify Payments or Stripe, PayPal, Apple Pay, plus buy now, pay later options like Klarna and Clearpay. Your agency should handle PCI DSS compliance and implement 3D Secure 2 authentication to protect both your business and your customers from fraud without adding friction to legitimate transactions. Post-launch support separates professional agencies from build-and-disappear contractors. You need a partner who commits to security patches, plugin updates, uptime monitoring, and backups as standard practice, not vague promises to "fix things if they break." The checkout flow itself determines whether browsers become buyers. Guest checkout, progress indicators, address autocomplete, and abandoned cart recovery emails should be built in from day one. Every unnecessary form field or confusing step costs you orders. These are the minimum standard for competing in UK e-commerce in 2026. When evaluating agencies, ask for specific examples of Lighthouse scores, payment gateway set-ups, and support response times. Agencies that can't answer those questions aren't equipped to build a store that converts.</p>
+      <h2 className="text-2xl font-bold mt-8 mb-4">What UK SMBs Actually Need from an E-Commerce Agency in 2027</h2>
+      <p className="mb-4">UK SMBs need an e-commerce agency that delivers measurable performance. A pretty storefront on its own will not sell. The baseline expectation in 2027 is mobile-first design with Lighthouse Performance scores of 85 or higher and page load times under three seconds. Payment integration must cover what customers expect: card payments through Shopify Payments or Stripe, PayPal, Apple Pay, plus buy now, pay later options like Klarna and Clearpay. Your agency should handle PCI DSS compliance and implement 3D Secure 2 authentication to protect both your business and your customers from fraud without adding friction to legitimate transactions. Post-launch support separates professional agencies from build-and-disappear contractors. You need a partner who commits to security patches, plugin updates, uptime monitoring, and backups as standard practice, not vague promises to "fix things if they break." The checkout flow itself determines whether browsers become buyers. Guest checkout, progress indicators, address autocomplete, and abandoned cart recovery emails should be built in from day one. Every unnecessary form field or confusing step costs you orders. These are the minimum standard for competing in UK e-commerce in 2027. When evaluating agencies, ask for specific examples of Lighthouse scores, payment gateway set-ups, and support response times. Agencies that can't answer those questions aren't equipped to build a store that converts.</p>
       <p className="mb-4">➡ Learn more: <a href="/uk/ecommerce-development" className={link}>our UK ecommerce development service</a></p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">Platform Decision Framework: WooCommerce vs Shopify vs Custom</h2>

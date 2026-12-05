@@ -7,7 +7,7 @@ const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const READ_ON = '16 November 2026';
 // Every listed firm's facts, the cost sources and the Shopify help pages were re-checked on this date.
 const RECHECKED = '29 November 2026';
-const TITLE = 'Best Shopify Plus B2B Agencies for Distributors and Manufacturers (2026): 12 Compared';
+const TITLE = 'Best Shopify Plus B2B Agencies for Distributors and Manufacturers (2027): 12 Compared';
 const META_DESCRIPTION =
   'Compare 12 agencies that build Shopify Plus B2B wholesale stores: company accounts, customer price lists, net terms and ERP sync. Tiers, ERPs and prices re-checked 29 Nov 2026.';
 
@@ -313,7 +313,7 @@ const FAQS: FAQItem[] = [
     a: 'Every firm on this list says it does this. Shopify calls price lists catalogs. On Shopify Plus a catalog can be assigned straight to one company or location, which gives each customer its own prices. Net terms of 7 to 90 days are built in on every B2B plan. Uncap, Shero Commerce, SDG, Netalico, ECommerce Partners and FactoryJet all name customer price lists and net terms on their B2B pages.',
   },
   {
-    q: 'What are the best Shopify Plus B2B agencies in 2026?',
+    q: 'What are the best Shopify Plus B2B agencies in 2027?',
     a: 'There is no neutral ranking, so match the firm to your business. For B2B-only focus, Uncap. For enterprise wholesale, SDG. For dealer and manufacturer cases, Shero Commerce and BlueSwitch. For published prices, Netalico and ECommerce Partners. For design-led trade stores, Avex and Superco. For Acumatica shops, Kensium. For first-time B2B sellers, Swanky. For NetSuite and Epicor, Fyresite. For ERP sync with AI agents later, FactoryJet.',
   },
   {
@@ -421,7 +421,7 @@ export const post: BlogPost = {
   imageUrl: '/og-default.png',
   imageAlt: 'FactoryJet guide comparing Shopify Plus B2B agencies',
   meta: {
-    title: 'Best Shopify Plus B2B Agencies 2026: 12 Compared',
+    title: 'Best Shopify Plus B2B Agencies 2027: 12 Compared',
     description: META_DESCRIPTION,
   },
   keyTakeaways: [
@@ -458,7 +458,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'Shopify Plus B2B agencies compared (2026)',
+              name: 'Shopify Plus B2B agencies compared (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((f, i) => ({

@@ -968,7 +968,7 @@ export default function BigCommerceB2BUKPage() {
                   service gives you a ranked plan before any build. If your trade arm sits beside a large retail
                   store, see <a href="/uk/shopify-plus">Shopify Plus in the UK</a>. Moving off Magento? See our{' '}
                   <a href="/uk/magento">UK Magento</a> team. Comparing agencies? Read our guide to the{' '}
-                  <a href="/blog/best-bigcommerce-agencies-2026">best BigCommerce agencies in 2026</a>. Buying for a US business? See our{' '}
+                  <a href="/blog/best-bigcommerce-agencies-2026">best BigCommerce agencies in 2027</a>. Buying for a US business? See our{' '}
                   <a href="/services/bigcommerce-b2b">BigCommerce B2B Edition</a> page.
                 </p>
               </div>

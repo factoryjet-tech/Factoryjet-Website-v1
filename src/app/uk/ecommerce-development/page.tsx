@@ -79,7 +79,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; answerCon
   // ── Getting started ──
   { category: 'start', question: "What is an ecommerce agency?",
     answer: "An ecommerce agency is a team that designs, builds and looks after online stores. Some only do design, some only do marketing, and a full-service ecommerce agency does strategy, platform choice, design, development, integrations, migration and support after launch. FactoryJet sits on the build side: we design and develop the store, connect it to your systems, and stay on to support it, and you own everything we build." },
-  { category: 'start', question: "How much does an ecommerce website cost in the UK in 2026?",
+  { category: 'start', question: "How much does an ecommerce website cost in the UK in 2027?",
     answer: "Whito, a UK price guide, listed £5,000 to £20,000 or more for an ecommerce website (read 30 November 2026). A DIY builder plan starts at £10 to £50 a month, before apps and payment fees. Product count, integrations with stock or accounts, migration and how custom the design is decide where a store lands. These are market ranges, not our prices: FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign." },
   { category: 'start', question: "Can I see examples of ecommerce websites you have built?",
     answer: "Yes. Three UK stores we can name are GPSUK, a trade storefront on Commerceflo; Mannik, a WooCommerce quote catalogue that launched on 16 October 2026; and Sow Easy, a WooCommerce trade store joined to Odoo, which is still in testing. Each one is in the examples section on this page, with a link to the case study or the live site so you can check it on your own phone." },
@@ -87,7 +87,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; answerCon
     answer: "A platform store with a custom theme takes 3 to 5 weeks. An advanced store with subscriptions, B2B pricing or a migration takes 5 to 8 weeks. Headless builds and custom platforms run 8 to 14 weeks, depending on catalogue size, integrations and migration needs. The biggest delays are usually late product data and slow sign-off, not the code." },
   { category: 'start', question: "How do I build an ecommerce website?",
     answer: "Building an ecommerce website takes five steps before launch. Agree the scope and platform, wireframe the path from landing page to paid order, design the key pages, then build the store and connect payments, stock and delivery. Last, test with real orders on real phones and launch. A platform store with a custom theme takes us 3 to 5 weeks, an advanced store 5 to 8, and a headless or custom platform 8 to 14. Support starts the day it goes live." },
-  { category: 'start', question: "Is ecommerce still worth it in 2026?",
+  { category: 'start', question: "Is ecommerce still worth it in 2027?",
     answer: "For well-run stores, yes. The Office for National Statistics put internet sales at 29.3 percent of all UK retail sales in October 2026 (series J4MC, released 20 November 2026), so close to three in every ten retail pounds are spent online. Profit comes from margins, delivery costs, returns and repeat customers, not from having a store at all. A fast store with a clear checkout and honest delivery costs protects those margins." },
   { category: 'start', question: "Do I own the code and the store when it's finished?",
     answer: "Yes, completely. When we hand a project over, you get the full codebase, admin access, and every credential involved, with no dependency on us to keep running. That is different from agencies that build on a locked template or keep hosting and code access under their own account. If you ever want to move to another developer, you can, because it is yours." },
@@ -162,7 +162,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; answerCon
   // ── Platforms & tech ──
   { category: 'platforms', question: "Which ecommerce platform is best in the UK: Shopify, WooCommerce, Magento or custom?",
     answer: "It depends on your catalogue and your team. Shopify suits most DTC and growing brands who want less to manage. WooCommerce fits businesses already built around WordPress. Magento, now sold as Adobe Commerce, earns its keep with large, multi-store or B2B catalogues. Custom or headless is for business logic that does not fit any of the three. We recommend based on your situation, not on which platform we prefer building." },
-  { category: 'platforms', question: "Is Shopify still worth it in 2026?",
+  { category: 'platforms', question: "Is Shopify still worth it in 2027?",
     answer: "For most brands, yes. Shopify keeps investing in checkout, international selling, and AI-era shopping features faster than most alternatives, and the app ecosystem covers almost anything you need to bolt on. It stops being the right call once your catalogue, pricing logic, or integrations get complex enough that a template platform starts fighting you, which is when Magento or a custom build takes over." },
   { category: 'platforms', question: "Do you build Shopify Plus or headless commerce?",
     answer: "Yes, both. Shopify Plus makes sense once a standard Shopify plan starts limiting you on checkout customisation, wholesale, or the volume of orders you process. Headless commerce, where the front end is decoupled from the commerce engine, suits brands that need a fully custom experience or want to publish the same catalogue across a website, an app, and other channels from one source." },
@@ -491,7 +491,7 @@ export default function EcommerceDevelopmentUKPage() {
               </p>
             </div>
             <div className="def mt-6" style={{ maxWidth: 940 }}>
-              <span className="lab">Why it is different in 2026</span>
+              <span className="lab">Why it is different in 2027</span>
               <p>
                 A UK store now has to be readable by machines as well as people. Ofcom reports that about 30 percent
                 of searches show an AI overview, and more than half of UK adults say they see those summaries often.
@@ -674,7 +674,7 @@ export default function EcommerceDevelopmentUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 780 }}>
               <span className="eyebrow">UK market ranges</span>
-              <h2>What an ecommerce website costs in the UK in 2026</h2>
+              <h2>What an ecommerce website costs in the UK in 2027</h2>
               <p className="lead mt-4">
                 Whito, a UK price guide, listed £5,000 to £20,000 or more for an ecommerce website (read 30 November
                 2026). A low cost ecommerce website on a DIY builder plan runs £10 to £50 a month before apps and payment fees, and agency developer

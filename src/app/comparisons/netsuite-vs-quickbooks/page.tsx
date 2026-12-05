@@ -14,7 +14,7 @@ const PHOTO_SIZES = '(min-width: 1180px) 434px, (min-width: 960px) calc(38vw - 1
 const PAGE_URL = 'https://factoryjet.com/comparisons/netsuite-vs-quickbooks';
 const PAGE_PUBLISHED = '2026-10-29';
 const PAGE_MODIFIED = '2026-10-31';
-const PAGE_TITLE = 'NetSuite vs QuickBooks: When to Switch (2026)';
+const PAGE_TITLE = 'NetSuite vs QuickBooks: When to Switch (2027)';
 const PAGE_DESCRIPTION =
   'NetSuite vs QuickBooks Online and Enterprise: user limits, inventory, multi-entity, Shopify sync and 7 signs you have outgrown QuickBooks. Checked Oct 2026.';
 
@@ -757,7 +757,7 @@ export default function NetsuiteVsQuickbooksPage() {
                 <h1>
                   <span>NetSuite vs QuickBooks:</span>{' '}
                   <span>When to Switch and</span>{' '}
-                  <span>What It Changes (2026)</span>
+                  <span>What It Changes (2027)</span>
                 </h1>
                 <p className="pp-lead nqb-hero-lead">
                   QuickBooks Online gives you one company per subscription and up to 25 users on Advanced

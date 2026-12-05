@@ -326,7 +326,7 @@ const FAQ_ITEMS = [
   },
   {
     category: 'ai',
-    question: 'Is SEO dead in 2026, or is it changing?',
+    question: 'Is SEO dead in 2027, or is it changing?',
     answer: 'It is changing. People still search Google; "phoenix seo" alone gets about 1,000 US searches a month (21 Oct 2026). More buyers now also ask ChatGPT or Perplexity for vendor names. Those tools pull from the same pages, reviews and lists that rank on Google. Clear pages, a complete profile and accurate listings help in both places.',
   },
   {

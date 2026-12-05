@@ -117,7 +117,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'No, they need the same foundations shaped differently. Plumbers and electricians get a lot of urgent searches, so the call button, response times and the Maps listing matter most. Builders sell fewer, larger jobs, so project galleries and a clear process page matter most. If you do more than one trade, one site with a page per service works better than several separate sites.' },
   { category: 'seo', question: 'How much should I expect to pay for SEO?',
     answer: 'It depends on how competitive your trade and area are, how many services and suburbs you want to rank for, and whether content, reviews and links are included. Local SEO for one trade in one region needs far less than city-wide coverage across several services. For typical Australian market ranges from third-party sources, read our SEO cost guide for Australia.' },
-  { category: 'seo', question: 'Is SEO still worth it for tradies in 2026?',
+  { category: 'seo', question: 'Is SEO still worth it for tradies in 2027?',
     answer: 'Yes, because people still search for trades, and those searches carry high intent: someone typing "blocked drain" plus a suburb usually wants it fixed soon. What changed is where answers appear. Google now shows AI Overviews on many searches, and people also ask ChatGPT for recommendations, so your site must answer real questions clearly as well as rank.' },
   { category: 'seo', question: 'How do I show up in the Google Maps results for my area?',
     answer: 'Claim and verify your Google Business Profile, choose the right main category, set your service areas, add real photos and your services, and keep reviews coming in. If you work at customers’ homes rather than a shopfront, Google says to remove your address and list only your service areas. Your website should back this up with matching business details.' },
@@ -834,7 +834,7 @@ export default function WebsitesForTradiesAUPage() {
             </div>
             <p className="tablenote">
               Wondering what each option costs? Read our guide to{' '}
-              <a href="/blog/website-cost-australia-2026">website cost in Australia (2026)</a>, which uses third-party market ranges, not our prices.
+              <a href="/blog/website-cost-australia-2026">website cost in Australia (2027)</a>, which uses third-party market ranges, not our prices.
             </p>
           </div>
         </section>

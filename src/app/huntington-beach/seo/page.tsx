@@ -159,7 +159,7 @@ const PAIN_POINTS = [
   {
     num: '03',
     title: 'No AI Overview, but buyers still ask AI tools',
-    problem: 'Google showed no AI Overview for “huntington beach seo company” on 21 Oct 2026. The People Also Ask box did ask “Is SEO dead or evolving in 2026?”, so buyers are weighing AI tools too.',
+    problem: 'Google showed no AI Overview for “huntington beach seo company” on 21 Oct 2026. The People Also Ask box did ask “Is SEO dead or evolving in 2027?”, so buyers are weighing AI tools too.',
     solution: 'We write plain answers to the questions your buyers ask and add schema, which is code that labels your business facts. Then we check by hand whether ChatGPT and Perplexity name you, and report the dated result.',
   },
   {
@@ -336,8 +336,8 @@ const FAQ_ITEMS = [
   },
   {
     category: 'ai',
-    question: 'Is SEO dead in 2026, or still worth doing?',
-    answer: 'SEO is still worth doing, and our Huntington Beach check shows why. On 21 Oct 2026, the results for “huntington beach seo company” had a map pack with three businesses and ten normal results, and no AI Overview. The People Also Ask box listed “Is SEO dead or evolving in 2026?” as a question. The work now covers AI tools too, which read the same pages Google does.',
+    question: 'Is SEO dead in 2027, or still worth doing?',
+    answer: 'SEO is still worth doing, and our Huntington Beach check shows why. On 21 Oct 2026, the results for “huntington beach seo company” had a map pack with three businesses and ten normal results, and no AI Overview. The People Also Ask box listed “Is SEO dead or evolving in 2027?” as a question. The work now covers AI tools too, which read the same pages Google does.',
   },
 ];
 

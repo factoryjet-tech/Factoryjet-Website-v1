@@ -1150,7 +1150,7 @@ export default function AIChatbotDevelopmentPage() {
               </a>
               {' '}page. For vendor list prices and published build ranges, read{' '}
               <a href="/blog/ai-chatbot-cost-2026" className="text-[#B23E13] underline font-medium">
-                what an AI chatbot costs in 2026
+                what an AI chatbot costs in 2027
               </a>
               . If you run an online store, see our page on{' '}
               <a href="/services/ecommerce-ai-agents" className="text-[#B23E13] underline font-medium">

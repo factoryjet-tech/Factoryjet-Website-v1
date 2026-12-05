@@ -142,7 +142,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '775',
   slug: 'agentic-ai-in-manufacturing-use-cases-2026',
-  title: 'Agentic AI in Manufacturing: 9 Use Cases for Mid-Sized Manufacturers, With the Systems Each Touches (2026)',
+  title: 'Agentic AI in Manufacturing: 9 Use Cases for Mid-Sized Manufacturers, With the Systems Each Touches (2027)',
   excerpt:
     'Nine agentic AI use cases for mid-sized manufacturers, from RFQ quoting and PO-to-sales-order entry to supplier follow-up, shortage alerts, NCR drafting and drawing revision checks, with the ERP data each needs, what a person approves, and why agents stay out of machine control.',
   category: 'Emerging Tech',
@@ -154,7 +154,7 @@ export const post: BlogPost = {
   imageAlt:
     'A woman in safety glasses and a navy work jacket shows a tablet to a grey-bearded colleague beside a CNC machine on a bright shop floor, an orange hard hat on the steel workbench.',
   meta: {
-    title: 'Agentic AI in Manufacturing: 9 Use Cases (2026)',
+    title: 'Agentic AI in Manufacturing: 9 Use Cases (2027)',
     description:
       'Agentic AI use cases for mid-sized manufacturers: RFQ quoting, order entry, supplier follow-up, shortages, NCRs and revisions, with the ERP data each needs.',
   },

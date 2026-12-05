@@ -144,7 +144,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '770',
   slug: 'agentforce-pricing-vs-custom-ai-agent-2026',
-  title: 'Salesforce Agentforce Pricing vs a Custom AI Agent: What It Costs and When Each Wins (2026)',
+  title: 'Salesforce Agentforce Pricing vs a Custom AI Agent: What It Costs and When Each Wins (2027)',
   excerpt:
     'Salesforce Agentforce pricing re-checked on 29 November 2026: Flex Credits, per-action costs, add-ons, Max Edition and the $5 user license, with Salesforce\'s own worked examples, how to estimate your bill, Einstein vs Agentforce, and when a custom agent or a custom connection is the better fit for a mid-sized company.',
   category: 'Emerging Tech',
@@ -156,7 +156,7 @@ export const post: BlogPost = {
   imageAlt:
     'Seen from behind, a man in a grey suit jacket and a woman with a ponytail in a teal blouse study a monitor showing a dashboard of grey and orange charts, an orange mug on the desk.',
   meta: {
-    title: 'Agentforce Pricing (2026) vs a Custom AI Agent',
+    title: 'Agentforce Pricing (2027) vs a Custom AI Agent',
     description:
       'Agentforce pricing checked 29 Nov 2026: $0.10 per action, $150 add-ons, $5 user license, worked examples, and when a custom AI agent wins.',
   },
@@ -338,7 +338,7 @@ export const post: BlogPost = {
         ranges, not FactoryJet prices. FactoryJet quotes the build, and any support you choose, as fixed prices in
         writing after a short scoping call, and shows working software on your own data before you sign. For ranges
         across company sizes and the controls that move them, see{' '}
-        <a href="/blog/enterprise-ai-agent-cost-2026">enterprise AI agent cost in 2026</a>.
+        <a href="/blog/enterprise-ai-agent-cost-2026">enterprise AI agent cost in 2027</a>.
       </p>
 
       <h2 id="before-signing">Five questions to ask before signing an Agentforce order</h2>

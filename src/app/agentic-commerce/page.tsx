@@ -24,7 +24,7 @@ const URL = 'https://factoryjet.com/agentic-commerce';
 
 /* ── SEO / Metadata ─────────────────────────────────────────────────────── */
 export const metadata: Metadata = {
-  title: 'Agentic Commerce Explained: The 2026 Guide | FactoryJet',
+  title: 'Agentic Commerce Explained: The 2027 Guide | FactoryJet',
   description:
     'Agentic commerce explained: how AI agents find and buy for shoppers, the protocols behind it (ACP, AP2, UCP, Visa, Mastercard) and how brands get agent-ready.',
   keywords: [
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'article',
     siteName: 'FactoryJet',
-    title: 'Agentic Commerce Explained: The 2026 Guide | FactoryJet',
+    title: 'Agentic Commerce Explained: The 2027 Guide | FactoryJet',
     description:
       'How AI shopping agents change retail discovery and checkout: what agentic commerce is, who is building it, how it differs from traditional ecommerce, and how brands get agent-ready.',
     url: URL,
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Agentic Commerce Explained: The 2026 Guide | FactoryJet',
+    title: 'Agentic Commerce Explained: The 2027 Guide | FactoryJet',
     description:
       'How AI agents are rewiring online buying, and how modern brands get agent-ready. A 2026 field guide.',
     images: ['https://factoryjet.com/og-default.png'],
@@ -90,7 +90,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   { category: 'basics', question: 'How is agentic commerce different from traditional ecommerce?', answer: 'In traditional ecommerce a person browses a storefront and clicks to buy, so page design, ads, and merchandising decide a lot. In agentic commerce software reads your product feed, structured data, and checkout endpoints, then picks based on facts it can check: price, stock, shipping, returns, and reviews. Your storefront still matters for people. Your data matters for agents.' },
   { category: 'basics', question: 'What does agentic commerce architecture look like?', answer: 'It has four layers. A product data layer, such as a feed or Shopify Catalog, that agents read. A protocol layer, such as ACP or UCP, that carries the cart and order between the agent and the store. A payment layer of tokenized credentials from Stripe, Visa, or Mastercard. Your existing order, tax, fraud, and fulfillment systems sit underneath and stay in charge.' },
 
-  { category: 'rails', question: 'Is agentic commerce live in 2026, or still experimental?', answer: 'It is live but early. OpenAI launched Instant Checkout in ChatGPT on 29 September 2025 for US users buying from US Etsy sellers. Shopify says its Agentic Storefronts channel connects merchants to ChatGPT, Microsoft Copilot, and AI Mode in Google Search and the Gemini app, limited to businesses selling to US buyers. Most shopping still happens on normal storefronts.' },
+  { category: 'rails', question: 'Is agentic commerce live in 2027, or still experimental?', answer: 'It is live but early. OpenAI launched Instant Checkout in ChatGPT on 29 September 2025 for US users buying from US Etsy sellers. Shopify says its Agentic Storefronts channel connects merchants to ChatGPT, Microsoft Copilot, and AI Mode in Google Search and the Gemini app, limited to businesses selling to US buyers. Most shopping still happens on normal storefronts.' },
   { category: 'rails', question: 'Who is building agentic commerce infrastructure?', answer: 'OpenAI and Stripe co-developed the Agentic Commerce Protocol, which powers Instant Checkout in ChatGPT. Google announced the Agent Payments Protocol (AP2) with more than 60 organizations. Shopify and Google co-developed the Universal Commerce Protocol. Visa runs Intelligent Commerce with tokenized credentials for agents, and Mastercard runs Agent Pay with Agentic Tokens. PayPal is one of the named AP2 partners.' },
   { category: 'rails', question: 'What is the Agentic Commerce Protocol?', answer: 'The Agentic Commerce Protocol (ACP) is an open standard co-developed by Stripe and OpenAI so AI agents and businesses can complete a purchase together. Stripe says it is open source and Apache 2.0 licensed. The merchant stays the merchant of record, accepts or declines each order, and charges the payment through its own provider. It powers Instant Checkout in ChatGPT.' },
   { category: 'rails', question: 'What is the Agent Payments Protocol (AP2)?', answer: 'AP2 is an open protocol Google announced on 17 September 2025 for agent-led payments. It works as an extension of the Agent2Agent protocol and the Model Context Protocol. It uses signed "mandates": an Intent Mandate records what the user asked for and their limits, and a Cart Mandate records the exact items and price the user approved. Partners named include Mastercard, PayPal, and American Express.' },
@@ -116,7 +116,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'Agentic Commerce Explained: The 2026 Guide',
+  headline: 'Agentic Commerce Explained: The 2027 Guide',
   description:
     'What agentic commerce is, who is building it, how it differs from traditional ecommerce, and how brands get agent-ready.',
   author: {
@@ -140,7 +140,7 @@ const webPageSchema = {
   '@type': 'WebPage',
   '@id': `${URL}#webpage`,
   url: URL,
-  name: 'Agentic Commerce Explained: The 2026 Guide',
+  name: 'Agentic Commerce Explained: The 2027 Guide',
   description:
     'Agentic commerce explained: how AI agents find and buy for shoppers, the protocols behind it (ACP, AP2, UCP, Visa, Mastercard) and how brands get agent-ready.',
   dateModified: PAGE_MODIFIED,
@@ -241,7 +241,7 @@ export default function AgenticCommercePage() {
         <section className="agc-hero">
           <div className="agc-wrap agc-hero-grid">
             <div className="agc-hero-copy">
-              <span className="agc-pill"><span className="d" /> Agentic Commerce · Field Guide 2026</span>
+              <span className="agc-pill"><span className="d" /> Agentic Commerce · Field Guide 2027</span>
               <h1 className="agc-h1 disp">Agentic commerce: how <span className="u">AI agents</span> are rewiring the way the world buys</h1>
               <p className="agc-lead">AI agents are discovering products, comparing options, and checking out for shoppers. Here is what agentic commerce means, who is building it, and how brands get ready. Written from 12 years of commerce work and 500+ businesses served.<ClutchRatingLink prefix=" " />.</p>
               <HeroInlineForm region="us" source="us_agentic_commerce_hero" submitLabel="Get my readiness audit" />
@@ -376,7 +376,7 @@ export default function AgenticCommercePage() {
         {/* PLAYERS */}
         <section className="agc-sec pt0">
           <div className="agc-wrap">
-            <div className="agc-sh"><span className="agc-eyebrow">Who builds it</span><h2 className="disp">Who is building agentic commerce</h2><p>As of 22 Oct 2026, the payment networks and platforms have each shipped a protocol or a token program. There are several standards and they overlap, so brands should make their data ready for all of them instead of betting on one. For store-side AI agents you can install today, see our comparison of the{' '}<Link href="/blog/best-ai-agents-for-ecommerce-2026" style={{ color: 'var(--pp-orange-dark)', fontWeight: 700, textDecoration: 'underline' }}>best AI agents for ecommerce in 2026</Link>.</p></div>
+            <div className="agc-sh"><span className="agc-eyebrow">Who builds it</span><h2 className="disp">Who is building agentic commerce</h2><p>As of 22 Oct 2026, the payment networks and platforms have each shipped a protocol or a token program. There are several standards and they overlap, so brands should make their data ready for all of them instead of betting on one. For store-side AI agents you can install today, see our comparison of the{' '}<Link href="/blog/best-ai-agents-for-ecommerce-2026" style={{ color: 'var(--pp-orange-dark)', fontWeight: 700, textDecoration: 'underline' }}>best AI agents for ecommerce in 2027</Link>.</p></div>
             <div className="agc-defs three">
               {PLAYERS.map((pl) => (
                 <div key={pl.n} className="agc-crystal agc-defcard"><div className="term">{pl.n}</div><p>{pl.p}</p></div>

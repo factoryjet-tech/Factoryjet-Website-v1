@@ -58,7 +58,7 @@ export default function DigitalLandscape() {
   return (
     <section
       id="digital-landscape"
-      aria-label="The UK digital market in 2026"
+      aria-label="The UK digital market in 2027"
       className="relative w-full"
       style={{ backgroundColor: "#FFFFFF", maxWidth: "100vw" }}
     >
@@ -78,7 +78,7 @@ export default function DigitalLandscape() {
               textTransform: "uppercase",
             }}
           >
-            The UK Digital Market in 2026
+            The UK Digital Market in 2027
           </p>
 
           <h2
@@ -130,7 +130,7 @@ export default function DigitalLandscape() {
                 FactoryJet is. We are the AI-native web design agency,
                 e-commerce development partner, AI agent builder, and AI SEO
                 agency built from the ground up for how UK businesses need to
-                compete in 2026. We deliver enterprise-grade web design,
+                compete in 2027. We deliver enterprise-grade web design,
                 Shopify and WooCommerce e-commerce stores, custom AI agents,
                 and next-generation search optimisation, including generative
                 engine optimisation (GEO), answer engine optimisation (AEO),

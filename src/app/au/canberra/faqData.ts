@@ -126,14 +126,14 @@ export const FAQS: Faq[] = [
   },
 
   {
-    q: 'Is web design still in demand in 2026?',
+    q: 'Is web design still in demand in 2027?',
     topic: 'Websites',
     a: 'Yes. Google Australia data from September 2026 shows around 1,000 searches a month for web design in Canberra and its close variants, and 880 for a web designer in Canberra. What buyers expect has moved: fast pages on a phone, accessible by default, and content clear enough for AI search tools to quote. Sites that only look good are the part of the market losing ground.',
   },
 
   // ---------- SEO ----------
   {
-    q: 'How long does SEO take to show results in 2026?',
+    q: 'How long does SEO take to show results in 2027?',
     topic: 'SEO',
     a: 'Google says some changes take effect within hours and others take months, and advises waiting a few weeks before judging one. Canberra is a small search market with correspondingly little entrenched competition, so movement here tends to come faster than in Sydney or Melbourne. When we measured the main Canberra SEO term, the weakest business holding a first-page position had links from just 7 other websites.',
   },

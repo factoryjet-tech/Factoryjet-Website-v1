@@ -1197,7 +1197,7 @@ const othersSchema = {
 };
 
 const RELATED: ReadonlyArray<{ href: string; t: string; b: string }> = [
-  { href: BUYERS_GUIDE, t: 'AI agents for real estate and construction: 2026 guide', b: 'A vendor-neutral guide to what AI agents do in construction and how to evaluate a vendor or tool.' },
+  { href: BUYERS_GUIDE, t: 'AI agents for real estate and construction: 2027 guide', b: 'A vendor-neutral guide to what AI agents do in construction and how to evaluate a vendor or tool.' },
   { href: '/services/ai-agent-development/rfq-bidding-agent', t: 'RFQ automation agent', b: 'The quoting job in depth: reading requests, matching items and drafting quotes for approval.' },
   { href: '/services/ai-receptionist', t: 'AI receptionist', b: 'A custom voice agent that answers, qualifies and books.' },
   { href: '/services/erp-ai-agents', t: 'AI agents for ERP systems', b: 'Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs on one page.' },

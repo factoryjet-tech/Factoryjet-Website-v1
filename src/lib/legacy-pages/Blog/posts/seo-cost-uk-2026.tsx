@@ -252,7 +252,7 @@ function SrcLinks({ src }: { src: readonly (readonly [string, string])[] }) {
 export const post: BlogPost = {
   id: '791',
   slug: 'seo-cost-uk-2026',
-  title: 'How Much Does SEO Cost in the UK? 2026 Prices by Business Type',
+  title: 'How Much Does SEO Cost in the UK? 2027 Prices by Business Type',
   excerpt:
     'Most UK businesses pay £500 to £5,000 a month for SEO in 2026, usually before VAT. Here are UK prices by business type, audit and hourly rates, VAT and red flags, each from a published source with its date.',
   category: 'Emerging Tech',
@@ -264,9 +264,9 @@ export const post: BlogPost = {
   imageAlt:
     'A shop owner at a light oak table in a bright back office comparing two printed SEO proposals laid side by side',
   meta: {
-    title: 'SEO Cost UK 2026: Prices by Business Type | FactoryJet',
+    title: 'SEO Cost UK 2027: Prices by Business Type | FactoryJet',
     description:
-      'How much does SEO cost in the UK in 2026? Monthly prices for local, ecommerce and B2B SEO, audits and hourly rates, from 8 UK sources checked 21 Oct 2026.',
+      'How much does SEO cost in the UK in 2027? Monthly prices for local, ecommerce and B2B SEO, audits and hourly rates, from 8 UK sources checked 21 Oct 2026.',
   },
   keyTakeaways: [
     'Most UK businesses pay £500 to £5,000 a month for SEO in 2026, usually before VAT. Managed retainers cluster at £1,500 to £5,000, with a median near £2,500 (Ren Hao SEO, October 2026).',

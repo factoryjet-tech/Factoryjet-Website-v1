@@ -20,7 +20,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '431',
   slug: 'best-law-firm-seo-companies-usa',
-  title: 'The 9 Best Law Firm SEO Companies in the USA (2026)',
+  title: 'The 9 Best Law Firm SEO Companies in the USA (2027)',
   excerpt:
     'We compared nine US law firm SEO companies on legal specialisation, verifiable track record, contract terms and AI search capability. Every claim is quoted from the agency’s own site. Full disclosure: we wrote this list, list ourselves first and explain why.',
   category: 'Emerging Tech',
@@ -29,9 +29,9 @@ export const post: BlogPost = {
   readTime: '11 min read',
   imageUrl: '/blog-images/best-law-firm-seo-companies-usa.webp',
   imageAlt:
-    'Comparison of the nine best law firm SEO companies in the USA for 2026, showing specialisation, track record and contract terms',
+    'Comparison of the nine best law firm SEO companies in the USA for 2027, showing specialisation, track record and contract terms',
   meta: {
-    title: 'The 9 Best Law Firm SEO Companies in the USA (2026)',
+    title: 'The 9 Best Law Firm SEO Companies in the USA (2027)',
     description:
       'We compared nine US attorney SEO agencies on specialisation, verified track record and contract terms. Disclosure: we wrote it and list ourselves first.',
   },

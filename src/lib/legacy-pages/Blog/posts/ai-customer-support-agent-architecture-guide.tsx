@@ -4,7 +4,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '251',
   slug: 'ai-customer-support-agent-architecture-guide',
-  title: 'AI Customer Support Agent Architecture: Zendesk, Intercom & Gorgias Integration Guide (2026)',
+  title: 'AI Customer Support Agent Architecture: Zendesk, Intercom & Gorgias Integration Guide (2027)',
   excerpt:
     'A technical guide to building custom AI customer support agents: webhook event architecture, tool calling into Shopify and NetSuite, live carrier tracking, guardrail engineering, and helpdesk integration.',
   category: 'Emerging Tech',
@@ -14,7 +14,7 @@ export const post: BlogPost = {
   readTime: '19 min read',
   imageUrl: '/blog-images/ai-customer-support-agent-architecture.webp',
   meta: {
-    title: 'AI Customer Support Agent Architecture Guide (2026)',
+    title: 'AI Customer Support Agent Architecture Guide (2027)',
     description:
       'Engineering guide to AI customer support agents: connect Zendesk, Intercom and Gorgias to Shopify, NetSuite and carrier APIs. Guardrails, costs and timelines.',
   },
@@ -49,7 +49,7 @@ export const post: BlogPost = {
       a: 'Yes, within strict business boundaries that you configure. For example, the agent can autonomously approve returns for unopened items within a 30-day window under $100, while routing refund requests exceeding $100 or involving damaged goods to a human supervisor with attached photo evidence.',
     },
     {
-      q: 'Which LLMs and models are recommended for support agent orchestration in 2026?',
+      q: 'Which LLMs and models are recommended for support agent orchestration in 2027?',
       a: 'Use two tiers. A small, fast model sorts intent and redacts personal data. A stronger reasoning model handles tool calls, policy questions and the reply. Model line-ups change every few months, so test current models from providers such as Anthropic and OpenAI on your own tickets and compare correct actions, reply quality, speed and cost per ticket. Keep refund limits and mandatory checks in code, outside the model.',
     },
     {

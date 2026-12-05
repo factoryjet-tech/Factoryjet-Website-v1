@@ -2,7 +2,7 @@ import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
 
 /*
- * AI consultant cost guide for the United States (2026).
+ * AI consultant cost guide for the United States (2027).
  * Every dollar figure below is a third-party US market range, a named consultant's own posted
  * price, or a US government figure, opened and read on 9 October 2026. None of them is a
  * FactoryJet price. The worked examples are arithmetic on those published figures.
@@ -43,7 +43,7 @@ const faqs: FAQItem[] = [
   // The buyer questions, in the buyer's own words
   {
     q: 'How much does an AI consultant cost?',
-    a: 'In the US in 2026, an independent AI consultant costs $75 to $400 an hour, a boutique firm $125 to $800 and a large firm $250 to $2,000. Those spans come from the two US rate guides we read on 9 October 2026: Layer3 Labs at the low end of each band and Austin consultant Justin McKelvey at the high end. A first working project costs $5,000 to $25,000 on the Layer3 Labs figures. These are published market ranges, not FactoryJet prices.',
+    a: 'In the US in 2027, an independent AI consultant costs $75 to $400 an hour, a boutique firm $125 to $800 and a large firm $250 to $2,000. Those spans come from the two US rate guides we read on 9 October 2026: Layer3 Labs at the low end of each band and Austin consultant Justin McKelvey at the high end. A first working project costs $5,000 to $25,000 on the Layer3 Labs figures. These are published market ranges, not FactoryJet prices.',
   },
   {
     q: 'How much does an AI consultant charge per hour?',
@@ -161,9 +161,9 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '754',
   slug: 'ai-consultant-cost-2026',
-  title: 'How Much Does an AI Consultant Cost in 2026? US Hourly, Day and Project Rates, With Sources',
+  title: 'How Much Does an AI Consultant Cost in 2027? US Hourly, Day and Project Rates, With Sources',
   excerpt:
-    'What US businesses pay for AI help in 2026: independent, boutique and large-firm consultant rates by the hour, day and project, what a first assessment costs, and what an AI engineer costs as an employee, a freelancer or through an agency. Every figure is a published range with its source and date, plus a 12-month view with the arithmetic shown.',
+    'What US businesses pay for AI help in 2027: independent, boutique and large-firm consultant rates by the hour, day and project, what a first assessment costs, and what an AI engineer costs as an employee, a freelancer or through an agency. Every figure is a published range with its source and date, plus a 12-month view with the arithmetic shown.',
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 9, 2026',
@@ -173,9 +173,9 @@ export const post: BlogPost = {
   imageAlt:
     'A woman in a cream sweater and a grey-haired man in a navy shirt sit at a wooden table, seen from behind, as he points at an orange card beside three grey cards on a laptop screen.',
   meta: {
-    title: 'AI Consultant Cost 2026: US Hourly, Day & Project Rates',
+    title: 'AI Consultant Cost 2027: US Hourly, Day & Project Rates',
     description:
-      'US AI consultant cost in 2026: $75 to $400 an hour independent, $2,000 to $10,000 for a first assessment, and what hiring an AI engineer costs. All sourced.',
+      'US AI consultant cost in 2027: $75 to $400 an hour independent, $2,000 to $10,000 for a first assessment, and what hiring an AI engineer costs. All sourced.',
   },
   keyTakeaways: [
     'Independent AI consultants in the US charge $75 to $400 an hour, on the two US rate guides we read on 9 October 2026 (Layer3 Labs and Justin McKelvey). Boutique firms run $125 to $800 and large firms $250 to $2,000.',
@@ -214,7 +214,7 @@ export const post: BlogPost = {
       </div>
 
       <p>
-        Two guides that both describe the US market in 2026 put an independent AI consultant at $75 to $150 an hour and at
+        Two guides that both describe the US market in 2027 put an independent AI consultant at $75 to $150 an hour and at
         $150 to $400 an hour. Both can be right. They describe different people under one job title, and that gap is the
         first thing a buyer needs to understand.
       </p>
@@ -236,7 +236,7 @@ export const post: BlogPost = {
         one of the options you might compare.
       </p>
 
-      <h2 id="summary">AI consultant cost in the US at a glance (2026)</h2>
+      <h2 id="summary">AI consultant cost in the US at a glance (2027)</h2>
       <p>
         The table below is the one to screenshot. Where two sources disagree, both are shown, because the disagreement is
         part of the answer.
@@ -778,7 +778,7 @@ export const post: BlogPost = {
       <p>
         At 160 hours a month, Second Talent puts a mid-level US freelancer at $19,040 to $29,600. That is the cost of the
         person. What the agent costs to build is a separate sum, and we cover it in{' '}
-        <a href="/blog/what-is-an-ai-agent-cost-2026">AI agent development cost in 2026</a>, where development firm{' '}
+        <a href="/blog/what-is-an-ai-agent-cost-2026">AI agent development cost in 2027</a>, where development firm{' '}
         <a href={SRC.productCrafters} target="_blank" rel="noopener noreferrer">ProductCrafters</a> puts builds at about
         $5,000 to more than $180,000.
       </p>

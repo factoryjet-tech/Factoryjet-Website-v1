@@ -301,7 +301,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'shopify',
-    question: 'Is Shopify still worth it in 2026 if I have to pay for maintenance?',
+    question: 'Is Shopify still worth it in 2027 if I have to pay for maintenance?',
     answer:
       'For most direct-to-consumer brands, yes. Shopify covers hosting, platform updates and PCI compliance, which self-hosted WooCommerce and Magento leave to you. What you pay for is upkeep of your theme, apps and integrations, which grows with customization. FactoryJet works across several platforms, so if another one fits your catalog or B2B needs better, we will tell you.',
   },

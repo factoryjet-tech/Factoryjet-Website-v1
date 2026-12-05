@@ -96,7 +96,7 @@ const FAQ_ITEMS = [
   },
   {
     category: 'squarespace-planning',
-    question: 'Is Squarespace still a good platform in 2026?',
+    question: 'Is Squarespace still a good platform in 2027?',
     answer:
       'For portfolios, service businesses and small catalogs, yes. Stores usually leave because they want a specific Shopify app, a wholesale or subscription setup, or one admin for several sales channels, not because Squarespace stopped working. If none of those apply to you, the cost of a migration may outweigh the gain.',
   },

@@ -440,7 +440,7 @@ export default function SeoPune() {
           pillars={[
             { icon: '01', title: "Pune's IT and auto buyers research online before every decision.", body: "Hinjewadi procurement teams spend weeks reading comparison pages, solution guides, and technical blogs before they issue an RFP. Pimpri-Chinchwad supply chain managers search for certified suppliers before they visit a factory. The content that shows up during that research phase wins the shortlist. Most Pune websites have no content for those searches." },
             { icon: '02', title: "Pune's consumer zones are high-growth and still relatively easy to rank in.", body: "Baner, Kharadi, Wakad, and Viman Nagar have grown enormously in the last five years | new residential developments, new businesses, and rapidly growing local search volume. Map rankings and local SEO in these areas are still relatively low competition. The businesses investing now will be the immovable top results in two years." },
-            { icon: '03', title: 'Pune is catching Mumbai for tech talent | and overtaking it for SEO opportunity.', body: "Mumbai's primary SEO terms are KD 35–50. Pune's are KD 6–18. Same buyer quality, lower competition, more growth. For IT and B2B businesses especially, Pune's SEO opportunity in 2026 looks like Bangalore's did in 2018 | before it got competitive." },
+            { icon: '03', title: 'Pune is catching Mumbai for tech talent | and overtaking it for SEO opportunity.', body: "Mumbai's primary SEO terms are KD 35–50. Pune's are KD 6–18. Same buyer quality, lower competition, more growth. For IT and B2B businesses especially, Pune's SEO opportunity in 2027 looks like Bangalore's did in 2018 | before it got competitive." },
           ]}
         />
 

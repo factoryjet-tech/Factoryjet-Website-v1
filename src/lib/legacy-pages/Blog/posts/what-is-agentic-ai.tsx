@@ -106,9 +106,9 @@ const faqs = [
 export const post: BlogPost = {
   id: '240',
   slug: 'what-is-agentic-ai',
-  title: 'What Is Agentic AI? A Plain-English Guide with Examples (2026)',
+  title: 'What Is Agentic AI? A Plain-English Guide with Examples (2027)',
   excerpt:
-    'Agentic AI is software that takes action to complete a goal, where generative AI only produces content. Here is what it means, how it works, real examples, and the use cases that matter for business in 2026.',
+    'Agentic AI is software that takes action to complete a goal, where generative AI only produces content. Here is what it means, how it works, real examples, and the use cases that matter for business in 2027.',
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Jul 11, 2026',
@@ -117,9 +117,9 @@ export const post: BlogPost = {
   imageUrl: '/blog-images/what-is-agentic-ai.webp',
   imageAlt: 'A team working together, illustrating agentic AI systems that plan and complete tasks',
   meta: {
-    title: 'What Is Agentic AI? Definition, Examples, Use Cases (2026)',
+    title: 'What Is Agentic AI? Definition, Examples, Use Cases (2027)',
     description:
-      'What is agentic AI in simple terms? A plain-English definition, how it works, real examples, use cases by function, and what it costs to build in 2026.',
+      'What is agentic AI in simple terms? A plain-English definition, how it works, real examples, use cases by function, and what it costs to build in 2027.',
   },
   keyTakeaways: [
     'Agentic AI is software that takes action to complete a goal, where generative AI only produces content. It plans, uses tools, and carries out multi-step tasks with limited supervision.',
@@ -196,7 +196,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-8 mb-4">Real examples of agentic AI</h2>
       <p className="mb-4">
-        The fastest way to understand agentic AI is to look at what it does. Five examples that are real in 2026:
+        The fastest way to understand agentic AI is to look at what it does. Five examples that are real in 2027:
       </p>
       <ul className="list-disc pl-5 space-y-2 mb-6 text-gray-700">
         <li><strong>Coding agents</strong> that read a bug report, edit several files, run the tests, and open a pull request, instead of just suggesting a snippet.</li>

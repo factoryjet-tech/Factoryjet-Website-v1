@@ -76,7 +76,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     answer: 'An ecommerce consultant works out why a store is not making the money it should, and what to change first. For an Australian business that already trades, that usually means tracing a few hundred real orders from checkout to Xero or MYOB, comparing margin across your own site and the marketplaces, checking how stock moves between Cin7, Unleashed or an ERP and every channel, and testing the checkout on a phone. You get a ranked list of fixes with the effort for each.' },
   { category: 'basics', question: 'What does an ecommerce specialist do, and is it the same job?',
     answer: 'They overlap, but no. An ecommerce specialist is usually an in-house role that runs the store day to day: loading products, setting up promotions, watching orders and fixing listings. An ecommerce consultant comes in from outside for a set period to look at the whole operation and decide what should change. Many established brands have a specialist and bring in a consultant when growth stalls, costs climb or a replatform is on the table.' },
-  { category: 'basics', question: 'Is ecommerce still profitable in 2026?',
+  { category: 'basics', question: 'Is ecommerce still profitable in 2027?',
     answer: 'It can be, but profit now depends on the costs behind each order more than on sales volume. Marketplace commission, buy now pay later fees, card fees, returns and shipping to regional postcodes all come out of the same margin. The stores that stay profitable know their profit per order by channel and stop selling where it turns negative. Working that number out is usually the first thing we do in an audit.' },
   { category: 'basics', question: 'What are the main disadvantages of ecommerce for an established business?',
     answer: 'The common ones are margin lost to fees and returns, stock that drifts out of step across channels, rising advertising costs, more customer data to protect, and manual admin that grows with every new channel. Each one is a process problem that can be fixed, and an audit sorts its findings into those five groups so you can see which one costs you most.' },
@@ -753,7 +753,7 @@ export default function EcommerceConsultantAUPage() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Rules and platform changes</div>
-              <h2>Three things an Australian ecommerce plan should account for in 2026</h2>
+              <h2>Three things an Australian ecommerce plan should account for in 2027</h2>
             </div>
             <div className="factswrap">
               <div className="factlist">

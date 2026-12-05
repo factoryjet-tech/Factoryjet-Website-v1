@@ -301,7 +301,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // ── Magento, WooCommerce and BigCommerce ──
   {
     category: 'platforms',
-    question: 'Is Magento end of life in 2026?',
+    question: 'Is Magento end of life in 2027?',
     answer: 'Not as a whole, but older versions are. Adobe’s lifecycle page, last updated 18 September 2026, gives each Adobe Commerce version three years of standard support. Version 2.4.9 is supported until 31 May 2029. Version 2.4.6 left standard support on 11 August 2026, and 2.4.4 and 2.4.5 are past both standard and extended support. Adobe also says it does not fix third-party software such as PHP and MySQL when those reach end of life.',
   },
   {

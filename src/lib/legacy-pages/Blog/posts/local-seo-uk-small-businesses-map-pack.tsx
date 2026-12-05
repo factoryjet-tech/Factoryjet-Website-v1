@@ -32,7 +32,7 @@ export const post: BlogPost = {
       a: 'Local SEO services cover the specific work of making a business visible to people searching nearby or searching for a service in a particular area. That typically includes optimising a Google Business Profile, building consistent citations across directories, generating and responding to reviews, and creating location-specific content on the website, all aimed at the Google Map Pack and local organic results rather than national rankings.',
     },
     {
-      q: 'Is SEO dead or evolving in 2026?',
+      q: 'Is SEO dead or evolving in 2027?',
       a: 'Evolving. Local search specifically has gained a new layer this year: showing up not just in the Map Pack but in the answer an AI assistant gives when someone asks it for a recommendation nearby. The underlying signals, a complete profile, genuine reviews, consistent information, matter for both, so the core work has not disappeared, it has simply gained an extra audience to satisfy.',
     },
     {

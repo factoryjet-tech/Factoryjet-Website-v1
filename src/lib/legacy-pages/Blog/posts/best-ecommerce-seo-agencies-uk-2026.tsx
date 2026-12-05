@@ -368,7 +368,7 @@ const FAQS: FAQItem[] = [
 export const post: BlogPost = {
   id: '798',
   slug: 'best-ecommerce-seo-agencies-uk-2026',
-  title: 'Best Ecommerce SEO Agencies in the UK (2026): 10 Checked',
+  title: 'Best Ecommerce SEO Agencies in the UK (2027): 10 Checked',
   excerpt:
     'Ten UK ecommerce SEO agencies for Shopify, Magento, WooCommerce and large catalogues, each checked on its own website on 21 October 2026: where it is based, the platforms it names, what its ecommerce SEO page covers, and the prices it publishes. FactoryJet wrote this list and lists itself first.',
   category: 'E-Commerce Development',
@@ -381,7 +381,7 @@ export const post: BlogPost = {
   imageAlt:
     'A woman in a dark green jumper sits at a monitor showing a grid of vase photos while a red-haired man in a grey hoodie holds a cream vase beside her, with shelves of vases and folded linen behind them',
   meta: {
-    title: 'Best Ecommerce SEO Agencies UK (2026): 10 Compared',
+    title: 'Best Ecommerce SEO Agencies UK (2027): 10 Compared',
     description:
       'Ten UK ecommerce SEO agencies and companies for Shopify, Magento and big catalogues, checked on their own sites on 21 Oct 2026, with published prices.',
   },
@@ -403,7 +403,7 @@ export const post: BlogPost = {
             '@context': 'https://schema.org',
             '@type': 'ItemList',
             '@id': `${PAGE_URL}#agencies`,
-            name: 'UK ecommerce SEO agencies compared (2026)',
+            name: 'UK ecommerce SEO agencies compared (2027)',
             itemListOrder: 'https://schema.org/ItemListUnordered',
             numberOfItems: FIRMS.length,
             itemListElement: FIRMS.map((a, i) => ({

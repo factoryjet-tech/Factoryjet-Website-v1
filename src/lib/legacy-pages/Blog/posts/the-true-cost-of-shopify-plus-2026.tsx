@@ -27,7 +27,7 @@ const LINK_CLASS = 'text-[#B23E13] underline';
 export const post: BlogPost = {
   id: '103',
   slug: 'the-true-cost-of-shopify-plus-2026',
-  title: 'The True Cost of Shopify Plus in 2026: Pricing, Fees, & Hidden Line Items',
+  title: 'The True Cost of Shopify Plus in 2027: Pricing, Fees, & Hidden Line Items',
   excerpt:
     "Shopify Plus starts at $2,300 a month on a 3-year term or $2,500 on a 1-year term in the US, but the plan fee is rarely the biggest line. This guide breaks down the variable platform fee, card rates, expansion stores, POS Pro, currency conversion and when Plus pays for itself, using Shopify's published numbers.",
   category: 'E-Commerce Development',
@@ -37,9 +37,9 @@ export const post: BlogPost = {
   readTime: '16 min read',
   imageUrl: '/blog-images/the-true-cost-of-shopify-plus-2026-hero.webp',
   meta: {
-    title: 'Shopify Plus Cost 2026: Pricing, Fees & True TCO Breakdown',
+    title: 'Shopify Plus Cost 2027: Pricing, Fees & True TCO Breakdown',
     description:
-      'Shopify Plus pricing in 2026: $2,300 to $2,500 a month, the variable platform fee, US card rates, expansion stores, POS Pro and break-even math.',
+      'Shopify Plus pricing in 2027: $2,300 to $2,500 a month, the variable platform fee, US card rates, expansion stores, POS Pro and break-even math.',
   },
   keyTakeaways: [
     'In the US, Shopify Plus costs $2,300 a month on a 3-year term or $2,500 a month on a 1-year term. Shopify says more complex, higher-volume businesses switch to a variable platform fee based on revenue and business model.',
@@ -52,7 +52,7 @@ export const post: BlogPost = {
   ],
   faqs: [
     {
-      q: 'How much does Shopify Plus cost per month in 2026?',
+      q: 'How much does Shopify Plus cost per month in 2027?',
       a: "In the US, Shopify Plus costs $2,300 a month on a 3-year term or $2,500 a month on a 1-year term, according to Shopify's help center and pricing page (checked 29 November 2026). Those list prices cover standard setups and integrations. Shopify says more complex, higher-volume businesses switch to a variable platform fee based on revenue and business model, and its sales team quotes that fee.",
     },
     {

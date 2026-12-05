@@ -302,17 +302,17 @@ export const POSTS: BlogPost[] = [
   agenticCommerceAutonomousAiAgentsEcommerce2026Post,
   // --- US SEO TIPS PILLAR (2026-08-21) ---
   seoTipsSmallBusiness2026Post,
-  // --- US AI / AGENTIC COMMERCE (2026) ---
+  // --- US AI / AGENTIC COMMERCE (2027) ---
   whatIsAgenticCommercePost,
   agenticCommerceVsTraditionalEcommercePost,
   bestAiForEcommerce2026Post,
   whatDoesAnAiAutomationAgencyDoPost,
   willAiReplaceWebDesignersPost,
-  // --- UK GEO / AI SEARCH & LOCAL SEO (2026) ---
+  // --- UK GEO / AI SEARCH & LOCAL SEO (2027) ---
   isGeoReplacingSeo2026Post,
   whatDoesAnAiAutomationAgencyDoUkPost,
   localSeoUkSmallBusinessesMapPackPost,
-  // --- INDIA DIGITAL MARKETING (2026) ---
+  // --- INDIA DIGITAL MARKETING (2027) ---
   howToChooseDigitalMarketingAgencyIndia2026Post,
   digitalMarketingForSmallBusinessIndiaPost,
   howToChooseEcommerceDevelopmentAgency2026Post,
@@ -611,10 +611,10 @@ export const POSTS: BlogPost[] = [
 {
   id: '3',
   slug: 'website-redesign-checklist-2026',
-  title: "The 2026 Redesign Checklist: When to Replace Your Old Website",
+  title: "The 2027 Redesign Checklist: When to Replace Your Old Website",
   excerpt: "If your website is slow, hard to update, or performs poorly on mobile devices, it is no longer helping your business. This guide helps you audit when a redesign is necessary.",
   meta: {
-    title: "2026 Website Redesign Checklist: When to Replace Your Site",
+    title: "2027 Website Redesign Checklist: When to Replace Your Site",
     description: "Use this 2026 website redesign checklist to tell when a slow, hard-to-update or weak mobile site needs replacing, and what to audit first."
   },
   category: 'Web Design & Strategy',
@@ -639,7 +639,7 @@ export const POSTS: BlogPost[] = [
     { q: "Do I need new content during a redesign?", a: "In most cases yes, especially if messaging is outdated." },
     { q: "Can I keep my existing domain?", a: "Yes, and it is usually recommended for SEO stability." },
     { q: "What happens if I skip redirects?", a: "You may lose search rankings and traffic permanently." },
-    { q: "Is mobile optimization still important in 2026?", a: "Yes. Most users browse on mobile devices first." },
+    { q: "Is mobile optimization still important in 2027?", a: "Yes. Most users browse on mobile devices first." },
     { q: "Should redesign include accessibility improvements?", a: "Yes. Accessibility improves usability for everyone." },
     { q: "What is the role of Core Web Vitals?", a: "They measure real user experience related to speed and stability." },
     { q: "Can I redesign without downtime?", a: "Yes. Most redesigns are launched without affecting live users." },
@@ -659,7 +659,7 @@ export const POSTS: BlogPost[] = [
   content: (
     <>
       <p>
-        Legacy code is similar to rust on a machine. It builds up slowly and reduces efficiency over time. In 2026, a website is not just a digital brochure. It functions as a sales tool, trust builder, and operational asset.
+        Legacy code is similar to rust on a machine. It builds up slowly and reduces efficiency over time. In 2027, a website is not just a digital brochure. It functions as a sales tool, trust builder, and operational asset.
       </p>
 
       <p>
@@ -883,10 +883,10 @@ export const POSTS: BlogPost[] = [
 {
   id: '5',
   slug: 'mobile-only-design-strategy',
-  title: "Mobile-Only Design vs Responsive Design: The Complete 2026 Strategy Guide",
-  excerpt: "Most users never open your site on a laptop. This guide compares mobile-only design and responsive design, explains why mobile-first is no longer optional, and covers the UX patterns that convert in 2026.",
+  title: "Mobile-Only Design vs Responsive Design: The Complete 2027 Strategy Guide",
+  excerpt: "Most users never open your site on a laptop. This guide compares mobile-only design and responsive design, explains why mobile-first is no longer optional, and covers the UX patterns that convert in 2027.",
   meta: {
-    title: "Mobile-Only vs Responsive Design (2026): Which to Pick?",
+    title: "Mobile-Only vs Responsive Design (2027): Which to Pick?",
     description: "A plain-English 2026 comparison of mobile-only and responsive design: UX, performance, SEO, and when to pick which for your small business website.",
   },
   category: 'Web Design & Strategy',
@@ -904,7 +904,7 @@ export const POSTS: BlogPost[] = [
   faqs: [
     { q: "What does mobile-only design mean?", a: "Mobile-only design means the website is conceived and built for phone screens first, with desktop treated as a secondary experience. Unlike responsive design, which adapts a single codebase to all screen sizes, mobile-only design starts with the smallest, most constrained viewport and optimizes every element (navigation, typography, CTAs, forms) specifically for touch interaction and one-handed use. The result is a phone experience that feels native rather than adapted." },
     { q: "What is the difference between mobile-only design and responsive design?", a: "Responsive design uses flexible CSS grids and media queries so one codebase rearranges itself across screen sizes. Mobile-only design is a philosophy: you design and prioritize the phone experience first, then extend to larger screens. Responsive design is the technical implementation; mobile-only is the design methodology. Many modern websites are both, built responsively, but designed with a mobile-first mindset. The key difference is whether the designer started with a phone screen or a 1440px desktop mockup." },
-    { q: "Is responsive design enough in 2026?", a: "Responsive design is necessary but not sufficient. A responsive site that was designed desktop-first still produces a poor mobile experience: small tap targets, navigation that requires precise finger placement, forms with too many fields, and content hierarchy built for large screens. Google's mobile-first indexing means your mobile version is what gets crawled and ranked, so if your 'responsive' site has a weak mobile experience, your rankings suffer. Mobile-only design thinking, applied within a responsive framework, is the correct approach for 2026." },
+    { q: "Is responsive design enough in 2027?", a: "Responsive design is necessary but not sufficient. A responsive site that was designed desktop-first still produces a poor mobile experience: small tap targets, navigation that requires precise finger placement, forms with too many fields, and content hierarchy built for large screens. Google's mobile-first indexing means your mobile version is what gets crawled and ranked, so if your 'responsive' site has a weak mobile experience, your rankings suffer. Mobile-only design thinking, applied within a responsive framework, is the correct approach for 2027." },
     { q: "Is mobile traffic really that high?", a: "Yes, and it has been the majority for years. Globally, mobile devices account for approximately 60–65% of all web traffic. For service businesses, local businesses, restaurants, and e-commerce, mobile share often exceeds 70–75%. Even in B2B, initial research regularly happens on mobile before decision-makers switch to desktop for deeper evaluation. Designing for desktop first and adjusting for mobile means optimizing for the minority experience first." },
     { q: "Do B2B buyers browse on mobile?", a: "Yes. B2B purchasing research increasingly starts on mobile. Google data shows more than 50% of B2B search queries come from smartphones. Buyers use mobile for initial discovery, competitor comparison, and content consumption, then move to desktop to complete forms, review contracts, or make final decisions. A poor mobile experience during discovery eliminates your brand from consideration before a desktop visit ever happens." },
     { q: "What is the thumb zone?", a: "The thumb zone is the area of a smartphone screen that can be comfortably reached with one thumb during one-handed use. On a typical large phone, the bottom third of the screen is easily reachable; the top third requires repositioning the hand or using the other hand. Mobile-first design places primary navigation, CTAs, and key interactions in the thumb zone, not in the top corners. Apps like Instagram, Spotify, and Gmail have moved their core navigation to the bottom for exactly this reason." },
@@ -1535,7 +1535,7 @@ export const POSTS: BlogPost[] = [
   readTime: '7 min read',
   imageUrl: '/blog-images/quick-commerce-app-design-trends.webp',
   meta: {
-    title: "Quick Commerce App Design 2026: India's Winning UI Patterns",
+    title: "Quick Commerce App Design 2027: India's Winning UI Patterns",
     description: "UI patterns, speed benchmarks, and design principles that convert in India's hypercompetitive quick commerce market. Blinkit, Zepto, Swiggy Instamart analysis.",
   },
   keyTakeaways: [
@@ -2079,7 +2079,7 @@ export const POSTS: BlogPost[] = [
 {
   id: '13',
   slug: 'core-web-vitals-optimization-service',
-  title: "Core Web Vitals 2026 The Metrics That Actually Matter",
+  title: "Core Web Vitals 2027 The Metrics That Actually Matter",
   excerpt: "Google replaced FID with INP to better measure real user frustration. If your site feels slow or unresponsive, rankings and conversions will suffer together.",
   category: 'Maintenance & Security',
   author: 'Bhavesh Barot',
@@ -2087,7 +2087,7 @@ export const POSTS: BlogPost[] = [
   readTime: '9 min read',
   imageUrl: '/blog-images/core-web-vitals-optimization-service.webp',
   meta: {
-    title: "Core Web Vitals 2026: The Metrics That Affect Rankings",
+    title: "Core Web Vitals 2027: The Metrics That Affect Rankings",
     description: "LCP, CLS and INP explained in plain English, plus the fixes that move your Core Web Vitals score and your search rankings.",
   },
   keyTakeaways: [
@@ -2116,7 +2116,7 @@ export const POSTS: BlogPost[] = [
     { q: "What is field data vs lab data?", a: "Field data comes from real users, lab data comes from simulations." },
     { q: "How long does it take to see SEO impact?", a: "Usually a few weeks after improvements are reflected in field data." },
     { q: "Do single page apps struggle with INP?", a: "Yes, if JavaScript execution is not optimized." },
-    { q: "Is image optimization still important in 2026?", a: "Yes, images remain one of the biggest performance bottlenecks." },
+    { q: "Is image optimization still important in 2027?", a: "Yes, images remain one of the biggest performance bottlenecks." },
     { q: "Does lazy loading help?", a: "Yes, when implemented correctly without affecting LCP." },
     { q: "Can third party scripts hurt scores?", a: "Yes, analytics, ads, and widgets often delay rendering." },
     { q: "How often should Core Web Vitals be monitored?", a: "At least monthly, or after major releases." },
@@ -2132,7 +2132,7 @@ export const POSTS: BlogPost[] = [
       </p>
 
       <p>
-        In 2026, Core Web Vitals matter more than ever because the web has become heavier, more interactive, and more dependent on JavaScript. Users expect instant feedback. When a page loads slowly or ignores taps, frustration builds quickly.
+        In 2027, Core Web Vitals matter more than ever because the web has become heavier, more interactive, and more dependent on JavaScript. Users expect instant feedback. When a page loads slowly or ignores taps, frustration builds quickly.
       </p>
 
       <p>
@@ -2280,7 +2280,7 @@ export const POSTS: BlogPost[] = [
       </p>
 
       <p>
-        Core Web Vitals are a reflection of respect for the user’s time. Sites that feel fast, stable, and responsive build trust naturally. In 2026, performance is no longer a technical detail. It is a core part of product quality.
+        Core Web Vitals are a reflection of respect for the user’s time. Sites that feel fast, stable, and responsive build trust naturally. In 2027, performance is no longer a technical detail. It is a core part of product quality.
       </p>
 
       <NativeAd />
@@ -2741,7 +2741,7 @@ export const POSTS: BlogPost[] = [
   readTime: '10 min read',
   imageUrl: '/blog-images/aio-artificial-intelligence-optimization-guide.webp',
   meta: {
-    title: "AIO Guide 2026: Rank on ChatGPT, Perplexity & Google AI",
+    title: "AIO Guide 2027: Rank on ChatGPT, Perplexity & Google AI",
     description: "How to structure content so ChatGPT, Perplexity and Google AI Overviews cite your brand, with practical schema and content steps.",
   },
   keyTakeaways: [
@@ -3836,8 +3836,8 @@ export const POSTS: BlogPost[] = [
   imageUrl: '/what-is-webflow-guide-2026.webp',
   isFeatured: true,
   meta: {
-    title: "What Is Webflow? Features, Pricing & Honest Review (2026)",
-    description: "Webflow builds fast, SEO-ready sites without code. Pricing (free, then $15 and $25/mo site plans), features, and when it beats WordPress or Wix in 2026."
+    title: "What Is Webflow? Features, Pricing & Honest Review (2027)",
+    description: "Webflow builds fast, SEO-ready sites without code. Pricing (free, then $15 and $25/mo site plans), features, and when it beats WordPress or Wix in 2027."
   },
   faqs: [
     { q: "What is Webflow used for?", a: "Webflow is used to design, build, and host websites without writing code. Common use cases include marketing sites, portfolios, blogs, SaaS landing pages, and e-commerce stores." },
@@ -3846,7 +3846,7 @@ export const POSTS: BlogPost[] = [
     { q: "What is Webflow vs Wix?", a: "Wix is simpler and cheaper to start. Webflow is more powerful, gives you full design control, exports clean code, and is better for SEO. Wix is for beginners; Webflow is for professionals." },
     { q: "Can Webflow replace WordPress?", a: "For many use cases, yes. Webflow can replace WordPress for marketing sites, portfolios, and CMS-driven content sites. It is not a full replacement if you rely heavily on WordPress plugins or custom PHP functionality." },
     { q: "How much does Webflow cost?", a: "Webflow has a free Starter plan for prototyping. Paid site plans are Basic at $15/month (no CMS) and Premium from $25/month (with the CMS), billed yearly; billed monthly they are $25 and $39. A Team plan costs $2,500/month on an annual contract and Enterprise is custom. E-commerce plans start at $29/month billed yearly." },
-    { q: "Is Webflow good for SEO in 2026?", a: "Yes, Webflow is considered SEO-friendly because it generates clean code, allows full control over meta tags, and offers fast hosting with CDN support. However, results still depend on content quality and optimization." },
+    { q: "Is Webflow good for SEO in 2027?", a: "Yes, Webflow is considered SEO-friendly because it generates clean code, allows full control over meta tags, and offers fast hosting with CDN support. However, results still depend on content quality and optimization." },
     { q: "Can Webflow handle high-traffic websites?", a: "Yes, Webflow uses AWS infrastructure and a global CDN, making it capable of handling high traffic. Many businesses and SaaS companies use Webflow for scalable marketing websites." }
   ],
   content: (
@@ -3875,7 +3875,7 @@ export const POSTS: BlogPost[] = [
         Webflow has quickly become one of the most talked-about website builders among designers, startups, and agencies.
       </p>
       <p className="mb-4">
-        But is it actually worth using in 2026?
+        But is it actually worth using in 2027?
       </p>
       <p className="mb-6">
         In this guide, we'll break down how Webflow works, its features, pricing, and how it compares to platforms like WordPress, Wix, and Framer, so you can decide if it's the right choice for your website.
@@ -4067,7 +4067,7 @@ export const POSTS: BlogPost[] = [
 
       <img src="/images/blog/webflow-guide/team-laptops-long-table.webp" alt="Four colleagues with laptops around a long wooden table in a bright office, one man pointing at the table as he talks" className="rounded-xl w-full mb-6" />
 
-      <h2 id="webflow-pricing" className="text-2xl font-bold mt-8 mb-4">Webflow Pricing vs Hiring a Webflow Expert (2026)</h2>
+      <h2 id="webflow-pricing" className="text-2xl font-bold mt-8 mb-4">Webflow Pricing vs Hiring a Webflow Expert (2027)</h2>
       <p className="mb-4">
         Webflow site plans start at $15/month for Basic (no CMS) and from $25/month for Premium, which adds the CMS with up to 20,000 items. Both prices are billed yearly; billed monthly they are $25 and $39. Larger teams move to the Team plan at $2,500/month on an annual contract, and ecommerce plans run $29, $74 and $212/month billed yearly (<a href="https://webflow.com/pricing" target="_blank" rel="noopener noreferrer nofollow" className="text-blue-600 underline hover:text-blue-800 transition-colors">Webflow pricing</a>, checked 26 Sep 2026). Building a high-performing website still requires design, SEO, and development expertise.
       </p>
@@ -4164,7 +4164,7 @@ export const POSTS: BlogPost[] = [
       </div>
 
       <p className="mb-6 text-lg font-semibold">
-        In 2026, Webflow is one of the best tools for building professional websites, especially for design-focused teams and agencies. It's not perfect for every use case, but for most marketing sites and content platforms, it's hard to beat.
+        In 2027, Webflow is one of the best tools for building professional websites, especially for design-focused teams and agencies. It's not perfect for every use case, but for most marketing sites and content platforms, it's hard to beat.
       </p>
     </>
   )
@@ -4172,8 +4172,8 @@ export const POSTS: BlogPost[] = [
 {
   id: '22',
   slug: 'top-web-design-companies-mumbai',
-  title: "Best Web Design & E-Commerce Development Companies in Mumbai (2026 Expert Review)",
-  excerpt: "Compare Mumbai's best web design and e-commerce development agencies by portfolio, pricing, and tech stack. From ₹10,000 websites to full custom builds, make the right choice in 2026.",
+  title: "Best Web Design & E-Commerce Development Companies in Mumbai (2027 Expert Review)",
+  excerpt: "Compare Mumbai's best web design and e-commerce development agencies by portfolio, pricing, and tech stack. From ₹10,000 websites to full custom builds, make the right choice in 2027.",
   hideExcerptOnPage: true,
   category: 'Web Design & Strategy',
   author: 'Bhavesh Barot',
@@ -4184,8 +4184,8 @@ export const POSTS: BlogPost[] = [
   imageFit: 'contain',
   isFeatured: true,
   meta: {
-    title: "Best Web Design & Ecommerce Companies in Mumbai 2026",
-    description: "Compare Mumbai's best web design and ecommerce development agencies for 2026: pricing from ₹10,000, portfolio quality, tech stack and SEO readiness."
+    title: "Best Web Design & Ecommerce Companies in Mumbai 2027",
+    description: "Compare Mumbai's best web design and ecommerce development agencies for 2027: pricing from ₹10,000, portfolio quality, tech stack and SEO readiness."
   },
   faqs: [
     { q: "Which is the best web design company in Mumbai?", a: "FactoryJet ranks among the top choices for conversion-focused websites. Creaa Designs is excellent for brand-driven projects. For e-commerce, Bloom Agency and Eskon Web Solutions are strong options. The best choice depends on your business goals and budget." },
@@ -4233,7 +4233,7 @@ export const POSTS: BlogPost[] = [
         Choosing the right web design company in Mumbai is one of the most important decisions for your business growth. A good agency builds you a website that loads fast, looks great on mobile, and actually converts visitors into leads.
       </p>
       <p className="mb-6">
-        We researched 40+ agencies across Mumbai. We looked at portfolios, client reviews, pricing, speed scores, and SEO-readiness. Here are the top 10 web design companies in Mumbai worth your time in 2026.
+        We researched 40+ agencies across Mumbai. We looked at portfolios, client reviews, pricing, speed scores, and SEO-readiness. Here are the top 10 web design companies in Mumbai worth your time in 2027.
       </p>
 
       <h2 id="how-we-selected" className="text-2xl font-bold mt-8 mb-4">How We Selected the Best Web Design Companies in Mumbai</h2>
@@ -4253,7 +4253,7 @@ export const POSTS: BlogPost[] = [
 
       <h2 id="10-best" className="text-2xl font-bold mt-8 mb-4">10 Best Web Design Companies in Mumbai 2026</h2>
       <p className="mb-6">
-        Here's our curated list of the best web design agencies in Mumbai for 2026. Each company has been reviewed for design quality, technical strength, and business suitability.
+        Here's our curated list of the best web design agencies in Mumbai for 2027. Each company has been reviewed for design quality, technical strength, and business suitability.
       </p>
 
       <NativeAd />

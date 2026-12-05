@@ -135,8 +135,8 @@ const faqs: FAQItem[] = [
     a: "Often they do not say. Many published SEO prices in Australia are shown plus GST, and many do not state it either way. GST is 10%. Providers with a GST turnover of $75,000 or more must register and add it; smaller providers who have not registered do not. If your business is registered, you can usually claim the GST back as a credit. Always ask.",
   },
   {
-    q: 'Is SEO still worth it in 2026?',
-    a: "Yes. People still search Google before they buy, and Google says pages need no special optimisation beyond normal search requirements to appear in its AI Overviews. SEO in 2026 means writing clear answers, keeping the site fast and technically clean, and earning mentions from real sites. That work now serves search engines and AI assistants at the same time.",
+    q: 'Is SEO still worth it in 2027?',
+    a: "Yes. People still search Google before they buy, and Google says pages need no special optimisation beyond normal search requirements to appear in its AI Overviews. SEO in 2027 means writing clear answers, keeping the site fast and technically clean, and earning mentions from real sites. That work now serves search engines and AI assistants at the same time.",
   },
 ];
 
@@ -176,7 +176,7 @@ const pCls = 'mb-4 text-gray-700 leading-relaxed';
 export const post: BlogPost = {
   id: '702',
   slug: 'seo-cost-australia-2026',
-  title: 'SEO Packages Australia 2026: How Much SEO Costs, Tier by Tier',
+  title: 'SEO Packages Australia 2027: How Much SEO Costs, Tier by Tier',
   excerpt:
     'What SEO packages in Australia cost in 2026, from local SEO to ecommerce and national campaigns. Monthly, hourly and audit price ranges in AUD from six published Australian sources, GST explained, and what each budget actually buys.',
   category: 'Emerging Tech',
@@ -187,7 +187,7 @@ export const post: BlogPost = {
   imageAlt:
     'A Melbourne shop owner at a timber table comparing two printed SEO proposals side by side in her bright back office',
   meta: {
-    title: 'SEO Packages Australia 2026: What SEO Costs | FactoryJet',
+    title: 'SEO Packages Australia 2027: What SEO Costs | FactoryJet',
     description:
       'What do SEO packages in Australia cost in 2026? Monthly, hourly and audit price ranges in AUD from six sources, GST explained, plus red flags to avoid.',
   },
@@ -258,7 +258,7 @@ export const post: BlogPost = {
         SEO packages in Australia: price ranges by tier
       </h2>
       <p className={pCls}>
-        Four Australian guides publish tiered SEO pricing for 2026. They use different names for the tiers, but the
+        Four Australian guides publish tiered SEO pricing for 2027. They use different names for the tiers, but the
         shape is the same: a local or entry tier, a growth tier where most small and medium businesses sit, and a
         competitive tier for online stores, national brands and crowded categories. Here they are side by side.
       </p>
@@ -897,8 +897,8 @@ export const post: BlogPost = {
           <a href="/au/ecommerce-seo" className="text-[#B23E13] hover:underline">Ecommerce SEO for Australian stores</a>
           <a href="/au/ai-seo" className="text-[#B23E13] hover:underline">AI SEO and GEO in Australia</a>
           <a href="/au/websites-for-tradies" className="text-[#B23E13] hover:underline">Websites for tradies</a>
-          <a href="/blog/website-cost-australia-2026" className="text-[#B23E13] hover:underline">Website cost in Australia (2026)</a>
-          <a href="/blog/shopify-cost-australia-2026" className="text-[#B23E13] hover:underline">Shopify cost in Australia (2026)</a>
+          <a href="/blog/website-cost-australia-2026" className="text-[#B23E13] hover:underline">Website cost in Australia (2027)</a>
+          <a href="/blog/shopify-cost-australia-2026" className="text-[#B23E13] hover:underline">Shopify cost in Australia (2027)</a>
           <a href="/blog/seo-audit-cost-2026" className="text-[#B23E13] hover:underline">What an SEO audit costs</a>
           <a href="/blog/how-long-does-seo-take-2026-month-by-month-timeline" className="text-[#B23E13] hover:underline">How long SEO takes, month by month</a>
         </div>

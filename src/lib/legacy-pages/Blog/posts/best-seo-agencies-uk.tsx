@@ -284,7 +284,7 @@ const AGENCIES: Agency[] = [
     ai: false,
     clients: 'No clients named in the page text we read',
     what: 'Add People is built for small businesses. It sells SEO, local SEO, ecommerce SEO, paid ads and websites, and is a Google Premier Partner. It is the only agency here with a printed price under £100, but that price is for its Smart Sites website product, not SEO.',
-    awards: 'Ranked 12th in Prolific North\'s Top 150 Agencies 2026; Investors in People Platinum (both stated on its site).',
+    awards: 'Ranked 12th in Prolific North\'s Top 150 Agencies 2027; Investors in People Platinum (both stated on its site).',
     price: 'Printed: "services as low as £89 a month (Smart Sites)". That is a website product; no SEO price is printed.',
     clutch: { url: 'https://clutch.co/profile/add-people', rating: '4.2', reviews: 8, min: '$1,000+', rate: '$50 to $99 an hour' },
     bestFor: 'A local business (a trade, a clinic, a shop) that wants an affordable starting point and one supplier for site and ads.',
@@ -385,7 +385,7 @@ const FAQS: FAQItem[] = [
     a: 'Only if you want regular face-to-face meetings. For local SEO, what matters is that the agency knows your town\'s search results and keeps your Google Business Profile active, which can be done from anywhere. The SEO Works, Add People, Impression and Rise at Seven all have offices outside London if you prefer someone closer.',
   },
   {
-    q: 'Is SEO dead or evolving in 2026?',
+    q: 'Is SEO dead or evolving in 2027?',
     a: 'SEO is changing. Google still handled 90.59% of UK searches in October 2026 (StatCounter), and AI answers in ChatGPT and Google AI Overviews draw on the same well-structured pages that rank. Most agencies on this list now sell AI search work, often called GEO or AEO, alongside classic SEO.',
   },
   {
@@ -449,7 +449,7 @@ const FAQS: FAQItem[] = [
 export const post: BlogPost = {
   id: '230',
   slug: 'best-seo-agencies-uk',
-  title: 'Best SEO Agencies in the UK (2026): 14 Checked, Plus FactoryJet',
+  title: 'Best SEO Agencies in the UK (2027): 14 Checked, Plus FactoryJet',
   excerpt:
     'The best SEO agencies in the UK for large brands, online stores, technical work and small businesses: 14 agencies checked on their own websites and on Clutch on 16 November 2026, with printed prices, contract terms and awards. FactoryJet wrote this list and lists itself first.',
   category: 'Emerging Tech',
@@ -459,7 +459,7 @@ export const post: BlogPost = {
   readTime: '28 min read',
   imageUrl: '/blog-images/best-seo-agencies-uk-2026.webp',
   meta: {
-    title: 'Best SEO Agencies UK (2026): 14 Checked, Plus Us',
+    title: 'Best SEO Agencies UK (2027): 14 Checked, Plus Us',
     description:
       '14 UK SEO agencies checked at source on 16 Nov 2026, grouped by buyer type, with Clutch ratings, printed prices, contract terms and awards. Method shown.',
   },

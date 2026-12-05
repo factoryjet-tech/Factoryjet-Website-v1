@@ -1609,7 +1609,7 @@ export default function AiCustomerSupportAgentsPage() {
                 is how three of them work, described from their own documentation. To compare the best AI customer service software for ecommerce, with
                 Klaviyo, Rep AI, Alhena, Algolia and Shopify Sidekick added, see our guide to the{' '}
                 <Link href="/blog/best-ai-agents-for-ecommerce-2026" className="underline hover:text-[#F05A28]">
-                  best AI agents for ecommerce in 2026
+                  best AI agents for ecommerce in 2027
                 </Link>
                 . For billing units, channels and the systems each tool can act on, read{' '}
                 <Link href="/blog/intercom-fin-vs-zendesk-ai-vs-custom-ai-agent-2026" className="underline hover:text-[#F05A28]">

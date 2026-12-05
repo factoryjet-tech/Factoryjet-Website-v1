@@ -207,7 +207,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // ── Web design & website cost ──
   { category: 'web', question: 'What does a web designer do?',
     answer: 'A web designer plans how a website looks and works: the page layout, the colours and type, how visitors move from page to page, and where they are asked to call, book or buy. A web developer then turns that design into working code. At FactoryJet the same senior team does both, so nothing gets lost between the design file and the live site.' },
-  { category: 'web', question: 'Is web design still worth it in 2026?',
+  { category: 'web', question: 'Is web design still worth it in 2027?',
     answer: 'Yes, because your website is still where buyers check you out before they call. What has changed is where they arrive from: Google, Maps, and now AI assistants like ChatGPT that summarise your site. A clear, fast, well-structured site gets read correctly by all of them. A slow template site with thin pages gets skipped, however nice it looks.' },
   { category: 'web', question: 'Can ChatGPT design a website?',
     answer: 'ChatGPT and AI website builders can produce a rough page or a starting layout, and that is fine for a hobby site. What they do not do well is decide what your business should say, structure pages so Google and AI assistants understand them, connect booking, payments or your CRM, and keep it all working. We use AI tools inside our process, with senior people making the decisions.' },
@@ -219,7 +219,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'A 5 page website is the most common small business build, but prices vary a lot because the scope behind those 5 pages varies. Custom design versus a template, copywriting, photography, a booking or quote form, and SEO setup all move the number. Compare quotes on what is included, not on page count. Our 7-day delivery covers sites of up to 5 pages with a fixed quote.' },
   { category: 'web', question: 'How much should I pay a web designer?',
     answer: 'Pay for outcomes you can check, not hours. Ask every web designer what is included: custom design or a template, copywriting, mobile testing, speed, SEO setup, analytics, and support after launch. A low quote that leaves out copy, SEO and support often costs more by the end of the first year. We quote a fixed price per stage, so you know the full figure before you start.' },
-  { category: 'web', question: 'Is WordPress outdated in 2026?',
+  { category: 'web', question: 'Is WordPress outdated in 2027?',
     answer: 'No. WordPress still runs a large share of the web and is a sound choice when your team wants to edit lots of content themselves. People move away from it when a site is overloaded with plugins, slow, or hard to keep secure. We build WordPress websites when they fit, and custom Next.js sites when speed and control matter more. We will tell you which one suits you.' },
   { category: 'web', question: 'What are the 7 Cs of a website?',
     answer: 'The 7 Cs is an older framework for judging a website: context (layout and design), content, community, customisation, communication, connection (links to other sites) and commerce. It is still a handy checklist. For a small business site we would add two more: clear calls to action, so visitors know what to do next, and speed, so they stay long enough to do it.' },
@@ -231,7 +231,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // ── Ecommerce & Shopify ──
   { category: 'ecommerce', question: 'What are the top ecommerce platforms in Australia?',
     answer: 'For most Australian brands the shortlist is Shopify and Shopify Plus, WooCommerce, BigCommerce and Adobe Commerce (Magento). Shopify suits most direct-to-consumer brands, WooCommerce suits businesses already on WordPress, and Adobe Commerce suits large or complex catalogues. We build on all of them and also run our own platform, Commerceflo, so our advice is not tied to one vendor.' },
-  { category: 'ecommerce', question: 'Is Shopify still worth it in 2026?',
+  { category: 'ecommerce', question: 'Is Shopify still worth it in 2027?',
     answer: 'For most Australian direct-to-consumer brands, yes. Shopify handles hosting, security and checkout well, supports AUD and GST settings, and works with Afterpay, Zip and Australian shipping apps. It is less of a fit when you have complex B2B pricing, very large catalogues or unusual product rules. Our Shopify development page for Australia explains when it fits and when it does not.' },
   { category: 'ecommerce', question: 'Can you set up GST, Afterpay, Zip and Australia Post on my store?',
     answer: 'Yes. Australian stores we build launch with AUD pricing, GST-inclusive prices and tax invoices that show your ABN, shipping zones and rates for Australia Post or your courier, and buy now, pay later options like Afterpay and Zip where your platform supports them. We also connect orders to Xero or MYOB so your bookkeeping is not a copy-and-paste job.' },

@@ -305,7 +305,7 @@ const FAQS: FAQItem[] = [
 export const post: BlogPost = {
   id: '470',
   slug: 'best-ai-agencies-australia-2026',
-  title: 'Best AI Agencies in Australia (2026): 13 Compared, Including Us',
+  title: 'Best AI Agencies in Australia (2027): 13 Compared, Including Us',
   excerpt:
     'A fair, fact-checked guide to AI automation agencies, AI consultancies and AI developers in Australia. Where each one is based, who it suits, which platforms it uses, what it publishes about price, and how to choose. FactoryJet is on the list and says so.',
   category: 'Emerging Tech',
@@ -317,7 +317,7 @@ export const post: BlogPost = {
   imageAlt:
     'Over-the-shoulder view of a Sydney business owner comparing a shortlist of agencies on her laptop, with a notepad and an orange coffee cup on the desk',
   meta: {
-    title: 'Best AI Agencies in Australia 2026: 13 Compared | FactoryJet',
+    title: 'Best AI Agencies in Australia 2027: 13 Compared | FactoryJet',
     description:
       'Compare the best AI automation agencies in Australia for 2026: where each is based, who it suits, platforms, published prices and how to choose the right one.',
   },
@@ -340,7 +340,7 @@ export const post: BlogPost = {
               '@type': 'WebPage',
               '@id': PAGE_URL,
               url: PAGE_URL,
-              name: 'Best AI Agencies in Australia (2026): 13 Compared, Including Us',
+              name: 'Best AI Agencies in Australia (2027): 13 Compared, Including Us',
               description:
                 'Compare the best AI automation agencies in Australia for 2026: where each is based, who it suits, platforms, published prices and how to choose the right one.',
               inLanguage: 'en-AU',
@@ -357,7 +357,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'AI agencies in Australia compared (2026)',
+              name: 'AI agencies in Australia compared (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: AGENCIES.length,
               itemListElement: AGENCIES.map((a, i) => ({
@@ -525,7 +525,7 @@ export const post: BlogPost = {
         <strong>How to read this.</strong> The low figures buy a scoped assessment or a single automation between two tools. The high figures buy custom software, several connected systems and ongoing support. Where a page does not say whether GST is included, assume a registered business will add 10 percent GST on top and ask. Model usage fees, paid to the AI provider, are usually extra.
       </p>
       <p className="mb-6">
-        For the full picture, including AI chatbots, receptionists and consulting day rates in Australia, read our <a href="/blog/ai-cost-australia-2026" className="text-[#B23E13] underline">AI cost guide for Australia (2026)</a>. FactoryJet does not publish a rate card; we give a fixed quote per stage after a free call.
+        For the full picture, including AI chatbots, receptionists and consulting day rates in Australia, read our <a href="/blog/ai-cost-australia-2026" className="text-[#B23E13] underline">AI cost guide for Australia (2027)</a>. FactoryJet does not publish a rate card; we give a fixed quote per stage after a free call.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Which type of AI agency fits your business?</h2>

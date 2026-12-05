@@ -216,7 +216,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '757',
   slug: 'intercom-fin-vs-zendesk-ai-vs-custom-ai-agent-2026',
-  title: 'Intercom Fin vs Zendesk AI vs a Custom AI Agent: What Each Can and Cannot Do (2026)',
+  title: 'Intercom Fin vs Zendesk AI vs a Custom AI Agent: What Each Can and Cannot Do (2027)',
   excerpt:
     'Intercom Fin, Zendesk AI agents, Salesforce Agentforce and Gorgias AI Agent compared with a custom-built support agent: the help desk each runs on, the channels it answers, the systems it can act on, what each vendor bills for, a worked example at list prices, and when renting or building is the right call. Vendor pages read 11 October 2026, every price re-read 21 October 2026.',
   category: 'Emerging Tech',
@@ -228,7 +228,7 @@ export const post: BlogPost = {
   imageAlt:
     'A woman in a navy sweater and a man in a gray shirt stand at a wooden table looking down at five blank cards in a row, four gray and one orange, as she touches the orange card.',
   meta: {
-    title: 'Intercom Fin vs Zendesk AI vs Custom AI Agent (2026)',
+    title: 'Intercom Fin vs Zendesk AI vs Custom AI Agent (2027)',
     description:
       'Fin, Zendesk AI agents, Agentforce and Gorgias compared with a custom build: list prices read 21 Oct 2026, a worked example and a decision table.',
   },

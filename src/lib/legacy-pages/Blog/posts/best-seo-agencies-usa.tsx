@@ -15,9 +15,9 @@ const linkClass = 'text-[#B23E13] underline';
 export const post: BlogPost = {
   id: '424',
   slug: 'best-seo-agencies-usa',
-  title: 'The 10 Best SEO Agencies in the USA for Small Business and B2B (2026)',
+  title: 'The 10 Best SEO Agencies in the USA for Small Business and B2B (2027)',
   excerpt:
-    'The best SEO agencies in the USA for 2026, re-checked on their own websites on 4 December 2026. FactoryJet, our own firm, leads the list, followed by nine competitors, and we show which four of the thirteen agencies we checked publish a price.',
+    'The best SEO agencies in the USA for 2027, re-checked on their own websites on 4 December 2026. FactoryJet, our own firm, leads the list, followed by nine competitors, and we show which four of the thirteen agencies we checked publish a price.',
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Jul 28, 2026',
@@ -27,7 +27,7 @@ export const post: BlogPost = {
   imageAlt:
     'A meeting room set up for an agency review with an empty chair at the head of the table, representing the process of shortlisting an SEO agency in the USA',
   meta: {
-    title: 'Top SEO Companies in the USA: 10 Best for 2026 | FactoryJet',
+    title: 'Top SEO Companies in the USA: 10 Best for 2027 | FactoryJet',
     description:
       'Best SEO agencies in the USA for 2026: FactoryJet, WebFX, Thrive, Third Marble and six more, with published prices and best-for picks. Checked 4 Dec 2026.',
   },
@@ -135,7 +135,7 @@ export const post: BlogPost = {
       a: 'In-house means someone who knows your business deeply but works alone and can only be as good as one person. An agency brings range and pattern recognition across many sites but has to learn your business. Bigger companies often run a hybrid: in-house owns content and the agency owns technical work and links.',
     },
     {
-      q: 'Is SEO dead or evolving in 2026?',
+      q: 'Is SEO dead or evolving in 2027?',
       a: 'Evolving. Search still sends more traffic than any other organic channel, but a growing share of questions are answered by AI without a click. That shifts the goal from ranking alone to being the source an AI answer cites, which rewards clear factual writing and structured data. We cover this on our AI SEO page.',
     },
     {

@@ -53,7 +53,7 @@ export const FAQS: Faq[] = [
   },
 
   {
-    q: 'Is web design still in demand in 2026?',
+    q: 'Is web design still in demand in 2027?',
     topic: 'Is it worth it',
     a: 'Yes. Google Australia data from September 2026 shows around 1,300 searches a month for website design in Adelaide and its close variants, and a similar number for an SEO agency in Adelaide. What has changed is what buyers expect: a site that loads fast on a phone, answers questions plainly, and can be read by AI search tools as well as by people. Template sites with nothing specific to say are the part of the market shrinking.',
   },
@@ -135,7 +135,7 @@ export const FAQS: Faq[] = [
 
   // ---------- SEO ----------
   {
-    q: 'How long does SEO take to show results in 2026?',
+    q: 'How long does SEO take to show results in 2027?',
     topic: 'SEO',
     a: 'Google says some changes take effect within a few hours and others take several months, and advises waiting a few weeks before judging one. In Adelaide specifically, technical fixes and a corrected Google Business Profile often move things within weeks, because the competition here is less entrenched than in Sydney or Melbourne. Competing on the main terms is still a matter of quarters rather than weeks.',
   },
@@ -155,7 +155,7 @@ export const FAQS: Faq[] = [
     a: 'Three things, in this order when done well. Repair the technical faults stopping Google reading the site. Build pages that answer what buyers type, and connect them to a correct Google Business Profile. Then earn mentions from real sites so Google treats you as credible. Anything that jumps to the third step without the first two is spending your money on the slowest lever available.',
   },
   {
-    q: 'Are backlinks still relevant in 2026?',
+    q: 'Are backlinks still relevant in 2027?',
     topic: 'SEO',
     a: 'Yes, and they are the main reason page one in a competitive market stays out of reach for a new site. What has changed is that buying them is now the fastest way to a penalty. Links have to be earned by publishing something worth referencing, sponsoring things locally, or being genuinely useful to another business. That is slow and it is the part that lasts.',
   },

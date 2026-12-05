@@ -1333,7 +1333,7 @@ export default function ShopifyPage() {
             <>
               Many brands start with theme customisation and move to a custom build later. For typical market costs, read{' '}
               <Link href="/blog/shopify-development-cost-2026" className="font-medium text-[#B23E13] underline underline-offset-2">
-                Shopify development cost in 2026
+                Shopify development cost in 2027
               </Link>
               .
             </>
@@ -1403,12 +1403,12 @@ export default function ShopifyPage() {
                   <ul className="mt-5 space-y-3 font-fj-body text-[0.9375rem]">
                     <li>
                       <Link href="/blog/ecommerce-website-cost-2026" className="font-medium text-[#B23E13] underline underline-offset-2">
-                        What an ecommerce website costs in 2026
+                        What an ecommerce website costs in 2027
                       </Link>
                     </li>
                     <li>
                       <Link href="/blog/shopify-development-cost-2026" className="font-medium text-[#B23E13] underline underline-offset-2">
-                        Shopify development cost in 2026
+                        Shopify development cost in 2027
                       </Link>
                     </li>
                     <li>
@@ -1418,7 +1418,7 @@ export default function ShopifyPage() {
                     </li>
                     <li>
                       <Link href="/website-cost" className="font-medium text-[#B23E13] underline underline-offset-2">
-                        How much a website costs in 2026
+                        How much a website costs in 2027
                       </Link>
                     </li>
                   </ul>
@@ -1620,7 +1620,7 @@ export default function ShopifyPage() {
             <h2 className="text-2xl font-bold text-[#0F0F12] mb-6">Keep learning before you commit</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               <Link href="/blog/shopify-vs-woocommerce-us-small-business-2026" className="block p-5 rounded-lg border border-[#E5E5E0] bg-white hover:border-[#F05A28] transition-colors">
-                <p className="text-sm font-semibold text-[#0F0F12] leading-snug">Shopify vs WooCommerce for US small businesses in 2026</p>
+                <p className="text-sm font-semibold text-[#0F0F12] leading-snug">Shopify vs WooCommerce for US small businesses in 2027</p>
               </Link>
               <Link href="/blog/boise-shopify-development-guide-idaho-small-business-2026" className="block p-5 rounded-lg border border-[#E5E5E0] bg-white hover:border-[#F05A28] transition-colors">
                 <p className="text-sm font-semibold text-[#0F0F12] leading-snug">Boise Shopify development for Idaho small businesses</p>

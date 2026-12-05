@@ -440,7 +440,7 @@ const renderFirms = (city: string): React.ReactNode =>
 export const post: BlogPost = {
   id: '756',
   slug: 'best-ai-consultancies-australia-2026',
-  title: 'Best AI Consultancies in Australia (2026): Sydney, Melbourne, Brisbane and Remote',
+  title: 'Best AI Consultancies in Australia (2027): Sydney, Melbourne, Brisbane and Remote',
   excerpt:
     'A fact-checked guide to firms that help a business decide what to do with AI: readiness assessments, strategy, governance, training and vendor choice. Sixteen consultancies, grouped by city and by the kind of buyer each suits. FactoryJet is on the list and says so.',
   category: 'Emerging Tech',
@@ -452,7 +452,7 @@ export const post: BlogPost = {
   imageAlt:
     'An adviser standing at a meeting table points to a paper flow chart of empty boxes while two business owners, seen from behind, look on',
   meta: {
-    title: 'Best AI Consultancies in Australia 2026 by City | FactoryJet',
+    title: 'Best AI Consultancies in Australia 2027 by City | FactoryJet',
     description:
       'Sixteen AI consultancies in Sydney, Melbourne and Brisbane, plus remote, grouped by the buyer each suits. Each read on its own site on 9 October or 18 November 2026.',
   },
@@ -476,7 +476,7 @@ export const post: BlogPost = {
               '@type': 'WebPage',
               '@id': PAGE_URL,
               url: PAGE_URL,
-              name: 'Best AI Consultancies in Australia (2026): Sydney, Melbourne, Brisbane and Remote',
+              name: 'Best AI Consultancies in Australia (2027): Sydney, Melbourne, Brisbane and Remote',
               description:
                 'Sixteen AI consultancies in Sydney, Melbourne and Brisbane, plus remote, grouped by the buyer each suits. Each read on its own site on 9 October or 18 November 2026.',
               inLanguage: 'en-AU',
@@ -493,7 +493,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'AI consultancies in Australia by city (2026)',
+              name: 'AI consultancies in Australia by city (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: CONSULTANCIES.length,
               itemListElement: CONSULTANCIES.map((c, i) => ({
@@ -717,7 +717,7 @@ export const post: BlogPost = {
         <strong>How to read this.</strong> The A$400 Real Minds AI Starter buys three hours with a principal. The Synap assessment from A$950 buys a questionnaire-led report. The A$3,000 Yes AI audit and the A$4,500 Real Minds AI working session buy workshops with your team and a costed plan.
       </p>
       <p className="mb-6">
-        For hourly and day rates, see our <a href="/blog/ai-cost-australia-2026" className="text-[#B23E13] underline">AI cost guide for Australia (2026)</a>. If the advice points to a build, our guide to <a href="/blog/hire-ai-developers-australia-cost-2026" className="text-[#B23E13] underline">hiring AI developers in Australia and what they cost</a> covers the next step. FactoryJet does not publish a rate card. We quote a fixed price per stage after a free call.
+        For hourly and day rates, see our <a href="/blog/ai-cost-australia-2026" className="text-[#B23E13] underline">AI cost guide for Australia (2027)</a>. If the advice points to a build, our guide to <a href="/blog/hire-ai-developers-australia-cost-2026" className="text-[#B23E13] underline">hiring AI developers in Australia and what they cost</a> covers the next step. FactoryJet does not publish a rate card. We quote a fixed price per stage after a free call.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">What are some consulting firms in Australia? The large firms buyers ask about</h2>

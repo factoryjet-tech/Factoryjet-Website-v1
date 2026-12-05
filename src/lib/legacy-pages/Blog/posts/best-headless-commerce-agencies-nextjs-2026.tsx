@@ -6,7 +6,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 const SLUG = 'best-headless-commerce-agencies-nextjs-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const IMG = `/images/blog/${SLUG}`;
-const TITLE = 'Best Headless Commerce Agencies That Build Next.js Storefronts (2026): 12 Compared, Including Us';
+const TITLE = 'Best Headless Commerce Agencies That Build Next.js Storefronts (2027): 12 Compared, Including Us';
 const META_DESCRIPTION =
   'Compare 12 headless commerce agencies that build Next.js storefronts: frameworks, commerce backends, CMS, Vercel partner tier and the one published price.';
 
@@ -399,7 +399,7 @@ export const post: BlogPost = {
   imageAlt:
     'Seen from behind, a woman with a short black bob and a man with curly hair sit at a desk facing two monitors that show grids of simple product tiles, beside an orange desk lamp',
   meta: {
-    title: 'Headless Commerce Agency for Next.js: Best of 2026',
+    title: 'Headless Commerce Agency for Next.js: Best of 2027',
     description: META_DESCRIPTION,
   },
   keyTakeaways: [
@@ -435,7 +435,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'Headless commerce agencies that build Next.js storefronts compared (2026)',
+              name: 'Headless commerce agencies that build Next.js storefronts compared (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((f, i) => ({

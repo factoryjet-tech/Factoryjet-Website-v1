@@ -6,7 +6,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 const SLUG = 'best-tiktok-shop-agencies-us-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const IMG = `/images/blog/${SLUG}`;
-const TITLE = 'Best TikTok Shop Agencies for US Brands (2026): 13 Compared, Including Us';
+const TITLE = 'Best TikTok Shop Agencies for US Brands (2027): 13 Compared, Including Us';
 const META_DESCRIPTION =
   'Compare 13 US TikTok Shop agencies, from TikTok specialists to marketplace agencies that also run Amazon and Walmart: where each is based and what it publishes.';
 
@@ -400,7 +400,7 @@ export const post: BlogPost = {
   imageAlt:
     'A woman in a yellow cardigan holds a plain amber bottle toward a phone on a tripod beside a ring light in front of an orange backdrop, while a man in a grey hoodie holds two white boxes',
   meta: {
-    title: 'Best TikTok Shop Agencies USA 2026 | FactoryJet',
+    title: 'Best TikTok Shop Agencies USA 2027 | FactoryJet',
     description: META_DESCRIPTION,
   },
   keyTakeaways: [
@@ -436,7 +436,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'TikTok Shop agencies for US brands compared (2026)',
+              name: 'TikTok Shop agencies for US brands compared (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((f, i) => ({

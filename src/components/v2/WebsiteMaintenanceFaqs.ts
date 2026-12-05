@@ -83,7 +83,7 @@ export const WM_FAQS: WmFaq[] = [
     link: { label: 'Monthly website running costs', url: COST_GUIDE } },
   { id: 'Q12', category: 'platforms', question: 'What are the best website maintenance services for WordPress?',
     answer: 'The best WordPress maintenance services share five habits: they test updates on staging before touching the live site, keep backups off the server and prove a restore works, put their response time in writing, report monthly in plain English, and keep every account in your name. Ask any provider what they do when a plugin update breaks the site. The answer tells you most of what you need.' },
-  { id: 'Q13', category: 'platforms', question: 'Is WordPress outdated in 2026?',
+  { id: 'Q13', category: 'platforms', question: 'Is WordPress outdated in 2027?',
     answer: 'No. WordPress is still actively developed and widely used. What goes out of date is a particular install: old PHP, abandoned plugins and a theme nobody updates. WordPress.org recommends PHP 8.3 or newer and warns that older versions have reached end of life and may expose a site to security holes. A maintained WordPress site is a sound choice for most businesses. An unmaintained one is a liability.',
     source: { label: 'WordPress.org: requirements', url: SRC_WP_REQ } },
   { id: 'Q14', category: 'platforms', question: 'What are WordPress care plans and what do they do?',

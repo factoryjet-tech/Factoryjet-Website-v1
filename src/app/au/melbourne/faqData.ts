@@ -66,7 +66,7 @@ export const FAQ_ITEMS: { category: string; question: string; answer: string; li
     answer: 'Enough to answer what buyers ask and no more. Most Melbourne service businesses need a home page, one page per service they genuinely want enquiries for, an about page with real people on it, proof of past work, and a contact page. Extra pages on topics nobody searches do not help you rank. One strong page beats five thin ones covering the same ground.' },
 
   // ---------- Websites ----------
-  { category: 'websites', question: 'Is web design still in demand in 2026?',
+  { category: 'websites', question: 'Is web design still in demand in 2027?',
     answer: 'Yes. Melbourne alone records thousands of searches a month for web design, website design and web designers, and AI tools have changed how sites are built more than whether businesses need one. What has shifted is the bar: buyers now expect a fast mobile site, clear answers on the page, and content that AI assistants and Google can quote. Template sites that say little are the ones losing out.' },
   { category: 'websites', question: 'What are the 7 C’s of a website?',
     answer: 'It is a framework for judging a site: context (layout and look), content, community, customisation, communication, connection (links to other sites) and commerce. It is a useful checklist rather than a law. For a Melbourne service business the practical version is simpler: say what you do in the first screen, prove it, make contact easy on a phone, and load fast.' },
@@ -84,7 +84,7 @@ export const FAQ_ITEMS: { category: string; question: string; answer: string; li
     answer: 'Yes. Ecommerce website design is one of the larger Melbourne searches outside core web design, and it is a big part of our work. We build on Shopify and other platforms, connect stock, shipping and accounting tools such as Xero, and set up GST correctly. See our ecommerce development and Shopify development pages for Australian businesses for how those projects run.' },
 
   // ---------- SEO ----------
-  { category: 'seo', question: 'How long does SEO take to show results in 2026?',
+  { category: 'seo', question: 'How long does SEO take to show results in 2027?',
     answer: 'Google says some changes might take effect in a few hours while others could take several months, and advises waiting a few weeks before judging a change. In practice, technical repairs and Google Business Profile corrections can move things within weeks. Competing for the main Melbourne terms against agencies with a decade of links is a matter of quarters. Anyone promising page one in a month is selling something.' },
   { category: 'seo', question: 'How to tell if your SEO is working?',
     answer: 'Pick two numbers before the work starts and hold whoever does it to those. The best pair is enquiries from organic search, and impressions on a named list of commercial terms. Both live in tools you own, Search Console and Analytics, not in an agency dashboard you lose access to. If a report leads with rankings and buries enquiries, ask why.' },
@@ -92,7 +92,7 @@ export const FAQ_ITEMS: { category: string; question: string; answer: string; li
     answer: 'It is worth it when there is real search demand for what you sell and your site is not meeting it. It is not worth it when nobody is searching, when your margins cannot support the wait, or when the real problem is that the site does not convert the traffic it already gets. We check demand against Google Ads volume before recommending anything.' },
   { category: 'seo', question: 'Should I hire an SEO agency or do it myself?',
     answer: 'Do the local basics yourself, because they are genuinely doable and you know your business best. Claim and complete your Google Business Profile, keep your name, address and phone number consistent, and ask happy customers for reviews. Hire out the work that needs tooling and time: technical audits, content at volume, and earning links from real Victorian sites.' },
-  { category: 'seo', question: 'Is SEO still relevant in 2026?',
+  { category: 'seo', question: 'Is SEO still relevant in 2027?',
     answer: 'Yes, and for Melbourne web design searches more than most. When we checked Google Australia on 24 September 2026, there was no AI Overview on "web design company melbourne", "web design agency melbourne" or "melbourne web designer". The ordinary results and the Maps pack still earn the click there. Cost questions were different: those did show an AI Overview.' },
   { category: 'seo', question: 'Why is Google not crawling my website?',
     answer: 'The usual causes, in the order worth checking: a robots.txt file blocking the pages, a noindex tag left over from a staging site, content that only exists after JavaScript runs, no internal links pointing at the page, or a site too new for Google to have reached. Search Console names the cause in its page indexing report, which is the fastest place to look.' },

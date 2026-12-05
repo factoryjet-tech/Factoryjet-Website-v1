@@ -382,7 +382,7 @@ const FAQ_SCHEMA = {
 const ARTICLE_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'LangChain vs n8n vs CrewAI: Which to Use for AI Agents (2026)',
+  headline: 'LangChain vs n8n vs CrewAI: Which to Use for AI Agents (2027)',
   description:
     'How n8n, LangChain with LangGraph, and CrewAI differ on architecture, state, human approval, licences and list prices, sourced from official documentation.',
   datePublished: '2026-09-01T00:00:00Z',

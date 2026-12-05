@@ -40,7 +40,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // ── Platforms & tech ──
   { category: 'platforms', question: "What does a Shopify agency in Dubai actually do?",
     answer: "A Shopify agency designs, builds, and integrates a store on Shopify or Shopify Plus: theme and page build, apps and integrations, checkout and payment setup including Tabby or Tamara, and migration if you are moving from another platform. A good one also handles the unglamorous parts, page speed, tracking, and stock sync, that decide whether the store actually performs once it is live." },
-  { category: 'platforms', question: "Is Shopify still the right choice for UAE brands in 2026?",
+  { category: 'platforms', question: "Is Shopify still the right choice for UAE brands in 2027?",
     answer: "For most brands, yes. Shopify keeps investing in checkout, regional payment methods, and AI-era shopping features faster than most alternatives, and its app ecosystem already covers Tabby, Tamara, and the major UAE payment gateways. It stops being the right call once your catalogue, pricing logic, or integrations get complex enough that a template platform starts fighting you, which is when Magento or a custom build takes over." },
   { category: 'platforms', question: "Which platform should I use: Shopify, WooCommerce, Magento, or custom and headless?",
     answer: "It depends on your catalogue and your team. Shopify suits most DTC and growing brands who want less to manage. WooCommerce fits businesses already built around WordPress. Magento earns its keep at real scale, large or multi-store catalogues. Custom or headless is for business logic that does not fit any of the three. We recommend based on your situation, not on which platform we prefer building." },
@@ -286,7 +286,7 @@ export default function EcommerceDevelopmentUAEPage() {
               <p>
                 Ecommerce development is the work of planning, building, and integrating an online store: product
                 pages, cart, checkout, payments, and stock, so it actually converts visitors into paying customers.
-                For a UAE store in 2026, it also means wiring in Tabby and Tamara at checkout, supporting Arabic
+                For a UAE store in 2027, it also means wiring in Tabby and Tamara at checkout, supporting Arabic
                 and English properly, and structuring the store so AI shopping tools can recommend it.
               </p>
             </div>

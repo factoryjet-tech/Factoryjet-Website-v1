@@ -155,7 +155,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '766',
   slug: 'ai-agent-governance-policy-mid-sized-companies-2026',
-  title: 'AI Agent Governance for Mid-Sized Companies: The Policy to Set Before an Agent Goes Live (2026)',
+  title: 'AI Agent Governance for Mid-Sized Companies: The Policy to Set Before an Agent Goes Live (2027)',
   excerpt:
     'A working AI agent governance policy for a company of roughly 100 to 2,000 people: four autonomy levels, written approval limits, access rules, logging, testing and an off switch, mapped to NIST AI RMF, OWASP LLM06 and ISO/IEC 42001. Includes a free, editable policy template.',
   category: 'Emerging Tech',

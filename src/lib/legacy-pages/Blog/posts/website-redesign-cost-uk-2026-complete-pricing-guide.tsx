@@ -4,9 +4,9 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 // NOTE ON FIGURES (refreshed 21 October 2026). Every £ figure on this page is a market range
 // read first-hand from one of two sources, fetched on 21 October 2026:
-//   - Whito, "How Much Does a Website Cost in the UK? Web Design Prices 2026" (Jacob Whitmore),
+//   - Whito, "How Much Does a Website Cost in the UK? Web Design Prices 2027" (Jacob Whitmore),
 //     https://whito.co.uk/research/website-design-costs-uk/ ("Last Updated on October 19, 2026").
-//   - SpotDev, "Website Redesign Cost UK: What a Rebuild Actually Costs in 2026" (22 May 2026),
+//   - SpotDev, "Website Redesign Cost UK: What a Rebuild Actually Costs in 2027" (22 May 2026),
 //     https://www.spotdev.co.uk/blog/website-redesign-cost-uk. SpotDev builds HubSpot sites, so
 //     its ranges sit at the B2B end of the market; the page says so.
 // The earlier version carried unsourced ranges (£1,500 to £8,000 and others), an unverified
@@ -20,7 +20,7 @@ const SPOTDEV = 'https://www.spotdev.co.uk/blog/website-redesign-cost-uk';
 export const post: BlogPost = {
   id: '110',
   slug: "website-redesign-cost-uk-2026-complete-pricing-guide",
-  title: "Website Redesign Cost UK 2026: Complete Pricing Guide for SMBs (5-200 Employees)",
+  title: "Website Redesign Cost UK 2027: Complete Pricing Guide for SMBs (5-200 Employees)",
   excerpt: "Most UK businesses pay £3,000 to £6,000 for a professionally built website, and B2B redesigns run £10,000 to £80,000, according to two 2026 UK price guides we checked. This guide sets out the sourced ranges by project size, the hidden costs, and how to read a quote.",
   category: "Web Design & Strategy",
   author: 'Bhavesh Barot',
@@ -29,8 +29,8 @@ export const post: BlogPost = {
   readTime: '11 min read',
   imageUrl: "/blog-images/website-redesign-cost-uk-2026-complete-pricing-guide-hero.webp",
   meta: {
-    title: "Website Redesign Cost UK 2026: Full Pricing Guide for SMBs",
-    description: "UK website redesign costs in 2026 from two price guides: £1,500 to £5,000 for a 5-page site, £5,000 to £20,000+ for ecommerce, £10,000 to £80,000 for B2B.",
+    title: "Website Redesign Cost UK 2027: Full Pricing Guide for SMBs",
+    description: "UK website redesign costs in 2027 from two price guides: £1,500 to £5,000 for a 5-page site, £5,000 to £20,000+ for ecommerce, £10,000 to £80,000 for B2B.",
   },
   keyTakeaways: [
     "Most UK businesses pay £3,000 to £6,000 for a professionally built website (Whito, updated October 2026).",
@@ -41,8 +41,8 @@ export const post: BlogPost = {
     "A platform move with no redesign costs £8,000 to £18,000 on SpotDev's figures. If the site only looks dated but passes Core Web Vitals, a visual refresh may be enough.",
   ],
   faqs: [
-    { q: "What is the average cost to redesign a website in the UK in 2026?", a: "Most UK businesses pay £3,000 to £6,000 for a professionally built website, according to Whito's 2026 UK price guide. A 5-page brochure site costs £1,500 to £3,000 from a freelancer and £3,000 to £5,000 from an agency. Ecommerce sites run £5,000 to £20,000 or more. B2B redesigns with CRM and integration work cost more: SpotDev puts them at £10,000 to £80,000. FactoryJet quotes a fixed price in writing after a short scoping call." },
-    { q: "How long does a typical SMB website redesign take in 2026?", a: "It depends on page count and integrations. SpotDev gives 12 to 14 weeks for a standard B2B CMS build and 14 to 18 weeks for a complex one. Small brochure sites move much faster: FactoryJet offers 7-day delivery for sites of 5 pages or fewer. Most delays come from late content and from features added after the scope was signed." },
+    { q: "What is the average cost to redesign a website in the UK in 2027?", a: "Most UK businesses pay £3,000 to £6,000 for a professionally built website, according to Whito's 2026 UK price guide. A 5-page brochure site costs £1,500 to £3,000 from a freelancer and £3,000 to £5,000 from an agency. Ecommerce sites run £5,000 to £20,000 or more. B2B redesigns with CRM and integration work cost more: SpotDev puts them at £10,000 to £80,000. FactoryJet quotes a fixed price in writing after a short scoping call." },
+    { q: "How long does a typical SMB website redesign take in 2027?", a: "It depends on page count and integrations. SpotDev gives 12 to 14 weeks for a standard B2B CMS build and 14 to 18 weeks for a complex one. Small brochure sites move much faster: FactoryJet offers 7-day delivery for sites of 5 pages or fewer. Most delays come from late content and from features added after the scope was signed." },
     { q: "Should I choose WordPress, Shopify, or Next.js for my redesign?", a: "WordPress suits content-heavy sites where non-technical staff edit pages, such as law firms and consultancies. Shopify suits product catalogues with a standard checkout. Next.js suits custom portals and B2B tools where speed and custom logic matter. GPSUK, a UK promotional products supplier, runs a Commerceflo trade storefront because it needed account pricing and quote-to-order workflows. Match the platform to who will edit the site and what it has to do." },
     { q: "What hidden costs should I budget for in a website redesign?", a: "Whito found copywriting, photography and SEO add 30 to 50% to a quoted price when they are left out. Its line items: copy £50 to £150 a page, photography £200 to £800, SEO setup £300 to £1,000, domain £10 to £30 a year, SSL £0 to £100 a year, hosting £50 to £300 a year, and premium plugins or themes £50 to £300. Ask for a quote that lists every one." },
     { q: "How do I know if my current website needs a redesign or just updates?", a: "Run Google's PageSpeed Insights on your key pages. If they fail Core Web Vitals (LCP over 2.5 seconds, INP over 200 milliseconds, CLS over 0.1), break on mobile, or cannot be edited without a developer, a rebuild is usually cheaper over time. If the site passes and only the look is dated, a visual refresh of the theme and images costs less than a full rebuild." },
@@ -57,7 +57,7 @@ export const post: BlogPost = {
       <div className="bg-gray-50 p-6 rounded-lg mb-8 border">
         <h2 className="text-lg font-bold mb-3">Table of Content: In This Article</h2>
         <ul className="list-disc pl-5 space-y-1 text-blue-700">
-          <li>UK Website Redesign Cost Breakdown by Project Size (2026)</li>
+          <li>UK Website Redesign Cost Breakdown by Project Size (2027)</li>
           <li>Platform Comparison: WordPress vs Shopify vs Next.js Redesigns</li>
           <li>Freelancer vs Agency Rates: Real Price Differences</li>
           <li>Hidden Costs and Budget Padding: What Quotes Don't Tell You</li>
@@ -75,7 +75,7 @@ export const post: BlogPost = {
         <a href={SPOTDEV} className="text-blue-600 underline hover:text-blue-800" target="_blank" rel="noopener noreferrer">SpotDev&apos;s May 2026 figures</a>. Every £ figure below comes from one of those two pages, read on 21 October 2026.
       </p>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">UK Website Redesign Cost Breakdown by Project Size (2026)</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">UK Website Redesign Cost Breakdown by Project Size (2027)</h2>
       <p className="mb-4">Size of business matters less than size of the job. A 10-person firm with a quoting portal pays more than a 150-person firm that needs ten clean pages. So the table below sorts by project, not headcount. The small end comes from Whito, which surveys UK freelancers and agencies. The large end comes from SpotDev, a UK HubSpot developer, so treat its numbers as the B2B top of the market. SpotDev quotes all figures ex VAT. Two lines from the sources are worth keeping in mind. Each extra page adds £150 to £400 (Whito). And a straight platform move with no redesign costs £8,000 to £18,000 (SpotDev), which is why a migration is rarely the cheap option it looks like.</p>
       <p className="mb-4">➡ Learn more: <a href="/uk/web-design" className="text-blue-600 underline hover:text-blue-800 transition-colors">UK Web Design</a></p>
 

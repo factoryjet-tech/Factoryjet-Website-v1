@@ -112,7 +112,7 @@ const SRC_ATO_EINVOICING = 'https://www.ato.gov.au/businesses-and-organisations/
 // recipient's acts (s 16C).
 const SRC_APP8 =
   'https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-8-app-8-cross-border-disclosure-of-personal-information';
-// Flowtivity, "How Much Does an AI Agent Cost in 2026? Australian Pricing
+// Flowtivity, "How Much Does an AI Agent Cost in 2027? Australian Pricing
 // Guide" (5 March 2026): "Document processing and data entry" $12,000 to
 // $30,000, 4 to 8 weeks; "Multi-system workflow automation" $20,000 to $50,000+,
 // 6 to 12 weeks. AUD. GST basis not stated.

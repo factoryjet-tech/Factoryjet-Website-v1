@@ -587,7 +587,7 @@ const FAQ_ITEMS = [
   },
   {
     category: 'hipaa',
-    question: 'What is the new HIPAA rule in 2026?',
+    question: 'What is the new HIPAA rule in 2027?',
     answer:
       'The change people usually mean is the HIPAA Security Rule update that HHS proposed on December 27, 2024, the first update to that rule since 2013. It would require stronger cybersecurity from most providers and their business associates. When we checked the HHS page on September 29, 2026, it still described the rule as a proposal, so check HHS for its current status.',
   },

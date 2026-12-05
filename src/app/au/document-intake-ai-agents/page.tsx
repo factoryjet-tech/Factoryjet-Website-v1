@@ -123,7 +123,7 @@ const SRC_OAIC_APP8 =
 // generative AI tools"; due diligence should not be "set and forget".
 const SRC_OAIC_AI =
   'https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products';
-// Flowtivity, "How Much Does an AI Agent Cost in 2026? Australian Pricing Guide"
+// Flowtivity, "How Much Does an AI Agent Cost in 2027? Australian Pricing Guide"
 // (5 Mar 2026): table "Use Case / Estimated Cost (AUD) / Timeline", row
 // "Document processing and data entry", A$12,000 to A$30,000, 4 to 8 weeks. GST
 // basis not stated.

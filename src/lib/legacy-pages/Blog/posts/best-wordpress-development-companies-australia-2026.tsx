@@ -3,7 +3,7 @@ import type { BlogPost } from '../data.types';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /*
- * Best WordPress development companies in Australia (2026). Rewritten 2026-09-26 (AU Wave 4 fact pass).
+ * Best WordPress development companies in Australia (2027). Rewritten 2026-09-26 (AU Wave 4 fact pass).
  *
  * WHAT CHANGED AND WHY: the April 2026 version named no WordPress companies at all, quoted FactoryJet prices in
  * pounds sterling and US dollars, named a location for our team, promised "Lighthouse 92+
@@ -34,8 +34,8 @@ const linkCls = 'text-blue-600 underline hover:text-blue-800 transition-colors';
 export const post: BlogPost = {
   id: '119',
   slug: "best-wordpress-development-companies-australia-2026",
-  title: "Best WordPress Development Companies in Australia for Small Business (2026)",
-  excerpt: "How to choose a WordPress developer as an Australian small business in 2026. Six companies whose WordPress services we checked on their own websites, sourced AUD price ranges, the features worth paying for, and what to put in the contract.",
+  title: "Best WordPress Development Companies in Australia for Small Business (2027)",
+  excerpt: "How to choose a WordPress developer as an Australian small business in 2027. Six companies whose WordPress services we checked on their own websites, sourced AUD price ranges, the features worth paying for, and what to put in the contract.",
   category: "Web Design & Strategy",
   author: 'Bhavesh Barot',
   date: "Sep 26, 2026",
@@ -44,7 +44,7 @@ export const post: BlogPost = {
   imageUrl: "/blog-images/best-wordpress-development-companies-australia-2026-hero.webp",
   meta: {
     // 21 Oct 2026 (AU plan quick win): CTR rewrite for "wordpress developer australia" (pos. 4.9, 242 impressions, 0 clicks).
-    title: "WordPress Developer Australia: 6 Compared, 2026 Costs",
+    title: "WordPress Developer Australia: 6 Compared, 2027 Costs",
     description: "Need a WordPress developer in Australia? Six firms checked on their own sites, sourced 2026 AUD build ranges from $2,500, and what to put in the contract.",
   },
   keyTakeaways: [
@@ -56,7 +56,7 @@ export const post: BlogPost = {
     "Budget for upkeep. Keen to Design puts annual maintenance at $500 to $3,000, and an unmaintained WordPress site is an easy target.",
   ],
   faqs: [
-    { q: "What should Australian small businesses expect to pay for WordPress development in 2026?", a: "WolfIQ's 2026 guide puts professional WordPress at about $3,000 to $7,000 for a basic brochure site and $5,000 to $15,000 for a fuller business site. Keen to Design (April 2026) gives $2,500 to $6,000 for a freelancer and $5,000 to $20,000 and up for an agency. These are typical Australian market ranges, not FactoryJet prices. Page count, custom features, WooCommerce and integrations move the number most." },
+    { q: "What should Australian small businesses expect to pay for WordPress development in 2027?", a: "WolfIQ's 2026 guide puts professional WordPress at about $3,000 to $7,000 for a basic brochure site and $5,000 to $15,000 for a fuller business site. Keen to Design (April 2026) gives $2,500 to $6,000 for a freelancer and $5,000 to $20,000 and up for an agency. These are typical Australian market ranges, not FactoryJet prices. Page count, custom features, WooCommerce and integrations move the number most." },
     { q: "Can a remote WordPress developer handle Australian business requirements?", a: "Yes, if they have done it before and can show you. Ask about Australian Consumer Law wording on product and returns pages, GST in WooCommerce, Australia Post shipping, Xero or MYOB links and the Australian Privacy Principles. FactoryJet's senior engineers work remotely in Australian business hours, set these up as standard, and stay on to support the site after launch." },
     { q: "What enterprise WordPress features do small businesses actually need?", a: "The ones that save real time or win real sales: wholesale pricing tiers in WooCommerce, CRM integration (HubSpot or Salesforce), automatic GST, Australia Post shipping, stock management and customer account pages for reordering. These used to be enterprise-only and are now normal in good small business builds. Skip features you cannot name a use for, because each one adds upkeep." },
     { q: "How long does custom WordPress development take for Australian businesses?", a: "A small site of up to 5 pages can be delivered in 7 days when content is ready. Larger custom sites usually take several weeks. WooCommerce stores with payment, shipping and custom features take longer again, in line with 3 to 5 weeks for a standard store and 5 to 8 weeks with B2B features or a migration. Content readiness, revision rounds and third-party integrations set the pace." },
@@ -66,7 +66,7 @@ export const post: BlogPost = {
     { q: "How do Australian businesses verify WordPress developer quality?", a: "Ask for live project links and a named client you can phone. Test those sites in PageSpeed Insights. Ask for examples of Australian compliance features they have built, and case studies that name the client. FactoryJet's published references, such as Impulse Branding and Formative Concepts, are international, with live sites you can check." },
     { q: "Can WordPress handle enterprise-level e-commerce for Australian SMBs?", a: "Yes, with WooCommerce and the right hosting. It handles wholesale pricing, subscriptions, multiple currencies and complex shipping rules for businesses selling to retail and trade customers at once. The trade-off is upkeep: more plugins mean more updates and more places for speed and security to slip. For very large catalogues or heavy B2B, compare it honestly with Shopify Plus or a custom build." },
     { q: "What payment gateways work best for Australian WordPress e-commerce?", a: "Stripe and PayPal are the usual choices for Australian WooCommerce stores, with Afterpay or Zip for buy now, pay later. Check each provider's current Australian fees at your real order value before you choose. Make sure your developer sets up automatic GST and exports transactions cleanly to Xero or MYOB, so your bookkeeper is not fixing things by hand every quarter." },
-    { q: "Do Australian businesses need separate mobile WordPress sites in 2026?", a: "No. A responsive site adapts to phones, tablets and desktops from one codebase, and that is standard. Google ranks your site on its mobile version, so the mobile experience decides your rankings. Test checkout and forms on real phones, including a mid-range Android on mobile data, before launch." },
+    { q: "Do Australian businesses need separate mobile WordPress sites in 2027?", a: "No. A responsive site adapts to phones, tablets and desktops from one codebase, and that is standard. Google ranks your site on its mobile version, so the mobile experience decides your rankings. Test checkout and forms on real phones, including a mid-range Android on mobile data, before launch." },
     { q: "How do Australian SMBs integrate WordPress with existing business systems?", a: "Good WordPress developers connect sites to Xero, MYOB, HubSpot, Salesforce, Mailchimp and Australia Post. Simple links can run through a tool like Zapier; deeper ones need custom API work. Integrations are where scope creep hides, so list every system you need connected during discovery, and ask who fixes the link when one of those systems changes its API." },
   ],
   content: (
@@ -74,7 +74,7 @@ export const post: BlogPost = {
       <div className="bg-gray-50 p-6 rounded-lg mb-8 border">
         <h2 className="text-lg font-bold mb-3">Table of Content: In This Article</h2>
         <ul className="list-disc pl-5 space-y-1 text-blue-700">
-          <li>What Australian Small Businesses Need from WordPress Developers in 2026</li>
+          <li>What Australian Small Businesses Need from WordPress Developers in 2027</li>
           <li>WordPress Development Companies in Australia and What They Cost</li>
           <li>Enterprise WordPress Features Now Standard for SMBs</li>
           <li>How to Evaluate WordPress Developer Quality: Australian Business Checklist</li>
@@ -85,10 +85,10 @@ export const post: BlogPost = {
       </div>
 
       <p className="text-lg leading-relaxed mb-6">
-        To hire a WordPress developer in Australia, pick one that builds Australian rules into the site from day one, puts speed targets in writing, shows you live sites you can test, and will still update the site next year. Australian price guides put a professional WordPress site at roughly $3,000 to $15,000 in 2026, depending on size. Below are six companies we checked, including us, and a checklist to choose.
+        To hire a WordPress developer in Australia, pick one that builds Australian rules into the site from day one, puts speed targets in writing, shows you live sites you can test, and will still update the site next year. Australian price guides put a professional WordPress site at roughly $3,000 to $15,000 in 2027, depending on size. Below are six companies we checked, including us, and a checklist to choose.
       </p>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">What Australian Small Businesses Need from WordPress Developers in 2026</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">What Australian Small Businesses Need from WordPress Developers in 2027</h2>
       <p className="mb-4">A generic WordPress build will look fine and still miss what an Australian business needs. Australian Consumer Law comes first for anyone selling online: clear prices, refund and returns wording that matches the consumer guarantees, and warranty information where it applies, all visible before someone pays. GST is next. WooCommerce stores should show GST-inclusive prices to consumers, produce proper tax invoices once you are registered, and pass clean data to Xero or MYOB for your BAS. Shipping should use real Australia Post rates, through eParcel or MyPost Business, with tracking and labels handled in the store rather than by hand. Mobile performance decides whether visitors stay: Core Web Vitals are part of how Google ranks pages, and heavy themes and plugin piles are the usual reason WordPress sites are slow. Security matters because WordPress is the most common target on the web. That means hardening, regular updates and care with customer data under the Australian Privacy Principles. A developer who treats any of these as extras will leave you paying to fix them later.</p>
 
 

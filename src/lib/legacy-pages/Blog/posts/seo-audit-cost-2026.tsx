@@ -137,7 +137,7 @@ export const post: BlogPost = {
     'In WebFX’s data, 66% of businesses paid $1,000 or less and 22% paid more than $2,500. No respondent reported paying more than $15,000.',
     'Under $500 usually means an automated report. It finds broken things but does not rank them by business impact.',
     'The one deliverable to insist on: a prioritized action list. A crawl export with 200 unranked issues is not an audit.',
-    'In 2026 a full audit should also check AI search readiness: schema, quotable answers and author signals for Google AI Overviews and ChatGPT.',
+    'In 2027 a full audit should also check AI search readiness: schema, quotable answers and author signals for Google AI Overviews and ChatGPT.',
   ],
   faqs,
   content: (
@@ -199,7 +199,7 @@ export const post: BlogPost = {
       </p>
 
       {/* ── DATA TABLE: TIERS ──────────────────────────────────────────── */}
-      <h2>SEO Audit Cost by Tier in 2026</h2>
+      <h2>SEO Audit Cost by Tier in 2027</h2>
       <p>
         Price ranges come from Neil Patel’s SEO audit pricing guide. The “what’s covered” column is
         our summary of what each tier should include.
@@ -574,7 +574,7 @@ export const post: BlogPost = {
           full cost of SEO beyond the audit
         </a>
         , including monthly retainers and one-time project pricing, that breakdown covers what
-        each engagement model typically costs in 2026.
+        each engagement model typically costs in 2027.
       </p>
 
       {/* ── CTA ─────────────────────────────────────────────────────────── */}

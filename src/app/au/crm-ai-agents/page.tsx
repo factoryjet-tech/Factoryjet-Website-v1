@@ -77,7 +77,7 @@ const SRC_HUBSPOT_AI = 'https://www.hubspot.com/products/artificial-intelligence
 // to any system". Fetched 31 Oct 2026.
 const SRC_AGENTFORCE = 'https://www.salesforce.com/agentforce/';
 /* Build-only market ranges, fetched and read 29 Oct 2026. Flowtivity, "How Much Does an AI Agent
-   Cost in 2026? Australian Pricing Guide" (5 March 2026), AUD, "early 2026": "Lead qualification
+   Cost in 2027? Australian Pricing Guide" (5 March 2026), AUD, "early 2026": "Lead qualification
    and follow-up" "$8,000 - $20,000"; multi-step agents covering lead qualification and CRM updates
    "sit in the $15,000 to $35,000 range". Web Video Digital (5 August 2026): "between AUD 15,000 and
    AUD 150,000"; small-to-medium projects "AUD 30,000 to AUD 80,000". Neither states a GST basis.

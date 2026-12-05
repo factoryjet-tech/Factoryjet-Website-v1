@@ -353,7 +353,7 @@ const FAQS: FAQItem[] = [
 export const post: BlogPost = {
   id: '797',
   slug: 'best-ai-receptionists-australia-2026',
-  title: 'Best AI Receptionists in Australia (2026): 14 Compared, Plus Us',
+  title: 'Best AI Receptionists in Australia (2027): 14 Compared, Plus Us',
   excerpt:
     'Fourteen AI receptionists sold by Australian businesses, checked on their own websites on 21 October 2026 (one added on 16 November 2026): list prices with GST terms, which job and practice software each connects to, where call data is kept, and who each suits. Plus when a custom build fits better. FactoryJet wrote this list and lists itself first.',
   category: 'Emerging Tech',
@@ -366,7 +366,7 @@ export const post: BlogPost = {
   imageAlt:
     'Over the shoulder of a Brisbane tradesman in a navy polo sitting in the open side door of his white van, checking a simple list on his phone under a jacaranda tree',
   meta: {
-    title: 'Best AI Receptionists Australia 2026: 14 Compared',
+    title: 'Best AI Receptionists Australia 2027: 14 Compared',
     description:
       'AI receptionists sold in Australia compared, from A$20 a month + GST: ServiceM8 and Cliniko connections, where call data is kept, and who each suits.',
   },
@@ -389,7 +389,7 @@ export const post: BlogPost = {
               '@type': 'WebPage',
               '@id': PAGE_URL,
               url: PAGE_URL,
-              name: 'Best AI Receptionists in Australia (2026): 14 Compared, Plus Us',
+              name: 'Best AI Receptionists in Australia (2027): 14 Compared, Plus Us',
               description:
                 'AI receptionists sold in Australia compared, from A$20 a month + GST: ServiceM8 and Cliniko connections, where call data is kept, and who each suits.',
               inLanguage: 'en-AU',
@@ -406,7 +406,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'AI receptionists in Australia compared (2026)',
+              name: 'AI receptionists in Australia compared (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: PRODUCTS.length,
               itemListElement: PRODUCTS.map((p, i) => ({
@@ -583,7 +583,7 @@ export const post: BlogPost = {
       </ul>
       <p className="mb-6">
         For what AI chatbots, voice agents and consultants cost across Australia more widely, read our{' '}
-        <a href="/blog/ai-cost-australia-2026" className="text-[#B23E13] underline">AI cost guide for Australia (2026)</a>. For medical practices specifically, see{' '}
+        <a href="/blog/ai-cost-australia-2026" className="text-[#B23E13] underline">AI cost guide for Australia (2027)</a>. For medical practices specifically, see{' '}
         <a href="/blog/how-much-does-an-ai-medical-receptionist-cost-2026" className="text-[#B23E13] underline">how much an AI medical receptionist costs</a>.
       </p>
 

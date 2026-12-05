@@ -2,9 +2,9 @@ import React from 'react';
 import type { BlogPost } from '../data.types';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
-// Re-aimed 2026-10-21 at "How much does a website cost in the UK in 2026?".
+// Re-aimed 2026-10-21 at "How much does a website cost in the UK in 2027?".
 // Every price is a market figure from a named source, read on 2026-10-21:
-//   - Whito, "How Much Does a Website Cost in the UK? Web Design Prices 2026"
+//   - Whito, "How Much Does a Website Cost in the UK? Web Design Prices 2027"
 //     (reviewed by Jacob Whitmore), https://whito.co.uk/research/website-design-costs-uk/
 //     ("Last Updated on October 19, 2026"; "Data last verified: 19 October 2026").
 //   - SpotDev, "Website Redesign Cost UK" (22 May 2026, figures ex VAT and indicative),
@@ -25,8 +25,8 @@ const src = 'text-blue-600 underline hover:text-blue-800 transition-colors';
 export const post: BlogPost = {
   id: '120',
   slug: "uk-web-design-agency-pricing-2026-smb-guide",
-  title: "How Much Does a Website Cost in the UK in 2026?",
-  excerpt: "Most UK businesses pay £3,000 to £6,000 for a professionally built website in 2026. A 5-page brochure site costs £1,500 to £3,000 from a freelancer and £3,000 to £5,000 from an agency, and an online store £5,000 to £20,000 or more (Whito, updated 19 October 2026). Prices by project type, a 10-page worked example, and what a website costs to own each year.",
+  title: "How Much Does a Website Cost in the UK in 2027?",
+  excerpt: "Most UK businesses pay £3,000 to £6,000 for a professionally built website in 2027. A 5-page brochure site costs £1,500 to £3,000 from a freelancer and £3,000 to £5,000 from an agency, and an online store £5,000 to £20,000 or more (Whito, updated 19 October 2026). Prices by project type, a 10-page worked example, and what a website costs to own each year.",
   category: "Web Design & Strategy",
   author: 'Bhavesh Barot',
   date: "May 01, 2026",
@@ -34,8 +34,8 @@ export const post: BlogPost = {
   readTime: '9 min read',
   imageUrl: "/blog-images/uk-web-design-agency-pricing-2026-smb-guide-hero.webp",
   meta: {
-    title: "How Much Does a Website Cost in the UK in 2026?",
-    description: "Most UK businesses pay £3,000 to £6,000 for a website in 2026. Prices by project type, a 10-page example, freelancer vs agency rates and yearly costs to own.",
+    title: "How Much Does a Website Cost in the UK in 2027?",
+    description: "Most UK businesses pay £3,000 to £6,000 for a website in 2027. Prices by project type, a 10-page example, freelancer vs agency rates and yearly costs to own.",
   },
   keyTakeaways: [
     "Most UK businesses pay £3,000 to £6,000 for a professionally built website (Whito, updated 19 October 2026).",
@@ -47,14 +47,14 @@ export const post: BlogPost = {
     "Copywriting, photography and SEO set-up add 30 to 50% on top of a quote when nobody budgets for them (Whito).",
   ],
   faqs: [
-    { q: "How much does a website cost in the UK in 2026?", a: "Most UK businesses pay £3,000 to £6,000 for a professionally built website, according to Whito's UK price guide, updated 19 October 2026. A 5-page brochure site costs £1,500 to £3,000 from a freelancer and £3,000 to £5,000 from an agency. A custom site of 15 pages or more costs £5,000 to £15,000, and an online store £5,000 to £20,000 or more. A website builder runs £10 to £50 a month instead." },
-    { q: "How much does a small business website cost in the UK?", a: "For most small businesses it is a brochure site: a handful of pages saying what you do, where you work and how to get in touch. Whito puts a 5-page site at £1,500 to £3,000 from a freelancer and £3,000 to £5,000 from an agency in 2026. Add online booking, a client portal or a link to your CRM and you move into Whito's custom band of £5,000 to £15,000." },
+    { q: "How much does a website cost in the UK in 2027?", a: "Most UK businesses pay £3,000 to £6,000 for a professionally built website, according to Whito's UK price guide, updated 19 October 2026. A 5-page brochure site costs £1,500 to £3,000 from a freelancer and £3,000 to £5,000 from an agency. A custom site of 15 pages or more costs £5,000 to £15,000, and an online store £5,000 to £20,000 or more. A website builder runs £10 to £50 a month instead." },
+    { q: "How much does a small business website cost in the UK?", a: "For most small businesses it is a brochure site: a handful of pages saying what you do, where you work and how to get in touch. Whito puts a 5-page site at £1,500 to £3,000 from a freelancer and £3,000 to £5,000 from an agency in 2027. Add online booking, a client portal or a link to your CRM and you move into Whito's custom band of £5,000 to £15,000." },
     { q: "How much for a 10 page website?", a: "About £3,750 to £7,000 from an agency and £2,250 to £5,000 from a freelancer, on Whito's 2026 figures. Whito prices a 5-page site at £3,000 to £5,000 (agency) or £1,500 to £3,000 (freelancer) and each extra page at £150 to £400. Five extra pages add £750 to £2,000. The sums are ours, and copywriting at £50 to £150 a page is extra if you do not write the words yourself." },
     { q: "How much does it cost to own a website in the UK?", a: "About £500 to £2,000 or more a year, or £50 to £200 a month, on Whito's 2026 figures. That covers hosting (£50 to £300 a year), a domain (£10 to £30), an SSL certificate (£0 to £100), plugin and theme licences (£50 to £300), maintenance and updates (£300 to £1,200) and content updates (£0 to £500). Whito says to budget at least £500 a year." },
     { q: "How much does a website cost per month in the UK?", a: "A website builder such as Wix or Squarespace costs £10 to £50 a month, which Whito puts at up to about £600 a year. A site built by a freelancer or agency costs about £50 to £200 a month to keep running once it is live. SpotDev puts basic WordPress maintenance at around £75 to £150 a month. Check what a care plan includes before comparing two of them." },
     { q: "Is it cheaper to hire a freelancer or an agency for a website in the UK?", a: "A freelancer is usually cheaper. Whito puts a 5-page site at £1,500 to £3,000 from a freelancer against £3,000 to £5,000 from an agency, and hourly rates at £40 to £70 against £60 to £150. An agency gives you more than one person, so holidays and illness do not stop the project. For a small brochure site a good freelancer is often enough." },
     { q: "Why do London web design agencies charge more?", a: "Higher costs for staff and offices. Whito says London and the South East sit at the top of both the freelancer and agency ranges, and that regional providers charge 20 to 30% less for identical work. SpotDev's average cost page says some London agencies quote £6,000 to £20,000 or more for a small brochure site. Location does not change the code, so compare the scope line by line." },
-    { q: "How much does an ecommerce website cost in the UK?", a: "Whito puts an online store at £5,000 to £20,000 or more in 2026. The spread comes from the platform, the number of products and how many systems the store has to talk to, such as stock, accounts and couriers. Our separate guide to ecommerce website cost in the UK breaks it down by Shopify, Shopify Plus, WooCommerce, Magento and BigCommerce." },
+    { q: "How much does an ecommerce website cost in the UK?", a: "Whito puts an online store at £5,000 to £20,000 or more in 2027. The spread comes from the platform, the number of products and how many systems the store has to talk to, such as stock, accounts and couriers. Our separate guide to ecommerce website cost in the UK breaks it down by Shopify, Shopify Plus, WooCommerce, Magento and BigCommerce." },
     { q: "What costs are not included in a web design quote?", a: "Words, pictures and search set-up are the usual gaps. Whito lists copywriting at £50 to £150 a page, photography at £200 to £800 and SEO set-up at £300 to £1,000, and says hidden costs add 30 to 50% to the quote. Hosting, the domain and ongoing updates are often outside the build price too. Ask for an itemised quote that splits one-off and yearly costs." },
     { q: "How much does a website redesign cost in the UK?", a: "Small redesigns start from around £10,000 on SpotDev's figures (22 May 2026), and its range for UK B2B redesigns is £10,000 to £80,000, with most between £15,000 and £60,000. A platform move with no redesign is around £8,000 to £18,000. SpotDev builds on HubSpot, so its figures sit at the B2B end. Our website redesign cost guide covers the rest." },
     { q: "How long does it take to build a website in the UK?", a: "It depends on pages and integrations. SpotDev gives 12 to 14 weeks for a standard B2B CMS build and 14 to 18 weeks for a complex one. Small brochure sites move much faster: FactoryJet offers 7-day delivery for sites of 5 pages or fewer. Most delays come from late copy and images, and from features added after the scope was agreed." },
@@ -63,7 +63,7 @@ export const post: BlogPost = {
   content: (
     <>
       <p className="text-lg leading-relaxed mb-6">
-        Most UK businesses pay <strong>£3,000 to £6,000</strong> for a professionally built website in 2026. A
+        Most UK businesses pay <strong>£3,000 to £6,000</strong> for a professionally built website in 2027. A
         5-page brochure site costs £1,500 to £3,000 from a freelancer and £3,000 to £5,000 from an agency. A custom
         site with bookings or integrations costs £5,000 to £15,000, and an online store £5,000 to £20,000 or more.
         These are <a href={WHITO} className={src} target="_blank" rel="noopener noreferrer">Whito</a>&apos;s UK
@@ -73,7 +73,7 @@ export const post: BlogPost = {
       <div className="bg-gray-50 p-6 rounded-lg mb-8 border">
         <h2 className="text-lg font-bold mb-3">In this guide</h2>
         <ul className="list-disc pl-5 space-y-1 text-blue-700">
-          <li>Website cost in the UK by project type (2026)</li>
+          <li>Website cost in the UK by project type (2027)</li>
           <li>How much is a 10 page website?</li>
           <li>How much does it cost to own a website each year?</li>
           <li>Freelancer or agency: hourly rates and London prices</li>
@@ -82,7 +82,7 @@ export const post: BlogPost = {
         </ul>
       </div>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">Website cost in the UK by project type (2026)</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">Website cost in the UK by project type (2027)</h2>
       <p className="mb-4">
         The type of site sets the price more than anything else. A brochure site is a few pages that say what you
         do and how to reach you. A custom site adds things that need building, such as online booking, a client

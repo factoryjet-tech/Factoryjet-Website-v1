@@ -120,7 +120,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '745',
   slug: 'ecommerce-replatforming-without-losing-seo-2026',
-  title: 'How to Replatform Your Ecommerce Store Without Losing SEO (2026)',
+  title: 'How to Replatform Your Ecommerce Store Without Losing SEO (2027)',
   excerpt:
     'Moving from WooCommerce, Magento, BigCommerce, Wix or Squarespace to Shopify, or to a headless storefront? Here is the plain-language plan for keeping your Google rankings: the redirect map, what to carry over, launch-day checks, and the 90 days after.',
   category: 'E-Commerce Development',
@@ -131,7 +131,7 @@ export const post: BlogPost = {
   imageAlt:
     'A store owner at her desk reviewing her ecommerce site on two monitors while planning a platform migration',
   meta: {
-    title: 'Ecommerce Replatforming Without Losing SEO: 2026 Guide',
+    title: 'Ecommerce Replatforming Without Losing SEO: 2027 Guide',
     description:
       'Move your store to a new platform without losing Google rankings: 301 redirect maps, Shopify URL rules, content carry-over, launch-day checks and cost drivers.',
   },
@@ -159,7 +159,7 @@ export const post: BlogPost = {
               '@id':
                 'https://factoryjet.com/blog/ecommerce-replatforming-without-losing-seo-2026#webpage',
               url: 'https://factoryjet.com/blog/ecommerce-replatforming-without-losing-seo-2026',
-              name: 'How to Replatform Your Ecommerce Store Without Losing SEO (2026)',
+              name: 'How to Replatform Your Ecommerce Store Without Losing SEO (2027)',
               description:
                 'How to move an online store to a new platform without losing Google rankings: 301 redirect maps, Shopify URL rules, content carry-over, launch-day checks and post-launch monitoring.',
               inLanguage: 'en-US',

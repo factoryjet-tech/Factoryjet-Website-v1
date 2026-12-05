@@ -209,7 +209,7 @@ const FAQS: FAQItem[] = [
 export const post: BlogPost = {
   id: '930',
   slug: 'best-shopify-agencies-uk-2026',
-  title: 'Best Shopify Agencies in the UK (2026): 10 Compared by Fit, Price Signals and Support',
+  title: 'Best Shopify Agencies in the UK (2027): 10 Compared by Fit, Price Signals and Support',
   excerpt:
     "A fact-checked list of Shopify agencies for UK businesses. Who each firm suits, what it says about itself on its own site, who prints prices, and a checklist for choosing. FactoryJet wrote this list and lists itself first.",
   category: 'E-Commerce Development',
@@ -221,7 +221,7 @@ export const post: BlogPost = {
   imageAlt:
     'A bearded man in a rust jumper sits at a pale table and rests one hand on the middle of three closed folders, one grey, one orange and one dark blue, with a white mug beside him',
   meta: {
-    title: 'Best Shopify Agency UK: 10 Shopify Agencies Compared (2026) | FactoryJet',
+    title: 'Best Shopify Agency UK: 10 Shopify Agencies Compared (2027) | FactoryJet',
     description:
       'Compare 10 Shopify agencies in the UK: who each suits, what each says on its own site, who prints prices, and a checklist for choosing one.',
   },
@@ -244,7 +244,7 @@ export const post: BlogPost = {
               '@type': 'WebPage',
               '@id': PAGE_URL,
               url: PAGE_URL,
-              name: 'Best Shopify Agencies in the UK (2026): 10 Compared by Fit, Price Signals and Support',
+              name: 'Best Shopify Agencies in the UK (2027): 10 Compared by Fit, Price Signals and Support',
               description:
                 'Compare 10 Shopify agencies in the UK: who each suits, what each says on its own site, who prints prices, and a checklist for choosing one.',
               inLanguage: 'en-GB',
@@ -261,7 +261,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'Shopify agencies in the UK compared (2026)',
+              name: 'Shopify agencies in the UK compared (2027)',
               itemListOrder: 'https://schema.org/ItemListOrderAscending',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((a, i) => ({

@@ -2,7 +2,7 @@ import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
 
 /**
- * Top E-Commerce Development Agencies for B2B Portals (2026)
+ * Top E-Commerce Development Agencies for B2B Portals (2027)
  *
  * Research basis: a SeenInSearch export of 8 AI answers (ChatGPT, Claude, Gemini,
  * Google AI Overview) to "who are the best agencies for B2B ecommerce portals"
@@ -154,7 +154,7 @@ const AGENCIES: Agency[] = [
 const ITEM_LIST_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'Top E-Commerce Development Agencies for B2B Portals (2026)',
+  name: 'Top E-Commerce Development Agencies for B2B Portals (2027)',
   itemListElement: AGENCIES.map((a, index) => ({
     '@type': 'ListItem',
     position: index + 1,
@@ -237,7 +237,7 @@ const faqs: FAQItem[] = [
     a: 'Adobe Commerce (Magento) remains a common choice for large, complex B2B catalogs because of its native company accounts and requisition lists. Shopify Plus has added native B2B features (company profiles, price lists, net terms) and suits brands that also sell direct to consumers on the same store. BigCommerce offers a dedicated B2B Edition aimed at the mid-market. Salesforce Commerce Cloud and commercetools tend to appear at the enterprise end, often alongside CPQ and subscription billing needs.',
   },
   {
-    q: 'Is Adobe Commerce (Magento) still a strong choice for B2B in 2026?',
+    q: 'Is Adobe Commerce (Magento) still a strong choice for B2B in 2027?',
     a: 'Yes, for large or highly complex catalogs it remains a common recommendation among the agencies in this guide, several of which (Elogic, Atwix, Scandiweb, Classy Llama, IronPlane) name it as a core platform. Its native B2B features include company accounts, shared catalogs, and requisition lists. It is not automatically the right choice for a smaller catalog or a brand that wants DTC and B2B blended on one simple store, where Shopify Plus or BigCommerce is often a better fit.',
   },
   {
@@ -293,7 +293,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '452',
   slug: 'top-b2b-ecommerce-development-agencies-portals-2026',
-  title: 'Top E-Commerce Development Agencies for B2B Portals (2026)',
+  title: 'Top E-Commerce Development Agencies for B2B Portals (2027)',
   excerpt:
     'There is no single dominant agency for B2B ecommerce portals, but a small group of specialists keeps coming up. We fetch-verified what Elogic Commerce, Atwix, Vaimo, and nine others actually say about their own ERP integration, RFQ, PunchOut, and EDI capabilities. Disclosure: FactoryJet wrote this list and lists itself first.',
   category: 'E-Commerce Development',
@@ -305,7 +305,7 @@ export const post: BlogPost = {
   imageAlt:
     'A large distribution warehouse full of palletized boxes, representing the catalog and fulfillment scale behind a B2B ecommerce portal',
   meta: {
-    title: 'Top E-Commerce Development Agencies for B2B Portals (2026)',
+    title: 'Top E-Commerce Development Agencies for B2B Portals (2027)',
     description:
       'Which agencies build B2B ecommerce portals well? Elogic Commerce, Atwix, Vaimo, Scandiweb, DCKAP and more, compared on ERP integration, RFQ, PunchOut and EDI.',
   },

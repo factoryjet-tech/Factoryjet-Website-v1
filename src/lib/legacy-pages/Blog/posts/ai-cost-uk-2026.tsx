@@ -3,7 +3,7 @@ import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
 
 /*
- * AI cost guide for the UK (2026).
+ * AI cost guide for the UK (2027).
  * Every pound figure below is a third-party UK market range, a vendor's published list price, an
  * advertised pay figure from ITJobsWatch, or an official rate from NHS Employers or GOV.UK. Each
  * page was fetched and read on 9 October 2026. None of the figures is a FactoryJet price.
@@ -80,7 +80,7 @@ const faqs: FAQItem[] = [
     a: 'Three UK guides we read on 9 October 2026 give three answers. Augustova says £750 to £15,000 for one agent, before VAT, at agencies that publish prices. Fulminous says £8,000 to £200,000 or more before VAT, by complexity. LeverX says £10,000 to £200,000 or more and does not state a VAT basis. The low figures are one-system agents built on existing platforms. The high figures are custom software with testing, security and compliance work included.',
   },
   {
-    q: 'How much will it cost to develop an AI agent in 2026?',
+    q: 'How much will it cost to develop an AI agent in 2027?',
     a: 'LeverX, whose UK guide was published on 4 October 2026, gives three bands: £10,000 to £30,000 for a single-workflow agent built in 5 to 9 weeks, £30,000 to £80,000 for a multi-step agent with integrations built in 10 to 18 weeks, and £80,000 to £200,000 or more for an enterprise multi-agent system built in 5 to 9 months. LeverX calls these indicative market benchmarks and says they are not its own fixed pricing.',
   },
   {
@@ -195,7 +195,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '752',
   slug: 'ai-cost-uk-2026',
-  title: 'AI Cost in the UK (2026): What AI Agents, Consultants, Developers, Chatbots and AI Receptionists Cost, in Pounds',
+  title: 'AI Cost in the UK (2027): What AI Agents, Consultants, Developers, Chatbots and AI Receptionists Cost, in Pounds',
   excerpt:
     'What UK businesses pay for AI in 2026, in pounds: custom AI agent builds, AI consultant day rates, AI engineer and developer pay, chatbots, AI receptionists and the cost of a GP receptionist. Every figure is a published market range, vendor price or official rate with its source, date and VAT basis.',
   category: 'Emerging Tech',
@@ -207,7 +207,7 @@ export const post: BlogPost = {
   imageAlt:
     'Two people seen from behind at a pale oak table look at a laptop showing three grey cards and one orange card, with a calculator, a printed page and an orange mug beside it and a brick terrace outside the window',
   meta: {
-    title: 'AI Agent, Consultant & Chatbot Cost UK 2026 | FactoryJet',
+    title: 'AI Agent, Consultant & Chatbot Cost UK 2027 | FactoryJet',
     description:
       'AI cost in the UK for 2026, in pounds: AI agent builds, consultant day rates, developer pay, chatbots and AI receptionists, with sources and VAT basis.',
   },
@@ -266,7 +266,7 @@ export const post: BlogPost = {
         Barot and has served more than 500 businesses.
       </p>
 
-      <h2 id="summary">AI cost in the UK at a glance (2026)</h2>
+      <h2 id="summary">AI cost in the UK at a glance (2027)</h2>
       <p>
         One table, eleven rows. Each row shows the UK range, where it comes from, and whether the source includes VAT.
       </p>

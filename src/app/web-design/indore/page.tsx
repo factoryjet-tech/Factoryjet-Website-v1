@@ -209,7 +209,7 @@ const INDORE_FAQ_ITEMS = [
   /* ── Pricing & Timeline ── */
   {
     category: 'pricing',
-    question: 'How much does web design cost in Indore in 2026?',
+    question: 'How much does web design cost in Indore in 2027?',
     answer:
       "We don't sell fixed packages. The price depends on how many pages you need, how competitive your market is, and whether you want extras like e-commerce, booking systems, or AI features. You get a clear, fixed quote up front after a free consultation, and the codebase is yours to keep.",
   },

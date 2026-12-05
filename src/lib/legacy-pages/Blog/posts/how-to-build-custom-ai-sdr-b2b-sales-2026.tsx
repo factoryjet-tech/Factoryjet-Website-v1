@@ -4,7 +4,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '252',
   slug: 'how-to-build-custom-ai-sdr-b2b-sales-2026',
-  title: 'How to Build a Custom AI SDR for B2B Sales: Speed to Lead, Qualification & CRM Sync (2026)',
+  title: 'How to Build a Custom AI SDR for B2B Sales: Speed to Lead, Qualification & CRM Sync (2027)',
   excerpt:
     'A 3,500+ word engineering blueprint for building an autonomous AI Sales Development Representative (SDR): sub-60-second speed-to-lead, firmographic enrichment, ICP qualification logic, calendar booking, and CRM synchronization.',
   category: 'Emerging Tech',
@@ -13,7 +13,7 @@ export const post: BlogPost = {
   readTime: '18 min read',
   imageUrl: '/blog-images/how-to-build-custom-ai-sdr-b2b-sales.webp',
   meta: {
-    title: 'How to Build a Custom AI SDR for B2B Sales in 2026',
+    title: 'How to Build a Custom AI SDR for B2B Sales in 2027',
     description:
       'A 2026 guide to building a custom AI SDR: sub-minute speed to lead, firmographic enrichment, ICP qualification, calendar booking and HubSpot or Salesforce sync.',
   },

@@ -38,7 +38,7 @@ export const UK_FAQ_CATEGORY_LABELS: ReadonlyArray<{
 export const UK_FAQS: UkFaq[] = [
   {
     cat: "web-design",
-    q: "How much does a website cost in the UK in 2026?",
+    q: "How much does a website cost in the UK in 2027?",
     a: "Most UK businesses pay £3,000 to £6,000 for a professionally built website, according to Whito, a UK price guide (read 30 November 2026). A five-page agency brochure site sat at £3,000 to £5,000 on the same guide. Page count, custom design and integrations move the price. These are market ranges, not our prices: FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign. Website costs are also a legitimate business expense with HMRC.",
   },
   {
@@ -58,7 +58,7 @@ export const UK_FAQS: UkFaq[] = [
   },
   {
     cat: "web-design",
-    q: "Is WordPress still good for business websites in 2026?",
+    q: "Is WordPress still good for business websites in 2027?",
     a: "WordPress powers roughly 43% of all websites globally and remains a viable option for many businesses. It needs regular plugin and security updates, and heavy themes can make pages slow on a phone. We build most new sites on Next.js because pages are rendered on the server, load fast and are easy for search and AI crawlers to read. If your team already runs WordPress well, we can work with it.",
   },
   {
@@ -73,7 +73,7 @@ export const UK_FAQS: UkFaq[] = [
   },
   {
     cat: "ecommerce",
-    q: "Shopify vs WooCommerce, which is better for UK businesses in 2026?",
+    q: "Shopify vs WooCommerce, which is better for UK businesses in 2027?",
     a: "Shopify suits most UK SMBs; WooCommerce suits businesses that need deep customisation. Shopify manages hosting, security, payments and updates for you, so a small team can run a shop without a developer on call, in exchange for a monthly subscription plus card fees. WooCommerce is free software on top of WordPress, so you control everything, but you also own hosting, security and updates. If you already run WordPress, or your products have complex options and integrations, WooCommerce usually wins. We build on both and recommend after looking at your catalogue, your team and your integrations, not our preference.",
   },
   {

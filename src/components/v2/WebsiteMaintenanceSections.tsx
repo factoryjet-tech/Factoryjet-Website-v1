@@ -326,7 +326,7 @@ export default function WebsiteMaintenanceSections() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">§ Key Facts</div>
-              <h2>What Website Maintenance Services Cover, and Why They Matter in 2026</h2>
+              <h2>What Website Maintenance Services Cover, and Why They Matter in 2027</h2>
             </div>
             <div className="factswrap">
               <div className="factlist">

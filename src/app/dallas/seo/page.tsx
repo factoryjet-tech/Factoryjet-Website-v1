@@ -243,7 +243,7 @@ const FAQ_ITEMS = [
   },
   {
     category: 'local-seo',
-    question: 'Is SEO still relevant in 2026?',
+    question: 'Is SEO still relevant in 2027?',
     answer: 'Yes. When we searched "dallas seo" on 21 Oct 2026, Google showed a map pack, ten organic results and a People Also Ask box, with no AI Overview. AI assistants that answer "which Dallas firm should I hire" build their answers from the same websites, profiles and reviews. The work serves both.',
   },
   {

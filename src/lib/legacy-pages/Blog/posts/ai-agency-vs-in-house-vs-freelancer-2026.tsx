@@ -71,7 +71,7 @@ const faqs: FAQItem[] = [
     a: "Most 50-person companies should start with an agency. One US software developer on the BLS median wage costs about $198,500 in year one once benefits are added, before recruiting. An agency build of one production workflow sits at $5,000 to $25,000 on Layer3 Labs' market range. Hire in-house when a second and third AI project are already queued and someone can manage the hire.",
   },
   {
-    q: 'What does an in-house AI engineer cost in the US in 2026?',
+    q: 'What does an in-house AI engineer cost in the US in 2027?',
     a: "Start from the BLS median wage for software developers, $135,980 (May 2025). BLS employer cost data for June 2026 shows wages are 68.5% of what US private employers spend on full-time staff, so total cost is about $135,980 / 0.685 = $198,511 in year one. KORE1, a US staffing firm, puts AI agent engineers at roughly $150,000 at the median, which works out near $219,000 on the same basis.",
   },
   {
@@ -163,9 +163,9 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '786',
   slug: 'ai-agency-vs-in-house-vs-freelancer-2026',
-  title: 'AI Agency, In-House Engineer or Freelancer: Which Is Better for Your Company in 2026?',
+  title: 'AI Agency, In-House Engineer or Freelancer: Which Is Better for Your Company in 2027?',
   excerpt:
-    'A decision by company size for US, UK and Australian firms in 2026: what an in-house AI engineer costs in year one with the arithmetic shown, when a freelance AI developer fits, when an agency does, and when a big consulting firm is worth it.',
+    'A decision by company size for US, UK and Australian firms in 2027: what an in-house AI engineer costs in year one with the arithmetic shown, when a freelance AI developer fits, when an agency does, and when a big consulting firm is worth it.',
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 18, 2026',
@@ -175,7 +175,7 @@ export const post: BlogPost = {
   imageAlt:
     'An operations director in a rust sweater takes a phone call at the glass wall of a mezzanine office above a busy warehouse, while her monitor shows three grey columns side by side with one outlined in orange.',
   meta: {
-    title: 'AI Agency vs In-House vs Freelancer: Which to Pick (2026)',
+    title: 'AI Agency vs In-House vs Freelancer: Which to Pick (2027)',
     description:
       'A 2026 decision by company size for US, UK and Australian firms: what an in-house AI engineer costs, when a freelancer fits, and when an agency does.',
   },
@@ -238,7 +238,7 @@ export const post: BlogPost = {
         own situation.
       </p>
       <Table
-        head={['Company size', 'Typical AI work in 2026', 'Best first choice', 'Why']}
+        head={['Company size', 'Typical AI work in 2027', 'Best first choice', 'Why']}
         rows={[
           ['10 to 50 staff', 'One workflow that eats the most time: quotes, order entry, inbox triage', 'Agency, or a freelancer for a narrow job you can review', 'A full-time AI engineer would wait for work. A fixed-scope build is easier to budget and to hold someone to.'],
           ['50 to 200 staff', 'Two or three agents across sales, operations and finance', 'Agency, with one named internal owner', 'Work touches several systems (CRM, ERP, accounting). An agency brings the integration skills; your owner keeps the knowledge.'],
@@ -488,7 +488,7 @@ export const post: BlogPost = {
         getting order, customer and stock data out of systems that were never built to share it. If that describes you,
         your first hire may be a data engineer rather than an AI or ML engineer. The two titles overlap in salary surveys
         (&quot;ai/ml engineer salary&quot; and &quot;ai software engineer salary&quot; each draw about 480 US searches a
-        month), but the work differs: ML engineers train models, while most AI engineers in 2026 build products on top
+        month), but the work differs: ML engineers train models, while most AI engineers in 2027 build products on top
         of existing models.
       </p>
 
@@ -681,13 +681,13 @@ export const post: BlogPost = {
       <div className="bg-[#FAF8F5] border border-[#E5DFD7] rounded-xl p-6 my-10">
         <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-3">More 2026 decision guides</p>
         <ul className="mb-0">
-          <li><a href="/blog/ai-automation-agency-cost-2026">AI automation agency cost in 2026</a>: project and retainer ranges by company size and job.</li>
-          <li><a href="/blog/ai-mvp-development-cost-2026">AI MVP development cost in 2026</a>: what a first AI product costs to build, by scope.</li>
+          <li><a href="/blog/ai-automation-agency-cost-2026">AI automation agency cost in 2027</a>: project and retainer ranges by company size and job.</li>
+          <li><a href="/blog/ai-mvp-development-cost-2026">AI MVP development cost in 2027</a>: what a first AI product costs to build, by scope.</li>
           <li><a href="/blog/questions-to-ask-ai-development-company-2026">15 questions to ask an AI development company</a>: and the red flags in the answers.</li>
           <li><a href="/blog/ai-agent-development-contract-checklist-2026">AI agent development contract checklist</a>: 14 clauses on data, ownership and support.</li>
           <li><a href="/blog/why-ai-agent-projects-fail-2026">Why AI agent projects fail</a>: what the research found and how to avoid it.</li>
           <li><a href="/blog/copilot-studio-vs-custom-ai-agents-2026">Copilot Studio vs a custom AI agent</a>: pricing and when each wins.</li>
-          <li><a href="/blog/enterprise-ai-agent-cost-2026">Enterprise AI agent cost in 2026</a>: build ranges and what drives them.</li>
+          <li><a href="/blog/enterprise-ai-agent-cost-2026">Enterprise AI agent cost in 2027</a>: build ranges and what drives them.</li>
         </ul>
       </div>
 

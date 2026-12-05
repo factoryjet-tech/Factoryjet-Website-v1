@@ -134,7 +134,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     answer: 'WordPress maintenance cost mainly depends on the number of plugins, whether it runs WooCommerce or bookings, how custom the theme is, how old the site is, and whether hosting and content changes are included. A tidy site on a current PHP version costs less to look after than one with dozens of plugins and a theme nobody has updated in years. We audit the site first and quote a fixed monthly scope.' },
   { category: 'wordpress', question: 'What are the best WordPress maintenance services?',
     answer: 'The best WordPress maintenance services share five habits: they test updates on a staging copy before touching the live site, keep backups off the server and prove they can restore them, tell you in writing how quickly they respond when the site is down, report monthly in plain English, and keep every account in your name. Ask any provider how they handle a plugin update that breaks the site. Their answer tells you most of what you need to know.' },
-  { category: 'wordpress', question: 'Is WordPress outdated in 2026?',
+  { category: 'wordpress', question: 'Is WordPress outdated in 2027?',
     answer: 'No. WordPress is still actively developed and still powers a large share of websites worldwide. What gets outdated is a particular installation: old PHP, abandoned plugins and a theme that has not been updated in years. WordPress.org recommends PHP 8.3 or greater and warns that older PHP versions have reached end of life and may expose a site to security vulnerabilities. A maintained WordPress site is a sound choice. An unmaintained one is a risk.' },
   { category: 'wordpress', question: 'Do you look after Shopify stores as well as WordPress sites?',
     answer: 'Yes. On Shopify, the platform handles hosting, security patching and checkout, so maintenance looks different. We look after the theme code, installed apps, integrations with tools such as Xero or your warehouse, speed, structured data and small changes. Shopify releases a new API version every three months and supports each stable version for at least twelve months, so custom apps and integrations need planned updates. We are a registered Shopify Partner.' },
@@ -921,7 +921,7 @@ export default function WebsiteMaintenanceAUPage() {
               <div>
                 <p>
                   Want typical Australian price ranges from independent sources, including GST treatment? Read our{' '}
-                  <a href="/blog/website-cost-australia-2026">website cost guide for Australia in 2026</a>. Those are
+                  <a href="/blog/website-cost-australia-2026">website cost guide for Australia in 2027</a>. Those are
                   market ranges, not our prices.
                 </p>
                 <ModalCTAButton label="Get a free site check" region="au" modalVariant="default" btnVariant="secondary-light" className="btn btn-primary" />

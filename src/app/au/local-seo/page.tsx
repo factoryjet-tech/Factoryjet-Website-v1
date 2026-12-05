@@ -121,7 +121,7 @@ const FAQ_ITEMS: {
   // ── Hiring ──
   { category: 'hiring', question: 'How much should I pay for local SEO?',
     answer: 'It depends on how many locations you have, how competitive your area and service are, and whether your website also needs work. A single-location tradie in a regional town needs far less than a multi-clinic group in Sydney. We quote a fixed scope after looking at your profile and competitors. Our SEO cost guide lists typical Australian market ranges with sources, including monthly retainers.',
-    links: [{ href: '/blog/seo-cost-australia-2026', label: 'SEO cost in Australia (2026)' }] },
+    links: [{ href: '/blog/seo-cost-australia-2026', label: 'SEO cost in Australia (2027)' }] },
   { category: 'hiring', question: 'How to pick an SEO company?',
     answer: 'Ask for before-and-after map rankings from clients like you, measured across a service area. Check they will work as a manager on your profile while you stay the owner. Ask how they get reviews; any answer involving incentives or selective asking is a red flag. Ask what they report each month: calls, direction requests and enquiries, not just rankings. And avoid long lock-ins.' },
   { category: 'hiring', question: 'What are some reputable local SEO agencies in Australia?',
@@ -687,7 +687,7 @@ export default function LocalSeoAUPage() {
               </table>
             </div>
             <p className="tablenote">
-              Costs: our <a href="/blog/seo-cost-australia-2026">SEO cost guide for Australia (2026)</a> lists typical
+              Costs: our <a href="/blog/seo-cost-australia-2026">SEO cost guide for Australia (2027)</a> lists typical
               market ranges for local SEO and monthly SEO retainers, with sources.
             </p>
           </div>

@@ -430,7 +430,7 @@ const schemaOrganization = { '@context': 'https://schema.org', '@type': 'Organiz
 const lawFirmsSchema = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'Best law firm SEO companies in the US (2026)',
+  name: 'Best law firm SEO companies in the US (2027)',
   numberOfItems: LAW_SEO_FIRMS.length,
   itemListOrder: 'https://schema.org/ItemListUnordered',
   itemListElement: LAW_SEO_FIRMS.map((a, i) => ({
@@ -646,7 +646,7 @@ export default function LawFirmSEOPage() {
             Targets "best law firm seo company" (880/mo, KD 6, CPC around 269 dollars). */}
         <section className="section-light" id="best-law-firm-seo-companies">
           <div className="container" style={{ maxWidth: '52rem' }}>
-            <h2>Best law firm SEO companies in the US (2026), and who each one suits</h2>
+            <h2>Best law firm SEO companies in the US (2027), and who each one suits</h2>
             <p style={{ fontSize: '1.0625rem', lineHeight: 1.7, marginBottom: '2rem' }}>
               Built from live search data checked on 31 July 2026: the firms that actually rank for law
               firm SEO in the US. Each description is written from how that company describes itself, not

@@ -144,7 +144,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '771',
   slug: 'ai-agent-security-risks-controls-2026',
-  title: 'AI Agent Security for Mid-Sized Companies: The OWASP Top 10 Risks and the Control for Each (2026)',
+  title: 'AI Agent Security for Mid-Sized Companies: The OWASP Top 10 Risks and the Control for Each (2027)',
   excerpt:
     'The OWASP Top 10 for Agentic Applications 2026 explained in plain English for a mid-sized company, with the control for each risk, how prompt injection works and how to limit it, MCP server security, a seven-control checklist, and the security questions to ask any AI agent vendor.',
   category: 'Emerging Tech',

@@ -3,7 +3,7 @@ import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
 
 /*
- * Hiring AI developers in Australia (2026): cost by route.
+ * Hiring AI developers in Australia (2027): cost by route.
  * Every dollar figure below is a third-party published range (salary guide, recruiter, government
  * page or vendor guide) that was opened and read on 9 October 2026. None of them is a FactoryJet
  * price. USD figures are converted at US$1 = A$1.4402 (European Central Bank reference rate for
@@ -193,7 +193,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '755',
   slug: 'hire-ai-developers-australia-cost-2026',
-  title: 'Hiring AI Developers in Australia (2026): What It Costs in AUD, the Three Routes and How to Choose',
+  title: 'Hiring AI Developers in Australia (2027): What It Costs in AUD, the Three Routes and How to Choose',
   excerpt:
     'What Australian businesses pay to hire AI engineers and developers in 2026, by route: an employee, a contractor or freelancer, or an agency or dedicated team, onshore and offshore. Every figure is a published range with its source, date and GST basis, and the 12-month arithmetic is shown.',
   category: 'Emerging Tech',
@@ -205,9 +205,9 @@ export const post: BlogPost = {
   imageAlt:
     'Two people seen from behind at a desk in a bright office look at a monitor showing three grey person icons, the middle one outlined in orange, as one of them points at it',
   meta: {
-    title: 'Hire AI Developers Australia: 2026 Cost in AUD | FactoryJet',
+    title: 'Hire AI Developers Australia: 2027 Cost in AUD | FactoryJet',
     description:
-      'What it costs to hire AI developers in Australia in 2026: salaries, contractor day rates, agency and offshore rates in AUD, with sources and a 12-month view.',
+      'What it costs to hire AI developers in Australia in 2027: salaries, contractor day rates, agency and offshore rates in AUD, with sources and a 12-month view.',
   },
   keyTakeaways: [
     'An AI engineer on salary costs A$125,000 to A$200,000 or more before super, on Clicks IT Recruitment and Robert Walters 2026 figures.',
@@ -270,7 +270,7 @@ export const post: BlogPost = {
         developers in general. This page adds the AI roles, read from the primary sources.
       </p>
 
-      <h2 id="summary">Hiring AI developers in Australia at a glance (2026)</h2>
+      <h2 id="summary">Hiring AI developers in Australia at a glance (2027)</h2>
       <p>
         One table, ten rows. Each row is a published range with the source we read it from and the basis the source
         states. Where a source says nothing about GST, the last column says so.

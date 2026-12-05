@@ -52,7 +52,7 @@ export const post: BlogPost = {
       a: 'The foundation model makers, OpenAI, Google, Anthropic and Microsoft, build the underlying agent frameworks that most agencies work on top of. Enterprise platforms such as Salesforce and ServiceNow have added their own agent layers for CRM and service workflows. Specialist agencies then do the part that matters most for smaller businesses: fitting agents to your actual tools and processes.',
     },
     {
-      q: 'What are the best AI agent development companies in 2026?',
+      q: 'What are the best AI agent development companies in 2027?',
       a: 'Rather than chase a "best of" list, judge a shortlist on three things: can they show a workflow map from a past client before the build started, do they name the specific systems they integrated with, and will they hand over documentation and account access at the end. Agencies that pass those checks deserve a proper conversation regardless of how any listicle ranks them.',
     },
     {
@@ -168,7 +168,7 @@ export const post: BlogPost = {
         workflows and systems, not with the AI model, which is why the list further down matters more than any
         headline figure. FactoryJet quotes a fixed price in writing after a short scoping call. For the wider
         picture of UK AI prices, see our guide to{' '}
-        <a href="/blog/ai-cost-uk-2026" className="underline">AI cost in the UK (2026)</a>.
+        <a href="/blog/ai-cost-uk-2026" className="underline">AI cost in the UK (2027)</a>.
       </p>
 
       <p className="mb-4">

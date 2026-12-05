@@ -5,7 +5,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: 'ai-agent-architecture-manufacturing-rfq-erp-sync-2026',
   slug: 'ai-agent-architecture-manufacturing-rfq-erp-sync-2026',
-  title: 'AI Agent Architecture for Manufacturing: Automated RFQ Quoting & ERP Sync (2026)',
+  title: 'AI Agent Architecture for Manufacturing: Automated RFQ Quoting & ERP Sync (2027)',
   excerpt:
     'Technical blueprint for manufacturing AI agents: PDF CAD drawing parsing, multi-tier BOM costing, and bi-directional NetSuite and SAP ERP synchronization.',
   date: 'September 1, 2026',

@@ -133,7 +133,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; answerCon
     answer: 'FactoryJet is our pick for UK shops that want the same developers every month, tested updates, and Xero and courier links done properly. We are rated 5.0 on Clutch and deliver 97% of work on time or early. The right agency is one that has kept stores like yours running for years, not only launched them. To judge any WooCommerce developer, ask to speak to a client they have supported for more than two years, ask how they test plugin updates, and ask who fixes things at the weekend. Other UK names worth comparing are Fhoke, VisionSharp, Kanuka Digital, Identify Digital, Envisage Digital, Chilli Apple and Rak Design.' },
   { category: 'agency', question: 'How much does a WooCommerce developer or agency cost in the UK?',
     answer: 'UK agencies commonly charge £60 to £150 an hour, and an online store costs £5,000 to £20,000 or more to build, according to Whito’s UK website cost research, which covers all platforms (read 30 November 2026). At the low end, Website Helper listed a WooCommerce care plan at £30 a month (read 30 November 2026). These are market ranges, not our prices. FactoryJet quotes a fixed price in writing after a short scoping call, and shows a working demo before you sign.' },
-  { category: 'agency', question: 'How much does an ecommerce website cost in the UK in 2026?',
+  { category: 'agency', question: 'How much does an ecommerce website cost in the UK in 2027?',
     answer: 'Whito’s UK website cost research puts an ecommerce website at £5,000 to £20,000 or more, with agency time at £60 to £150 an hour (read 30 November 2026). Large catalogues, ERP links and migrations sit at or above the top of that range. These are market ranges, not our prices. Our UK ecommerce development page breaks the costs down line by line.',
     answerContent: (<>{'Whito’s UK website cost research puts an ecommerce website at £5,000 to £20,000 or more, with agency time at £60 to £150 an hour (read 30 November 2026). Large catalogues, ERP links and migrations sit at or above the top of that range. These are market ranges, not our prices. Our '}<a href="/uk/ecommerce-development" style={FAQ_LINK}>UK ecommerce development page</a>{' breaks the costs down line by line.'}</>) },
   { category: 'agency', question: 'Can you recommend a WooCommerce or Shopify developer in London?',
@@ -378,7 +378,7 @@ export default function WooCommerceUKPage() {
               </p>
             </div>
             <div className="def mt-6" style={{ maxWidth: 940 }}>
-              <span className="lab">And is WooCommerce still a good choice in 2026?</span>
+              <span className="lab">And is WooCommerce still a good choice in 2027?</span>
               <p>
                 For the right shop, yes. It is free, open source, used on more than seven million sites, and
                 updated on a regular five-week cycle. It suits businesses that want full control, a strong

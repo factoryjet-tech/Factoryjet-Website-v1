@@ -193,7 +193,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '820',
   slug: 'private-ai-for-business-own-data-2026',
-  title: 'Private AI for Business: 9 Ways to Use AI on Your Own Data, Compared (2026)',
+  title: 'Private AI for Business: 9 Ways to Use AI on Your Own Data, Compared (2027)',
   excerpt:
     'Nine ways to use AI on your own data, from ChatGPT Enterprise to self-hosted Llama, compared on training, retention, region and encryption, with US, UK, Australian and EU rules.',
   category: 'Emerging Tech',
@@ -205,7 +205,7 @@ export const post: BlogPost = {
   imageAlt:
     'Seen over his shoulder, a man in his 40s with black hair and glasses in a charcoal sweater reads a chat screen on a monitor, with a grey folder and a small black padlock beside his keyboard.',
   meta: {
-    title: 'Private AI for Business: 9 Options Compared (2026)',
+    title: 'Private AI for Business: 9 Options Compared (2027)',
     description:
       'Private AI on your own data: ChatGPT Enterprise, Copilot, Claude, Gemini, Bedrock, Azure OpenAI, Vertex and self-hosted LLMs compared, plus HIPAA and GDPR.',
   },

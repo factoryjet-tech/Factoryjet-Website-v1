@@ -144,7 +144,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '774',
   slug: 'custom-mcp-server-erp-crm-mid-sized-companies-2026',
-  title: 'Custom MCP Server for Your ERP or CRM: What It Takes to Let ChatGPT and Claude Use Your Data (2026)',
+  title: 'Custom MCP Server for Your ERP or CRM: What It Takes to Let ChatGPT and Claude Use Your Data (2027)',
   excerpt:
     'When a mid-sized company should build a custom MCP server, when a vendor\'s official one is enough, the tools an ERP MCP server should expose, how MCP servers are structured and hosted, and the security rules from the MCP documentation that a company server must follow.',
   category: 'Emerging Tech',
@@ -164,7 +164,7 @@ export const post: BlogPost = {
   imageAlt:
     'Seen from behind, two engineers study a monitor showing one central box connected by lines to five smaller boxes, one of them orange, an orange water bottle on the desk.',
   meta: {
-    title: 'Custom MCP Server for Your ERP or CRM (2026)',
+    title: 'Custom MCP Server for Your ERP or CRM (2027)',
     description:
       'Build a custom MCP server for your ERP or CRM: when you need one, what tools to expose, how to host it, and the MCP security rules to follow.',
   },

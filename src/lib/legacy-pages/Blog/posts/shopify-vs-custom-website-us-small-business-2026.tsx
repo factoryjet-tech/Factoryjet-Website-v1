@@ -4,16 +4,16 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '103',
   slug: 'shopify-vs-custom-website-us-small-business-2026',
-  title: 'Shopify vs. Custom Website for US Small Business: Which Is Right for You in 2026?',
+  title: 'Shopify vs. Custom Website for US Small Business: Which Is Right for You in 2027?',
   excerpt:
-    'Shopify is the right choice for most US small business e-commerce in 2026. Custom websites win when you need content-SEO depth, unique checkout logic, or deep third-party integrations that Shopify\'s app ecosystem can\'t handle. This guide maps your business type to the correct decision, with real costs, trade-offs, and the questions that actually separate the two options.',
+    'Shopify is the right choice for most US small business e-commerce in 2027. Custom websites win when you need content-SEO depth, unique checkout logic, or deep third-party integrations that Shopify\'s app ecosystem can\'t handle. This guide maps your business type to the correct decision, with real costs, trade-offs, and the questions that actually separate the two options.',
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'May 13, 2026',
   readTime: '14 min read',
   imageUrl: '/blog-images/shopify-vs-custom-website-us-small-business-2026-hero.webp',
   meta: {
-    title: "Shopify vs Custom Ecommerce for US Wholesale & B2B (2026)",
+    title: "Shopify vs Custom Ecommerce for US Wholesale & B2B (2027)",
     description: "Shopify vs custom ecommerce for US small businesses: wholesale, B2B, DTC and service trade-offs by business type, revenue stage and 3-year cost of ownership.",
   },
   keyTakeaways: [
@@ -27,7 +27,7 @@ export const post: BlogPost = {
   ],
   faqs: [
     {
-      q: 'Should I use Shopify or a custom website for my US small business in 2026?',
+      q: 'Should I use Shopify or a custom website for my US small business in 2027?',
       a: "Use Shopify if you primarily sell physical products, want a managed platform that handles security, hosting, and compliance automatically, and need to launch in under 30 days. Use a custom website if you need deep content marketing for SEO, have unique checkout or business logic that Shopify can't support, or run a service business with no product catalog. The majority of US DTC brands and retail businesses under $2M/year in revenue are better served by Shopify.",
     },
     {
@@ -67,8 +67,8 @@ export const post: BlogPost = {
       a: "For B2B wholesale ecommerce in the US, the right platform depends on your pricing complexity. Shopify standard plans support wholesale through third-party apps like Wholesale Suite or Wholesale Gorilla ($30–$80/month), handling customer-specific pricing and restricted storefronts for basic wholesale needs. Shopify Plus ($2,500/month) adds native B2B features: net payment terms, multi-location, company accounts, and draft orders. Custom websites built on WooCommerce or Next.js are the choice for complex wholesale operations, multi-tier pricing matrices, ERP integration (SAP, NetSuite), or RFQ workflows that Shopify's app ecosystem can't handle cleanly. For US wholesale businesses with straightforward pricing tiers doing under $1M/year, Shopify with a wholesale app is the faster path to market.",
     },
     {
-      q: 'What platform should a US wholesale distributor use for ecommerce in 2026?',
-      a: "US wholesale distributors have three viable paths in 2026: (1) Shopify with a wholesale app, best for distributors launching fast with simple tiered pricing; apps like B2B Wholesale Club or Wholesale Gorilla add volume discounts, minimum order quantities, and customer-specific catalogs without custom development. (2) Shopify Plus B2B, best for distributors with $1M+ in wholesale revenue who need native net-30 terms, purchase order workflows, and a fully separate B2B storefront. (3) Custom WooCommerce or Next.js, best for distributors with deep ERP/inventory integration requirements, contract pricing per customer, or RFQ workflows where Shopify's app ceiling creates friction. Most US wholesale distributors we work with fall in category one, Shopify with a carefully chosen wholesale app gets them online faster and with less maintenance than a fully custom build.",
+      q: 'What platform should a US wholesale distributor use for ecommerce in 2027?',
+      a: "US wholesale distributors have three viable paths in 2027: (1) Shopify with a wholesale app, best for distributors launching fast with simple tiered pricing; apps like B2B Wholesale Club or Wholesale Gorilla add volume discounts, minimum order quantities, and customer-specific catalogs without custom development. (2) Shopify Plus B2B, best for distributors with $1M+ in wholesale revenue who need native net-30 terms, purchase order workflows, and a fully separate B2B storefront. (3) Custom WooCommerce or Next.js, best for distributors with deep ERP/inventory integration requirements, contract pricing per customer, or RFQ workflows where Shopify's app ceiling creates friction. Most US wholesale distributors we work with fall in category one, Shopify with a carefully chosen wholesale app gets them online faster and with less maintenance than a fully custom build.",
     },
     {
       q: 'Can I use Shopify for B2B sales to other businesses?',
@@ -91,7 +91,7 @@ export const post: BlogPost = {
       a: "You rent the storefront rather than own it, and the rent scales with your success. Plan fees, app subscriptions, and a cut of every order keep climbing as revenue grows, while your ability to change core behavior stays capped by what Shopify and its apps allow. That trade is completely fine at $200K a year. At $2M a year on a third-party gateway, it quietly costs more than a custom build would have.",
     },
     {
-      q: 'Is Shopify still worth it in 2026?',
+      q: 'Is Shopify still worth it in 2027?',
       a: "For most US small businesses selling physical products, yes. You get PCI compliance, hosting, fraud screening, and a checkout tuned on data from millions of stores for a monthly fee far below what engineering the same stack would cost. Shopify stops being worth it in three situations: you sell services with no catalog, blog content is your main acquisition channel, or you are past roughly $500K a year on a non-Shopify gateway where platform fees run into five figures.",
     },
     {
@@ -144,7 +144,7 @@ export const post: BlogPost = {
         Every year, thousands of US small business owners open the same browser tabs: Shopify pricing page, WordPress.org, a few agency sites, and a Reddit thread from 2023 that's already outdated. The Shopify vs. custom website decision isn't complicated if you know the right questions to ask, and it has almost nothing to do with which platform is "better." It has everything to do with your business model, acquisition channel, technical capacity, and three-year revenue trajectory.
       </p>
       <p className="mb-6">
-        This guide cuts through the platform tribalism. Both Shopify and custom websites are legitimate choices in 2026. Here's exactly which one you should choose based on what your business actually needs.
+        This guide cuts through the platform tribalism. Both Shopify and custom websites are legitimate choices in 2027. Here's exactly which one you should choose based on what your business actually needs.
       </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">The Core Question: What Actually Drives the Decision</h2>
@@ -304,7 +304,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-8 mb-4">The Hybrid Approach: When You Need Both</h2>
       <p className="mb-4">
-        The most sophisticated US DTC brands in 2026 operate hybrid architectures: Shopify for the store (checkout, inventory, fulfillment), and a separate custom Next.js site for the content hub (blog, guides, SEO landing pages). Products are featured in content via Shopify's Storefront API, creating a smooth user experience while maintaining architectural best practices for both commerce and content.
+        The most sophisticated US DTC brands in 2027 operate hybrid architectures: Shopify for the store (checkout, inventory, fulfillment), and a separate custom Next.js site for the content hub (blog, guides, SEO landing pages). Products are featured in content via Shopify's Storefront API, creating a smooth user experience while maintaining architectural best practices for both commerce and content.
       </p>
       <p className="mb-4">
         This approach costs more to build ($8,000–$20,000 for both systems) but compounds in value. Your content SEO gets the architectural benefits of a custom site. Your checkout gets Shopify's optimized conversion infrastructure. You never compromise either capability to fit the other platform's constraints.

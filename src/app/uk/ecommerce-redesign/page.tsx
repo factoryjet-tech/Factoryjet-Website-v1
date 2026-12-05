@@ -41,7 +41,7 @@ const crumbs = [
        quoted claim found in the fetched body) ──────────────────────────── */
 // Whito and SpotDev figures re-read on their own pages on 2026-11-30 (Whito byline: updated
 // 27 November 2026; SpotDev: 22 May 2026, all figures ex VAT).
-// Whito, "How Much Does a Website Cost in the UK? Web Design Prices 2026":
+// Whito, "How Much Does a Website Cost in the UK? Web Design Prices 2027":
 // "E-commerce websites range from £5,000 to £20,000 or more. Hidden costs like
 // copywriting, photography, and SEO typically add 30 to 50% on top".
 const SRC_WHITO = 'https://whito.co.uk/research/website-design-costs-uk/';
@@ -634,7 +634,7 @@ export default function EcommerceRedesignUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 820 }}>
               <span className="eyebrow">Checklist</span>
-              <h2>Ecommerce website design best practices for 2026: a 10-point checklist</h2>
+              <h2>Ecommerce website design best practices for 2027: a 10-point checklist</h2>
               <p className="lead mt-4">
                 Use these ten checks on any store design, ours included. Each can be tested on a phone or in a free
                 Google tool in a few minutes.

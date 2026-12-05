@@ -57,7 +57,7 @@ export const FAQ_ITEMS: { category: string; question: string; answer: string; li
     answer: 'Three things, and good agencies do them in this order. They repair the technical faults that stop Google reading your site. They build pages that answer what buyers actually type and connect those to a correct Google Business Profile. Then they earn mentions and links from real sites so Google treats you as credible. Anything that skips to the third step spends your money on the slowest lever.' },
 
   // ---------- Websites ----------
-  { category: 'websites', question: 'Is web design still in demand in 2026?',
+  { category: 'websites', question: 'Is web design still in demand in 2027?',
     answer: 'Yes. Brisbane records thousands of searches a month for web design, website design and web designers, and AI tools have changed how sites are built more than whether businesses need one. What has changed is the bar: a fast mobile site, clear answers on the page, and content that Google and AI assistants can quote. Template sites that say very little are the ones losing out.' },
   { category: 'websites', question: 'What are the 7 C’s of a website?',
     answer: 'It is a framework for judging a site: context (layout and look), content, community, customisation, communication, connection (links to other sites) and commerce. It is a useful checklist rather than a rule. For a Brisbane service business the practical version is simpler: say what you do in the first screen, prove it, make contact easy on a phone, and load fast.' },
@@ -77,7 +77,7 @@ export const FAQ_ITEMS: { category: string; question: string; answer: string; li
     answer: 'Yes. Ecommerce website design is a steady Brisbane search, and online stores and B2B ordering are a big part of our work. We build on Shopify and other platforms, connect stock, shipping and accounting tools such as Xero, and set up GST correctly. See our ecommerce development and Shopify development pages for Australian businesses for how those projects run.' },
 
   // ---------- SEO ----------
-  { category: 'seo', question: 'How long does SEO take to show results in 2026?',
+  { category: 'seo', question: 'How long does SEO take to show results in 2027?',
     answer: 'Google itself says some changes might take effect in a few hours while others could take several months, and advises waiting a few weeks before judging whether a change helped. In practice, technical repairs and Google Business Profile fixes can move things within weeks. Ranking for competitive Brisbane terms against agencies that have built links for a decade takes quarters. Anyone promising page one in thirty days is selling something.' },
   { category: 'seo', question: 'Does SEO work for small businesses?',
     answer: 'It works well for small businesses with a clear service and a defined area, which describes most Brisbane trade and professional firms. Local search is where a small business can genuinely beat a larger competitor, because proximity and a well-kept Google Business Profile count for a lot. It works badly when the business is too broad to describe, or when nobody is searching for what is being sold.' },
@@ -87,7 +87,7 @@ export const FAQ_ITEMS: { category: string; question: string; answer: string; li
     answer: 'Look at enquiries first, then at the search terms bringing people in, then at rankings. Search Console shows which queries you appear for and how often people click. If impressions are rising on terms that describe what you sell, the work is landing even before positions move much. Rankings on their own are the weakest signal, because first place on a term nobody searches is worth nothing.' },
   { category: 'seo', question: 'Should I hire an SEO agency or do it myself?',
     answer: 'Do the local basics yourself, because they are genuinely doable and nobody knows your business better. Claim and complete your Google Business Profile, keep your name, address and phone number consistent everywhere, and ask happy customers for reviews. Hire out the parts that need tooling and time: technical audits, content at volume, and earning links from real Queensland sites.' },
-  { category: 'seo', question: 'Is SEO still relevant in 2026?',
+  { category: 'seo', question: 'Is SEO still relevant in 2027?',
     answer: 'Yes, and for Brisbane web design searches more than most. When we checked Google Australia on 24 September 2026, there was no AI Overview on "web design company brisbane", "brisbane web designer" or "brisbane web design agency". The ordinary results and the Maps pack still earn the click there. Price-led searches were different: "cheap website design brisbane" did show an AI Overview.' },
   { category: 'seo', question: 'Is SEO replaced by AI?',
     answer: 'No, but it has widened. Google still sends most clicks through ordinary results and the Maps pack on Brisbane service searches. Alongside that, ChatGPT, Perplexity and Google’s AI answers now recommend businesses, and they lean on the same things: clear pages that answer questions, consistent business details, and mentions on other sites. Good SEO work now serves both. See our AI SEO service for the AI side.' },

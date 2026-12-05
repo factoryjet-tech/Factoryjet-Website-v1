@@ -453,7 +453,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'basics',
-    question: 'What are the best nonprofit websites in 2026?',
+    question: 'What are the best nonprofit websites in 2027?',
     answer:
       'No authoritative ranking exists, and most lists claiming one are published by companies selling to nonprofits. Awwwards and Dribbble are fine for visual ideas. Judge a site by donating on your phone, finding its financials, and tabbing the form with a keyboard.',
   },

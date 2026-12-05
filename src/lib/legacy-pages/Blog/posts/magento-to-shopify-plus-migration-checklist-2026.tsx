@@ -4,7 +4,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '253',
   slug: 'magento-to-shopify-plus-migration-checklist-2026',
-  title: 'The 2026 Magento to Shopify Plus Migration Checklist: Step-by-Step Architecture, SEO Preservation & Cutover',
+  title: 'The 2027 Magento to Shopify Plus Migration Checklist: Step-by-Step Architecture, SEO Preservation & Cutover',
   excerpt:
     'An engineering checklist for migrating Adobe Commerce and Magento 2 stores to Shopify Plus: data mapping, customer passwords and sign-in, 1-to-1 301 redirect mapping, B2B price lists, and ERP delta cutover.',
   category: 'E-Commerce Development',
@@ -13,9 +13,9 @@ export const post: BlogPost = {
   readTime: '16 min read',
   imageUrl: '/og-default.png',
   meta: {
-    title: 'Magento to Shopify Plus Migration Checklist 2026 | Guide',
+    title: 'Magento to Shopify Plus Migration Checklist 2027 | Guide',
     description:
-      'Step-by-step checklist for migrating from Magento to Shopify Plus in 2026: database ETL, customer passwords and sign-in, 301 redirects, and ERP cutover.',
+      'Step-by-step checklist for migrating from Magento to Shopify Plus in 2027: database ETL, customer passwords and sign-in, 301 redirects, and ERP cutover.',
   },
   keyTakeaways: [
     'Retiring a self-hosted Magento 2 or Adobe Commerce store takes server hosting, security patching and dependency upgrades off your team. Adobe makes merchants responsible for keeping PHP, MariaDB, OpenSearch and Redis on supported versions.',

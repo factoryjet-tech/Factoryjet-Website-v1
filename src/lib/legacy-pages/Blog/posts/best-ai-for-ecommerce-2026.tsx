@@ -107,7 +107,7 @@ const FAQS: FAQItem[] = [
     a: 'Shoppers increasingly ask an assistant instead of typing a query and scanning ten links. That means being the source an assistant cites matters alongside being the result a person clicks. Practically it favours pages that answer a question directly near the top, structured data that describes products precisely, real reviews, and specifics that cannot be paraphrased from a competitor.',
   },
   {
-    q: 'What AI should a store avoid in 2026?',
+    q: 'What AI should a store avoid in 2027?',
     a: 'Anything that promises full autonomy over pricing, anything that writes reviews, anything that generates hundreds of thin category pages for search traffic, and any tool that cannot show you why it made a decision. The first two carry legal and trust risk, the third has been penalised repeatedly, and the fourth becomes impossible to debug the moment it goes wrong.',
   },
   {
@@ -135,7 +135,7 @@ const FAQS: FAQItem[] = [
 export const post: BlogPost = {
   id: '312',
   slug: SLUG,
-  title: 'The Best AI for Ecommerce in 2026: What Actually Works in a Real Store',
+  title: 'The Best AI for Ecommerce in 2027: What Actually Works in a Real Store',
   excerpt:
     'There is no single best AI for ecommerce. There are six jobs, and a different tool wins each one. Here is what genuinely works today across product content, search, support, forecasting, ads, and personalisation, what is still hype, and where to start.',
   category: 'Emerging Tech',
@@ -146,7 +146,7 @@ export const post: BlogPost = {
   imageAlt:
     'An ecommerce studio desk with a laptop surrounded by unbranded product packaging, representing AI tools used in the day to day running of a real online store',
   meta: {
-    title: 'The Best AI for Ecommerce in 2026: What Actually Works',
+    title: 'The Best AI for Ecommerce in 2027: What Actually Works',
     description:
       'No single best AI for ecommerce exists. A job-by-job guide to what works in product content, search, support, forecasting, ads and personalisation.',
   },
@@ -171,10 +171,10 @@ export const post: BlogPost = {
                 '@type': 'WebPage',
                 '@id': `${URL}#webpage`,
                 url: URL,
-                name: 'The Best AI for Ecommerce in 2026: What Actually Works in a Real Store',
+                name: 'The Best AI for Ecommerce in 2027: What Actually Works in a Real Store',
                 inLanguage: 'en-US',
                 description:
-                  'A job-by-job guide to the best AI for ecommerce in 2026: what works today in product content, search, support, forecasting, ads, and personalisation, and what is still hype.',
+                  'A job-by-job guide to the best AI for ecommerce in 2027: what works today in product content, search, support, forecasting, ads, and personalisation, and what is still hype.',
                 isPartOf: { '@id': 'https://factoryjet.com/#website' },
                 speakable: {
                   '@type': 'SpeakableSpecification',
@@ -731,7 +731,7 @@ export const post: BlogPost = {
       </p>
 
       <h2 className="text-2xl font-fj-display font-bold text-fj-ink mt-8 mb-4">
-        What we would skip in 2026
+        What we would skip in 2027
       </h2>
       <ul className="list-disc pl-6 mb-6 space-y-2 text-fj-neutral-600">
         <li>

@@ -42,7 +42,7 @@ export const post: BlogPost = {
   readTime: '10 min read',
   imageUrl: "/blog-images/seo-recruitment-agencies-uk-2026-hero.webp",
   meta: {
-    title: "SEO for Recruitment Agencies (UK): 2026 Guide",
+    title: "SEO for Recruitment Agencies (UK): 2027 Guide",
     description: "SEO for UK recruitment agencies: real Google AI Overview examples from 21 October 2026, Google's JobPosting rules, and the pages that win client enquiries.",
   },
   keyTakeaways: [
@@ -199,7 +199,7 @@ export const post: BlogPost = {
         <li>robots.txt allows the AI retrieval crawlers you want quoting you, such as OAI-SearchBot, PerplexityBot and Claude-SearchBot, by name.</li>
       </ul>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">How to measure recruitment SEO in 2026</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">How to measure recruitment SEO in 2027</h2>
       <ul className="list-disc pl-6 mb-6 space-y-2">
         <li><strong>Client enquiries from organic search</strong>, tracked as a GA4 key event, separate from candidate applications.</li>
         <li><strong>Search Console clicks</strong> on fee, sector and city pages. Google counts AI Overview and AI Mode traffic inside the normal Web report, with no separate filter (<a href={SRC.aiFeatures} className={a} target="_blank" rel="noopener">Google, AI features</a>).</li>

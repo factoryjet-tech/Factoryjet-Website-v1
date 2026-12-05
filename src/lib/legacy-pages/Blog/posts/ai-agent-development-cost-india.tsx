@@ -2,7 +2,7 @@ import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
 
 /*
- * AI agent development cost in India (2026).
+ * AI agent development cost in India (2027).
  * Every rupee figure below is a published market range from a named Indian vendor guide, copied
  * from the page text we fetched on 24 November 2026. The model prices come from Anthropic's and
  * OpenAI's own pricing pages, fetched the same day, and stay in US dollars (not converted).
@@ -17,7 +17,7 @@ const faqs: FAQItem[] = [
     a: 'For an agent connected to your business systems, WavX Solutions puts a single-task agent between ₹1,50,000 and ₹4,00,000 and a departmental agent between ₹4,00,000 and ₹12,00,000. Sigosoft lists Growth, connected to a CRM, calendar or payments, at 1.5 to 8 lakh. Simpler no-code agents are priced apart: Innovative AI Solutions lists ₹25,000 to ₹3,00,000 for Lightweight / No-Code. All three guides were read on 24 November 2026.',
   },
   {
-    q: 'What does AI agent development cost in India in 2026?',
+    q: 'What does AI agent development cost in India in 2027?',
     a: 'For agents whose source names integrations, the build runs from ₹1,50,000 (WavX Solutions Single-task agent, Sigosoft Growth) to ₹12,00,000 (WavX Solutions Departmental agent), and WavX Solutions lists multi-agent systems up to ₹40,00,000 and an enterprise platform above that. A simpler no-code agent can cost from about ₹25,000 (Innovative AI Solutions, updated 2 November 2026). Running costs come on top, every month.',
   },
   {
@@ -162,9 +162,9 @@ const TD = 'p-3 border border-gray-200 align-top';
 export const post: BlogPost = {
   id: '861',
   slug: 'ai-agent-development-cost-india',
-  title: 'AI Agent Development Cost in India 2026: What Indian Guides Quote in Rupees',
+  title: 'AI Agent Development Cost in India 2027: What Indian Guides Quote in Rupees',
   excerpt:
-    'What it costs to build and run an AI agent in India in 2026, in rupees: build ranges, monthly running costs, model prices and upkeep, each from a named guide we read on 24 November 2026.',
+    'What it costs to build and run an AI agent in India in 2027, in rupees: build ranges, monthly running costs, model prices and upkeep, each from a named guide we read on 24 November 2026.',
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Nov 24, 2026',
@@ -173,9 +173,9 @@ export const post: BlogPost = {
   imageUrl: '/blog-images/ai-agent-development-cost-india.webp',
   imageAlt: 'Two people at a wooden workshop table comparing printed pages with a laptop between them',
   meta: {
-    title: 'AI Agent Development Cost India 2026: ₹ Ranges',
+    title: 'AI Agent Development Cost India 2027: ₹ Ranges',
     description:
-      'AI agent development cost in India for 2026, in rupees: build ranges, monthly running costs and upkeep from five named Indian guides, with sources.',
+      'AI agent development cost in India for 2027, in rupees: build ranges, monthly running costs and upkeep from five named Indian guides, with sources.',
   },
   keyTakeaways: [
     'Three Indian agent guides read on 24 November 2026 put a custom agent connected to business systems at ₹1,50,000 (WavX Solutions Single-task agent, Sigosoft Growth) up to ₹12,00,000 (WavX Solutions Departmental agent), with multi-agent systems above that.',

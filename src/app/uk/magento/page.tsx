@@ -339,7 +339,7 @@ export default function MagentoUKPage() {
               </p>
             </div>
             <div className="def mt-6" style={{ maxWidth: 940 }}>
-              <span className="lab">And is Magento still worth being on in 2026?</span>
+              <span className="lab">And is Magento still worth being on in 2027?</span>
               <p>
                 For the right store, yes. Adobe shipped Magento 2.4.9 on 12 May 2026 with standard support to
                 31 May 2029. Magento still suits complex B2B pricing, big configurable catalogues and several

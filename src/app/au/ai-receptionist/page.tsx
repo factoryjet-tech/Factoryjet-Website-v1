@@ -57,7 +57,7 @@ const SRC_OAIC_SMALL = 'https://www.oaic.gov.au/privacy/privacy-for-organisation
 // of the page; the direct fetch timed out. Re-check with a direct fetch.
 const SRC_ACMA = 'https://www.acma.gov.au/keep-or-port-your-phone-number';
 
-// Flowtivity, "How Much Does an AI Agent Cost in 2026? Australian Pricing Guide"
+// Flowtivity, "How Much Does an AI Agent Cost in 2027? Australian Pricing Guide"
 // (5 March 2026): "AI receptionist / appointment booking $5,000 - $10,000", 2 to 4
 // weeks. Web Video Digital, "Custom AI agent cost in Australia" (August 2026):
 // "between AUD 15,000 and AUD 150,000", most small-to-medium projects "AUD 30,000

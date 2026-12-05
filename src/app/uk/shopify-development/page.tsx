@@ -288,7 +288,7 @@ const FAQ_ITEMS: { question: string; answer: string; answerContent?: ReactNode; 
   /* ── Platform and Shopify Plus ── */
   {
     category: 'Platform and Shopify Plus',
-    question: 'Is Shopify still worth it for a UK business in 2026?',
+    question: 'Is Shopify still worth it for a UK business in 2027?',
     answer:
       'For most UK product brands, yes. Shopify handles hosting, security, checkout and updates, so your money goes on selling rather than keeping servers alive. It is weaker when you need very unusual pricing logic, deep ERP control or complex B2B quoting, where Magento or a custom build can fit better. We will tell you honestly if another platform suits you, including WooCommerce.',
   },
@@ -1238,7 +1238,7 @@ export default function ShopifyDevelopmentPage() {
       </p>
       <p className="mt-4">
         For a longer list with budgets and specialisms, see our{' '}
-        <a href="/blog/best-shopify-agencies-uk-2026" style={inlineLink}>full comparison of the best Shopify agencies in the UK (2026)</a>.
+        <a href="/blog/best-shopify-agencies-uk-2026" style={inlineLink}>full comparison of the best Shopify agencies in the UK (2027)</a>.
         For Shopify Plus only, see{' '}
         <a href="/blog/best-shopify-plus-agencies-uk-2026" style={inlineLink}>the best Shopify Plus agencies for UK brands</a>.
       </p>
@@ -1524,7 +1524,7 @@ export default function ShopifyDevelopmentPage() {
       </li>
       <li>
         <a href="/blog/ecommerce-development-uk-shopify-woocommerce-2026" className="blog-card">
-          <p>Ecommerce development in the UK: Shopify or WooCommerce in 2026?</p>
+          <p>Ecommerce development in the UK: Shopify or WooCommerce in 2027?</p>
         </a>
       </li>
       <li>

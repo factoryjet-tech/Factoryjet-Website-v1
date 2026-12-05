@@ -154,9 +154,9 @@ const SIZE_ROWS: { size: string; job: string; buy: string; build: string }[] = [
 export const post: BlogPost = {
   id: 'ai-voice-agents-vs-human-answering-services-cost-comparison-2026',
   slug: 'ai-voice-agents-vs-human-answering-services-cost-comparison-2026',
-  title: 'How Much Does an AI Voice Agent Cost in 2026? List Prices, Custom Build Ranges and Human Answering Services',
+  title: 'How Much Does an AI Voice Agent Cost in 2027? List Prices, Custom Build Ranges and Human Answering Services',
   excerpt:
-    'How much does an AI voice agent cost in 2026? Building a custom one runs $3,000 to $12,000 for a single-purpose small business agent (Groovy Web) and $25,000 to $50,000 for a mid-tier agent with CRM integration (Master of Code Global). Renting starts lower: on 29 November 2026 Retell AI listed $0.07 to $0.31 a minute, Dialzara $29 a month and Ruby, a human answering service, $250 a month.',
+    'How much does an AI voice agent cost in 2027? Building a custom one runs $3,000 to $12,000 for a single-purpose small business agent (Groovy Web) and $25,000 to $50,000 for a mid-tier agent with CRM integration (Master of Code Global). Renting starts lower: on 29 November 2026 Retell AI listed $0.07 to $0.31 a minute, Dialzara $29 a month and Ruby, a human answering service, $250 a month.',
   date: 'September 1, 2026',
   dateModified: 'November 29, 2026',
   readTime: '15 min read',
@@ -164,12 +164,12 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   imageUrl: '/images/blog/ai-voice-agent-vs-human-answering-service.jpg',
   meta: {
-    title: 'AI Voice Agent Cost in 2026: Prices Compared',
+    title: 'AI Voice Agent Cost in 2027: Prices Compared',
     description:
-      'AI voice agent cost in 2026: custom builds $3,000 to $150,000+, Retell AI $0.07 to $0.31 a minute, Dialzara from $29 a month, Ruby from $250. Read 21 Oct.',
+      'AI voice agent cost in 2027: custom builds $3,000 to $150,000+, Retell AI $0.07 to $0.31 a minute, Dialzara from $29 a month, Ruby from $250. Read 21 Oct.',
   },
   keyTakeaways: [
-    'Building a custom AI voice agent in 2026 costs $3,000 to $12,000 for one job with one integration, per Groovy Web, and $25,000 to $50,000 for a mid-tier agent with CRM integration and several call types, per Master of Code Global. Master of Code Global puts multilingual, compliance-heavy builds at $50,000 to $150,000 and up.',
+    'Building a custom AI voice agent in 2027 costs $3,000 to $12,000 for one job with one integration, per Groovy Web, and $25,000 to $50,000 for a mid-tier agent with CRM integration and several call types, per Master of Code Global. Master of Code Global puts multilingual, compliance-heavy builds at $50,000 to $150,000 and up.',
     'Pay-as-you-go voice agent platforms list a price per minute. On 29 November 2026 Retell AI listed $0.07 to $0.31 a minute, Bland AI listed $0.14 a minute on Start with no platform fee, and Vapi listed $0.05 a minute for its platform with models passed through at cost.',
     'Ready-made AI receptionist products list a price per month. Dialzara listed $29 a month for up to 60 minutes, Goodcall $79 a month for 100 unique customers, My AI Front Desk $99 a month with 200 voice minutes, and Smith.ai AI Receptionist $150 a month for 75 calls.',
     'Human answering services list a price per minute or per call of a person. Ruby listed 50 receptionist minutes at $250 a month and 500 at $1,725. Smith.ai listed 30 calls at $300 a month and 300 at $2,100, answered by its own staff.',
@@ -217,10 +217,10 @@ export const post: BlogPost = {
   content: (
     <article className="prose prose-lg max-w-none text-[#14110F]">
 
-      <h2 id="cost">How Much Does an AI Voice Agent Cost in 2026?</h2>
+      <h2 id="cost">How Much Does an AI Voice Agent Cost in 2027?</h2>
       <p>
         <strong>
-          Building a custom AI voice agent in 2026 costs about $3,000 to $12,000 for one job with one integration, according to{' '}
+          Building a custom AI voice agent in 2027 costs about $3,000 to $12,000 for one job with one integration, according to{' '}
           <Ext href={SRC.groovyWeb}>Groovy Web</Ext>, and $25,000 to $50,000 for a mid-tier agent with CRM integration and several call types, according to{' '}
           <Ext href={SRC.masterOfCode}>Master of Code Global</Ext>. Renting starts lower. On the price lists we read on 29 November 2026, Retell AI lists $0.07 to $0.31 a minute and Bland AI $0.14 a minute, pay as you go, and a ready-made AI receptionist costs $29 a month at Dialzara, $79 at Goodcall and $99 at My AI Front Desk.
         </strong>{' '}
@@ -276,7 +276,7 @@ export const post: BlogPost = {
       </p>
 
 
-      <h2 id="by-company-size">AI Voice Agent Cost by Company Size and Use Case (2026)</h2>
+      <h2 id="by-company-size">AI Voice Agent Cost by Company Size and Use Case (2027)</h2>
       <p>
         The same question gets a different answer at a five-person plumbing firm and at a 300-seat contact center. The table sets the off-the-shelf list prices we read on 29 November 2026 beside the custom build ranges that three development firms publish. The size bands are ours. Each build range keeps the tier name its source uses, so you can check the match.
       </p>

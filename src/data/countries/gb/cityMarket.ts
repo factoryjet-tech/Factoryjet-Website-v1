@@ -151,7 +151,7 @@ export const CITY_MARKET: Record<string, CityMarket> = {
         "q": "What is the average charge for a website design?"
       },
       {
-        "q": "Is web design still in demand in 2026?"
+        "q": "Is web design still in demand in 2027?"
       },
       {
         "q": "Is AI replacing web design?"
@@ -309,7 +309,7 @@ export const CITY_MARKET: Record<string, CityMarket> = {
         "q": "How much do website designers usually charge?"
       },
       {
-        "q": "Is web design still in demand in 2026?"
+        "q": "Is web design still in demand in 2027?"
       },
       {
         "q": "How much would a web design cost?"
@@ -549,7 +549,7 @@ export const CITY_MARKET: Record<string, CityMarket> = {
         "q": "How much should a full website design cost?"
       },
       {
-        "q": "Is web design still in demand in 2026?"
+        "q": "Is web design still in demand in 2027?"
       },
       {
         "q": "How much do website designers usually charge?"
@@ -643,7 +643,7 @@ export const CITY_MARKET: Record<string, CityMarket> = {
         "q": "How much do website designers usually charge?"
       },
       {
-        "q": "Is web design still in demand in 2026?"
+        "q": "Is web design still in demand in 2027?"
       },
       {
         "q": "How much would a web design cost?"
@@ -803,7 +803,7 @@ export const CITY_MARKET: Record<string, CityMarket> = {
         "q": "How much would a web design cost?"
       },
       {
-        "q": "Is web design still in demand in 2026?"
+        "q": "Is web design still in demand in 2027?"
       },
       {
         "q": "What is the 3 second rule in web design?"

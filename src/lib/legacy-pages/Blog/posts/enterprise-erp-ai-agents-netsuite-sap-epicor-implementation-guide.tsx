@@ -5,7 +5,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: 'enterprise-erp-ai-agents-netsuite-sap-epicor-implementation-guide',
   slug: 'enterprise-erp-ai-agents-netsuite-sap-epicor-implementation-guide',
-  title: 'Enterprise ERP AI Agents: NetSuite, SAP & Epicor Implementation Guide (2026)',
+  title: 'Enterprise ERP AI Agents: NetSuite, SAP & Epicor Implementation Guide (2027)',
   excerpt:
     'Technical architecture guide for integrating autonomous AI agents with Oracle NetSuite SuiteTalk REST, SAP S/4HANA OData/BAPI, and Epicor Kinetic REST v2 APIs.',
   date: 'September 1, 2026',

@@ -1212,7 +1212,7 @@ export default function DentalSEOPage() {
             Google now understands dental terminology at a clinical level.
           </h2>
           <p className="entity-sub" data-reveal data-reveal-delay="2">
-            Keyword stuffing was replaced by entity relationships years ago. What that actually means for a dental practice in 2026:
+            Keyword stuffing was replaced by entity relationships years ago. What that actually means for a dental practice in 2027:
           </p>
           <div className="entity-cards">
             <div className="entity-card card" data-reveal>
@@ -1228,7 +1228,7 @@ export default function DentalSEOPage() {
             <div className="entity-card card" data-reveal data-reveal-delay="2">
               <div className="entity-card-chip">Schema Markup</div>
               <h3>Structured data closes the loop</h3>
-              <p>Dentist schema, MedicalProcedure markup, and LocalBusiness JSON-LD tell Google what you are, what you do, and where you are in machine-readable format. This is not optional for practices competing in 2026.</p>
+              <p>Dentist schema, MedicalProcedure markup, and LocalBusiness JSON-LD tell Google what you are, what you do, and where you are in machine-readable format. This is not optional for practices competing in 2027.</p>
             </div>
           </div>
         </div>

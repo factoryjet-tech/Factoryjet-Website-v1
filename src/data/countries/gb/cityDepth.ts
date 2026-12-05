@@ -721,7 +721,7 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
           a: 'ChatGPT can draft page copy, a rough layout or some code, and AI builders can put up a basic page in minutes. A business site still needs someone to own the brief, the content, redirects from your old URLs, speed, forms, accessibility and search setup. We use AI for drafts and checks. A person reviews every page before launch, and you get a site that keeps working after it.'
         },
         {
-          q: 'Is web design still in demand in 2026?',
+          q: 'Is web design still in demand in 2027?',
           a: 'Yes. Google Ads keyword data pulled on 30 November 2026 showed about 720 UK searches a month for \'web design edinburgh\', and our September 2026 pull showed about 880 for \'edinburgh website design\'. What has changed is what buyers expect: pages that load fast on a phone, plain answers that AI assistants can quote, and a site that someone maintains after launch.'
         }
       ],
@@ -917,7 +917,7 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
           note: 'No. ChatGPT can draft a simple page or some copy, which helps you test an idea. It does not register your domain, set up hosting, map redirects, connect payments, check accessibility or look after search. We use AI to speed up drafts, and a person reviews every page before launch.'
         },
         {
-          title: 'Is web design still in demand in 2026?',
+          title: 'Is web design still in demand in 2027?',
           note: 'Yes. Google Ads keyword data put "web design leicester" at 590 UK searches a month (pulled 30 November 2026). What buyers ask for has moved toward sites that load fast on phones and that Google and AI assistants can read and quote.'
         },
         {

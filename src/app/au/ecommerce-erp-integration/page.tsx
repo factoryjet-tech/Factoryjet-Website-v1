@@ -113,7 +113,7 @@ const SRC_A2X = 'https://www.a2xaccounting.com/xero';
 // complexity." Table row: "Shopify / WooCommerce | AUD $4,000–$15,000". GST not stated.
 const SRC_EXODIGITAL = 'https://www.exodigital.com.au/blog/erp-implementation-cost-australia-2025';
 // Insiteful (insiteful.com.au), ERP to Shopify Integration: NetSuite, Cin7, and Unleashed
-// Compared (2026): custom build "typically $25,000 to $80,000 AUD"; Cin7 Omni
+// Compared (2027): custom build "typically $25,000 to $80,000 AUD"; Cin7 Omni
 // implementation "between $15,000 and $40,000 AUD"; NetSuite implementation consulting
 // "between $50,000 and $250,000 AUD". GST not stated. Build figures only are used here.
 const SRC_INSITEFUL = 'https://www.insiteful.com.au/shopify-erp-integration-netsuite-cin7-unleashed/';
@@ -827,7 +827,7 @@ export default function EcommerceErpIntegrationAUPage() {
                 </ul>
                 <p className="au-note">
                   Sources: <a href={SRC_EXODIGITAL} {...extLink}>Exodigital, ERP implementation cost in Australia</a> (May
-                  2026) and <a href={SRC_INSITEFUL} {...extLink}>Insiteful, ERP to Shopify integration compared</a> (2026),
+                  2026) and <a href={SRC_INSITEFUL} {...extLink}>Insiteful, ERP to Shopify integration compared</a> (2027),
                   read 29 October 2026. Neither says whether GST is included. They are market estimates. FactoryJet
                   quotes its own price per project.
                 </p>

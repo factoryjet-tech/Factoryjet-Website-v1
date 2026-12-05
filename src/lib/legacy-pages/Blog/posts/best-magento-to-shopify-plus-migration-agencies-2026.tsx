@@ -7,7 +7,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 const SLUG = 'best-magento-to-shopify-plus-migration-agencies-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const IMG = `/images/blog/${SLUG}`;
-const TITLE = 'Best Magento to Shopify Plus Migration Agencies for US Brands (2026): 12 Compared, Including Us';
+const TITLE = 'Best Magento to Shopify Plus Migration Agencies for US Brands (2027): 12 Compared, Including Us';
 const META_DESCRIPTION =
   'Compare 12 Magento to Shopify Plus migration agencies for US brands: Shopify tier, timelines, SEO and redirect plans, ERP and B2B work, and published prices.';
 
@@ -371,10 +371,10 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'When does Adobe Commerce 2.4.7 support end?',
-    a: 'Adobe’s lifecycle page, read on 23 October 2026, says standard support for Adobe Commerce 2.4.7 ends May 31, 2027, and extended support ends May 31, 2028. Version 2.4.6 lost standard support on August 11, 2026. A store on 2.4.7 that starts a migration in 2026 can finish before May 31, 2027. A store on 2.4.6 or older is already outside standard support.',
+    a: 'Adobe’s lifecycle page, read on 23 October 2026, says standard support for Adobe Commerce 2.4.7 ends May 31, 2027, and extended support ends May 31, 2028. Version 2.4.6 lost standard support on August 11, 2026. A store on 2.4.7 that starts a migration in 2027 can finish before May 31, 2027. A store on 2.4.6 or older is already outside standard support.',
   },
   {
-    q: 'Is Shopify Plus worth it in 2026, or will a standard plan do after Magento?',
+    q: 'Is Shopify Plus worth it in 2027, or will a standard plan do after Magento?',
     a: 'Plus is worth it when you need checkout rules, B2B or several stores. Shopify Plus adds checkout customization, unlimited B2B catalogs and expansion stores. A store with one price list and standard checkout may not need it. Shopify lists Plus at $2,300 a month on a three-year term or $2,500 a month on a one-year term in the US, and some larger businesses pay a variable fee instead.',
   },
   {
@@ -429,7 +429,7 @@ export const post: BlogPost = {
   imageAlt:
     'A woman in a rust knit sweater and a man in a denim shirt stand at a wooden table moving blank white cards from a grey tray into a white tray beside an orange stapler',
   meta: {
-    title: 'Best Magento to Shopify Migration Agencies 2026 | FactoryJet',
+    title: 'Best Magento to Shopify Migration Agencies 2027 | FactoryJet',
     description: META_DESCRIPTION,
   },
   keyTakeaways: [
@@ -465,7 +465,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'Magento to Shopify Plus migration agencies for US brands compared (2026)',
+              name: 'Magento to Shopify Plus migration agencies for US brands compared (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((f, i) => ({

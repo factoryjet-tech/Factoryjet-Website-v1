@@ -4,18 +4,18 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '202',
   slug: 'web-design-charlotte-nc-small-business-2026',
-  title: 'Web Design Charlotte NC: What Small Businesses Need to Know in 2026',
+  title: 'Web Design Charlotte NC: What Small Businesses Need to Know in 2027',
   excerpt:
-    "Web design for Charlotte NC small businesses in 2026 means competing in one of America's fastest-growing metros, where the finance and healthcare sectors drive SMB demand, local agency prices run $8,000–$18,000, and performance standards have never been higher. Here's the complete guide to getting it right.",
+    "Web design for Charlotte NC small businesses in 2027 means competing in one of America's fastest-growing metros, where the finance and healthcare sectors drive SMB demand, local agency prices run $8,000–$18,000, and performance standards have never been higher. Here's the complete guide to getting it right.",
   category: 'Web Design & Strategy',
   author: 'Bhavesh Barot',
   date: 'May 23, 2026',
   readTime: '11 min read',
   imageUrl: '/blog-images/web-design-charlotte-nc-small-business-2026-hero.webp',
   meta: {
-    title: 'Web Design Charlotte NC: Small Business Pricing Guide 2026',
+    title: 'Web Design Charlotte NC: Small Business Pricing Guide 2027',
     description:
-      'Charlotte NC small business web design in 2026: what finance and healthcare SMBs need, what local agencies charge, and how to get a Lighthouse 95+ site.',
+      'Charlotte NC small business web design in 2027: what finance and healthcare SMBs need, what local agencies charge, and how to get a Lighthouse 95+ site.',
   },
   keyTakeaways: [
     "Charlotte is a top-10 fastest-growing US metro, web design competition among SMBs is intense, especially in finance, healthcare, professional services, and real estate.",
@@ -48,7 +48,7 @@ export const post: BlogPost = {
       a: "A good Charlotte web design agency demonstrates: Lighthouse Performance scores above 90 on mobile for live client sites (verifiable at pagespeed.web.dev), fixed-price contracts with itemized scope, delivery in under 30 days, WCAG 2.2 compliance included in base price, verifiable client references you can call, full code ownership transferred at completion, and technical SEO included in the base build. These criteria apply equally to local Charlotte agencies and remote agencies with US-hour support.",
     },
     {
-      q: 'What CMS or platform should Charlotte small businesses use in 2026?',
+      q: 'What CMS or platform should Charlotte small businesses use in 2027?',
       a: "For most Charlotte small businesses: Next.js (React framework) is the highest-performance option for custom sites, delivers Lighthouse 100/100 reliably and is Google's preferred technical stack. WordPress with a modern block theme is the best choice for businesses that need easy self-editing. Shopify is the right choice for Charlotte retail and e-commerce businesses. Avoid Wix, Squarespace, and GoDaddy Website Builder, they create technical SEO limitations and performance ceilings that are expensive to overcome later.",
     },
     {
@@ -65,7 +65,7 @@ export const post: BlogPost = {
       <div className="bg-gray-50 p-6 rounded-lg mb-8 border">
         <h2 className="text-lg font-bold mb-3">Table of Contents</h2>
         <ul className="list-disc pl-5 space-y-1 text-blue-700">
-          <li>Charlotte's SMB Web Design Market in 2026</li>
+          <li>Charlotte's SMB Web Design Market in 2027</li>
           <li>Finance and Professional Services Web Design</li>
           <li>Healthcare and Wellness Requirements</li>
           <li>Real Estate and Construction Web Design</li>
@@ -80,7 +80,7 @@ export const post: BlogPost = {
         Charlotte, NC added more than 100,000 new residents between 2020 and 2024, making it one of the five fastest-growing large metros in the United States. That population growth has translated directly into an explosion of small business formation, and a fiercely competitive local search environment where web design quality can determine whether your business shows up on Google's first page or disappears behind better-optimized competitors.
       </p>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">Charlotte's SMB Web Design Market in 2026</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">Charlotte's SMB Web Design Market in 2027</h2>
       <p className="mb-4">
         Charlotte's economy is anchored by finance, Bank of America and Wells Fargo both maintain significant Charlotte operations, but the SMB layer beneath the large employers includes thousands of independent financial advisors, accounting firms, insurance agencies, and professional services firms that all compete for the same local clients.
       </p>
@@ -101,7 +101,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-8 mb-4">Healthcare and Wellness Compliance in Charlotte</h2>
       <p className="mb-4">
-        Charlotte healthcare SMBs face a two-layer compliance requirement: ADA accessibility (WCAG 2.2 Level AA) and HIPAA-aware data handling for any online contact form that might collect health information. In 2026, these aren't optional. They're baseline requirements for any healthcare business operating in the United States.
+        Charlotte healthcare SMBs face a two-layer compliance requirement: ADA accessibility (WCAG 2.2 Level AA) and HIPAA-aware data handling for any online contact form that might collect health information. In 2027, these aren't optional. They're baseline requirements for any healthcare business operating in the United States.
       </p>
       <p className="mb-4">
         The ADA exposure is measurable: 4,605 federal ADA website lawsuits were filed in 2023, with small business settlements averaging $10,000–$50,000. A Charlotte dental practice or physical therapy clinic investing in a new website should confirm in writing that WCAG 2.2 Level AA is included in the standard build.

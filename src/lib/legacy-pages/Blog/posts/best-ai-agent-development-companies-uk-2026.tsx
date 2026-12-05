@@ -417,7 +417,7 @@ const FAQS: FAQItem[] = [
 export const post: BlogPost = {
   id: '750',
   slug: 'best-ai-agent-development-companies-uk-2026',
-  title: 'Best AI Agent Development Companies and AI Automation Agencies in the UK (2026): 15 Compared',
+  title: 'Best AI Agent Development Companies and AI Automation Agencies in the UK (2027): 15 Compared',
   excerpt:
     'A fact-checked guide to UK firms that build AI agents and AI automation for small and mid-size businesses, in London and the regions. Where each one is based, who it suits, which systems it works with, what it publishes about price, and how to choose. FactoryJet is on the list and says so.',
   category: 'Emerging Tech',
@@ -429,7 +429,7 @@ export const post: BlogPost = {
   imageAlt:
     'A grey-haired man at an oak desk looks at a monitor showing five coloured rows, three marked with green ticks, with a small workshop visible through a glass wall behind him',
   meta: {
-    title: 'Best AI Agent Development Companies UK 2026 | FactoryJet',
+    title: 'Best AI Agent Development Companies UK 2027 | FactoryJet',
     description:
       'Compare 15 UK AI agent development companies and AI automation agencies: where each is based, who it suits, published prices and how to choose.',
   },
@@ -452,7 +452,7 @@ export const post: BlogPost = {
               '@type': 'WebPage',
               '@id': PAGE_URL,
               url: PAGE_URL,
-              name: 'Best AI Agent Development Companies and AI Automation Agencies in the UK (2026): 15 Compared',
+              name: 'Best AI Agent Development Companies and AI Automation Agencies in the UK (2027): 15 Compared',
               description:
                 'Compare 15 UK AI agent development companies and AI automation agencies: where each is based, who it suits, published prices and how to choose.',
               inLanguage: 'en-GB',
@@ -469,7 +469,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'AI agent development companies and AI automation agencies in the UK compared (2026)',
+              name: 'AI agent development companies and AI automation agencies in the UK compared (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((a, i) => ({
@@ -689,7 +689,7 @@ export const post: BlogPost = {
         <strong>How to read this.</strong> The small figures buy a diagnostic, an audit or a single automation between two tools. The large ones buy custom software, several connected systems and support. Only two of the six pages, Softomate and OpenKit, say their prices exclude VAT, so ask the other four. Softomate also states that licences, hosting and usage are confirmed separately from its fee.
       </p>
       <p className="mb-6">
-        For sourced market ranges covering agents, chatbots, receptionists and consulting day rates, read our <a href="/blog/ai-cost-uk-2026" className="text-[#B23E13] underline">AI cost guide for the UK (2026)</a>. FactoryJet does not publish a rate card. We quote a fixed price in writing after a short scoping call.
+        For sourced market ranges covering agents, chatbots, receptionists and consulting day rates, read our <a href="/blog/ai-cost-uk-2026" className="text-[#B23E13] underline">AI cost guide for the UK (2027)</a>. FactoryJet does not publish a rate card. We quote a fixed price in writing after a short scoping call.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Which type of UK AI firm fits your business?</h2>

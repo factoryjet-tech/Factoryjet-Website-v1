@@ -1249,7 +1249,7 @@ export default function ShopifySeoPage() {
         <p><strong>Shopify development, UK.</strong> For building or rebuilding the store itself rather than tuning one that already exists. &#8594;</p>
       </a></li>
       <li><a href="/blog/best-ecommerce-seo-agencies-uk-2026" className="blog-card">
-        <p><strong>Best ecommerce SEO agencies in the UK (2026).</strong> Ten UK ecommerce SEO agencies checked side by side, for when you want to compare several agencies before choosing who works on your store. &#8594;</p>
+        <p><strong>Best ecommerce SEO agencies in the UK (2027).</strong> Ten UK ecommerce SEO agencies checked side by side, for when you want to compare several agencies before choosing who works on your store. &#8594;</p>
       </a></li>
     </ul>
 

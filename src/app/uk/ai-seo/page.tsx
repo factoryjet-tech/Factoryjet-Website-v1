@@ -62,7 +62,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   // ── SEO vs AI search ──
   { category: 'ai-search', question: 'Is GEO replacing SEO?',
     answer: 'No. Generative engine optimisation sits on top of SEO, it does not replace it. AI engines like ChatGPT and Perplexity still learn from the open web, and Google AI Overviews are built on the same index that ranks normal results. A page that is well optimised for search is the raw material an AI answer draws from, so the two reinforce each other.' },
-  { category: 'ai-search', question: 'Is SEO dead in 2026?',
+  { category: 'ai-search', question: 'Is SEO dead in 2027?',
     answer: 'No, but the payoff has shifted. Ofcom reports that around 30 percent of UK searches now show an AI Overview. Pew Research Center, tracking US browsing, found people clicked a result roughly 8 percent of the time when an AI summary appeared against 15 percent when it did not. Being named inside the answer now matters as much as ranking below it, which is exactly what AI SEO targets.' },
   { category: 'ai-search', question: 'Is SEO going away with AI?',
     answer: 'The click is getting rarer, the visibility is not. Ofcom found that 53 percent of UK adults say they often see AI summaries in their search results, and that ChatGPT drew 1.8 billion UK visits in the first eight months of 2025. A growing share of buyers form an opinion inside an AI answer before they ever reach your site. The winners are businesses structured to be quoted there. That is a change in method, not the end of search.' },
@@ -325,7 +325,7 @@ export default function AiSeoUKPage() {
               </p>
             </div>
             <p className="lead mt-8" style={{ maxWidth: 920 }}>
-              The shift that matters in 2026 is where the answer gets read. For years the goal was a high spot in a
+              The shift that matters in 2027 is where the answer gets read. For years the goal was a high spot in a
               list of links. Now a growing share of buyers read a written answer at the top of the page, or ask a
               chatbot, and never scroll. The question is no longer only whether you rank. It is whether the engine
               names you when it writes the answer. That is the job AI SEO is built for.
@@ -415,7 +415,7 @@ export default function AiSeoUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 720 }}>
               <span className="eyebrow">The standard</span>
-              <h2>What AI SEO, GEO and AEO include in 2026</h2>
+              <h2>What AI SEO, GEO and AEO include in 2027</h2>
               <p className="lead mt-4">
                 Getting quoted by an AI engine is not one trick. It is a stack of work that makes your business the
                 easiest correct answer to find, read, and trust. Every FactoryJet AI SEO programme covers all eight.

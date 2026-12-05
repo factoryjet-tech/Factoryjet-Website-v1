@@ -91,7 +91,7 @@ const faqs = [
 export const post: BlogPost = {
   id: '218',
   slug: 'how-to-get-chatgpt-to-recommend-your-business-2026',
-  title: 'How to Get ChatGPT to Recommend Your Small Business (2026 Playbook)',
+  title: 'How to Get ChatGPT to Recommend Your Small Business (2027 Playbook)',
   excerpt:
     'ChatGPT is now a referral source that sends real buyers to businesses it trusts. Here is exactly how to make your business one of them: the specific signals, content moves, and technical fixes that determine whether AI recommends you or your competitor.',
   category: 'Emerging Tech',
@@ -100,7 +100,7 @@ export const post: BlogPost = {
   readTime: '12 min read',
   imageUrl: '/blog-images/how-to-get-chatgpt-to-recommend-your-business-2026.webp',
   meta: {
-    title: 'How to Get ChatGPT to Recommend Your Business in 2026',
+    title: 'How to Get ChatGPT to Recommend Your Business in 2027',
     description:
       'ChatGPT recommends businesses based on specific signals beyond SEO. The playbook US small businesses use to show up when buyers ask AI for recommendations.',
   },

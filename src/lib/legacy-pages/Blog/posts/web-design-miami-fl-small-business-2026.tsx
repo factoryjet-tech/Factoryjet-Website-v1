@@ -23,7 +23,7 @@ const ext = { target: '_blank', rel: 'noopener noreferrer', className: 'text-[#B
 export const post: BlogPost = {
   id: '146',
   slug: 'web-design-miami-fl-small-business-2026',
-  title: 'Web Design in Miami, FL: A 2026 Guide for Small Businesses',
+  title: 'Web Design in Miami, FL: A 2027 Guide for Small Businesses',
   excerpt:
     'A Miami small business website should be bilingual if your customers are, fast on a phone, accessible, and backed up before hurricane season. National market ranges run $1,000 to $48,000 (WebFX). This guide covers costs, Spanish and English builds, Miami-Dade paperwork and local SEO, with every figure linked to a source checked 22 Oct 2026.',
   category: 'Web Design & Strategy',
@@ -34,7 +34,7 @@ export const post: BlogPost = {
   imageUrl: '/blog-images/web-design-miami-fl-small-business-2026-hero.webp',
   imageAlt: 'Small business owner in Miami reviewing a bilingual English and Spanish website on a laptop',
   meta: {
-    title: 'Web Design Miami FL: 2026 Small Business Guide | FactoryJet',
+    title: 'Web Design Miami FL: 2027 Small Business Guide | FactoryJet',
     description:
       'Miami small business web design in 2026: market price ranges, bilingual English and Spanish sites, Miami-Dade tax receipts, ADA and local SEO, all sourced.',
   },

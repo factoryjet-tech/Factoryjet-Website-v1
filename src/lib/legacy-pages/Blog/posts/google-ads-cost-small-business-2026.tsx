@@ -134,7 +134,7 @@ export const post: BlogPost = {
   imageAlt:
     'An overhead view of a desk with a rising line chart printed on paper, a pocket calculator and a pen, representing the arithmetic behind a Google Ads budget',
   meta: {
-    title: 'How Much Do Google Ads Cost? A 2026 Small Business Guide',
+    title: 'How Much Do Google Ads Cost? A 2027 Small Business Guide',
     description:
       'What a Google Ads click really costs, the budget math to run before you spend, and the honest test for whether you should run ads at all.',
   },

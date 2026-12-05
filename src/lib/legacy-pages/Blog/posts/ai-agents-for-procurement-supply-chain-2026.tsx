@@ -143,7 +143,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '776',
   slug: 'ai-agents-for-procurement-supply-chain-2026',
-  title: 'AI Agents for Procurement and Supply Chain Teams: 8 Jobs They Take On, and What Buyers Keep (2026)',
+  title: 'AI Agents for Procurement and Supply Chain Teams: 8 Jobs They Take On, and What Buyers Keep (2027)',
   excerpt:
     'Eight jobs AI agents can take on for procurement and supply chain teams at mid-sized companies, from requisition-to-PO drafts and quote comparison to acknowledgement matching, late-delivery chasing, supplier document checks and contract clause flags, with the ERP and EDI data each needs and the decisions buyers keep.',
   category: 'Emerging Tech',
@@ -155,7 +155,7 @@ export const post: BlogPost = {
   imageAlt:
     'In a warehouse aisle of steel racking and plain boxes, a man in a navy polo points at a shelf while a woman in an orange vest holds a tablet, a forklift parked behind them.',
   meta: {
-    title: 'AI Agents for Procurement and Supply Chain (2026)',
+    title: 'AI Agents for Procurement and Supply Chain (2027)',
     description:
       'AI agents for procurement and supply chain teams: PO drafts, quote comparison, acknowledgement matching, chasing and contract flags. What buyers keep.',
   },

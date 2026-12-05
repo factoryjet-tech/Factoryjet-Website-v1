@@ -11,7 +11,7 @@ const WhyDubai: React.FC = () => {
             {/* Header */}
             <div className="text-center mb-12">
                 <h2 className="text-[32px] md:text-[44px] font-bold text-[#0F172A] mb-3 leading-tight">
-                    Why Dubai Businesses Need Professional Websites in 2026
+                    Why Dubai Businesses Need Professional Websites in 2027
                 </h2>
                 <div className="h-1 w-24 bg-[#FF6B35] mx-auto rounded-full"></div>
             </div>

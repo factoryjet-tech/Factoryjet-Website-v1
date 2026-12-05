@@ -3,7 +3,7 @@ import type { BlogPost } from '../data.types';
 
 const faqs = [
   {
-    q: 'What SEO tips actually work for a small business in 2026?',
+    q: 'What SEO tips actually work for a small business in 2027?',
     a: 'The ones that change a money page, not the ones that decorate a blog. Fix Google Search Console, rewrite the title and first 60 words on the page you sell from, answer real buyer questions on that page, and link to it from every relevant article. Tool dashboards and 40-post calendars do not move a sub-$5M company.',
   },
   {
@@ -67,7 +67,7 @@ const faqs = [
     a: 'Indexed money URLs, queries that already convert, and the one form or call event you actually want. Rank tracking on vanity head terms is a spectator sport. If Search Console cannot see a conversion from organic, you are optimizing a brochure, not a business.',
   },
   {
-    q: 'Do backlinks still matter in 2026?',
+    q: 'Do backlinks still matter in 2027?',
     a: 'Yes, as editorial mentions from real sites, not as a bag of directory links. For a small US firm, ten genuine references from suppliers, chambers, and customers beat a 400-link "SEO package". Earn them with a page worth citing, then ask. Do not buy them.',
   },
   {
@@ -99,7 +99,7 @@ const faqs = [
 export const post: BlogPost = {
   id: '425',
   slug: 'seo-tips-small-business-2026',
-  title: 'SEO Tips That Actually Move a Small Business in 2026',
+  title: 'SEO Tips That Actually Move a Small Business in 2027',
   excerpt:
     'Most SEO tips are written for people who already have a team. Here is the 20 percent a US owner under $5M can do this week, with time cost on each step, plus an honest answer on ChatGPT.',
   category: 'Emerging Tech',
@@ -110,9 +110,9 @@ export const post: BlogPost = {
   imageAlt:
     'Small business owner at a bright desk reviewing search results on a laptop, orange notebook beside the keyboard',
   meta: {
-    title: 'SEO Tips for Small Business in 2026 (The 80/20)',
+    title: 'SEO Tips for Small Business in 2027 (The 80/20)',
     description:
-      'SEO tips for US small businesses in 2026: the 80/20 that moves a money page, time cost per step, and whether ChatGPT can do the work.',
+      'SEO tips for US small businesses in 2027: the 80/20 that moves a money page, time cost per step, and whether ChatGPT can do the work.',
   },
   keyTakeaways: [
     'The 80/20 for a firm under $5M is indexation, one commercial page, internal links, and a conversion Search Console can see.',
@@ -146,7 +146,7 @@ export const post: BlogPost = {
           Quick Answer
         </p>
         <p style={{ margin: 0, fontSize: '17px', lineHeight: '1.65', color: '#1a1a1a' }}>
-          The SEO tips that move a small US business in 2026 are not a 40-post calendar. They are
+          The SEO tips that move a small US business in 2027 are not a 40-post calendar. They are
           Search Console on the URL you sell from, a rewritten title and first 60 words, real FAQs
           on that page, and links into it. Do that 20 percent before you hire anyone, and before you
           ask ChatGPT to "do SEO."
@@ -219,7 +219,7 @@ export const post: BlogPost = {
         that went live this morning will not appear in that box today. PAA still asks "Is SEO dead
         now with AI?" We already answered that with data.{' '}
         <a href="/blog/is-seo-dead-2026-ai-search-data" className="text-blue-600 underline hover:text-blue-800">
-          Is SEO dead in 2026
+          Is SEO dead in 2027
         </a>{' '}
         is the argument. This page is what to do if the answer is no.
       </p>

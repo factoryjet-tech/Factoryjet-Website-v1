@@ -230,7 +230,7 @@ export default function CaseStudiesIndexPage() {
                   Coming soon
                 </p>
                 <Heading as="h2" size="h3" className="mt-4 text-fj-ink">
-                  The first deep-dive cases land in 2026.
+                  The first deep-dive cases land in 2027.
                 </Heading>
                 <p className="mt-5 font-fj-body text-[1.0625rem] leading-[1.6] text-fj-neutral-600">
                   We&apos;re finalising client-approved numbers and quotes for the

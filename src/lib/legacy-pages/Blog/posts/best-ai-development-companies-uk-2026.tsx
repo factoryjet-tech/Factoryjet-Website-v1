@@ -211,7 +211,7 @@ const FAQS: FAQItem[] = [
 export const post: BlogPost = {
   id: '931',
   slug: 'best-ai-development-companies-uk-2026',
-  title: 'Best AI Development Companies in the UK (2026): 10 Compared by Fit and Published Prices',
+  title: 'Best AI Development Companies in the UK (2027): 10 Compared by Fit and Published Prices',
   excerpt:
     'A fact-checked list of AI development companies in the UK. Who each firm suits, what it says about itself on its own site, what UK AI work costs, and a checklist for choosing. FactoryJet wrote this list and lists itself first.',
   category: 'Emerging Tech',
@@ -223,7 +223,7 @@ export const post: BlogPost = {
   imageAlt:
     'A woman with a long dark plait in a mustard cardigan points an orange pen at a wall screen showing a six-step flow chart, while a grey-haired man in a light blue shirt watches from across a white table',
   meta: {
-    title: 'AI Development Companies UK: 10 Compared (2026) | FactoryJet',
+    title: 'AI Development Companies UK: 10 Compared (2027) | FactoryJet',
     description:
       'Compare 10 AI development companies in the UK: who each suits, what each says on its own site, UK AI costs from published sources, and how to choose.',
   },
@@ -246,7 +246,7 @@ export const post: BlogPost = {
               '@type': 'WebPage',
               '@id': PAGE_URL,
               url: PAGE_URL,
-              name: 'Best AI Development Companies in the UK (2026): 10 Compared by Fit and Published Prices',
+              name: 'Best AI Development Companies in the UK (2027): 10 Compared by Fit and Published Prices',
               description:
                 'Compare 10 AI development companies in the UK: who each suits, what each says on its own site, UK AI costs from published sources, and how to choose.',
               inLanguage: 'en-GB',
@@ -263,7 +263,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'AI development companies in the UK compared (2026)',
+              name: 'AI development companies in the UK compared (2027)',
               itemListOrder: 'https://schema.org/ItemListOrderAscending',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((a, i) => ({

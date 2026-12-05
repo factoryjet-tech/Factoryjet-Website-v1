@@ -88,7 +88,7 @@ const SRC_OAIC_AI =
 // Legislation Amendment Act 2024 (Cth).
 const SRC_OAIC_APP1 =
   'https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-1-app-1-open-and-transparent-management-of-personal-information';
-// Flowtivity, "How Much Does an AI Agent Cost in 2026? Australian Pricing Guide",
+// Flowtivity, "How Much Does an AI Agent Cost in 2027? Australian Pricing Guide",
 // 5 March 2026, AUD, GST not stated: "Customer service automation $10,000 - $25,000",
 // "Multi-system workflow automation $20,000 - $50,000+".
 const SRC_FLOWTIVITY = 'https://flowtivity.ai/blog/ai-agent-cost-pricing-guide-australia-2026/';

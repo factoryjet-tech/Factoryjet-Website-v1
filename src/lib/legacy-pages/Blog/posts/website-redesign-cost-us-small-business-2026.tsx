@@ -4,18 +4,18 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '148',
   slug: 'website-redesign-cost-us-small-business-2026',
-  title: 'Website Redesign Cost for US Small Businesses in 2026',
+  title: 'Website Redesign Cost for US Small Businesses in 2027',
   excerpt:
-    'US small businesses are spending $3,500–$25,000 on website redesigns in 2026, but the price range is enormous and the correlation between cost and quality is weak. This guide breaks down exactly what drives redesign costs, when you need a full rebuild vs. a refresh, and how to get a Lighthouse 95+ redesign without overpaying.',
+    'US small businesses are spending $3,500–$25,000 on website redesigns in 2027, but the price range is enormous and the correlation between cost and quality is weak. This guide breaks down exactly what drives redesign costs, when you need a full rebuild vs. a refresh, and how to get a Lighthouse 95+ redesign without overpaying.',
   category: 'Web Design & Strategy',
   author: 'Bhavesh Barot',
   date: 'May 23, 2026',
   readTime: '13 min read',
   imageUrl: '/blog-images/website-redesign-cost-us-small-business-2026-hero.webp',
   meta: {
-    title: 'Website Redesign Cost for US Small Businesses in 2026',
+    title: 'Website Redesign Cost for US Small Businesses in 2027',
     description:
-      'US small business website redesigns cost $2,000 to $25,000 in 2026. What drives the price, redesign vs refresh, and how to get Lighthouse 95+ results.',
+      'US small business website redesigns cost $2,000 to $25,000 in 2027. What drives the price, redesign vs refresh, and how to get Lighthouse 95+ results.',
   },
   keyTakeaways: [
     'US small business website redesigns cost $3,500–$25,000 from domestic agencies and $2,000–$6,000 from remote-with-US-support agencies: the same Lighthouse 95+ outcome at 60–70% less cost.',
@@ -28,8 +28,8 @@ export const post: BlogPost = {
   ],
   faqs: [
     {
-      q: 'How much does a website redesign cost for a US small business in 2026?',
-      a: 'Website redesign costs in 2026 for US small businesses: $3,500–$8,000 from freelancers and small studios; $8,000–$25,000 from mid-market US agencies; $15,000–$50,000+ from premium US agencies. Remote agencies with US business-hour support deliver the same technical quality for $2,000–$6,000. The key variable is scope: a 5-page service website sits at the low end of these ranges, an e-commerce site with 50+ products costs more, and a complex custom web application is $10,000+. Always get a fixed-price quote with an itemized scope, hourly redesign billing almost always runs over budget.',
+      q: 'How much does a website redesign cost for a US small business in 2027?',
+      a: 'Website redesign costs in 2027 for US small businesses: $3,500–$8,000 from freelancers and small studios; $8,000–$25,000 from mid-market US agencies; $15,000–$50,000+ from premium US agencies. Remote agencies with US business-hour support deliver the same technical quality for $2,000–$6,000. The key variable is scope: a 5-page service website sits at the low end of these ranges, an e-commerce site with 50+ products costs more, and a complex custom web application is $10,000+. Always get a fixed-price quote with an itemized scope, hourly redesign billing almost always runs over budget.',
     },
     {
       q: 'When does a US small business need a full website redesign?',

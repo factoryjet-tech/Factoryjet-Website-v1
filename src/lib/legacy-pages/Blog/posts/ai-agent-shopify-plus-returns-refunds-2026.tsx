@@ -6,7 +6,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 const SLUG = 'ai-agent-shopify-plus-returns-refunds-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const IMG = `/images/blog/${SLUG}`;
-const TITLE = 'AI Agents for Shopify Plus Returns and Refunds (2026): What to Automate and What to Keep With People';
+const TITLE = 'AI Agents for Shopify Plus Returns and Refunds (2027): What to Automate and What to Keep With People';
 const META_DESCRIPTION =
   'How to automate RMA approvals and refunds on Shopify Plus: what Shopify does natively, 13 returns apps and AI agents compared, and where a person must approve.';
 
@@ -184,7 +184,7 @@ export const post: BlogPost = {
   imageAlt:
     'A woman with a dark bob in a mustard sweater unpacks a plain cream shirt from a brown mailer at a long table with stacked boxes and an orange box cutter',
   meta: {
-    title: 'Shopify Plus Returns & Refunds: AI Agents 2026 | FactoryJet',
+    title: 'Shopify Plus Returns & Refunds: AI Agents 2027 | FactoryJet',
     description: META_DESCRIPTION,
   },
   keyTakeaways: [

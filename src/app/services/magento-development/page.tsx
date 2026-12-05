@@ -412,7 +412,7 @@ const FAQ_ITEMS = [
 
   // -- Magento Migration --------------------------------------------------
   {
-    question: 'Is Magento 1 still safe to use in 2026?',
+    question: 'Is Magento 1 still safe to use in 2027?',
     answer: `No, Magento 1 reached end of life in 2020. Adobe no longer provides security patches. Running Magento 1 exposes your business to automated malware attacks. Credit card compliance is difficult to maintain on unsupported software. Stores still running Magento 1 migrate to Magento 2 or move to another platform.`,
     category: 'migration',
   },

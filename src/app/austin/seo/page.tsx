@@ -186,7 +186,7 @@ const PAIN_POINTS = [
   {
     num: '04',
     title: 'Buyers ask Google about price and whether SEO still works',
-    problem: 'The People Also Ask box on that search showed three buyer questions: what an SEO company does, whether SEO is dead in 2026, and how much to expect to pay.',
+    problem: 'The People Also Ask box on that search showed three buyer questions: what an SEO company does, whether SEO is dead in 2027, and how much to expect to pay.',
     solution: 'Your own pages should answer the questions your customers type. We write those answers into your service pages and FAQ, and the FAQ schema is generated from the same text visitors read.',
   },
 ];

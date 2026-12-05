@@ -273,7 +273,7 @@ const FAQS: FAQItem[] = [
 export const post: BlogPost = {
   id: '858',
   slug: 'best-ai-agent-development-companies-india',
-  title: 'Best AI Agent Development Companies India 2026: 10 Compared',
+  title: 'Best AI Agent Development Companies India 2027: 10 Compared',
   excerpt:
     'Ten firms that build AI agents for Indian businesses, each read on its own website on 24 November 2026. What each one offers, the offices it lists, who it suits and what to ask it. We are on the list and say so.',
   category: 'Emerging Tech',
@@ -284,7 +284,7 @@ export const post: BlogPost = {
   imageUrl: '/blog-images/best-ai-agent-development-companies-india.webp',
   imageAlt: 'A laptop with a dark screen and a desk phone on a wooden table in a small stockroom, with stacked cartons beside it',
   meta: {
-    title: 'Best AI Agent Development Companies India 2026',
+    title: 'Best AI Agent Development Companies India 2027',
     description:
       'Ten AI agent development companies in India compared from their own websites: what each offers, who it suits and what to ask before you hire.',
   },
@@ -317,7 +317,7 @@ export const post: BlogPost = {
               '@type': 'WebPage',
               '@id': PAGE_URL,
               url: PAGE_URL,
-              name: 'Best AI Agent Development Companies India 2026: 10 Compared',
+              name: 'Best AI Agent Development Companies India 2027: 10 Compared',
               description:
                 'Ten AI agent development companies in India compared from their own websites: what each offers, who it suits and what to ask before you hire.',
               inLanguage: 'en-IN',
@@ -334,7 +334,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'AI agent development companies in India compared (2026)',
+              name: 'AI agent development companies in India compared (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((a, i) => ({

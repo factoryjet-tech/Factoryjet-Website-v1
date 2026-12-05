@@ -103,7 +103,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
     answer: 'A bookkeeping website should be simpler still: what you do (bookkeeping, payroll, BAS), the software you work in, who you work with, your BAS agent registration if you have one, and how to start. Bookkeepers win work on trust and software skill, so show both. The TPB rules on advertising BAS services apply too.' },
 
   // ── SEO ──
-  { category: 'seo', question: 'Is SEO still worth it in 2026?',
+  { category: 'seo', question: 'Is SEO still worth it in 2027?',
     answer: 'For accounting firms, yes. People still search for an accountant nearby, for SMSF or tax help, and for accountants who know their industry. Google now shows AI Overviews on many of these searches, and they pull from pages that answer clearly. That favours precise, checkable firms.' },
   { category: 'seo', question: 'How much does SEO typically cost in Australia?',
     answer: 'SEO is usually a monthly retainer or a fixed project, and the right budget depends on how competitive your city and services are. We do not publish prices on service pages. Our SEO cost guide for Australia (2026) lists typical market ranges with sources, and we quote your scope after a short call.' },
@@ -635,7 +635,7 @@ export default function AccountantWebsiteDesignAUPage() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">SEO for accountants</div>
-              <h2>How SEO for accountants works in 2026</h2>
+              <h2>How SEO for accountants works in 2027</h2>
             </div>
             <div className="factswrap">
               <div className="factlist">
@@ -737,7 +737,7 @@ export default function AccountantWebsiteDesignAUPage() {
               Good template providers exist and some include more, so ask each one the questions further down this
               page. Every site we build meets WCAG 2.2 AA and lets your team edit copy without a developer. For
               typical market ranges, see our <a href="/blog/website-cost-australia-2026">website cost guide for
-              Australia (2026)</a>.
+              Australia (2027)</a>.
             </p>
           </div>
         </section>

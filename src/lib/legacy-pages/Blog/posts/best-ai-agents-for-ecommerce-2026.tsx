@@ -4,7 +4,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: 'best-ai-agents-for-ecommerce-2026',
   slug: 'best-ai-agents-for-ecommerce-2026',
-  title: 'Best AI Agents for Ecommerce in 2026, and When a Custom Agent Wins',
+  title: 'Best AI Agents for Ecommerce in 2027, and When a Custom Agent Wins',
   excerpt:
     'There is no single best AI agent for ecommerce. There is a best agent for each job: customer support, shopping help, on-site search and running the store. We compared Gorgias, Fin, Zendesk, Klaviyo, Rep AI, Alhena, Algolia, Shopify Sidekick and Polar Analytics using their own pricing pages and docs, then set out when a custom agent wins.',
   category: 'E-Commerce Development',
@@ -16,7 +16,7 @@ export const post: BlogPost = {
   imageAlt:
     'A man standing at a conference table with a laptop, looking at a dashboard on a wall-mounted screen',
   meta: {
-    title: 'Best AI Agents for Ecommerce in 2026, Compared | FactoryJet',
+    title: 'Best AI Agents for Ecommerce in 2027, Compared | FactoryJet',
     description:
       'Gorgias, Fin, Zendesk, Rep AI, Alhena, Algolia, Shopify Sidekick and Polar compared by job, with pricing from vendor sites, plus when a custom AI agent wins.',
   },

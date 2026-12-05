@@ -1058,17 +1058,17 @@ export default function WoocommerceDevelopmentPage() {
                   <ul className="mt-5 space-y-3 font-fj-body text-[0.9375rem]">
                     <li>
                       <Link href="/blog/woocommerce-b2b-store-cost-2026" className="font-medium text-[#B23E13] underline underline-offset-2">
-                        What a WooCommerce B2B store costs in 2026
+                        What a WooCommerce B2B store costs in 2027
                       </Link>
                     </li>
                     <li>
                       <Link href="/blog/ecommerce-website-cost-2026" className="font-medium text-[#B23E13] underline underline-offset-2">
-                        What an ecommerce website costs in 2026
+                        What an ecommerce website costs in 2027
                       </Link>
                     </li>
                     <li>
                       <Link href="/blog/shopify-development-cost-2026" className="font-medium text-[#B23E13] underline underline-offset-2">
-                        Shopify development cost in 2026
+                        Shopify development cost in 2027
                       </Link>
                     </li>
                     <li>
@@ -1078,7 +1078,7 @@ export default function WoocommerceDevelopmentPage() {
                     </li>
                     <li>
                       <Link href="/website-cost" className="font-medium text-[#B23E13] underline underline-offset-2">
-                        How much a website costs in 2026
+                        How much a website costs in 2027
                       </Link>
                     </li>
                   </ul>

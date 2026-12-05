@@ -20,9 +20,9 @@ export const post: BlogPost = {
   id: 'ecommerce-website-cost-2026',
   slug: 'ecommerce-website-cost-2026',
   title:
-    'How Much Does an Ecommerce Website Cost in 2026? Shopify, WooCommerce, BigCommerce and Custom Compared',
+    'How Much Does an Ecommerce Website Cost in 2027? Shopify, WooCommerce, BigCommerce and Custom Compared',
   excerpt:
-    'What a US online store really costs in 2026, priced three ways: a hosted plan you set up yourself, an agency build on Shopify, WooCommerce or BigCommerce, and a custom or headless build. Every number links to its source.',
+    'What a US online store really costs in 2027, priced three ways: a hosted plan you set up yourself, an agency build on Shopify, WooCommerce or BigCommerce, and a custom or headless build. Every number links to its source.',
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Sep 17, 2026',
@@ -31,7 +31,7 @@ export const post: BlogPost = {
   imageUrl: '/blog-images/custom-online-store-development-uk-2026-hero.webp',
   imageAlt: 'Laptop showing an online store, surrounded by shopping bags and gift boxes',
   meta: {
-    title: 'How Much Does an Ecommerce Website Cost? (2026) | FactoryJet',
+    title: 'How Much Does an Ecommerce Website Cost? (2027) | FactoryJet',
     description:
       'An ecommerce website costs $29 a month DIY to $250,000+ custom. Verified 2026 US prices for Shopify, WooCommerce, BigCommerce and headless builds.',
   },
@@ -82,7 +82,7 @@ export const post: BlogPost = {
       a: "On a $100 online card sale through Shopify Payments, the processing fee is 2.5% to 2.9% plus 30 cents on the Basic, Grow and Advanced plans, so $2.80 to $3.20. If you use an outside payment provider instead, Shopify adds its own fee on top of that provider's charges: 2% on Basic, which is $2, down to 0.2% on Plus. Your monthly plan fee is billed separately.",
     },
     {
-      q: 'Is Shopify still worth it in 2026?',
+      q: 'Is Shopify still worth it in 2027?',
       a: "For most small US stores that want to sell without managing servers, yes. Hosting, checkout and free themes come with every plan, and Basic is $29 a month billed yearly. It is less worth it if you want to keep a payment provider other than Shopify Payments, because Shopify adds a fee of up to 2%. Price your apps before you commit: Shopify's own guide says costs grow mostly with the apps and integrations a store adds.",
     },
     {
@@ -206,7 +206,7 @@ export const post: BlogPost = {
 
       <hr className="my-8 border-gray-200" />
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">Ecommerce Website Cost by Build Path (2026)</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">Ecommerce Website Cost by Build Path (2027)</h2>
       <p className="mb-4">Every online store gets built one of three ways:</p>
       <ul className="list-disc pl-6 mb-6 space-y-2">
         <li>
@@ -823,13 +823,13 @@ export const post: BlogPost = {
       <ul className="list-disc pl-6 mb-8 space-y-2">
         <li>
           <a href="/website-cost" className={LINK}>
-            How much a website costs in 2026
+            How much a website costs in 2027
           </a>
           : what sets the price of any website, and the questions that make two quotes comparable.
         </li>
         <li>
           <a href="/blog/shopify-development-cost-2026" className={LINK}>
-            Shopify development cost in 2026
+            Shopify development cost in 2027
           </a>
           : Shopify builds priced by project type, from basic setup to enterprise.
         </li>
@@ -847,7 +847,7 @@ export const post: BlogPost = {
         </li>
         <li>
           <a href="/blog/shopify-plus-migration-cost-2026" className={LINK}>
-            Shopify Plus migration cost in 2026
+            Shopify Plus migration cost in 2027
           </a>
           : published project ranges and timelines for moving to Plus, by platform.
         </li>

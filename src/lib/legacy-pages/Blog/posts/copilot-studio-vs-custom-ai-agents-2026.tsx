@@ -78,7 +78,7 @@ const faqs: FAQItem[] = [
     a: 'Mostly paid, with three free doors. Staff with a Microsoft 365 Copilot licence can build and use internal agents at no extra cost. The trial licence lets you build and test but not publish. Agent Builder is free for agents grounded on web knowledge only. Anything else, including customer-facing agents, uses Copilot Credits: $200 for a 25,000-credit pack each month or pay-as-you-go (Microsoft, read 18 October 2026).',
   },
   {
-    q: 'How much does Copilot Studio cost in 2026?',
+    q: 'How much does Copilot Studio cost in 2027?',
     a: 'Microsoft lists a capacity pack of 25,000 Copilot Credits at $200 per pack per month, a pay-as-you-go meter billed through Azure, and a one-year pre-purchase plan that saves up to 20%. Microsoft 365 Copilot, which includes Copilot Studio for internal use, is $30 per user per month paid yearly for enterprises. All figures read on microsoft.com on 18 October 2026, before tax.',
   },
   {
@@ -174,7 +174,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '784',
   slug: 'copilot-studio-vs-custom-ai-agents-2026',
-  title: 'Microsoft Copilot Studio vs a Custom AI Agent: What It Costs and When Each Wins (2026)',
+  title: 'Microsoft Copilot Studio vs a Custom AI Agent: What It Costs and When Each Wins (2027)',
   excerpt:
     'Microsoft Copilot Studio pricing read on 18 October 2026: $200 credit packs, pay-as-you-go, what each Copilot Credit buys, the 125% switch-off, rate limits, UK and Australian prices, and when a custom AI agent or a custom back end is the better call for a mid-sized company.',
   category: 'Emerging Tech',
@@ -194,7 +194,7 @@ export const post: BlogPost = {
   imageAlt:
     'Seen from behind, a woman with short silver hair in a navy blazer points a pen at a monitor showing a stacked grey layout on the left and a branching orange and grey flow on the right, while a bearded man in a light blue shirt watches, an orange notebook on the table.',
   meta: {
-    title: 'Copilot Studio Pricing 2026 vs Custom AI Agents',
+    title: 'Copilot Studio Pricing 2027 vs Custom AI Agents',
     description:
       'Microsoft Copilot Studio pricing as of October 2026, what the credits buy, its limits, and when a custom AI agent is the better call for a mid-sized company.',
   },
@@ -756,12 +756,12 @@ export const post: BlogPost = {
       <div className="bg-[#FAF8F5] border border-[#E5DFD7] rounded-xl p-6 my-10">
         <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-3">More 2026 decision guides</p>
         <ul className="mb-0">
-          <li><a href="/blog/ai-mvp-development-cost-2026">AI MVP development cost in 2026</a>: what a first AI product costs to build, by scope.</li>
+          <li><a href="/blog/ai-mvp-development-cost-2026">AI MVP development cost in 2027</a>: what a first AI product costs to build, by scope.</li>
           <li><a href="/blog/ai-agency-vs-in-house-vs-freelancer-2026">AI agency vs in-house engineer vs freelancer</a>: which to pick for your company size.</li>
           <li><a href="/blog/questions-to-ask-ai-development-company-2026">15 questions to ask an AI development company</a>: and the red flags in the answers.</li>
           <li><a href="/blog/ai-agent-development-contract-checklist-2026">AI agent development contract checklist</a>: 14 clauses on data, ownership and support.</li>
           <li><a href="/blog/why-ai-agent-projects-fail-2026">Why AI agent projects fail</a>: what the research found and how to avoid it.</li>
-          <li><a href="/blog/enterprise-ai-agent-cost-2026">Enterprise AI agent cost in 2026</a>: build ranges and what drives them.</li>
+          <li><a href="/blog/enterprise-ai-agent-cost-2026">Enterprise AI agent cost in 2027</a>: build ranges and what drives them.</li>
         </ul>
       </div>
 

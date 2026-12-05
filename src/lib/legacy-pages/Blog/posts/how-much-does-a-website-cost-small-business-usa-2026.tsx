@@ -4,21 +4,21 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '205',
   slug: 'how-much-does-a-website-cost-small-business-usa-2026',
-  title: 'How Much Does a Website Cost for a Small Business in the USA? (2026)',
+  title: 'How Much Does a Website Cost for a Small Business in the USA? (2027)',
   excerpt:
-    'A US small business website costs $500 to $25,000 in 2026 depending on complexity, technology, and whether you hire locally or offshore. This guide gives you the full price breakdown, explains every factor that affects cost, and shows you what a Lighthouse 95+ site actually requires.',
+    'A US small business website costs $500 to $25,000 in 2027 depending on complexity, technology, and whether you hire locally or offshore. This guide gives you the full price breakdown, explains every factor that affects cost, and shows you what a Lighthouse 95+ site actually requires.',
   category: 'Web Design & Strategy',
   author: 'Bhavesh Barot',
   date: 'May 23, 2026',
   readTime: '14 min read',
   imageUrl: '/blog-images/how-much-does-a-website-cost-small-business-usa-2026-hero.webp',
   meta: {
-    title: 'Small Business Website Cost USA: 2026 Pricing Guide',
+    title: 'Small Business Website Cost USA: 2027 Pricing Guide',
     description:
-      'US small business website costs in 2026 run from $500 to $25,000. What affects price, what you need, and what it takes to get Lighthouse 95+.',
+      'US small business website costs in 2027 run from $500 to $25,000. What affects price, what you need, and what it takes to get Lighthouse 95+.',
   },
   keyTakeaways: [
-    'US small business website costs in 2026 range from $500 (DIY builder) to $25,000+ (premium domestic agency), with the sweet spot for a custom professional site at $2,000 to $8,000.',
+    'US small business website costs in 2027 range from $500 (DIY builder) to $25,000+ (premium domestic agency), with the sweet spot for a custom professional site at $2,000 to $8,000.',
     'The four cost factors that matter most: technology stack (Next.js vs template), number of pages, e-commerce requirements, and agency delivery model.',
     'A $500 Wix or Squarespace site costs very little upfront but creates long-term SEO and performance limitations: the cost of rebuilding it in 18 to 24 months is often $3,000 to $8,000.',
     'E-commerce adds $1,500 to $8,000 to a basic site cost depending on product volume, payment complexity, and inventory system integrations.',
@@ -28,8 +28,8 @@ export const post: BlogPost = {
   ],
   faqs: [
     {
-      q: 'How much should a small business website cost in the USA in 2026?',
-      a: 'Budget breakdown for US small businesses in 2026: DIY (Wix, Squarespace, Shopify basic) costs $0 to $500 setup plus $20 to $50/month. Template-based WordPress with freelancer customization runs $500 to $2,500. Custom professional 5-page site from an offshore agency with US support runs $2,000 to $4,000. Custom professional site from a US domestic agency runs $8,000 to $18,000. E-commerce (Shopify custom) runs $2,500 to $12,000. Full custom web applications run $15,000 to $50,000+. For most US SMBs needing a professional conversion-optimized site, $2,000 to $4,000 from a vetted agency delivers the highest ROI.',
+      q: 'How much should a small business website cost in the USA in 2027?',
+      a: 'Budget breakdown for US small businesses in 2027: DIY (Wix, Squarespace, Shopify basic) costs $0 to $500 setup plus $20 to $50/month. Template-based WordPress with freelancer customization runs $500 to $2,500. Custom professional 5-page site from an offshore agency with US support runs $2,000 to $4,000. Custom professional site from a US domestic agency runs $8,000 to $18,000. E-commerce (Shopify custom) runs $2,500 to $12,000. Full custom web applications run $15,000 to $50,000+. For most US SMBs needing a professional conversion-optimized site, $2,000 to $4,000 from a vetted agency delivers the highest ROI.',
     },
     {
       q: 'Why do US web design agencies charge $10,000 to $25,000 for a website?',
@@ -44,8 +44,8 @@ export const post: BlogPost = {
       a: 'For a personal portfolio or proof-of-concept, yes. For a commercial business that depends on Google search rankings, local SEO, or online credibility, no. Website builders create technical SEO ceilings by generating heavier client-side JavaScript, capping mobile PageSpeed scores at 50 to 65. When the business outgrows the builder, the migration and rebuild typically costs $3,000 to $8,000.',
     },
     {
-      q: 'How much does an e-commerce website cost for a US small business in 2026?',
-      a: 'E-commerce pricing in 2026: Basic DIY Shopify setup runs $500 to $1,500 in Year 1 fees. Mid-tier custom e-commerce with 100 to 500 products and ERP/CRM integration runs $5,000 to $12,000. Full headless e-commerce builds run $12,000 to $35,000+.',
+      q: 'How much does an e-commerce website cost for a US small business in 2027?',
+      a: 'E-commerce pricing in 2027: Basic DIY Shopify setup runs $500 to $1,500 in Year 1 fees. Mid-tier custom e-commerce with 100 to 500 products and ERP/CRM integration runs $5,000 to $12,000. Full headless e-commerce builds run $12,000 to $35,000+.',
     },
     {
       q: 'Does a more expensive website rank better on Google?',
@@ -70,7 +70,7 @@ export const post: BlogPost = {
           <li>DIY Website Builders: The Real Cost Calculation</li>
           <li>Freelancer vs Agency: Which Is the Better Value?</li>
           <li>US Domestic vs Offshore Agencies: The Price Difference Explained</li>
-          <li>E-commerce Website Costs in 2026</li>
+          <li>E-commerce Website Costs in 2027</li>
           <li>Ongoing Website Costs Every Business Should Budget</li>
           <li>What a FactoryJet Website Includes</li>
           <li>What FactoryJet Delivers in 7 Days</li>
@@ -81,7 +81,7 @@ export const post: BlogPost = {
         "How much does a website cost?" is the question every US small business owner asks before starting, and it is difficult to get a direct answer. Google searches return figures from "a few hundred dollars" to "$50,000+" without enough context to apply to your actual business model. This guide provides exact 2026 market numbers, the architectural variables that dictate pricing, and the benchmarks required to make an informed investment.
       </p>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4 text-gray-900">The Complete US Small Business Website Price Range in 2026</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4 text-gray-900">The Complete US Small Business Website Price Range in 2027</h2>
       <div className="overflow-x-auto mb-8">
         <table className="min-w-full border-collapse border border-gray-300">
           <thead className="bg-gray-900 text-white">
@@ -208,7 +208,7 @@ export const post: BlogPost = {
       </div>
 
       <div className="bg-[#FAFAF7] border border-[#E5E5DF] rounded-xl p-6 mt-8">
-        <h3 className="text-lg font-bold mb-2 text-gray-900">US Small Business Website Budget Guide 2026</h3>
+        <h3 className="text-lg font-bold mb-2 text-gray-900">US Small Business Website Budget Guide 2027</h3>
         <p className="text-gray-700 mb-3">Quick reference for your planning:</p>
         <ul className="list-disc pl-5 space-y-1 text-gray-700">
           <li><strong>5-page professional site:</strong> $2,000 (offshore agency) to $12,000 (US domestic agency)</li>

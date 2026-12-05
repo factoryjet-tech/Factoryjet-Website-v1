@@ -4,7 +4,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '447',
   slug: 'tiktok-shop-fees-and-agency-cost-2026',
-  title: 'TikTok Shop Fees in 2026: What a US Brand Pays, and What an Agency Costs',
+  title: 'TikTok Shop Fees in 2027: What a US Brand Pays, and What an Agency Costs',
   excerpt:
     "TikTok Shop takes a 6% referral fee on most US orders and charges no monthly fee. The real money goes on shipping, returns, creator commissions and ads. Here is every fee checked against TikTok's own US seller pages, a $50 order taken apart line by line, and what TikTok Shop agencies charge.",
   category: 'E-Commerce Development',
@@ -15,7 +15,7 @@ export const post: BlogPost = {
   imageAlt:
     'A phone on a tripod showing a live stream in progress, the kind of setup brands use to sell on TikTok Shop',
   meta: {
-    title: 'TikTok Shop Fees 2026: US Seller Fees and Agency Costs',
+    title: 'TikTok Shop Fees 2027: US Seller Fees and Agency Costs',
     description:
       "TikTok Shop charges US sellers a 6% referral fee and no monthly fee. Every fee checked against TikTok's own pages, a $50 order worked out, and agency pricing.",
   },
@@ -1083,7 +1083,7 @@ export const post: BlogPost = {
       <hr className="my-8 border-gray-200" />
 
       <h2 className="text-2xl font-bold mt-8 mb-4">
-        Is TikTok Shop Worth It for a US Brand in 2026?
+        Is TikTok Shop Worth It for a US Brand in 2027?
       </h2>
       <p className="mb-4">
         The market is real.{' '}

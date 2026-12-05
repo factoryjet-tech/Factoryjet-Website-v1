@@ -6,7 +6,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 const SLUG = 'best-ai-consultancies-uk-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const IMG = `/blog-images/${SLUG}`;
-const TITLE = 'Best AI Consultancies in the UK and London (2026): 16 Compared, Including Us';
+const TITLE = 'Best AI Consultancies in the UK and London (2027): 16 Compared, Including Us';
 const META_DESCRIPTION =
   'Compare 16 UK AI consultancies for 2026 by the buyer they suit: small firms, 50-person companies, data teams and regulated businesses. London list included.';
 
@@ -394,7 +394,7 @@ const SOURCES = {
 
 const FAQS: FAQItem[] = [
   {
-    q: "What are the top AI consultancies in London in 2026?",
+    q: "What are the top AI consultancies in London in 2027?",
     a: "Nine firms in this guide list a London location on their own sites: The AI Consultancy (Hoxton), Vantage Growth Partners (City Road), HoursBack (Bromley), Generativ (Paul Street), Helium42 (Uxbridge Road), Fifty One Degrees (Great Portland Street), Datatonic (One Canada Square), Faculty (Old Street) and Transparity (Paddington). They suit different buyers, from 10-person firms to public bodies, so match by size first. We read these addresses on 9 October 2026, Vantage's on 16 November 2026 and HoursBack's on 18 November 2026.",
   },
   {
@@ -518,7 +518,7 @@ export const post: BlogPost = {
   slug: SLUG,
   title: TITLE,
   excerpt:
-    'A fair, fact-checked guide to AI consultancies in the UK and London for 2026, grouped by the kind of buyer each one suits. Where each firm is based, what it does, what it publishes about price, where the Big Four fit, and how to choose. FactoryJet is on the list and says so.',
+    'A fair, fact-checked guide to AI consultancies in the UK and London for 2027, grouped by the kind of buyer each one suits. Where each firm is based, what it does, what it publishes about price, where the Big Four fit, and how to choose. FactoryJet is on the list and says so.',
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 9, 2026',
@@ -528,7 +528,7 @@ export const post: BlogPost = {
   imageAlt:
     'Over-the-shoulder view of a woman at an oak desk looking at a laptop that shows six coloured cards, three of them ticked, with a notepad, an orange mug and brick terraced houses outside the window',
   meta: {
-    title: 'Best AI Consultancies UK & London 2026: 16 Compared',
+    title: 'Best AI Consultancies UK & London 2027: 16 Compared',
     description: META_DESCRIPTION,
   },
   keyTakeaways: [
@@ -566,7 +566,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'AI consultancies in the UK and London compared (2026)',
+              name: 'AI consultancies in the UK and London compared (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((f, i) => ({
@@ -932,7 +932,7 @@ export const post: BlogPost = {
         <strong>How to read this.</strong> The low figures buy a diagnosis: a workshop, an audit or a two-week review. The high figures buy a working system connected to your software. Where VAT is not mentioned, ask. OpenKit and Generativ both say outside licences or usage charges sit on top of their fee, and that is common.
       </p>
       <p className="mb-6">
-        For build costs and day rates across the UK market, read our <a href="/blog/ai-cost-uk-2026" className={link}>AI cost guide for the UK (2026)</a>. FactoryJet does not publish a rate card; we give a fixed quote per stage after a free call.
+        For build costs and day rates across the UK market, read our <a href="/blog/ai-cost-uk-2026" className={link}>AI cost guide for the UK (2027)</a>. FactoryJet does not publish a rate card; we give a fixed quote per stage after a free call.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Which kind of AI consultancy fits your business?</h2>

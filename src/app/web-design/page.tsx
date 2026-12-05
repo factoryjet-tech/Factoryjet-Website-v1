@@ -59,13 +59,13 @@ import { IN_WEB_DESIGN_CITIES } from '@/data/inWebDesignCities';
 ───────────────────────────────────────────────────────────────────────────── */
 
 export const metadata: Metadata = {
-  title: 'Best Web Design Company in India (2026) | FactoryJet',
+  title: 'Best Web Design Company in India (2027) | FactoryJet',
   description:
     'Looking for the best web design company in India? Compare the top 10, built from live search data. Mobile-first, Lighthouse 95+, full code ownership.',
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',
-    title: 'Best Web Design Company in India (2026) | FactoryJet',
+    title: 'Best Web Design Company in India (2027) | FactoryJet',
     description:
       'Compare the top 10 web design companies in India, built from live search data. Next.js, WordPress and Shopify. Mobile-first, Lighthouse 95+.',
     url: 'https://factoryjet.com/web-design',
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Best Web Design Company in India (2026) | FactoryJet',
+    title: 'Best Web Design Company in India (2027) | FactoryJet',
     description: 'Custom websites for Indian businesses. Mobile-first. 7-day delivery.',
     images: ['https://factoryjet.com/images/services/web-design.webp'],
   },
@@ -182,7 +182,7 @@ const webPageSchema = {
 const firmsSchema = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'Top 10 web design companies in India (2026)',
+  name: 'Top 10 web design companies in India (2027)',
   numberOfItems: IN_WEB_DESIGN_FIRMS.length,
   itemListOrder: 'https://schema.org/ItemListUnordered',
   itemListElement: IN_WEB_DESIGN_FIRMS.map((a, i) => ({
@@ -657,7 +657,7 @@ const IN_FAQ_ITEMS = [
   },
   {
     category: 'india',
-    question: 'Is web design still in demand in 2026?',
+    question: 'Is web design still in demand in 2027?',
     answer:
       'Yes, though the work has shifted. Nobody needs a static brochure site any more, and AI can produce a passable-looking template in minutes. What businesses now pay for is a site that loads fast on a mobile connection, ranks on Google, gets cited by AI assistants, and converts visitors into enquiries. That is engineering and judgement, not decoration.',
   },
@@ -1115,7 +1115,7 @@ export default function WebDesignServicePage() {
         {/* ── 9. INDIA MARKET CONTEXT ──────────────────────────────────────────── */}
         <CityContextSection
           eyebrow="INDIA'S DIGITAL MARKET"
-          headline="Indian Businesses Can't Afford a Bad Website in 2026"
+          headline="Indian Businesses Can't Afford a Bad Website in 2027"
           leadParagraphs={[
             "94% of first impressions are design-related. Your potential customers decide whether to trust you in 0.05 seconds, before they read a single word. If your website looks outdated, loads slowly, or doesn't work on a mid-range Android phone, that impression doesn't get a second chance.",
             "India now has 800M+ internet users, the world's single largest internet market, and 70%+ of that traffic arrives via mobile. Google India uses mobile-first indexing, which means your site's mobile performance directly determines where you appear in search results. A site that loads in 5 seconds on mobile isn't just inconvenient; it's invisible.",
@@ -1152,7 +1152,7 @@ export default function WebDesignServicePage() {
               INDIAN WEB DESIGN COMPANIES, COMPARED HONESTLY
             </p>
             <h2 className="font-fj-display text-3xl font-bold tracking-[-0.02em] text-fj-ink md:text-4xl">
-              Top 10 web design companies in India (2026), and who each one suits
+              Top 10 web design companies in India (2027), and who each one suits
             </h2>
             <p className="mt-4 max-w-2xl font-fj-body text-lg leading-relaxed text-fj-neutral-600">
               Most &ldquo;top 10&rdquo; lists in this category are written by the companies that put

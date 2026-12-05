@@ -717,7 +717,7 @@ export default function AiCustomerServiceAUPage() {
               </table>
             </div>
             <p className="tablenote">
-              Want the numbers? Our <a href="/blog/ai-cost-australia-2026">AI cost guide for Australia (2026)</a> lists
+              Want the numbers? Our <a href="/blog/ai-cost-australia-2026">AI cost guide for Australia (2027)</a> lists
               typical market ranges for chatbots, AI agents and platform fees, with sources. For the technical side, read{' '}
               <a href="/blog/ai-chatbots-vs-ai-agents-business">AI chatbots vs AI agents for business</a>.
             </p>

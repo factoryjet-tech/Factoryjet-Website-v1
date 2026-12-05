@@ -161,7 +161,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     answer: 'Shopify will not redirect paths that begin with /apps, /application, /cart, /carts, /orders, /services or /shop, or its own fixed paths such as /products and /collections. It also only redirects addresses that return a 404. WooCommerce’s Shop base permalink option puts products under /shop/, so a store using it needs a different plan, which is why we check the map before theme work starts.' },
 
   // ── Platforms ──
-  { category: 'platforms', question: 'Is Magento end of life in 2026?',
+  { category: 'platforms', question: 'Is Magento end of life in 2027?',
     answer: 'Magento as a platform is not, but older versions are. Adobe’s lifecycle policy, updated 18 September 2026, shows standard support for Adobe Commerce 2.4.6 ended on 11 August 2026, with extended support running to 31 August 2027, and 2.4.5 extended support already ended. A store on those versions faces an upgrade either way, which is when many Australian merchants price a move to Shopify.' },
   { category: 'platforms', question: 'Should an established Neto or Maropost store move to Shopify?',
     answer: 'Only if the jobs Neto does today have a clear new home. Maropost’s own knowledge base covers marketplace setups for Amazon Australia and Bunnings Marketplace, plus POS, Pick’n Pack and an Unleashed link, all inside one platform. On Shopify each of those becomes an app, a connector or your inventory system. We map every one before you commit.' },

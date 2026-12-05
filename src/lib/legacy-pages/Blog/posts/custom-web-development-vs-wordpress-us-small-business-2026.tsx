@@ -4,7 +4,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '210',
   slug: 'custom-web-development-vs-wordpress-us-small-business-2026',
-  title: 'Custom Web Development vs WordPress for US Small Businesses: When to Choose What in 2026',
+  title: 'Custom Web Development vs WordPress for US Small Businesses: When to Choose What in 2027',
   excerpt:
     "WordPress powers roughly 43% of the web for good reason: it is fast to launch, cheap to maintain, and well-suited to most US small business sites. Custom web development wins when your product is the website itself. This guide maps the decision to your business model with real US pricing, three-year cost math, and the questions that actually separate the two.",
   category: 'Web Design & Strategy',
@@ -13,7 +13,7 @@ export const post: BlogPost = {
   readTime: '13 min read',
   imageUrl: '/blog-images/custom-web-development-vs-wordpress-us-small-business-2026-hero.webp',
   meta: {
-    title: 'Custom Web Development vs WordPress for US SMBs (2026)',
+    title: 'Custom Web Development vs WordPress for US SMBs (2027)',
     description:
       'WordPress at $5K–$30K or custom development at $30K–$200K? When each is the right call for US small businesses, with cost, maintenance and scaling math.',
   },
@@ -28,15 +28,15 @@ export const post: BlogPost = {
   ],
   faqs: [
     {
-      q: 'Should I choose WordPress or custom web development for my US small business in 2026?',
+      q: 'Should I choose WordPress or custom web development for my US small business in 2027?',
       a: "Choose WordPress when your site is mostly content, marketing pages, a blog, contact forms, a few services pages, and standard SEO. WordPress launches faster, costs $5,000–$30,000 for a professional SMB build, and is editable by non-technical staff. Choose custom web development when your business runs on the site itself: customer dashboards, booking systems with complex rules, real-time data, multi-tenant SaaS, or any workflow that would require 15+ plugins on WordPress. Custom builds start around $30,000 and scale to $200,000+ for SMBs. If you're under $2M in revenue and selling a service or a few SKUs, WordPress is almost always correct.",
     },
     {
-      q: "How much does a WordPress site cost vs. a custom web application in the US in 2026?",
+      q: "How much does a WordPress site cost vs. a custom web application in the US in 2027?",
       a: "Professionally built WordPress sites for US small businesses range $5,000–$30,000 for the build, plus $30–$100/month for managed hosting (WP Engine, Kinsta, Pressable) and $99–$249/month for ongoing maintenance. Custom web applications start at $30,000 for a focused MVP and run $80,000–$200,000+ for production-ready SMB products, plus $100–$400/month in infrastructure and a developer retainer of $1,500–$8,000/month. Over three years, WordPress total cost of ownership lands between $13,000 and $50,000; custom builds land between $80,000 and $400,000.",
     },
     {
-      q: 'Is WordPress secure enough for a US small business in 2026?',
+      q: 'Is WordPress secure enough for a US small business in 2027?',
       a: "Yes, when maintained properly, and that caveat is the entire story. WordPress core itself is well-secured by an active security team. The vulnerabilities almost always come from outdated plugins, themes purchased from unmaintained authors, or weak admin passwords. Use managed WordPress hosting (WP Engine, Kinsta, Pressable) for automatic patching, run a reputable security plugin like Wordfence or Solid Security, enforce two-factor authentication on every admin user, and keep the active plugin count under 20. SMBs that follow those four rules rarely see security incidents.",
     },
     {
@@ -56,8 +56,8 @@ export const post: BlogPost = {
       a: "Yes, with a proper redirect map. The migration path is: export all WordPress content (posts, pages, media) into the new system, rebuild every URL exactly or create 301 redirects from old to new URLs, preserve all schema markup, sitemap structure, and meta tags, and submit the updated sitemap to Google Search Console. Done correctly, Google transfers ranking signals to the new URLs within 3–6 months. Done carelessly, you can lose 40–70% of organic traffic permanently. Budget $8,000–$25,000 for a clean WordPress-to-custom migration with SEO equity preserved.",
     },
     {
-      q: 'What technology stack should a custom web application for a US SMB use in 2026?',
-      a: "The current go-to stacks for new SMB custom builds in the US in 2026: Next.js on Vercel for marketing sites with light app functionality; Next.js with a Postgres database on Vercel or Fly.io for full web apps; Astro on Netlify for content-heavy marketing sites with minimal interactivity; and Ruby on Rails on Heroku for transactional applications with established business logic. All four deliver Lighthouse 90+ scores out of the box, handle SOC 2 audit requirements cleanly, and have mature US-based hosting with predictable pricing. Avoid stacks where you'd be the only customer using them, boring technology is a feature for SMBs.",
+      q: 'What technology stack should a custom web application for a US SMB use in 2027?',
+      a: "The current go-to stacks for new SMB custom builds in the US in 2027: Next.js on Vercel for marketing sites with light app functionality; Next.js with a Postgres database on Vercel or Fly.io for full web apps; Astro on Netlify for content-heavy marketing sites with minimal interactivity; and Ruby on Rails on Heroku for transactional applications with established business logic. All four deliver Lighthouse 90+ scores out of the box, handle SOC 2 audit requirements cleanly, and have mature US-based hosting with predictable pricing. Avoid stacks where you'd be the only customer using them, boring technology is a feature for SMBs.",
     },
   ],
   content: (
@@ -224,7 +224,7 @@ export const post: BlogPost = {
         Headless WordPress keeps the editorial experience your team already knows: the WordPress admin, the Gutenberg editor, custom post types, taxonomies, but replaces the front end with a custom Next.js or Astro application that fetches content via the WordPress REST API or WPGraphQL. Visitors see a Lighthouse 95+ site. Editors see WordPress.
       </p>
       <p className="mb-4">
-        This is the sophisticated middle path. It costs more than vanilla WordPress and less than a fully custom system: typically $15,000–$45,000 for an SMB build. The technical maturity has caught up: WP Engine&apos;s Atlas, Vercel&apos;s Next.js integrations, and WPGraphQL make this stack production-ready in 2026.
+        This is the sophisticated middle path. It costs more than vanilla WordPress and less than a fully custom system: typically $15,000–$45,000 for an SMB build. The technical maturity has caught up: WP Engine&apos;s Atlas, Vercel&apos;s Next.js integrations, and WPGraphQL make this stack production-ready in 2027.
       </p>
       <p className="mb-4">
         Hybrid makes sense when: you have a content team that&apos;s comfortable in WordPress and refuses to move; you&apos;re generating 50,000+ monthly organic visits where performance affects revenue meaningfully; you want full design freedom without rebuilding editor workflows; or you&apos;re building a DTC brand where the content hub and the storefront need to feel like one product.

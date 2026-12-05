@@ -25,7 +25,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '434',
   slug: 'best-ecommerce-development-agencies-usa',
-  title: 'The 8 Best Ecommerce Development Agencies in the USA (2026)',
+  title: 'The 8 Best Ecommerce Development Agencies in the USA (2027)',
   excerpt:
     'Platform partner tier is the fastest way to filter an ecommerce agency, and almost nobody tells you that. We compared eight US ecommerce agencies on partner status, platform depth and published results. Every claim quoted from their own site. Disclosure: FactoryJet wrote this list and lists itself first.',
   category: 'E-Commerce Development',
@@ -35,9 +35,9 @@ export const post: BlogPost = {
   readTime: '12 min read',
   imageUrl: '/blog-images/best-ecommerce-development-agencies-usa.webp',
   imageAlt:
-    'Comparison of the eight best ecommerce development agencies in the USA for 2026, showing platform partner tier and specialisation',
+    'Comparison of the eight best ecommerce development agencies in the USA for 2027, showing platform partner tier and specialisation',
   meta: {
-    title: 'The 8 Best Ecommerce Development Agencies in the USA (2026)',
+    title: 'The 8 Best Ecommerce Development Agencies in the USA (2027)',
     description:
       'We compared eight US ecommerce development agencies on Shopify and BigCommerce partner tier, platform depth and results. FactoryJet wrote this list and lists itself first.',
   },

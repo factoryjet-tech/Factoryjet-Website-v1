@@ -147,7 +147,7 @@ export const SERVICE_HUBS: ServiceHub[] = [
         { label: 'Tampa', href: '/tampa/web-design' },
       ] },
     ],
-    feature: { image: '/images/menu/menu-web-design-model.webp', kicker: 'Guide', title: 'What a website costs in 2026', body: 'From DIY builders to agency builds, and what actually drives the price.', href: '/blog/how-much-does-a-website-cost-small-business-usa-2026', cta: 'Read the guide' },
+    feature: { image: '/images/menu/menu-web-design-model.webp', kicker: 'Guide', title: 'What a website costs in 2027', body: 'From DIY builders to agency builds, and what actually drives the price.', href: '/blog/how-much-does-a-website-cost-small-business-usa-2026', cta: 'Read the guide' },
     note: { lead: 'Planning a new site?', label: 'Talk to the founder', href: '/contact' },
   },
   {
@@ -365,7 +365,7 @@ const UK_NAV = localize({
     web: {
       hub: '/uk/web-design', hubLabel: 'Explore Website Design',
       summary: 'Custom websites for UK businesses: fast, easy to update, and readable by Google and AI assistants.',
-      feature: { image: '/images/menu/menu-web-design-model.webp', kicker: 'Guide', title: 'What a website costs in the UK in 2026', body: 'Price ranges by project type for a UK small business, from published sources.', href: '/blog/uk-web-design-agency-pricing-2026-smb-guide', cta: 'Read the guide' },
+      feature: { image: '/images/menu/menu-web-design-model.webp', kicker: 'Guide', title: 'What a website costs in the UK in 2027', body: 'Price ranges by project type for a UK small business, from published sources.', href: '/blog/uk-web-design-agency-pricing-2026-smb-guide', cta: 'Read the guide' },
       note: { lead: 'Planning a new site?', label: 'Talk to the founder', href: '/contact' },
     },
     seo: {

@@ -33,7 +33,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '435',
   slug: 'best-ecommerce-seo-agencies-usa',
-  title: 'The 8 Best Ecommerce SEO Agencies and Companies in the USA (2026)',
+  title: 'The 8 Best Ecommerce SEO Agencies and Companies in the USA (2027)',
   excerpt:
     'Ecommerce SEO is mostly technical catalogue work, and most SEO agencies sell content plans instead. We compared eight US ecommerce SEO agencies on the five technical capabilities that separate them, and re-checked every firm on 4 December 2026. Disclosure: FactoryJet wrote this list and lists itself first.',
   category: 'E-Commerce Development',
@@ -43,11 +43,11 @@ export const post: BlogPost = {
   readTime: '13 min read',
   imageUrl: '/blog-images/best-ecommerce-seo-agencies-usa.webp',
   imageAlt:
-    'Comparison of the eight best ecommerce SEO agencies in the USA for 2026, showing technical catalogue capability and specialisation',
+    'Comparison of the eight best ecommerce SEO agencies in the USA for 2027, showing technical catalogue capability and specialisation',
   quickAnswer:
     'FactoryJet (we publish this list) is first for Shopify, WooCommerce and Magento stores that want Google and AI search handled together, month-to-month. For large catalogues, pick OuterBox. For SEO and paid media from one performance team, Inflow. For a smaller senior team, Uproer. For a published starting rate, Searchbloom. Every firm was last checked on 4 December 2026.',
   meta: {
-    title: '8 Best Ecommerce SEO Agencies in the USA (2026) | FactoryJet',
+    title: '8 Best Ecommerce SEO Agencies in the USA (2027) | FactoryJet',
     description:
       'Ecommerce SEO agencies in the USA compared: FactoryJet, OuterBox, Inflow, Uproer and four more on faceted navigation, crawl budget, schema. Checked Dec 2026.',
   },

@@ -309,7 +309,7 @@ const FAQS: FAQItem[] = [
 export const post: BlogPost = {
   id: '860',
   slug: 'best-ai-automation-agencies-india',
-  title: 'Best AI Automation Agency in India 2026: 9 Compared, Including Us',
+  title: 'Best AI Automation Agency in India 2027: 9 Compared, Including Us',
   excerpt:
     'Nine AI automation firms in India, from their own home pages on 24 November 2026: what each describes, a table, a job guide and checks to run before you sign.',
   category: 'Emerging Tech',
@@ -320,7 +320,7 @@ export const post: BlogPost = {
   imageUrl: '/blog-images/best-ai-automation-agencies-india.webp',
   imageAlt: 'A person at a desk with two monitors showing workflow diagrams',
   meta: {
-    title: 'Best AI Automation Agency in India 2026: 9 Compared',
+    title: 'Best AI Automation Agency in India 2027: 9 Compared',
     description:
       'Nine AI automation agencies in India as their home pages described them on 24 November 2026, plus a job guide and six pre-signing checks.',
   },
@@ -353,7 +353,7 @@ export const post: BlogPost = {
               '@type': 'WebPage',
               '@id': PAGE_URL,
               url: PAGE_URL,
-              name: 'Best AI Automation Agency in India 2026: 9 Compared',
+              name: 'Best AI Automation Agency in India 2027: 9 Compared',
               description:
                 'Nine AI automation agencies in India, as their own home pages described them on 24 November 2026, with a job guide and pre-signing checks.',
               inLanguage: 'en-IN',
@@ -370,7 +370,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'Nine AI automation firms in India, 2026',
+              name: 'Nine AI automation firms in India, 2027',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((a, i) => ({

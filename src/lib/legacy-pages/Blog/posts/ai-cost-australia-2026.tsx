@@ -2,7 +2,7 @@ import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
 
 /*
- * AI cost guide for Australia (2026).
+ * AI cost guide for Australia (2027).
  * Every dollar figure below is a third-party Australian market range or a vendor's published
  * list price, fetched and read on 26 September 2026. None of them is a FactoryJet price.
  * USD figures are converted at US$1 = A$1.4224 (European Central Bank reference rate,
@@ -187,7 +187,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '465',
   slug: 'ai-cost-australia-2026',
-  title: 'How Much Does AI Cost in Australia? 2026 Guide to AI Consultant, Agent, Chatbot and Receptionist Costs',
+  title: 'How Much Does AI Cost in Australia? 2027 Guide to AI Consultant, Agent, Chatbot and Receptionist Costs',
   excerpt:
     'What Australian businesses actually pay for AI in 2026: AI consultant rates, custom AI agent builds, chatbots, AI receptionists and voice agents. Every figure is a published market range or vendor price with its source, date and GST basis.',
   category: 'Emerging Tech',
@@ -199,7 +199,7 @@ export const post: BlogPost = {
   imageAlt:
     'Two people in a bright Brisbane office reviewing a laptop screen showing three grey cards and one orange card, with a calculator and printed page beside it, comparing AI cost options',
   meta: {
-    title: 'AI Chatbot Cost Australia 2026: Agents and Consultants',
+    title: 'AI Chatbot Cost Australia 2027: Agents and Consultants',
     description:
       'AI cost in Australia for 2026: consultant rates, AI agent builds, chatbots and AI receptionists in AUD, with sources and GST notes.',
   },
@@ -250,7 +250,7 @@ export const post: BlogPost = {
         businesses.
       </p>
 
-      <h2 id="summary">AI cost in Australia at a glance (2026)</h2>
+      <h2 id="summary">AI cost in Australia at a glance (2027)</h2>
       <p>
         The table below is the one to screenshot. It shows the typical Australian market range for each type of AI work, the
         source, and whether the source states prices with or without GST.

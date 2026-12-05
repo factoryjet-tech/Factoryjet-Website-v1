@@ -116,7 +116,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     ] },
   { category: 'basics', question: 'How long does it take to build an ecommerce website?',
     answer: 'A platform store with a custom theme takes 3 to 5 weeks. An advanced store with subscriptions, B2B pricing or a migration takes 5 to 8 weeks. Headless, custom or ERP-heavy builds take 8 to 14 weeks. Catalogue size, integrations and how quickly product data and sign-offs arrive move the date more than the code does.' },
-  { category: 'basics', question: 'Is ecommerce still profitable in Australia in 2026?',
+  { category: 'basics', question: 'Is ecommerce still profitable in Australia in 2027?',
     answer: 'For well-run stores, yes. The ABS reported that online sales were 12.7% of all Australian retail sales in June 2025, up from 11.6% a year earlier, and 19.0% of non-food retail. Profit comes from margins, delivery costs, returns and repeat customers, not from having a store at all. A fast store with honest delivery costs and a clean checkout protects those margins.' },
   { category: 'basics', question: 'Can AI build me an ecommerce website?',
     answer: 'AI website builders can put a basic store online quickly, and for testing an idea that can be enough. They struggle with the parts that decide whether a store makes money: clean product data, links to your stock and accounts, a migration that keeps your Google rankings, Australian Consumer Law, and speed on a real phone. We use AI tools inside our own process, but people design, check and own every decision.' },

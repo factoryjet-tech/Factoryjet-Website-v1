@@ -47,7 +47,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'basics', question: 'Can I do a free SEO audit myself?',
     answer: 'Yes, for the basics. Google Search Console shows indexing problems and the searches you appear for, PageSpeed Insights measures Core Web Vitals, and the free version of Screaming Frog crawls a small site. What a self-audit rarely gives you is the order to fix things in, or a check of whether ChatGPT and AI Overviews name you. Our free AI visibility checker covers that second part in a minute.' },
   { category: 'basics', question: 'What is an SEO audit?',
-    answer: 'An SEO audit is a structured review of a website across three areas: technical health, on-page content, and backlink authority. It explains why a site is not ranking, or ranking below its potential, and lists what to fix first. In 2026 a proper audit adds AI visibility: whether ChatGPT, Gemini, Perplexity, and Google AI Overviews mention the business at all.' },
+    answer: 'An SEO audit is a structured review of a website across three areas: technical health, on-page content, and backlink authority. It explains why a site is not ranking, or ranking below its potential, and lists what to fix first. In 2027 a proper audit adds AI visibility: whether ChatGPT, Gemini, Perplexity, and Google AI Overviews mention the business at all.' },
   { category: 'basics', question: 'What is included in an SEO audit?',
     answer: 'A full audit covers technical health such as crawling, indexing, speed, and Core Web Vitals, on-page and content quality, your backlink and authority profile, schema and structured data, local search presence if relevant, and now AI visibility across ChatGPT, Gemini, Perplexity, and Google AI Overviews. It ends with a short list ranked by what will move the needle first.' },
   { category: 'basics', question: 'Do you offer a free SEO audit?',
@@ -340,14 +340,14 @@ export default function SeoAuditUKPage() {
                 A free SEO audit is a structured review of a UK website across technical health, on-page content,
                 and backlink authority, done at no cost and with no obligation to buy anything afterwards. It
                 explains why the site is not ranking, or ranking below its potential, and ends in a short list of
-                what to fix first. A proper website audit in 2026 checks one more thing: AI visibility, whether
+                what to fix first. A proper website audit in 2027 checks one more thing: AI visibility, whether
                 ChatGPT, Gemini, Perplexity, and Google AI Overviews name the business at all.
               </p>
             </div>
             <p className="lead mt-8" style={{ maxWidth: 920 }}>
               Most free SEO audits are an automated PDF from a tool nobody reads, built to scare a business into a
               contract rather than to help it. Ours is different. A senior person on the team reviews every finding,
-              keeps the list short and ranked by impact, and answers two questions a good audit in 2026 has to
+              keeps the list short and ranked by impact, and answers two questions a good audit in 2027 has to
               cover, not one: why the business is not ranking where it should, and why no AI engine mentions it
               when a buyer asks.
             </p>

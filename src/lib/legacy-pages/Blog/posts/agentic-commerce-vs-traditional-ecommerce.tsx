@@ -38,7 +38,7 @@ export const post: BlogPost = {
     },
     {
       q: 'Is agentic commerce the future?',
-      a: 'It is one real channel among several, not a replacement for your website. The honest read for 2026: agent-assisted buying is live, growing, and still small compared with search, marketplaces and social. What makes it worth acting on now is the risk of being late. The work that wins agent visibility, clean product data and accurate schema, also improves your normal SEO and your marketplace listings. So you are not making a bet on a single channel. You are fixing the same foundation twice over.',
+      a: 'It is one real channel among several, not a replacement for your website. The honest read for 2027: agent-assisted buying is live, growing, and still small compared with search, marketplaces and social. What makes it worth acting on now is the risk of being late. The work that wins agent visibility, clean product data and accurate schema, also improves your normal SEO and your marketplace listings. So you are not making a bet on a single channel. You are fixing the same foundation twice over.',
     },
     {
       q: 'What are the risks of agentic commerce?',
@@ -205,7 +205,7 @@ export const post: BlogPost = {
                 '@type': 'ItemList',
                 '@id':
                   'https://factoryjet.com/blog/agentic-commerce-vs-traditional-ecommerce#rails',
-                name: 'Companies building agentic commerce rails in 2026',
+                name: 'Companies building agentic commerce rails in 2027',
                 itemListOrder: 'https://schema.org/ItemListUnordered',
                 numberOfItems: 6,
                 itemListElement: [
@@ -701,7 +701,7 @@ export const post: BlogPost = {
       </h2>
       <p className="mb-4 text-gray-800">
         Partly, and the honest framing is more useful than the hype. Agentic buying is real and live
-        in 2026, but it is small next to search, marketplaces and social, and nobody credible can tell
+        in 2027, but it is small next to search, marketplaces and social, and nobody credible can tell
         you what share of your revenue it will be in three years. Treating it as an inevitability that
         justifies dropping everything else is a bad call.
       </p>

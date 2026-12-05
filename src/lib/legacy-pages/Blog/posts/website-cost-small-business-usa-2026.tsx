@@ -20,7 +20,7 @@ const ext = { target: '_blank', rel: 'noopener noreferrer', className: 'text-[#B
 export const post: BlogPost = {
   id: '102',
   slug: 'website-cost-small-business-usa-2026',
-  title: 'Small Business Website Cost in the USA (2026 Guide)',
+  title: 'Small Business Website Cost in the USA (2027 Guide)',
   excerpt:
     'A US small business website costs $1,000 to $48,000 according to WebFX, and small agencies charge $6,000 to $12,000. This guide sets out the market ranges for DIY builders, freelancers, agencies, ecommerce and upkeep, each from a named source checked on 22 Oct 2026.',
   category: 'Web Design & Strategy',
@@ -30,7 +30,7 @@ export const post: BlogPost = {
   readTime: '14 min read',
   imageUrl: '/blog-images/website-cost-small-business-usa-2026-hero.webp',
   meta: {
-    title: 'Small Business Website Cost USA 2026: Market Ranges',
+    title: 'Small Business Website Cost USA 2027: Market Ranges',
     description:
       'A US small business website costs $1,000 to $48,000 (WebFX); small agencies charge $6,000 to $12,000. DIY, freelancer, agency and upkeep ranges, sourced.',
   },
@@ -45,7 +45,7 @@ export const post: BlogPost = {
   ],
   faqs: [
     {
-      q: 'How much does a website cost for a small business in the USA in 2026?',
+      q: 'How much does a website cost for a small business in the USA in 2027?',
       a: 'WebFX puts a small business website at $1,000 to $48,000, with small agencies at $6,000 to $12,000 and large agencies up to $48,000. Clutch says most projects it reviewed came in under $10,000. A DIY builder costs a monthly plan fee instead, such as Wix Core at $29.77 a month billed yearly. Ecommerce sits higher: BigCommerce puts a small store at $1,000 to $5,000 and a custom mid-sized store at $5,000 to $25,000.',
     },
     {

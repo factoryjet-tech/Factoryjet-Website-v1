@@ -48,7 +48,7 @@ export const post: BlogPost = {
   ],
   faqs: [
     {
-      q: 'What percentage of US small businesses use AI in 2026?',
+      q: 'What percentage of US small businesses use AI in 2027?',
       a: 'It depends on what you count. 17.7% of US small businesses were paying for AI services in December 2025, per JPMorgan Chase Institute payment data. The US Census Bureau found 17% to 20% of businesses used AI from December 2025 to May 2026, and the Federal Reserve puts it at about 18% of firms at the end of 2025. Surveys that count any use, even once, go higher: Thryv found 55% in 2025.',
     },
     {

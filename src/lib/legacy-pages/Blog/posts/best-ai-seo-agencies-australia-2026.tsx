@@ -289,7 +289,7 @@ const FAQS: FAQItem[] = [
 export const post: BlogPost = {
   id: '793',
   slug: 'best-ai-seo-agencies-australia-2026',
-  title: 'Best AI SEO Agencies in Australia (2026): 10 Compared, Plus Us',
+  title: 'Best AI SEO Agencies in Australia (2027): 10 Compared, Plus Us',
   excerpt:
     'Ten Australian agencies that help businesses show up in ChatGPT and Google AI Overviews, checked on their own websites on 21 October 2026: where each is based, which AI engines it covers, what it publishes about price and who it suits. Eight more get a short entry. FactoryJet wrote this list and lists itself first.',
   category: 'Emerging Tech',
@@ -302,7 +302,7 @@ export const post: BlogPost = {
   imageAlt:
     'Over the shoulder of a Brisbane cafe owner in a charcoal apron reading an AI chat answer on his laptop at the counter after closing, holding an orange mug',
   meta: {
-    title: 'Best AI SEO Agencies in Australia 2026: 10 Compared',
+    title: 'Best AI SEO Agencies in Australia 2027: 10 Compared',
     description:
       'Australian AI SEO and GEO agencies compared: where each is based, which AI engines it tracks, published prices and who it suits. Every fact checked 21 Oct 2026.',
   },
@@ -325,7 +325,7 @@ export const post: BlogPost = {
               '@type': 'WebPage',
               '@id': PAGE_URL,
               url: PAGE_URL,
-              name: 'Best AI SEO Agencies in Australia (2026): 10 Compared, Plus Us',
+              name: 'Best AI SEO Agencies in Australia (2027): 10 Compared, Plus Us',
               description:
                 'Australian AI SEO and GEO agencies compared: where each is based, which AI engines it tracks, published prices and who it suits. Every fact checked 21 Oct 2026.',
               inLanguage: 'en-AU',
@@ -342,7 +342,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'AI SEO agencies in Australia compared (2026)',
+              name: 'AI SEO agencies in Australia compared (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((f, i) => ({

@@ -6,7 +6,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 const SLUG = 'best-ai-agent-companies-healthcare-practices-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const IMG = `/images/blog/${SLUG}`;
-const TITLE = 'Companies That Build AI Agents for Healthcare Practices (2026): 13 Compared, Including Us';
+const TITLE = 'Companies That Build AI Agents for Healthcare Practices (2027): 13 Compared, Including Us';
 const META_DESCRIPTION =
   'Compare 13 healthcare AI agent companies for US practices: front desk and phone agents, scribes and custom builders. EHRs, BAA terms and published prices.';
 
@@ -391,7 +391,7 @@ export const post: BlogPost = {
   imageAlt:
     'A receptionist in teal scrubs and a black headset works at the front desk of a bright medical practice, looking at a monitor with coloured calendar blocks',
   meta: {
-    title: 'Healthcare AI Agent Companies 2026: 13 Compared',
+    title: 'Healthcare AI Agent Companies 2027: 13 Compared',
     description: META_DESCRIPTION,
   },
   keyTakeaways: [
@@ -426,7 +426,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'Healthcare AI agent companies for US practices compared (2026)',
+              name: 'Healthcare AI agent companies for US practices compared (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((f, i) => ({

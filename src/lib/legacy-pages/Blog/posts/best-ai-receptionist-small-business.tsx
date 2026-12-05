@@ -41,7 +41,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '436',
   slug: 'best-ai-receptionist-small-business',
-  title: 'Best AI Voice Agents and AI Receptionists for Business Phone Calls in 2026: Prices and the Companies That Build Them',
+  title: 'Best AI Voice Agents and AI Receptionists for Business Phone Calls in 2027: Prices and the Companies That Build Them',
   excerpt:
     'The best AI voice agent for answering business phone calls depends on who sets it up. For a small business that wants calls answered this week, Goodcall and RingCentral AI Receptionist are ready-made. For a team with a developer, Retell AI, Vapi and Bland AI are the platforms to build on. For a large contact center, PolyAI, NiCE Cognigy and Parloa sell enterprise platforms. Every price here was read on the vendor\'s own page on 11 October 2026 and checked again on 29 November 2026.',
   category: 'Emerging Tech',
@@ -53,9 +53,9 @@ export const post: BlogPost = {
   imageAlt:
     'A small business owner takes a call on a mobile phone beside a desk phone in a bright workshop.',
   meta: {
-    title: 'Best AI Voice Agent or AI Receptionist for Business (2026)',
+    title: 'Best AI Voice Agent or AI Receptionist for Business (2027)',
     description:
-      'Best AI voice agents for business calls in 2026, by company size, with vendor prices checked 29 Nov 2026, HIPAA and BAA notes, and the firms that build them.',
+      'Best AI voice agents for business calls in 2027, by company size, with vendor prices checked 29 Nov 2026, HIPAA and BAA notes, and the firms that build them.',
   },
   keyTakeaways: [
     'There is no single best AI voice agent for business phone calls. Three kinds of product share the name: ready-made products you set up yourself (Goodcall, RingCentral AI Receptionist), platforms a developer builds on (Retell AI, Vapi, Bland AI) and live receptionist services (Ruby, Smith.ai).',
@@ -135,8 +135,8 @@ export const post: BlogPost = {
       <p className="mb-4">PolyAI, NiCE Cognigy and Parloa also sell enterprise platforms. Their entries are in the companies section further down.</p>
 
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">Which AI voice agent fits your company size in 2026</h2>
-      <p className="mb-4">The right pick depends mostly on company size and on who will set it up. The products are the same ones covered below. Prices are each vendor&apos;s list price, checked on 29 November 2026. The full cost breakdown, with build ranges for each size, is in our <a href="/blog/ai-voice-agents-vs-human-answering-services-cost-comparison-2026" className="text-orange-600 underline">AI voice agent cost guide for 2026</a>.</p>
+      <h2 className="text-2xl font-bold mt-8 mb-4">Which AI voice agent fits your company size in 2027</h2>
+      <p className="mb-4">The right pick depends mostly on company size and on who will set it up. The products are the same ones covered below. Prices are each vendor&apos;s list price, checked on 29 November 2026. The full cost breakdown, with build ranges for each size, is in our <a href="/blog/ai-voice-agents-vs-human-answering-services-cost-comparison-2026" className="text-orange-600 underline">AI voice agent cost guide for 2027</a>.</p>
       <div className="overflow-x-auto mb-6">
         <table className="w-full text-sm border-collapse">
           <thead>

@@ -762,7 +762,7 @@ export default function SeoHubPage() {
           variant="dark"
           eyebrow="READY TO START"
           headline="Ready to Rank on Google and Get Named by AI?"
-          sub="Google search is changing faster than it has in years. The businesses that win in 2026 are the ones getting ready for AI answers and local searches now, while their rivals are still buying links. Start with a free check, and we will show you exactly where you stand and what the first 90 days look like."
+          sub="Google search is changing faster than it has in years. The businesses that win in 2027 are the ones getting ready for AI answers and local searches now, while their rivals are still buying links. Start with a free check, and we will show you exactly where you stand and what the first 90 days look like."
           primaryCta={{ label: 'Book a Strategy Call', modal: true, region: 'in' }}
           secondaryCta={{ label: 'See Our Work', href: '/portfolio' }}
           objectionHandler="No long contracts. You keep everything we build. Reports you'll actually read in five minutes."

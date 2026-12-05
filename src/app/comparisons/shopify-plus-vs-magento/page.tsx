@@ -12,7 +12,7 @@ import '@/components/v2/PlatformPage.css';
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
 const IMG = '/images/us/marketplace';
 const PAGE_MODIFIED = '2026-10-22';
-const PAGE_TITLE = 'Shopify Plus vs Magento 2: Cost, Support and Fit (2026)';
+const PAGE_TITLE = 'Shopify Plus vs Magento 2: Cost, Support and Fit (2027)';
 const PAGE_DESCRIPTION =
   'Shopify Plus vs Magento 2 and Adobe Commerce: list prices, gateway fees, Adobe support deadlines, B2B and variant limits. Sources checked 22 Oct 2026.';
 
@@ -109,7 +109,7 @@ const FAQ_ITEMS = [
   // Support & Upgrades
   {
     category: 'maintenance',
-    question: 'Is Magento 2 still supported in 2026?',
+    question: 'Is Magento 2 still supported in 2027?',
     answer:
       'Yes. Adobe released Adobe Commerce 2.4.9 on May 12, 2026, with standard support until May 31, 2029. Adobe gives each version three years of standard support from its release date. Older lines are closing: 2.4.6 standard support ended August 11, 2026, and 2.4.4 extended support ended April 14, 2026. Magento 2 itself is current software. Stores stuck on old 2.4.x lines are the ones at risk.',
   },
@@ -139,7 +139,7 @@ const FAQ_ITEMS = [
   },
   {
     category: 'maintenance',
-    question: 'Do people still use Magento in 2026?',
+    question: 'Do people still use Magento in 2027?',
     answer:
       'Yes. Adobe still ships releases and runs Adobe Commerce on Cloud, and the open-source edition is maintained on GitHub. Many merchants with heavy B2B rules or custom PHP stay put. The pressure on them comes from version deadlines, not from the software going away. Check which 2.4.x line you run and find its end date in Adobe’s lifecycle table before planning anything.',
   },

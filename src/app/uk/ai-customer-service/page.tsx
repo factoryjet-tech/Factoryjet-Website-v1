@@ -804,7 +804,7 @@ export default function AiCustomerServiceUKPage() {
             <p className="mt-8" style={{ maxWidth: 760 }}>
               If you have not yet decided that customer service is the right first project for AI, start with our{' '}
               <a href="/uk/ai-consulting">AI consultancy for UK businesses</a>. To compare firms, read{' '}
-              <a href="/blog/best-ai-automation-agencies-uk-2026">the best AI automation agencies in the UK (2026)</a>.
+              <a href="/blog/best-ai-automation-agencies-uk-2026">the best AI automation agencies in the UK (2027)</a>.
               For AI built into your CRM, ERP or shop, see{' '}
               <a href="/uk/ai-development">UK AI development</a>.
             </p>

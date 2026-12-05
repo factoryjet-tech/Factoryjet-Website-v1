@@ -484,7 +484,7 @@ export default function HeadlessShopifyPage() {
                 EXECUTIVE BRIEF.
               </span>
               <h2 className="pp-section-title" style={{ fontSize: '2.25rem', marginTop: '0.75rem' }}>
-                Why Enterprise DTC Brands Decouple Shopify in 2026.
+                Why Enterprise DTC Brands Decouple Shopify in 2027.
               </h2>
             </div>
 

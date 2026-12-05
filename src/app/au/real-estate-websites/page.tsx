@@ -101,7 +101,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     answer: 'Real estate SEO means making your agency website show up on Google when local people search for things like “real estate agent Paddington” or “sell my house Geelong”. It covers suburb pages, agent profiles, Google Business Profile, reviews, site speed and structured data. The goal is appraisal requests from vendors, not just traffic.' },
   { category: 'seo', question: 'How to do SEO for real estate?',
     answer: 'Pick the suburbs where you want listings and build one genuinely useful page for each, with recent sales and local detail. Give every agent a full profile. Keep Google Business Profile complete and ask every happy vendor for a review. Make the site fast, add structured data, and publish short market updates linked to the suburb pages.' },
-  { category: 'seo', question: 'Is SEO still worth it for real estate agents in 2026?',
+  { category: 'seo', question: 'Is SEO still worth it for real estate agents in 2027?',
     answer: 'Yes, if you aim it at vendors. Buyers mostly start on the portals, so ranking for “houses for sale” is not the point. People planning to sell search for agents, appraisals and suburb prices, and more of them now ask AI assistants too. Those searches are local, fairly low competition and close to a decision.' },
   { category: 'seo', question: 'How much does SEO typically cost in Australia?',
     answer: 'It depends on how many suburbs or offices you want to rank for, how competitive they are, the state of your site and how much content is needed. One agent in one area is a small engagement; a multi-office group is larger. Our SEO cost guide for Australia lists typical market ranges with sources and GST treatment.',

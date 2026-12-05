@@ -2,7 +2,7 @@ import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
 
 /*
- * AI MVP development cost (2026), US first, with UK and Australia figures. Written 18 Oct 2026 (brief 1, key mvp).
+ * AI MVP development cost (2027), US first, with UK and Australia figures. Written 18 Oct 2026 (brief 1, key mvp).
  * Target terms (DataForSEO Google Ads, 18 Oct 2026): ai mvp development US 480 KD 0 ($31.99 CPC), ai mvp 210,
  * mvp ai 140 (UK 30), mvp development cost 140 (UK 20), ai app development cost 140, what is mvp in ai 50,
  * mvp in ai 50, mvp app development cost 40, mvp ai meaning 40, what is an mvp in ai 20, ai mvp builder 20,
@@ -68,7 +68,7 @@ function Table({ head, rows }: { head: string[]; rows: React.ReactNode[][] }) {
 
 const faqs: FAQItem[] = [
   {
-    q: 'How much does it cost to build an AI MVP in 2026?',
+    q: 'How much does it cost to build an AI MVP in 2027?',
     a: "Published 2026 estimates put a first AI product at roughly $5,000 to $50,000 for a lean build and $60,000 to $150,000 or more once it needs logins, several data sources, audit logs and security review. Groovy Web says $5,000 to $50,000 or more, Fitworks says $10,000 to $150,000 or more, and SFAI Labs starts at $15,000. Scope moves the price more than the AI model does. These are market ranges read on 18 October 2026, not FactoryJet prices.",
   },
   {
@@ -176,7 +176,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '782',
   slug: 'ai-mvp-development-cost-2026',
-  title: 'How Much Does an AI MVP Cost to Build in 2026?',
+  title: 'How Much Does an AI MVP Cost to Build in 2027?',
   excerpt:
     'AI MVP development cost in 2026 from six published estimates side by side, why their tiers disagree, US, UK and Australian figures, the seven things that set your price, which AI model fits an MVP, four ways to build it and six checks for hiring the builder.',
   category: 'Emerging Tech',
@@ -188,12 +188,12 @@ export const post: BlogPost = {
   imageAlt:
     'In a bright co-working space, a founder in a grey hoodie holds a tablet showing a simple chat app prototype of grey and orange message bubbles while her co-founder in a navy t-shirt points at it, a whiteboard flow sketch behind them.',
   meta: {
-    title: 'AI MVP Development Cost in 2026: US, UK and Australia',
+    title: 'AI MVP Development Cost in 2027: US, UK and Australia',
     description:
       'What an AI MVP costs to build in 2026, by scope, from six named sources, with UK and Australian figures and what decides where you land.',
   },
   keyTakeaways: [
-    'Groovy Web puts an AI MVP at $5,000 to $50,000 or more in 2026: $5,000 to $12,000 for a prototype, $12,000 to $30,000 for a lean MVP and $30,000 to $50,000 or more for a production-ready one (read 18 October 2026).',
+    'Groovy Web puts an AI MVP at $5,000 to $50,000 or more in 2027: $5,000 to $12,000 for a prototype, $12,000 to $30,000 for a lean MVP and $30,000 to $50,000 or more for a production-ready one (read 18 October 2026).',
     'Fitworks gives higher tiers for the same names: $10,000 to $25,000 for a validation prototype, $25,000 to $60,000 for a focused AI MVP and $60,000 to $150,000 or more for an advanced one (published 22 July 2026).',
     'SFAI Labs starts its basic tier at $15,000 to $40,000 and says most projects land in its moderate tier of $40,000 to $120,000, built in 8 to 14 weeks (read 18 October 2026).',
     'The sources disagree because they price different scopes: number of data sources, user accounts and roles, payments, a human approval step, and audit logs with a security review.',
@@ -208,7 +208,7 @@ export const post: BlogPost = {
       <div className="bg-white border-2 border-[#E5DFD7] rounded-xl p-6 sm:p-8 mb-10">
         <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-3">The short answer</p>
         <p className="text-lg leading-relaxed mb-0">
-          An <strong>AI MVP</strong> typically costs <strong>$5,000 to $50,000</strong> to build in 2026 for a lean,
+          An <strong>AI MVP</strong> typically costs <strong>$5,000 to $50,000</strong> to build in 2027 for a lean,
           one-job product, and <strong>$60,000 to $150,000 or more</strong> once it needs logins, several data sources,
           audit logs and a security review, going by published 2026 ranges from Groovy Web, Fitworks and SFAI Labs.
           Scope moves the price far more than the AI model does.
@@ -246,7 +246,7 @@ export const post: BlogPost = {
         honest figure comes from a quote scoped to you.
       </p>
 
-      <h2 id="at-a-glance">AI MVP cost at a glance (2026)</h2>
+      <h2 id="at-a-glance">AI MVP cost at a glance (2027)</h2>
       <p>
         Three of the most cited 2026 guides use near-identical tier names. Their prices do not line up. Here they
         are as each firm published them, read on 18 October 2026.
@@ -534,7 +534,7 @@ export const post: BlogPost = {
 
       <h2 id="which-ai">Which AI is best for an MVP?</h2>
       <p>
-        For most AI MVPs in 2026 the answer is a hosted model from one of the big three, called through its API (the
+        For most AI MVPs in 2027 the answer is a hosted model from one of the big three, called through its API (the
         connection your code uses to send a request and get an answer back). Which one depends on your job, and the
         only reliable way to choose is to run your own 30 to 50 real examples through two of them and compare. Each
         vendor publishes its own starting advice, re-checked on 29 November 2026:
@@ -586,7 +586,7 @@ export const post: BlogPost = {
         </a>
       </div>
 
-      <h2 id="uk-australia">AI MVP cost in the UK and Australia (2026)</h2>
+      <h2 id="uk-australia">AI MVP cost in the UK and Australia (2027)</h2>
       <p>
         None of the six guides above publishes separate UK or Australian figures, so we converted the Fitworks tiers,
         the middle of the three US sources, at the{' '}
@@ -622,7 +622,7 @@ export const post: BlogPost = {
 
       <h2 id="four-routes">Four routes to build an AI MVP, and who each suits</h2>
       <p>
-        Bitsens makes the point that in 2026 the route you pick decides the cost more than the feature list. Here
+        Bitsens makes the point that in 2027 the route you pick decides the cost more than the feature list. Here
         are the four routes, with the rates and ranges each source publishes.
       </p>
       <Table
@@ -866,7 +866,7 @@ export const post: BlogPost = {
           <li><a href="/blog/ai-agent-development-contract-checklist-2026">AI agent development contract checklist</a>: 14 clauses on data, ownership and support.</li>
           <li><a href="/blog/why-ai-agent-projects-fail-2026">Why AI agent projects fail</a>: what the research found and how to avoid it.</li>
           <li><a href="/blog/copilot-studio-vs-custom-ai-agents-2026">Copilot Studio vs a custom AI agent</a>: pricing and when each wins.</li>
-          <li><a href="/blog/enterprise-ai-agent-cost-2026">Enterprise AI agent cost in 2026</a>: build ranges and what drives them.</li>
+          <li><a href="/blog/enterprise-ai-agent-cost-2026">Enterprise AI agent cost in 2027</a>: build ranges and what drives them.</li>
         </ul>
       </div>
 

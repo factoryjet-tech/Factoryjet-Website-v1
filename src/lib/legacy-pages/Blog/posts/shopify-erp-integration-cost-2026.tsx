@@ -32,7 +32,7 @@ const EXT = { target: '_blank', rel: 'noopener noreferrer', className: LINK_CLAS
 export const post: BlogPost = {
   id: '849',
   slug: 'shopify-erp-integration-cost-2026',
-  title: 'Shopify ERP Integration Cost in 2026: NetSuite, SAP Business One, Business Central and More',
+  title: 'Shopify ERP Integration Cost in 2027: NetSuite, SAP Business One, Business Central and More',
   excerpt:
     'Connecting Shopify to an ERP costs a few thousand dollars a year for a pre-built app, $15,000 to $80,000 up front plus a monthly fee for an iPaaS platform such as Celigo or Boomi, and $10,000 to $150,000 for custom middleware. This guide splits setup, yearly licence and support costs for NetSuite, SAP Business One, Business Central, Acumatica, Odoo and QuickBooks Enterprise, with a named source for every number.',
   category: 'E-Commerce Development',
@@ -41,9 +41,9 @@ export const post: BlogPost = {
   dateModified: 'November 16, 2026',
   readTime: '17 min read',
   imageUrl: '/og-default.png',
-  imageAlt: 'Shopify ERP integration cost guide for 2026',
+  imageAlt: 'Shopify ERP integration cost guide for 2027',
   meta: {
-    title: 'Shopify ERP Integration Cost 2026: NetSuite, SAP B1, BC',
+    title: 'Shopify ERP Integration Cost 2027: NetSuite, SAP B1, BC',
     description:
       'What it costs to connect Shopify to NetSuite, SAP Business One, Business Central, Acumatica, Odoo or QuickBooks: app, iPaaS and custom ranges, each sourced.',
   },

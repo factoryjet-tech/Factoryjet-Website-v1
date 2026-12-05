@@ -4,7 +4,7 @@ import type { BlogPost } from '../data.types';
 const faqs = [
   {
     q: 'What does SEO stand for?',
-    a: 'Search engine optimization. It means making a page findable, understandable and trustworthy enough that a search engine shows it to someone who typed a relevant question. In 2026 "search engine" includes AI Overviews and chatbots, which draw on the same index Google uses for the blue links.',
+    a: 'Search engine optimization. It means making a page findable, understandable and trustworthy enough that a search engine shows it to someone who typed a relevant question. In 2027 "search engine" includes AI Overviews and chatbots, which draw on the same index Google uses for the blue links.',
   },
   {
     q: 'What is SEO in simple terms?',
@@ -71,7 +71,7 @@ const faqs = [
     a: 'Local SEO targets searches with geographic intent: "near me", a city name, or an implied location. You need it if you have an office, a warehouse, or a service area you genuinely cover. A fully remote ecommerce brand with no local intent should skip it and put the hours into product and category pages.',
   },
   {
-    q: 'Do keywords still matter in 2026?',
+    q: 'Do keywords still matter in 2027?',
     a: 'Yes, as intent rather than as strings to repeat. Search engines match meaning, so stuffing an exact phrase does nothing. What matters is choosing one query per page, using its natural phrasing in the title and first paragraph, and not splitting one intent across three near-duplicate URLs.',
   },
   {
@@ -114,7 +114,7 @@ export const post: BlogPost = {
   imageAlt:
     'A desk with a laptop showing search results beside a printed agency proposal, representing a business owner deciding what SEO actually buys',
   meta: {
-    title: 'What Is SEO? A Plain Explanation for Business Owners (2026)',
+    title: 'What Is SEO? A Plain Explanation for Business Owners (2027)',
     description:
       'What SEO is, in plain terms: three jobs on one page, what it costs, how long it takes, and the four numbers that tell you whether yours is working.',
   },
@@ -220,7 +220,7 @@ export const post: BlogPost = {
         "search engine" meant a page of ten blue links.
       </p>
       <p>
-        In 2026 the same query returns an AI Overview above the links, a People Also Ask box, a Map
+        In 2027 the same query returns an AI Overview above the links, a People Also Ask box, a Map
         Pack if there is local intent, and increasingly never returns to Google at all, because the
         person asked ChatGPT, Gemini, Claude or Perplexity instead.
       </p>

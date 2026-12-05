@@ -25,7 +25,7 @@ const TITLE = 'AI Automation Agency Australia | AI Agents | FactoryJet';
    "ai agency australia" and stays inside the first screen. */
 const H1 = 'AI Automation Agency Australia: AI Agents Built Into Your Tools';
 /* Build-only market ranges, fetched and read 21 Oct 2026. Flowtivity, "How Much Does an AI Agent Cost
-   in 2026? Australian Pricing Guide" (5 March 2026): "Customer service automation $10,000 - $25,000",
+   in 2027? Australian Pricing Guide" (5 March 2026): "Customer service automation $10,000 - $25,000",
    "Multi-system workflow automation $20,000 - $50,000+", "Full implementation ($15,000 to $50,000+)".
    Web Video Digital (August 2026): "between AUD 15,000 and AUD 150,000", most small-to-medium projects
    "AUD 30,000 to AUD 80,000". Never add running, retainer or model-usage figures (Bhavesh, 11 Oct 2026). */

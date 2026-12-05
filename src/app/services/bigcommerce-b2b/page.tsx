@@ -409,7 +409,7 @@ export default function BigCommerceB2BPage() {
                 <p className="pp-lead" style={{ marginTop: '14px' }}>
                   Ask every agency on your shortlist these eight questions. Ask us too. For a list of firms that build on
                   B2B Edition, see{' '}
-                  <a href="/blog/best-bigcommerce-agencies-2026" style={LINK}>the best BigCommerce agencies in 2026</a>.
+                  <a href="/blog/best-bigcommerce-agencies-2026" style={LINK}>the best BigCommerce agencies in 2027</a>.
                 </p>
               </div>
               <ol style={{ listStyleType: 'decimal', paddingLeft: '1.4rem', display: 'grid', gap: '12px', color: 'var(--pp-body)', fontSize: '16px', lineHeight: 1.55 }}>

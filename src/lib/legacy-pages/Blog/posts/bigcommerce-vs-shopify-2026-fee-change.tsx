@@ -14,7 +14,7 @@ export const post: BlogPost = {
   imageUrl: '/blog-images/bigcommerce-vs-shopify-2026-fee-change.webp',
   imageAlt: 'BigCommerce vs Shopify pricing comparison after June 2026 fee change',
   meta: {
-    title: 'BigCommerce vs Shopify 2026 Fee Change | FactoryJet',
+    title: 'BigCommerce vs Shopify 2027 Fee Change | FactoryJet',
     description:
       'BigCommerce changed its pricing on June 1, 2026: new Open Payment Provider fees and lower GMV caps. The full cost math for US small businesses choosing one.',
   },
@@ -88,7 +88,7 @@ export const post: BlogPost = {
       a: "No. Performance plan merchants operating under contracted terms are explicitly exempt from the Open Payment Provider fee, per BigCommerce's official announcement.",
     },
     {
-      q: 'Are Shopify and BigCommerce priced the same in 2026?',
+      q: 'Are Shopify and BigCommerce priced the same in 2027?',
       a: 'The base monthly prices are identical at equivalent tiers ($29/$79/$299 billed annually, or $39/$105/$399 billed monthly). The differences are in GMV caps, payment provider flexibility, and fee structures on third-party processors.',
     },
     {
@@ -247,7 +247,7 @@ export const post: BlogPost = {
       <hr className="my-8 border-gray-200" />
 
       <h2 className="text-2xl font-bold mt-8 mb-4">
-        Side-by-Side Comparison: BigCommerce vs. Shopify in 2026
+        Side-by-Side Comparison: BigCommerce vs. Shopify in 2027
       </h2>
       <p className="mb-4">
         Here is how the platforms compare today, using verified pricing from{' '}

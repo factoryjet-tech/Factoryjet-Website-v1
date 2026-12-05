@@ -5,7 +5,7 @@ import type { BlogPost, FAQItem } from '../data.types';
 const SLUG = 'how-long-to-implement-an-ai-agent-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const IMG = `/images/blog/${SLUG}`;
-const TITLE = 'How Long Does It Take to Build an AI Agent? AI Agent Timelines From 11 Firms (2026)';
+const TITLE = 'How Long Does It Take to Build an AI Agent? AI Agent Timelines From 11 Firms (2027)';
 const META_TITLE = 'How Long Does It Take to Build an AI Agent? | FactoryJet';
 const META_DESCRIPTION =
   'How long does it take to build an AI agent? A pilot takes 2 to 6 weeks and a production agent 6 to 12, per 11 firms, with timelines by agent type and stage.';

@@ -326,7 +326,7 @@ const FAQ_ITEMS: {
     sources: [
       { href: SRC_FULMINOUS, label: 'Fulminous, AI agent development cost UK' },
       { href: SRC_LEVERX, label: 'LeverX, AI agent development cost UK' },
-      { href: '/blog/ai-cost-uk-2026', label: 'FactoryJet, AI cost in the UK (2026)' },
+      { href: '/blog/ai-cost-uk-2026', label: 'FactoryJet, AI cost in the UK (2027)' },
     ],
   },
   {
@@ -981,7 +981,7 @@ export default function AccountsPayableAutomationUKPage() {
                 or document triage as one of its examples, at £10,000 to £30,000 over 5 to 9 weeks, and a multi-step
                 agent with integrations at £30,000 to £80,000. Neither figure is a FactoryJet price. FactoryJet quotes
                 the build, and any support you choose, as fixed prices in writing after a short scoping call. Our guide to{' '}
-                <a href="/blog/ai-cost-uk-2026">AI cost in the UK (2026)</a> sets out the wider market.
+                <a href="/blog/ai-cost-uk-2026">AI cost in the UK (2027)</a> sets out the wider market.
               </p>
             </div>
             <p style={srcNote}>

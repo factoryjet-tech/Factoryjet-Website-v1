@@ -4,7 +4,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '455',
   slug: 'ai-agents-real-estate-construction-buyers-guide-2026',
-  title: 'AI Agents for Real Estate and Construction: What They Actually Do in 2026',
+  title: 'AI Agents for Real Estate and Construction: What They Actually Do in 2027',
   excerpt:
     'A plain-language, vendor-neutral guide to AI agents in real estate and construction. What they actually do, how to evaluate a vendor or tool, and an honest answer to the "will this replace me" question, for agents, brokers, GCs, and project managers.',
   category: 'Emerging Tech',
@@ -13,7 +13,7 @@ export const post: BlogPost = {
   readTime: '15 min read',
   imageUrl: '/blog-images/ai-agents-real-estate-construction-buyers-guide-2026.webp',
   meta: {
-    title: 'AI Agents for Real Estate and Construction (2026 Guide)',
+    title: 'AI Agents for Real Estate and Construction (2027 Guide)',
     description:
       'A vendor-neutral guide to AI agents in real estate and construction: what they do, how to evaluate a vendor or tool, and an honest answer on job security.',
   },

@@ -129,7 +129,7 @@ export const post: BlogPost = {
   readTime: '11 min read',
   imageUrl: '/blog-images/how-to-show-up-in-google-ai-overviews-small-business.webp',
   meta: {
-    title: 'Show Up in Google AI Overviews: Small Business Guide 2026',
+    title: 'Show Up in Google AI Overviews: Small Business Guide 2027',
     description:
       "Google says AI Overviews need no special schema or llms.txt. A 10-step small business checklist built on Google's own guides, checked 22 Oct 2026.",
   },

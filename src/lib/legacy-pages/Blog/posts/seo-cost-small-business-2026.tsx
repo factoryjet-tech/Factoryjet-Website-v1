@@ -25,7 +25,7 @@ const faqs = [
       a: 'Most US small businesses pay $1,500 to $3,500 a month, the band WebFX gives for small businesses on its 2026 pricing page. Ahrefs polled 439 SEO providers and found an average of $2,917 a month, and $1,557 for local SEO. Backlinko surveyed 300+ SEO professionals and found $1,001 to $2,500 the most common monthly band. Single-city service firms usually sit near the low end.',
     },
     {
-      q: 'How much should a small business budget for SEO in 2026?',
+      q: 'How much should a small business budget for SEO in 2027?',
       a: 'Start from the published bands and adjust for competition. WebFX puts startups and micro businesses at $500 to $1,500 a month and small businesses at $1,500 to $3,500. If you sell in one city with few rivals, the lower band can work. If you compete regionally, or in law, healthcare or ecommerce, budget for the upper band and plan to keep it running for at least a year before judging results.',
     },
     {
@@ -97,7 +97,7 @@ const faqs = [
       a: 'A freelancer is usually cheapest per hour; Backlinko found $50 to $100 the most common tier. Agencies cost more, with Clutch reporting $100 to $149 an hour for most firms, but give you several specialists and cover when someone is away. In-house staff cost a salary near the $78,760 BLS median plus tools. Pick based on how many skills you need running at once.',
     },
     {
-      q: 'How much does GEO or AI SEO cost in 2026?',
+      q: 'How much does GEO or AI SEO cost in 2027?',
       a: 'WebFX’s October 2026 guide puts generative engine optimization at $1,500 to $5,000 a month for small businesses and $5,000 to $25,000+ for mid-sized ones, with hourly consulting at $50 to $300. Much of the work overlaps with good SEO, since Google says no special optimization is needed for AI Overviews. Ask what a separate AI fee buys beyond your existing retainer.',
     },
     {
@@ -121,7 +121,7 @@ const faqs = [
 export const post: BlogPost = {
   id: '217',
   slug: 'seo-cost-small-business-2026',
-  title: 'How Much Does SEO Cost for a Small Business in 2026?',
+  title: 'How Much Does SEO Cost for a Small Business in 2027?',
   excerpt:
     'Most US small businesses pay $1,500 to $3,500 a month for SEO (WebFX), and Ahrefs’ poll of 439 providers puts the average at $2,917. Monthly, hourly, audit, local and AI SEO prices from six pricing studies, checked 22 Oct 2026.',
   category: 'Emerging Tech',
@@ -131,7 +131,7 @@ export const post: BlogPost = {
   readTime: '12 min read',
   imageUrl: '/blog-images/seo-cost-small-business-2026.webp',
   meta: {
-    title: 'SEO Cost for Small Business 2026: Monthly Prices Compared',
+    title: 'SEO Cost for Small Business 2027: Monthly Prices Compared',
     description:
       'Small business SEO costs $1,500 to $3,500 a month (WebFX); Ahrefs puts the average at $2,917. Hourly, audit, local and AI SEO prices, checked 22 Oct 2026.',
   },
@@ -249,9 +249,9 @@ export const post: BlogPost = {
       </p>
       <p className="text-sm text-gray-700 mb-6">
         Want to know how long each budget takes to show results? Read our{' '}
-        <a href="/blog/how-long-does-seo-take-2026-month-by-month-timeline" className="text-orange-600 hover:underline font-medium">month-by-month SEO timeline for 2026</a>.
+        <a href="/blog/how-long-does-seo-take-2026-month-by-month-timeline" className="text-orange-600 hover:underline font-medium">month-by-month SEO timeline for 2027</a>.
         Before starting a retainer, consider whether you need a professional review first: see{' '}
-        <a href="/blog/seo-audit-cost-2026" className="text-orange-600 hover:underline font-medium">how much an SEO audit costs in 2026</a>.
+        <a href="/blog/seo-audit-cost-2026" className="text-orange-600 hover:underline font-medium">how much an SEO audit costs in 2027</a>.
       </p>
 
       {/* Section 2 */}

@@ -972,7 +972,7 @@ export default function AiAgentDevelopmentSections() {
           <div className="wrap">
             <div className="eyebrow">References</div>
             <div className="refs">
-              <a href="/blog/what-is-an-ai-agent-cost-2026">AI agent development cost in 2026: build, run or rent</a>
+              <a href="/blog/what-is-an-ai-agent-cost-2026">AI agent development cost in 2027: build, run or rent</a>
               <a href="/blog/ai-agent-build-vs-buy-2026">Build or buy an AI agent? An honest decision guide</a>
               <a href="/blog/enterprise-ai-agents-mid-sized-companies-buy-or-build-2026">Enterprise AI agents for mid-sized companies: what to buy, what to build</a>
               <a href="/blog/ai-customer-support-agent-architecture-guide">AI customer support agent architecture: Zendesk, Intercom and Gorgias</a>

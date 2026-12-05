@@ -111,7 +111,7 @@ const faqs: FAQItem[] = [
     a: "Nobody knows, and anyone giving you a date is guessing. What the evidence currently supports: as of the most recent independent testing, general design generation still produces generic layouts with weak hierarchy, and developer trust in AI output is falling rather than rising. Positive sentiment among developers dropped from over 70% in 2023 and 2024 to 60% in 2025 even as usage climbed to 84%. A tool becoming ubiquitous and a tool becoming trusted are not the same event.",
   },
   {
-    q: 'Should I learn web design in 2026?',
+    q: 'Should I learn web design in 2027?',
     a: "Yes, if you learn the durable half of it. Learn typography, visual hierarchy, accessibility, how a business actually makes money, and how to interview a customer without leading them. Treat the specific tools as disposable, because they are. The people genuinely struggling right now are the ones whose entire value was speed of production, and speed of production is the one thing machines became very good at.",
   },
   {
@@ -123,7 +123,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '414',
   slug: 'will-ai-replace-web-designers',
-  title: 'Will AI Replace Web Designers? An Honest 2026 Answer',
+  title: 'Will AI Replace Web Designers? An Honest 2027 Answer',
   excerpt:
     'We are an AI-native agency, so we have every reason to overhype this. Here is the honest version instead: exactly what AI does well in web design right now, the six things it reliably fails at, and what that means if you are hiring a designer or working as one.',
   category: 'Web Design & Strategy',
@@ -134,7 +134,7 @@ export const post: BlogPost = {
   imageAlt:
     'A web design and development team working together at desks in a bright studio, reviewing code and layouts on screen',
   meta: {
-    title: 'Will AI Replace Web Designers? An Honest 2026 Answer',
+    title: 'Will AI Replace Web Designers? An Honest 2027 Answer',
     description:
       'An AI-native agency answers honestly: what AI does well in web design, the six things it fails at, and what the job becomes, with 28 buyer questions answered.',
   },
@@ -158,7 +158,7 @@ export const post: BlogPost = {
               '@type': 'WebPage',
               '@id': 'https://factoryjet.com/blog/will-ai-replace-web-designers#webpage',
               url: 'https://factoryjet.com/blog/will-ai-replace-web-designers',
-              name: 'Will AI Replace Web Designers? An Honest 2026 Answer',
+              name: 'Will AI Replace Web Designers? An Honest 2027 Answer',
               description:
                 'An AI-native agency answers honestly: what AI genuinely does well in web design, the six things it reliably fails at, and what the job turns into.',
               inLanguage: 'en-US',
@@ -355,7 +355,7 @@ export const post: BlogPost = {
           <thead className="bg-gray-800 text-white">
             <tr>
               <th className="p-3 border text-left">Part of the job</th>
-              <th className="p-3 border text-left">AI in 2026</th>
+              <th className="p-3 border text-left">AI in 2027</th>
               <th className="p-3 border text-left">Still needs a human</th>
             </tr>
           </thead>

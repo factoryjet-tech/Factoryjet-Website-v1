@@ -218,7 +218,7 @@ const FAQS: FAQItem[] = [
 export const post: BlogPost = {
   id: '859',
   slug: 'top-ai-development-companies-india',
-  title: 'Top AI Development Companies India 2026: 8 Compared',
+  title: 'Top AI Development Companies India 2027: 8 Compared',
   excerpt:
     'Eight firms with custom AI, generative AI or machine learning work on their own sites, each opened on 24 November 2026. A profile for each, a comparison table and seven questions to put to every one. The author is on the list too.',
   category: 'Emerging Tech',
@@ -229,7 +229,7 @@ export const post: BlogPost = {
   imageUrl: '/blog-images/top-ai-development-companies-india.webp',
   imageAlt: 'Two developers working side by side at desks, one with code on a laptop screen',
   meta: {
-    title: 'Top AI Development Companies India 2026',
+    title: 'Top AI Development Companies India 2027',
     description:
       'Eight top AI development companies in India, read from their own sites on 24 November 2026, with a table, profiles and questions to ask.',
   },
@@ -262,7 +262,7 @@ export const post: BlogPost = {
               '@type': 'WebPage',
               '@id': PAGE_URL,
               url: PAGE_URL,
-              name: 'Top AI Development Companies India 2026: 8 Compared',
+              name: 'Top AI Development Companies India 2027: 8 Compared',
               description:
                 'Eight top AI development companies in India, read from their own sites on 24 November 2026, with a table, profiles and questions to ask.',
               inLanguage: 'en-IN',
@@ -279,7 +279,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'Top AI development companies in India compared (2026)',
+              name: 'Top AI development companies in India compared (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((a, i) => ({

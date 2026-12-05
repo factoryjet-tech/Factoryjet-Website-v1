@@ -4,7 +4,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '234',
   slug: 'generative-engine-optimization-guide',
-  title: "Generative Engine Optimization (GEO): The 2026 Guide",
+  title: "Generative Engine Optimization (GEO): The 2027 Guide",
   excerpt: "Generative engine optimization is how you get cited by ChatGPT, Google AI Overviews, Perplexity, and Gemini. A plain-English guide to what GEO is, how it differs from SEO, how AI engines choose sources, and a 7-step playbook to start.",
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
@@ -13,7 +13,7 @@ export const post: BlogPost = {
   imageUrl: '/blog-images/generative-engine-optimization-guide.webp',
   imageAlt: "Diagram of generative engine optimization showing how ChatGPT, Google AI Overviews, Perplexity and Gemini select and cite sources in 2026",
   meta: {
-    title: "Generative Engine Optimization (GEO): The 2026 Guide",
+    title: "Generative Engine Optimization (GEO): The 2027 Guide",
     description: "A plain-English guide to generative engine optimization: what GEO is, how it differs from SEO and AEO, how AI engines pick sources, and a 7-step SMB playbook.",
   },
   keyTakeaways: [
@@ -28,7 +28,7 @@ export const post: BlogPost = {
     { q: "What is the difference between GEO and SEO?", a: "SEO optimizes to rank a page in a list of links, while GEO optimizes to be quoted inside an AI-generated answer. GEO depends on the same crawlable, authoritative content as SEO but adds answer-first structure, original data, and third-party mentions." },
     { q: "What is the difference between GEO and AEO?", a: "GEO targets generative engines that compose answers, such as ChatGPT and Perplexity. AEO (answer engine optimization) targets any engine returning a direct answer, including Google AI Overviews and featured snippets. The underlying work overlaps almost completely." },
     { q: "Is GEO replacing SEO?", a: "No. GEO sits on top of SEO. AI engines pull from content that is crawlable, well structured, and trustworthy, which is exactly what good SEO produces. You do GEO in addition to SEO, not instead of it." },
-    { q: "Is SEO dead in 2026?", a: "No, SEO is not dead, but it has expanded. Buyers now split their questions between Google's links, Google AI Overviews, and AI assistants like ChatGPT, so the work now covers both ranking and getting cited." },
+    { q: "Is SEO dead in 2027?", a: "No, SEO is not dead, but it has expanded. Buyers now split their questions between Google's links, Google AI Overviews, and AI assistants like ChatGPT, so the work now covers both ranking and getting cited." },
     { q: "How do generative engines decide what to cite?", a: "Generative engines favor content that directly answers the question, is clearly formatted, contains original data or specifics, and comes from sources they already trust, including sites with strong brand mentions across the web such as Reddit and LinkedIn." },
     { q: "How do I start with GEO?", a: "Start by asking your buyers' real questions inside ChatGPT and Perplexity to see whether you appear. Then restructure your key pages to answer-first, add original data and FAQ schema, and earn mentions on third-party sites AI engines trust." },
     { q: "Does GEO require new content or can I optimize existing pages?", a: "Both work. You can win quick citations by restructuring existing high-intent pages to answer-first and adding original data, then create new content for questions you do not yet cover." },

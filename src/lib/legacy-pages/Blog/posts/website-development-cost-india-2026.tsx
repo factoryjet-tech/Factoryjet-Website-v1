@@ -4,7 +4,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '206',
   slug: 'website-development-cost-india-2026',
-  title: 'Website Development Cost in India 2026: Sourced Price Ranges by Type',
+  title: 'Website Development Cost in India 2027: Sourced Price Ranges by Type',
   excerpt:
     'Published 2026 guides put website prices in India anywhere from ₹5,000 for a basic site to ₹10,00,000+ for custom platforms. This guide shows each range with the source named, then covers GST, domain, hosting and the yearly costs after launch.',
   category: 'Web Design & Strategy',
@@ -15,7 +15,7 @@ export const post: BlogPost = {
   imageUrl: '/blog-images/website-development-cost-india-2026-hero.webp',
   isFeatured: false,
   meta: {
-    title: 'Website Development Cost in India 2026: Price Ranges',
+    title: 'Website Development Cost in India 2027: Price Ranges',
     description:
       'Sourced 2026 INR price ranges for business sites, WordPress, Shopify and custom builds in India, plus domain, hosting, GST and yearly costs.',
   },
@@ -30,7 +30,7 @@ export const post: BlogPost = {
   ],
   faqs: [
     {
-      q: 'How much does a website cost in India in 2026?',
+      q: 'How much does a website cost in India in 2027?',
       a: 'It depends on the type. Hostinger India\'s 2026 cost guide lists a basic or static website (1 to 5 pages) at ₹5,000 to ₹50,000, a small business website (5 to 15 pages) at ₹10,000 to ₹80,000, a professional business website (10 to 20 pages, custom design) at ₹80,000 to ₹1,50,000, ecommerce at ₹1,50,000 to ₹4,00,000+ and custom or enterprise builds at ₹2,50,000 to ₹10,00,000+. Hostinger notes these ranges reflect freelancer or agency pricing.',
     },
     {
@@ -136,7 +136,7 @@ export const post: BlogPost = {
 
       {/* ── Master Cost Table ──────────────────────────────────────────────── */}
       <h2 className="text-2xl font-bold mt-10 mb-4">
-        Website Cost in India by Type (2026)
+        Website Cost in India by Type (2027)
       </h2>
       <p className="mb-4 text-gray-700">
         This table reproduces the price table from Hostinger India&apos;s &ldquo;How much does a

@@ -118,7 +118,7 @@ export const post: BlogPost = {
   imageAlt:
     'A tidy desk with a laptop showing a fee breakdown spreadsheet, a calculator, a roll of packing tape and a small shipping box, no people in frame',
   meta: {
-    title: 'Amazon Seller Fees in 2026: The $100 Sale, Line by Line',
+    title: 'Amazon Seller Fees in 2027: The $100 Sale, Line by Line',
     description:
       'What Amazon takes from a $100 sale: the 2026 referral fee table by category, the plan fee, and the four costs nobody quotes you. Checked 25 Aug 2026.',
   },
@@ -580,7 +580,7 @@ export const post: BlogPost = {
       <h2 id="next">Where this goes next</h2>
       <p>
         If you are not selling on Amazon yet, start with{' '}
-        <a href="/blog/how-to-sell-on-amazon-2026">how to sell on Amazon in 2026</a> instead. This
+        <a href="/blog/how-to-sell-on-amazon-2026">how to sell on Amazon in 2027</a> instead. This
         post is about what you keep, not how to start. The equivalent guides for the other channels
         are{' '}
         <a href="/blog/how-to-sell-on-walmart-marketplace-2026">how to sell on Walmart Marketplace</a>{' '}

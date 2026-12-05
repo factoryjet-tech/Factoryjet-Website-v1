@@ -45,13 +45,13 @@ const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
 const REVIEWED_DATE = 'September 30, 2026';
 
 export const metadata: Metadata = {
-  title: 'How Much Does a Website Cost in 2026? | FactoryJet',
+  title: 'How Much Does a Website Cost in 2027? | FactoryJet',
   description:
-    'Most US small business websites cost $2,000 to $8,000 in 2026. Price ranges by type of site, what moves the number, and how to compare two quotes.',
+    'Most US small business websites cost $2,000 to $8,000 in 2027. Price ranges by type of site, what moves the number, and how to compare two quotes.',
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',
-    title: 'How Much Does a Website Cost in 2026? | FactoryJet',
+    title: 'How Much Does a Website Cost in 2027? | FactoryJet',
     description:
       'An honest guide to what drives the cost of a website build: page count, design depth, content readiness, integrations, platform choice, migration and upkeep.',
     url: 'https://factoryjet.com/website-cost',
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'How Much Does a Website Cost in 2026? | FactoryJet',
+    title: 'How Much Does a Website Cost in 2027? | FactoryJet',
     description: 'What drives the cost of a website: pages, design, content, integrations, platform, migration and upkeep.',
     images: ['https://factoryjet.com/og-default.png'],
   },
@@ -328,7 +328,7 @@ const FAQ_ITEMS = [
     category: 'basics',
     question: 'How much does a website cost?',
     answer:
-      'In the US in 2026, most custom small business websites land between $2,000 and $8,000. A DIY builder costs $0 upfront plus your time, and a fully custom US agency build runs $8,000 to $25,000. Complex builds with integrations start around $25,000. Where you land depends on six things: template count, design depth, content readiness, integrations, platform and upkeep. These are our estimates from US quotes; send us your scope and we will quote it in writing.',
+      'In the US in 2027, most custom small business websites land between $2,000 and $8,000. A DIY builder costs $0 upfront plus your time, and a fully custom US agency build runs $8,000 to $25,000. Complex builds with integrations start around $25,000. Where you land depends on six things: template count, design depth, content readiness, integrations, platform and upkeep. These are our estimates from US quotes; send us your scope and we will quote it in writing.',
   },
   {
     category: 'basics',
@@ -489,7 +489,7 @@ const webPageSchema = {
   '@type': 'WebPage',
   '@id': 'https://factoryjet.com/website-cost#webpage',
   url: 'https://factoryjet.com/website-cost',
-  name: 'How Much Does a Website Cost in 2026?',
+  name: 'How Much Does a Website Cost in 2027?',
   description:
     'What drives the cost of a website build: template count, design depth, content readiness, integrations, platform choice, migration and ongoing maintenance.',
   dateModified: PAGE_MODIFIED,
@@ -627,7 +627,7 @@ export default function WebsiteCostPage() {
               The short answer
             </h2>
             <p className="mt-5 max-w-[70ch] text-[19px] leading-[1.6] text-[#14110F]">
-              {'Most custom small business websites in the US cost $2,000 to $8,000 in 2026. Stores run $3,000 to $20,000, and complex builds with integrations start around $25,000. Six things decide where you land: how many templates you need, how custom the design is, whether your content and photos are ready, how many systems it has to connect to, which platform you build on, and who keeps it running after launch.'}
+              {'Most custom small business websites in the US cost $2,000 to $8,000 in 2027. Stores run $3,000 to $20,000, and complex builds with integrations start around $25,000. Six things decide where you land: how many templates you need, how custom the design is, whether your content and photos are ready, how many systems it has to connect to, which platform you build on, and who keeps it running after launch.'}
             </p>
             <p className="mt-5 max-w-[70ch] text-[16px] leading-relaxed text-[#46403B]">
               {'Everything below explains those six in plain language, then hands you a checklist you can use on any agency. If you want a real number, we scope it on a short call and quote it in writing before work starts. Start with '}

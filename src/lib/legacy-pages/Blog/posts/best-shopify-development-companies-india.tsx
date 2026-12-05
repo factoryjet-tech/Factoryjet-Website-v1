@@ -231,7 +231,7 @@ const FAQS: FAQItem[] = [
     a: 'No. Shopify’s India page offers a free 3-day trial and then ₹20 a month for the first 3 months. After that the monthly plan prices apply. A store that goes live is a paid plan.',
   },
   {
-    q: 'Is Shopify still worth it in 2026?',
+    q: 'Is Shopify still worth it in 2027?',
     a: 'In our view, for many shops that sell physical goods, yes, because the plan includes hosting and the checkout. It is a poorer fit where your product data is unusual or you want to own every layer. Weigh the monthly plan, app and payment fees against the time you save on servers and updates.',
   },
   {
@@ -299,7 +299,7 @@ const FAQS: FAQItem[] = [
 export const post: BlogPost = {
   id: '862',
   slug: 'best-shopify-development-companies-india',
-  title: 'Best Shopify Development Company in India 2026: Nine Firms Read, Ours Included',
+  title: 'Best Shopify Development Company in India 2027: Nine Firms Read, Ours Included',
   excerpt:
     'What nine Shopify development firms in India say about themselves, read on 24 November 2026, plus Shopify’s own monthly plan prices and a Partner Directory routine.',
   category: 'E-Commerce Development',
@@ -310,7 +310,7 @@ export const post: BlogPost = {
   imageUrl: '/blog-images/best-shopify-development-companies-india.webp',
   imageAlt: 'Three laptops showing online store home pages on a marble desk',
   meta: {
-    title: 'Best Shopify Development Company India 2026: 9 Firms Read',
+    title: 'Best Shopify Development Company India 2027: 9 Firms Read',
     description:
       'Nine Shopify development firms in India, what each says about itself on 24 November 2026, with Shopify’s plan prices and a Partner Directory routine.',
   },
@@ -343,7 +343,7 @@ export const post: BlogPost = {
               '@type': 'WebPage',
               '@id': PAGE_URL,
               url: PAGE_URL,
-              name: 'Best Shopify Development Company in India 2026: Nine Firms Read, Ours Included',
+              name: 'Best Shopify Development Company in India 2027: Nine Firms Read, Ours Included',
               description:
                 'Nine Shopify development firms in India, what each says about itself, with Shopify’s own India plan prices and a Partner Directory routine.',
               inLanguage: 'en-IN',
@@ -360,7 +360,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'Nine Shopify development firms in India, 2026',
+              name: 'Nine Shopify development firms in India, 2027',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((a, i) => ({
@@ -536,7 +536,7 @@ export const post: BlogPost = {
         The plan fee is one line of the bill. A developer for the build, paid apps, a new domain and payment provider fees come on top. Shopify&rsquo;s page says third-party transaction fees may apply when you use a payment provider other than Shopify Payments, at a rate set by your plan.
       </p>
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">Is Shopify still worth it in 2026?</h2>
+      <h2 className="text-2xl font-bold mt-10 mb-4">Is Shopify still worth it in 2027?</h2>
       <p className="mb-4">
         In our view, for many shops that sell physical products, yes. The plan includes secure hosting, so you do not buy servers, and the checkout is built in. Shopify suits a seller who wants to spend time on products and customers instead of upkeep.
       </p>

@@ -3,7 +3,7 @@ import type { BlogPost, FAQItem } from '../data.types';
 
 const SLUG = 'what-ranking-ecommerce-agency-pages-contain-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
-const TITLE = 'What Ranking Ecommerce Agency Pages Contain: 156 Pages Across 36 US Searches (2026 Study)';
+const TITLE = 'What Ranking Ecommerce Agency Pages Contain: 156 Pages Across 36 US Searches (2027 Study)';
 const META_DESCRIPTION =
   'We read 156 pages that rank in the US Google top 10 for 36 ecommerce agency searches, and 360 AI assistant answers. 64% of ranking pages have zero links of their own. Full data and method.';
 const COLLECTED = '16 November 2026';
@@ -202,7 +202,7 @@ export const post: BlogPost = {
   imageAlt:
     'A woman in a mustard sweater and a man in a navy overshirt stand at a wooden table in a clothing studio sorting blank white cards into three piles beside an orange mug',
   meta: {
-    title: 'What Ranking Ecommerce Agency Pages Contain (2026 Study) | FactoryJet',
+    title: 'What Ranking Ecommerce Agency Pages Contain (2027 Study) | FactoryJet',
     description: META_DESCRIPTION,
   },
   keyTakeaways: [
@@ -469,7 +469,7 @@ export const post: BlogPost = {
       <h2 className="text-2xl font-bold mt-10 mb-4">Cite this study</h2>
       <div className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-6 not-prose">
         <p className="text-gray-800 leading-relaxed font-mono text-sm break-words">
-          FactoryJet (2026). What Ranking Ecommerce Agency Pages Contain: 156 Pages Across 36 US Searches. Data collected {COLLECTED}, published 17 November 2026. {PAGE_URL}
+          FactoryJet (2027). What Ranking Ecommerce Agency Pages Contain: 156 Pages Across 36 US Searches. Data collected {COLLECTED}, published 17 November 2026. {PAGE_URL}
         </p>
         <p className="mt-3 text-sm text-gray-600">You are welcome to quote any number on this page with a link to this URL. If you spot an error, email connect@factoryjet.com and we will correct it and note the change.</p>
       </div>

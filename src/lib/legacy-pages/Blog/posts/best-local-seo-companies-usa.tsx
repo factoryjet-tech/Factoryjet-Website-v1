@@ -20,7 +20,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '432',
   slug: 'best-local-seo-companies-usa',
-  title: 'The 8 Best Local SEO Companies in the USA (2026)',
+  title: 'The 8 Best Local SEO Companies in the USA (2027)',
   excerpt:
     'We compared eight US local SEO companies on map pack capability, contract terms, published pricing and AI search readiness. Every claim is quoted from the agency’s own site. Full disclosure: we wrote this list, list ourselves first and say why.',
   category: 'Web Design & Strategy',
@@ -29,9 +29,9 @@ export const post: BlogPost = {
   readTime: '11 min read',
   imageUrl: '/blog-images/best-local-seo-companies-usa.webp',
   imageAlt:
-    'Comparison of the eight best local SEO companies in the USA for 2026, showing specialisation, contract terms and track record',
+    'Comparison of the eight best local SEO companies in the USA for 2027, showing specialisation, contract terms and track record',
   meta: {
-    title: 'The 8 Best Local SEO Companies in the USA (2026), Compared',
+    title: 'The 8 Best Local SEO Companies in the USA (2027), Compared',
     description:
       'We compared eight US local SEO agencies on map pack capability, contract terms and published pricing. Disclosure: we wrote it and list ourselves first.',
   },

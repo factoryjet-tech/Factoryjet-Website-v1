@@ -20,7 +20,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '433',
   slug: 'best-seo-consulting-companies-usa',
-  title: 'The 10 Best SEO Consulting Companies and Consultants in the USA (2026)',
+  title: 'The 10 Best SEO Consulting Companies and Consultants in the USA (2027)',
   excerpt:
     'SEO consulting splits into firms and independent experts, and picking the wrong kind wastes months. We compared five US consulting firms and four independent consultants on what each is actually for. Every claim quoted from their own site. Disclosure: we are on the list, at number ten.',
   category: 'Web Design & Strategy',
@@ -29,9 +29,9 @@ export const post: BlogPost = {
   readTime: '12 min read',
   imageUrl: '/blog-images/best-seo-consulting-companies-usa.webp',
   imageAlt:
-    'Comparison of the best SEO consulting companies and independent consultants in the USA for 2026, showing specialisation and engagement model',
+    'Comparison of the best SEO consulting companies and independent consultants in the USA for 2027, showing specialisation and engagement model',
   meta: {
-    title: 'The 10 Best SEO Consulting Companies in the USA (2026)',
+    title: 'The 10 Best SEO Consulting Companies in the USA (2027)',
     description:
       'Five US SEO consulting firms and four independent consultants compared on specialisation, engagement model and AI search depth. We are on the list at number 10.',
   },

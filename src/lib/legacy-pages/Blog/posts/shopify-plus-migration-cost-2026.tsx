@@ -3,7 +3,7 @@ import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
 
 /*
- * Shopify Plus migration cost and timeline guide for the United States (2026).
+ * Shopify Plus migration cost and timeline guide for the United States (2027).
  * Every dollar figure below is a third-party market range for a migration PROJECT, a named
  * firm's own posted project price, or Shopify's own published plan price, opened and read on
  * 11 October 2026. None of them is a FactoryJet price. The worked examples are arithmetic on
@@ -180,9 +180,9 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '761',
   slug: 'shopify-plus-migration-cost-2026',
-  title: 'How Much Does a Shopify Plus Migration Cost in 2026? Prices and Timelines by Platform, With Sources',
+  title: 'How Much Does a Shopify Plus Migration Cost in 2027? Prices and Timelines by Platform, With Sources',
   excerpt:
-    'What a move to Shopify Plus costs in 2026 from Magento and Adobe Commerce, Salesforce Commerce Cloud, BigCommerce and WooCommerce, and how long each one takes. Published project ranges from 12 guides read on 11 October 2026, the Plus plan price from Shopify, timelines by platform, the five things that move a quote and a first-year budget with the arithmetic shown.',
+    'What a move to Shopify Plus costs in 2027 from Magento and Adobe Commerce, Salesforce Commerce Cloud, BigCommerce and WooCommerce, and how long each one takes. Published project ranges from 12 guides read on 11 October 2026, the Plus plan price from Shopify, timelines by platform, the five things that move a quote and a first-year budget with the arithmetic shown.',
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Oct 11, 2026',
@@ -192,9 +192,9 @@ export const post: BlogPost = {
   imageAlt:
     'A woman in a cream sweater holds a clipboard while a man in a navy jumper rests his hand on a cardboard box at a packing table, with shelves of plain boxes behind them.',
   meta: {
-    title: 'Shopify Plus Migration Cost 2026: Prices by Platform',
+    title: 'Shopify Plus Migration Cost 2027: Prices by Platform',
     description:
-      'Shopify Plus migration cost in 2026: $15,000 to $500,000+ by platform (Magento, Salesforce, BigCommerce, WooCommerce), 4 weeks to 14 months. All sourced.',
+      'Shopify Plus migration cost in 2027: $15,000 to $500,000+ by platform (Magento, Salesforce, BigCommerce, WooCommerce), 4 weeks to 14 months. All sourced.',
   },
   keyTakeaways: [
     'A Shopify Plus migration runs from $15,000 to $40,000 for a mid-market WooCommerce store to $200,000 to $500,000 or more for enterprise Salesforce Commerce Cloud, on the Elogic Commerce index (updated 3 November 2026).',
@@ -257,7 +257,7 @@ export const post: BlogPost = {
         500 businesses. We are one of the firms you might ask for a quote.
       </p>
 
-      <h2 id="summary">Shopify Plus migration cost at a glance (2026)</h2>
+      <h2 id="summary">Shopify Plus migration cost at a glance (2027)</h2>
       <p>
         The table below is the one to screenshot. Each row is a published range for the migration project, and the last
         row is the plan price from Shopify. Where two sources price the same move, both are shown.

@@ -150,7 +150,7 @@ const JSON_LD = [
     '@context': 'https://schema.org',
     '@type': 'WebPage',
     '@id': URL,
-    name: 'What Is Agentic Commerce? A Plain-English Guide (2026)',
+    name: 'What Is Agentic Commerce? A Plain-English Guide (2027)',
     description:
       'Agentic commerce is online shopping where an AI agent searches, compares and buys on a shopper’s behalf. Here is what it means, real examples, the companies building it, and how to make a store agent-ready.',
     url: URL,
@@ -188,7 +188,7 @@ const JSON_LD = [
   {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'Companies building agentic commerce in 2026',
+    name: 'Companies building agentic commerce in 2027',
     itemListOrder: 'https://schema.org/ItemListUnordered',
     numberOfItems: 10,
     itemListElement: [
@@ -212,7 +212,7 @@ const JSON_LD = [
 export const post: BlogPost = {
   id: '350',
   slug: SLUG,
-  title: 'What Is Agentic Commerce? A Plain-English Guide (2026)',
+  title: 'What Is Agentic Commerce? A Plain-English Guide (2027)',
   excerpt:
     'Agentic commerce is online shopping where an AI agent searches, compares and buys on your behalf. Here is the plain definition, real examples that already work, the companies building it, the risks nobody has solved yet, and what it takes to make a store agent-ready.',
   category: 'Emerging Tech',
@@ -222,7 +222,7 @@ export const post: BlogPost = {
   imageUrl: '/blog-images/what-is-agentic-ai.webp',
   imageAlt: 'A product team reviewing how AI agents discover, compare and buy from an online store',
   meta: {
-    title: 'What Is Agentic Commerce? A Plain-English Guide (2026)',
+    title: 'What Is Agentic Commerce? A Plain-English Guide (2027)',
     description:
       'Agentic commerce is online shopping where an AI agent searches, compares and buys for you. Definition, examples, who builds it, risks and how to be agent-ready.',
   },

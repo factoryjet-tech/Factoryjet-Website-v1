@@ -4,7 +4,7 @@ import type { BlogPost, FAQItem } from '../data.types';
 const SLUG = 'best-shopify-migration-agencies-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const READ_DATE = '16 November 2026';
-const TITLE = 'Best Shopify Migration Agencies for US Brands (2026): 10 Compared by Source Platform, Including Us';
+const TITLE = 'Best Shopify Migration Agencies for US Brands (2027): 10 Compared by Source Platform, Including Us';
 const META_DESCRIPTION =
   'Compare 10 Shopify migration agencies for US mid-market brands by source platform: WooCommerce, BigCommerce, Salesforce Commerce Cloud, Magento, Squarespace and Wix. Tiers, redirect methods, timelines and published prices.';
 
@@ -252,7 +252,7 @@ const countShown = (k: 'woo' | 'bc' | 'sfcc' | 'magento'): number => others.filt
 
 const FAQS: FAQItem[] = [
   {
-    q: 'What are the best Shopify migration agencies in 2026?',
+    q: 'What are the best Shopify migration agencies in 2027?',
     a: 'It depends on the platform you are leaving. For enterprise Salesforce Commerce Cloud moves, Domaine and Anatta. For any source platform with published prices, Netalico and Solo Media Group. For cartridge-heavy or plugin-heavy stores, Shero Commerce. For BigCommerce and WooCommerce, 1Digital Agency, Fyresite and Americaneagle.com. For smaller SEO-led moves, Black Belt Commerce. We read each firm on its own site on 16 November 2026.',
   },
   {
@@ -268,7 +268,7 @@ const FAQS: FAQItem[] = [
     a: 'For mid-market brands, Netalico, Shero Commerce and Anatta show both Salesforce Commerce Cloud and Magento work on their own sites. Netalico prices project work at $25,000 to $250,000+. Anatta works with brands at $10M+ and says most moves finish in three months or fewer. For Magento depth, read our separate list of 12 Magento to Shopify Plus agencies.',
   },
   {
-    q: 'How much does a Shopify migration cost in 2026?',
+    q: 'How much does a Shopify migration cost in 2027?',
     a: 'It depends on the source platform and how much custom work moves. CartCoders, a Shopify developer, lists WooCommerce to Shopify at $3,000 to $12,000. Netalico lists BigCommerce moves at $15,000 to $150,000+. Solo Media Group says projects start at about $15,000 to $20,000. Netalico says Salesforce Commerce Cloud moves usually sit in the upper half of $25,000 to $250,000+. Shopify Plus is billed on top.',
   },
   {
@@ -417,7 +417,7 @@ export const post: BlogPost = {
   imageAlt:
     'A woman in a rust knit sweater and a man in a denim shirt stand at a wooden table moving blank white cards from a grey tray into a white tray beside an orange stapler',
   meta: {
-    title: 'Best Shopify Migration Agencies 2026 (by Platform) | FactoryJet',
+    title: 'Best Shopify Migration Agencies 2027 (by Platform) | FactoryJet',
     description: META_DESCRIPTION,
   },
   keyTakeaways: [
@@ -452,7 +452,7 @@ export const post: BlogPost = {
             {
               '@context': 'https://schema.org',
               '@type': 'ItemList',
-              name: 'Shopify migration agencies for US brands compared by source platform (2026)',
+              name: 'Shopify migration agencies for US brands compared by source platform (2027)',
               itemListOrder: 'https://schema.org/ItemListUnordered',
               numberOfItems: FIRMS.length,
               itemListElement: FIRMS.map((f, i) => ({

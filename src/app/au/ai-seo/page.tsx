@@ -116,7 +116,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     answer: 'No. AI assistants still search the web to write their answers, and Google says the same SEO best practices apply to its AI Overviews, with no special extra requirements. What has changed is where buyers read the result. More of them see an AI summary before they see a link, so being named in that summary now matters alongside ranking below it.' },
   { category: 'future', question: 'Will AI replace SEO?',
     answer: 'AI is replacing some clicks, not the work. Someone still has to make your business easy for machines to read, publish pages that answer real questions, and earn mentions on sites that AI assistants trust. That is SEO work, aimed at a new place. The agencies at risk are the ones selling rankings reports for searches that now end in an AI answer.' },
-  { category: 'future', question: 'Is SEO still worth it in 2026?',
+  { category: 'future', question: 'Is SEO still worth it in 2027?',
     answer: 'Yes, for most Australian businesses. In our September 2026 check of 154 Australian buyer searches, Google showed an AI Overview on 68% of them, and those overviews mostly cited pages that already ranked well. So ranking is still the entry ticket. The change is that you should now measure AI mentions too, not only positions and traffic.' },
   { category: 'future', question: 'Can AI do SEO work?',
     answer: 'Some of it, well. AI tools can group thousands of keywords, draft page outlines, write structured data and spot crawl errors in minutes. They cannot earn mentions on other sites, gather first-hand facts about your business, or decide which services deserve a page. Google says appropriate use of AI is not against its guidelines, but using it mainly to manipulate rankings breaks its spam policies. Good agencies use AI for the grunt work and people for judgment.',
@@ -155,7 +155,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
   // ── Choosing an agency & cost ──
   { category: 'choosing', question: 'What are some good AI SEO agencies in Australia?',
     answer: 'Well-known names include StudioHawk, Impressive Digital, Prosperity Media, Luminary, Click Click Media, Firewire, 23 Digital and Pivotal Agency, and we are one of the options too. We list each with a neutral note further up this page, and our separate list of the best AI SEO agencies in Australia checks each firm against its own website. When we asked four AI assistants the same question, they named different agencies, so talk to a few and ask each for evidence.',
-    links: [{ href: '/blog/best-ai-seo-agencies-australia-2026', label: 'Best AI SEO agencies in Australia (2026)' }] },
+    links: [{ href: '/blog/best-ai-seo-agencies-australia-2026', label: 'Best AI SEO agencies in Australia (2027)' }] },
   { category: 'choosing', question: 'How much does AI SEO cost in Australia?',
     answer: 'It depends on scope, not a price list. The main drivers are how many buyer questions and services you want to cover, how much content needs writing or fixing, the state of your site’s technical setup, how many directory and review profiles need work, and whether you want a one-off audit or ongoing monthly work. We scope after a free first call and quote in writing. Our SEO cost guide shows how Australian providers price AI SEO today.',
     links: [
@@ -595,7 +595,7 @@ export default function AiSeoAUPage() {
                 <p>
                   This is the same test we run for you before any work starts: your buyers&apos; questions, every
                   assistant, every source recorded. Want a ranked comparison of the firms instead? Our list of the{' '}
-                  <a href="/blog/best-ai-seo-agencies-australia-2026">best AI SEO agencies in Australia for 2026</a>{' '}
+                  <a href="/blog/best-ai-seo-agencies-australia-2026">best AI SEO agencies in Australia for 2027</a>{' '}
                   checks each one on its own site.
                 </p>
               </div>

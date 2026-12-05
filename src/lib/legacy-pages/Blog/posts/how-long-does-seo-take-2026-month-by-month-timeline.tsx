@@ -249,7 +249,7 @@ const situationRows: Array<[string, string, React.ReactNode]> = [
 export const post: BlogPost = {
   id: '221',
   slug: 'how-long-does-seo-take-2026-month-by-month-timeline',
-  title: 'How Long Does SEO Take? A Month-by-Month Timeline for 2026',
+  title: 'How Long Does SEO Take? A Month-by-Month Timeline for 2027',
   excerpt:
     'SEO takes 3 to 6 months for measurable results and 6 to 12 months or more for competitive terms. Here is the month-by-month timeline, Google’s own timings for crawling and indexing, and what speeds it up or slows it down.',
   category: 'Emerging Tech',
@@ -259,7 +259,7 @@ export const post: BlogPost = {
   readTime: '12 min read',
   imageUrl: '/blog-images/how-long-does-seo-take-2026-month-by-month-timeline.webp',
   meta: {
-    title: 'How Long Does SEO Take? Month-by-Month Timeline (2026)',
+    title: 'How Long Does SEO Take? Month-by-Month Timeline (2027)',
     description:
       'SEO takes 3–6 months for measurable results and 6–12+ months for competitive terms. A month-by-month table, Google’s own timings and Ahrefs 2025 data.',
   },
@@ -377,7 +377,7 @@ export const post: BlogPost = {
       </p>
 
       {/* ── GOOGLE TIMINGS ──────────────────────────────────────────────── */}
-      <h2>How long Google itself takes: the timings it shared in 2026</h2>
+      <h2>How long Google itself takes: the timings it shared in 2027</h2>
       <p>
         On 2 October 2026, at Search Central Live Deep Dive Europe in Barcelona, Google’s Gary
         Illyes showed typical and slowest times for the steps between publishing a page and seeing

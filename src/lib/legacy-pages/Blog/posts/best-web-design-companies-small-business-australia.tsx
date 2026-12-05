@@ -2,7 +2,7 @@ import React from 'react';
 import type { BlogPost } from '../data.types';
 
 /*
- * Small business web design in Australia (2026). Built 2026-09-26, rewritten 2026-10-21, refreshed 2026-11-16.
+ * Small business web design in Australia (2027). Built 2026-09-26, rewritten 2026-10-21, refreshed 2026-11-16.
  *
  * 16 NOV 2026 REFRESH, WHY: Search Console showed the post rising to position 5.5 to 7.5 for "small business web
  * design" (AU) between 27 Oct and 9 Nov, earning 0 clicks there, then sliding to 13.5 by 14 Nov. The AU page 1
@@ -53,7 +53,7 @@ const td = 'border p-3 align-top';
 export const post: BlogPost = {
   id: '116',
   slug: "best-web-design-companies-small-business-australia",
-  title: "Small Business Web Design in Australia: Costs, Timelines and 10 Companies Compared (2026)",
+  title: "Small Business Web Design in Australia: Costs, Timelines and 10 Companies Compared (2027)",
   excerpt: "Small business web design in Australia usually costs $3,000 to $7,000 for a professionally built 5 to 8 page site, takes 4 to 8 weeks from signed brief to launch, and costs about $50 to $200 a month to run (Keen to Design and WolfIQ, 2026). This guide covers the pages your site needs, the four ways to get one, ten Australian companies checked on their own websites, and the questions to ask before you sign.",
   category: "Web Design & Strategy",
   author: 'Bhavesh Barot',
@@ -63,7 +63,7 @@ export const post: BlogPost = {
   imageUrl: "/blog-images/best-web-design-companies-small-business-australia-hero.webp",
   meta: {
     // 16 Nov 2026: leads with the keyword and carries the cost answer, because page 1 titles that show a price get the clicks.
-    title: "Small Business Web Design Australia: 2026 Costs + 10 Firms",
+    title: "Small Business Web Design Australia: 2027 Costs + 10 Firms",
     description: "Compare 10 web design companies for Australian small businesses. See published costs, ownership checks and the questions to ask before you hire.",
   },
   keyTakeaways: [
@@ -88,10 +88,10 @@ export const post: BlogPost = {
     { q: "What is the downside of Wix?", a: "The main one is lock-in. Keen to Design notes that Squarespace and Wix make it difficult, and in some cases impossible, to move your site elsewhere, so a rebuild means starting again. You also rent the platform monthly, have less control over speed and code, and rely on built-in SEO settings. For a sole trader testing an idea that is often fine. For a growing business it can become a ceiling." },
     { q: "Do I need ongoing maintenance for my small business website?", a: "Yes. WordPress sites need core, theme and plugin updates, backups and security checks, or they become easy targets. Keen to Design puts Australian maintenance plans at $100 to $500 a month, and WolfIQ puts a brochure site's running costs at $50 to $200 a month including hosting. Shopify handles hosting and security for you, but apps and theme changes still need looking after." },
     { q: "Is there a monthly fee to have a website?", a: "Yes, some ongoing cost is unavoidable. You pay for the domain every year, hosting every month, and usually business email per user. Keen to Design puts domain renewal at $15 to $100 a year and hosting at $250 to $1,500 a year for a professionally maintained small business site. WordPress sites also need updates and security patching, while Shopify and Wix charge a platform subscription." },
-    { q: "Are websites still relevant in 2026?", a: "Yes. Social profiles and marketplaces can change their rules or reach overnight, while your domain stays yours. Google Business Profile, AI assistants such as ChatGPT and review sites all point people to a website to check you are real, see prices or book. A site that loads fast, answers the common questions and makes it easy to call is still the one sales channel a small business fully controls." },
+    { q: "Are websites still relevant in 2027?", a: "Yes. Social profiles and marketplaces can change their rules or reach overnight, while your domain stays yours. Google Business Profile, AI assistants such as ChatGPT and review sites all point people to a website to check you are real, see prices or book. A site that loads fast, answers the common questions and makes it easy to call is still the one sales channel a small business fully controls." },
     { q: "Is owning a website profitable for a small business?", a: "Usually, if people can find it. A site earns its cost when it brings in enquiries you would not otherwise get, and for a trade or service business a handful of jobs can cover a $3,000 to $7,000 build. A site nobody finds earns nothing, which is why search setup matters more than looks. Keen to Design puts the wait for meaningful organic traffic at 6 to 18 months, so plan for that." },
     { q: "What are the disadvantages of having a website?", a: "There are five real ones: the upfront cost, the monthly running cost, the upkeep (updates, backups, security), the time to write and refresh content, and the wait before search traffic arrives. A neglected site can also hurt you, with old prices, broken forms or a security warning. Each is manageable with a maintenance plan and a yearly content review, but budget for them before you build." },
-    { q: "Is web design still worth paying for in 2026?", a: "For most businesses that rely on enquiries, yes. AI tools and builders now make a basic page cheap, but they do not decide what your page should say, set up search properly, connect forms to your inbox or CRM, or fix things when they break. Paying a designer makes sense when the site has to rank and convert. If it only has to exist, a builder may be enough." },
+    { q: "Is web design still worth paying for in 2027?", a: "For most businesses that rely on enquiries, yes. AI tools and builders now make a basic page cheap, but they do not decide what your page should say, set up search properly, connect forms to your inbox or CRM, or fix things when they break. Paying a designer makes sense when the site has to rank and convert. If it only has to exist, a builder may be enough." },
     { q: "Is AI replacing web designers?", a: "It is replacing parts of the production work, not the judgement. AI tools generate layouts, draft copy and images in minutes, which has pushed down the price of a basic site. What has not been automated is deciding what a page needs to say, structuring a site so it ranks, wiring up integrations and fixing things when a plugin or payment gateway breaks. Designers now spend more time on strategy and build quality." },
     { q: "Can ChatGPT actually create a website?", a: "It can produce a working single page, and for a one-page site with a contact form that may be enough. It falls short on everything after the first draft: hosting and domain setup, business email, schema markup, image compression, analytics, a privacy policy that fits the Privacy Act 1988, forms that deliver, and someone to fix it in six months. Draft with it, then have a person handle the build and launch." },
     { q: "What are the five golden rules of a website?", a: "Load fast, say what you do within the first screen, make one action obvious, work properly on a phone, and give people a reason to trust you. The last rule is the one most Australian small business sites miss: real photos, a physical service area, an ABN, named people and genuine reviews. Animations, sliders and scroll effects are decoration on top of those five." },

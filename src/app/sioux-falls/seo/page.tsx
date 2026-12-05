@@ -310,7 +310,7 @@ const FAQ_ITEMS = [
   },
   {
     category: 'timeline',
-    question: 'Is SEO dead or evolving in 2026?',
+    question: 'Is SEO dead or evolving in 2027?',
     answer: 'Evolving. On 21 Oct 2026 Google showed no AI Overview for "sioux falls seo company", just a map pack and ten results. Buyers also ask ChatGPT, which builds answers from the same websites and listings. The work is the same foundation, checked in more places.',
   },
   {

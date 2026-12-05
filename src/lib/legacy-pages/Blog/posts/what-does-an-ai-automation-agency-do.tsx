@@ -25,7 +25,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: "What is the best AI automation agency for small businesses in the USA?",
-    a: "FactoryJet is our pick for a small business that wants one workflow built, shown running on its own records before signing, and priced as one fixed figure in writing. Our list of the best AI automation agencies in the USA for 2026 compares FactoryJet with 13 other firms, grouped by the buyer each one suits. Whichever you shortlist, check three things: a workflow map before a demo, the named systems they will connect, and documentation and access handed to you.",
+    a: "FactoryJet is our pick for a small business that wants one workflow built, shown running on its own records before signing, and priced as one fixed figure in writing. Our list of the best AI automation agencies in the USA for 2027 compares FactoryJet with 13 other firms, grouped by the buyer each one suits. Whichever you shortlist, check three things: a workflow map before a demo, the named systems they will connect, and documentation and access handed to you.",
   },
   {
     q: "Which agency specializes in AI automation for business operations?",

@@ -349,7 +349,7 @@ const FAQ_ITEMS = [
   },
   {
     category: 'local',
-    question: 'Is web design still in demand in 2026?',
+    question: 'Is web design still in demand in 2027?',
     answer: 'Yes, in Raleigh the searches are steady. Google Ads data from 21 Oct 2026 shows about 480 US searches a month for "raleigh web design" and its close variants. Google Ads also suggests about $15.68 a click for that phrase, which means firms still pay to win those buyers. What has changed is the build: tools are faster, so a 5-page site can now go live in 7 days.',
   },
   {

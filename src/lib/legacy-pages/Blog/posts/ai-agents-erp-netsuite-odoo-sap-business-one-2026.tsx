@@ -13,7 +13,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: 'ai-agents-erp-netsuite-odoo-sap-business-one-2026',
   slug: 'ai-agents-erp-netsuite-odoo-sap-business-one-2026',
-  title: 'AI Agents Inside Your ERP: NetSuite, Odoo and SAP Business One (2026)',
+  title: 'AI Agents Inside Your ERP: NetSuite, Odoo and SAP Business One (2027)',
   excerpt:
     "What an AI agent inside NetSuite, Odoo or SAP Business One really does, the APIs and limits it has to live with, when the ERP's own AI is enough, and who should build the rest. Every limit here was checked against vendor documentation on September 17, 2026.",
   date: 'September 17, 2026',
@@ -24,7 +24,7 @@ export const post: BlogPost = {
   imageAlt:
     'A desk with a tray of printed purchase orders and invoices beside a monitor showing a table of ERP records',
   meta: {
-    title: 'AI Agents in NetSuite, Odoo and SAP Business One (2026)',
+    title: 'AI Agents in NetSuite, Odoo and SAP Business One (2027)',
     description:
       'How AI agents work inside NetSuite, Odoo and SAP Business One: official APIs, real limits, approvals, native AI vs custom builds, and who implements them.',
   },

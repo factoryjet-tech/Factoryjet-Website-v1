@@ -4,7 +4,7 @@ import type { BlogPost } from '../data.types';
 export const post: BlogPost = {
   id: '421',
   slug: 'is-geo-replacing-seo-2026',
-  title: 'Is GEO Replacing SEO in 2026?',
+  title: 'Is GEO Replacing SEO in 2027?',
   excerpt:
     'GEO is the term everyone in UK marketing is suddenly using, and the hype makes it sound like SEO is finished. It is not. Here is the plain, data-backed answer: what GEO actually is, why it depends on SEO rather than competing with it, and what the real UK numbers on AI search show.',
   category: 'Emerging Tech',
@@ -15,9 +15,9 @@ export const post: BlogPost = {
   imageAlt:
     'A country road that forks into two lanes and rejoins further ahead, representing generative engine optimisation building on search engine optimisation rather than replacing it',
   meta: {
-    title: 'Is GEO Replacing SEO in 2026? The Real Answer (UK)',
+    title: 'Is GEO Replacing SEO in 2027? The Real Answer (UK)',
     description:
-      'GEO builds on SEO rather than replacing it. UK data on AI Overviews, ChatGPT visits and click behaviour, and what it means for your search strategy in 2026.',
+      'GEO builds on SEO rather than replacing it. UK data on AI Overviews, ChatGPT visits and click behaviour, and what it means for your search strategy in 2027.',
   },
   keyTakeaways: [
     'GEO does not replace SEO. It depends on the same crawlable, well-optimised, trustworthy web that SEO has always built, then adds a layer of answer-first structure on top of it.',
@@ -45,7 +45,7 @@ export const post: BlogPost = {
       a: 'No, and the data points the other way. AI Overviews and chatbot answers are built from the same web that SEO has always targeted. Pew Research found people still click through to a normal search result about 8 percent of the time when an AI summary appears, versus 15 percent when it does not. Ranking still matters, it is a smaller slice of a search that is still very real.',
     },
     {
-      q: 'Is SEO dead or evolving in 2026?',
+      q: 'Is SEO dead or evolving in 2027?',
       a: 'Evolving. What changed is where the answer appears and how much a searcher sees before deciding whether to click through at all. The underlying work, being genuinely relevant, technically sound and trusted by other sources, still decides who wins. What is dead is the idea that ranking first for a keyword was ever the whole game.',
     },
     {

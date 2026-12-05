@@ -5,7 +5,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 export const post: BlogPost = {
   id: '103',
   slug: "ai-agents-uk-smbs-guide",
-  title: "AI Agents for UK SMBs: Complete 2026 Implementation Guide",
+  title: "AI Agents for UK SMBs: Complete 2027 Implementation Guide",
   excerpt: "AI agents automate customer support, sales, and operations for UK SMBs, cutting costs by 40-60% while handling 24/7 inquiries. This guide covers real-world use cases, pricing, and implementation timelines for businesses ready to deploy intelligent automation.",
   category: "Emerging Tech",
   author: 'Bhavesh Barot',
@@ -13,7 +13,7 @@ export const post: BlogPost = {
   readTime: '14 min read',
   imageUrl: "/blog-images/ai-agents-uk-smbs-guide-hero.webp",
   meta: {
-    title: "AI Agents for UK Small Businesses: Complete 2026 Guide",
+    title: "AI Agents for UK Small Businesses: Complete 2027 Guide",
     description: "How UK SMBs use AI agents to automate support, sales and ops, cutting costs 40-60% with 24/7 coverage. Real pricing, use cases and timelines to get started.",
   },
   keyTakeaways: [

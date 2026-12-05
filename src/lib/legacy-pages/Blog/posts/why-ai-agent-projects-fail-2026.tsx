@@ -2,7 +2,7 @@ import React from 'react';
 import type { BlogPost, FAQItem } from '../data.types';
 
 /*
- * Why AI agent projects fail, and how to avoid it when you hire (2026). Written 18 Oct 2026.
+ * Why AI agent projects fail, and how to avoid it when you hire (2027). Written 18 Oct 2026.
  * Brief: pipeline/research/page-briefs/05-why-ai-agent-projects-fail-2026.md (sweep questions N31 and N13).
  * Target terms (DataForSEO Google Ads, 18 Oct 2026, US / UK): what percentage of ai projects fail 70/10,
  * what is a common reason for ai project failure 50, why do ai projects fail 40/10, why ai projects fail 30/10,
@@ -158,7 +158,7 @@ const faqs: FAQItem[] = [
     a: "We could not find a measured figure for either. S&P Global's 2025 sample covered North America and Europe, so it includes European firms but reports no UK-only number. The University of Queensland's 80% figure comes from a literature review, not an Australian survey. The rules differ more than the rates: UK buyers answer to the ICO under UK GDPR, Australian buyers to the OAIC.",
   },
   {
-    q: 'What is the AI project failure rate in 2026?',
+    q: 'What is the AI project failure rate in 2027?',
     a: "No study has published a 2026 measured rate yet. The latest primary figures are S&P Global's May 2025 survey (42% of companies abandoning most AI initiatives before production; 46% of projects scrapped between proof of concept and broad adoption) and Gartner's January 2026 finding that at least 50% of generative AI projects were abandoned after proof of concept by the end of the previous year.",
   },
   {
@@ -170,7 +170,7 @@ const faqs: FAQItem[] = [
 export const post: BlogPost = {
   id: '779',
   slug: 'why-ai-agent-projects-fail-2026',
-  title: 'Why AI Agent Projects Fail: 7 Causes and How to Avoid Them (2026)',
+  title: 'Why AI Agent Projects Fail: 7 Causes and How to Avoid Them (2027)',
   excerpt:
     'Why most AI agent projects stall before production, what Gartner, MIT, RAND and S&P Global actually measured, where the 80%, 85% and 95% figures come from, and how to choose a vendor, write a contract and decide whether to kill, fix or restart a failed AI pilot.',
   category: 'Emerging Tech',
@@ -182,7 +182,7 @@ export const post: BlogPost = {
   imageAlt:
     'In a brick-walled meeting room, a man in a charcoal sweater points at a wall screen where a row of grey boxes breaks off before an orange box, while a red-haired woman and an older man in a tan cardigan listen at a wooden table.',
   meta: {
-    title: 'Why AI Agent Projects Fail: 7 Causes and Fixes (2026)',
+    title: 'Why AI Agent Projects Fail: 7 Causes and Fixes (2027)',
     description:
       'Why most AI agent projects stall before production, what Gartner, MIT, RAND and S&P Global actually found, and how to pick a vendor and contract that avoid it.',
   },
@@ -241,7 +241,7 @@ export const post: BlogPost = {
       </p>
       <p>
         It is written for buyers at companies of 10 to 50 staff, 50 to 500 and 500+ in the US, UK and Australia who are
-        about to hire an AI development firm in 2026, or who already did and are looking at a pilot that never shipped.
+        about to hire an AI development firm in 2027, or who already did and are looking at a pilot that never shipped.
       </p>
 
       <h2 id="research">What percentage of AI projects fail? What the research says, and what it does not</h2>
@@ -694,12 +694,12 @@ export const post: BlogPost = {
       <div className="bg-[#FAF8F5] border border-[#E5DFD7] rounded-xl p-6 my-10">
         <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-3">More 2026 decision guides</p>
         <ul className="mb-0">
-          <li><a href="/blog/ai-mvp-development-cost-2026">AI MVP development cost in 2026</a>: what a first AI product costs to build, by scope.</li>
+          <li><a href="/blog/ai-mvp-development-cost-2026">AI MVP development cost in 2027</a>: what a first AI product costs to build, by scope.</li>
           <li><a href="/blog/ai-agency-vs-in-house-vs-freelancer-2026">AI agency vs in-house engineer vs freelancer</a>: which to pick for your company size.</li>
           <li><a href="/blog/questions-to-ask-ai-development-company-2026">15 questions to ask an AI development company</a>: and the red flags in the answers.</li>
           <li><a href="/blog/ai-agent-development-contract-checklist-2026">AI agent development contract checklist</a>: 14 clauses on data, ownership and support.</li>
           <li><a href="/blog/copilot-studio-vs-custom-ai-agents-2026">Copilot Studio vs a custom AI agent</a>: pricing and when each wins.</li>
-          <li><a href="/blog/enterprise-ai-agent-cost-2026">Enterprise AI agent cost in 2026</a>: build ranges and what drives them.</li>
+          <li><a href="/blog/enterprise-ai-agent-cost-2026">Enterprise AI agent cost in 2027</a>: build ranges and what drives them.</li>
           <li><a href="/blog/how-long-to-implement-an-ai-agent-2026">How long it takes to implement an AI agent</a>: timelines from 11 firms, by agent type.</li>
         </ul>
       </div>

@@ -384,7 +384,7 @@ const FAQ_ITEMS = [
   },
   {
     category: 'working',
-    question: 'Is Shopify still worth it in 2026 for a Korean beauty brand?',
+    question: 'Is Shopify still worth it in 2027 for a Korean beauty brand?',
     answer: 'For selling to US shoppers, yes in most cases. Shopify handles US sales tax through Shopify Tax, multiple markets through Shopify Markets, and subscriptions and bundles through apps, and most US agencies and freelancers know it well. The one gap for a Korean company is Shopify Payments, which is not offered in South Korea, so plan the payment setup first.',
   },
   {

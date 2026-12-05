@@ -433,7 +433,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'basics',
-    question: 'Does SEO still work for contractors in 2026?',
+    question: 'Does SEO still work for contractors in 2027?',
     answer:
       'Yes. People still search "plumber near me" and "AC repair" every day, and the map pack still takes most of those calls. What changed is that AI Overviews and assistants now answer some questions before the click, which rewards sites that state clear facts about services, areas and response times.',
   },

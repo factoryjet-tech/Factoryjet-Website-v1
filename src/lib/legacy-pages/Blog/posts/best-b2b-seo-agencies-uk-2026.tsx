@@ -381,7 +381,7 @@ const FAQS: FAQItem[] = [
 export const post: BlogPost = {
   id: '830',
   slug: 'best-b2b-seo-agencies-uk-2026',
-  title: 'Best B2B SEO Agencies in the UK (2026): 11 Checked, Plus FactoryJet',
+  title: 'Best B2B SEO Agencies in the UK (2027): 11 Checked, Plus FactoryJet',
   excerpt:
     'Eleven UK B2B SEO agencies for SaaS, professional services and manufacturers, each checked on its own website on 22 October 2026: where it is based, the sectors it names, what its B2B SEO pages cover, one published result and any price it prints. FactoryJet wrote this list and lists itself first.',
   category: 'Emerging Tech',
@@ -394,7 +394,7 @@ export const post: BlogPost = {
   imageAlt:
     'Three colleagues at an oak meeting table review a laptop showing a grid of grey rows and blue blocks, a woman in a burgundy blouse pointing at the screen while a bearded older man holds a sheet and a younger woman in a teal jumper takes notes',
   meta: {
-    title: 'Best B2B SEO Agencies UK (2026): 11 Checked, Plus Us',
+    title: 'Best B2B SEO Agencies UK (2027): 11 Checked, Plus Us',
     description:
       '11 UK B2B SEO agencies for SaaS, professional services and manufacturers, plus FactoryJet, checked on their own sites on 22 Oct 2026, with published prices.',
   },
@@ -415,7 +415,7 @@ export const post: BlogPost = {
             '@context': 'https://schema.org',
             '@type': 'ItemList',
             '@id': `${PAGE_URL}#agencies`,
-            name: 'UK B2B SEO agencies compared (2026)',
+            name: 'UK B2B SEO agencies compared (2027)',
             itemListOrder: 'https://schema.org/ItemListUnordered',
             numberOfItems: FIRMS.length,
             itemListElement: FIRMS.map((a, i) => ({

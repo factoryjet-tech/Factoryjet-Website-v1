@@ -73,10 +73,10 @@ const FAQ_ITEMS: { category: string; question: string; answer: string }[] = [
   { category: 'basics', question: 'Do you do technical SEO?',
     answer: 'Yes, and it is usually where the fastest gains hide. Technical SEO covers site speed, mobile performance, crawlability, indexing, structured data, and fixing errors that quietly stop pages from ranking. We audit all of it, prioritise what actually moves visibility, and make sure the fixes ship in the server-rendered HTML so both Google and AI crawlers can read your pages without running JavaScript.' },
   { category: 'basics', question: 'What are the main types of SEO?',
-    answer: 'Most teams split SEO into four parts. On-page SEO is your content and page structure. Technical SEO is speed, crawling, and indexing. Off-page SEO is links and reputation. Local SEO is maps and location searches. In 2026 we add a fifth layer: making all four legible to AI engines and answer boxes, so you are named in AI answers as well as ranked below them.' },
+    answer: 'Most teams split SEO into four parts. On-page SEO is your content and page structure. Technical SEO is speed, crawling, and indexing. Off-page SEO is links and reputation. Local SEO is maps and location searches. In 2027 we add a fifth layer: making all four legible to AI engines and answer boxes, so you are named in AI answers as well as ranked below them.' },
 
   // ── SEO vs AI search ──
-  { category: 'ai-search', question: 'Is SEO dead in 2026?',
+  { category: 'ai-search', question: 'Is SEO dead in 2027?',
     answer: 'No. SEO is changing, not dying. In the UK, Ofcom reports that about 30 percent of searches now show an AI Overview, so the answer often sits above the links. Ranking alone is not the finish line any more. Being named inside the AI answer now matters as much as ranking below it, and both come from the same groundwork.' },
   { category: 'ai-search', question: 'Can ChatGPT do SEO?',
     answer: 'Partly. ChatGPT can draft a page outline, suggest keywords, write meta descriptions and explain an error message. It cannot see your Search Console data, fix a crawl fault on your server, earn a real link or judge which pages are worth keeping. Use it to speed up writing and research, and keep a person responsible for the decisions and the fixes.' },
@@ -295,11 +295,11 @@ export default function SeoUKPage() {
                 An SEO consultant is one senior person who plans and runs your search work, rather than an agency
                 team you get passed to after the sales call. The job covers four things: the technical health of
                 your site, the content and structure of your pages, the links and mentions that build trust, and
-                the measurement that proves it worked. In 2026 it covers a fifth: making sure AI answers name you.
+                the measurement that proves it worked. In 2027 it covers a fifth: making sure AI answers name you.
               </p>
             </div>
             <p className="lead mt-8" style={{ maxWidth: 920 }}>
-              The change that matters in 2026 is where the answer gets read. For years the goal was a high spot in a
+              The change that matters in 2027 is where the answer gets read. For years the goal was a high spot in a
               list of links. Now a growing share of buyers read a written answer at the top of the page, or ask a
               chatbot, and never scroll. Ranking still counts. Being the source the engine names when it writes the
               answer counts just as much, and most SEO providers are not built for it yet.
@@ -549,7 +549,7 @@ export default function SeoUKPage() {
           <div className="wrap">
             <div style={{ maxWidth: 720 }}>
               <span className="eyebrow">The standard</span>
-              <h2>What professional SEO includes in 2026</h2>
+              <h2>What professional SEO includes in 2027</h2>
               <p className="lead mt-4">
                 Good SEO consulting services in the UK cover eight areas of work, not one trick. Ranking and
                 getting quoted by an AI engine both come from the same stack of work that

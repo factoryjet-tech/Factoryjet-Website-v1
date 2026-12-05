@@ -13,7 +13,7 @@ const BUILD_ROUTES = [
 export const post: BlogPost = {
   id: '450',
   slug: 'ai-agent-build-vs-buy-2026',
-  title: 'Build vs. Buy for AI Agents: 5 Builders Compared and an Honest Framework (2026)',
+  title: 'Build vs. Buy for AI Agents: 5 Builders Compared and an Honest Framework (2027)',
   excerpt:
     'Should you buy an AI agent tool or build a custom one? Five builders compared, 2026 market cost ranges from named sources, and a plain framework for when each path makes sense.',
   category: 'Emerging Tech',
@@ -24,7 +24,7 @@ export const post: BlogPost = {
   imageUrl: '/blog-images/build-ai-agents-small-business-diy-vs-agency-2026-hero.webp',
   imageAlt: 'A business team comparing a configurable agent builder with a custom development route',
   meta: {
-    title: 'AI Agent Build vs. Buy: 5 Builders and a Framework (2026)',
+    title: 'AI Agent Build vs. Buy: 5 Builders and a Framework (2027)',
     description:
       'Build or buy an AI agent? n8n, Make, Lindy, Copilot Studio and LangGraph compared, with sourced 2026 cost ranges, timelines and a plain decision framework.',
   },
@@ -570,7 +570,7 @@ export const post: BlogPost = {
           <a href="/services/ai-agent-monitoring" className="text-[#B23E13] underline">AI Agent Monitoring and Support After Launch</a>
           <a href="/blog/how-to-build-an-ai-agent-uk-2026" className="text-[#B23E13] underline">How to Build an AI Agent, Step by Step</a>
           <a href="/blog/ai-chatbots-vs-ai-agents-business" className="text-[#B23E13] underline">AI Chatbots vs. AI Agents</a>
-          <a href="/blog/ai-chatbot-cost-2026" className="text-[#B23E13] underline">AI Chatbot Cost in 2026: Subscription or Custom Build</a>
+          <a href="/blog/ai-chatbot-cost-2026" className="text-[#B23E13] underline">AI Chatbot Cost in 2027: Subscription or Custom Build</a>
           <a href="/services/document-intake-ai-agents" className="text-[#B23E13] underline">Rent or Build for Document Processing</a>
         </div>
       </div>

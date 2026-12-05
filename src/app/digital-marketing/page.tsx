@@ -22,13 +22,13 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 const CANONICAL = 'https://factoryjet.com/digital-marketing';
 
 export const metadata: Metadata = {
-  title: 'Best Digital Marketing Agency in India (2026) | FactoryJet',
+  title: 'Best Digital Marketing Agency in India (2027) | FactoryJet',
   description:
     'Looking for the best digital marketing agency in India? Compare the top 10, built from live search data. One senior team for SEO, ads and AI search.',
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',
-    title: 'Best Digital Marketing Agency in India (2026) | FactoryJet',
+    title: 'Best Digital Marketing Agency in India (2027) | FactoryJet',
     description:
       'Compare the top 10 digital marketing agencies in India, built from live search data. One senior in-house team for SEO, ads, websites and AI search.',
     url: CANONICAL,
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Best Digital Marketing Agency in India (2026) | FactoryJet',
+    title: 'Best Digital Marketing Agency in India (2027) | FactoryJet',
     description:
       'Compare the top 10 digital marketing agencies in India, built from live search data. One senior in-house team for Indian businesses.',
     images: ['https://factoryjet.com/images/services/web-design.webp'],
@@ -545,7 +545,7 @@ const serviceSchema = {
 const agenciesSchema = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'Top 10 digital marketing agencies in India (2026)',
+  name: 'Top 10 digital marketing agencies in India (2027)',
   numberOfItems: AGENCIES.length,
   itemListOrder: 'https://schema.org/ItemListUnordered',
   itemListElement: AGENCIES.map((a, i) => ({
@@ -742,7 +742,7 @@ export default function DigitalMarketingPage() {
               THE TOP AGENCIES, COMPARED HONESTLY
             </p>
             <Heading as="h2" size="h2" className="text-fj-ink">
-              Top 10 digital marketing agencies in India (2026), and who each one suits
+              Top 10 digital marketing agencies in India (2027), and who each one suits
             </Heading>
             <p className="mt-4 max-w-2xl text-lg leading-relaxed text-fj-ink/80">
               This list is built from live search data checked on 31 July 2026, not from opinion. We

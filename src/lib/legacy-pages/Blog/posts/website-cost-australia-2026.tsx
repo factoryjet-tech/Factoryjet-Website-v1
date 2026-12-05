@@ -33,7 +33,7 @@ const ext = { target: '_blank', rel: 'noopener noreferrer' } as const;
 export const post: BlogPost = {
   id: '461',
   slug: 'website-cost-australia-2026',
-  title: 'How Much Does a Website Cost in Australia? (2026 Guide With Sourced AUD Ranges)',
+  title: 'How Much Does a Website Cost in Australia? (2027 Guide With Sourced AUD Ranges)',
   excerpt:
     'Website design cost in Australia, explained with real AUD ranges from seven Australian price guides we checked in September 2026. See what a small business site, a WordPress build and an online store usually cost, what you pay every month, how GST works on a quote, and the questions that stop you overpaying.',
   category: 'Web Design & Strategy',
@@ -45,7 +45,7 @@ export const post: BlogPost = {
   imageAlt:
     'A Melbourne café owner and a web designer sit at a timber table reviewing a simple website layout on a laptop and a printed page',
   meta: {
-    title: 'Website Design Cost in Australia (2026): Real AUD Ranges',
+    title: 'Website Design Cost in Australia (2027): Real AUD Ranges',
     description:
       'Website design cost in Australia for 2026: sourced AUD ranges for small business, WordPress and ecommerce sites, monthly fees, GST on quotes and cost drivers.',
   },
@@ -175,7 +175,7 @@ export const post: BlogPost = {
       a: 'If the web designer is registered for GST, they add 10% to the price of their services. Businesses must register once GST turnover reaches $75,000, so many freelancers are not registered and do not charge it. Business-to-business quotes are often written excluding GST, so always ask. If you are registered yourself, you can usually claim the GST back as a credit, which changes the true cost.',
     },
     {
-      q: 'Is web design still worth it in 2026?',
+      q: 'Is web design still worth it in 2027?',
       a: 'Yes, because buyers still check your website before they call, and AI assistants such as ChatGPT and Google’s AI Overviews read websites to decide who to recommend. What has changed is the bar. A slow, vague site loses enquiries to a competitor’s faster, clearer one. Paying for a well-scoped site that is easy to find and easy to contact is still one of the cheapest ways to win work.',
     },
   ],
@@ -185,7 +185,7 @@ export const post: BlogPost = {
         <p className="text-xs font-mono uppercase tracking-wider text-[#B23E13] mb-2">The short answer</p>
         <p className="text-base md:text-lg leading-relaxed text-gray-900">
           Website design cost in Australia for a professional small business site typically runs from about $3,000
-          to $10,000 in 2026, while custom online stores run from about $8,000 to $50,000 or more. These are typical
+          to $10,000 in 2027, while custom online stores run from about $8,000 to $50,000 or more. These are typical
           Australian market ranges from published guides by WolfIQ, 23 Digital, WP Creative and Keen to Design,
           checked in September 2026. None of them states whether GST is included.
         </p>

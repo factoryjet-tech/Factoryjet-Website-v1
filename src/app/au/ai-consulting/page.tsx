@@ -116,7 +116,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     links: [{ href: '/blog/best-ai-agencies-australia-2026', label: 'AI consultancies and agencies compared' }, { href: '/blog/best-ai-consultancies-australia-2026', label: 'AI consultancies by city: Sydney, Melbourne and Brisbane' }] },
   { category: 'choosing', question: 'What are the 10 best AI consulting firms?',
     answer: 'Any fixed top 10 is a marketing list, because the best firm for a bank is the wrong one for a 30-person distributor. Globally, the Big Four and firms such as Accenture and McKinsey lead on enterprise AI programs. For Australian SMEs and mid-market firms, we compare 13 AI agencies and consultancies, including us, by location, client size, platforms and published prices, each checked on the firm’s own website.',
-    links: [{ href: '/blog/best-ai-agencies-australia-2026', label: 'Best AI agencies in Australia (2026)' }] },
+    links: [{ href: '/blog/best-ai-agencies-australia-2026', label: 'Best AI agencies in Australia (2027)' }] },
   { category: 'choosing', question: 'Who are the Big Four consultants in Australia?',
     answer: 'The Big Four are Deloitte, PwC, EY and KPMG. All four run AI consulting practices in Australia, alongside global strategy firms and large technology consultancies. They suit large organisations with board-level transformation programs. For a business of 20 to 200 people, their model is usually heavier and slower than the problem needs, and senior partners rarely do the hands-on work.' },
   { category: 'choosing', question: 'Should a mid-sized Australian business hire a Big Four firm for AI?',
