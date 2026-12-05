@@ -35,8 +35,8 @@ const faqs = [
       a: 'Four ways: monthly retainers (the most common), fixed project fees for work like audits and content overhauls, hourly consulting, and productized packages with a fixed list of deliverables. WebFX lists projects at $5,000 to $50,000 and consulting at $50 to $300 an hour. The Digital Elevator lists productized packages at $500 to $2,500 a month. Ask which model you are being quoted before you compare numbers.',
     },
     {
-      q: 'Do I need a separate budget for GEO?',
-      a: 'Usually not a fully separate one. GEO and SEO share most of the same work: clear answer-first pages, schema, technical fixes and mentions on other trusted sites. The genuinely new costs are AI visibility tracking, which WebFX prices at $50 to $1,000+ a month for software, and extra outreach to earn brand mentions. Start by moving part of your SEO budget, then add more once tracking shows where AI tools leave you out.',
+      q: 'Do I need extra budget for GEO?',
+      a: 'Usually not a fully separate one. GEO and SEO share most of the same work: clear answer-first pages, schema, technical fixes and mentions on other trusted sites. The new costs are AI visibility tracking, which WebFX prices at $50 to $1,000+ a month for software, and extra outreach to earn brand mentions. Start by moving part of your SEO budget, then add more once tracking shows where AI tools leave you out.',
     },
     {
       q: 'What is included in a GEO retainer at each price point?',
@@ -52,7 +52,7 @@ const faqs = [
     },
     {
       q: 'Can I do GEO myself without paying an agency?',
-      a: 'Yes, the highest-impact GEO tactics are accessible to any organized small business owner at zero tool cost. Answer-first content restructuring, completing directory profiles including Bing Places, running a systematic review acquisition program, and implementing basic schema markup are all DIY-able. The realistic time investment is 4–6 hours per month. The one thing genuinely difficult to DIY at scale is third-party mention acquisition, that requires existing relationships with journalists and publication editors, which agencies build over years.',
+      a: 'Yes, the highest-impact GEO tactics are accessible to any organized small business owner at zero tool cost. Answer-first content restructuring, completing directory profiles including Bing Places, running a systematic review acquisition program, and implementing basic schema markup are all DIY-able. The realistic time investment is 4–6 hours per month. The one thing hard to DIY at scale is third-party mention acquisition, because it needs existing relationships with journalists and publication editors, which agencies build over years.',
     },
     {
       q: 'What tools do GEO agencies use and what do they cost?',
@@ -72,7 +72,7 @@ const faqs = [
     },
     {
       q: 'What is the difference between GEO and traditional link building?',
-      a: 'Traditional link building targets hyperlinks for PageRank, getting a followed link from a high-authority site to improve Google rankings. GEO-focused brand mention acquisition targets name citations, even without a hyperlink. An article that says "FactoryJet builds fast, efficient websites for Austin SMBs" with no link is a GEO win even though it does nothing for traditional SEO. Both matter, but GEO programs prioritize brand name presence in editorial content over link acquisition alone.',
+      a: 'Traditional link building targets hyperlinks for PageRank, getting a followed link from a high-authority site to improve Google rankings. GEO-focused brand mention acquisition targets name citations, even without a hyperlink. A trade-magazine roundup that names your business with no link is a GEO win even though it does nothing for traditional SEO. Both matter, but GEO programs prioritize brand name presence in editorial content over link acquisition alone.',
     },
     {
       q: 'Are there free tools for DIY GEO?',
@@ -92,11 +92,23 @@ const faqs = [
     },
     {
       q: 'Does GEO require rebuilding my website?',
-      a: 'No. GEO is primarily content and authority work, not a rebuild requirement. The highest-impact changes (answer-first rewriting, schema implementation, FAQ sections) can be made to any existing site regardless of platform. That said, sites built on frameworks with clean server-side rendering, like Next.js, are meaningfully easier to optimize for schema and structured data than WordPress sites with page builder plugins, where schema conflicts are common.',
+      a: 'No. GEO is primarily content and authority work, not a rebuild requirement. The highest-impact changes (answer-first rewriting, schema implementation, FAQ sections) can be made to any existing site regardless of platform. Sites built on frameworks with clean server-side rendering, like Next.js, are meaningfully easier to optimize for schema and structured data than WordPress sites with page builder plugins, where schema conflicts are common.',
     },
     {
-      q: 'What ROI can a small business realistically expect from GEO?',
-      a: 'ROI varies by category and average deal size. For service businesses where one new client is worth $5,000–$20,000, a single AI-referred lead that converts can pay for months of GEO investment. For e-commerce with lower average order values, volume is the challenge. The traffic is real and growing: on its Q3 2025 earnings call, Shopify said orders attributed to AI-powered search were up 11x since January 2025. Track your own referral attribution from AI channels before assuming any industry average applies to your business.',
+      q: 'What is the ROI of GEO for a small business?',
+      a: 'No published study gives a reliable average ROI for GEO yet, so measure your own. ROI is the profit from customers who found you through AI answers, minus what you spent on GEO. The channel is growing: on its Q3 2025 earnings call, Shopify said orders attributed to AI-powered search were up 11x since January 2025. Tag visits from chatgpt.com, perplexity.ai and gemini.google.com in your analytics, ask every new lead how they found you, and compare that against your monthly GEO budget.',
+    },
+    {
+      q: 'What budget considerations should small businesses keep in mind for GEO?',
+      a: 'Five things set a small business GEO budget. First, how much of your SEO budget already pays for the shared work (answer-first pages, schema, technical fixes). Second, tracking software, which WebFX prices at $50 to $1,000+ a month. Third, outreach to earn mentions on other sites, the most labor-heavy part. Fourth, the pricing model: retainer, project, hourly or package. Fifth, time: plan on 3 to 6 months before results in low to medium competition categories.',
+    },
+    {
+      q: 'An agency quoted $2,500 a month for GEO. Is that a fair price?',
+      a: 'For a small business, $2,500 a month sits inside the $1,500 to $5,000 range in WebFX\'s May 2026 pricing guide, so the number is normal. Whether it is fair depends on what it buys. At that level, expect monthly AI visibility testing, answer-first rewrites of 2 to 3 pages a month, schema upkeep, review support, Bing Places management and regular outreach for third-party mentions. If the proposal is mostly monitoring and reports, you are overpaying.',
+    },
+    {
+      q: 'Which AI SEO agencies offer month-to-month contracts instead of annual retainers?',
+      a: 'FactoryJet runs AI SEO and classic SEO as one program on a month-to-month retainer, with the scope and price in writing before anything starts. Ask every agency on your list for its minimum term and its notice period before you compare monthly prices, because a 12-month commitment at a lower monthly fee can cost more in total. A shorter term lets you stop if the monthly reports do not show AI answers naming you more often.',
     },
     {
       q: 'Should a new business invest in GEO immediately?',
@@ -123,20 +135,22 @@ const faqs = [
 export const post: BlogPost = {
   id: '219',
   slug: 'geo-cost-small-business-2026',
-  title: 'How Much Does GEO Cost in 2027? Real AI SEO Pricing, Decoded',
+  title: 'GEO Budget 2027: How Much Does GEO Cost a Small Business?',
   excerpt:
     'GEO is the newest line item on agency proposals, and most businesses have no idea what is reasonable to pay. Here is an honest breakdown backed by published market data: what GEO and AI SEO cost for small, mid-size and enterprise companies, what each budget tier delivers, and the red flags to watch before you sign.',
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Sep 17, 2026',
-  dateModified: 'Sep 28, 2026',
+  dateModified: 'Dec 6, 2026',
   readTime: '15 min read',
   imageUrl: '/blog-images/geo-cost-small-business-2026.webp',
   meta: {
-    title: 'GEO Budget 2027: What $1,500–$5,000/Month Buys',
+    title: 'GEO Budget 2027: How Much Does GEO Cost? | FactoryJet',
     description:
-      'GEO and AI SEO pricing for 2027: $1,500–$5,000 a month for small businesses, $5,000–$50,000+ for mid-size and enterprise, per WebFX. What drives the price.',
+      'GEO budget for 2027: small businesses pay $1,500 to $5,000 a month for agency GEO, per WebFX. AI SEO pricing by size, whether you need extra budget, and ROI.',
   },
+  quickAnswer:
+    'A small business should budget $1,500 to $5,000 a month for agency GEO, according to WebFX\'s May 2026 pricing guide, or $0 in tools and 4 to 6 hours a month to do it yourself. Most of that budget can come from SEO, because the work overlaps. The new costs are AI visibility tracking and outreach for mentions.',
   keyTakeaways: [
     'According to WebFX\'s May 2026 pricing guide, GEO agency services run $1,500–$5,000 a month for small businesses, $5,000–$25,000+ for mid-size companies and $25,000–$50,000+ for enterprises.',
     'Traditional SEO retainers average $1,000–$2,500/month per a Backlinko survey of 300+ professionals (Dec 2025). GEO programs at equivalent scope run higher because of the PR and brand authority work involved.',
@@ -152,14 +166,6 @@ export const post: BlogPost = {
       {/* Article, BreadcrumbList and FAQPage schema are emitted once by the
           blog route (src/app/blog/[slug]/page.tsx) from post.faqs. The literal
           copy that used to live here duplicated all three types. */}
-      {/* Quick Answer */}
-      <div className="bg-orange-50 border-l-4 border-orange-500 p-6 rounded-r-lg mb-8">
-        <p className="text-sm font-semibold text-orange-700 uppercase tracking-wide mb-2">Quick Answer</p>
-        <p className="text-gray-800 font-medium">
-          A small business should budget $1,500–$5,000 a month for agency GEO, according to WebFX&apos;s May 2026 pricing guide, or $0 in tools and 4–6 hours a month to do it yourself. Mid-size companies budget $5,000–$25,000+ and enterprises $25,000–$50,000+. One-off projects such as audits run $5,000–$50,000, and tools alone cost $10–$1,000+ a month. Here is what each level delivers.
-        </p>
-      </div>
-
       <div className="not-prose my-8 rounded-2xl border border-[#E5DFD7] bg-[#FAFAF7] p-5 md:p-6">
         <p className="text-base text-slate-800 leading-relaxed mb-4">
           <strong>Want a GEO quote you can compare line by line?</strong> We run GEO and classic SEO
@@ -189,6 +195,7 @@ export const post: BlogPost = {
         <ol className="list-decimal pl-5 space-y-1 text-[#B23E13] text-sm">
           <li><a href="#what-market-data-says">What the Market Data Actually Says About GEO Pricing</a></li>
           <li><a href="#ai-seo-cost">How Much Does AI SEO Cost?</a></li>
+          <li><a href="#extra-budget">Do I Need Extra Budget for GEO?</a></li>
           <li><a href="#pricing-tiers">The Four GEO Pricing Tiers. What You Get at Each Level</a></li>
           <li><a href="#mid-size-enterprise">GEO Cost for Mid-Size and Enterprise Companies</a></li>
           <li><a href="#pricing-models">GEO Pricing Models: Retainers, Projects, Hourly and Packages</a></li>
@@ -204,7 +211,7 @@ export const post: BlogPost = {
         A few years ago, nobody had a line item called &ldquo;GEO&rdquo; on their marketing invoice. Today, published price guides put <a href="/glossary" className="text-[#B23E13] hover:underline font-medium">Generative Engine Optimization</a> retainers anywhere from $1,500 to $50,000+ a month, with productized packages starting around $500, and most business owners have no framework to evaluate whether any of it is worth paying for.
       </p>
       <p>
-        This post gives you that framework. Real pricing ranges sourced from published market data, what each tier actually delivers, how the bill changes for mid-size and enterprise companies, what to watch out for, and what you can realistically do yourself for free.
+        In short: WebFX&apos;s May 2026 guide puts mid-size companies at $5,000–$25,000+ a month and enterprises at $25,000–$50,000+, one-off projects such as audits at $5,000–$50,000, and tools alone at $10–$1,000+ a month. This post gives you the framework behind those numbers. Real pricing ranges sourced from published market data, what each tier actually delivers, how the bill changes for mid-size and enterprise companies, what to watch out for, and what you can realistically do yourself for free.
       </p>
 
       {/* Section 1 */}
@@ -296,6 +303,43 @@ export const post: BlogPost = {
         <a href="/services/ai-seo" className="text-[#B23E13] hover:underline font-medium">AI SEO services</a> are scoped.
       </p>
 
+      {/* Section: extra budget */}
+      <h2 id="extra-budget" className="text-2xl font-bold mt-10 mb-4">Do I Need Extra Budget for GEO?</h2>
+      <p>
+        Usually not a fully separate one. GEO and SEO share most of the same work, so a small business can start by moving part of its SEO budget and add more once tracking shows where AI tools leave it out. Only two costs are new.
+      </p>
+
+      <div className="not-prose my-6 rounded-xl border border-[#E5DFD7] bg-white p-5">
+        <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-4">Where a GEO budget goes</p>
+        <div className="grid gap-4 sm:grid-cols-[7fr_5fr]">
+          <div className="rounded-lg border border-[#E5DFD7] bg-[#FAFAF7] p-4">
+            <p className="font-fj-mono text-xs uppercase tracking-wider text-slate-600 mb-2">Already in an SEO budget</p>
+            <ul className="space-y-2 text-sm text-slate-800">
+              <li>Answer-first pages that state the answer in the first sentence</li>
+              <li>Schema, the code that labels your pages for machines</li>
+              <li>Technical fixes, such as AI crawlers blocked in robots.txt</li>
+              <li>Mentions of your business on other trusted sites</li>
+            </ul>
+          </div>
+          <div className="rounded-lg border border-[#E5DFD7] border-l-4 border-l-[#F05A28] bg-white p-4">
+            <p className="font-fj-mono text-xs uppercase tracking-wider text-[#B23E13] mb-2">New for GEO</p>
+            <ul className="space-y-2 text-sm text-slate-800">
+              <li><strong>AI visibility tracking:</strong> $50 to $1,000+ a month for software (WebFX, May 2026), or $0 if you test by hand</li>
+              <li><strong>Extra outreach</strong> to earn brand mentions, the most labor-heavy part of any GEO program</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <h3 className="text-xl font-semibold mt-6 mb-3">Budget considerations for small businesses</h3>
+      <ul className="list-disc pl-6 space-y-2">
+        <li><strong>Start from your SEO spend.</strong> Backlinko&apos;s December 2025 survey puts the average SEO retainer at $1,000 to $2,500 a month. Ask how much of that already pays for content, schema and technical fixes.</li>
+        <li><strong>Price the tracking line.</strong> Otterly lists $29 a month for 15 tracked prompts (September 2026). Manual testing in ChatGPT, Gemini and Perplexity costs nothing.</li>
+        <li><strong>Know the pricing model.</strong> A retainer, a project fee, hourly consulting and a productized package are four different numbers for four different jobs.</li>
+        <li><strong>Plan for time.</strong> Expect 3 to 6 months before results in low to medium competition categories, and 6 to 12 months in crowded ones.</li>
+        <li><strong>Or spend hours instead of dollars.</strong> The DIY route costs $0 in tools and about 4 to 6 hours a month.</li>
+      </ul>
+
       {/* Section 2 */}
       <h2 id="pricing-tiers" className="text-2xl font-bold mt-10 mb-4">The Four GEO Pricing Tiers. What You Get at Each Level</h2>
 
@@ -380,7 +424,7 @@ export const post: BlogPost = {
       </p>
       <ul className="list-disc pl-6 space-y-3">
         <li>
-          <strong>Markets.</strong> Every country you sell in needs its own set of test questions, because AI assistants can give a buyer in the UK or Germany different answers than a buyer in the US. The tracking itself is rarely the expensive part: Otterly lists multi-country support for 50+ countries on its plans, and Peec AI says it does not charge extra for regions or languages. The cost is the extra prompts, localized pages and local outreach each market needs.
+          <strong>Markets.</strong> Every country you sell in needs its own set of test questions, because AI assistants can give a buyer in one country different answers than a buyer in another. The tracking itself is rarely the expensive part: Otterly lists multi-country support for 50+ countries on its plans, and Peec AI says it does not charge extra for regions or languages. The cost is the extra prompts, localized pages and local outreach each market needs.
         </li>
         <li>
           <strong>Products and business units.</strong> Five product lines means five sets of buying questions, five competitor lists and five sets of comparison pages. Each one behaves like its own small GEO program.
@@ -456,7 +500,7 @@ export const post: BlogPost = {
       </p>
       <ul className="list-disc pl-6 space-y-3">
         <li>
-          <strong>Third-party mention acquisition.</strong> This is the highest-cost and highest-impact component. Getting your business named in an authoritative editorial context requires human relationships, persistent outreach, and time. One genuinely secured placement in a regional business journal takes 3–8 hours of professional effort. Agencies that guarantee 4+ placements per month at $800 total are either generating low-quality content farm placements (worthless for AI visibility) or they are underpricing unsustainably.
+          <strong>Third-party mention acquisition.</strong> This is the highest-cost and highest-impact component. Getting your business named in an authoritative editorial context requires human relationships, persistent outreach, and time. One secured placement in a regional business journal takes 3–8 hours of professional effort. Agencies that guarantee 4+ placements per month at $800 total are either generating low-quality content farm placements (worthless for AI visibility) or they are underpricing unsustainably.
         </li>
         <li>
           <strong>Content production quality.</strong> Answer-first content restructuring and original article writing done correctly take 4–8 hours per piece. Agencies promising 8 articles per month at entry-level pricing are producing commodity content that adds no brand authority and contributes nothing to AI citation frequency. Volume without quality is negative ROI in GEO.
@@ -475,7 +519,7 @@ export const post: BlogPost = {
         <li><strong>Hour 1:</strong> Run monthly AI visibility test across ChatGPT (Browse enabled), Gemini, and Perplexity, or start with our free <a href="/ai-visibility-checker" className="text-[#B23E13] hover:underline font-medium">AI visibility checker</a> to see whether those assistants mention you at all. Log which competitors appear and which queries trigger recommendations. Track this month-over-month in a spreadsheet.</li>
         <li><strong>Hour 2:</strong> Rewrite the opening paragraph of one service page using answer-first structure, direct answer in sentence one, explanation following. Add or update the FAQ section with 5 new questions drawn from Google&apos;s People Also Ask for your primary keyword.</li>
         <li><strong>Hour 3:</strong> Send 15 review request texts to recent customers. Update your Google Business Profile with a fresh post. Verify Bing Places for Business is claimed and current, this is the most overlooked step because ChatGPT Browse runs on Bing.</li>
-        <li><strong>Hour 4:</strong> Check a journalist request service such as HARO for requests in your industry. Respond to 2–3 relevant ones. Search for &ldquo;best [your service] in [your city] 2026&rdquo; and email the authors of top-ranking roundup posts asking to be considered for inclusion or for a future update.</li>
+        <li><strong>Hour 4:</strong> Check a journalist request service such as HARO for requests in your industry. Respond to 2–3 relevant ones. Search for &ldquo;best [your service] in [your city] 2027&rdquo; and email the authors of top-ranking roundup posts asking to be considered for inclusion or for a future update.</li>
         <li><strong>Hour 5:</strong> Check schema validation via validator.schema.org on your top 3 pages. Fix any errors flagged. Add FAQPage schema to one page that is currently missing it.</li>
       </ul>
       <p>
@@ -510,15 +554,14 @@ export const post: BlogPost = {
       <p>
         For most small businesses with budgets under $3,000/month, an integrated SEO + GEO program is a more efficient use of budget than two separate retainers. Read our complete{' '}
         <a href="/blog/seo-cost-small-business-2026" className="text-[#B23E13] hover:underline font-medium">SEO cost guide for small businesses</a>{' '}
-        to understand what traditional SEO retainers include before comparing to GEO pricing. The channels reinforce each other: the same third-party mention that improves AI visibility also builds domain authority for Google ranking. The same answer-first content that gets cited by ChatGPT also tends to rank higher in Google because it is genuinely more useful, and if you sell products it is the same structured content that <a href="/agentic-commerce" className="text-[#B23E13] hover:underline font-medium">agentic commerce</a> assistants read when they shop on a customer&apos;s behalf.
+        to understand what traditional SEO retainers include before comparing to GEO pricing. The channels reinforce each other: the same third-party mention that improves AI visibility also builds domain authority for Google ranking. The same answer-first content that gets cited by ChatGPT also tends to rank higher in Google because it is more useful, and if you sell products it is the same structured content that <a href="/agentic-commerce" className="text-[#B23E13] hover:underline font-medium">agentic commerce</a> assistants read when they shop on a customer&apos;s behalf.
       </p>
       <p>
         The practical question is not &ldquo;GEO or SEO?&rdquo;, a framing we take apart in{' '}
         <a href="/blog/is-geo-replacing-seo-2026" className="text-[#B23E13] hover:underline font-medium">our analysis of whether GEO is replacing SEO</a>, it is &ldquo;which provider understands both channels well enough to run an integrated program without double-billing you for the overlap?&rdquo; That is the integration we run for US businesses through our{' '}
         <a href="/services/generative-engine-optimization" className="text-[#B23E13] hover:underline font-medium">generative engine optimization services</a>{' '}
         and{' '}
-        <a href="/services/ai-seo" className="text-[#B23E13] hover:underline font-medium">AI SEO services</a>, and for UK businesses through{' '}
-        <a href="/uk/ai-seo" className="text-[#B23E13] hover:underline font-medium">our UK AI SEO service</a>.
+        <a href="/services/ai-seo" className="text-[#B23E13] hover:underline font-medium">AI SEO services</a>.
       </p>
 
       {/* CTA */}
@@ -553,7 +596,7 @@ export const post: BlogPost = {
         <div>
           <p className="font-semibold text-gray-900">Bhavesh Barot</p>
           <p className="text-sm text-gray-600">
-            Founder, FactoryJet. Bhavesh has built and optimized websites for 500+ small businesses across the US, UK and UAE and tracks AI search visibility as part of every client engagement. He writes about what actually moves the needle in GEO, not what agencies want you to believe does.
+            Founder, FactoryJet. FactoryJet has delivered 500+ projects since 2014, and Bhavesh tracks AI search visibility as part of every client engagement. He writes about what actually moves the needle in GEO, not what agencies want you to believe does.
           </p>
         </div>
       </div>

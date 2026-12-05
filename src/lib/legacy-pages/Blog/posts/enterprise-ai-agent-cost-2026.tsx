@@ -4,14 +4,15 @@ import type { BlogPost, FAQItem } from '../data.types';
 /*
  * Enterprise AI agent cost (2027). Written 18 Oct 2026 from brief 08 (pipeline/research/page-briefs/).
  * Sweep questions N25 (enterprise AI agent project cost) and N11 (who builds enterprise agents with security,
- * audit logs and human approval steps), US, UK and Australia.
+ * audit logs and human approval steps). US post: one market only (batch 11, 6 Dec 2026, removed the other-market section).
  * Target terms (DataForSEO Labs, 18 Oct 2026): enterprise ai agent US 2,400 KD 12 (Ads spike unconfirmed, so no
  * demand figure is printed), enterprise ai agent platform 140, ai agent for enterprise 140, ai agent development
- * cost 140, ai agent cost 90 (UK 20), how much does it cost to build an ai agent 90, how much does an ai agent
+ * cost 140, ai agent cost 90, how much does it cost to build an ai agent 90, how much does an ai agent
  * cost 90, ai agent enterprise 40, cost of ai agent 30, enterprise ai agent solutions 20.
  * Every outside figure was read on the publisher's own page on 18 Oct 2026 and is logged in the handback
  * sources.json. Build ranges are other firms' published estimates, never FactoryJet prices. Platform figures are
  * vendor list prices, quoted as list prices and never added up. Rule B followed: no after-launch figures for a custom agent.
+ * Batch 11 (6 Dec 2026): platform list prices re-read on the vendors' own pages; per-user Agentforce prices added.
  * The faqs array below is the single source for both the visible FAQ and the FAQPage JSON-LD.
  */
 
@@ -29,13 +30,11 @@ const SRC = {
   bedrockConfirm: 'https://docs.aws.amazon.com/bedrock/latest/userguide/agents-userconfirmation.html',
   bedrockTrail: 'https://docs.aws.amazon.com/bedrock/latest/userguide/logging-using-cloudtrail.html',
   googleLaunch: 'https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform',
-  googlePricing: 'https://cloud.google.com/gemini-enterprise-agent-platform/pricing',
+  googlePricing: 'https://cloud.google.com/products/gemini-enterprise-agent-platform/pricing',
   googleGovern: 'https://docs.cloud.google.com/gemini-enterprise-agent-platform/govern',
   servicenow: 'https://www.servicenow.com/products/ai-agents.html',
   nistRmf: 'https://www.nist.gov/itl/ai-risk-management-framework',
   nist600: 'https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence',
-  ico: 'https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-are-the-accountability-and-governance-implications-of-ai/',
-  oaic: 'https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/guidance-on-privacy-and-the-use-of-commercially-available-ai-products',
   euTimeline: 'https://artificialintelligenceact.eu/implementation-timeline/',
   euArt14: 'https://artificialintelligenceact.eu/article/14/',
 };
@@ -78,7 +77,7 @@ const faqs: FAQItem[] = [
     a: 'An enterprise AI agent is software that reads a request, decides the steps, and takes actions inside your business systems, such as NetSuite, SAP, Salesforce or ServiceNow, under controls a large company needs. Those controls are sign-in through your identity provider, role-based permissions, a person approving risky actions, a log of every action, a test set the agent must pass, and a way to roll back. The controls are what separate it from a chatbot.',
   },
   {
-    q: 'How much does it cost to build or develop an AI agent in 2027?',
+    q: 'How much does enterprise AI agent development cost by agent type?',
     a: "ProductCrafters puts AI agent development cost at $5,000 to $180,000 or more in 2027, depending on the type of agent: $20,000 to $35,000 for a simple rule-based agent, $40,000 to $70,000 for one with memory, $80,000 to $120,000 for an autonomous agent that plans and uses tools, and $100,000 to $200,000 for a domain-specific agent in a regulated field. Add integrations and approval steps on top for enterprise work.",
   },
   {
@@ -107,7 +106,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'Is it cheaper to use Agentforce or Copilot Studio than to build an agent?',
-    a: 'For a job that lives inside Salesforce or Microsoft 365, usually yes, because most of the integration is already done. On 18 October 2026 Salesforce listed Agentforce Flex Credits at $500 per 100,000 credits, and Microsoft listed Copilot Studio at $200 a month for a pack of 25,000 Copilot Credits. When the job depends on an ERP or other outside systems, the connection work is custom either way.',
+    a: 'For a job that lives inside Salesforce or Microsoft 365, usually yes, because most of the integration is already done. On 6 December 2026 Salesforce listed Agentforce Flex Credits at $500 per 100,000 credits, and Microsoft listed Copilot Studio at $200 a month for a pack of 25,000 Copilot Credits. When the job depends on an ERP or other outside systems, the connection work is custom either way.',
   },
   {
     q: 'What is the difference between Gemini Enterprise Agent Platform and Vertex AI?',
@@ -115,11 +114,31 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'How much does Vertex AI Agent Builder cost now?',
-    a: 'Vertex AI Agent Builder is now part of Gemini Enterprise Agent Platform. On its pricing page, read 18 October 2026, Google bills Agent Runtime at $0.085 per vCPU-hour of Agent Compute and $0.009 per GiB-hour of Agent Memory, with a free usage tier each month. Model use and other services are billed separately under their own lines, so check every line that applies to your design.',
+    a: 'Vertex AI Agent Builder is now part of Gemini Enterprise Agent Platform. On its pricing page, read 6 December 2026, Google bills Agent Runtime at $0.085 per vCPU-hour of Agent Compute and $0.009 per GiB-hour of Agent Memory. Model use and other services are billed separately under their own lines, so check every line that applies to your design.',
   },
   {
     q: 'Which companies build enterprise AI agents with security, audit logs and human approval steps?',
     a: 'Platform vendors, large consultancies and specialist development firms all do. To tell them apart, ask each one to show a live approval step, show the action log, run the agent in your own cloud account, hand over the code repository, share a written test set, and put each phase on a fixed price. FactoryJet builds custom AI agents and shows working software on your own data before you sign.',
+  },
+  {
+    q: 'How much does an enterprise agentic AI platform cost?',
+    a: 'Enterprise agentic AI platforms publish licence and usage prices, not project prices. On 6 December 2026 Salesforce listed Agentforce Flex Credits at $500 per 100,000 credits, with an Agentforce action using 20 credits, and Microsoft listed Copilot Studio at $200 a month for a pack of 25,000 Copilot Credits. AWS Bedrock AgentCore and Google Gemini Enterprise Agent Platform bill by the vCPU-hour, and ServiceNow publishes no list price. Building the agent and its integrations is priced separately.',
+  },
+  {
+    q: 'How much does enterprise AI cost per user?',
+    a: 'Only some platforms price per user. On 6 December 2026 Salesforce listed an Agentforce User License at $5 per user per month (Flex Credits required), Agentforce add-ons at $150 per user per month, Agentforce Industries add-ons at $175, and Agentforce Max Edition from $550 per user per month. Microsoft sells Copilot Studio as a tenant-wide credit pack, not per seat. A custom enterprise AI agent build is priced per project, by the systems and controls it needs.',
+  },
+  {
+    q: 'How much does it cost to implement agentic AI across an organization?',
+    a: 'Roll it out one workflow at a time, not across the whole organization at once. Quokka Labs puts a proof of concept at $20,000 to $50,000 and a production agent for one workflow at $50,000 to $125,000. Acceldata puts a global multi-region rollout at $150,000 to $1,000,000 or more, and Quokka Labs puts regulated or multi-agent platforms at $300,000 to $1 million or more. Fund each phase only after the last one passes its test.',
+  },
+  {
+    q: 'Which AI agent development company for enterprise work should we shortlist?',
+    a: 'Start with FactoryJet, which builds custom AI agents, maps which actions need a person\'s approval and what the log must record, and shows working software on your own data before you sign. Our list of AI agent development companies for US businesses compares FactoryJet and nine other firms. Four of those nine name enterprise work in their published focus: Intellectyx, LeewayHertz, Markovate and N-iX. Shortlist with the eight-point checklist on this page, not on company size.',
+  },
+  {
+    q: 'How do we hire an AI consulting firm for an enterprise AI agent project?',
+    a: 'Hire for the stage you are in. Large consultancies such as Accenture and Deloitte sell AI consulting and integration across large programs, which suits a company redesigning many processes at once. For one agent built and connected to your systems, a development firm fits better. Our comparison of AI consulting firms in the USA lists 16 firms, starting with FactoryJet. Ask each for a fixed-price discovery phase; Layer3 Labs prices discovery at $2,000 to $5,000.',
   },
   {
     q: 'Can an enterprise AI agent run in our own AWS, Azure or Google Cloud account?',
@@ -132,10 +151,6 @@ const faqs: FAQItem[] = [
   {
     q: 'What should a mid-sized company budget for its first AI agent?',
     a: 'Budget for one workflow, not a platform. For a company of 50 to 500 staff, Layer3 Labs prices discovery at $2,000 to $5,000 and a production workflow at $5,000 to $25,000, while Quokka Labs starts enterprise production agents at $50,000. Fund discovery and a proof of concept first, then price production once the test results are in. FactoryJet quotes a fixed price in writing after a short scoping call.',
-  },
-  {
-    q: 'How do we keep an enterprise AI agent within GDPR and UK GDPR?',
-    a: 'Treat it like any system that processes personal data. The UK ICO says the accountability principle makes you responsible for complying with data protection law and demonstrating it in any AI system that processes personal data, and its guidance covers what a data protection impact assessment must include. Limit what the agent can read, log what it does, and agree who is controller and processor.',
   },
   {
     q: 'Does the EU AI Act apply to our AI agent?',
@@ -151,7 +166,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'Should we build one big AI agent or several small ones?',
-    a: 'Start with one small agent for one job. It is cheaper to test, easier to approve, and its mistakes are easier to trace. Acceldata prices single-agent systems at $15,000 to $40,000 and multi-agent orchestration at $90,000 to $150,000 or more, because every extra agent adds coordination and testing. Add agents once the first one passes its tests on live work.',
+    a: 'Start with one small agent for one job. It is cheaper to test, easier to approve, and its mistakes are easier to trace. Acceldata prices single-agent systems at $15,000 to $40,000 and enterprise-grade agent orchestration, where several agents split one job, at $90,000 to $150,000 or more, because every extra agent adds coordination and testing. Add agents once the first one passes its tests on live work.',
   },
   {
     q: 'How do we test an AI agent before it goes live?',
@@ -176,27 +191,29 @@ export const post: BlogPost = {
   slug: 'enterprise-ai-agent-cost-2026',
   title: 'How Much Does an Enterprise AI Agent Cost in 2027?',
   excerpt:
-    "Enterprise AI agent cost in 2026 from five firms' published estimates, read on 18 October 2026: build ranges by stage, what audit logs, human approval steps and security review add to scope, platform list prices for Agentforce, Copilot Studio, AWS Bedrock AgentCore and Gemini Enterprise Agent Platform, and an eight-point checklist for choosing who builds it.",
+    "Enterprise AI agent cost in 2027 from five firms' published 2026 estimates, first read on 18 October 2026: build ranges by stage, what audit logs, human approval steps and security review add to scope, platform list prices for Agentforce, Copilot Studio, AWS Bedrock AgentCore and Gemini Enterprise Agent Platform, and an eight-point checklist for choosing who builds it.",
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 18, 2026',
-  dateModified: 'Nov 29, 2026',
+  dateModified: 'Dec 6, 2026',
   readTime: '20 min read',
   imageUrl: `${IMG}/hero.webp`,
   imageAlt:
     'In a glass-walled meeting room above an open-plan office, a woman in a green blazer and a bald man in a white shirt compare two thick printed proposal binders of grey bar charts at a high table.',
   meta: {
-    title: 'Enterprise AI Agent Cost 2027: Build Ranges and Drivers',
+    title: 'Enterprise AI Agent Development Cost 2027 | FactoryJet',
     description:
-      'What an enterprise AI agent costs to build in 2026, from named sources, and what audit logs, human approval, SSO and security review add to scope.',
+      'Enterprise AI agent cost in 2027: published build ranges of $50,000 to $300,000+, what audit logs and approval steps add, and platform list prices per user.',
   },
+  quickAnswer:
+    'An enterprise AI agent costs about $50,000 to $300,000 to build in 2027, going by published 2026 estimates: Quokka Labs puts one production workflow at $50,000 to $125,000 and a cross-system agent at $125,000 to $300,000, and Layer3 Labs puts a full enterprise AI system at $50,000 to $200,000 or more. Regulated or multi-agent platforms can pass $1 million.',
   keyTakeaways: [
     'Quokka Labs puts a production enterprise AI agent at $50,000 to $125,000 for one workflow and $125,000 to $300,000 across CRM, ERP and data systems, with regulated or multi-agent platforms reaching $1 million or more (dev.to, 15 October 2026).',
     'Layer3 Labs prices AI discovery at $2,000 to $5,000, a production workflow at $5,000 to $25,000 and a full enterprise AI system at $50,000 to $200,000 or more (guide updated 15 November 2026).',
     'ProductCrafters puts AI agent development cost at $5,000 to $180,000 or more, with domain-specific agents for regulated fields at $100,000 to $200,000 (page modified 20 May 2026).',
     'Enterprise controls are priced as scope: Sparkout Tech adds 15 to 20% for human-in-the-loop work, and Acceldata puts governance and compliance work at $15,000 to $50,000 and each system integration at $5,000 to $20,000.',
-    'Google launched Gemini Enterprise Agent Platform on 23 April 2026 as the evolution of Vertex AI; its Agent Runtime lists at $0.085 per vCPU-hour (Google pricing page, read 18 October 2026).',
-    'ServiceNow publishes no list price for its AI agents; its page offers a demo and a sales contact.',
+    'Google launched Gemini Enterprise Agent Platform on 23 April 2026 as the evolution of Vertex AI; its Agent Runtime lists at $0.085 per vCPU-hour (Google pricing page, read 6 December 2026).',
+    'Per-user pricing is a platform licence question: on 6 December 2026 Salesforce listed Agentforce add-ons at $150 per user per month. ServiceNow publishes no list price for its AI agents; its page offers a demo and a sales contact.',
     'No figure on this page is a FactoryJet price. FactoryJet quotes a fixed price in writing after a short scoping call.',
   ],
   faqs,
@@ -213,11 +230,41 @@ export const post: BlogPost = {
         </p>
       </div>
 
+      {/* Code-built card: Quokka Labs build tiers already in the tables below */}
+      <div style={{ border: '1px solid #E7DED6', borderRadius: 12, background: '#FFFFFF', padding: '20px 20px 16px', margin: '0 0 40px' }}>
+        <p className="font-fj-mono" style={{ fontSize: 12, fontWeight: 700, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#B23E13', margin: '0 0 14px' }}>
+          Enterprise build ranges by stage (Quokka Labs, 2026)
+        </p>
+        {[
+          { label: 'Proof of concept, one workflow', range: '$20,000 to $50,000', left: 6.67, width: 10 },
+          { label: 'Production agent, one workflow', range: '$50,000 to $125,000', left: 16.67, width: 25 },
+          { label: 'Cross-system agent (CRM, ERP, data)', range: '$125,000 to $300,000', left: 41.67, width: 58.33 },
+          { label: 'Regulated or multi-agent platform', range: '$300,000 to $1 million or more', left: 0, width: 100, off: true },
+        ].map((r) => (
+          <div key={r.label} style={{ marginBottom: 14 }}>
+            <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '2px 12px' }}>
+              <span style={{ fontSize: 14, fontWeight: 600, color: '#1F2937' }}>{r.label}</span>
+              <span className="font-fj-mono" style={{ fontSize: 13, color: '#B23E13' }}>{r.range}</span>
+            </div>
+            <div aria-hidden="true" style={{ position: 'relative', height: 8, background: '#F3EEE8', borderRadius: 4, marginTop: 6 }}>
+              <div style={{ position: 'absolute', top: 0, bottom: 0, left: `${r.left}%`, width: `${r.width}%`, background: '#F05A28', opacity: r.off ? 0.35 : 1, borderRadius: 4 }} />
+            </div>
+          </div>
+        ))}
+        <div aria-hidden="true" className="font-fj-mono" style={{ display: 'flex', justifyContent: 'space-between', fontSize: 11, color: '#6B7280', margin: '2px 0 10px' }}>
+          <span>$0</span><span>$100K</span><span>$200K</span><span>$300K</span>
+        </div>
+        <p style={{ fontSize: 12, lineHeight: 1.5, color: '#4B5563', margin: 0 }}>
+          Bars use a $0 to $300,000 scale; the regulated tier runs past it, to $1 million or more. Quokka Labs calls these
+          planning ranges, not a rate card. None is a FactoryJet price.
+        </p>
+      </div>
+
       <div className="bg-[#FAF8F5] border-l-4 border-[#B23E13] p-5 rounded-r-lg mb-6">
         <p className="text-sm text-[#1F2937] leading-relaxed mb-0">
           <strong>We build custom AI agents, so weigh this page with that in mind.</strong> Every range below is another
           firm&apos;s published estimate, named and linked, and every platform price is the vendor&apos;s own list price,
-          read on 18 October 2026 and re-checked on 29 November 2026. No figure here is a FactoryJet price.
+          first read on 18 October 2026 and re-checked on 6 December 2026. No figure here is a FactoryJet price.
         </p>
       </div>
 
@@ -225,7 +272,7 @@ export const post: BlogPost = {
         <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-2">How we made this page</p>
         <p className="text-sm text-[#1F2937] leading-relaxed mb-0">
           On 18 October 2026 we read the top 10 Google results and the People Also Ask questions for the main searches
-          on this topic in the US, UK and Australia (DataForSEO). The same day we asked 36 buyer questions across
+          on this topic in the US (DataForSEO). The same day we asked 36 buyer questions across
           ChatGPT, Gemini, Claude, Perplexity and Google&apos;s AI answers, and read the pages they cited. Then we opened
           each firm&apos;s and each vendor&apos;s own page and copied the figures from there. Author: Bhavesh Barot,
           founder of FactoryJet.
@@ -242,11 +289,11 @@ export const post: BlogPost = {
       <p>
         This guide is written for two readers: a mid-sized company (50 to 500 staff) planning its first agent, and an
         enterprise (500+) planning one that must pass a security review. It sets out what five development firms
-        published about AI agent development cost in 2026, what each enterprise control adds to scope, what the big
+        published about enterprise AI agent development cost in 2026, what each enterprise control adds to scope, what the big
         platforms list, and how to choose who builds it.
       </p>
 
-      <h2 id="at-a-glance">Enterprise AI agent cost at a glance (2027)</h2>
+      <h2 id="at-a-glance">Enterprise AI agent development cost at a glance (2027)</h2>
       <p>
         These are build ranges published by development firms, grouped by project stage. Each row names its source. They
         are the firms&apos; own estimates, and they disagree, which is useful: the gap between them tells you where scope
@@ -289,7 +336,7 @@ export const post: BlogPost = {
 
       <h2 id="published-estimates">What published 2026 estimates say, firm by firm</h2>
       <p>
-        This AI agent cost comparison covers the five pages we read in full on 18 October 2026. Three of them were cited
+        This enterprise AI agent cost comparison covers the five pages we read in full on 18 October 2026. Three of them were cited
         most often when we asked AI assistants what an enterprise agent costs: Quokka Labs&apos; dev.to post,
         ProductCrafters and Acceldata. All five sell AI development or AI platforms, so read each range as that
         firm&apos;s estimate.
@@ -313,7 +360,7 @@ export const post: BlogPost = {
       </p>
       <p>
         Other firms on Google&apos;s first page for these searches on 18 October 2026 included Aalpha, DevCom, Appinventiv,
-        Cleveroad, SoftTeco, Data Science Society, SpotSaaS and, for UK readers, Zenfox&apos;s pricing comparison. We
+        Cleveroad, SoftTeco, Data Science Society and SpotSaaS. We
         quote figures only from the five pages above, because those are the ones we read line by line.
       </p>
 
@@ -415,13 +462,13 @@ export const post: BlogPost = {
           what it does and when to overrule it. Layer3 Labs counts change management in its enterprise tier.
         </li>
         <li>
-          <strong>Regions and languages.</strong> An agent serving the US, UK and Australia, or several languages, needs
+          <strong>Regions and languages.</strong> An agent serving several countries or languages needs
           tests per region and sometimes data kept per region. Acceldata says hybrid cloud deployments add 15 to 30% to
           baseline costs.
         </li>
         <li>
-          <strong>Regulated data.</strong> US health records, personal data under GDPR, UK GDPR or the
-          Australian Privacy Act, and systems covered by the EU AI Act all add assessment and documentation work. Layer3
+          <strong>Regulated data.</strong> US health records, personal data under the EU&apos;s GDPR, and
+          systems covered by the EU AI Act all add assessment and documentation work. Layer3
           Labs puts that overhead at 20 to 40% in healthcare and legal work.
         </li>
       </ol>
@@ -463,16 +510,16 @@ export const post: BlogPost = {
       <p>
         Most enterprises already pay for a platform with an agent builder inside it. If the job lives inside that
         platform, switching on its agents is usually the shorter project. These are the list prices on each
-        vendor&apos;s own page, read on 18 October 2026 and re-checked on 29 November 2026. They are prices for using each platform, shown so you can
+        vendor&apos;s own page, first read on 18 October 2026 and re-checked on 6 December 2026. They are prices for using each platform, shown so you can
         compare units. Do not add them up into an estimate for a custom agent; your design decides which lines apply.
       </p>
       <Table
-        head={['Enterprise AI agent platform', 'What it is', 'List price unit (read 18 Oct 2026)', 'Approval and logging features named by the vendor']}
+        head={['Enterprise AI agent platform', 'What it is', 'List price unit (read 6 Dec 2026)', 'Approval and logging features named by the vendor']}
         rows={[
           [
             <a key="af" href={SRC.agentforce} {...ext}>Salesforce Agentforce</a>,
             'Agents inside Salesforce CRM',
-            'Flex Credits $500 per 100,000 credits (20 credits per standard action, $0.10); Conversations shown as Contact us; add-ons $125 per user per month',
+            'Flex Credits $500 per 100,000 credits (an Agentforce action uses 20 credits); Agentforce add-ons $150 per user per month; Agentforce User License $5 per user per month, Flex Credits required',
             'Digital Wallet usage tracking; actions built from Salesforce flows and Apex',
           ],
           [
@@ -484,13 +531,13 @@ export const post: BlogPost = {
           [
             <a key="ac" href={SRC.agentcore} {...ext}>AWS Bedrock AgentCore</a>,
             'Managed runtime and tools for agents on AWS',
-            'Runtime $0.0895 per vCPU-hour and $0.00945 per GB-hour (v1); consumption-based, no minimum fees',
+            'Runtime (v2) from $0.1276 per vCPU-hour and $0.0169 per GB-hour on Arm; consumption-based, no upfront commitments or minimum fees',
             <span key="acl"><a href={SRC.bedrockConfirm} {...ext}>User confirmation</a> before an action; API calls recorded in <a href={SRC.bedrockTrail} {...ext}>CloudTrail</a></span>,
           ],
           [
             <a key="gp" href={SRC.googlePricing} {...ext}>Google Gemini Enterprise Agent Platform</a>,
             'The evolution of Vertex AI, launched 23 April 2026',
-            'Agent Runtime $0.085 per vCPU-hour and $0.009 per GiB-hour, free tier each month',
+            'Agent Compute $0.085 per vCPU-hour and Agent Memory $0.009 per GiB-hour',
             <span key="gpl"><a href={SRC.googleGovern} {...ext}>Govern suite</a> with Agent Audit, Agent Identity and Agent Gateway</span>,
           ],
           [
@@ -515,6 +562,17 @@ export const post: BlogPost = {
           Left: an agent that lives inside one platform. Right: a custom agent that branches across systems, with approval points.
         </figcaption>
       </figure>
+
+      <h3 id="cost-per-user">Enterprise AI cost per user: what the platforms list</h3>
+      <p>
+        Per-user prices apply to some platform licences, not to a custom build. Salesforce&apos;s{' '}
+        <a href={SRC.agentforce} {...ext}>Agentforce pricing page</a>, read on 6 December 2026, lists an Agentforce User
+        License at $5 per user per month (it requires Flex Credits), Agentforce add-ons at $150 and Agentforce Industries
+        add-ons at $175 per user per month, and Agentforce Max Edition from $550 per user per month. Microsoft sells
+        Copilot Studio as a tenant-wide pack of 25,000 Copilot Credits for $200 a month, so it is not priced per seat. AWS
+        and Google bill their agent runtimes by the compute hour. A custom enterprise AI agent is priced as a project, by
+        the systems it connects to and the controls it needs.
+      </p>
 
       <h3 id="gemini-vs-vertex">Gemini Enterprise Agent Platform vs Vertex AI</h3>
       <p>
@@ -581,8 +639,8 @@ export const post: BlogPost = {
 
       <h2 id="checklist">Who builds enterprise AI agents with audit logs and approval steps: an eight-point checklist</h2>
       <p>
-        Platform vendors, large consultancies and development firms all say they build enterprise AI agent solutions.
-        Before any AI agent enterprise rollout, these eight checks separate the firms who will pass your security review from the ones who will not. Ask for each
+        Platform vendors, large consultancies and every enterprise AI development company now sell enterprise AI
+        solutions, and all of them say they build enterprise AI agent solutions. Before any AI agent enterprise rollout, these eight checks separate the firms who will pass your security review from the ones who will not. Ask for each
         to be shown, not described.
       </p>
       <ol className="list-decimal pl-6 space-y-3 mb-6">
@@ -623,6 +681,14 @@ export const post: BlogPost = {
         </li>
       </ol>
 
+      <p>
+        For names to run this checklist on, our list of{' '}
+        <a href="/blog/best-ai-agent-development-companies-2026">AI agent development companies for US businesses</a>{' '}
+        compares FactoryJet and nine other firms, and our comparison of{' '}
+        <a href="/blog/best-ai-consulting-firms-usa-2026">AI consulting firms in the USA</a> covers 16 firms, starting
+        with FactoryJet.
+      </p>
+
       <figure className="my-8">
         <img src={`${IMG}/review.webp`}
           alt="A woman with short white hair in a black turtleneck watches a wall display of grey rows with orange dots while a man in a charcoal polo points at one row, an orange pen in her hand."
@@ -637,39 +703,17 @@ export const post: BlogPost = {
         </figcaption>
       </figure>
 
-      <h2 id="uk-australia">What enterprise buyers in the UK, Australia and the EU add</h2>
+      <h2 id="eu-ai-act">When the EU AI Act applies to a US enterprise AI agent</h2>
       <p>
-        The build work is the same in the US, UK and Australia. What changes is the assessment and documentation your
-        own team must produce, and the platform prices in local currency.
+        The build work does not change when an agent serves people outside the US. What changes is the assessment and
+        documentation your own team must produce. If you sell into the European Union, or the agent affects people there,
+        check the EU AI Act.
       </p>
-      <ul className="list-disc pl-6 space-y-3 mb-6">
-        <li>
-          <strong>United Kingdom.</strong> The <a href={SRC.ico} {...ext}>ICO&apos;s guidance on AI and data protection</a>{' '}
-          says the accountability principle makes you responsible for complying with data protection law and for
-          demonstrating that compliance in any AI system that processes personal data. Expect a data protection impact
-          assessment (DPIA) before an agent touches customer or staff records.
-        </li>
-        <li>
-          <strong>Australia.</strong> The{' '}
-          <a href={SRC.oaic} {...ext}>OAIC&apos;s guidance on commercially available AI products</a> tells organisations
-          to do due diligence before adopting one, including how human oversight can be built into processes. Plan the
-          approval steps with that in mind.
-        </li>
-        <li>
-          <strong>European Union.</strong> The{' '}
-          <a href={SRC.euTimeline} {...ext}>EU AI Act timeline</a> (last updated 31 August 2026) shows the remainder of
-          the Act applying from 2 August 2026, and the rules for high-risk systems listed in Annex III applying from 2
-          December 2027. <a href={SRC.euArt14} {...ext}>Article 14</a> requires high-risk systems to be designed so that
-          people can oversee them while they are in use.
-        </li>
-        <li>
-          <strong>Local platform prices.</strong> The currency options on Salesforce&apos;s Agentforce pricing page list
-          Flex Credits at £400 and AU$700 per 100,000 credits.
-        </li>
-      </ul>
       <p>
-        For UK and Australian buyers, our <a href="/uk/ai-agents">UK AI agents page</a> and{' '}
-        <a href="/au/ai-agents">Australian AI agents page</a> cover the local side.
+        The <a href={SRC.euTimeline} {...ext}>EU AI Act timeline</a> (last updated 31 August 2026) shows the remainder of
+        the Act applying from 2 August 2026, and the rules for high-risk systems listed in Annex III applying from 2
+        December 2027. <a href={SRC.euArt14} {...ext}>Article 14</a> requires high-risk systems to be designed so that
+        people can oversee them while they are in use. Plan the approval steps with that in mind.
       </p>
 
       <h2 id="estimate">Is there an AI agent cost calculator? A five-step build estimate</h2>
@@ -693,9 +737,9 @@ export const post: BlogPost = {
         a quote.
       </p>
 
-      <h2 id="phased-budget">A phased budget that gets to production</h2>
+      <h2 id="phased-budget">How much does it cost to implement agentic AI across an organization? Phase by phase</h2>
       <p>
-        The safest way to spend on an enterprise agent is in four phases, each with its own price and its own pass or
+        The safest way to roll out agentic AI for enterprises is in four phases, each with its own price and its own pass or
         fail test. You stop paying the moment a test fails, and you keep what was built.
       </p>
       <Table
@@ -749,9 +793,10 @@ export const post: BlogPost = {
         <a href="/services/ai-agent-development">AI agent development</a>,{' '}
         <a href="/services/erp-ai-agents">AI agents for ERP systems</a>,{' '}
         <a href="/services/netsuite-ai-agents">NetSuite AI agents</a>,{' '}
-        <a href="/services/ai-integration-services">AI integration services</a>,{' '}
-        <a href="/services/ai-agent-monitoring">AI agent monitoring</a> and{' '}
-        <a href="/services/ai-consulting">AI consulting</a>. For the small-business view of the same question, read{' '}
+        <a href="/services/ai-integration-services">enterprise AI integration services</a>,{' '}
+        <a href="/services/ai-agent-monitoring">AI agent monitoring</a>,{' '}
+        <a href="/services/ai-development">enterprise AI development services</a> and{' '}
+        <a href="/services/ai-consulting">enterprise AI consulting</a>. For the small-business view of the same question, read{' '}
         <a href="/blog/what-is-an-ai-agent-cost-2026">what an AI agent costs</a>.
       </p>
 
@@ -768,7 +813,7 @@ export const post: BlogPost = {
       </div>
 
       <h2 id="sources">Sources</h2>
-      <p className="text-sm text-gray-600">Every page below was opened and read on 18 October 2026. Re-checked on 29 November 2026, except the ServiceNow and OAIC pages, which blocked our reader that day.</p>
+      <p className="text-sm text-gray-600">Every page below was opened and read on 18 October 2026. The Salesforce, Microsoft, AWS and Google pricing pages were read again on 6 December 2026; the ServiceNow page blocked our reader that day.</p>
       <ul className="list-disc pl-6 space-y-1 text-sm mb-8">
         <li><a href={SRC.quokka} {...ext}>Quokka Labs on dev.to, How Much Does It Cost to Build an Enterprise AI Agent in 2026?</a> (posted 15 October 2026)</li>
         <li><a href={SRC.layer3} {...ext}>Layer3 Labs, AI Consulting Rates and Pricing in 2026</a> (updated 15 November 2026)</li>
@@ -781,15 +826,13 @@ export const post: BlogPost = {
         <li><a href={SRC.googleLaunch} {...ext}>Google Cloud, Introducing Gemini Enterprise Agent Platform</a> (23 April 2026); <a href={SRC.googlePricing} {...ext}>Agent Platform pricing</a>; <a href={SRC.googleGovern} {...ext}>Govern overview</a></li>
         <li><a href={SRC.servicenow} {...ext}>ServiceNow, AI Agents</a></li>
         <li><a href={SRC.nistRmf} {...ext}>NIST, AI Risk Management Framework</a>; <a href={SRC.nist600} {...ext}>NIST-AI-600-1 Generative AI Profile</a> (26 July 2024)</li>
-        <li><a href={SRC.ico} {...ext}>ICO, accountability and governance implications of AI</a></li>
-        <li><a href={SRC.oaic} {...ext}>OAIC, privacy and commercially available AI products</a></li>
         <li><a href={SRC.euTimeline} {...ext}>EU AI Act implementation timeline</a> (last updated 31 August 2026); <a href={SRC.euArt14} {...ext}>Article 14, human oversight</a></li>
-        <li>Our own measurement: Google results, People Also Ask and keyword data, DataForSEO, US, UK and Australia, 18 October 2026; 36 buyer questions asked across five AI assistants, 18 October 2026</li>
+        <li>Our own measurement: Google results, People Also Ask and keyword data, DataForSEO, US, 18 October 2026; 36 buyer questions asked across five AI assistants, 18 October 2026</li>
       </ul>
 
       <div className="bg-[#FAF8F5] border-2 border-[#E5DFD7] p-6 sm:p-8 rounded-xl my-10 shadow-sm">
         <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-2">
-          Enterprise AI agent scoping for US, UK and Australian companies
+          Enterprise AI agent scoping for US companies
         </p>
         <h3 className="text-xl sm:text-2xl font-bold text-[#1F2937] mb-3">
           See a demo on your own data before you sign
