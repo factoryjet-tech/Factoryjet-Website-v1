@@ -47,20 +47,27 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
    - European Commission AI Act page (read 29 Oct 2026): Article 50 dates.
    No FactoryJet prices, no running-cost figures, no team location.
 
+   Batch 8 pass (4 Dec 2026): title, H1 and H2s moved to the service-intent
+   terms (ai automation services, ai automation company); "best ai automation
+   agencies" stays with /blog/best-ai-automation-agencies-usa-2026. New FAQs
+   answer US buyer questions from the Dec 2026 research set. Removed visible
+   links to two non-US pages (hreflang alternates kept).
+
    Schema: WebPage + Service + FAQPage (from FAQ_ITEMS, the array <FAQ>
    renders) + BreadcrumbList (from BREADCRUMB_ITEMS).
 ───────────────────────────────────────────────────────────────────────────── */
 
 const CANONICAL_URL = 'https://factoryjet.com/services/ai-automation';
-const PAGE_TITLE = 'AI Automation Agency & Services for US Teams | FactoryJet';
+const PAGE_TITLE = 'AI Automation Services & Company in the USA | FactoryJet';
 const PAGE_DESC =
-  'AI automation agency for US businesses. We build n8n, Make and Zapier workflows that move orders, invoices and leads between tools. Demo on your data first.';
-const PAGE_MODIFIED = '2026-11-16';
+  'AI automation services for US businesses. We build n8n, Make and Zapier workflows that move orders, invoices and leads, and show them on your data first.';
+const PAGE_MODIFIED = '2026-12-05';
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
 const LAYER3_URL = 'https://www.layer3labs.io/roi/ai-automation-agency-cost';
 const LAYER3_RATES_URL = 'https://www.layer3labs.io/guides/ai-consulting-rates-pricing';
 const COFOUNDERBASE_URL = 'https://cofounderbase.com/hire/ai-automation-agency-cost/';
 const CENSUS_URL = 'https://www.census.gov/library/stories/2026/05/ai-use-businesses.html';
+const linkCls = 'font-semibold text-[#B23E13] underline underline-offset-2';
 
 /* ── Typical market timelines (Layer3 Labs, updated 2 Jul 2026). ────────── */
 const TIMELINES = [
@@ -78,7 +85,7 @@ export const metadata: Metadata = {
     title: PAGE_TITLE,
     description: PAGE_DESC,
     url: CANONICAL_URL,
-    images: [{ url: 'https://factoryjet.com/og-default.png', width: 1200, height: 630, alt: 'FactoryJet: AI Automation Agency USA' }],
+    images: [{ url: 'https://factoryjet.com/og-default.png', width: 1200, height: 630, alt: 'FactoryJet: AI automation services in the USA' }],
     locale: 'en_US',
   },
   twitter: {
@@ -231,6 +238,12 @@ const FAQ_CATEGORIES: ReadonlyArray<FAQCategory> = [
 const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   {
     category: 'basics',
+    question: 'What is AI automation?',
+    answer:
+      'AI automation is software that does a repeated business task on its own, with a language model handling only the steps that need reading, such as an email, a PDF or a scan. The rest of the workflow runs on fixed rules: a paid order creates the invoice, and the warehouse is told in Slack. People still approve anything outside the rules. Most of it is built in n8n, Make or Zapier.',
+  },
+  {
+    category: 'basics',
     question: 'What is an AI automation agency?',
     answer:
       'An AI automation agency connects the tools you already use, so data moves between them without anyone retyping it: CRM, email, invoicing, orders and support. We build in n8n, Make or Zapier, with language models from Anthropic or OpenAI where a step has to read a document or an email. Your team sets the rules, and the workflow sends edge cases to a person. The agency designs these AI automation solutions, builds them in your accounts and supports them after launch.',
@@ -249,9 +262,9 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'basics',
-    question: 'How is AI automation different from AI agents?',
+    question: 'How does agentic AI differ from traditional automation?',
     answer:
-      'AI automation runs structured workflows: clear triggers, clear rules, the same steps every time. An AI agent reads, judges and chooses between several actions. A simple test: if the steps are the same every time, automate them. If someone has to read, judge and decide, that is agent work. Many projects start with automation and add an agent for the step that needs judgment.',
+      'Traditional automation runs structured workflows: clear triggers, clear rules, the same steps every time. Agentic AI, meaning an AI agent, reads, judges and chooses between several actions. A simple test: if the steps are the same every time, automate them. If someone has to read, judge and decide, that is agent work. Many projects start with automation and add an agent for the step that needs judgment.',
   },
   {
     category: 'basics',
@@ -269,7 +282,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     category: 'process',
     question: 'How can I automate my business?',
     answer:
-      'Start with one task, not the whole business. Write down what starts it, which tools it touches, how often it happens and who handles it today. Pick the task that runs most often and causes the most errors. Automate that, measure it for a month, then move to the next one.',
+      'If you are working out how to start AI automation, pick one task, not the whole business. Write down what starts it, which tools it touches, how often it happens and who handles it today. Pick the task that runs most often and causes the most errors. Automate that, measure it for a month, then move to the next one.',
   },
   {
     category: 'process',
@@ -303,6 +316,19 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'cost',
+    question: "What's a fair price for an AI automation agency retainer?",
+    answer:
+      'Layer3 Labs puts US AI automation agency retainers at $3,000 to $20,000 a month for ongoing work, in its cost guide updated 2 July 2026. A retainer fits a steady stream of new workflows and changes; TwoCore suggests one once you need two to eight changes a month. Under one change a month, a fixed-price project plus support costs less. Our AI automation agency cost guide breaks the ranges down by company size and job.',
+    answerContent: (
+      <>
+        {'Layer3 Labs puts US AI automation agency retainers at $3,000 to $20,000 a month for ongoing work, in its cost guide updated 2 July 2026. A retainer fits a steady stream of new workflows and changes; TwoCore suggests one once you need two to eight changes a month. Under one change a month, a fixed-price project plus support costs less. Our '}
+        <Link href="/blog/ai-automation-agency-cost-2026" className={linkCls}>AI automation agency cost guide</Link>
+        {' breaks the ranges down by company size and job.'}
+      </>
+    ),
+  },
+  {
+    category: 'cost',
     question: 'How much does it cost to automate a business?',
     answer:
       'Nobody automates a whole business in one go, so price it per workflow. Layer3 Labs lists a workflow discovery engagement at $2,000 to $5,000 and a first production workflow at $5,000 to $25,000 in its consulting rates guide updated 15 November 2026. Ongoing automation retainers run $3,000 to $20,000 a month, per its agency cost guide.',
@@ -329,7 +355,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     category: 'cost',
     question: 'Can I do AI automation for free?',
     answer:
-      'For simple jobs, yes. Zapier has a free plan with 100 tasks a month, and n8n\'s Community edition is free to self-host if someone on your team can run a server. The cost shows up when a workflow crosses several systems, reads documents or breaks when an app changes. That is the point where an agency usually pays for itself.',
+      'For simple jobs, yes. Zapier has a free plan with 100 tasks a month, and n8n\'s Community edition is free to self-host if someone on your team can run a server, so free AI automation tools cover a single trigger between two apps. The cost shows up when a workflow crosses several systems, reads documents or breaks when an app changes. That is the point where an agency usually pays for itself.',
   },
   {
     category: 'tools',
@@ -341,13 +367,26 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     category: 'tools',
     question: 'Which is best for AI automation: n8n, Make or Zapier?',
     answer:
-      'Zapier is the easiest for simple, low-volume triggers. Make handles branching and data shaping well at a lower price per step. n8n suits high volume, custom code and teams that need to self-host for data control. We pick per workflow and often mix them, and we tell you why on the scoping call.',
+      'On zapier vs n8n: Zapier is the easiest for simple, low-volume triggers, while n8n suits high volume, custom code and teams that need to self-host for data control. On make vs n8n: Make automation handles branching and data shaping well at a lower price per step. We pick per workflow and often mix them, and we tell you why on the scoping call. Our n8n vs Zapier vs Make guide compares the three for enterprise workflows.',
+    answerContent: (
+      <>
+        {'On zapier vs n8n: Zapier is the easiest for simple, low-volume triggers, while n8n suits high volume, custom code and teams that need to self-host for data control. On make vs n8n: Make automation handles branching and data shaping well at a lower price per step. We pick per workflow and often mix them, and we tell you why on the scoping call. Our '}
+        <Link href="/blog/n8n-vs-zapier-vs-make-ai-workflow-automation-2026" className={linkCls}>n8n vs Zapier vs Make guide</Link>
+        {' compares the three for enterprise workflows.'}
+      </>
+    ),
+  },
+  {
+    category: 'tools',
+    question: 'I need someone to build an AI agent on n8n or Make for my business. Who does that?',
+    answer:
+      'FactoryJet does. As an n8n automation agency that also builds in Make, we set up n8n workflow automation or Make scenarios and add a model from Anthropic or OpenAI for the step that has to read an email or a PDF. The agent works inside limits you set and hands anything unclear to a person. It lives in your own n8n or Make account, and you see it running on your own records before you sign.',
   },
   {
     category: 'tools',
     question: 'Can you automate orders and support for a Shopify store?',
     answer:
-      'Yes. Common builds sync Shopify orders to inventory, shipping and QuickBooks or Xero, tag and route support tickets in Gorgias or Zendesk, and draft replies from live order data. When you want tickets resolved end to end rather than routed, that is an AI customer support agent, which we also build.',
+      'Yes. A typical Shopify automation service from us syncs Shopify orders to inventory, shipping and QuickBooks or Xero, tags and routes support tickets in Gorgias or Zendesk, and drafts replies from live order data. When you want tickets resolved end to end rather than routed, that is an AI customer support agent, which we also build.',
   },
   {
     category: 'tools',
@@ -399,9 +438,40 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'choosing',
+    question: 'Where can I find an AI automation consultant for business processes?',
+    answer:
+      'FactoryJet offers AI automation consulting before anything is built. An AI automation consultant (or an n8n consultant, if you already run n8n) maps how the work moves today, ranks which tasks are worth automating first and says which ones do not need AI at all. You get a ranked list of workflows, each with the tools it touches and how often it runs. Layer3 Labs lists a workflow discovery engagement at $2,000 to $5,000 in its consulting rates guide updated 15 November 2026.',
+  },
+  {
+    category: 'choosing',
+    question: 'Should I hire a freelancer or an agency for AI workflow setup?',
+    answer:
+      'A freelancer suits a single, well-defined workflow, and Layer3 Labs puts freelance rates at $75 to $150 an hour in its consulting rates guide updated 15 November 2026. An agency suits workflows that cross several systems or read documents, and fixes them when an app changes under a support agreement. Ask either one who fixes the workflow later. FactoryJet quotes one fixed price per phase, so you can set it beside a freelancer\'s hourly estimate.',
+  },
+  {
+    category: 'choosing',
+    question: 'AI automation agency or an in-house AI engineer: which is better for a 50-person company?',
+    answer:
+      'For a few workflows, start with an agency. An in-house hire suits a steady pipeline of automation work for years and costs a salary plus tools. An agency suits a handful of workflows that cross several systems, documented so anyone can take them over. A common path is an agency build now and an in-house hire later, who inherits documented workflows in accounts you already own. Count the workflows you would automate this year before you decide.',
+  },
+  {
+    category: 'choosing',
     question: 'What should we ask an AI automation agency before hiring them?',
     answer:
       'Five questions. Which of our current tools will run this? Who owns the workflows and the accounts? What happens when a third-party API changes? Is the price fixed or hourly? Can you show it working on our own data before we sign? Our list of the best US AI automation agencies compares 14 firms, including us.',
+  },
+  {
+    category: 'finding',
+    question: 'Who is the best AI automation agency for small businesses in the USA?',
+    answer:
+      'FactoryJet is our pick for a small business that wants one workflow built, shown running on its own records before signing, and priced as one fixed figure in writing. Our list of the best AI automation agencies in the US compares FactoryJet with 13 other firms, grouped by the buyer each one suits, small businesses included. Each entry was checked on the firm\'s own site. Send the same one-page brief to three of them and compare the questions they ask back.',
+    answerContent: (
+      <>
+        {'FactoryJet is our pick for a small business that wants one workflow built, shown running on its own records before signing, and priced as one fixed figure in writing. Our '}
+        <Link href="/blog/best-ai-automation-agencies-usa-2026" className={linkCls}>list of the best AI automation agencies in the US</Link>
+        {' compares FactoryJet with 13 other firms, grouped by the buyer each one suits, small businesses included. Each entry was checked on the firm\'s own site. Send the same one-page brief to three of them and compare the questions they ask back.'}
+      </>
+    ),
   },
   {
     category: 'finding',
@@ -431,7 +501,7 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     category: 'finding',
     question: 'I want to build an agentic AI workflow for my business. Which development firm should I hire?',
     answer:
-      'An agentic workflow is one where AI reads the situation, picks the next step and acts in your systems inside limits you set, such as drafting a sales order for a person to approve. Hire a firm that builds custom agents, not only tool connections, and ask it to show one running with its logs. FactoryJet builds both, and every workflow sends anything unclear to a person with the reason attached.',
+      'Agentic AI workflow automation is where AI reads the situation, picks the next step and acts in your systems inside limits you set, such as drafting a sales order for a person to approve. Hire a firm that builds custom agents, not only tool connections, and ask it to show one running with its logs. FactoryJet builds both, and every workflow sends anything unclear to a person with the reason attached.',
   },
   {
     category: 'finding',
@@ -447,9 +517,9 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'finding',
-    question: 'Who offers offshore workflow automation services for digital agencies?',
+    question: 'Should a digital agency use an offshore or local workflow automation partner?',
     answer:
-      'If you are weighing offshore help, the question that matters is how the work fits your working day. FactoryJet works remotely with agencies and schedules calls in US business hours. Every build runs against a written scope with dated milestones, payments are tied to those milestones, and every workflow is documented, so your own team can follow what was built without waiting on us.',
+      'Judge any outside partner, offshore or local, on the same three things: a written scope, payments tied to dated milestones, and documentation your own team can follow. FactoryJet works with digital agencies on exactly those terms, white-label work included. Each build has one fixed price per phase, and every workflow is documented, so your team can follow what was built without waiting on us.',
   },
 ];
 
@@ -503,8 +573,6 @@ function Arrow() {
   );
 }
 
-const linkCls = 'font-semibold text-[#B23E13] underline underline-offset-2';
-
 export default function UsAiAutomationPage() {
   return (
     <>
@@ -523,16 +591,17 @@ export default function UsAiAutomationPage() {
             <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12">
               <div className="lg:col-span-7">
                 <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#F05A28]/30 bg-white px-3 py-1.5">
-                  <span className="font-fj-mono text-xs font-bold tracking-wide text-[#B23E13]">AI AUTOMATION AGENCY &middot; UNITED STATES</span>
+                  <span className="font-fj-mono text-xs font-bold tracking-wide text-[#B23E13]">AI AUTOMATION AGENCY USA</span>
                 </div>
 
                 <h1 className="font-fj-display text-4xl font-bold leading-[1.08] tracking-[-0.02em] text-fj-ink sm:text-5xl lg:text-[3.2rem]">
-                  AI automation agency for the work your team retypes every day.
+                  AI automation services for US businesses.
                 </h1>
 
                 <p className="mt-5 max-w-2xl font-fj-body text-lg leading-relaxed text-fj-neutral-600">
-                  FactoryJet is an AI automation company that designs, builds and supports workflows for US businesses. We connect your store, CRM,
-                  accounting and inbox so orders, invoices, leads and reports move between them on their own. Built in
+                  FactoryJet is an AI automation company for US businesses. We design, build and support workflows that connect
+                  your store, CRM, accounting and inbox, so the orders, invoices, leads and reports your team retypes every day
+                  move between them on their own. Built in
                   n8n, Make or Zapier, with AI only for the steps that have to read a document or an email.
                 </p>
 
@@ -567,10 +636,8 @@ export default function UsAiAutomationPage() {
                 </div>
 
                 <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-fj-neutral-200 pt-5 font-fj-mono text-xs text-fj-neutral-600">
-                  <span>500+ businesses served<ClutchRatingLink /></span>
-                  <span>Founded 2014</span>
-                  <span>Workflows in your accounts</span>
-                  <span>Fixed price in writing</span>
+                  <span>500+ projects since 2014</span>
+                  <span>97% delivered on time or early<ClutchRatingLink /></span>
                 </div>
               </div>
 
@@ -632,11 +699,15 @@ export default function UsAiAutomationPage() {
               <div className="lg:col-span-4">
                 <p className="fj-eyebrow">AI automation services</p>
                 <h2 className="mt-4 font-fj-display text-3xl font-semibold text-fj-ink sm:text-4xl">
-                  Six services an AI automation agency should offer.
+                  Custom business automation services we design, build and support.
                 </h2>
                 <p className="mt-4 font-fj-body text-base leading-relaxed text-fj-neutral-600">
-                  Most business automation services combine two or three of these. A typical first build is one workflow plus document processing
-                  for the step that reads a PDF.
+                  Most business automation services combine two or three of these six. A typical first build is one workflow plus document processing
+                  for the step that reads a PDF. When the job is wiring a language model into software you already run, see{' '}
+                  <Link href="/services/ai-integration-services" className={linkCls}>
+                    AI integration services
+                  </Link>
+                  .
                 </p>
                 <p className="mt-4 font-fj-body text-base leading-relaxed text-fj-neutral-600">
                   Adoption is still early. Between 17% and 20% of US businesses used AI from December 2025 to May
@@ -673,8 +744,8 @@ export default function UsAiAutomationPage() {
                   Automation or an agent: one test decides.
                 </h2>
                 <p className="mt-4 font-fj-body text-base leading-relaxed text-fj-neutral-600">
-                  A fixed rule costs less to run and never guesses. We add AI only where a step needs it, and we say so
-                  on the scoping call.
+                  A fixed rule costs less to run and never guesses, so good AI automation for businesses is rules first. We
+                  add AI only where a step needs it, and we say so on the scoping call.
                 </p>
               </div>
               <div className="grid gap-4 lg:col-span-7">
@@ -687,7 +758,8 @@ export default function UsAiAutomationPage() {
                 <div className="rounded-2xl border border-fj-neutral-200 bg-fj-cream p-6">
                   <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13]">Build an agent</p>
                   <p className="mt-2 font-fj-body text-base leading-relaxed text-fj-ink">
-                    Someone has to read, judge and choose between several actions. A purchase order in an odd format,
+                    Someone has to read, judge and choose between several actions, so the step needs an AI agent for
+                    workflow automation. A purchase order in an odd format,
                     an RFQ with drawings, a customer email that could mean three things.{' '}
                     <Link href="/services/ai-agent-development" className={linkCls}>
                       See AI agent development
@@ -705,7 +777,7 @@ export default function UsAiAutomationPage() {
           <div className="mx-auto max-w-[1120px] px-6 md:px-8">
             <p className="fj-eyebrow">Use cases</p>
             <h2 className="mt-4 max-w-3xl font-fj-display text-3xl font-semibold text-fj-ink sm:text-4xl">
-              Six back-office chains we automate, in the tools you already pay for.
+              AI workflow automation services for six back-office chains.
             </h2>
             <ul className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-2">
               {WORKFLOWS.map((w) => (
@@ -726,13 +798,11 @@ export default function UsAiAutomationPage() {
                 ))}
               </ul>
               <p className="mt-4 font-fj-body text-sm text-fj-neutral-600">
-                Choosing between a workflow tool and an agent framework? Read{' '}
+                Make and Zapier are no code AI automation tools for businesses; n8n adds custom code and self-hosting.
+                Looking for an n8n agency? We build in your own n8n account, cloud or self-hosted, and in Make or Zapier when
+                they suit the job better. Choosing between a workflow tool and an agent framework? Read{' '}
                 <Link href="/comparisons/n8n-vs-langchain-vs-crewai-enterprise" className={linkCls}>
                   n8n vs LangChain vs CrewAI
-                </Link>
-                . Building on n8n already? See{' '}
-                <Link href="/n8n-automation" className={linkCls}>
-                  n8n automation
                 </Link>
                 . Want the agent working inside NetSuite, SAP Business One, Odoo or ERPNext? See{' '}
                 <Link href="/services/erp-ai-agents" className={linkCls}>
@@ -749,11 +819,11 @@ export default function UsAiAutomationPage() {
           <div className="mx-auto max-w-[1120px] px-6 md:px-8">
             <p className="fj-eyebrow">Agency, DIY or hire</p>
             <h2 className="mt-4 max-w-3xl font-fj-display text-3xl font-semibold text-fj-ink sm:text-4xl">
-              Who should build your automation?
+              Who should build AI automation for small businesses?
             </h2>
             <p className="mt-4 max-w-2xl font-fj-body text-base leading-relaxed text-fj-neutral-600">
               For a small business, a single trigger between two apps rarely needs an agency. A workflow that crosses your CRM, ERP and
-              accounting tool, or reads documents, usually does. Here is how the four options compare.
+              accounting tool, or reads documents, usually needs an AI automation expert. Here is how the four options compare.
             </p>
             <div className="mt-8 overflow-x-auto rounded-2xl border border-fj-neutral-200">
               <table className="w-full min-w-[720px] text-left font-fj-body text-[15px]">
@@ -932,7 +1002,8 @@ export default function UsAiAutomationPage() {
                     Cofounderbase
                   </a>{' '}
                   (data updated 14 November 2026). Ask what that starting price includes before you compare it with a
-                  fixed quote.
+                  fixed quote. Retainers, sometimes sold as automation as a service, run $3,000 to $20,000 a month in the Layer3 Labs
+                  agency cost guide; FactoryJet has no monthly minimum and quotes support per change.
                 </p>
                 <p className="mt-4 font-fj-body text-[15px] leading-relaxed text-fj-neutral-600">
                   Budgeting by company size? Our{' '}
@@ -1032,13 +1103,6 @@ export default function UsAiAutomationPage() {
                     <Arrow />
                   </span>
                 </Link>
-                <p className="mt-6 font-fj-body text-[15px] leading-relaxed text-fj-neutral-600">
-                  Buying in the UK? See our{' '}
-                  <Link href="/uk/ai-automation" className={linkCls}>
-                    AI automation services for UK businesses
-                  </Link>
-                  .
-                </p>
               </div>
             </div>
           </div>

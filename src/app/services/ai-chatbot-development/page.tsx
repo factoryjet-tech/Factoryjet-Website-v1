@@ -23,32 +23,33 @@ import FinalCTA from '@/components/v2/FinalCTA';
    SEO / Metadata
 ───────────────────────────────────────────────────────────────────────────── */
 
+const PAGE_TITLE = 'AI Chatbot Development Services in the USA | FactoryJet';
+const PAGE_DESCRIPTION =
+  'AI chatbot development services for US businesses: custom chatbots for support, leads and booking, first bot live in 2 to 3 weeks, fixed price in writing.';
+
 export const metadata: Metadata = {
-  title: 'AI Chatbot Development Services in the USA | FactoryJet',
-  description:
-    'Custom AI chatbots for US businesses: support triage, lead gen, and e-commerce booking. Deflect routine tickets. Delivered in 2-3 weeks. Get a quote.',
+  title: PAGE_TITLE,
+  description: PAGE_DESCRIPTION,
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',
-    title: 'AI Chatbot Development Services in the USA | FactoryJet',
-    description:
-      'Custom AI chatbots for customer support, lead gen, and e-commerce. Built on GPT-4o and Claude. fixed-price, milestone-paid. Fast delivery.',
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     url: 'https://factoryjet.com/services/ai-chatbot-development',
     images: [
       {
         url: 'https://factoryjet.com/images/us/services/hero-ai-chatbot.webp',
         width: 1200,
         height: 800,
-        alt: 'FactoryJet - AI Chatbot Development Services USA',
+        alt: 'FactoryJet AI chatbot development services for US businesses',
       },
     ],
     locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AI Chatbot Development Services in the USA | FactoryJet',
-    description:
-      'Custom AI chatbots for US small businesses. fixed-price. 2–3 week delivery. Get a quote.',
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     images: ['https://factoryjet.com/images/us/services/hero-ai-chatbot.webp'],
   },
   alternates: {
@@ -75,7 +76,7 @@ export const metadata: Metadata = {
 
 // Freshness signal. Benchmark: 56% of AI-Overview-cited pages carry it.
 // Keep honest: bump when the page's content actually changes.
-const PAGE_MODIFIED = '2026-11-30';
+const PAGE_MODIFIED = '2026-12-05';
 const webPageSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
@@ -154,7 +155,7 @@ const howToSchema = {
       '@type': 'HowToStep',
       position: 4,
       name: 'Stage 4 | Testing & Optimization',
-      text: 'We run comprehensive testing across edge cases, optimize for accuracy and latency, and add monitoring and alerting.',
+      text: 'We test across edge cases, optimize for accuracy and latency, and add monitoring and alerting.',
     },
     {
       '@type': 'HowToStep',
@@ -210,7 +211,7 @@ const CHATBOT_TYPES = [
   {
     name: 'E-Commerce Chatbot',
     description:
-      'Connects directly to your Shopify or WooCommerce store. Answers product inquiries and tracks orders in real time. Handles return requests without human intervention.',
+      'Our customer support AI chatbot development service for ecommerce connects the bot to your Shopify or WooCommerce store. It answers product questions, tracks orders in real time and handles return requests without a person stepping in.',
     example: 'Example: "where\'s my order?" is answered with the live tracking status.',
     linkLabel: 'See pricing',
     linkHref: '#pricing',
@@ -226,7 +227,7 @@ const CHATBOT_TYPES = [
   {
     name: 'Internal Knowledge Chatbot',
     description:
-      'Trained on your SOPs, company handbooks, and internal documentation. Answers employee questions instantly from verified company knowledge. Cuts team onboarding time significantly.',
+      'Trained on your SOPs, company handbooks, and internal documentation. Answers employee questions from verified company knowledge, with the source document linked.',
     example: 'Example: "where do I find X?" is answered from your own handbook, with the source linked.',
     linkLabel: 'Learn more',
     linkHref: '/contact',
@@ -240,6 +241,15 @@ const CHATBOT_TYPES = [
     linkHref: '/contact',
   },
 ];
+
+/* Hero card: launch time by scope. Figures come from this page's own FAQ
+   "How long does it take to build and launch an AI chatbot?" (2 to 3, 4 to 5
+   and 6 to 10 weeks). Bars are decorative; the facts are the text. */
+const HERO_SCOPES = [
+  { scope: 'Single-purpose chatbot', detail: 'One job: support answers, lead capture or booking.', weeks: '2–3 weeks', from: 0, to: 3 },
+  { scope: 'Multi-intent chatbot with CRM', detail: 'Support, leads and booking in one bot, linked to HubSpot or Salesforce.', weeks: '4–5 weeks', from: 0, to: 5 },
+  { scope: 'Enterprise chatbot system', detail: 'Fine-tuning, several channels, ERP and CRM integration.', weeks: '6–10 weeks', from: 0, to: 10 },
+] as const;
 
 const CHATBOT_JOURNEY_STAGES: ServiceJourneyStage[] = [
   {
@@ -270,16 +280,16 @@ const CHATBOT_JOURNEY_STAGES: ServiceJourneyStage[] = [
     number: '05',
     title: 'Deploy & Train',
     description:
-      'Live launch with monitoring, a conversation dashboard, and a recorded training session for your team. Defects are fixed inside the build price for an agreed cover period. Your code, your data, your call on what happens next.',
+      'Your AI chatbot solution goes live with monitoring, a conversation dashboard, and a recorded training session for your team. Defects are fixed inside the build price for an agreed cover period. Your code, your data, your call on what happens next.',
   },
 ];
 
 const ROI_STATS = [
   {
-    value: 'Demo first',
-    label: 'a working chatbot on your own questions before you sign',
-    microcopy: 'you see it answer before you commit',
-    categoryLabel: 'BEFORE YOU SIGN',
+    value: '2–3 wks',
+    label: 'to launch a single-purpose chatbot, confirmed in discovery',
+    microcopy: 'a working chatbot on your own questions before you sign',
+    categoryLabel: 'FIRST BOT LIVE',
   },
   {
     value: '<5s',
@@ -288,10 +298,10 @@ const ROI_STATS = [
     categoryLabel: 'RESPONSE SPEED',
   },
   {
-    value: 'Fixed Price',
-    label: 'milestone-paid chatbot builds with full code ownership',
-    microcopy: 'specialized engineers, predictable from quote to launch',
-    categoryLabel: 'PRICING MODEL',
+    value: '97%',
+    label: 'of FactoryJet projects delivered on time or early',
+    microcopy: 'fixed price per phase, paid in milestones, code owned by you',
+    categoryLabel: 'ON-TIME DELIVERY',
   },
 ];
 
@@ -423,7 +433,7 @@ const PRICING_TIERS = [
     name: 'Growth',
     priceRange: 'Most common scope',
     description:
-      'A multi-intent chatbot with deep integrations and a conversation management dashboard. The most popular tier for US SMBs serious about automation.',
+      'A multi-intent chatbot with deep integrations and a conversation management dashboard, the scope most US small businesses choose.',
     features: [
       'Multi-intent chatbot (support + lead gen + booking in one).',
       'CRM integration (HubSpot, Salesforce, Pipedrive, or Zoho).',
@@ -441,7 +451,7 @@ const PRICING_TIERS = [
     name: 'Enterprise',
     priceRange: 'Custom scope',
     description:
-      'A fully custom AI chatbot with fine-tuning, multi-language support, enterprise integrations, and a dedicated engineering partner.',
+      'Our enterprise AI chatbot development service: a fully custom chatbot with fine-tuning, multi-language support, enterprise integrations and a dedicated engineering partner.',
     features: [
       'Custom LLM fine-tuning on your proprietary content.',
       'Multi-language support (auto-detect and respond).',
@@ -497,7 +507,7 @@ const FAQ_CATEGORIES = [
   { key: 'trust',     label: 'Trust & Results' },
 ];
 
-/* ─── FAQ items - 28 conversational Q-A pairs, AI-citation optimized ────── */
+/* ─── FAQ items: conversational Q-A pairs, AI-citation optimized ────── */
 /* 5 were ported 2026-09-17 from the retired duplicate chatbot page (now a 301
    to this URL). Facts fetch-verified that day: 47 CFR 64.1200 on eCFR, FCC
    rulings FCC 24-17 and FCC 24-24, WhatsApp Business Platform pricing docs, and
@@ -536,6 +546,39 @@ const FAQ_ITEMS = [
       'A scripted chatbot follows a fixed decision tree of buttons and keywords. It works until a customer phrases something the script did not expect, then it loops or gives up. An AI chatbot uses a language model to understand the question in plain words, answers from your own documents, and can check live data such as order status. Scripts cost less to run and behave the same way every time, so they still fit simple menus.',
   },
 
+  {
+    category: 'what-is',
+    question: 'What is the difference between a chatbot and an AI agent?',
+    answer:
+      'An AI chatbot answers questions; an AI agent completes tasks. A chatbot replies inside the conversation, from your documents and live data such as an order status. An agent works toward a goal across several tools, for example reading your CRM, updating a ticket and sending a follow-up email. Many businesses run both: the chatbot handles first questions on the website and passes qualified chats to an agent. We build agents on our AI agent development page. If you want an AI chatbot for customer service that also updates tickets and refunds, see our AI customer service agent page. Our guide AI chatbots vs AI agents compares the two side by side.',
+    answerContent: (
+      <>
+        {'An AI chatbot answers questions; an AI agent completes tasks. A chatbot replies inside the conversation, from your documents and live data such as an order status. An agent works toward a goal across several tools, for example reading your CRM, updating a ticket and sending a follow-up email. Many businesses run both: the chatbot handles first questions on the website and passes qualified chats to an agent. We build agents on our '}
+        <a href="/services/ai-agent-development" className="text-[#B23E13] underline font-medium">AI agent development</a>
+        {' page. If you want an AI chatbot for customer service that also updates tickets and refunds, see our '}
+        <a href="/services/ai-customer-support-agents" className="text-[#B23E13] underline font-medium">AI customer service agent</a>
+        {' page. Our guide '}
+        <a href="/blog/ai-chatbots-vs-ai-agents-business" className="text-[#B23E13] underline font-medium">AI chatbots vs AI agents</a>
+        {' compares the two side by side.'}
+      </>
+    ),
+  },
+  {
+    category: 'what-is',
+    question: 'Conversational AI vs chatbot: what is the difference?',
+    answer:
+      'Conversational AI is the wider field: software that understands people and replies in plain language, by text or by voice. A chatbot is one of the most common conversational AI examples; AI receptionists and AI call center agents that answer the phone are others. When you weigh chatbots vs conversational AI platforms, compare the channel (text or voice) and how much the system must do inside your own tools, such as checking an order or booking a slot.',
+    answerContent: (
+      <>
+        {'Conversational AI is the wider field: software that understands people and replies in plain language, by text or by voice. A chatbot is one of the most common conversational AI examples; '}
+        <a href="/services/ai-receptionist" className="text-[#B23E13] underline font-medium">AI receptionists</a>
+        {' and '}
+        <a href="/services/ai-call-center-agents" className="text-[#B23E13] underline font-medium">AI call center agents</a>
+        {' that answer the phone are others. When you weigh chatbots vs conversational AI platforms, compare the channel (text or voice) and how much the system must do inside your own tools, such as checking an order or booking a slot.'}
+      </>
+    ),
+  },
+
   /* ── Process & Timeline ── */
   {
     category: 'process',
@@ -563,7 +606,7 @@ const FAQ_ITEMS = [
   },
   {
     category: 'process',
-    question: 'How do you test a chatbot before customers use it?',
+    question: 'How does AI chatbot testing work before customers use it?',
     answer:
       'We build a test set from real questions your team already gets, including awkward and off-topic ones. Each answer is graded, automatically where possible, on whether it is correct, whether it used the right source, and whether it handed off when it should. Anthropic, which makes Claude, advises that tests mirror real-world use and include edge cases. We rerun the same set after every prompt or data change.',
   },
@@ -571,9 +614,9 @@ const FAQ_ITEMS = [
   /* ── Pricing & ROI ── */
   {
     category: 'pricing',
-    question: 'How much does AI chatbot development cost?',
+    question: 'How much does it cost to develop an AI chatbot?',
     answer:
-      'A basic FAQ chatbot costs about $5,000 to $15,000 and a custom AI chatbot $20,000 to $80,000, according to the 2026 pricing guide from CMARIX. The cost moves with intents, integrations, and deployment channels. FactoryJet projects are fixed-price and milestone-paid with zero hidden fees.',
+      'A basic FAQ chatbot costs about $5,000 to $15,000 and a custom AI chatbot $20,000 to $80,000, according to the 2026 pricing guide from CMARIX. AI chatbot development cost moves with the number of intents, integrations and deployment channels. FactoryJet quotes a fixed price per phase in writing before work starts, paid in milestones, with no hidden fees.',
   },
   {
     category: 'pricing',
@@ -597,7 +640,7 @@ const FAQ_ITEMS = [
   /* ── Technical & Integrations ── */
   {
     category: 'technical',
-    question: 'What systems can an AI chatbot connect to?',
+    question: 'Which systems does AI chatbot integration cover?',
     answer:
       'We integrate with HubSpot, Salesforce, Shopify, WooCommerce, Zendesk, and Google Calendar. We also connect databases like Supabase and PostgreSQL. Any platform with a REST API or webhook can sync with your bot.',
   },
@@ -643,11 +686,11 @@ const FAQ_ITEMS = [
     category: 'trust',
     question: 'Can an AI chatbot handle multiple languages?',
     answer:
-      'Yes. Advanced models like GPT-4o and Claude process over 50 languages natively. The assistant automatically detects user language and replies accurately. Multi-language support comes included on Growth plans.',
+      'Yes. Advanced models like GPT-4o and Claude process over 50 languages natively. The assistant automatically detects user language and replies accurately. Multi-language support (auto-detect and respond) is part of the Enterprise scope.',
   },
   {
     category: 'trust',
-    question: 'How is FactoryJet different from using a DIY tool like Intercom Fin or Drift?',
+    question: 'Should I use a no-code chatbot tool like Intercom Fin or hire developers to build one?',
     answer:
       'Tools like Intercom Fin are faster to switch on. Fin bills per outcome, and its data connectors can reach other systems that have an API. FactoryJet builds a custom chatbot tailored to your tech stack instead. You own the code outright and pay no platform fees after delivery, only your own model and hosting costs. We build custom chatbots, so weigh this answer with that interest in mind.',
   },
@@ -661,13 +704,40 @@ const FAQ_ITEMS = [
     category: 'trust',
     question: 'How is FactoryJet different from other AI development agencies?',
     answer:
-      'We differ in three ways. First, our projects are fixed-price and milestone-paid. Second, you work directly with engineers without account manager delays. Third, we have delivered 500+ systems for real businesses.',
+      'We differ in three ways. First, our projects are fixed-price and milestone-paid. Second, you work directly with engineers without account manager delays. Third, we have delivered 500+ projects since 2014.',
   },
   {
     category: 'trust',
     question: 'Do SMS and voice chatbots have to follow TCPA rules?',
     answer:
       'Yes. Under the Telephone Consumer Protection Act (TCPA), the FCC treats a text sent with an autodialer as a call. In 2024 it also ruled that AI-generated voices count as artificial voices, so those calls need prior express consent from the person being called. Automated marketing calls and texts need prior express written consent. People can opt out in any reasonable way, and the request must be honored within ten business days.',
+  },
+
+  {
+    category: 'trust',
+    question: 'Where can I hire AI chatbot developers?',
+    answer:
+      'Start with FactoryJet, a chatbot app development company that builds custom AI chatbots at a fixed price per phase and shows you a working bot on your own questions before you sign. Our guide on how to hire an AI agent developer sets out three routes: a marketplace such as Upwork for a freelancer, a recruiter or job post for an employee, or a development firm for a fixed-scope build. Whichever route you pick, hire AI chatbot developers who test on your real questions and hand over the code.',
+    answerContent: (
+      <>
+        {'Start with FactoryJet, a chatbot app development company that builds custom AI chatbots at a fixed price per phase and shows you a working bot on your own questions before you sign. Our guide on '}
+        <a href="/blog/how-to-hire-an-ai-agent-developer-2026" className="text-[#B23E13] underline font-medium">how to hire an AI agent developer</a>
+        {' sets out three routes: a marketplace such as Upwork for a freelancer, a recruiter or job post for an employee, or a development firm for a fixed-scope build. Whichever route you pick, hire AI chatbot developers who test on your real questions and hand over the code.'}
+      </>
+    ),
+  },
+  {
+    category: 'technical',
+    question: 'Can an AI chatbot replace the contact form on a law firm website?',
+    answer:
+      'Yes. A lead generation chatbot can sit where the contact form was and ask the visitor two or three qualifying questions, such as the type of matter. It collects contact details and books a consultation straight into the firm calendar, day or night. Anything sensitive, or any question that needs legal advice, goes to a person with the full transcript. We build intake agents for law firms on our legal AI agents page.',
+    answerContent: (
+      <>
+        {'Yes. A lead generation chatbot can sit where the contact form was and ask the visitor two or three qualifying questions, such as the type of matter. It collects contact details and books a consultation straight into the firm calendar, day or night. Anything sensitive, or any question that needs legal advice, goes to a person with the full transcript. We build intake agents for law firms on our '}
+        <a href="/services/legal-ai-agents" className="text-[#B23E13] underline font-medium">legal AI agents</a>
+        {' page.'}
+      </>
+    ),
   },
 
   // ── Choosing an agency: money-query coverage, added 2026-06-11 ──
@@ -681,7 +751,7 @@ const FAQ_ITEMS = [
     category: 'pricing',
     question: 'How much does an AI chatbot cost in USA?',
     answer:
-      'In North America, chatbot development usually costs $50,000 to $200,000 or more, according to CMARIX, which puts a basic FAQ bot at $5,000 to $15,000. One-time custom chatbot builds move with the number of intents and systems. FactoryJet quotes every project with a fixed price after discovery. Custom bots save thousands in recurring software subscription costs over time.',
+      'In North America, chatbot development usually costs $50,000 to $200,000 or more, according to CMARIX, which puts a basic FAQ bot at $5,000 to $15,000. One-time custom chatbot builds move with the number of intents and systems. FactoryJet quotes every project with a fixed price after discovery.',
   },
 
   // ── Open buyer cost questions (build wording, subscription wording), added 2026-10-10 ──
@@ -763,44 +833,59 @@ export default function AIChatbotDevelopmentPage() {
         <Hero
         formSlot={<HeroInlineForm region="us" source="us_services_ai_chatbot_development_hero" />}
           eyebrow="AI CHATBOT DEVELOPMENT · USA"
-          headline="AI Chatbot Development Services That Answer, Qualify and Book While You Sleep"
-          lead="Your best customers expect an answer in seconds, not hours. FactoryJet builds custom AI chatbots, for customer support, lead generation, e-commerce, and appointment booking, that respond instantly, connect to your existing tools, and come with a fixed price set after discovery."
+          headline="AI chatbot development company for US businesses"
+          lead="FactoryJet is an AI chatbot development company for US businesses that builds custom AI chatbots for customer support, lead generation, e-commerce and appointment booking. Each bot answers from your own documents, checks live data in tools like Shopify, HubSpot and Google Calendar, and hands anything unclear to a person. You see it work on your own questions before you sign."
           secondaryCta={{ label: 'See Pricing', href: '#pricing' }}
           trustItems={[
-            '500+ businesses served',
-            'Delivered in 2–3 weeks',
-            'fixed-price, milestone-paid',
+            '500+ projects since 2014',
+            'First bot live in 2–3 weeks',
+            'Fixed price, milestone-paid',
           ]}
           rightSlot={
-            <div className="rounded-2xl border border-fj-neutral-200 bg-white p-8 shadow-sm">
+            <div className="rounded-2xl border border-fj-neutral-200 bg-white p-6 shadow-sm sm:p-8">
               <p
                 className="font-fj-mono font-medium uppercase text-[#B23E13]"
                 style={{ fontSize: '11px', letterSpacing: '0.14em' }}
               >
-                AI CHATBOT IN ACTION
+                LAUNCH TIME BY CHATBOT SCOPE
               </p>
-              <p className="mt-4 font-fj-display text-[2rem] font-medium leading-[1.1] tracking-[-0.025em] text-fj-ink">
-                Routine questions answered automatically, before your team starts the day.
+              <p className="mt-3 font-fj-display text-[1.5rem] font-extrabold leading-[1.15] tracking-[-0.03em] text-fj-ink">
+                Every timeline is confirmed in discovery, before kickoff.
               </p>
-              <div className="mt-6 space-y-3">
-                {[
-                  'Customer asks "where\'s my order?" → bot checks Shopify → replies in 4 seconds',
-                  'Visitor lands on pricing page → bot qualifies intent → books a demo call',
-                  'Patient texts after hours → bot checks availability → confirms appointment',
-                ].map((step, i) => (
-                  <div key={i} className="flex items-start gap-3">
-                    <span className="mt-0.5 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-[#F05A28]/10 font-fj-mono text-[10px] font-bold text-[#B23E13]">
-                      {i + 1}
-                    </span>
-                    <p className="font-fj-body text-[0.875rem] leading-[1.5] text-fj-neutral-600">
-                      {step}
+              <ul className="mt-6 space-y-5">
+                {HERO_SCOPES.map((row) => (
+                  <li key={row.scope}>
+                    <div className="flex items-baseline justify-between gap-4">
+                      <p className="font-fj-body text-[0.9375rem] font-semibold leading-[1.3] text-fj-ink">
+                        {row.scope}
+                      </p>
+                      <p className="shrink-0 font-fj-mono text-[0.75rem] font-medium text-[#B23E13]">
+                        {row.weeks}
+                      </p>
+                    </div>
+                    <p className="mt-1 font-fj-body text-[0.8125rem] leading-[1.45] text-fj-neutral-600">
+                      {row.detail}
                     </p>
-                  </div>
+                    <div className="relative mt-2 h-1.5 rounded-full bg-fj-neutral-100" aria-hidden="true">
+                      <div
+                        className="absolute inset-y-0 rounded-full bg-[#F05A28]"
+                        style={{ left: `${row.from * 10}%`, width: `${(row.to - row.from) * 10}%` }}
+                      />
+                    </div>
+                  </li>
                 ))}
+              </ul>
+              <div
+                className="mt-2 flex justify-between font-fj-mono text-[11px] text-fj-neutral-400"
+                aria-hidden="true"
+              >
+                <span>0</span>
+                <span>5</span>
+                <span>10 weeks</span>
               </div>
-              <div className="mt-6 border-t border-fj-neutral-100 pt-6">
-                <p className="font-fj-body text-[0.8125rem] text-fj-neutral-400">
-                  All three scenarios resolved automatically, 24/7, without a single new hire.
+              <div className="mt-6 border-t border-fj-neutral-100 pt-5">
+                <p className="font-fj-body text-[0.8125rem] leading-[1.5] text-fj-neutral-600">
+                  Fixed price per phase in writing. Weekly working demos. You own the code and the conversation data.
                 </p>
               </div>
             </div>
@@ -811,14 +896,14 @@ export default function AIChatbotDevelopmentPage() {
         <BigThreeTrustBlock
           variant="statement"
           eyebrow="BY THE NUMBERS"
-          headline="500+ businesses. 12 years of building. One goal: your results."
+          headline="500+ projects since 2014. 97% delivered on time or early."
         />
 
         {/* ── 3. WHAT IS AN AI CHATBOT ─────────────────────────────────────── */}
         <ServiceExplanation
           eyebrow="AI CHATBOTS EXPLAINED"
-          headline="What Is an AI Chatbot, and Why Does Your Business Need One Now?"
-          lead="A chatbot that actually understands what someone is asking, and connects to your real business data to answer it, is a fundamentally different product than a FAQ widget or a chat-to-email form."
+          headline="What is an AI chatbot for business?"
+          lead="An AI chatbot for business reads a customer question in plain words, finds the answer in your own policies and live data, and replies in under 5 seconds. An AI chatbot for small businesses answers around the clock, so a question at 11 p.m. gets the same reply as one at 11 a.m."
           body={
             <>
               <div className="flex flex-wrap gap-2" aria-hidden>
@@ -840,14 +925,14 @@ export default function AIChatbotDevelopmentPage() {
                 ))}
               </div>
               <p>
-                Most businesses think they already have a chatbot, because they have a live chat widget that pings someone on the team. That&apos;s not a chatbot. That&apos;s a notification. An AI chatbot built on GPT-4o or Claude actually understands the customer&apos;s question, knows your products and policies, and gives a complete, accurate answer in under 5 seconds, without your team being in the loop.
+                Many businesses already run a live chat widget that pings someone on the team. That widget only sends a notification, and the customer waits for a person. An AI chatbot built on GPT-4o or Claude reads the question, checks your products and policies, and gives a complete answer in under 5 seconds, without your team in the loop.
               </p>
 
               <div className="grid grid-cols-3 gap-3" aria-hidden>
                 {[
                   { value: '24/7', label: 'Always live' },
                   { value: '<5s', label: 'Response time' },
-                  { value: 'Yours', label: 'Code and data' },
+                  { value: '2–3 wks', label: 'First bot live' },
                 ].map((b) => (
                   <div
                     key={b.value}
@@ -984,17 +1069,14 @@ export default function AIChatbotDevelopmentPage() {
           lead="The gap between businesses with AI chatbots and those without shows up directly in response times, conversion rates, and support costs. The businesses winning right now aren't bigger. They're faster."
           pillars={[
             {
-              icon: '⏱',
               title: 'Every hour of delay kills your lead',
               body: 'Research shows 78% of customers go with the first business that responds. If a competitor has a chatbot answering in 5 seconds and you\'re waiting for someone to check email, you\'re handing leads away. Response speed is the single biggest factor in close rates, not price, not quality.',
             },
             {
-              icon: '📉',
               title: 'Your support team is answering the same 10 questions on repeat',
               body: 'For most small businesses, 60–70% of support tickets are the same questions: order status, refund policy, pricing, availability. An AI chatbot handles all of them automatically, around the clock, without a support ticket ever hitting your queue, freeing your team for work that actually needs a human.',
             },
             {
-              icon: '💸',
               title: 'DIY chatbot tools charge you forever and still need manual work',
               body: 'SaaS chatbot tools like Intercom Fin, Drift, or Tidio charge recurring fees and still require your team to write and maintain the knowledge base. FactoryJet builds a chatbot that connects to your actual tools and that you own outright, no monthly seat fees after delivery.',
             },
@@ -1004,8 +1086,8 @@ export default function AIChatbotDevelopmentPage() {
         {/* ── 5. OUR PROCESS ───────────────────────────────────────────────── */}
         <ServiceJourneyRow
           eyebrow="OUR PROCESS"
-          headline="From Strategy Call to Live Chatbot in 2–5 Weeks"
-          lead="A structured 5-stage process that keeps you informed at every step and delivers a working chatbot, not a slide deck about one."
+          headline="AI chatbot development in the USA, live in 2 to 5 weeks"
+          lead="Our generative AI chatbot service follows five stages, with a working demo every week, so you test a real chatbot on your own questions during the build."
           stages={CHATBOT_JOURNEY_STAGES}
           closingNote="5 STAGES · 2–5 WEEKS TO LAUNCH · WEEKLY DEMOS THROUGHOUT"
         />
@@ -1014,8 +1096,8 @@ export default function AIChatbotDevelopmentPage() {
         <IndustriesGrid
           variant="cards"
           eyebrow="WHAT WE BUILD"
-          headline="Six Types of AI Chatbots We Build for US Businesses"
-          lead="Different problems call for different chatbot architectures. We build all six types and help you figure out which one fits your situation before we start."
+          headline="Custom chatbot development services: six types we build"
+          lead="Each problem needs its own chatbot design. We build all six types, from a chatbot development service for websites to a store bot for Shopify, and agree which one fits before we start."
           sectors={CHATBOT_TYPES}
         />
 
@@ -1209,8 +1291,8 @@ export default function AIChatbotDevelopmentPage() {
         {/* ── 10. COMPARISON TABLE ─────────────────────────────────────────── */}
         <ComparisonTable
           eyebrow="HOW WE COMPARE"
-          headline="FactoryJet vs. Traditional Agency vs. DIY Tool vs. Freelancer"
-          lead="The honest breakdown: what you actually get, at what price, and how fast."
+          headline="FactoryJet vs. a traditional agency, a DIY tool and a freelancer"
+          lead="What each route gives you, how it charges, and how fast a chatbot goes live."
           columns={COMPARISON_COLUMNS}
           rows={COMPARISON_ROWS}
         />
@@ -1219,8 +1301,8 @@ export default function AIChatbotDevelopmentPage() {
         <div id="pricing">
           <PricingTiers
             eyebrow="PRICING"
-            headline="Transparent, Fixed-Price AI Chatbot Development"
-            lead="No hourly billing. No scope creep surprises. Every tier includes a fixed scope, a fixed price, and a delivery timeline we stand behind."
+            headline="Fixed-price AI chatbot development services"
+            lead="No hourly billing. Every tier comes with a fixed scope, a fixed price per phase in writing before work starts, and a delivery timeline confirmed in discovery."
             tiers={PRICING_TIERS}
             footnote="Every scope is quoted fixed-price after a discovery call. Support after launch is optional, with no monthly minimum. You own all code and conversation data."
           />
@@ -1230,20 +1312,17 @@ export default function AIChatbotDevelopmentPage() {
         <StrategicDarkSection
           eyebrow="WHY FACTORYJET"
           headline="We design, build and support your chatbot, and you own what we build."
-          lead="We've spent more than a decade building software, and have shipped 500+ production systems for real businesses. The chatbots we build don't live in a demo, they run in production and handle real customer conversations every day."
+          lead="We have built software since 2014 and delivered 500+ projects, 97% of them on time or early. The chatbots we build run in production and handle real customer conversations every day."
           pillars={[
             {
-              icon: '⚡',
               title: 'Speed without cutting corners',
               body: 'A traditional agency has account managers, project coordinators, and a sales team to keep fed. We don\'t. When you brief us, an engineer reads it, not an account manager. That\'s why our timelines are weeks, not quarters.',
             },
             {
-              icon: '💡',
               title: 'SMB domain depth, not startup theory',
               body: 'We\'ve built for e-commerce brands, law firms, healthcare practices, real estate teams, and SaaS companies. We know where the actual complexity lives in a 15-person business: the edge cases, the messy data, the workflows that don\'t match the textbook. We build for that reality.',
             },
             {
-              icon: '🔒',
               title: 'You own everything. Always.',
               body: 'No vendor lock-in, no SaaS subscriptions, no proprietary platforms you can\'t leave. We deliver the full codebase, all API credentials, and documentation. If you outgrow us or want to take it in-house, you walk away with an asset, not a dependency.',
             },
@@ -1253,8 +1332,8 @@ export default function AIChatbotDevelopmentPage() {
         {/* ── 13. FAQ ──────────────────────────────────────────────────────── */}
         <FAQ
           eyebrow="FREQUENTLY ASKED QUESTIONS"
-          headline="Everything You Need to Know Before You Build an AI Chatbot"
-          lead="No jargon. No runaround. The questions we get on every strategy call, answered straight."
+          headline="AI chatbot development questions, answered"
+          lead="The cost, timeline, integration and hiring questions US buyers ask before they build a chatbot."
           categories={FAQ_CATEGORIES}
           items={FAQ_ITEMS}
         />

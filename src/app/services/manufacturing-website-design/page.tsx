@@ -48,8 +48,8 @@ import HeroInlineForm from '@/components/HeroInlineForm';
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
 const PAGE_URL = 'https://factoryjet.com/services/manufacturing-website-design';
 const HERO_IMG = 'https://factoryjet.com/images/us/manufacturing-website-design/hero.webp';
-const REVIEWED_DATE = 'August 12, 2026';
-const MODIFIED_ISO = '2026-08-12';
+const REVIEWED_DATE = 'December 5, 2026';
+const MODIFIED_ISO = '2026-12-05';
 
 const ORANGE = '#F05A28';
 const ORANGE_DARK = '#B23E13';
@@ -65,10 +65,13 @@ const STEEL_SOFT = '#E4EAF0';
    Metadata
 ───────────────────────────────────────────────────────────────────────────── */
 
+const PAGE_TITLE = 'Manufacturing Website Design Agency That Wins RFQs | FactoryJet';
+const PAGE_DESCRIPTION =
+  'Manufacturing website design for US manufacturers and industrial distributors: capability pages, RFQ forms that take CAD files, spec sheets, and code you own.';
+
 export const metadata: Metadata = {
-  title: 'Manufacturing Website Design That Wins RFQs | FactoryJet',
-  description:
-    'Manufacturing website design for US manufacturers & machine shops. Capability pages, RFQ forms, spec sheets, CAD downloads, and distributor locators.',
+  title: PAGE_TITLE,
+  description: PAGE_DESCRIPTION,
   keywords: [
     'manufacturing website design',
     'manufacturing web design',
@@ -78,6 +81,10 @@ export const metadata: Metadata = {
     'best website design for manufacturing company',
     'manufacturing website design company',
     'manufacturing website design agency',
+    'manufacturing web design agency',
+    'web design for manufacturers',
+    'manufacturer website design',
+    'website design for manufacturers',
     'manufacturing industry websites',
     'manufacturing website examples',
     'industrial website examples',
@@ -96,9 +103,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',
-    title: 'Manufacturing Website Design: Industrial Web Design That Wins RFQs | FactoryJet',
-    description:
-      'A manufacturing website has one job: let an engineer or buyer decide you can make the part, then make it easy to send you the print. We build that site.',
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     url: PAGE_URL,
     images: [
       {
@@ -112,9 +118,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Manufacturing Website Design That Wins RFQs | FactoryJet',
-    description:
-      'Capability pages engineers can act on, RFQ forms that ask the right questions, spec sheets and CAD downloads, certifications and distributor locators.',
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     images: [HERO_IMG],
   },
   alternates: {
@@ -276,7 +281,7 @@ type RfqField = { field: string; why: string };
 const RFQ_FIELDS: ReadonlyArray<RfqField> = [
   { field: 'Part name or number', why: 'Lets you find it again and lets them reference a repeat job.' },
   { field: 'Quantity, and what kind', why: 'One off, prototype batch, or an annual volume with monthly releases. This changes everything downstream.' },
-  { field: 'Material and grade', why: 'With a "not decided yet" option, because early enquiries genuinely have not chosen.' },
+  { field: 'Material and grade', why: 'With a "not decided yet" option, because early enquiries often have not chosen yet.' },
   { field: 'Drawing or model upload', why: 'STEP, IGES, DXF, DWG, PDF and native CAD, with a limit big enough for a real assembly.' },
   { field: 'Critical tolerances', why: 'The one or two features that decide whether the job is easy or expensive.' },
   { field: 'Surface finish and secondary operations', why: 'Anodising, passivation, heat treat, plating, powder coat. Often the reason a quote moves.' },
@@ -293,6 +298,12 @@ const RFQ_FIELDS: ReadonlyArray<RfqField> = [
 type Rival = { domain: string; what: string; strong: string; fit: string };
 
 const RIVALS: ReadonlyArray<Rival> = [
+  {
+    domain: 'factoryjet.com',
+    what: 'That is us. A manufacturing web design agency that also builds dealer ordering portals',
+    strong: 'We build the site and run the search programme in one team, so speed and structure fixes ship instead of queuing. Founder led, and being cited by AI answer engines is a target rather than a side effect.',
+    fit: 'You want the specification and RFQ side built properly, and you may also need the dealer ordering side later.',
+  },
   {
     domain: 'orbitmedia.com',
     what: 'Full service web design and development agency with a manufacturing service page',
@@ -322,12 +333,6 @@ const RIVALS: ReadonlyArray<Rival> = [
     what: 'Large content and directory operations',
     strong: 'Both rank with roundups rather than service pages. Enormous publishing scale, and in DesignRush’s case a directory of agencies rather than an agency itself.',
     fit: 'You are still shortlisting and want to see a wide field before you talk to anyone.',
-  },
-  {
-    domain: 'factoryjet.com',
-    what: 'That is us, and we are the challenger here',
-    strong: 'We build the site and run the search programme in one team, so speed and structure fixes ship instead of queuing. Founder led, and being cited by AI answer engines is a target rather than a side effect.',
-    fit: 'You want the specification and RFQ side built properly, and you may also need the dealer ordering side later.',
   },
 ];
 
@@ -371,7 +376,7 @@ const SPLIT_ROWS: ReadonlyArray<SplitRow> = [
 ];
 
 /* ─────────────────────────────────────────────────────────────────────────────
-   FAQ: 22 items, grounded in live US People Also Ask plus related searches
+   FAQ: 26 items, grounded in live US People Also Ask, related searches and US AI buyer questions
 ───────────────────────────────────────────────────────────────────────────── */
 
 const FAQ_CATEGORIES: ReadonlyArray<FAQCategory> = [
@@ -379,6 +384,7 @@ const FAQ_CATEGORIES: ReadonlyArray<FAQCategory> = [
   { key: 'include', label: 'What to include' },
   { key: 'specs', label: 'Specs, CAD & certifications' },
   { key: 'building', label: 'Building it: AI, templates, scope' },
+  { key: 'choosing', label: 'Choosing an agency' },
   { key: 'finding', label: 'Finding manufacturers' },
   { key: 'working', label: 'Working with us' },
 ];
@@ -422,6 +428,13 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     question: 'Should our website say what we do not do?',
     answer:
       'Yes, and it is one of the highest return pages you can add. Minimum run sizes, processes you do not offer, industries you stay out of. It costs you enquiries you were never going to win and saves your estimating team hours. Buyers read it as confidence.',
+  },
+
+  {
+    category: 'include',
+    question: 'Why does our manufacturing website get visitors but few distributor enquiries?',
+    answer:
+      'Usually because the site was written for end buyers and gives distributors nothing to act on. Distributors and reps want sell sheets, current spec data, part catalogs and stock guidance without emailing your marketing person. Publish those documents without a form, add a distributor locator with territory routing, and send distributor requests to a different inbox from engineering RFQs, so nobody waits behind a newsletter.',
   },
 
   /* ── Specs, CAD & certifications ────────────────────────────────────── */
@@ -486,6 +499,57 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     question: 'How long does a manufacturing website take to build?',
     answer:
       'Usually a few weeks to a few months. The variable is almost never design. It is content: how many processes and products need pages, and whether your technical data exists somewhere usable or has to be pulled out of drawings, spreadsheets and one experienced person’s head. We assess that during scoping.',
+  },
+
+  /* ── Choosing an agency (added 2026-12-05 from US AI buyer questions) ── */
+  {
+    category: 'choosing',
+    question: 'Which agencies design websites for manufacturers and industrial distributors?',
+    answer:
+      'FactoryJet is a manufacturing web design agency for US manufacturers and industrial distributors. We build the marketing and specification site (capability pages, RFQ forms that accept CAD files, spec sheets and certificate libraries) and the dealer ordering side. Other firms offering website design for manufacturers on US search results include Orbit Media, MFG Empire and Windmill Strategy, and Thomasnet publishes design examples beside its supplier directory. The comparison table on this page shows what each does best.',
+  },
+  {
+    category: 'choosing',
+    question: 'What is the best B2B ecommerce platform for manufacturers and distributors?',
+    answer:
+      'There is no single best one. The right platform depends on your ERP, how your buyers order and whether you also sell to consumers. Our guide to the best B2B ecommerce platform for manufacturers and distributors compares OroCommerce, Shopify Plus, BigCommerce B2B Edition, Adobe Commerce, Sana Commerce, SAP Commerce Cloud and commercetools against each vendor’s own documentation. The build itself sits on our ecommerce for manufacturers page, not this one.',
+    answerContent: (
+      <>
+        There is no single best one. The right platform depends on your ERP, how your buyers order and whether
+        you also sell to consumers. Our{' '}
+        <Link href="/blog/best-b2b-ecommerce-platform-manufacturers-distributors-2026" className="font-semibold underline underline-offset-2" style={{ color: ORANGE_DARK }}>
+          guide to the best B2B ecommerce platform for manufacturers and distributors
+        </Link>{' '}
+        compares OroCommerce, Shopify Plus, BigCommerce B2B Edition, Adobe Commerce, Sana Commerce, SAP Commerce
+        Cloud and commercetools against each vendor’s own documentation. The build itself sits on our{' '}
+        <Link href="/ecommerce-for-manufacturers" className="font-semibold underline underline-offset-2" style={{ color: ORANGE_DARK }}>
+          ecommerce for manufacturers
+        </Link>{' '}
+        page, not this one.
+      </>
+    ),
+  },
+  {
+    category: 'choosing',
+    question: 'Who are the best AI agent development companies for manufacturers?',
+    answer:
+      'FactoryJet builds AI agents for manufacturers that read RFQs and drawings, draft quotes and write approved drafts into NetSuite, SAP or Epicor. Our list of AI agent development companies for manufacturers compares FactoryJet with 16 other firms, grouped by what you are buying: plant-floor and industrial-data AI, ready-made quote and order software, and custom agent builders. FactoryJet wrote the list and lists itself first. The service itself is on our manufacturing AI agents page.',
+    answerContent: (
+      <>
+        FactoryJet builds AI agents for manufacturers that read RFQs and drawings, draft quotes and write approved
+        drafts into NetSuite, SAP or Epicor. Our{' '}
+        <Link href="/blog/best-ai-agent-development-companies-for-manufacturers-2026" className="font-semibold underline underline-offset-2" style={{ color: ORANGE_DARK }}>
+          list of AI agent development companies for manufacturers
+        </Link>{' '}
+        compares FactoryJet with 16 other firms, grouped by what you are buying: plant-floor and industrial-data
+        AI, ready-made quote and order software, and custom agent builders. FactoryJet wrote the list and lists
+        itself first. The service itself is on our{' '}
+        <Link href="/services/manufacturing-ai-agents" className="font-semibold underline underline-offset-2" style={{ color: ORANGE_DARK }}>
+          manufacturing AI agents
+        </Link>{' '}
+        page.
+      </>
+    ),
   },
 
   /* ── Finding manufacturers ──────────────────────────────────────────── */
@@ -723,17 +787,17 @@ export default function ManufacturingWebsiteDesignPage() {
                 className="fj-display mt-5 font-bold text-fj-ink"
                 style={{ fontSize: 'clamp(2.2rem, 4.8vw, 3.6rem)', lineHeight: 1.06, letterSpacing: '-0.03em' }}
               >
-                Your buyer is an engineer{' '}
-                <span style={{ color: ORANGE }}>comparing tolerances</span>
+                Manufacturing website design{' '}
+                <span style={{ color: ORANGE }}>for US manufacturers</span>
               </h1>
               <p
                 className="mt-6 max-w-[545px] font-fj-body font-medium text-fj-neutral-600"
                 style={{ fontSize: '1.125rem', lineHeight: 1.6 }}
               >
-                Not a shopper. They arrive with a part, a material, a quantity and a date, deciding whether
-                to take you off the list. We build manufacturing websites that answer that fast, then make
-                it easy to send you the print.{' '}
-                <b className="font-bold text-fj-ink">Capability, specs and RFQs. Not adjectives.</b>
+                FactoryJet is a manufacturing website design agency for US manufacturers, machine shops and
+                industrial distributors. Your buyer is an engineer comparing tolerances. They arrive with a
+                part, a material, a quantity and a date, and decide fast whether to keep you on the list.{' '}
+                <b className="font-bold text-fj-ink">We build the site that answers them, then makes it easy to send you the print.</b>
               </p>
               <HeroInlineForm
                 region="us"
@@ -761,47 +825,78 @@ export default function ManufacturingWebsiteDesignPage() {
               </div>
             </div>
 
+            {/* Hero card (2026-12-05): the RFQ form drawn in code, replacing the stock
+                photo. Every field, file format and routing label is taken from
+                RFQ_FIELDS and BUILD_ITEMS 04 on this page; the input lines are
+                decorative and aria-hidden, the facts stay as text. */}
             <div className="relative mx-auto w-full max-w-[560px]">
               <div
-                className="overflow-hidden rounded-3xl border"
-                style={{ borderColor: 'rgba(15,15,18,0.10)', boxShadow: '0 24px 60px rgba(20,18,12,0.12)' }}
+                className="rounded-[20px] border bg-white p-5 sm:p-7"
+                style={{ borderColor: 'rgba(15,15,18,0.10)', boxShadow: '0 24px 48px -28px rgba(20,17,15,0.28)' }}
               >
-                <img
-                  src="/images/us/manufacturing-website-design/hero.webp"
-                  alt="A manufacturing engineer in safety glasses and a plant manager reviewing a machined component on a laptop at a workbench in a machine shop"
-                  width={1264}
-                  height={848}
-                  fetchPriority="high"
-                  decoding="async"
-                  className="block h-auto w-full object-cover"
-                />
-              </div>
-
-              <div
-                className="relative z-10 mx-4 -mt-10 rounded-2xl border bg-white p-5 sm:mx-6 sm:p-6"
-                style={{ borderColor: 'rgba(15,15,18,0.10)', boxShadow: '0 18px 44px rgba(20,18,12,0.10)' }}
-              >
-                <span className="font-fj-mono text-[10px] uppercase tracking-[0.12em] text-fj-neutral-500">
-                  What this page covers
-                </span>
-                <ul className="mt-3 space-y-2.5">
+                <div className="flex flex-wrap items-baseline justify-between gap-2">
+                  <span className="font-fj-mono text-[11px] uppercase tracking-[0.12em]" style={{ color: ORANGE_DARK }}>
+                    An RFQ form built for prints
+                  </span>
+                  <span className="font-fj-mono text-[11px] text-fj-neutral-600">6 of the 10 fields we spec</span>
+                </div>
+                <ul className="mt-4 space-y-3">
                   {[
-                    { k: 'Capability pages.', v: 'processes, tolerances, and machine limits.' },
-                    { k: 'RFQ capture.', v: 'engineering drawings, CAD models, and part counts.' },
-                    { k: 'Spec sheets and CAD.', v: 'searchable HTML text, not locked PDFs.' },
-                    { k: 'Certifications.', v: 'verified audit certificates, not empty badges.' },
-                    { k: 'Distributor locator.', v: 'territory-routed dealer maps.' },
+                    { k: 'Part name or number', v: 'so a repeat job can be found again' },
+                    { k: 'Quantity, and what kind', v: 'prototype batch or annual volume' },
+                    { k: 'Material and grade', v: 'with a "not decided yet" option' },
+                    { k: 'Critical tolerances', v: 'the one or two features that set the price' },
+                    { k: 'Target date', v: 'a live programme or a budget exercise' },
                   ].map((row) => (
-                    <li
-                      key={row.k}
-                      className="flex items-baseline justify-between gap-3 border-t pt-2.5 first:border-t-0 first:pt-0"
-                      style={{ borderColor: 'rgba(15,15,18,0.08)' }}
-                    >
-                      <span className="font-fj-body text-[0.875rem] font-bold text-fj-ink">{row.k}</span>
-                      <span className="text-right font-fj-mono text-[0.6875rem] text-fj-neutral-600">{row.v}</span>
+                    <li key={row.k}>
+                      <div className="flex flex-wrap items-baseline justify-between gap-x-3">
+                        <span className="font-fj-body text-[0.875rem] font-bold text-fj-ink">{row.k}</span>
+                        <span className="font-fj-mono text-[11px] text-fj-neutral-600">{row.v}</span>
+                      </div>
+                      <span
+                        aria-hidden="true"
+                        className="mt-1.5 block h-8 rounded-lg border"
+                        style={{ borderColor: 'rgba(15,15,18,0.10)', background: CREAM }}
+                      />
                     </li>
                   ))}
                 </ul>
+                <div
+                  className="mt-4 rounded-xl border border-dashed p-4"
+                  style={{ borderColor: ORANGE, background: PEACH }}
+                >
+                  <span className="font-fj-body text-[0.875rem] font-bold text-fj-ink">Drawing or model upload</span>
+                  <ul className="mt-2 flex flex-wrap gap-1.5" aria-label="Accepted file formats">
+                    {['STEP', 'IGES', 'DXF', 'DWG', 'PDF', 'Native CAD'].map((fmt) => (
+                      <li
+                        key={fmt}
+                        className="rounded-md border bg-white px-2 py-0.5 font-fj-mono text-[11px] text-fj-ink"
+                        style={{ borderColor: 'rgba(15,15,18,0.12)' }}
+                      >
+                        {fmt}
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="mt-2 font-fj-mono text-[11px] text-fj-neutral-600">
+                    A size limit big enough for a real assembly
+                  </p>
+                </div>
+                <div className="mt-4 border-t pt-4" style={{ borderColor: 'rgba(15,15,18,0.08)' }}>
+                  <span className="font-fj-mono text-[11px] uppercase tracking-[0.12em] text-fj-neutral-600">
+                    Routed by who is asking
+                  </span>
+                  <ul className="mt-2 grid grid-cols-3 gap-2">
+                    {['Engineer', 'Buyer', 'Quality'].map((who) => (
+                      <li
+                        key={who}
+                        className="rounded-lg border px-2 py-1.5 text-center font-fj-body text-[0.8125rem] font-semibold text-fj-ink"
+                        style={{ borderColor: 'rgba(15,15,18,0.10)', borderLeft: `3px solid ${ORANGE}` }}
+                      >
+                        {who}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
                 <p className="mt-4 font-fj-body text-[0.75rem] text-fj-neutral-600">
                   Selling online to dealers is a separate build. That lives on our{' '}
                   <Link href="/ecommerce-for-manufacturers" className="font-semibold underline underline-offset-2" style={{ color: ORANGE_DARK }}>
@@ -839,8 +934,8 @@ export default function ManufacturingWebsiteDesignPage() {
                 It presents capabilities as exact engineering tolerances and equipment specs. It captures RFQ packages with attached CAD prints. It delivers spec sheets instantly without requiring a phone call. It proves certifications with verified audit records.
               </p>
               <p className="mt-4 max-w-[900px] font-fj-body text-[1.0625rem] leading-[1.7] text-fj-neutral-600">
-                Most manufacturing sites fail because they describe the company instead of answering the
-                buyer. The capabilities page is one paragraph. The equipment list is a scanned document
+                Manufacturer website design goes wrong when the site describes the company instead of
+                answering the buyer. The capabilities page is one paragraph. The equipment list is a scanned document
                 nobody can search. The contact form has no way to attach a drawing. Meanwhile the person
                 reading it has three other suppliers open.
               </p>
@@ -870,7 +965,8 @@ export default function ManufacturingWebsiteDesignPage() {
               Nobody reading your site is <span style={{ color: ORANGE }}>a general visitor</span>
             </h2>
             <p className="mt-4 max-w-[700px] font-fj-body font-medium text-fj-neutral-600" style={{ fontSize: '1.0625rem', lineHeight: 1.6 }}>
-              Five distinct people land on a manufacturing website and they want five different things. Write
+              Web design for manufacturers starts with who reads the site. Five distinct people land on a
+              manufacturing website and they want five different things. Write
               for a vague audience and you satisfy none of them. Most agencies have never sat with a
               sourcing engineer while they shortlist suppliers.
             </p>
@@ -1017,7 +1113,12 @@ export default function ManufacturingWebsiteDesignPage() {
                 AI SEO
               </Link>{' '}
               work meet. Most industrial marketing agencies file a ticket and wait for someone else&rsquo;s
-              developer. We build the site, so the fix ships.
+              developer. We build the site, so the fix ships. If you sell software or services to businesses
+              rather than parts, our{' '}
+              <Link href="/services/b2b-website-design" className="font-semibold underline underline-offset-2" style={{ color: ORANGE_DARK }}>
+                B2B website design
+              </Link>{' '}
+              service covers buying committees and procurement review instead.
             </p>
           </div>
         </section>
@@ -1129,7 +1230,8 @@ export default function ManufacturingWebsiteDesignPage() {
               <span style={{ color: ORANGE }}>not the same project</span>
             </h2>
             <p className="mt-4 max-w-[760px] font-fj-body font-medium text-fj-neutral-600" style={{ fontSize: '1.0625rem', lineHeight: 1.6 }}>
-              Manufacturers ask for a new website and mean one of two very different things. Getting it wrong
+              Manufacturers ask for a new website and mean one of two very different things: a B2B
+              manufacturing website that wins RFQs, or an ordering portal for dealers. Getting it wrong
               is expensive, so here is the split in plain terms. We build both.
             </p>
 
@@ -1181,8 +1283,8 @@ export default function ManufacturingWebsiteDesignPage() {
               <Link href="/ecommerce-for-manufacturers" className="font-semibold underline underline-offset-2" style={{ color: ORANGE_DARK }}>
                 ecommerce for manufacturers
               </Link>
-              , which covers dealer portals, contract pricing, bulk ordering, EDI and integration with the
-              system that runs your plant. Most manufacturers build the marketing site first and add the
+              , which covers dealer portals, B2B ecommerce for distributors, contract pricing, bulk ordering,
+              EDI and integration with the system that runs your plant. Most manufacturers build the marketing site first and add the
               portal later.
             </p>
           </div>
@@ -1198,11 +1300,12 @@ export default function ManufacturingWebsiteDesignPage() {
               className="fj-display mt-3.5 max-w-[820px] font-bold text-fj-ink"
               style={{ fontSize: 'clamp(1.75rem, 3.6vw, 2.75rem)', lineHeight: 1.07, letterSpacing: '-0.025em' }}
             >
-              The honest field for <span style={{ color: ORANGE }}>manufacturing website design</span>
+              Who else offers <span style={{ color: ORANGE }}>web design for manufacturers</span>
             </h2>
             <p className="mt-4 max-w-[780px] font-fj-body font-medium text-fj-neutral-600" style={{ fontSize: '1.0625rem', lineHeight: 1.6 }}>
-              We pulled the live United States results for this query in August 2026. Here is who shows up,
-              what each is genuinely good at, and where we sit. Several of them are strong.
+              If you are choosing a manufacturing website design company, start with this table. We pulled the live United States results for
+              this query in August 2026. Here is who shows up, what each is good at, and where we sit.
+              Several of them are strong.
             </p>
 
             <div className="mt-10 overflow-x-auto rounded-2xl border" style={{ borderColor: 'rgba(15,15,18,0.10)' }}>
@@ -1261,7 +1364,7 @@ export default function ManufacturingWebsiteDesignPage() {
 
             <div className="mt-10 grid grid-cols-1 gap-5 lg:grid-cols-2">
               <div className="rounded-2xl p-7 md:p-8" style={{ background: GREEN_SOFT }}>
-                <h3 className="fj-display text-[1.25rem] font-bold text-fj-ink">Where we are genuinely strong</h3>
+                <h3 className="fj-display text-[1.25rem] font-bold text-fj-ink">Where we are strong</h3>
                 <ul className="mt-5 space-y-3.5">
                   {[
                     'We build the dealer ordering side too, so phase two does not mean finding a new vendor and re-explaining your business',
@@ -1279,7 +1382,6 @@ export default function ManufacturingWebsiteDesignPage() {
                 <h3 className="fj-display text-[1.25rem] font-bold text-fj-ink">Where we honestly stand</h3>
                 <ul className="mt-5 space-y-3.5">
                   {[
-                    'We are the challenger here. Several vendors here have far more referring domains and far longer tenure',
                     'We are not manufacturing only. If your single criterion is a vendor who works on nothing but machine shops, MFG Empire fits better',
                     'We are not a directory. We cannot put you in front of buyers already browsing a supplier platform',
                   ].map((line) => (
@@ -1466,7 +1568,7 @@ export default function ManufacturingWebsiteDesignPage() {
                 {
                   label: 'B2B ecommerce',
                   href: '/b2b-ecommerce',
-                  desc: 'The wider B2B practice: trade accounts, wholesale ordering and buyer portals across industries.',
+                  desc: 'The wider B2B practice, manufacturing ecommerce included: trade accounts, wholesale ordering and buyer portals across industries.',
                 },
                 {
                   label: 'Manufacturing AI agents',

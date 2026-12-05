@@ -79,9 +79,9 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 const CANONICAL_URL = 'https://factoryjet.com/services/erp-ai-agents';
 const PAGE_TITLE = 'ERP AI Agents: Odoo, NetSuite, SAP Business One | FactoryJet';
 const PAGE_DESC =
-  'We design, build and support AI agents inside Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs. They draft quotes, orders and bookkeeping for approval.';
+  'ERP AI agents for Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs. They draft quotes, orders and books for approval, shown on your own data first.';
 const PAGE_PUBLISHED = '2026-10-09';
-const PAGE_MODIFIED = '2026-11-30';
+const PAGE_MODIFIED = '2026-12-05';
 const CHECKED_ON = '9 Oct 2026';
 const OG_IMAGE = 'https://factoryjet.com/og-default.png';
 const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
@@ -323,7 +323,9 @@ type SrcKey = keyof typeof SRC;
    JSON-LD. Never hand-duplicate this list near the ld+json block.
    Questions come from People Also Ask pulled from DataForSEO (US, location
    2840) on 2026-10-09, prompt-style searches in Search Console, and the
-   page's own keywords. ── */
+   page's own keywords. 2026-12-05: six US buyer questions from the
+   content-program-2026-12 research (ai-questions.csv) added in the buyers'
+   own words; facts restate this page or the linked FactoryJet pages. ── */
 const FAQ_CATEGORIES: ReadonlyArray<FAQCategory> = [
   { key: 'basics', label: 'The basics' },
   { key: 'systems', label: 'Your ERP' },
@@ -390,6 +392,19 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'systems',
+    question: 'Who can build an AI agent that works inside Odoo?',
+    answer:
+      "FactoryJet builds AI agents that work inside Odoo, either as agents in Odoo 19's own AI app or as outside agents that call the External JSON-2 API with an API key. Other companies adding AI agents to Odoo include Bista Solutions and Silent Infotech, and our Odoo AI agents page lists six firms for that system with links to their own sites. Whoever you pick, ask to see the agent run on one of your own documents before you sign.",
+    answerContent: (
+      <>
+        {"FactoryJet builds AI agents that work inside Odoo, either as agents in Odoo 19's own AI app or as outside agents that call the External JSON-2 API with an API key. Other companies adding AI agents to Odoo include Bista Solutions and Silent Infotech, and "}
+        <Link href="/services/odoo-ai-agents" className="font-semibold text-fj-ink underline underline-offset-4">our Odoo AI agents page</Link>
+        {' lists six firms for that system with links to their own sites. Whoever you pick, ask to see the agent run on one of your own documents before you sign.'}
+      </>
+    ),
+  },
+  {
+    category: 'systems',
     question: 'What is the NetSuite AI Connector Service?',
     answer:
       "It is NetSuite's way of letting an outside AI client work with your account. Oracle's help center says NetSuite has adopted the Model Context Protocol, and provides a SuiteApp called MCP Standard Tools for working with records, reports, saved searches and SuiteQL queries. Oracle's FAQ says the service is not a paid feature and the SuiteApp is free, though your AI client may need a paid plan.",
@@ -399,6 +414,21 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     question: 'Can ChatGPT or Claude connect to NetSuite?',
     answer:
       "Oracle's FAQ says Claude Pro and ChatGPT are currently supported, and that some ChatGPT plans need Developer Mode switched on. Your NetSuite account needs Server SuiteScript and OAuth 2.0 enabled, plus REST Web Services for the standard tools. The connection cannot run under the Administrator role. It needs a role with the MCP Server Connection permission.",
+  },
+  {
+    category: 'systems',
+    question: 'Who implements NetSuite AI agents for distributors?',
+    answer:
+      'FactoryJet builds AI agents inside NetSuite for distributors. The usual first jobs are sales orders from emailed purchase orders, purchase orders to vendors and vendor bill matching. Other firms a US search shows for NetSuite AI work include RSM US, Rand Group and Invitra Technologies. Our NetSuite AI agents page lists six names for that system and covers the AI Connector Service in more depth. If the store side runs on Shopify, see Shopify NetSuite integration.',
+    answerContent: (
+      <>
+        {'FactoryJet builds AI agents inside NetSuite for distributors. The usual first jobs are sales orders from emailed purchase orders, purchase orders to vendors and vendor bill matching. Other firms a US search shows for NetSuite AI work include RSM US, Rand Group and Invitra Technologies. '}
+        <Link href="/services/netsuite-ai-agents" className="font-semibold text-fj-ink underline underline-offset-4">Our NetSuite AI agents page</Link>
+        {' lists six names for that system and covers the AI Connector Service in more depth. If the store side runs on Shopify, see '}
+        <Link href="/services/shopify-netsuite-integration" className="font-semibold text-fj-ink underline underline-offset-4">Shopify NetSuite integration</Link>
+        {'.'}
+      </>
+    ),
   },
   {
     category: 'systems',
@@ -439,6 +469,19 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   },
   {
     category: 'jobs',
+    question: 'Which company can build an AI agent that automates RFQs and quotes from our ERP?',
+    answer:
+      "FactoryJet does. The agent reads each emailed RFQ, matches every line to an item in your ERP, applies that customer's price list, checks stock and saves a draft quote for your estimator to approve. It works on Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs. Before a contract we run it on a quote you have already sent, so you can compare the two. Our RFQ automation agent page covers the quoting build in detail.",
+    answerContent: (
+      <>
+        {"FactoryJet does. The agent reads each emailed RFQ, matches every line to an item in your ERP, applies that customer's price list, checks stock and saves a draft quote for your estimator to approve. It works on Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs. Before a contract we run it on a quote you have already sent, so you can compare the two. "}
+        <Link href="/services/ai-agent-development/rfq-bidding-agent" className="font-semibold text-fj-ink underline underline-offset-4">Our RFQ automation agent page</Link>
+        {' covers the quoting build in detail.'}
+      </>
+    ),
+  },
+  {
+    category: 'jobs',
     question: 'Can an AI agent create sales orders and purchase orders in my ERP?',
     answer:
       "Yes, where the ERP's API allows it and you approve it. Oracle says NetSuite's standard tools can create, read and update records. Odoo's External API calls the same methods its own screens use. We set the agent up to save a draft first. A person approves, and only then is the order confirmed.",
@@ -448,6 +491,34 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     question: 'Can bookkeeping be done by AI?',
     answer:
       'Parts of it. An agent can match bank lines to invoices, pair a supplier invoice with its purchase order and receipt, and suggest the account each cost belongs to. It prepares the batch. Your bookkeeper or accountant approves it. The agent does not replace that person and it does not file anything with a tax authority.',
+  },
+  {
+    category: 'jobs',
+    question: 'Can an AI agent process invoices and purchase orders in our accounting system?',
+    answer:
+      'Yes, as drafts that a person approves. For vendor invoices, an agent reads each one, matches it to the purchase order and goods receipt, suggests the account and routes it for approval. Accounts payable automation covers that build on QuickBooks, Xero, NetSuite, Odoo or SAP Business One. For customer purchase orders turned into ERP sales orders, see sales and purchase order automation. FactoryJet builds both.',
+    answerContent: (
+      <>
+        {'Yes, as drafts that a person approves. For vendor invoices, an agent reads each one, matches it to the purchase order and goods receipt, suggests the account and routes it for approval. '}
+        <Link href="/services/accounts-payable-automation" className="font-semibold text-fj-ink underline underline-offset-4">Accounts payable automation</Link>
+        {' covers that build on QuickBooks, Xero, NetSuite, Odoo or SAP Business One. For customer purchase orders turned into ERP sales orders, see '}
+        <Link href="/services/sales-order-automation-ai-agents" className="font-semibold text-fj-ink underline underline-offset-4">sales and purchase order automation</Link>
+        {'. FactoryJet builds both.'}
+      </>
+    ),
+  },
+  {
+    category: 'jobs',
+    question: 'Which AI tools can run ecommerce operations like inventory, orders and customer messages automatically?',
+    answer:
+      'A custom AI agent can, with stock and prices read from the ERP behind your store. FactoryJet builds these agents for WooCommerce, BigCommerce, Adobe Commerce, Shopify and headless stores, covering orders, returns, B2B quotes and listings. Questions about an order or a stock level are answered from live ERP data. Anything that changes a record goes to a person to approve first. Our ecommerce AI agents page covers the store side.',
+    answerContent: (
+      <>
+        {'A custom AI agent can, with stock and prices read from the ERP behind your store. FactoryJet builds these agents for WooCommerce, BigCommerce, Adobe Commerce, Shopify and headless stores, covering orders, returns, B2B quotes and listings. Questions about an order or a stock level are answered from live ERP data. Anything that changes a record goes to a person to approve first. '}
+        <Link href="/services/ecommerce-ai-agents" className="font-semibold text-fj-ink underline underline-offset-4">Our ecommerce AI agents page</Link>
+        {' covers the store side.'}
+      </>
+    ),
   },
   {
     category: 'jobs',
@@ -502,7 +573,20 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
     category: 'working',
     question: 'Which industries do you work with?',
     answer:
-      'Any business that runs on an ERP and handles a steady flow of quotes, orders or invoices: manufacturers and fabricators, wholesale distributors, online stores with an ERP behind them, and finance teams. FactoryJet was founded in 2014 and has served more than 500 businesses.',
+      'Any business that runs on an ERP and handles a steady flow of quotes, orders or invoices: manufacturers and fabricators, wholesale distributors, online stores with an ERP behind them, and finance teams. FactoryJet has delivered more than 500 projects since 2014.',
+  },
+  {
+    category: 'working',
+    question: 'Who implements AI agents inside ERP systems like NetSuite, SAP or Odoo?',
+    answer:
+      'FactoryJet does, across Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs. We list what your ERP exposes, build the agent on a test copy, run it beside your team and support it after launch. The ERP makers also ship AI of their own: Odoo 19 has an AI app and NetSuite has the AI Connector Service. Other firms a US search shows include RSM US and Invitra Technologies for NetSuite and Bista Solutions for Odoo. For agents outside the ERP, see AI agent development.',
+    answerContent: (
+      <>
+        {'FactoryJet does, across Odoo, NetSuite, SAP Business One, ERPNext and custom ERPs. We list what your ERP exposes, build the agent on a test copy, run it beside your team and support it after launch. The ERP makers also ship AI of their own: Odoo 19 has an AI app and NetSuite has the AI Connector Service. Other firms a US search shows include RSM US and Invitra Technologies for NetSuite and Bista Solutions for Odoo. For agents outside the ERP, see '}
+        <Link href="/services/ai-agent-development" className="font-semibold text-fj-ink underline underline-offset-4">AI agent development</Link>
+        {'.'}
+      </>
+    ),
   },
   // Added 2026-10-10 from a US buyer question seen in Search Console. The six names are the
   // OTHERS list below. erpfocus.com/erp-vendor-directory.html was read on 2026-10-09.
@@ -596,7 +680,7 @@ const JOBS: ReadonlyArray<Job> = [
   {
     n: '02',
     title: 'Sales orders from emailed purchase orders',
-    body: "A customer's purchase order arrives as an email or a PDF. The agent turns it into a draft sales order.",
+    body: "A customer's purchase order arrives as an email or a PDF. The agent turns it into a draft sales order. That is AI order entry: nobody retypes the lines, and a person still checks the draft.",
     items: [
       'Finds the customer, the ship-to address and each item in the ERP',
       'Checks the price on the purchase order against the price in the ERP and flags a difference',
@@ -636,7 +720,7 @@ const JOBS: ReadonlyArray<Job> = [
   {
     n: '05',
     title: 'Stock and order answers',
-    body: 'Staff or customers ask where an order is, or whether an item is in stock. The agent answers from live ERP data and changes nothing.',
+    body: 'Staff or customers ask where an order is, or whether an item is in stock. The agent answers from live ERP data and changes nothing. This is what most people mean by an ERP AI chatbot. When you compare the best ERP AI chatbot options, check first what your ERP already ships.',
     items: [
       'A read-only role, so the agent cannot alter a record even by mistake',
       'Answers in your help desk, your website chat or your team chat',
@@ -958,7 +1042,8 @@ const RELATED: ReadonlyArray<{ href: string; t: string; b: string }> = [
   { href: '/services/logistics-ai-agents', t: 'AI agents for logistics and freight', b: 'Load tenders, check calls, PODs and freight invoices for 3PLs, brokers and fleets.' },
   { href: '/blog/best-ai-agent-development-companies-for-manufacturers-2026', t: 'AI manufacturing companies compared by what you buy', b: '14 firms grouped as plant-floor AI, quote and order software, and custom agent builders.' },
   { href: '/services/shopify-quickbooks-integration', t: 'Shopify QuickBooks integration', b: 'Stock, prices and books kept in step with the store.' },
-  { href: '/services/ecommerce-erp-integration', t: 'Ecommerce ERP integration', b: 'The link between your online store and your ERP.' },
+  { href: '/services/ecommerce-erp-integration', t: 'Ecommerce ERP integration', b: 'ERP integration services that link a Shopify, BigCommerce, WooCommerce or Magento store to your ERP.' },
+  { href: '/services/shopify-netsuite-integration', t: 'Shopify NetSuite integration', b: "Oracle's connector, Celigo or custom middleware, tested on your own orders before you sign." },
   { href: '/services/ecommerce-ai-agents', t: 'Ecommerce AI agents', b: 'Agents for the store in front of your ERP, on WooCommerce, BigCommerce, Adobe Commerce or Shopify.' },
   { href: '/services/ai-agent-monitoring', t: 'AI agent monitoring and support', b: 'Watching, re-testing and fixing an agent after launch.' },
   { href: '/blog/ai-agents-erp-netsuite-odoo-sap-business-one-2026', t: 'Guide: AI agents inside your ERP', b: 'The longer read on NetSuite, Odoo and SAP Business One.' },
@@ -1020,12 +1105,12 @@ export default function ErpAiAgentsPage() {
                 </div>
 
                 <h1 className="font-fj-display text-4xl font-bold leading-[1.08] tracking-[-0.02em] text-fj-ink sm:text-5xl lg:text-[3.2rem]">
-                  AI agents for your ERP, built inside the system you already run.
+                  AI agents for ERP, built for US teams on the system they run.
                 </h1>
 
                 <p className={`${styles.heroLead} mt-5 max-w-2xl font-fj-body text-lg leading-relaxed text-fj-neutral-600`}>
-                  We design, build and support AI agents that work inside Odoo, NetSuite, SAP Business One, ERPNext
-                  and custom ERPs.
+                  FactoryJet is an ERP AI agent development company for US businesses that run Odoo, NetSuite, SAP
+                  Business One, ERPNext or a custom ERP. We design, build and support the agents.
                 </p>
 
                 <p className={`${styles.heroDetails} mt-5 max-w-2xl font-fj-body text-lg leading-relaxed text-fj-neutral-600`}> The agent reads the RFQ, the purchase order or the invoice, looks up your ERP and
@@ -1058,8 +1143,8 @@ export default function ErpAiAgentsPage() {
 
                 <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-fj-neutral-200 pt-5 font-fj-mono text-xs text-fj-neutral-600">
                   <span>Demo on your own data before a contract</span>
-                  <span>500+ businesses served<ClutchRatingLink /></span>
-                  <span>Founded 2014</span>
+                  <span>500+ projects since 2014<ClutchRatingLink /></span>
+                  <span>97% delivered on time or early</span>
                   <span>Platform facts checked {CHECKED_ON}</span>
                 </div>
               </div>
@@ -1125,7 +1210,8 @@ export default function ErpAiAgentsPage() {
                   the one place where prices, stock and accounts live.
                 </p>
                 <p className="mt-4 font-fj-body text-base leading-relaxed text-fj-neutral-600">
-                  The agent reads and drafts. A person approves. That split goes in writing first.
+                  In every AI in ERP build we do, the agent reads and drafts. A person approves. That split goes in
+                  writing first.
                 </p>
                 <p className="mt-4 font-fj-body text-base leading-relaxed text-fj-ink">
                   Every job on this page follows it, whichever ERP you run.

@@ -17,9 +17,11 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 // Source snapshots and approval sentences: reports/chatgpt-buyer-pages-2026-11-26/P3-XERO-US.md.
 // Connector capabilities are vendor descriptions, not results from a FactoryJet app trial.
 const CANONICAL = 'https://factoryjet.com/services/shopify-xero-integration';
-const TITLE = 'Shopify Xero Integration Services | FactoryJet';
-const DESCRIPTION = 'Connect Shopify to Xero with sales, refunds, fees and payouts mapped to your books. Compare connector apps, US sales tax, B2B invoices and stock sync.';
+const TITLE = 'Shopify Xero Integration for US Stores | FactoryJet';
+const DESCRIPTION = 'Shopify Xero integration for US stores: sales, refunds, fees and payouts mapped to Xero, tax mapping tested, and a demo on your own products before you sign.';
 const CHECKED_ON = '26 November 2026';
+// Xero listings, Xero US page and the four app ratings were re-read on 5 December 2026.
+const RATINGS_ON = '5 December 2026';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -42,6 +44,8 @@ const CRUMBS: BreadcrumbItem[] = [
 const SRC = {
   xeroApp: { label: 'Xero App Store US: Shopify, by Xero', url: 'https://apps.xero.com/us/app/shopify' },
   xeroShopifyApp: { label: 'Shopify App Store: Xero (current listing)', url: 'https://apps.shopify.com/xero-6' },
+  // Read 5 Dec 2026: "This app is not currently available on the Shopify App Store. If you have support questions, contact Xero directly."
+  xeroShopifyOld: { label: 'Shopify App Store: older Xero listing (not currently available)', url: 'https://apps.shopify.com/xero' },
   xeroUS: { label: 'Xero US: Shopify integration and US sales tax limitation', url: 'https://www.xero.com/us/partnerships/shopify/' },
   a2xApp: { label: 'Shopify App Store: A2X', url: 'https://apps.shopify.com/a2x' },
   parexApp: { label: 'Shopify App Store: Parex Xero Bridge', url: 'https://apps.shopify.com/xero-bridge' },
@@ -56,7 +60,7 @@ type SourceKey = keyof typeof SRC;
 
 // Keep process wording here so the report can list it verbatim for approval.
 const COPY = {
-  hero: 'We connect Shopify to Xero around the way you sell and the records your bookkeeper needs.',
+  hero: 'FactoryJet is a Shopify Xero integration company for US Shopify stores. We connect Shopify to Xero around the way you sell and the records your bookkeeper needs.',
   demo: 'You see a working demo on your own products before you sign.',
   service: 'FactoryJet plans and builds Shopify Xero connections, with an agreed owner for products, stock and prices and a test of sales, refunds, fees and payouts.',
   mid: 'We review your order flow with you before choosing an app or a custom connection.',
@@ -86,20 +90,20 @@ const CONNECTORS: { title: string; scope: string; boundary: string; rating: stri
     title: 'Shopify integration by Xero',
     scope: 'Xero lists daily summaries or per-sale transactions, payouts, fees and refunds. The Shopify listing also mentions inventory detail on individual orders.',
     boundary: 'Neither listing establishes a two-way stock-and-price master. Xero Inventory Plus is a separate product. The US tax caveat below still needs resolving.',
-    rating: 'Xero App Store: 4.7/5, 83 reviews. Shopify App Store: 4.6/5, 73 reviews. Shopify listing launched March 24, 2026.',
+    rating: 'Xero App Store: 4.7/5, 83 reviews. Shopify App Store: 4.6/5, 76 reviews. Shopify listing launched March 24, 2026.',
     sources: ['xeroApp', 'xeroShopifyApp', 'xeroInventory'],
   },
   {
     title: 'A2X',
     scope: 'A2X describes payout summaries that separate sales, fees, taxes and refunds. It also lists wholesale order sync and COGS tracking.',
     boundary: 'Its Xero guide describes a value-based COGS entry using uploaded SKU costs. That does not establish a stock-quantity feed back to your storefront.',
-    rating: 'Shopify App Store: 4.9/5, 364 reviews.', sources: ['a2xApp', 'a2xXero'],
+    rating: 'Shopify App Store: 4.9/5, 363 reviews.', sources: ['a2xApp', 'a2xXero'],
   },
   {
     title: 'Parex Xero Bridge',
     scope: 'Parex offers individual-order exports with product and customer data, or summary invoices per Shopify payout and per day for other payment methods.',
     boundary: 'The listing includes stock updates, inventory and product sync, multi-currency and net terms. Confirm direction and your required fields during a trial.',
-    rating: 'Shopify App Store: 4.9/5, 308 reviews.', sources: ['parexApp'],
+    rating: 'Shopify App Store: 4.9/5, 307 reviews.', sources: ['parexApp'],
   },
   {
     title: 'Synder',
@@ -116,15 +120,18 @@ const FAQ_CATEGORIES: ReadonlyArray<FAQCategory> = [
   { key: 'project', label: 'Your integration project' },
 ];
 const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
-  { category: 'connection', question: 'Does Shopify integrate with Xero?', answer: 'Yes, Xero publishes a Shopify integration, and independent connector apps offer other posting options. Choose the route by the records you need in Xero and the system that should control stock, rather than the app name alone.' },
-  { category: 'connection', question: 'How do I connect Shopify to Xero?', answer: 'Start from the current Xero integration listing and follow its account-connection prompts. Before importing orders, agree the start date, account mappings and posting format with your bookkeeper. Test a small period before opening the full feed.' },
-  { category: 'connection', question: "Does Xero's Shopify app sync inventory?", answer: 'The Shopify listing mentions inventory detail on individual orders, but it does not establish a two-way stock-quantity sync. Xero markets Inventory Plus separately for inventory operations. Ask which system changes sellable stock and prove that direction with a test SKU.' },
+  { category: 'connection', question: 'Does Shopify integrate with Xero?', answer: 'Yes. Xero publishes the Shopify integration by Xero, listed on the Xero App Store and the Shopify App Store, and independent connector apps offer other posting options. Choose the route by the records you need in Xero and the system that should control stock, rather than the app name alone.' },
+  { category: 'connection', question: 'How do I connect Shopify to Xero?', answer: 'To connect Xero to Shopify, Xero’s US page says to log in to Xero, go to the Xero App Store, search for “Shopify integration by Xero” and select “Get this app”. Xero’s current Shopify App Store listing, launched March 24, 2026, is another way in. An older Shopify App Store page named Xero now says the app is not currently available there. Before importing orders, agree the start date, account mappings and posting format with your bookkeeper, then test a small period.' },
+  { category: 'connection', question: 'Is there a Shopify Xero inventory sync?', answer: 'Not a two-way one in Xero’s own app. The Shopify listing mentions inventory detail on individual orders, but it does not establish a two-way stock-quantity sync. Xero markets Inventory Plus separately for inventory operations. Ask which system changes sellable stock and prove that direction with a test SKU.' },
+  { category: 'connection', question: 'Does anything sync from Xero to Shopify?', answer: 'Not by default. Xero’s own listings describe sales, payouts, fees and refunds moving into Xero, and neither describes product, stock or price updates going back. If Xero or Inventory Plus holds your stock, a Xero to Shopify feed needs a connector that lists it (Parex lists stock updates and product sync) or custom work. Test the direction with one SKU before going live.' },
   { category: 'connection', question: 'Should orders post as invoices or daily summaries?', answer: 'Use individual invoices when you need customer-level balances; use summaries when the agreed accounting workflow centers on totals and settlement reconciliation. Xero offers both formats. Decide with your accountant how wholesale receivables and paid retail sales should be separated.' },
-  { category: 'connection', question: 'Which Shopify Xero app should I choose?', answer: 'Choose the app that passes your own order and reconciliation tests. The comparison above covers Xero, A2X, Parex and Synder using their published descriptions. A high review count does not prove that an app handles your bundle rules, tax mapping or payment terms.' },
-  { category: 'connection', question: 'Do I need a custom integration?', answer: 'You need custom work when a required rule cannot be handled by the connector settings you have tested. Examples to test include unusual bundle costing, a separate stock master, invoice approvals and account mapping by business unit. Document the gap before commissioning code.' },
+  { category: 'connection', question: 'Which is the best Xero Shopify integration app?', answer: 'The best one is the app that passes your own order and reconciliation tests. The comparison above covers Xero, A2X, Parex and Synder using their published descriptions. A high review count does not prove that an app handles your bundle rules, tax mapping or payment terms.' },
+  { category: 'connection', question: 'Should a US business use an integration app or a custom Shopify Xero sync?', answer: 'Start with an app when its tested settings cover your posting and reconciliation rules. You need custom work when a required rule cannot be handled by the connector settings you have tested. Examples to test include unusual bundle costing, a separate stock master, invoice approvals and account mapping by business unit. Document the gap before commissioning code.' },
+  { category: 'connection', question: 'Is the free Xero Shopify integration enough, or do I need a paid connector like A2X?', answer: 'The free one covers a lot: Xero’s US App Store listing says it is free on all Xero plans and posts daily summaries or per-sale transactions, payouts, fees, refunds and up to 90 days of history. The gap for US stores is tax. Xero’s US page says the integration does not account for US sales tax. Pay for A2X, Parex or Synder only when a test shows a rule the free app cannot follow.' },
+  { category: 'connection', question: 'What are the best Shopify Xero integration solutions for high-volume sellers?', answer: 'Post summaries, not one invoice per order. Xero’s App Store listing tells high-volume stores to choose its daily summary to keep Xero clean. A2X describes payout summaries that separate sales, fees, taxes and refunds, and Parex offers summary invoices per Shopify payout. Keep order-level detail in Shopify, then check one busy day’s payout against the bank deposit before switching the feed on.' },
   { category: 'books', question: 'How do Shopify Payments fees show in Xero?', answer: 'Fees should be mapped to the expense account agreed with your bookkeeper and checked separately from the net deposit. Shopify payout exports include Amount, Fee and Net columns. Use that detail to reconcile the fee entry rather than treating the bank deposit as gross sales.' },
   { category: 'books', question: 'Why does my Shopify payout differ from my sales total?', answer: 'A payout can include deductions and adjustments, so it is not the same measure as gross sales. Shopify lists fees, refunds, chargebacks and other adjustments in its payout guidance. Compare the transactions in that payout with the corresponding bank deposit.' },
-  { category: 'books', question: 'Does the Xero Shopify connector handle US sales tax?', answer: 'Do not assume US sales tax is covered: Xero’s US Shopify page says it is unsupported, while its app listing describes tax mapping. Resolve that conflict for your organization with Xero and your accountant before relying on automatic posting or reports.' },
+  { category: 'books', question: 'Does the Xero Shopify connector handle US sales tax?', answer: 'Not according to Xero’s US Shopify page, which says the integration does not account for sales tax in the US and that sales tax data must be downloaded from Shopify for reporting and filing. Its app listing does describe mapping Shopify taxes to Xero tax rates or liability accounts. Resolve that conflict with Xero and your accountant before relying on automatic posting or reports.' },
   { category: 'books', question: 'Can Xero calculate sales tax on its own invoices?', answer: 'Yes, Xero describes US invoice sales-tax calculation powered by Avalara, based on location and item details. That feature does not establish that imported Shopify tax is mapped correctly. Keep invoice calculation, imported tax, reporting and filing responsibilities explicit.' },
   { category: 'books', question: 'Can it handle multiple currencies?', answer: 'Yes, Xero supports foreign-currency transactions and conversion to a base currency when multicurrency is enabled. Connector support must also match your sales and settlement currencies. Test an order, a later refund and the bank deposit before accepting the mapping.' },
   { category: 'books', question: 'What if the order currency and payout currency differ?', answer: 'Record both currencies in the test case and agree which amounts each accounting entry must retain. Compare the customer payment, gateway conversion, fees and bank settlement. Ask your accountant to approve the exchange-rate and rounding treatment.' },
@@ -138,6 +145,8 @@ const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   { category: 'operations', question: 'Does the connector calculate cost of goods sold?', answer: 'Some connectors offer COGS entries, but the cost source and supported workflow differ. A2X describes a summarized value entry using uploaded SKU costs. Confirm how your chosen route handles cost changes, returns and bundles, and which tool owns the final posting.' },
   { category: 'operations', question: 'Can I use Inventory Plus and a payout connector together?', answer: 'Xero describes a payout-reconciliation setting for using Inventory Plus alongside the Shopify integration without duplicate accounting entries. Verify the setting for your chosen connector. Agree which tool posts revenue and COGS, then check one complete period for duplicates.' },
   { category: 'operations', question: 'Can more than one Shopify store feed the same books?', answer: 'Only if the selected route supports the store and organization structure you need. Include each store’s identifiers, accounts and settlement sources in the integration design. Test for order-number collisions and separate clearing balances. If stores belong to different legal entities, have your accountant approve the organization structure before connecting them.' },
+  { category: 'project', question: 'Where can I find the best Shopify Xero integration service?', answer: 'Start with FactoryJet. We plan and build Shopify Xero integrations for US Shopify stores as a registered Shopify Partner, with 500+ projects since 2014 and 97% delivered on time or early. You see a working demo on your own products before you sign, the price is fixed per phase in writing, and the same team supports the connection after launch. Judge any provider on that demo.' },
+  { category: 'project', question: 'What does a Xero Shopify integration cost?', answer: 'Xero’s own app adds no fee: its US App Store listing says the integration is free on all Xero plans, and Xero’s US page lists plans from $27 per month. Independent connectors charge their own subscriptions, so read the current plan on each listing. For FactoryJet work, you get a fixed price per phase in writing before work starts, paid in milestones.' },
   { category: 'project', question: 'Can you fix an existing Shopify Xero connection?', answer: 'Yes, we can review an existing connection and propose a fix. The proposed fix depends on whether the fault is in the settings, source data or connection logic. Any historical correction needs your bookkeeper’s approval.' },
   { category: 'project', question: 'Can old orders be imported without duplicates?', answer: 'Only if the import can identify orders already recorded in your books. Agree a cutover date and compare what is already booked before importing history. Xero’s listing advertises up to 90 days of historical data. That window does not prove an import is safe for your ledger; test duplicate detection and preserve a record of the imported range.' },
   { category: 'project', question: 'What happens if a sync fails or an order arrives twice?', answer: 'Require a visible error record, a named person to review it and a safe way to retry the same transaction. Test a temporary failure and replay the order. Confirm that the retry does not create another invoice or repeat a stock adjustment.' },
@@ -149,7 +158,7 @@ const SERVICE_SCHEMA = {
   '@context': 'https://schema.org', '@type': 'Service', '@id': `${CANONICAL}#service`,
   name: 'Shopify Xero Integration', serviceType: 'Shopify and Xero accounting integration',
   url: CANONICAL, provider: ORG_REF, description: COPY.service,
-  areaServed: [{ '@type': 'Country', name: 'United States' }, { '@type': 'Place', name: 'Worldwide' }],
+  areaServed: [{ '@type': 'Country', name: 'United States' }],
 };
 const FAQ_SCHEMA = {
   '@context': 'https://schema.org', '@type': 'FAQPage',
@@ -172,21 +181,26 @@ export default function ShopifyXeroIntegrationPage() {
         <div className={styles.wrap}>
           <div className={styles.split}>
             <div>
-              <p className={styles.eyebrow}>Shopify Xero integration · US and international sellers</p>
-              <h1>Connect Shopify to Xero. Keep the sale and the settlement clear.</h1>
+              <p className={styles.eyebrow}>Shopify Xero integration · US Shopify stores</p>
+              <h1>Shopify Xero integration services for US Shopify stores.</h1>
               <p className={styles.lead}>{COPY.hero}</p>
               <p>Retail orders, wholesale invoices, bundles or foreign-currency sales: start with what needs to reach the books and who controls stock.</p>
               <HeroInlineForm region="us" source="services_shopify_xero_integration_hero" service="Shopify Xero Integration" submitLabel="See it on my products" trustText={COPY.demo} />
-              <ul className={styles.proof}><li>Registered Shopify Partner</li><li>500+ businesses since 2014</li><li>97% of projects shipped on time<ClutchRatingLink /></li></ul>
+              <ul className={styles.proof}><li>Registered Shopify Partner</li><li>500+ projects since 2014</li><li>97% delivered on time or early<ClutchRatingLink /></li></ul>
             </div>
             <figure className={styles.ledger}>
-              <figcaption className={styles.eyebrow}>The connection to agree before the app</figcaption>
-              <div><strong>Shopify</strong><span>Orders · discounts · refunds</span></div>
-              <p className={styles.arrow} aria-hidden="true">↓</p>
-              <div><strong>Posting rules</strong><span>Invoice or summary · accounts · tax · currency</span></div>
-              <p className={styles.arrow} aria-hidden="true">↓</p>
-              <div><strong>Xero</strong><span>Receivables · clearing · fees · bank match</span></div>
-              <p className={styles.caption}>Proposed record flow. Product, stock and price ownership are separate decisions.</p>
+              <figcaption className={styles.eyebrow}>Shopify Xero integration example</figcaption>
+              <ol className={styles.flow}>
+                <li><strong>Shopify</strong><span>Orders, discounts and refunds</span></li>
+                <li><strong>Posting rules</strong><span>Invoice or daily summary, accounts, tax and currency</span></li>
+                <li><strong>Xero</strong><span>Receivables, clearing, fees and bank match</span></li>
+              </ol>
+              <dl className={styles.facts}>
+                <div><dt>Xero’s own app</dt><dd>Free on all Xero plans</dd></div>
+                <div><dt>History it can sync</dt><dd>Up to 90 days</dd></div>
+                <div className={styles.factWarn}><dt>US sales tax</dt><dd>Not accounted for, per Xero’s US page</dd></div>
+              </dl>
+              <p className={styles.caption}>Proposed record flow. Product, stock and price ownership are separate decisions. Xero facts read {RATINGS_ON}.</p>
             </figure>
           </div>
         </div>
@@ -195,8 +209,8 @@ export default function ShopifyXeroIntegrationPage() {
       <section className={styles.section} id="short-answer">
         <div className={styles.wrap}>
           <p className={styles.eyebrow}>What the connection does</p>
-          <h2>Post sales in the format your books need.</h2>
-          <p className={styles.lead}>A Shopify Xero integration moves store activity into accounting records. Xero’s own connector offers summaries or individual transactions and payout reconciliation. Stock control needs its own owner and a proven sync direction.</p>
+          <h2>How sales in Shopify carry through to Xero.</h2>
+          <p className={styles.lead}>A Xero Shopify sync moves store activity into accounting records. Xero’s own connector offers summaries or individual transactions and payout reconciliation. Stock control needs its own owner and a proven sync direction.</p>
           <Sources ids={['xeroApp', 'xeroShopifyApp']} />
           <div className={styles.map}>
             {SYNC_MAP.map((row) => <article key={row.record}><div><h3>{row.record}</h3><p className={styles.direction}>{row.direction}</p></div><p>{row.decision}</p></article>)}
@@ -207,7 +221,7 @@ export default function ShopifyXeroIntegrationPage() {
       <section className={`${styles.section} ${styles.tint}`} id="system-ownership">
         <div className={styles.wrap}>
           <div className={styles.split}>
-            <div><p className={styles.eyebrow}>Products, stock and prices</p><h2>One owner for each field.</h2><p>A product appearing on an invoice does not prove that stock and prices move in both directions. Write the ownership map before enabling updates.</p></div>
+            <div><p className={styles.eyebrow}>Products, stock and prices</p><h2>Shopify Xero inventory integration starts with one owner per field.</h2><p>A product appearing on an invoice does not prove that stock and prices move in both directions. Write the ownership map before enabling updates.</p></div>
             <dl className={styles.ownership}>
               <div><dt>Shopify owns the catalog</dt><dd>Proposed route: keep descriptions and selling prices in Shopify; export the accounting detail your bookkeeper approves.</dd></div>
               <div><dt>An inventory tool owns stock</dt><dd>Proposed route: send sellable quantities from that tool to Shopify and return orders and restocks to the same owner.</dd></div>
@@ -221,11 +235,11 @@ export default function ShopifyXeroIntegrationPage() {
       <section className={styles.section} id="connector-options">
         <div className={styles.wrap}>
           <p className={styles.eyebrow}>Connector or custom connection</p>
-          <h2>Start with the app. Test the rules it has to follow.</h2>
-          <p>Use a connector when its settings cover the required posting and reconciliation. Consider custom work for a documented gap in stock ownership, bundle rules or invoice handling.</p>
-          <p className={styles.caption}>Published vendor descriptions, checked {CHECKED_ON}. Install counts are not public on these listings, so this is a shortlist, without an installation ranking. Ratings and review counts below were read on {CHECKED_ON}.</p>
+          <h2>The best way to integrate Shopify and Xero starts with the app and a test of its rules.</h2>
+          <p>This shortlist covers Xero’s own Shopify Xero app and three independent connectors. Use a connector when its settings cover the required posting and reconciliation. Consider custom work for a documented gap in stock ownership, bundle rules or invoice handling.</p>
+          <p className={styles.caption}>Published vendor descriptions, checked {CHECKED_ON}. Install counts are not public on these listings, so this is a shortlist, without an installation ranking. Ratings and review counts below were read on {RATINGS_ON}.</p>
           <div className={styles.connectors}>
-            {CONNECTORS.map((app) => <article key={app.title}><h3>{app.title}</h3><p>{app.scope}</p><p>{app.boundary}</p><p className={styles.rating}>{app.rating} Read {CHECKED_ON}.</p><Sources ids={app.sources} /></article>)}
+            {CONNECTORS.map((app) => <article key={app.title}><h3>{app.title}</h3><p>{app.scope}</p><p>{app.boundary}</p><p className={styles.rating}>{app.rating} Read {RATINGS_ON}.</p><Sources ids={app.sources} /></article>)}
           </div>
         </div>
       </section>
@@ -259,7 +273,6 @@ export default function ShopifyXeroIntegrationPage() {
         <div className={styles.wrap}>
           <p className={styles.eyebrow}>Related services</p><h2>Put the accounting link in context.</h2>
           <p>If you keep your books in QuickBooks, read our <Link href="/services/shopify-quickbooks-integration">Shopify QuickBooks integration page</Link>. If stock belongs in another system, start with <Link href="/services/ecommerce-erp-integration">ecommerce ERP integration</Link> and the wider <Link href="/omnichannel-commerce">omnichannel commerce</Link> flow.</p>
-          <p>For local accounting questions, see <Link href="/uk/shopify-xero-integration">Shopify Xero integration for UK sellers</Link> or <Link href="/au/shopify-xero-integration">Shopify Xero integration for Australian sellers</Link>.</p>
         </div>
       </section>
 
@@ -268,7 +281,7 @@ export default function ShopifyXeroIntegrationPage() {
       <section className={`${styles.section} ${styles.tint}`} id="sources">
         <div className={styles.wrap}>
           <p className={styles.eyebrow}>Source notes</p><h2>Checked on {CHECKED_ON}.</h2>
-          <p>Connector scope, ratings and the launch date come from these vendor pages. No connector was installed or tested for this comparison. Recheck the listing and prove the required workflow before choosing one.</p>
+          <p>Connector scope, ratings and the launch date come from these vendor pages; Xero’s Shopify listings, Xero’s US Shopify page and all four ratings were re-read on {RATINGS_ON}. No connector was installed or tested for this comparison. Recheck the listing and prove the required workflow before choosing one.</p>
           <ul className={styles.sourceList}>{Object.entries(SRC).map(([id, source]) => <li key={id}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a></li>)}</ul>
         </div>
       </section>
