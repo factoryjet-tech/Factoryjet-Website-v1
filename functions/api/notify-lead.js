@@ -837,7 +837,8 @@ export function isVendorPitch({ email, company, message }) {
  * Firestore doc, the CRM note and field, the email subject) so they cannot
  * disagree. First match wins:
  *   Test          name starts with "FactoryJet Test Lead" (our own checks)
- *   Likely spam   hidden trap field filled
+ *   Likely spam   hidden trap field filled, or a direct post: no bot-check
+ *                 token and no page (noVisit, see onRequestPost)
  *   Vendor pitch  picked "I offer a product or service" (intent 'vendor'),
  *                 or reads like someone selling to us (isVendorPitch)
  *   Buyer         everything else
@@ -853,9 +854,9 @@ export function isVendorPitch({ email, company, message }) {
  * siteverify's reason are still saved and shown in the note and the email.
  */
 export const LEAD_TYPES = ['Buyer', 'Vendor pitch', 'Likely spam', 'Test'];
-export function leadTypeOf({ name, email, company, message, trapFilled, turnstileVerdict, intent }) {
+export function leadTypeOf({ name, email, company, message, trapFilled, turnstileVerdict, intent, noVisit }) {
   if (/^\s*factoryjet test lead/i.test(String(name || ''))) return 'Test';
-  if (trapFilled) return 'Likely spam';
+  if (trapFilled || noVisit) return 'Likely spam';
   // Self-declared on the form ("I offer a product or service"), 13 Nov 2026.
   if (intent === 'vendor') return 'Vendor pitch';
   if (isVendorPitch({ email, company, message })) return 'Vendor pitch';
@@ -1403,9 +1404,17 @@ export async function onRequestPost(context) {
   // fill that field for a real visitor (it was named company_website until
   // 2026-10-26, which Chrome autofills; now fj_hp_x). The lead is kept and marked; the trap value itself is never stored.
   const trapFilled = Boolean(body.honeypot && String(body.honeypot).trim());
+  // A post that never came from the site: no bot-check token AND no page. On
+  // 6 Dec 2026 a scanner sent 33 of these in two hours ({{7*7}}, $(id), an
+  // oast.site callback). Every real token-less lead from 1 Nov to 6 Dec (47 of
+  // 80) had a page, because submitLead always sends window.location.pathname
+  // and ai-scan sends its own path. Only 'absent' counts: when the secret is
+  // missing ('unchecked') nothing is flagged. Saved for the record like a
+  // filled trap; no email, no CRM lead, no step-2 token.
+  const noVisit = turnstileVerdict === 'absent' && !page && !clipText(body.landingPage, 200);
   // One label for this lead (Buyer, Vendor pitch, Likely spam or Test), worked out
   // here once and handed to Firestore, the CRM and the email subject.
-  const leadType = leadTypeOf({ name, email, company, message, trapFilled, turnstileVerdict, intent });
+  const leadType = leadTypeOf({ name, email, company, message, trapFilled, turnstileVerdict, intent, noVisit });
   // Country of the visitor's network, per Cloudflare. A two-letter code only.
   const ipCountry = networkCountryCode(request);
 
@@ -1423,7 +1432,7 @@ export async function onRequestPost(context) {
   // ── (1b) Push lead to ERPNext CRM without ever blocking the visitor ────────
   // Wait at most ERP_EMAIL_GRACE_MS so a quick CRM write can be linked in the
   // alert email; otherwise answer now and let the sync finish in the background.
-  const erpPromise = writeLeadToERPNext(env, {
+  const erpPromise = noVisit ? Promise.resolve({ saved: false, skipped: 'no visit' }) : writeLeadToERPNext(env, {
     docId: fsResult.docId || docId,
     name, email, phone, company, service, serviceCategory, serviceInferred, message, region, source, page,
     ...attribution,
@@ -1448,8 +1457,8 @@ export async function onRequestPost(context) {
   // stays in Firestore and the CRM as "Likely spam" for a human to read.
   let emailed = false;
   const apiKey = env.RESEND_API_KEY;
-  if (trapFilled) {
-    console.log('Trap field filled: lead saved, alert email skipped');
+  if (trapFilled || noVisit) {
+    console.log(trapFilled ? 'Trap field filled: lead saved, alert email skipped' : 'Direct post (no token, no page): lead saved, email and CRM skipped');
   } else if (!apiKey) {
     console.error('RESEND_API_KEY not set — lead saved, email skipped');
   } else {
@@ -1490,7 +1499,7 @@ export async function onRequestPost(context) {
   // Lets the step-2 modal attach phone/company/message to THIS lead. Only for a
   // lead Firestore actually saved: otherwise the docId is whatever the client
   // sent, and signing it would hand out a token for a document we never wrote.
-  const enrichToken = fsResult.saved ? await signEnrichToken(enrichKey(env), sanitizeDocId(fsResult.docId)) : null;
+  const enrichToken = fsResult.saved && !noVisit ? await signEnrichToken(enrichKey(env), sanitizeDocId(fsResult.docId)) : null;
   return new Response(
     JSON.stringify({
       ok,
