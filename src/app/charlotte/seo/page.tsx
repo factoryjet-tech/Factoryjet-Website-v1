@@ -166,7 +166,7 @@ const PAIN_POINTS = [
   {
     num: '04',
     title: 'No AI Overview, yet',
-    problem: 'Google showed no AI Overview for "charlotte seo company" on 21 Oct 2026. The People Also Ask box did ask "What is replacing SEO?" and "Is SEO still relevant in 2027?", so searchers are already wondering about AI answers.',
+    problem: 'Google showed no AI Overview for "charlotte seo company" on 21 Oct 2026. The People Also Ask box did ask "What is replacing SEO?" and "Is SEO still relevant in 2026?", so searchers are already wondering about AI answers.',
     solution: 'We write answer-first pages with schema (code that labels your facts for machines), so ChatGPT, Perplexity and Google\'s AI features have a clean, quotable source when they do answer Charlotte questions.',
   },
 ];
