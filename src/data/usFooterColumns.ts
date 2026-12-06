@@ -181,6 +181,7 @@ export const US_FOOTER_COLUMNS: ReadonlyArray<SiteFooterColumn> = [
       { label: 'Portfolio',          href: '/portfolio' },
       { label: 'Blog',               href: '/blog' },
       { label: 'AI Citation Study',  href: '/ai-citation-study' },
+      { label: 'AI Recommendation Study', href: '/ai-recommendation-study' },
       { label: 'Glossary',           href: '/glossary' },
       { label: 'FAQ',                href: '/faq' },
       { label: 'Website Cost Guide', href: '/website-cost' },

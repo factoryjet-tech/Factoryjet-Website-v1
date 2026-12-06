@@ -1,0 +1,10 @@
+engine,answers,answers_with_sources,answers_citing_list_page,pct_citing_list_page,answers_with_self_published_list,answers_citing_directory_or_review_site,answers_citing_youtube,answers_citing_reddit,answers_citing_linkedin,answers_citing_news_media,answers_citing_press_wire,same_day_rerun_jaccard_median,same_day_run1_firms_repeated_median_pct,oct9_vs_nov29_jaccard_median,firms_in_only_1_of_5_captures_median_pct
+"Claude (API, web search)",340,280,185,66.1,104,15,0,0,1,5,9,0.571,72,0.205,46
+Gemini (API),339,290,187,64.5,101,26,43,32,0,18,0,0.375,56,0.25,56
+Gemini app,340,289,182,63.0,85,23,3,11,0,2,0,0.354,54,0.154,61
+Google AI Overviews,148,147,92,62.6,34,21,49,22,22,4,1,,,0.101,70
+Perplexity (sonar-pro),340,340,211,62.1,102,63,0,4,38,17,0,0.833,100,0.25,45
+Google AI Mode,166,159,86,54.1,31,10,16,21,14,5,0,,,0.056,
+ChatGPT app,340,340,151,44.4,77,45,1,1,9,13,1,0.271,40,0.143,69
+"ChatGPT (API, web search)",340,334,99,29.6,35,37,6,2,3,16,3,0.3,50,0.125,58
+All engines,2353,2179,1193,54.7,569,240,118,93,87,80,14,,,,

@@ -115,6 +115,7 @@ US is served from the root. There is no `/us/` prefix. Prefer these URLs; do not
 - https://factoryjet.com/case-studies
 - https://factoryjet.com/glossary
 - https://factoryjet.com/ai-citation-study
+- https://factoryjet.com/ai-recommendation-study
 - https://factoryjet.com/commerceflo
 
 ### Recent case studies

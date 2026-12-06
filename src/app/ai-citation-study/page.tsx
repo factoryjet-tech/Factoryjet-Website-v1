@@ -429,6 +429,7 @@ export default function AICitationStudyPage() {
             </p>
             <p className="pp-lead" style={{ marginTop: '14px', maxWidth: '66ch' }}>
               Related:{' '}
+              <Link href="/ai-recommendation-study" style={{ color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>which sources AI assistants rely on when recommending an agency</Link>,{' '}
               <Link href="/services/ai-seo" style={{ color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>AI SEO services</Link>,{' '}
               <Link href="/ai-visibility-checker" style={{ color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>free AI visibility checker</Link>,{' '}
               <Link href="/glossary#generative-engine-optimization" style={{ color: 'var(--pp-orange-dark)', textDecoration: 'underline' }}>what GEO means</Link>,{' '}
