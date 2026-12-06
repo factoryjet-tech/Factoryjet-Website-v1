@@ -13,34 +13,36 @@ const BUILD_ROUTES = [
 export const post: BlogPost = {
   id: '450',
   slug: 'ai-agent-build-vs-buy-2026',
-  title: 'Build vs. Buy for AI Agents: 5 Builders Compared and an Honest Framework (2027)',
+  title: 'Build vs Buy AI Agents: 5 Builders Compared and a Decision Framework (2027)',
   excerpt:
-    'Should you buy an AI agent tool or build a custom one? Five builders compared, 2026 market cost ranges from named sources, and a plain framework for when each path makes sense.',
+    'Build vs. buy AI agents: should you subscribe to an agent tool or have a custom one built? Five builders compared, a sourced 2026 build cost range, and a plain framework for when each path makes sense.',
+  quickAnswer:
+    'Buy an AI agent tool when your workflow is common, a product already connects to your apps and you need it live in days to a few weeks. Build when the work depends on your own systems or rules. A custom pilot usually takes two to four weeks; ProductCrafters puts 2026 custom builds at about $5,000 to more than $180,000.',
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Sep 19, 2026',
-  dateModified: 'Oct 31, 2026',
+  dateModified: 'Dec 6, 2026',
   readTime: '16 min read',
   imageUrl: '/blog-images/build-ai-agents-small-business-diy-vs-agency-2026-hero.webp',
   imageAlt: 'A business team comparing a configurable agent builder with a custom development route',
   meta: {
-    title: 'AI Agent Build vs. Buy: 5 Builders and a Framework (2027)',
+    title: 'Build vs Buy AI Agents: 5 Builders + a Framework | FactoryJet',
     description:
-      'Build or buy an AI agent? n8n, Make, Lindy, Copilot Studio and LangGraph compared, with sourced 2026 cost ranges, timelines and a plain decision framework.',
+      'Build vs buy AI agents: n8n, Make, Lindy, Copilot Studio and LangGraph compared, with a sourced build cost range, 2 to 12 week builds and a plain framework.',
   },
   keyTakeaways: [
     'An AI agent is software that can take multi-step action on your behalf (look things up, fill out a form, update a record, reply to a customer). A chatbot only answers a question. "Build vs. buy" means deciding whether you get that ability from a subscription tool or from code your team owns.',
-    'Neither path is free. A bought tool trades a recurring subscription for speed. A built agent trades a slower start for ownership, and it still costs ongoing engineering time, hosting, and AI model usage. Gartner projects that more than 40% of agentic AI projects will be canceled by the end of 2027, mainly from underestimating real cost and complexity, not from picking the "wrong" side of build vs. buy (Gartner, June 2025).',
+    'Neither path is free. A bought tool trades a recurring subscription for speed. A built agent trades a slower start for ownership, and someone still has to look after it after launch. Gartner projects that more than 40% of agentic AI projects will be canceled by the end of 2027, mainly from underestimating real cost and complexity, not from picking the "wrong" side of build vs. buy (Gartner, June 2025).',
     'As a market reference, development firm ProductCrafters puts 2026 custom AI agent builds at about $5,000 to more than $180,000. A pilot on one narrow workflow usually takes two to four weeks, and a production agent six to twelve weeks.',
     'Buy makes sense when your workflow is common, you need it running in weeks, and you do not have in-house engineering capacity to maintain it.',
     'Build makes sense when your workflow is specific to your business, you need full control over customer data, or a subscription tool would need so many workarounds that it stops being simpler than custom code.',
-    'The build side is growing. In McKinsey\'s State of AI 2026 survey, 32% of organizations said they chose to build software in-house with AI coding tools instead of buying it, up from prior years, though most organizations still have not moved past piloting (McKinsey, 2026).',
+    'The build side is growing. Yahoo Finance, reporting McKinsey\'s State of AI 2026 on September 1, 2026, says 32% of organizations decided against buying off-the-shelf software and chose to build their own with agentic coding tools, while only a small minority have reached meaningful production.',
     'Most companies that get this right do not pick one side forever. They buy first to prove the use case, then build only the specific piece that the off-the-shelf tool cannot do.',
   ],
   faqs: [
     {
-      q: 'Should I build or buy an AI agent?',
-      a: 'Buy when your workflow is common, such as FAQs, order status or simple booking, and a product already supports the apps you use. Build when the work depends on your own systems or rules and a product would need workaround after workaround. Most teams that get this right buy first to prove the use case, then build only the piece a product cannot do.',
+      q: 'Should I build or buy an AI agent for customer support?',
+      a: 'Buy first if most tickets are common questions such as FAQs, order status or simple booking and your help desk already offers an AI agent, as Intercom and Zendesk do. Build, or add a custom piece, when answers depend on your own systems or rules, such as a refund check against your order data, and the product would need workaround after workaround. Our comparison of Intercom Fin, Zendesk AI agents and a custom agent sets out what each can and cannot do.',
     },
     {
       q: 'What is an AI agent builder?',
@@ -51,16 +53,16 @@ export const post: BlogPost = {
       a: 'There is no single best builder. Pick the one whose connectors already cover your apps and whose controls match the action you need. n8n and Make suit multi-app workflows. Lindy suits inbox, calendar and CRM tasks. Microsoft Copilot Studio suits teams whose data already sits in Microsoft systems. LangGraph is a coding framework for engineers. We have not benchmarked them side by side, so test each one on your own workflow before you pay.',
     },
     {
-      q: 'Where can I build my own AI agent?',
-      a: 'In a builder or in a framework. n8n, Make, Lindy and Microsoft Copilot Studio let you configure an agent and connect your apps. LangGraph, CrewAI and AutoGen are frameworks for engineers who want to write the application themselves. Start in a test account with sample data. Connect live credentials only after the agent handles a missing field and a repeated event correctly.',
+      q: 'Is it better to use an agent marketplace or build an AI agent from scratch?',
+      a: 'Start with a ready-made agent or a builder when one already does your task in the apps you use. n8n, Make, Lindy and Microsoft Copilot Studio let you configure an agent and connect your apps. Building from scratch in a framework such as LangGraph, CrewAI or AutoGen suits work that depends on your own systems or rules. Either way, test in an account with sample data and connect live credentials only after the agent handles a missing field and a repeated event correctly.',
     },
     {
-      q: 'Who builds AI agents for businesses?',
-      a: 'Three kinds of supplier build them: your own engineers, an implementation partner that configures a builder for you, and a custom software firm that writes the application. FactoryJet is the third kind. Ask any supplier which route it proposes and what you receive at handover. Our comparison of ten AI agent development companies links each firm\'s published offer.',
+      q: 'Which companies offer AI agent builder solutions with the lowest total cost of ownership compared to hiring developers?',
+      a: 'We do not rank builders on total cost of ownership, because it turns on your volume and the actions you need. The builder products compared here are n8n, Make, Lindy and Microsoft Copilot Studio. FactoryJet is the custom route: it quotes the build and any support as fixed prices in writing after scoping and can keep managing the servers, AI, APIs and maintenance. Ask each builder for its written price at today\'s volume and at three times it.',
     },
     {
       q: 'Can I build an AI agent without coding?',
-      a: 'Yes, for common tasks. A builder lets a non-developer connect apps and set up a simple agent. The limit shows up when you need an API action the builder does not offer, or a calculation specific to your business. At that point a small piece of custom code is usually more dependable than a stack of workarounds.',
+      a: 'Yes, for common tasks such as answering FAQs, booking a simple appointment or qualifying a lead with a set list of questions. A no-code builder lets a non-developer connect apps and set up that kind of agent. It starts to strain when you need an API action the builder does not offer, a calculation specific to your business or writes into several internal systems at once. At that point a small piece of custom code is usually more dependable than a stack of workarounds.',
     },
     {
       q: 'How much does it cost to build your own AI agent?',
@@ -79,8 +81,8 @@ export const post: BlogPost = {
       a: 'Give both the same workflow and see which one covers the actions you need. Both let you add an AI agent to a multi-app workflow. We have not benchmarked them side by side. Whichever you test, send the same event twice and make the connected system reject a write, then look at what the operator sees.',
     },
     {
-      q: 'When should I consider Microsoft Copilot Studio?',
-      a: 'Consider it when the data and systems the agent needs already sit with Microsoft. Microsoft describes Copilot Studio as a low-code tool for building agents and workflows connected to your organisation\'s data. Ask your administrator to confirm tenant access and licensing first. Then run each action under the user or service identity it will use in production.',
+      q: 'Should we use Microsoft Copilot Studio or hire a firm to build custom AI agents?',
+      a: 'Use Copilot Studio when the data and systems the agent needs already sit with Microsoft and its connectors cover the actions you need. Microsoft describes it as a low-code tool for building agents and workflows connected to your organization\'s data. Hire a firm when the agent must act in systems outside Microsoft or follow rules the studio cannot express. Our Copilot Studio guide sets out its credit rates and limits.',
     },
     {
       q: 'When should I consider Lindy?',
@@ -88,7 +90,7 @@ export const post: BlogPost = {
     },
     {
       q: 'When should I hire an AI agent development company?',
-      a: 'Hire one when the workflow needs custom integration or checks your team cannot build, or when nobody in-house can own the agent after launch. Ask for a live agent in a system like yours and a written test plan. Our ten-company comparison links ten developers\' published offers. FactoryJet publishes it and is on it.',
+      a: 'Hire one when the workflow needs custom integration or checks your team cannot build, or when nobody in-house can own the agent after launch. Three kinds of supplier build agents: your own engineers, a partner that configures a builder, and a custom software firm. FactoryJet is the third kind. Ask for a live agent in a system like yours and a written test plan. Our comparison lists FactoryJet and nine other AI agent development companies with each firm\'s published offer.',
     },
     {
       q: 'How do we test a custom agent before launch?',
@@ -99,16 +101,16 @@ export const post: BlogPost = {
       a: 'No. Where your data goes depends on what the agent calls, and owning the code does not change that. A model request goes to the model provider. Logs and backups sit wherever they are hosted. Ask for a diagram that shows each source, model call, log and backup, and which account holds it.',
     },
     {
-      q: 'What is "build vs. buy," applied to AI agents specifically?',
-      a: 'It is the decision between subscribing to an existing AI agent product (buy) and having code written specifically for your business (build). For AI agents, this decision is sharper than for regular software because agents touch live customer conversations and business systems, so the cost of getting it wrong (a bad reply, a broken order) shows up fast. Buy gets you running quickly on a standard workflow. Build gets you a workflow shaped exactly around how your business actually operates, at the cost of more setup time and ongoing maintenance.',
+      q: 'What does build vs. buy mean for AI agents?',
+      a: 'It is the choice between subscribing to an existing AI agent product (buy) and having code written for your business (build). The choice is sharper than for regular software because agents touch live customer conversations and business systems, so a bad reply or a broken order shows up fast. Buy gets you running quickly on a standard workflow. Build shapes the workflow around how your business operates, at the cost of more setup time and someone to own it after launch.',
     },
     {
       q: 'Are AI agents free to build, or is that a myth?',
-      a: 'Myth. Open-source AI agent frameworks are free to download, but that is only the starting material, not the finished product. You still pay for the AI model calls every time the agent runs, for hosting, for someone to connect it to your systems, and for someone to fix it when it breaks or when the underlying AI model changes. A useful way to think about it: the code is free the way a free recipe is free. You still buy the groceries and do the cooking every single day.',
+      a: 'Myth. Open-source AI agent frameworks are free to download, but they are starting material. Someone still has to design the agent, connect it to your systems, test it and fix it when a connected system or the AI model changes. The code is free the way a recipe is free: you still buy the groceries and do the cooking. FactoryJet quotes the build and any support as fixed prices in writing after scoping.',
     },
     {
-      q: 'Is a no-code AI agent tool enough for my business?',
-      a: 'For a common task (answering FAQs, booking a simple appointment, qualifying a lead with a handful of set questions) a no-code tool is usually enough and is the faster, cheaper choice. No-code tools start to strain once your workflow branches into many exceptions, needs to reason over messy real-world data, or needs to trigger actions inside multiple internal systems at once. At that point you are often paying for workarounds that a small custom piece of code would handle more reliably.',
+      q: 'Build vs. buy a healthcare AI agent framework: how should a practice decide?',
+      a: 'Start with the contract. HIPAA applies to health plans, providers and the business associates that handle patient data for them, so buy only from a vendor that will sign a business associate agreement (BAA) covering the exact product and plan you would use. If it will not, keep patient information out of it. Build when the agent must read or write your EHR or follow clinical rules a product cannot. FactoryJet signs a BAA with every healthcare client before connecting any telephony, server or EHR endpoint.',
     },
     {
       q: 'When do you outgrow a SaaS chatbot platform?',
@@ -116,11 +118,11 @@ export const post: BlogPost = {
     },
     {
       q: 'What does "owning the code" actually get you?',
-      a: 'Three concrete things. First, you decide when it changes, so a vendor cannot quietly alter your agent\'s behavior with a product update you did not ask for. Second, your customer data stays inside systems you control, rather than a vendor\'s database with a shared terms-of-service. Third, if your business changes direction, you can rebuild logic instead of waiting on a vendor\'s roadmap or, worse, discovering they never planned to support your use case. Ownership costs more upfront in engineering time. It buys long-term control in return.',
+      a: 'Three things. First, you decide when it changes, so a vendor cannot alter your agent\'s behavior with a product update you did not ask for. Second, you choose where the code, logs and backups are hosted and which accounts hold them, though model calls still go to the model provider. Third, if your business changes direction, you can rebuild the logic instead of waiting on a vendor\'s roadmap. Ownership costs more up front in engineering time and buys control in return.',
     },
     {
       q: 'How do you evaluate build cost vs. buy cost?',
-      a: 'Do not compare a subscription price to a one-time build price. Compare total cost over two to three years on both sides. Buy costs are a subscription plus a smaller implementation fee, but the subscription usually rises as your usage grows. Build costs are front-loaded (engineering time to design, build, and test it), and the agent still needs hosting, AI model usage and maintenance after launch. Ask any vendor what the price looks like at three times your current volume, and ask any developer what a year of "keeping the lights on" looks like, before you decide.',
+      a: 'Compare written prices for the same scope. From a vendor, get the subscription and setup price in writing at today\'s volume and at three times it, since many products price per seat, conversation or action. From a developer, get a fixed build price and a fixed support price in writing. FactoryJet quotes both after scoping and can keep managing the servers, AI, APIs and maintenance. Then weigh fit and ownership, not the first number alone.',
     },
     {
       q: 'Is a hybrid approach realistic, buying part and building part?',
@@ -128,11 +130,11 @@ export const post: BlogPost = {
     },
     {
       q: 'What ongoing costs does a custom-built AI agent have that a SaaS tool absorbs for you?',
-      a: 'A vendor normally bundles four jobs into your subscription: running the AI model, hosting and monitoring the servers, watching for the AI model provider changing or retiring the model you built on, and fixing the agent when a connected system (your CRM, your website, your inventory tool) changes its own software and breaks the connection. With a custom build, someone has to own those jobs after launch. FactoryJet quotes the build, and any support you choose, as fixed prices in writing after a short scoping call, and can keep managing the servers, AI, APIs and maintenance so your team does not have to.',
+      a: 'A vendor normally bundles four jobs into a subscription: running the AI model, hosting and monitoring the servers, watching for the AI model provider changing or retiring the model you built on, and fixing the agent when a connected system (your CRM, website or inventory tool) changes and breaks the connection. With a custom build, someone has to own those jobs after launch. FactoryJet quotes the build, and any support you choose, as fixed prices in writing after a short scoping call, and can keep managing the servers, AI, APIs and maintenance so your team does not have to.',
     },
     {
       q: 'What is vendor lock-in, and how does it apply to AI agents?',
-      a: 'Vendor lock-in is when switching away from a tool becomes expensive or disruptive because your data, workflows, or integrations are tied up inside it. With AI agent platforms this shows up as: your conversation history and customer data living only in their system, your custom rules being written in a format only their platform understands, and your team\'s time being spent learning their specific interface instead of transferable skills. It is not a reason to avoid buying. It is a reason to ask a vendor upfront how you would get your data and logic out if you ever needed to leave.',
+      a: 'Vendor lock-in is when leaving a tool becomes expensive or disruptive because your data, workflows or integrations are tied up inside it. With AI agent platforms, your conversation history and customer data may live only in their system, and your rules may be written in a format only their platform understands. Switching vendors later often means rebuilding the configuration from scratch, because rules and integrations rarely transfer in a usable format. Lock-in is no reason to avoid buying. Ask a vendor up front how you would get your data and logic out if you ever left.',
     },
     {
       q: 'Does building a custom AI agent require a full engineering team?',
@@ -148,11 +150,11 @@ export const post: BlogPost = {
     },
     {
       q: 'Should a small business ever build a custom AI agent instead of buying one?',
-      a: 'Sometimes, but it is the exception rather than the default. It makes sense for a small business when the workflow is central to what makes the business different from competitors (a specific booking logic, a specific way of qualifying customers) and a generic tool cannot replicate it. For most day-to-day tasks, an established SaaS tool will get a small business running faster and cheaper, and building should be reserved for the one workflow that truly needs it.',
+      a: 'Sometimes, but it is the exception rather than the default. It makes sense for a small business when the workflow is central to what makes the business different from competitors (a specific booking logic, a specific way of qualifying customers) and a generic tool cannot replicate it. For most day-to-day tasks, an established SaaS tool will get a small business running faster, and building should be kept for the one workflow that needs it.',
     },
     {
       q: 'How does the build vs. buy answer change as a company grows?',
-      a: 'Early on, speed usually wins, so buying is the more common right answer. As volume and complexity grow, the economics shift: a per-seat or per-conversation subscription that looked cheap at low volume can become the more expensive option, and the case for owning the logic outright gets stronger. This is exactly why the hybrid path exists. Many companies buy to start, then rebuild the highest-volume or most business-specific piece later, once the workload justifies the engineering investment.',
+      a: 'Early on, speed usually wins, so buying is the more common answer. As a company grows, its workflows tend to gather more exceptions and more connections to internal systems, and per-seat or per-conversation pricing changes with volume, so ask for new written quotes on both routes. The case for building grows when the workflow becomes specific to your business. Many companies buy to start, then build the most business-specific piece later.',
     },
     {
       q: 'What is the biggest reason build vs. buy decisions go wrong?',
@@ -164,15 +166,15 @@ export const post: BlogPost = {
     },
     {
       q: 'How much of the AI agent market is actually production-ready today?',
-      a: 'Less than the hype suggests. In Deloitte\'s 2026 State of AI in the Enterprise survey of 501 senior leaders, only 15% of organizations reported having scaled, orchestrated multi-agent adoption in place, even though 42% said they had tested or deployed some form of AI agent (Deloitte, August 2026). That gap between "tried it" and "actually running it at scale" is a useful reality check before assuming either build or buy will be quick.',
+      a: 'Less than the hype suggests. In a Deloitte survey of 501 senior leaders published on August 12, 2026, only 15% said they had scaled, orchestrated, multi-agent adoption in place, even though 42% said their organizations had tested or deployed AI agents. That gap between "tried it" and "actually running it at scale" is a useful reality check before assuming either build or buy will be quick.',
     },
     {
       q: 'What happens if the AI model behind my SaaS tool changes or gets deprecated?',
       a: 'With a bought tool, this is the vendor\'s problem to manage, which is one of the real advantages of buying. They swap or upgrade the underlying AI model and you should not notice, beyond behavior sometimes shifting slightly. With a custom-built agent, this becomes your team\'s problem: someone has to notice the change, test the agent against it, and update the code if needed. Ask any developer you work with how they plan to handle model updates before you commit to a specific one.',
     },
     {
-      q: 'Can I switch AI agent vendors later without starting over completely?',
-      a: 'Sometimes, but plan for it to be harder than switching most other software. The conversation rules and integrations you configure inside a vendor\'s platform usually do not transfer to a competitor\'s platform in a usable format, so switching often means rebuilding the configuration from scratch, even if the underlying idea stays the same. This is worth weighing at the start, not after you have a year of configuration built up.',
+      q: 'Who builds AI agents for law firms beyond off-the-shelf legal AI tools?',
+      a: 'FactoryJet builds custom legal AI agents for client intake, contract redlining and discovery, synced with Clio, MyCase and Filevine, with an attorney signing off at each step. An off-the-shelf legal tool fits when its features match how your firm works. A custom agent fits when intake must follow your own questions, run a conflict check in your practice management system and stage a summary for attorney review. Our legal AI agents page explains how those builds work.',
     },
     {
       q: 'What is the real difference between an AI chatbot and an AI agent, and does it matter for this decision?',
@@ -222,10 +224,14 @@ export const post: BlogPost = {
 
       {/* Builder comparison */}
       <h2 className="text-2xl md:text-3xl font-display font-bold text-gray-900 mt-12 mb-4">
-        Five Ways to Build an AI Agent, Compared
+        Five AI Agent Builders Compared, From n8n to LangGraph
       </h2>
       <p className="mb-4 text-gray-700 leading-relaxed">
-        If you lean toward building, these are the five routes buyers ask about most. Four are builders you configure. LangGraph is a coding framework, so an engineering team has to own the application. Each row links to the vendor&apos;s own page, which we read on October 5, 2026. We have not benchmarked the tools against each other, so the last column is a test to run on your own workflow.
+        If you lean toward building, these are the five routes buyers ask about most. Four are builders you configure, including the n8n AI agent builder (our{' '}
+        <a href="/blog/n8n-vs-zapier-vs-make-ai-workflow-automation-2026" className="text-[#B23E13] underline hover:text-[#F05A28]">n8n vs Zapier vs Make comparison</a>{' '}
+        covers it in depth). LangGraph is a LangChain AI agent framework for coding, so an engineering team has to own the application (see{' '}
+        <a href="/comparisons/n8n-vs-langchain-vs-crewai-enterprise" className="text-[#B23E13] underline hover:text-[#F05A28]">n8n vs LangChain vs CrewAI</a>
+        ). Each row links to the vendor&apos;s own page, which we read on October 5, 2026. We have not benchmarked the tools against each other, so the last column is a test to run on your own workflow.
       </p>
       <div className="overflow-x-auto mb-8">
         <table className="w-full text-sm border-collapse">
@@ -266,31 +272,20 @@ export const post: BlogPost = {
         Buying makes sense more often than agencies like to admit, because most businesses are solving a common problem, not a unique one. Look for these signals:
       </p>
       <div className="bg-slate-50 rounded-lg p-5 mb-6">
-        <ul className="space-y-2 text-sm text-gray-700">
-          <li className="flex items-start gap-2">
-            <span className="text-[#F05A28] font-bold">✓</span>
-            <span>Your workflow is standard: answering common questions, booking a simple appointment, qualifying a lead with a set list of questions.</span>
-          </li>
-          <li className="flex items-start gap-2">
-            <span className="text-[#F05A28] font-bold">✓</span>
-            <span>You need it live in weeks, not months, and speed to launch matters more than a perfect fit.</span>
-          </li>
-          <li className="flex items-start gap-2">
-            <span className="text-[#F05A28] font-bold">✓</span>
-            <span>You do not have, and do not plan to hire, in-house engineering capacity to maintain custom code.</span>
-          </li>
-          <li className="flex items-start gap-2">
-            <span className="text-[#F05A28] font-bold">✓</span>
-            <span>You want the vendor to absorb the work of tracking AI model updates, uptime, and security patches.</span>
-          </li>
-          <li className="flex items-start gap-2">
-            <span className="text-[#F05A28] font-bold">✓</span>
-            <span>You are still testing whether this use case is worth investing in at all, before committing real budget to it.</span>
-          </li>
+        <ul className="list-disc pl-5 space-y-2 text-sm text-gray-700 marker:text-[#B23E13]">
+          <li>Your workflow is standard: answering common questions, booking a simple appointment, qualifying a lead with a set list of questions.</li>
+          <li>You need it live in weeks, not months, and speed to launch matters more than a perfect fit.</li>
+          <li>You do not have, and do not plan to hire, in-house engineering capacity to maintain custom code.</li>
+          <li>You want the vendor to absorb the work of tracking AI model updates, uptime, and security patches.</li>
+          <li>You are still testing whether this use case is worth investing in at all, before committing real budget to it.</li>
         </ul>
       </div>
       <p className="mb-6 text-gray-700 leading-relaxed">
-        The tradeoff is real, though. You are renting the logic, not owning it, your customer data usually lives inside the vendor&apos;s systems, and your monthly cost can climb as your usage grows in ways that are hard to predict from the sales page. For support desks, see{' '}
+        The tradeoff is real, though. You rent the logic instead of owning it, your customer data usually lives inside the vendor&apos;s systems, and per-seat or per-conversation pricing changes as your usage grows. A mid-sized company choosing between the agents inside its CRM or help desk and a custom build can use our{' '}
+        <a href="/blog/enterprise-ai-agents-mid-sized-companies-buy-or-build-2026" className="text-[#B23E13] underline hover:text-[#F05A28]">
+          enterprise AI agents guide for mid-sized companies
+        </a>
+        , which goes department by department. For support desks, see{' '}
         <a href="/blog/intercom-fin-vs-zendesk-ai-vs-custom-ai-agent-2026" className="text-[#B23E13] underline hover:text-[#F05A28]">
           Intercom Fin, Zendesk AI agents, Agentforce and Gorgias compared with a custom agent
         </a>
@@ -309,31 +304,16 @@ export const post: BlogPost = {
         Building earns its higher upfront cost when a generic tool cannot do what your business needs. Wanting something custom is not enough. Signals that point toward building:
       </p>
       <div className="bg-slate-50 rounded-lg p-5 mb-6">
-        <ul className="space-y-2 text-sm text-gray-700">
-          <li className="flex items-start gap-2">
-            <span className="text-[#F05A28] font-bold">✓</span>
-            <span>Your workflow is specific to how your business actually operates, with branches and exceptions a generic tool was not designed around.</span>
-          </li>
-          <li className="flex items-start gap-2">
-            <span className="text-[#F05A28] font-bold">✓</span>
-            <span>You need full control over where customer data lives, for privacy, compliance, or simply trust with your customers.</span>
-          </li>
-          <li className="flex items-start gap-2">
-            <span className="text-[#F05A28] font-bold">✓</span>
-            <span>The agent needs to reliably read from and write to internal systems a vendor does not officially support.</span>
-          </li>
-          <li className="flex items-start gap-2">
-            <span className="text-[#F05A28] font-bold">✓</span>
-            <span>You have already tried a SaaS tool and are spending more time building workarounds inside it than it is saving you.</span>
-          </li>
-          <li className="flex items-start gap-2">
-            <span className="text-[#F05A28] font-bold">✓</span>
-            <span>You have (or are willing to fund) ongoing access to real engineering skill for the life of the agent, well past launch.</span>
-          </li>
+        <ul className="list-disc pl-5 space-y-2 text-sm text-gray-700 marker:text-[#B23E13]">
+          <li>Your workflow is specific to how your business actually operates, with branches and exceptions a generic tool was not designed around.</li>
+          <li>You need full control over where customer data lives, for privacy, compliance, or simply trust with your customers.</li>
+          <li>The agent needs to reliably read from and write to internal systems a vendor does not officially support.</li>
+          <li>You have already tried a SaaS tool and are spending more time building workarounds inside it than it is saving you.</li>
+          <li>You have (or are willing to fund) ongoing access to real engineering skill for the life of the agent, well past launch.</li>
         </ul>
       </div>
       <p className="mb-6 text-gray-700 leading-relaxed">
-        Interest in this path is growing. In McKinsey&apos;s global State of AI 2026 survey, <strong>32% of organizations said they chose to build software in-house using AI coding tools instead of buying it</strong>, a meaningful shift from prior years, driven partly by AI coding assistants making custom development faster than it used to be (
+        Interest in this path is growing. In McKinsey&apos;s State of AI 2026, <strong>32% of organizations decided against buying off-the-shelf software and chose to build their own with agentic coding tools</strong>, as Yahoo Finance reported on September 1, 2026 (
         <a
           href="https://finance.yahoo.com/technology/ai/articles/build-vs-buy-shift-32-113806700.html"
           target="_blank"
@@ -342,7 +322,24 @@ export const post: BlogPost = {
         >
           McKinsey State of AI 2026, reported by Yahoo Finance
         </a>
-        ). That shift is real, but it does not mean building is now the default correct answer. It means the cost of building has come down, which makes it worth a genuine comparison rather than an automatic &quot;too expensive, just buy something.&quot;
+        ). The same report says only a small minority have reached meaningful production, so building is still no default answer. It does make a written comparison worth doing before you rule custom out as too expensive.
+      </p>
+      <p className="mb-4 text-gray-700 leading-relaxed">
+        When you build custom AI agents, the piece you own is the logic tied to your systems. Our{' '}
+        <a href="/services/ai-agent-development" className="text-[#B23E13] underline hover:text-[#F05A28]">
+          custom AI agent development service
+        </a>{' '}
+        starts with a working draft on your own data before you sign, and you own the code and every account.
+      </p>
+      <h3 className="text-xl font-display font-bold text-gray-900 mt-8 mb-3">
+        Build vs. buy for a healthcare AI agent
+      </h3>
+      <p className="mb-6 text-gray-700 leading-relaxed">
+        In healthcare, the contract decides first. HIPAA applies to health plans, providers and the business associates that handle patient data for them, so a product is only an option if its vendor will sign a business associate agreement (BAA) for the exact product and plan you use. Building fits when the agent must read or write your EHR. FactoryJet signs a BAA with every{' '}
+        <a href="/services/healthcare-ai-agents" className="text-[#B23E13] underline hover:text-[#F05A28]">
+          healthcare AI agent
+        </a>{' '}
+        client before connecting any telephony, server or EHR endpoint.
       </p>
 
       {/* Section 5: Cost structure */}
@@ -353,13 +350,13 @@ export const post: BlogPost = {
         Comparing a subscription price to a one-time build quote is the single most common mistake in this decision, because the two paths spend money in different shapes over time, not different amounts at one moment.
       </p>
       <p className="mb-4 text-gray-700 leading-relaxed">
-        <strong>Buying</strong> spreads cost out as a recurring subscription, usually priced per seat, per conversation, or per action the agent takes. It is predictable at low volume and can become surprisingly expensive at high volume, since the pricing was designed around the vendor&apos;s margin, not your growth.
+        <strong>Buying</strong> spreads cost out as a recurring subscription, usually priced per seat, per conversation, or per action the agent takes, so the bill moves with your volume.
       </p>
       <p className="mb-4 text-gray-700 leading-relaxed">
-        <strong>Building</strong> front-loads cost into the design, development, and testing phase. After launch the agent still needs hosting, AI model usage and engineering time for maintenance and fixes. That upkeep is easy to forget when comparing quotes.
+        <strong>Building</strong> front-loads cost into design, development and testing, and someone still has to own the agent after launch. FactoryJet quotes the build and any support as fixed prices in writing after scoping, and can keep managing the servers, AI, APIs and maintenance.
       </p>
       <p className="mb-6 text-gray-700 leading-relaxed">
-        A practical test before deciding either way: ask a vendor what your bill looks like in writing at three times your current usage, and ask a developer what a full year of &quot;keeping it running&quot; costs in time, on top of what the first build costs. Whichever number surprises you more is the one you were underestimating.
+        A practical test before deciding either way: ask a vendor for your price in writing at three times your current usage, and ask a developer for a fixed build price and a fixed support price in writing. Then compare fit and ownership side by side.
       </p>
       <p className="mb-4 text-gray-700 leading-relaxed">
         For a sense of scale on the build side, development firm ProductCrafters puts 2026 custom AI agent builds at about $5,000 to more than $180,000 (
@@ -381,6 +378,29 @@ export const post: BlogPost = {
         </a>{' '}
         covers the timeline in more detail.
       </p>
+      <figure style={{ border: '1px solid #E5E7EB', borderRadius: 12, background: '#FFFFFF', padding: '20px', margin: '24px 0 32px', maxWidth: '100%' }}>
+        <figcaption style={{ fontFamily: 'var(--font-geist-mono), ui-monospace, monospace', fontSize: 12, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#B23E13', marginBottom: 16 }}>
+          Time to launch, in weeks
+        </figcaption>
+        {[
+          { label: 'Bought tool, standard use case', range: 'Days to a few weeks', start: 0, end: 3 },
+          { label: 'Custom pilot, one narrow workflow', range: '2 to 4 weeks', start: 2, end: 4 },
+          { label: 'Custom production agent', range: '6 to 12 weeks', start: 6, end: 12 },
+        ].map((row) => (
+          <div key={row.label} style={{ marginBottom: 14 }}>
+            <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: 8, fontSize: 14, color: '#111827' }}>
+              <span>{row.label}</span>
+              <span style={{ fontWeight: 600 }}>{row.range}</span>
+            </div>
+            <div aria-hidden="true" style={{ position: 'relative', height: 8, background: '#F3F4F6', borderRadius: 4, marginTop: 6 }}>
+              <div style={{ position: 'absolute', top: 0, bottom: 0, left: `${(row.start / 12) * 100}%`, width: `${((row.end - row.start) / 12) * 100}%`, background: '#F05A28', borderRadius: 4 }} />
+            </div>
+          </div>
+        ))}
+        <p style={{ fontSize: 13, color: '#4B5563', marginTop: 12, marginBottom: 0 }}>
+          Build cost reference: about $5,000 to more than $180,000 for a 2026 custom AI agent build (ProductCrafters). A market figure, not a FactoryJet price.
+        </p>
+      </figure>
 
       {/* Comparison table */}
       <h2 className="text-2xl md:text-3xl font-display font-bold text-gray-900 mt-12 mb-4">
@@ -457,7 +477,7 @@ export const post: BlogPost = {
         This gets you a faster start from work the vendor already did well, while keeping ownership of the part that is unique to how you operate. It also gives you an exit path: if the vendor&apos;s product stops fitting your needs later, you have already built the connective logic and only need to replace one piece, not the whole system.
       </p>
       <p className="mb-6 text-gray-700 leading-relaxed">
-        The data backs up how early most companies still are in this shift. In Deloitte&apos;s 2026 State of AI in the Enterprise survey of 501 senior leaders, <strong>42% said they had tested or deployed some form of AI agent, but only 15% had reached scaled, orchestrated multi-agent adoption</strong> (
+        The data backs up how early most companies still are in this shift. In a Deloitte survey of 501 senior leaders, <strong>42% said their organizations had tested or deployed AI agents, but only 15% had scaled, orchestrated, multi-agent adoption in place</strong> (
         <a
           href="https://www.deloitte.com/us/en/about/press-room/deloitte-survey-examines-ai-readiness-agentic-ai-success.html"
           target="_blank"
@@ -466,7 +486,7 @@ export const post: BlogPost = {
         >
           Deloitte, August 2026
         </a>
-        ). Most businesses, including yours, are earlier in this process than the marketing around AI agents suggests. Starting with a hybrid, low-risk step is not a compromise, it is where almost everyone actually is right now. An{' '}
+        ). Most businesses are earlier in this process than the marketing around AI agents suggests, so a small hybrid first step puts you alongside most of your peers. An{' '}
         <a href="/services/ai-consulting" className="text-[#F05A28] underline">
           AI readiness assessment
         </a>{' '}
@@ -568,7 +588,7 @@ export const post: BlogPost = {
           <a href="/blog/ai-proof-of-concept-to-production-2026" className="text-[#B23E13] underline">How to Scope an AI Proof of Concept</a>
           <a href="/blog/ai-agent-governance-policy-mid-sized-companies-2026" className="text-[#B23E13] underline">AI Agent Governance Policy and Template</a>
           <a href="/services/ai-agent-monitoring" className="text-[#B23E13] underline">AI Agent Monitoring and Support After Launch</a>
-          <a href="/blog/how-to-build-an-ai-agent-uk-2026" className="text-[#B23E13] underline">How to Build an AI Agent, Step by Step</a>
+          <a href="/blog/ai-agents-for-customer-service-mid-sized-companies-2026" className="text-[#B23E13] underline">AI Agents for Customer Service</a>
           <a href="/blog/ai-chatbots-vs-ai-agents-business" className="text-[#B23E13] underline">AI Chatbots vs. AI Agents</a>
           <a href="/blog/ai-chatbot-cost-2026" className="text-[#B23E13] underline">AI Chatbot Cost in 2027: Subscription or Custom Build</a>
           <a href="/services/document-intake-ai-agents" className="text-[#B23E13] underline">Rent or Build for Document Processing</a>

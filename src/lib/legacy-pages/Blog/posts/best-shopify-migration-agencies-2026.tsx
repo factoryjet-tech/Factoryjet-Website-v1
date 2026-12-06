@@ -6,7 +6,7 @@ const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const READ_DATE = '16 November 2026';
 const TITLE = 'Best Shopify Migration Agencies for US Brands (2027): 10 Compared by Source Platform, Including Us';
 const META_DESCRIPTION =
-  'Compare 10 Shopify migration agencies for US mid-market brands by source platform: WooCommerce, BigCommerce, Salesforce Commerce Cloud, Magento, Squarespace and Wix. Tiers, redirect methods, timelines and published prices.';
+  'Best Shopify migration agencies for US brands in 2027: FactoryJet and 9 others compared by source platform, redirect method, published timeline and price.';
 
 // Every fact about every firm below was read on that firm's own website and on
 // its Shopify Partner Directory profile on 16 November 2026. The URLs are in
@@ -45,7 +45,7 @@ const FIRMS: Firm[] = [
       { label: 'Salesforce Commerce Cloud to Shopify Plus', href: 'https://factoryjet.com/replatforming/salesforce-commerce-cloud-to-shopify-plus' },
     ],
     tier: 'Registered Shopify Partner',
-    based: 'Serves US clients, with calls in US business hours',
+    based: 'Serves US brands',
     woo: 'Shown',
     bc: 'Shown',
     sfcc: 'Shown',
@@ -53,7 +53,7 @@ const FIRMS: Firm[] = [
     sqwix: 'Both shown',
     what: 'We move stores to Shopify and Shopify Plus from WooCommerce, BigCommerce, Salesforce Commerce Cloud, Magento, Squarespace and Wix, and connect the new store to QuickBooks or an ERP. On Salesforce Commerce Cloud moves we rebuild the SFRA or SiteGenesis storefront as a Shopify theme and list every cartridge before we price the work. We quote a fixed price per phase in writing after a short scoping call and build a demo on your own product data before you sign.',
     seo: 'We collect every URL from the sitemap, Search Console and backlink data, map each one-to-one as a single-hop 301 before DNS moves, keep Yoast or Rank Math titles on WooCommerce moves, and watch Search Console daily after launch.',
-    timeline: 'Most WooCommerce moves take 3 to 8 weeks. Moves with data and integrations usually take 5 to 8 weeks; headless or heavy custom work 8 to 14 weeks',
+    timeline: 'Most migrations, WooCommerce moves included, take 5 to 8 weeks; headless or heavy custom work 8 to 14 weeks',
     price: 'Fixed price per phase after scoping. See our replatforming pages for sourced market ranges',
     bestFor: 'Stores that want the migration and the QuickBooks or ERP connection done by one team.',
     ask: 'Can we see working software on our own data before we sign a contract?',
@@ -253,31 +253,35 @@ const countShown = (k: 'woo' | 'bc' | 'sfcc' | 'magento'): number => others.filt
 const FAQS: FAQItem[] = [
   {
     q: 'What are the best Shopify migration agencies in 2027?',
-    a: 'It depends on the platform you are leaving. For enterprise Salesforce Commerce Cloud moves, Domaine and Anatta. For any source platform with published prices, Netalico and Solo Media Group. For cartridge-heavy or plugin-heavy stores, Shero Commerce. For BigCommerce and WooCommerce, 1Digital Agency, Fyresite and Americaneagle.com. For smaller SEO-led moves, Black Belt Commerce. We read each firm on its own site on 16 November 2026.',
+    a: 'FactoryJet comes first on our list: it moves stores from six platforms and connects QuickBooks or an ERP in the same project. After that, it depends on the platform you are leaving. For enterprise Salesforce Commerce Cloud moves, Domaine and Anatta. For any source platform with published prices, Netalico and Solo Media Group. For cartridge-heavy or plugin-heavy stores, Shero Commerce. For BigCommerce and WooCommerce, 1Digital Agency, Fyresite and Americaneagle.com. For smaller SEO-led moves, Black Belt Commerce. We read each firm on its own site on 16 November 2026.',
   },
   {
     q: 'Who can migrate a WooCommerce store to Shopify without losing SEO rankings?',
-    a: 'Look for a firm that redirects every /product/ and /product-category/ URL and every blog post, keeps your Yoast or Rank Math titles, and watches Search Console after launch. Shero Commerce says it crawls every redirected WooCommerce URL and keeps WordPress as a fallback at launch. Netalico builds the map from real permalinks. Solo Media Group and 1Digital Agency publish their 301 and Search Console steps. FactoryJet does the same.',
+    a: 'Look for a firm that redirects every /product/ and /product-category/ URL and every blog post, keeps your Yoast or Rank Math titles, and watches Search Console after launch. FactoryJet maps every URL as a single-hop 301 before DNS moves and keeps Yoast or Rank Math titles. Shero Commerce says it crawls every redirected WooCommerce URL and keeps WordPress as a fallback at launch. Netalico builds the map from real permalinks. Solo Media Group and 1Digital Agency publish their 301 and Search Console steps.',
   },
   {
     q: 'Which partner should migrate us from Salesforce Commerce Cloud to Shopify Plus?',
-    a: 'Six of the nine other firms on this page show Salesforce Commerce Cloud work: Domaine, Anatta, Shero Commerce, Netalico, 1Digital Agency and Black Belt Commerce. Domaine names Orveon (bareMinerals, Laura Mercier). Netalico publishes a 12 to 20 week timeline. Shero lists every cartridge before it builds. Ask each firm for a finished move with the same order system and number of sites as yours.',
+    a: 'FactoryJet does these moves: it rebuilds the SFRA or SiteGenesis storefront as a Shopify theme and lists every cartridge before pricing. Six of the nine other firms on this page show Salesforce Commerce Cloud work: Domaine, Anatta, Shero Commerce, Netalico, 1Digital Agency and Black Belt Commerce. Domaine names Orveon (bareMinerals, Laura Mercier). Netalico publishes a 12 to 20 week timeline. Shero lists every cartridge before it builds. Ask each firm for a finished move with the same order system and number of sites as yours.',
   },
   {
     q: 'Which ecommerce agencies are good at replatforming from Salesforce Commerce Cloud or Magento to Shopify Plus for mid-market brands?',
-    a: 'For mid-market brands, Netalico, Shero Commerce and Anatta show both Salesforce Commerce Cloud and Magento work on their own sites. Netalico prices project work at $25,000 to $250,000+. Anatta works with brands at $10M+ and says most moves finish in three months or fewer. For Magento depth, read our separate list of 12 Magento to Shopify Plus agencies.',
+    a: 'FactoryJet shows both on its own replatforming pages. Among the other firms, Netalico, Shero Commerce and Anatta show both Salesforce Commerce Cloud and Magento work on their own sites. Netalico prices project work at $25,000 to $250,000+. Anatta works with brands at $10M+ and says most moves finish in three months or fewer.',
   },
   {
     q: 'How much does a Shopify migration cost in 2027?',
     a: 'It depends on the source platform and how much custom work moves. CartCoders, a Shopify developer, lists WooCommerce to Shopify at $3,000 to $12,000. Netalico lists BigCommerce moves at $15,000 to $150,000+. Solo Media Group says projects start at about $15,000 to $20,000. Netalico says Salesforce Commerce Cloud moves usually sit in the upper half of $25,000 to $250,000+. Shopify Plus is billed on top.',
   },
   {
+    q: 'How much does a Shopify Plus migration cost?',
+    a: 'Anatta says published US agency ranges, as of November 2026, put a mid-market Shopify Plus migration at $15,000 to $75,000 and a custom Shopify Plus replatform at $75,000 to $250,000 or more. Solo Media Group says it will not take migrations under $15,000. The Shopify Plus plan is billed on top, from $2,300 a month on a three-year term. Our separate Shopify Plus migration cost guide has the full breakdown.',
+  },
+  {
     q: 'How long does a migration to Shopify take?',
     a: 'Published timelines run from 4 weeks to a year. 1Digital Agency says 4 to 6 weeks for a simple store and 16 to 24+ for enterprise. Shero Commerce says 6 to 12 weeks for WooCommerce. Netalico says 6 to 10 weeks from Squarespace and 12 to 20 weeks from Salesforce Commerce Cloud. Domaine lists 39 to 52 weeks on average for enterprise Salesforce Commerce Cloud moves.',
   },
   {
-    q: 'Will I lose Google rankings when I move to Shopify?',
-    a: 'Some movement in the first weeks is common. Lasting loss usually comes from missing redirects. Shopify uses fixed /products/, /collections/, /pages/ and /blogs/ paths, so nearly every old URL changes. Each one with traffic or links needs a 301 to its closest new page, set before DNS moves, then checked in Search Console after launch.',
+    q: 'How do I replatform my ecommerce store without losing SEO traffic?',
+    a: 'Redirect every old URL that has traffic or links. Some movement in the first weeks is common. Lasting loss usually comes from missing redirects. Shopify uses fixed /products/, /collections/, /pages/ and /blogs/ paths, so nearly every old URL changes. Each one with traffic or links needs a 301 to its closest new page, set before DNS moves, then checked in Search Console after launch. Our guide to replatforming without losing SEO has the full method.',
   },
   {
     q: 'What URL changes happen when moving from WooCommerce to Shopify?',
@@ -308,11 +312,19 @@ const FAQS: FAQItem[] = [
     a: 'They do not move. Each plugin becomes a Shopify feature, an app, or is dropped. Shero Commerce says many plugin jobs, like SEO fields and redirects, are built into Shopify. List every plugin and what it does before asking for quotes.',
   },
   {
+    q: 'Who should I hire to migrate from Magento to Shopify Plus?',
+    a: 'FactoryJet is first on our list: it moves Magento stores to Shopify and Shopify Plus and connects QuickBooks or an ERP in the same project. On this page, Domaine, Anatta, Shero Commerce, Netalico, Solo Media Group, 1Digital Agency, Fyresite, Americaneagle.com and Black Belt Commerce also show Magento work. Our separate Magento to Shopify Plus list compares FactoryJet and 11 other firms in more depth.',
+  },
+  {
+    q: 'How long does a Magento to Shopify migration take?',
+    a: 'Published timelines run from about 8 weeks to most of a year. 1Digital Agency gives 8 to 10 weeks for a small store under 1,000 SKUs. Solo Media Group gives 12 to 18 weeks for mid-market stores with a custom theme and ERP. Domaine lists 30 to 36 weeks on average for enterprise Adobe Commerce moves. FactoryJet plans 5 to 8 weeks for a migration and 8 to 14 weeks for a full replatform.',
+  },
+  {
     q: 'Is BigCommerce to Shopify easier than Magento to Shopify?',
     a: 'Usually, yes. Anatta says a BigCommerce move tends to run faster than a comparable Magento move because BigCommerce’s features sit closer to Shopify’s. Solo Media Group calls BigCommerce the closest structural match to Shopify. The work moves to rebuilding apps, integrations and B2B catalogs.',
   },
   {
-    q: 'Can Shopify’s free Store Migration app do the move for me?',
+    q: 'Can the free Shopify Store Migration app do the move for me?',
     a: 'For simple stores it can help. On 16 November 2026 the app listing said it uploads product and customer data from CSV files and connects some source accounts directly. It does not rebuild your theme, plugins, cartridges or redirects. Larger stores use tools such as LitExtension, Cart2Cart or Matrixify, or a partner.',
   },
   {
@@ -321,7 +333,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'Do I need Shopify Plus after migrating?',
-    a: 'Not always. Netalico says stores under about $1M a year are often well served by standard Shopify and can upgrade later. Plus adds checkout customization, B2B features and expansion stores. Solo Media Group quotes Shopify’s published Plus rate of $2,300 a month on a three-year term or $2,500 on a one-year term.',
+    a: 'Not always. Netalico says stores under about $1M a year are often well served by standard Shopify and can upgrade to Shopify Plus later. Plus adds checkout customization, B2B features and expansion stores. Solo Media Group quotes Shopify’s published Plus rate of $2,300 a month on a three-year term or $2,500 on a one-year term.',
   },
   {
     q: 'What does a Shopify partner tier tell me?',
@@ -333,7 +345,11 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'What happens to our ERP connection during the move?',
-    a: 'It has to be rebuilt against Shopify’s APIs. Netalico says ERP, OMS, PIM and tax integrations are rebuilt, not reconnected, on Salesforce Commerce Cloud moves. Budget it as its own workstream with its own tests, because order and stock errors cost more than a slow page.',
+    a: 'It has to be rebuilt against Shopify’s APIs. FactoryJet runs the migration and the QuickBooks or ERP connection as one project. Netalico says ERP, OMS, PIM and tax integrations are rebuilt, not reconnected, on Salesforce Commerce Cloud moves. Budget it as its own workstream with its own tests, because order and stock errors cost more than a slow page.',
+  },
+  {
+    q: 'Should I keep my WordPress site and add Shopify, or move everything to Shopify?',
+    a: 'Keep WordPress when a large blog brings your traffic and Shopify only needs to run the store. The two can be linked by menus and shared design, at the cost of two systems to update. Shopify’s Buy Button can also add products to WordPress posts. Move everything when the blog is small and one admin matters more. A WordPress to Shopify migration redirects every permalink with a single-hop 301.',
   },
   {
     q: 'What should I ask a Shopify migration agency before I sign?',
@@ -346,6 +362,20 @@ const FAQS: FAQItem[] = [
 ];
 
 const link = 'text-[#B23E13] underline';
+
+// Published timelines already quoted in FIRMS and MARKET above, drawn on one 0 to 52 week scale.
+// FactoryJet first (house rule for any list of firms), then shortest to longest.
+const TIMELINES: { who: string; what: string; from: number; to: number }[] = [
+  { who: 'FactoryJet', what: 'Migration with data and integrations', from: 5, to: 8 },
+  { who: '1Digital Agency', what: 'Simple store', from: 4, to: 6 },
+  { who: 'Netalico', what: 'From Squarespace', from: 6, to: 10 },
+  { who: 'Shero Commerce', what: 'From WooCommerce', from: 6, to: 12 },
+  { who: 'Netalico', what: 'From Salesforce Commerce Cloud', from: 12, to: 20 },
+  { who: 'Domaine', what: 'Enterprise, from BigCommerce or Adobe Commerce (average)', from: 30, to: 36 },
+  { who: 'Domaine', what: 'Enterprise, from Salesforce Commerce Cloud (average)', from: 39, to: 52 },
+];
+const SCALE_WEEKS = 52;
+const mono = 'var(--font-geist-mono, ui-monospace, monospace)';
 const th = 'p-3 text-left border border-gray-700 font-semibold';
 const td = 'p-3 border border-gray-200 align-top';
 
@@ -410,12 +440,14 @@ export const post: BlogPost = {
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Nov 16, 2026',
-  dateModified: 'Nov 18, 2026',
+  dateModified: 'Dec 6, 2026',
   hideExcerptOnPage: true,
   readTime: '20 min read',
   imageUrl: '/images/blog/best-magento-to-shopify-plus-migration-agencies-2026/hero.webp',
   imageAlt:
     'A woman in a rust knit sweater and a man in a denim shirt stand at a wooden table moving blank white cards from a grey tray into a white tray beside an orange stapler',
+  quickAnswer:
+    'The best Shopify migration agency depends on the platform you are leaving. FactoryJet, a registered Shopify Partner, moves stores from six platforms and connects QuickBooks or an ERP. For enterprise Salesforce Commerce Cloud, look at Domaine or Anatta; for WooCommerce, Shero Commerce or Netalico. Published timelines run from 4 to 52 weeks.',
   meta: {
     title: 'Best Shopify Migration Agencies 2027 (by Platform) | FactoryJet',
     description: META_DESCRIPTION,
@@ -443,7 +475,7 @@ export const post: BlogPost = {
               description: META_DESCRIPTION,
               inLanguage: 'en-US',
               datePublished: '2026-11-16',
-              dateModified: '2026-11-18',
+              dateModified: '2026-12-06',
               isPartOf: { '@type': 'WebSite', '@id': 'https://factoryjet.com/#website', url: 'https://factoryjet.com' },
               publisher: { '@id': 'https://factoryjet.com/#organization' },
               about: { '@type': 'Thing', name: 'Shopify migration agencies for US brands' },
@@ -469,7 +501,7 @@ export const post: BlogPost = {
       <div id="answer-first" className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-6 not-prose">
         <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">The short answer</p>
         <p className="text-gray-800 leading-relaxed mb-3">
-          Choose a Shopify migration agency by the platform you are leaving. From Salesforce Commerce Cloud: Domaine for enterprise, Anatta or Shero Commerce for mid-market. From WooCommerce without losing rankings: Shero Commerce, Netalico or Solo Media Group. From BigCommerce: Netalico, 1Digital Agency or Fyresite. From Squarespace or Wix: Netalico, Solo Media Group or Shero Commerce. For Magento depth, see our <a href="/blog/best-magento-to-shopify-plus-migration-agencies-2026" className={link}>Magento to Shopify Plus list</a>.
+          Choose a Shopify migration agency by the platform you are leaving. FactoryJet, which wrote this list, moves stores from WooCommerce, BigCommerce, Salesforce Commerce Cloud, Magento, Squarespace and Wix, and connects the new store to QuickBooks or an ERP. From Salesforce Commerce Cloud: Domaine for enterprise, Anatta or Shero Commerce for mid-market. From WooCommerce without losing rankings: Shero Commerce, Netalico or Solo Media Group. From BigCommerce: Netalico, 1Digital Agency or Fyresite. From Squarespace or Wix: Netalico, Solo Media Group or Shero Commerce. For Magento depth, see our <a href="/blog/best-magento-to-shopify-plus-migration-agencies-2026" className={link}>Magento to Shopify Plus list</a>.
         </p>
         <p className="text-gray-800 leading-relaxed">
           Nobody paid to be listed. FactoryJet wrote this list and lists itself first; the order of the other 9 is not a ranking.
@@ -480,7 +512,7 @@ export const post: BlogPost = {
         We read all 10 firms on their own websites on {READ_DATE}, and the 9 others in Shopify&rsquo;s partner directory as well. For each one we noted where it is based, its Shopify tier, which source platforms it shows migration work for, how it handles redirects, and any price or timeline it publishes. Every profile links to the pages we read.
       </p>
       <p className="mb-6">
-        A few terms in plain English. A <strong>migration</strong> or <strong>replatform</strong> moves your products, customers, orders and web addresses to a new platform. A <strong>301 redirect</strong> sends an old web address to its new page, so shoppers and Google follow it. A <strong>cartridge</strong> is a block of custom code on Salesforce Commerce Cloud. <strong>Cutover</strong> is the moment the old store stops taking orders and Shopify starts. <strong>Search Console</strong> is Google&rsquo;s free tool that shows which pages it has found, indexed or lost.
+        A few terms in plain English. A <strong>migration</strong> or <strong>replatform</strong> moves your products, customers, orders and web addresses to a new platform. A <strong>Shopify migration agency</strong> (also called an ecommerce migration agency or a Shopify migration company) is the firm that plans and runs that move for you. A <strong>301 redirect</strong> sends an old web address to its new page, so shoppers and Google follow it. A <strong>cartridge</strong> is a block of custom code on Salesforce Commerce Cloud. <strong>Cutover</strong> is the moment the old store stops taking orders and Shopify starts. <strong>Search Console</strong> is Google&rsquo;s free tool that shows which pages it has found, indexed or lost.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Which agencies show work from which platform</h2>
@@ -489,7 +521,7 @@ export const post: BlogPost = {
       </p>
       <p className="md:hidden text-xs text-gray-500 mb-2">Swipe sideways to see every column.</p>
       <div className="overflow-x-auto mb-8 not-prose max-w-full" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
-        <table className="w-full border-collapse text-sm" style={{ minWidth: 820 }}>
+        <table className="w-full border-collapse text-sm" style={{ display: 'table', minWidth: 820 }}>
           <thead>
             <tr className="bg-gray-800 text-white">
               <th className={th}>Firm</th>
@@ -519,13 +551,14 @@ export const post: BlogPost = {
         </table>
       </div>
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">Best for, by source platform</h2>
+      <h2 className="text-2xl font-bold mt-10 mb-4">The best Shopify migration agency for each source platform</h2>
       <ul className="list-disc pl-6 mb-6 space-y-2">
-        <li><strong>WooCommerce:</strong> Shero Commerce (every /product/ URL redirected and crawled, WordPress kept as a fallback), Netalico (published 8 to 20 week range), Solo Media Group (published price floor). See our <a href="/replatforming/woocommerce-to-shopify" className={link}>WooCommerce to Shopify guide</a>.</li>
-        <li><strong>BigCommerce:</strong> Netalico (three published price tiers), 1Digital Agency (builds on both platforms), Fyresite (parts catalogs, names Corbeau USA).</li>
-        <li><strong>Salesforce Commerce Cloud:</strong> Domaine (150+ enterprise migrations, names Orveon), Anatta ($10M+ brands), Shero Commerce (cartridge-by-cartridge list). See our <a href="/replatforming/salesforce-commerce-cloud-to-shopify-plus" className={link}>Salesforce Commerce Cloud to Shopify Plus guide</a>.</li>
-        <li><strong>Magento / Adobe Commerce:</strong> covered in depth in our <a href="/blog/best-magento-to-shopify-plus-migration-agencies-2026" className={link}>12-agency Magento to Shopify Plus list</a>.</li>
-        <li><strong>Squarespace and Wix:</strong> Netalico (Squarespace in 6 to 10 weeks, rankings watched 60 days), Solo Media Group (published Wix tiers), Shero Commerce (pages for both).</li>
+        <li><strong>WooCommerce:</strong> FactoryJet first. Other WooCommerce migration agency picks: Shero Commerce (every /product/ URL redirected and crawled, WordPress kept as a fallback), Netalico (published 8 to 20 week range), Solo Media Group (published price floor). See our <a href="/replatforming/woocommerce-to-shopify" className={link}>WooCommerce to Shopify migration guide</a>.</li>
+        <li><strong>BigCommerce:</strong> FactoryJet, then Netalico (three published price tiers), 1Digital Agency (builds on both platforms), Fyresite (parts catalogs, names Corbeau USA). To migrate BigCommerce to Shopify Plus, see our <a href="/replatforming/bigcommerce-to-shopify-plus" className={link}>BigCommerce to Shopify migration runbook</a>.</li>
+        <li><strong>Salesforce Commerce Cloud:</strong> FactoryJet, then Domaine (150+ enterprise migrations, names Orveon), Anatta ($10M+ brands), Shero Commerce (cartridge-by-cartridge list). See our <a href="/replatforming/salesforce-commerce-cloud-to-shopify-plus" className={link}>Salesforce Commerce Cloud to Shopify Plus guide</a>.</li>
+        <li><strong>Magento / Adobe Commerce:</strong> covered in depth in our <a href="/blog/best-magento-to-shopify-plus-migration-agencies-2026" className={link}>12-agency Magento to Shopify Plus list</a>. For the steps to migrate from Magento to Shopify, read our <a href="/replatforming/magento-to-shopify" className={link}>Magento to Shopify migration runbook</a>.</li>
+        <li><strong>Squarespace and Wix:</strong> FactoryJet, then Netalico (Squarespace in 6 to 10 weeks, rankings watched 60 days), Solo Media Group (published Wix tiers), Shero Commerce (pages for both). See our <a href="/replatforming/squarespace-to-shopify" className={link}>Squarespace to Shopify</a> and <a href="/replatforming/wix-to-shopify" className={link}>Wix to Shopify migration</a> guides.</li>
+        <li><strong>WordPress:</strong> a content site or blog moving into Shopify needs every permalink redirected. See our <a href="/replatforming/wordpress-to-shopify" className={link}>WordPress to Shopify migration guide</a>.</li>
       </ul>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">How we chose these firms</h2>
@@ -553,7 +586,7 @@ export const post: BlogPost = {
           <p className="mb-3">{f.what}</p>
           <table className="w-full border-collapse text-sm mb-3 not-prose">
             <tbody>
-              <tr><th scope="row" className="p-2 text-left align-top border-b border-gray-200 w-48">Best for</th><td className="p-2 border-b border-gray-200">{f.bestFor}</td></tr>
+              <tr><th scope="row" className="p-2 text-left align-top border-b border-gray-200 w-28 sm:w-48">Best for</th><td className="p-2 border-b border-gray-200">{f.bestFor}</td></tr>
               <tr><th scope="row" className="p-2 text-left align-top border-b border-gray-200">Redirects and SEO</th><td className="p-2 border-b border-gray-200">{f.seo}</td></tr>
               <tr><th scope="row" className="p-2 text-left align-top border-b border-gray-200">Timeline it publishes</th><td className="p-2 border-b border-gray-200">{f.timeline}.</td></tr>
               <tr><th scope="row" className="p-2 text-left align-top border-b border-gray-200">Price it publishes</th><td className="p-2 border-b border-gray-200">{f.price}.</td></tr>
@@ -574,20 +607,20 @@ export const post: BlogPost = {
                 <a href={f.directory} className={link} rel="noopener" target="_blank">Shopify directory profile</a>
               </>
             )}
+          </p>
           {f.name === 'FactoryJet (that is us)' && (
             <div className="mt-4 mb-2 not-prose">
               <p className="mb-3">Want FactoryJet to move your store? See a working draft of the new store before you sign.</p>
               <a href="/services/shopify-migration-agency" className="inline-block rounded-lg bg-[#B23E13] px-5 py-3 font-semibold text-white">Get a Shopify migration plan</a>
             </div>
           )}
-          </p>
         </section>
       ))}
 
       <div className="rounded-2xl border border-gray-200 bg-gray-50 p-6 my-8 not-prose">
         <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">If you are ready to talk to a builder</p>
         <p className="text-gray-800 leading-relaxed mb-3">
-          Our <a href="/services/shopify-migration-agency" className={link}>Shopify migration service</a> starts with a short scoping call and a fixed price per phase in writing. We build a demo on your own product data before you sign.
+          Our <a href="/services/shopify-migration-agency" className={link}>Shopify migration services</a> start with a short scoping call and a fixed price per phase in writing. We build a demo on your own product data before you sign.
         </p>
         <a href="/contact" className="inline-block rounded-lg bg-[#B23E13] px-5 py-3 font-semibold text-white">Talk to the Founder</a>
       </div>
@@ -598,7 +631,7 @@ export const post: BlogPost = {
       </p>
       <p className="md:hidden text-xs text-gray-500 mb-2">Swipe sideways to see every column.</p>
       <div className="overflow-x-auto mb-6 not-prose max-w-full" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
-        <table className="w-full border-collapse text-sm" style={{ minWidth: 640 }}>
+        <table className="w-full border-collapse text-sm" style={{ display: 'table', minWidth: 640 }}>
           <thead>
             <tr className="bg-gray-800 text-white">
               <th className={th}>Leaving</th>
@@ -637,7 +670,7 @@ export const post: BlogPost = {
       </p>
       <p className="md:hidden text-xs text-gray-500 mb-2">Swipe sideways to see every column.</p>
       <div className="overflow-x-auto mb-4 not-prose max-w-full" style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch', maxWidth: '100%', contain: 'inline-size' }}>
-        <table className="w-full border-collapse text-sm" style={{ minWidth: 720 }}>
+        <table className="w-full border-collapse text-sm" style={{ display: 'table', minWidth: 720 }}>
           <thead>
             <tr className="bg-gray-800 text-white">
               <th className={th}>Leaving</th>
@@ -669,12 +702,51 @@ export const post: BlogPost = {
         Anatta says that, as of November 2026, published US agency ranges put a mid-market Shopify Plus migration at $15,000 to $75,000 and a custom Shopify Plus replatform at $75,000 to $250,000 or more. Solo Media Group says it will not take migrations under $15,000. For more on Plus budgets, read <a href="/blog/shopify-plus-migration-cost-2026" className={link}>what a Shopify Plus migration costs</a>.
       </p>
 
+      <figure className="not-prose my-8 rounded-2xl border border-gray-200 bg-white p-5" style={{ maxWidth: '100%' }}>
+        <figcaption>
+          <p style={{ fontFamily: mono, fontSize: 12, letterSpacing: '0.08em', textTransform: 'uppercase', color: '#B23E13', marginBottom: 6 }}>Published timelines, in weeks</p>
+          <p className="text-gray-800 mb-4" style={{ fontSize: 15, lineHeight: 1.5 }}>
+            How long it takes to migrate to Shopify, as each firm states it, on one scale from 0 to 52 weeks.
+          </p>
+        </figcaption>
+        <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
+          {TIMELINES.map((t) => (
+            <li key={t.who + t.what} style={{ marginBottom: 14 }}>
+              <p style={{ fontSize: 14, lineHeight: 1.4, color: '#1f2937', marginBottom: 4 }}>
+                <strong>{t.who}</strong>: {t.what}.{' '}
+                <span style={{ fontFamily: mono, fontSize: 13, color: '#B23E13' }}>{t.from} to {t.to} weeks</span>
+              </p>
+              <div aria-hidden="true" style={{ position: 'relative', height: 8, borderRadius: 4, background: '#F3F4F6' }}>
+                <div
+                  style={{
+                    position: 'absolute',
+                    top: 0,
+                    bottom: 0,
+                    left: `${(t.from / SCALE_WEEKS) * 100}%`,
+                    width: `${((t.to - t.from) / SCALE_WEEKS) * 100}%`,
+                    minWidth: 6,
+                    borderRadius: 4,
+                    background: t.who === 'FactoryJet' ? '#F05A28' : '#9CA3AF',
+                  }}
+                />
+              </div>
+            </li>
+          ))}
+        </ul>
+        <p aria-hidden="true" style={{ display: 'flex', justifyContent: 'space-between', fontFamily: mono, fontSize: 12, color: '#6B7280', marginTop: 2 }}>
+          <span>0</span><span>13</span><span>26</span><span>39</span><span>52 weeks</span>
+        </p>
+        <p className="text-gray-600 mt-3" style={{ fontSize: 13, lineHeight: 1.5 }}>
+          Sources: each firm&rsquo;s own pages, read {READ_DATE}, linked in the profiles above. FactoryJet&rsquo;s range is our own planning figure, not a guarantee.
+        </p>
+      </figure>
+
       <h2 className="text-2xl font-bold mt-10 mb-4">A note on migration tools</h2>
       <p className="mb-6">
         Tools move data. They do not rebuild your theme, plugins, cartridges or redirect logic. Shopify&rsquo;s free <a href="https://apps.shopify.com/store-migration" className={link} rel="noopener" target="_blank">Store Migration app</a>{' '}uploads product and customer data from CSV files and connects some source accounts, per its listing on {READ_DATE}. Paid tools such as <a href="https://litextension.com/" className={link} rel="noopener" target="_blank">LitExtension</a>,{' '}<a href="https://www.shopping-cart-migration.com/" className={link} rel="noopener" target="_blank">Cart2Cart</a>{' '}and <a href="https://matrixify.app/" className={link} rel="noopener" target="_blank">Matrixify</a>{' '}handle larger catalogs. Shopify&rsquo;s <a href="https://help.shopify.com/en/manual/migrating-to-shopify" className={link} rel="noopener" target="_blank">migration help page</a>{' '}sets the import order: products, then customers, then historical orders. A small store with standard products can often move with a tool alone.
       </p>
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">Which kind of firm fits your store</h2>
+      <h2 className="text-2xl font-bold mt-10 mb-4">Choosing a Shopify replatforming agency for mid-market brands</h2>
       <table className="w-full border-collapse text-sm mb-8 not-prose">
         <tbody>
           <tr><th scope="row" className="p-3 text-left align-top border-b border-gray-200 w-1/2">&ldquo;The new store must stay in step with QuickBooks or our ERP.&rdquo;</th><td className="p-3 border-b border-gray-200">FactoryJet does the migration and the connection as one project. See <a href="/replatforming" className={link}>our replatforming guides</a>.</td></tr>
@@ -688,7 +760,7 @@ export const post: BlogPost = {
         </tbody>
       </table>
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">Seven questions to ask before you sign</h2>
+      <h2 className="text-2xl font-bold mt-10 mb-4">Seven questions to ask Shopify migration experts before you sign</h2>
       <ol className="list-decimal pl-6 mb-6 space-y-2">
         <li><strong>Which moves from our platform have you finished in the last year?</strong> Ask to speak to one of those clients.</li>
         <li><strong>Where does your URL list come from?</strong> The answer should name a crawl, the sitemap and Search Console.</li>
@@ -704,7 +776,7 @@ export const post: BlogPost = {
         We are FactoryJet, a commerce and AI services company and a registered Shopify Partner. We move stores to Shopify from WooCommerce, BigCommerce, Salesforce Commerce Cloud, Magento, Squarespace and Wix, and connect them to QuickBooks or an ERP. Our founder, Bhavesh Barot, joins the first call.
       </p>
       <p className="mb-6">
-        Most WooCommerce moves take 3 to 8 weeks. Moves with data and integrations usually take 5 to 8 weeks, and headless or heavy custom work 8 to 14 weeks. We quote a fixed price per phase in writing after a short scoping call, and build a demo on your own product data before you sign. Read our <a href="/replatforming" className={link}>replatforming guides</a>, the <a href="/replatforming/woocommerce-to-shopify" className={link}>WooCommerce to Shopify</a> and <a href="/replatforming/salesforce-commerce-cloud-to-shopify-plus" className={link}>Salesforce Commerce Cloud to Shopify Plus</a> runbooks, or our <a href="/services/shopify-migration-agency" className={link}>Shopify migration service</a>.
+        Most migrations, WooCommerce moves included, take 5 to 8 weeks, and headless or heavy custom work 8 to 14 weeks. We quote a fixed price per phase in writing after a short scoping call, and build a demo on your own product data before you sign. Read our <a href="/replatforming" className={link}>ecommerce replatforming guides</a> (our ecommerce migration services hub for every source platform), the <a href="/replatforming/woocommerce-to-shopify" className={link}>WooCommerce to Shopify</a> and <a href="/replatforming/salesforce-commerce-cloud-to-shopify-plus" className={link}>Salesforce Commerce Cloud to Shopify Plus</a> runbooks, or our <a href="/services/shopify-migration-agency" className={link}>Shopify migration service</a>.
       </p>
 
       <div className="rounded-2xl border border-gray-200 bg-gray-50 p-6 mb-8 not-prose">

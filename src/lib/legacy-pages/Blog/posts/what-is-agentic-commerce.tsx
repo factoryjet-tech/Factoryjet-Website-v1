@@ -9,18 +9,18 @@ const URL = `https://factoryjet.com/blog/${SLUG}`;
 const FAQS: FAQItem[] = [
   {
     q: 'What is agentic commerce?',
-    a: 'Agentic commerce is online shopping where an AI agent does the work on a shopper’s behalf. The shopper describes what they need, and the agent searches, compares options, picks one, and completes the purchase using payment credentials the shopper already approved. The buyer is still a person. The thing doing the clicking is software.',
+    a: 'Agentic commerce is online shopping in which an AI agent searches, compares and buys on a shopper’s behalf. The shopper describes what they need, and the agent searches, compares options, picks one, and completes the purchase using payment credentials the shopper already approved. The buyer is still a person. The thing doing the clicking is software.',
   },
   {
     q: 'What is an example of agentic commerce?',
-    a: 'The clearest live example is Instant Checkout in ChatGPT. Stripe and OpenAI launched it in September 2025, starting with US Etsy sellers and extending to Shopify merchants including Glossier, Vuori, Spanx and SKIMS. A shopper asks ChatGPT for a product, a Buy button appears in the conversation, and the order is placed without the shopper ever landing on the store.',
+    a: 'The best-known example is Instant Checkout in ChatGPT. OpenAI and Stripe launched it on 29 September 2025 for US shoppers buying from US Etsy sellers, and named Shopify merchants Glossier, SKIMS, Spanx and Vuori as coming next. A shopper asks for a product, a Buy button appears in the chat, and the order is placed without visiting the store. Shopify’s Agentic Storefronts channel now sends merchants’ products to ChatGPT, Microsoft Copilot and Google AI Mode.',
   },
   {
     q: 'Is agentic commerce the future?',
     a: 'It is one real future among several, and the honest answer is that it is early. The plumbing is being built quickly by Stripe, OpenAI, Google, Mastercard, Visa and Shopify, which is a strong signal. Adoption by ordinary shoppers is still small compared with normal ecommerce. Treat it as a channel worth preparing for now, not as a replacement for the storefront you already have.',
   },
   {
-    q: 'What is the difference between ecommerce and agentic commerce?',
+    q: 'How does agentic commerce differ from traditional ecommerce?',
     a: 'In traditional ecommerce a human browses your site, reads your pages, and clicks Buy. In agentic commerce an AI agent reads your structured data, compares you against alternatives, and clicks Buy. The transaction is the same. The audience for your merchandising is not. One is designed to persuade a person, the other has to satisfy a machine that never sees your hero image.',
   },
   {
@@ -41,15 +41,15 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'What is AP2 and how is it different from ACP?',
-    a: 'AP2 is the Agent Payments Protocol, announced by Google in September 2025 with more than 60 partner organisations including PayPal, Mastercard, American Express, Adyen, Etsy and Salesforce. Where ACP focuses on the checkout handshake between an agent and a merchant, AP2 focuses on proving authority: it uses cryptographically signed Mandates so a merchant can verify that a shopper really did authorise this agent to make this purchase.',
+    a: 'AP2 is the Agent Payments Protocol, announced by Google in September 2025 with more than 60 partner organisations including PayPal, Mastercard, American Express, Adyen, Etsy and Salesforce. Where ACP focuses on the checkout handshake between an agent and a merchant, AP2 focuses on proving authority: it uses cryptographically signed Mandates so a merchant can verify that a shopper did authorise this agent to make this purchase.',
   },
   {
     q: 'Who is the merchant of record in an agentic purchase?',
     a: 'Under the Agentic Commerce Protocol the business stays the merchant of record. Stripe is explicit about this: the merchant keeps control over which products can be sold, how they are presented, how transactions are processed and how orders are fulfilled. The agent introduces the buyer, it does not take over the sale.',
   },
   {
-    q: 'How does an AI agent pay without seeing my card number?',
-    a: 'Through tokenization. Stripe uses a Shared Payment Token that carries permission to charge without exposing the underlying card. Mastercard uses what it calls Agentic Tokens, which bind a credential to a specific agent and a specific consent policy. In both cases the agent handles a scoped token, never the raw card details.',
+    q: 'How are agentic payments different from card-on-file payments?',
+    a: 'With card-on-file, a store saves your card and charges it when you buy on its own site. With agentic payments, the AI agent never sees the card number: it holds a scoped token. Stripe issues a Shared Payment Token that lets an app like ChatGPT start a payment. Mastercard’s Agentic Tokens build on the same tokenization behind card-on-file and contactless. Visa Intelligent Commerce pairs tokenized credentials with purchase instructions the shopper approved.',
   },
   {
     q: 'Can an AI agent buy something without asking me first?',
@@ -64,8 +64,8 @@ const FAQS: FAQItem[] = [
     a: 'It will change their job, not delete them. Product pages become the canonical record that agents parse and that shoppers land on when they want to verify a recommendation. The pages that suffer are the thin ones with a title, three bullet points and no specifications, because there is nothing there for an agent to evaluate.',
   },
   {
-    q: 'How do I make my store agent-ready?',
-    a: 'Start with clean structured data on every product, complete and current specifications, an accurate product feed, plainly stated shipping and returns policies in text a machine can read, real-time inventory accuracy, and a checkout your payment provider can expose to agents. If you are on Stripe already, enabling agentic payments can be a very small change on the payments side. The data work is the bigger job.',
+    q: 'How can merchants prepare for agentic commerce?',
+    a: 'Start with clean structured data on every product, complete and current specifications, an accurate product feed, plainly stated shipping and returns policies in text a machine can read, real-time inventory accuracy, and a checkout your payment provider can expose to agents. If you are on Stripe already, Stripe says agentic payments can be enabled by updating as little as one line of code. The data work is the bigger job.',
   },
   {
     q: 'What product data do AI agents actually need?',
@@ -89,11 +89,11 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'How do I track sales that came from an AI agent?',
-    a: 'Watch three things. First, referral traffic from AI assistant domains in your analytics. Second, orders arriving through agentic checkout surfaces, which your payment provider can usually flag. Third, direct and branded search lift, because agents often recommend you and the shopper then arrives by typing your name. Attribution is genuinely messy right now and anyone claiming perfect measurement is overselling.',
+    a: 'Watch three things. First, referral traffic from AI assistant domains in your analytics. Second, orders arriving through agentic checkout surfaces, which your payment provider can usually flag. Third, direct and branded search lift, because agents often recommend you and the shopper then arrives by typing your name. Attribution is messy right now and anyone claiming perfect measurement is overselling.',
   },
   {
     q: 'Is agentic commerce only for big brands?',
-    a: 'No, and the early evidence points the other way. Instant Checkout launched with Etsy sellers, who are mostly very small businesses. The advantage goes to whoever has the cleanest, most complete data, and a focused catalogue is far easier to get right than a sprawling one.',
+    a: 'No, and the early evidence points the other way. Instant Checkout launched with US Etsy sellers, not with the biggest chain stores. The advantage goes to whoever has the cleanest, most complete data, and a focused catalogue is far easier to get right than a sprawling one.',
   },
   {
     q: 'Do AI agents see my paid ads?',
@@ -104,16 +104,16 @@ const FAQS: FAQItem[] = [
     a: 'Conversational commerce means shopping through a chat interface, usually with a human or a scripted bot helping. Agentic commerce means the software takes actions on its own: it can search, decide and transact. Chat is the interface in both. Autonomy is what makes it agentic.',
   },
   {
-    q: 'What is the difference between agentic AI and agentic commerce?',
+    q: 'Agentic commerce vs agentic AI: what is the difference?',
     a: 'Agentic AI is the general capability of software that plans and acts toward a goal. Agentic commerce is that capability applied to buying and selling. If you want the underlying concept first, our guide to what agentic AI is covers the foundations, and this piece stays on the commerce side.',
   },
   {
     q: 'Which AI assistants can actually complete a purchase today?',
-    a: 'ChatGPT is the most developed through Instant Checkout. Perplexity has shopping flows with buy actions. Amazon runs agent-assisted buying inside its own app and site. Microsoft Copilot has been building merchant shopping experiences. Most other assistants still stop at recommending and handing the shopper a link.',
+    a: 'ChatGPT has had Instant Checkout since 29 September 2025, and Shopify says its Agentic Storefronts channel reaches ChatGPT, Microsoft Copilot, Google AI Mode and Gemini, and Meta AI. Perplexity has shopping flows with buy actions. Amazon runs agent-assisted buying inside its own app and site. Microsoft Copilot has been building merchant shopping experiences. Most other assistants still stop at recommending and handing the shopper a link.',
   },
   {
     q: 'Is agentic commerce safe for shoppers?',
-    a: 'Safer than handing an agent your raw card details, which is precisely what the tokenized approaches are designed to avoid. The genuine open questions are accountability and consent: who is liable when an agent buys the wrong item, and how a merchant proves the shopper really authorised it. AP2 exists specifically to create a signed, non-repudiable record of that authorisation.',
+    a: 'Safer than handing an agent your raw card details, which is precisely what the tokenized approaches are designed to avoid. The open questions are accountability and consent: who is liable when an agent buys the wrong item, and how a merchant proves the shopper authorised it. AP2 exists specifically to create a signed, non-repudiable record of that authorisation.',
   },
   {
     q: 'Does agentic commerce change how I write product descriptions?',
@@ -121,7 +121,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'Should I build my own shopping agent?',
-    a: 'Most stores should not, at least not first. The higher-return work is making your existing catalogue readable by the agents shoppers already use. A custom agent makes sense when you have a genuinely complex configuration or specification problem where guided selection is a real part of the buying experience.',
+    a: 'Most stores should not, at least not first. The higher-return work is making your existing catalogue readable by the agents shoppers already use. A custom agent makes sense when you have a complex configuration or specification problem where guided selection is a real part of the buying experience.',
   },
   {
     q: 'How long until agentic commerce matters for a small store?',
@@ -150,7 +150,7 @@ const JSON_LD = [
     '@context': 'https://schema.org',
     '@type': 'WebPage',
     '@id': URL,
-    name: 'What Is Agentic Commerce? A Plain-English Guide (2027)',
+    name: 'What Is Agentic Commerce? Definition and Real Examples (2027)',
     description:
       'Agentic commerce is online shopping where an AI agent searches, compares and buys on a shopper’s behalf. Here is what it means, real examples, the companies building it, and how to make a store agent-ready.',
     url: URL,
@@ -180,8 +180,6 @@ const JSON_LD = [
     provider: { '@type': 'Organization', '@id': 'https://factoryjet.com/#organization', name: 'FactoryJet', url: 'https://factoryjet.com' },
     areaServed: [
       { '@type': 'Country', name: 'United States' },
-      { '@type': 'Country', name: 'United Kingdom' },
-      { '@type': 'Country', name: 'India' },
     ],
     url: 'https://factoryjet.com/agentic-commerce',
   },
@@ -192,12 +190,12 @@ const JSON_LD = [
     itemListOrder: 'https://schema.org/ItemListUnordered',
     numberOfItems: 10,
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'OpenAI', description: 'Instant Checkout in ChatGPT, the most developed consumer buying surface for agentic commerce.' },
+      { '@type': 'ListItem', position: 1, name: 'OpenAI', description: 'Instant Checkout in ChatGPT, launched with Stripe on 29 September 2025 on the Agentic Commerce Protocol.' },
       { '@type': 'ListItem', position: 2, name: 'Stripe', description: 'Co-author of the Agentic Commerce Protocol and provider of the Shared Payment Token used to pass credentials to agents.' },
       { '@type': 'ListItem', position: 3, name: 'Google', description: 'Agent Payments Protocol (AP2), an open standard for proving a shopper authorised an agent to buy.' },
       { '@type': 'ListItem', position: 4, name: 'Mastercard', description: 'Agent Pay and Agentic Tokens, extending card tokenization to purchases made by AI agents.' },
-      { '@type': 'ListItem', position: 5, name: 'Visa', description: 'Intelligent Commerce, a programme for issuing agent-usable payment credentials with cardholder-set controls.' },
-      { '@type': 'ListItem', position: 6, name: 'Shopify', description: 'Merchant platform whose catalogue and checkout feed agentic buying surfaces at scale.' },
+      { '@type': 'ListItem', position: 5, name: 'Visa', description: 'Intelligent Commerce, tokenized Visa credentials for agents, tied to consumer-approved purchase instructions.' },
+      { '@type': 'ListItem', position: 6, name: 'Shopify', description: 'Agentic Storefronts sales channel and the Universal Commerce Protocol, co-developed with Google.' },
       { '@type': 'ListItem', position: 7, name: 'Salesforce', description: 'Agentforce Commerce, agent capability built into enterprise commerce and service workflows.' },
       { '@type': 'ListItem', position: 8, name: 'Amazon', description: 'Agent-assisted shopping and buying inside its own storefront and app.' },
       { '@type': 'ListItem', position: 9, name: 'Microsoft', description: 'Copilot shopping experiences and merchant programmes for agent-led discovery.' },
@@ -212,23 +210,26 @@ const JSON_LD = [
 export const post: BlogPost = {
   id: '350',
   slug: SLUG,
-  title: 'What Is Agentic Commerce? A Plain-English Guide (2027)',
+  title: 'What Is Agentic Commerce? Definition and Real Examples (2027)',
   excerpt:
     'Agentic commerce is online shopping where an AI agent searches, compares and buys on your behalf. Here is the plain definition, real examples that already work, the companies building it, the risks nobody has solved yet, and what it takes to make a store agent-ready.',
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Jul 26, 2026',
+  dateModified: 'Dec 6, 2026',
   readTime: '13 min read',
   imageUrl: '/blog-images/what-is-agentic-ai.webp',
   imageAlt: 'A product team reviewing how AI agents discover, compare and buy from an online store',
   meta: {
-    title: 'What Is Agentic Commerce? A Plain-English Guide (2027)',
+    title: 'What Is Agentic Commerce? Definition and Examples | FactoryJet',
     description:
-      'Agentic commerce is online shopping where an AI agent searches, compares and buys for you. Definition, examples, who builds it, risks and how to be agent-ready.',
+      'Agentic commerce definition: online shopping where an AI agent searches, compares and buys for a person. Real examples, the ACP, AP2 and UCP protocols, risks.',
   },
+  quickAnswer:
+    'Agentic commerce is online shopping in which an AI agent searches, compares and buys a product on a person\u2019s behalf, using payment details that person already approved. Real examples: Instant Checkout in ChatGPT, launched by OpenAI and Stripe on 29 September 2025, and Shopify\u2019s Agentic Storefronts channel, which sends store products to ChatGPT, Microsoft Copilot and Google AI Mode.',
   keyTakeaways: [
     'Agentic commerce is online shopping where an AI agent acts on the shopper’s behalf: it searches, compares, chooses and completes the purchase using credentials the shopper already approved.',
-    'It is already live. Stripe and OpenAI launched Instant Checkout in ChatGPT in September 2025, starting with US Etsy sellers and extending to Shopify merchants.',
+    'It is already live. Stripe and OpenAI launched Instant Checkout in ChatGPT on 29 September 2025 for US shoppers buying from US Etsy sellers, and Shopify now runs an Agentic Storefronts sales channel that sends merchants\u2019 products to ChatGPT, Microsoft Copilot and Google AI Mode.',
     'The rails are being standardised fast: Stripe and OpenAI published the Agentic Commerce Protocol under Apache 2.0, and Google published the Agent Payments Protocol (AP2) with more than 60 partners.',
     'The business stays the merchant of record. Agents introduce the buyer, they do not take over the sale, the branding or the fulfilment.',
     'The biggest shift is who reads your store. Agents cannot see your hero image, so complete structured product data beats beautiful design in the comparison step.',
@@ -247,13 +248,14 @@ export const post: BlogPost = {
       <div id="answer-first" className="not-prose bg-fj-cream border-l-4 border-[#F05A28] rounded-2xl p-5 md:p-6 mb-8">
         <p className="font-mono text-xs uppercase tracking-widest text-[#B23E13] mb-2">The short answer</p>
         <p id="agentic-commerce-definition" className="text-lg md:text-xl text-gray-900 leading-relaxed font-semibold">
-          Agentic commerce is online shopping where an AI agent does the work on your behalf. You tell an assistant like
-          ChatGPT what you need, and it searches, compares the options, picks one and completes the purchase using
-          payment credentials you already approved. The buyer is still a person. The thing doing the clicking is software.
+          Agentic commerce is online shopping in which an AI agent searches, compares and buys on a person&apos;s behalf,
+          using payment credentials that person already approved. You tell an assistant like ChatGPT what you need, and
+          it picks a product and completes the purchase. The buyer is still a person. The thing doing the clicking is software.
         </p>
         <p className="text-gray-800 mt-3 leading-relaxed">
-          It is not a hypothetical. Stripe and OpenAI turned it on for real shoppers in September 2025, and Google,
-          Mastercard, Visa, Shopify and Salesforce have all shipped pieces of the plumbing since.
+          Two real examples: OpenAI and Stripe launched Instant Checkout in ChatGPT on 29 September 2025 for US shoppers
+          buying from US Etsy sellers, and Shopify&apos;s Agentic Storefronts sales channel sends merchants&apos; products to
+          ChatGPT, Microsoft Copilot and Google AI Mode. Google, Mastercard and Visa have shipped payment pieces too.
         </p>
       </div>
 
@@ -270,9 +272,9 @@ export const post: BlogPost = {
         <a href="/blog/agentic-ai-vs-ai-agents" className="text-[#B23E13] underline hover:text-[#F05A28]">agentic AI versus AI agents</a>.
       </p>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">What agentic commerce actually is, in plain terms</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">Agentic commerce definition and meaning, in plain terms</h2>
       <p className="mb-4">
-        Break the phrase in half. Commerce is buying and selling. Agentic means software that can plan and take action
+        The agentic commerce meaning is easiest to see if you break the phrase in half. Commerce is buying and selling. Agentic means software that can plan and take action
         toward a goal rather than just answer a question. Put them together and you get software that can be told
         &quot;find me a waterproof jacket that packs down into a carry-on, in navy, that ships before Friday&quot; and then go
         and do it, end to end.
@@ -290,7 +292,7 @@ export const post: BlogPost = {
         assistants are in right now. The moment the software completes the purchase is the moment it becomes agentic.
       </p>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">How an agentic purchase actually happens</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">How does agentic commerce work? The four stages</h2>
       <p className="mb-4">
         There are four stages, and it is worth understanding each because your store touches all of them differently.
       </p>
@@ -307,7 +309,7 @@ export const post: BlogPost = {
       <p className="mb-4">
         <strong>3. Checkout.</strong> The agent requests a checkout from the merchant. Stripe and OpenAI&apos;s Agentic
         Commerce Protocol defines this handshake: the agent passes a secure token rather than raw card details, and the
-        merchant confirms the order. Stripe states the principle bluntly, that customers should be able to securely buy
+        merchant confirms the order. This token step is what people mean by agentic AI payments. Stripe states the principle bluntly, that customers should be able to securely buy
         where they discover while businesses sell through new channels without giving up trust, brand or control.
       </p>
       <p className="mb-4">
@@ -391,7 +393,9 @@ export const post: BlogPost = {
       <p className="mb-4">
         That last row is the one to sit with. In traditional ecommerce a weak product page still gets seen and can still
         convert someone who arrived motivated. In agentic commerce an incomplete product record does not lose the sale,
-        it removes you from the comparison entirely, silently, with no bounce rate to warn you.
+        it removes you from the comparison entirely, silently, with no bounce rate to warn you. For the full side-by-side,
+        read{' '}
+        <a href="/blog/agentic-commerce-vs-traditional-ecommerce" className="text-[#B23E13] underline hover:text-[#F05A28]">agentic commerce vs traditional ecommerce</a>.
       </p>
 
       <div className="bg-orange-50 border border-orange-200 p-5 rounded-2xl my-8 not-prose">
@@ -408,18 +412,23 @@ export const post: BlogPost = {
         </a>
       </div>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">What is an example of agentic commerce?</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">Agentic commerce examples you can see today</h2>
       <p className="mb-4">
-        The cleanest live example is Instant Checkout in ChatGPT. Stripe and OpenAI announced it on 29 September 2025.
+        The best-known example is Instant Checkout in ChatGPT. Stripe and OpenAI announced it on 29 September 2025.
         A shopper in the US asks ChatGPT for something, a supported product appears in the conversation with a Buy
-        button, and the purchase completes inside the chat. It launched with US Etsy sellers and extended to Shopify
-        merchants including Glossier, Vuori, Spanx and SKIMS. Payment runs through a Shared Payment Token so the
+        button, and the purchase completes inside the chat. It launched with US Etsy sellers, and OpenAI named Shopify
+        merchants Glossier, SKIMS, Spanx and Vuori as coming next. Payment runs through a Shared Payment Token so the
         assistant never touches the underlying card.
+      </p>
+      <p className="mb-4">
+        The second example is on the store side. Shopify&apos;s Agentic Storefronts is a sales channel inside the Shopify
+        admin that connects a merchant&apos;s products to AI shopping platforms: ChatGPT, Microsoft Copilot, Google AI Mode
+        and Gemini, and Meta AI. Shopify notes that ChatGPT and Microsoft Copilot require stores to sell to US buyers.
       </p>
       <p className="mb-4">
         A second example, less glamorous and probably more valuable: reordering. A facilities manager tells an assistant
         to restock the same filters as last quarter, matching the part number, from whichever supplier can deliver by
-        the 15th. That is agentic commerce doing something a human genuinely does not want to do, and it is the shape
+        the 15th. That is agentic commerce doing something a human does not want to do, and it is the shape
         most B2B adoption will take.
       </p>
       <p className="mb-4">
@@ -435,30 +444,30 @@ export const post: BlogPost = {
       </p>
       <ol className="list-decimal pl-6 mb-6 space-y-3">
         <li>
-          <strong>OpenAI.</strong> Instant Checkout in ChatGPT is currently the most developed consumer buying surface.
-          It is where the phrase stopped being theoretical.
+          <strong>OpenAI.</strong> Instant Checkout in ChatGPT, launched on 29 September 2025, was the first large
+          consumer buying surface. It is where the phrase stopped being theoretical.
         </li>
         <li>
           <strong>Stripe.</strong> Co-author of the Agentic Commerce Protocol with OpenAI, published under the Apache
           2.0 licence, plus the Shared Payment Token that carries authority to charge without exposing card details.
-          Merchants already on Stripe can enable agentic payments with a very small code change.
+          Stripe says merchants already on Stripe can enable agentic payments by updating as little as one line of code.
         </li>
         <li>
           <strong>Google.</strong> The Agent Payments Protocol, AP2, announced 17 September 2025 with more than 60
-          partner organisations. It solves a different problem to ACP: proving that a shopper genuinely authorised this
+          partner organisations. It solves a different problem to ACP: proving that a shopper authorised this
           agent to make this purchase, using signed Intent and Cart Mandates.
         </li>
         <li>
-          <strong>Mastercard.</strong> Agent Pay, its agentic payments programme, introduces Agentic Tokens that bind a
-          tokenized card credential to a specific agent and a specific consent policy.
+          <strong>Mastercard.</strong> Mastercard agentic payments run through Agent Pay, announced on 29 April 2025,
+          which introduces Agentic Tokens built on the same tokenization behind contactless and card-on-file payments.
         </li>
         <li>
-          <strong>Visa.</strong> Intelligent Commerce takes a comparable route, issuing credentials an agent can use
-          inside limits the cardholder sets.
+          <strong>Visa.</strong> Intelligent Commerce takes a comparable route: tokenized Visa credentials an agent can
+          use, tied to purchase instructions the consumer approved.
         </li>
         <li>
-          <strong>Shopify.</strong> The largest single pool of agent-reachable merchants, which is why it was an early
-          route into Instant Checkout at scale.
+          <strong>Shopify.</strong> Shopify agentic commerce runs through the Agentic Storefronts sales channel and the
+          Universal Commerce Protocol (UCP), which Shopify says it co-developed with Google.
         </li>
         <li>
           <strong>Salesforce.</strong> Agentforce Commerce brings agent capability into enterprise commerce and service
@@ -481,6 +490,60 @@ export const post: BlogPost = {
         Notice how few of these are ecommerce platforms and how many are payment companies. That tells you where the
         hard problem was: not showing products to an agent, but letting an agent pay for them without anyone getting
         defrauded.
+      </p>
+
+      <h2 className="text-2xl font-bold mt-8 mb-4">Agentic commerce protocol specification for small merchants</h2>
+      <p className="mb-4">
+        A small merchant does not need to read the whole specification. The Agentic Commerce Protocol site describes ACP
+        as &quot;an open standard for programmatic commerce flows between buyers, AI agents, and businesses&quot;, published
+        under the Apache 2.0 licence, and says any business or AI platform can implement it. In practice your platform
+        does most of the work. There is no single agentic commerce platform to buy: you use the route your store
+        platform and payment provider already support.
+      </p>
+      <div className="not-prose my-6" style={{ border: '1px solid #E5E5E0', borderRadius: '16px', background: '#FFFFFF', padding: '16px' }}>
+        <p style={{ fontFamily: 'var(--font-geist-mono), monospace', fontSize: '11px', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#B23E13', marginBottom: '10px' }}>
+          Three protocols, one job each
+        </p>
+        <div style={{ overflowX: 'auto', maxWidth: '100%' }}>
+          <table style={{ display: 'table', minWidth: '620px', width: '100%', borderCollapse: 'collapse', fontSize: '14px', lineHeight: 1.5, color: '#1A1A1A' }}>
+            <thead>
+              <tr>
+                <th style={{ padding: '10px 12px', textAlign: 'left', borderBottom: '1px solid #E5E5E0', fontFamily: 'var(--font-geist-mono), monospace', fontSize: '11px', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#B23E13' }}>Protocol</th>
+                <th style={{ padding: '10px 12px', textAlign: 'left', borderBottom: '1px solid #E5E5E0', fontFamily: 'var(--font-geist-mono), monospace', fontSize: '11px', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#B23E13' }}>Who built it</th>
+                <th style={{ padding: '10px 12px', textAlign: 'left', borderBottom: '1px solid #E5E5E0', fontFamily: 'var(--font-geist-mono), monospace', fontSize: '11px', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#B23E13' }}>What it does</th>
+                <th style={{ padding: '10px 12px', textAlign: 'left', borderBottom: '1px solid #E5E5E0', fontFamily: 'var(--font-geist-mono), monospace', fontSize: '11px', letterSpacing: '0.08em', textTransform: 'uppercase', color: '#B23E13' }}>What a small merchant does</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td style={{ padding: '10px 12px', borderBottom: '1px solid #E5E5E0', verticalAlign: 'top' }}><strong>Agentic Commerce Protocol (ACP)</strong></td>
+                <td style={{ padding: '10px 12px', borderBottom: '1px solid #E5E5E0', verticalAlign: 'top' }}>Stripe and OpenAI, Apache 2.0</td>
+                <td style={{ padding: '10px 12px', borderBottom: '1px solid #E5E5E0', verticalAlign: 'top' }}>The checkout handshake between an agent and a business</td>
+                <td style={{ padding: '10px 12px', borderBottom: '1px solid #E5E5E0', verticalAlign: 'top' }}>On Stripe: Stripe says as little as one line of code</td>
+              </tr>
+              <tr>
+                <td style={{ padding: '10px 12px', borderBottom: '1px solid #E5E5E0', verticalAlign: 'top' }}><strong>Universal Commerce Protocol (UCP)</strong></td>
+                <td style={{ padding: '10px 12px', borderBottom: '1px solid #E5E5E0', verticalAlign: 'top' }}>Shopify and Google</td>
+                <td style={{ padding: '10px 12px', borderBottom: '1px solid #E5E5E0', verticalAlign: 'top' }}>A shared standard for agent and store exchanges</td>
+                <td style={{ padding: '10px 12px', borderBottom: '1px solid #E5E5E0', verticalAlign: 'top' }}>On Shopify: turn on the Agentic Storefronts channel in the admin</td>
+              </tr>
+              <tr>
+                <td style={{ padding: '10px 12px', borderBottom: '1px solid #E5E5E0', verticalAlign: 'top' }}><strong>Agent Payments Protocol (AP2)</strong></td>
+                <td style={{ padding: '10px 12px', borderBottom: '1px solid #E5E5E0', verticalAlign: 'top' }}>Google, with more than 60 organizations</td>
+                <td style={{ padding: '10px 12px', borderBottom: '1px solid #E5E5E0', verticalAlign: 'top' }}>Signed Intent and Cart Mandates that prove the shopper said yes</td>
+                <td style={{ padding: '10px 12px', borderBottom: '1px solid #E5E5E0', verticalAlign: 'top' }}>Ask your payment provider when it supports AP2</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p className="mb-4">
+        Under ACP the business stays the merchant of record and keeps its customer relationship. If you want help
+        choosing a route, our{' '}
+        <a href="/agentic-commerce" className="text-[#B23E13] underline hover:text-[#F05A28]">agentic commerce guide</a>{' '}
+        compares ACP, UCP and AP2 in more depth, and{' '}
+        <a href="/agentic-commerce-for-brands" className="text-[#B23E13] underline hover:text-[#F05A28]">agentic commerce for brands</a>{' '}
+        sets out what to do first.
       </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">What are the 4 types of ecommerce, and where does agentic fit?</h2>
@@ -553,7 +616,7 @@ export const post: BlogPost = {
         search. There is no wasted effort here.
       </p>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">How to make your store agent-ready</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">Agentic commerce optimization: how to make your store agent-ready</h2>
       <p className="mb-4">
         In rough order of return. None of it is exciting, all of it compounds.
       </p>
@@ -571,7 +634,7 @@ export const post: BlogPost = {
           matching what your feed says. Contradictions between the two are worse than a gap.
         </li>
         <li>
-          <strong>Keep the feed genuinely live.</strong> Availability and delivery timeframes need to be current, not
+          <strong>Keep the feed live.</strong> Availability and delivery timeframes need to be current, not
           nightly-ish. Accuracy is a ranking signal now, not just a customer service nicety.
         </li>
         <li>
@@ -588,7 +651,8 @@ export const post: BlogPost = {
         </li>
         <li>
           <strong>Enable agentic payments with your provider.</strong> If you are on Stripe this is a small change. If
-          you are elsewhere, ask your provider directly what their ACP or AP2 path looks like and when.
+          you are on Shopify, the Agentic Storefronts channel is the route. Elsewhere, ask your provider directly what
+          their ACP, UCP or AP2 path looks like and when.
         </li>
         <li>
           <strong>Instrument the measurement.</strong> Tag assistant referrals, watch branded search, and ask your
@@ -596,7 +660,7 @@ export const post: BlogPost = {
         </li>
         <li>
           <strong>Fix your top sellers first.</strong> Do not attempt the whole catalogue. Take the products that
-          generate most of your revenue, get them genuinely complete, then work down.
+          generate most of your revenue, get them complete, then work down.
         </li>
       </ol>
       <p className="mb-4">
@@ -605,9 +669,7 @@ export const post: BlogPost = {
         <a href="/services/ecommerce-development" className="text-[#B23E13] underline hover:text-[#F05A28]">ecommerce development</a>{' '}
         work increasingly starts with a data audit for exactly this reason, and{' '}
         <a href="/commerceflo" className="text-[#B23E13] underline hover:text-[#F05A28]">Commerceflo by FactoryJet</a>{' '}
-        is the AI operator we built to keep catalogue, feed and content accuracy from drifting once it is fixed. UK
-        merchants get the same audit and build process through our{' '}
-        <a href="/uk/ecommerce-development" className="text-[#B23E13] underline hover:text-[#F05A28]">UK ecommerce development service</a>.
+        is the AI operator we built to keep catalogue, feed and content accuracy from drifting once it is fixed.
       </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">The one-paragraph version</h2>
@@ -658,7 +720,25 @@ export const post: BlogPost = {
           <a href="https://www.agenticcommerce.dev/" className="text-[#B23E13] underline" target="_blank" rel="noopener noreferrer">
             Agentic Commerce Protocol specification site
           </a>
-          : the open standard itself, its scope and how merchants implement it.
+          : the open standard itself, Apache 2.0, and the merchant of record line (read 6 December 2026).
+        </li>
+        <li>
+          <a href="https://openai.com/index/buy-it-in-chatgpt/" className="text-[#B23E13] underline" target="_blank" rel="noopener noreferrer">
+            OpenAI, &quot;Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol&quot; (29 September 2025)
+          </a>
+          : US Etsy sellers first, Shopify merchants named as coming soon, one line of code for Stripe merchants.
+        </li>
+        <li>
+          <a href="https://www.shopify.com/blog/how-agentic-commerce-works" className="text-[#B23E13] underline" target="_blank" rel="noopener noreferrer">
+            Shopify, &quot;Agentic Commerce on Shopify: How It Works&quot; (updated 30 November 2026)
+          </a>
+          : Agentic Storefronts channels, the US buyer requirement, and UCP co-developed with Google.
+        </li>
+        <li>
+          <a href="https://newsroom.mastercard.com/news/press/2025/april/mastercard-unveils-agent-pay-pioneering-agentic-payments-technology-to-power-commerce-in-the-age-of-ai" className="text-[#B23E13] underline" target="_blank" rel="noopener noreferrer">
+            Mastercard, &quot;Mastercard unveils Agent Pay&quot; (29 April 2025)
+          </a>
+          : Agent Pay and Agentic Tokens.
         </li>
       </ul>
 
