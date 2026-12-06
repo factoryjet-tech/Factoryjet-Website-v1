@@ -200,8 +200,10 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({
               </Link>
             );
           })()}
-          {/* Tablet and desktop keep the form in the hero; hidden on phones in VisualQA.css. */}
-          <div className="blog-hero-lead">
+          {/* Tablet and desktop keep the form in the hero; hidden on phones in VisualQA.css.
+              id: in-post links use #blog-lead-form-top on tablet and desktop, because the
+              #blog-lead-form copy below is display:none from 768px up. */}
+          <div className="blog-hero-lead" id="blog-lead-form-top" style={{ scrollMarginTop: 96 }}>
             <BlogLeadCapture slug={post.slug} offer={leadOffer} />
           </div>
         </div>

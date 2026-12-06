@@ -227,7 +227,8 @@ export const post: BlogPost = {
       </p>
       <p className={P}>
         This is usually the point where a business brings in help, because the agent now has to work inside your own systems, with approval steps, guardrails and testing on your real data. If you would rather hand this part over, FactoryJet builds a demo on your own sample files before you sign and puts a fixed price for each phase in writing.{' '}
-        <a href="#blog-lead-form" className={LINK}>Name the task in our assessment form</a> and we will tell you whether an agent can do it or whether a tool you can buy already does.
+        <a href="#blog-lead-form" className={`${LINK} blog-form-link-phone`}>Name the task in our assessment form</a>
+        <a href="#blog-lead-form-top" className={`${LINK} blog-form-link-wide`}>Name the task in our assessment form</a> and we will tell you whether an agent can do it or whether a tool you can buy already does.
       </p>
 
       <h3 className={H3}>7. Add approval steps and guardrails</h3>
