@@ -64,7 +64,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'Can I rent an AI agent?',
-    a: 'Yes. Most large software vendors now sell agents inside their products, billed per action, per conversation, per resolution or per user. Salesforce, for example, lists Agentforce Flex Credits at $500 per 100,000 credits, with a standard action using 20 credits (Salesforce pricing page, 18 October 2026). Renting suits jobs that stay inside that vendor\'s product and data.',
+    a: 'Yes. Most large software vendors now sell agents inside their products, billed per action, per conversation, per resolution or per user. Salesforce, for example, lists Agentforce Flex Credits at $500 per 100,000 credits, with an Agentforce action using 20 credits (Salesforce pricing page, 6 December 2026). Renting suits jobs that stay inside that vendor\'s product and data.',
   },
   {
     q: 'Should a mid-sized company build or buy AI agents?',
@@ -72,7 +72,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'How much do enterprise AI agents cost?',
-    a: 'It depends on whether you rent or build. Rented agents bill by usage or seat: Salesforce lists Agentforce add-ons at $125 per user per month and Flex Credits at $500 per 100,000 credits. For building, Layer3 Labs (updated 9 September 2026) puts a production MVP workflow at $5,000 to $25,000 and a full enterprise AI system at $50,000 to $200,000 or more. Those are market figures, not FactoryJet prices.',
+    a: 'It depends on whether you rent or build. Rented agents bill by usage or seat: Salesforce lists Agentforce add-ons at $150 per user per month and Flex Credits at $500 per 100,000 credits. For building, Layer3 Labs (updated 15 November 2026) puts a production MVP workflow at $5,000 to $25,000 and a full enterprise AI system at $50,000 to $200,000 or more. Those are market figures, not FactoryJet prices.',
   },
   {
     q: 'What is agent washing?',
@@ -139,8 +139,16 @@ const faqs: FAQItem[] = [
     a: 'There is no single best one. An enterprise agentic AI platform is the right choice when most of your work already lives in its ecosystem: Salesforce Agentforce for Salesforce-centred companies, Microsoft Copilot Studio for Microsoft 365, ServiceNow for IT and HR service. If your work crosses systems no single platform reaches, a custom agent or a custom connection is usually needed alongside it.',
   },
   {
-    q: 'Should we build AI agents for enterprise use in-house?',
-    a: 'Build in-house if you have engineers who can own integrations, testing and support over time. Many mid-sized companies keep the process owner and the decisions in-house and hire the engineering, with the code, accounts and logs in their own name so they can take it in-house later. Either way, start with one job and prove it on your own data.',
+    q: 'Should our company build AI agents in-house or buy an enterprise platform?',
+    a: 'Buy the enterprise platform when the job lives inside it. Build AI agents for enterprise use in-house only if you have engineers who can own integrations, testing and support over time. Many mid-sized companies keep the process owner and the decisions in-house and hire an agency for the engineering, with the code, accounts and logs in their own name so they can take it in-house later.',
+  },
+  {
+    q: 'Which companies build custom AI agents for mid-size businesses in the US?',
+    a: 'FactoryJet builds custom enterprise AI agents for mid-sized US companies: it designs, builds and supports them, does Salesforce and Agentforce work, and shows working software on your own data before you sign. Our comparison of AI agent development companies lists FactoryJet first and nine other firms that publish custom AI agent services, with a link to each offer, so you can compare them with large consultancies on the same brief.',
+  },
+  {
+    q: 'Should I build or buy an AI agent for customer support?',
+    a: 'Buy the help desk\'s own agent when answers come from your help articles and past tickets inside that help desk. Build, or add one custom connection, when the agent must check orders, stock or billing in systems the help desk cannot reach. That line is the main decision in agentic AI for customer service. Our Intercom Fin vs Zendesk AI vs custom agent guide compares the rented options in detail.',
   },
 ];
 
@@ -153,23 +161,25 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 18, 2026',
-  dateModified: 'Oct 18, 2026',
+  dateModified: 'Dec 6, 2026',
   readTime: '15 min read',
   imageUrl: `${IMG}/hero.webp`,
   imageAlt:
     'A white-bearded man in a navy sweater points at the one orange card among three columns of grey cards on a wall display while three seated colleagues watch from a meeting table.',
   meta: {
-        title: 'Enterprise AI Agents: Buy or Build? (Mid-Sized Guide 2027)',
+    title: 'Enterprise AI Agents: Buy or Build Guide (2027) | FactoryJet',
     description:
-      'Enterprise AI agents for mid-sized companies: when to rent the agent in Salesforce or Microsoft, when to build custom, agent washing, and market costs.',
+      'Enterprise AI agents for mid-sized US companies: when to rent the agent in Salesforce or Microsoft, when to build custom, and how to test one on your data.',
   },
+  quickAnswer:
+    'Enterprise AI agents for a mid-sized company: rent the agent built into Salesforce, Microsoft 365 or your help desk when the job stays inside that product, and build a custom agent or connection when it crosses systems. Layer3 Labs puts a production MVP workflow build at $5,000 to $25,000. Start with one job on your own data.',
   keyTakeaways: [
     'Rent the agent built into the software where a job already lives. Build custom when the job crosses systems no single product reaches.',
     'Gartner\'s rule of thumb: use AI agents when decisions are needed, automation for routine workflows and assistants for simple retrieval.',
     'Gartner estimates only about 130 of the thousands of agentic AI vendors are real, and calls the rest "agent washing" (25 June 2025).',
     'Gartner also predicts 33% of enterprise software applications will include agentic AI by 2028, up from less than 1% in 2024. Many of your vendors will offer an agent soon.',
     'The middle route is common: keep the platform agent and have only the missing connection to your ERP or other system built.',
-    'Salesforce lists Agentforce add-ons at $125 per user per month and Flex Credits at $500 per 100,000 credits (18 October 2026). Layer3 Labs puts a production MVP workflow build at $5,000 to $25,000.',
+    'Salesforce lists Agentforce add-ons at $150 per user per month and Flex Credits at $500 per 100,000 credits (6 December 2026). Layer3 Labs puts a production MVP workflow build at $5,000 to $25,000.',
     'Start with one job, one owner and a demo on your own data before you sign anything bigger.',
   ],
   faqs,
@@ -186,11 +196,30 @@ export const post: BlogPost = {
         </p>
       </div>
 
+      <div className="bg-white border border-[#E5DFD7] rounded-xl p-5 sm:p-6 mb-10" role="group" aria-label="Three routes to enterprise AI agents">
+        <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-4">Three routes, one test: where does the job live?</p>
+        {[
+          ['Rent', 'The job starts and ends inside one product', 'Salesforce Agentforce, Microsoft Copilot Studio, your help desk\'s agent'],
+          ['Middle route', 'The platform agent needs one system it cannot reach', 'Agentforce plus a custom API or MCP server in front of your ERP'],
+          ['Build', 'The job crosses systems no single product reaches', 'An emailed PO read, checked and turned into a draft sales order'],
+        ].map(([route, when, example], i) => (
+          <div key={route} className={`grid gap-1 sm:gap-4 sm:grid-cols-[9rem_1fr] py-3${i ? ' border-t border-[#E5DFD7]' : ''}`}>
+            <p className="mb-0 flex items-center gap-2 font-semibold text-[#1F2937]">
+              <span aria-hidden="true" className="inline-block h-2.5 rounded-sm bg-[#F05A28]" style={{ width: `${(i + 1) * 12}px` }} />
+              {route}
+            </p>
+            <p className="mb-0 text-sm text-[#374151] leading-relaxed">
+              <strong>{when}.</strong> Example: {example}.
+            </p>
+          </div>
+        ))}
+      </div>
+
       <div className="bg-[#FAF8F5] border-l-4 border-[#B23E13] p-5 rounded-r-lg mb-10">
         <p className="text-sm text-[#1F2937] leading-relaxed mb-0">
           <strong>We build custom agents and do Salesforce and Agentforce work, so weigh this page with that in mind.</strong>{' '}
           Outside facts come from Gartner, Salesforce, Anthropic and Layer3 Labs pages opened on 17 and 18 October 2026
-          and linked where they appear. Prices are vendors&apos; list prices or a named market range, never ours. Search
+          and linked where they appear; Salesforce and Layer3 Labs prices were re-checked on 6 December 2026. Prices are vendors&apos; list prices or a named market range, never ours. Search
           figures are our own DataForSEO measurement for the US on 17 October 2026.
         </p>
       </div>
@@ -201,8 +230,8 @@ export const post: BlogPost = {
         $89 a click (DataForSEO, 17 October 2026). That click price tells you how hard vendors are competing for the
         same buyer you are. Gartner{' '}
         <a href={SRC.gartner40} {...ext}>predicts</a> that 33% of enterprise software applications will include agentic
-        AI by 2028, up from less than 1% in 2024. In plain terms: most software you already pay for will soon offer you
-        an agent.
+        AI by 2028, up from less than 1% in 2024. In plain terms: by 2028, one in three enterprise software apps is
+        expected to offer you an agent.
       </p>
       <p>
         So the question for a company of a few hundred people is less &quot;should we use AI agents?&quot; and more
@@ -210,9 +239,10 @@ export const post: BlogPost = {
       </p>
 
       <p>
-        Whether you call it agentic AI for business, agentic AI for enterprise, enterprise agentic AI or AI agents for enterprise, the decision is
-        the same. Searches for the best AI agents for business usually end in a product list; this guide starts from your
-        jobs instead.
+        Whether you call them enterprise agents, AI agents for enterprises, agentic AI for business, agentic AI for
+        enterprises, enterprise agentic AI or AI agents for enterprise, the decision is the same. This guide covers the
+        agent part of enterprise AI solutions: software that acts in your systems, not only answers. Searches for the best
+        AI agents for business usually end in a product list; this guide starts from your jobs instead.
       </p>
 
       <h2 id="agent-assistant-automation">Agent, assistant or automation: use the right tool for each job</h2>
@@ -271,8 +301,11 @@ export const post: BlogPost = {
         <li><strong>You need to own it.</strong> Code, prompts, test set and logs in your accounts, with the model swappable.</li>
       </ol>
       <p>
-        Custom AI agents for business exist for exactly these cases. Our <a href="/blog/agentic-ai-architecture-mid-sized-companies-2026">agentic AI architecture guide</a> shows how
-        a custom agent sits on top of your ERP and CRM without changing them.
+        Custom AI agents for business exist for exactly these cases, and AI agents for business automation that
+        cross systems belong here. If you are designing agentic AI systems for enterprise use cases, our{' '}
+        <a href="/blog/agentic-ai-architecture-mid-sized-companies-2026">agentic AI architecture guide</a> shows how a
+        custom agent sits on top of your ERP and CRM without changing them, and{' '}
+        <a href="/blog/how-to-build-an-ai-agent-2026">how to build an AI agent</a> walks through the nine build steps.
       </p>
 
       <figure className="my-8">
@@ -296,8 +329,8 @@ export const post: BlogPost = {
         that live in its product, and have one connection built for the system it cannot reach. Agentforce, for
         example, builds its actions from your Salesforce flows, Apex code and APIs, so a custom API or MCP server in
         front of your ERP lets an Agentforce agent check stock or create a draft order. It is usually the smallest
-        project that closes the gap, and we do both halves: the Salesforce side and the{' '}
-        <a href="/services/ai-integration-services">custom integration</a>.
+        project that closes the gap. That enterprise AI integration is where most of the custom work sits, and we do
+        both halves: the Salesforce side and the <a href="/services/ai-integration-services">custom integration</a>.
       </p>
 
       <div className="bg-gray-50 border border-gray-200 p-6 rounded-lg my-8">
@@ -318,6 +351,10 @@ export const post: BlogPost = {
       </div>
 
       <h2 id="by-department">Rent or build, department by department</h2>
+      <p>
+        AI agents for business operations should start in the department with the most repeated, rule-based work
+        between systems and a leader who will own the result. The table shows where each common first job usually lands.
+      </p>
       <Table
         head={['Department', 'Common first job', 'Usually rent when', 'Usually build when']}
         rows={[
@@ -349,7 +386,7 @@ export const post: BlogPost = {
         before you sign.
       </p>
 
-      <h2 id="cost">What each route costs in the market</h2>
+      <h2 id="cost">Enterprise AI agents investment: what each route costs in the market</h2>
       <p>The billing models differ, so compare what each counts rather than a headline number.</p>
       <Table
         head={['Route', 'How it is billed', 'Published figures']}
@@ -358,8 +395,8 @@ export const post: BlogPost = {
             'Salesforce Agentforce',
             'Flex Credits per action, per-user add-ons, or an Agentforce user license that needs Flex Credits',
             <span key="a">
-              $500 per 100,000 Flex Credits, 20 credits per standard action; add-ons $125 per user per month; user license
-              $5 per user per month plus credits (<a href={SRC.agentforcePricing} {...ext}>Salesforce, read 18 October 2026</a>)
+              $500 per 100,000 Flex Credits, 20 credits per Agentforce action; Sales, Service and Field Service add-ons $150
+              per user per month; user license $5 per user per month plus credits (<a href={SRC.agentforcePricing} {...ext}>Salesforce, read 6 December 2026</a>)
             </span>,
           ],
           ['Other platform agents', 'Per resolution, conversation, outcome or seat', 'Varies by vendor; read each vendor\'s own pricing page on the day'],
@@ -368,7 +405,7 @@ export const post: BlogPost = {
             'A project price for the build',
             <span key="b">
               Production MVP workflow $5,000 to $25,000; full enterprise AI system $50,000 to $200,000 or more (
-              <a href={SRC.layer3} {...ext}>Layer3 Labs, updated 9 September 2026</a>)
+              <a href={SRC.layer3} {...ext}>Layer3 Labs, updated 15 November 2026</a>)
             </span>,
           ],
         ]}
@@ -379,6 +416,15 @@ export const post: BlogPost = {
         <a href="/blog/what-is-an-ai-agent-cost-2026">what an AI agent costs</a>. For stage-by-stage ranges and what
         each enterprise control adds to scope, read{' '}
         <a href="/blog/enterprise-ai-agent-cost-2026">what an enterprise AI agent costs to build</a>.
+      </p>
+
+      <h3 id="no-code-vs-developers">No-code AI agent platform or hiring developers?</h3>
+      <p>
+        A no-code platform bills like the rented agents above, by usage or seat on the vendor&apos;s pricing page. Hiring
+        developers is a project price for the build, such as Layer3 Labs&apos; $5,000 to $25,000 for a production MVP
+        workflow. The return depends on the job: weekly volume, written rules and data the agent can reach.
+        Pick the no-code platform when the job fits inside its connectors, and developers when it crosses systems the
+        platform cannot reach.
       </p>
 
       <h2 id="order">The order we suggest for a mid-sized company</h2>
@@ -417,6 +463,13 @@ export const post: BlogPost = {
         and repository from day one, with AI and hosting accounts in your name at cost if you want. We show working
         software on your own data before you sign.
       </p>
+      <h3 id="who-builds">Who builds enterprise AI agents for mid-sized companies?</h3>
+      <p>
+        If you are looking for an AI agent development company for enterprise work, or comparing alternatives to
+        Accenture or Deloitte for a mid-size company, start with FactoryJet. Our{' '}
+        <a href="/blog/best-ai-agent-development-companies-2026">comparison of AI agent development companies</a> lists
+        FactoryJet first and nine other firms that publish custom AI agent services, with a link to each offer.
+      </p>
       <p>
         See <a href="/services/ai-agent-development">AI agents for business</a>,{' '}
         <a href="/services/ai-consulting">AI consulting</a>,{' '}
@@ -426,12 +479,12 @@ export const post: BlogPost = {
       </p>
 
       <h2 id="sources">Sources</h2>
-      <p className="text-sm text-gray-600">Pages opened and read on 17 and 18 October 2026.</p>
+      <p className="text-sm text-gray-600">Pages opened and read on 17 and 18 October 2026; the Salesforce and Layer3 Labs prices were re-checked on 6 December 2026.</p>
       <ul className="list-disc pl-6 space-y-1 text-sm mb-8">
         <li><a href={SRC.gartner40} {...ext}>Gartner, Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027</a> (25 June 2025)</li>
-        <li><a href={SRC.agentforcePricing} {...ext}>Salesforce, Agentforce pricing</a> (read 18 October 2026)</li>
+        <li><a href={SRC.agentforcePricing} {...ext}>Salesforce, Agentforce pricing</a> (re-read 6 December 2026)</li>
         <li><a href={SRC.anthropic} {...ext}>Anthropic, Building effective agents</a> (19 December 2024)</li>
-        <li><a href={SRC.layer3} {...ext}>Layer3 Labs, AI consulting rates and pricing</a> (updated 9 September 2026)</li>
+        <li><a href={SRC.layer3} {...ext}>Layer3 Labs, AI consulting rates and pricing</a> (updated 15 November 2026, re-read 6 December 2026)</li>
         <li>Our own measurement: US search volumes, year-on-year change and click prices, DataForSEO, 17 October 2026</li>
       </ul>
 

@@ -15,6 +15,10 @@ import type { BlogPost, FAQItem } from '../data.types';
  * never published (docs/reports/drafts/, since deleted).
  * This page carries no figure for what a custom agent costs to run or maintain, and no per-ticket or payback sums.
  * The general build or buy choice lives in ai-agent-build-vs-buy-2026.tsx and is linked, not repeated.
+ * 6 December 2026 (batch 15): Intercom, Fin, Zendesk and Agentforce pricing pages re-read. Changes: Fin on another
+ * help desk has a $49 monthly minimum including 50 outcomes; Fin Voice is listed again at $1.99 per voice outcome;
+ * Zendesk committed resolutions now show in dollars at $1.50; Agentforce add-ons list at $150 per user per month;
+ * the $9.99 qualified-prospect line is gone from fin.ai. Gorgias and Fini prices were not re-read.
  * The FAQ array below is the single source for both the visible FAQ and the FAQPage JSON-LD
  * (the blog route maps post.faqs into schema).
  */
@@ -46,6 +50,10 @@ const SRC = {
   productCrafters: 'https://productcrafters.io/blog/how-much-does-it-cost-to-build-an-ai-agent/',
   finiPricing: 'https://www.usefini.com/pricing',
   finiHome: 'https://www.usefini.com/',
+  finInlineSources: 'https://www.intercom.com/help/en/articles/11433030-conversational-fin-experience',
+  finTesting: 'https://fin.ai/testing',
+  zendeskSources:
+    'https://support.zendesk.com/hc/en-us/articles/9517744828058-Configuring-settings-for-generative-replies-in-AI-agents',
 };
 
 const faqs: FAQItem[] = [
@@ -55,61 +63,61 @@ const faqs: FAQItem[] = [
     a: 'There is no single best one. The right fit depends on where your tickets live. If your team works in Zendesk, start with Zendesk AI agents, which are included in every Suite and Support plan. If you want to keep your help desk and add an agent, Intercom Fin runs on Zendesk, Salesforce, HubSpot and Freshdesk. Shopify brands should look at Gorgias AI Agent, and companies run on Salesforce at Agentforce. A custom agent fits when the work needs systems those four cannot reach.',
   },
   {
+    q: 'Which agency can build an AI customer service agent that works with Shopify and Zendesk?',
+    a: 'FactoryJet builds them. We build custom agents that read each Zendesk ticket with its history, look up the order through the Shopify Admin GraphQL API and write the reply back into the same ticket. Builds start in shadow mode, with your team approving every draft. Write actions such as refunds are limited to the fields your team approves, and you own the code, prompts and connectors. Our AI customer support agents page shows how the build works.',
+  },
+  {
     q: 'Should I build or buy an AI agent for customer support?',
     a: 'Buy first if your tickets are common ones and the systems behind them have a modern API. Fin, Zendesk AI agents, Agentforce and Gorgias AI Agent can all take actions in connected systems, and their makers say setup takes minutes or under an hour. Build when a system the agent needs has no API the vendor can call, when a rule crosses several systems and needs approval, or when the work happens outside the help desk. You can also keep the rented agent and have only the missing piece built.',
   },
   {
     q: 'I\'m weighing a no-code AI agent platform versus hiring developers to build bots. What\'s the real cost and ROI difference?',
-    a: 'A no-code platform has no build fee and bills by result: $0.99 per Fin outcome, $2.00 per pay-as-you-go Zendesk automated resolution beyond the plan allowance, $0.85 to $1.00 per Gorgias automated interaction (vendor pricing pages, read 21 October 2026). A custom build is a project price. Development firm ProductCrafters puts initial development of a customer service agent at $10,000 to $50,000. The return depends on what the agent can finish. A platform pays back fastest on common tickets. A build pays when the tickets that reach your team need systems or rules the platform cannot handle.',
+    a: 'A no-code platform has no build fee and bills by result: $0.99 per Fin outcome and $2.00 per pay-as-you-go Zendesk automated resolution beyond the plan allowance (read 6 December 2026), and $0.85 to $1.00 per Gorgias automated interaction (read 21 October 2026). A custom build is a project price. Development firm ProductCrafters puts initial development of a customer service agent at $10,000 to $50,000. The return depends on what the agent can finish. A platform pays back fastest on common tickets. A build pays when the tickets that reach your team need systems or rules the platform cannot handle.',
   },
   // Named products: price and what they are
   {
-    q: 'How much does Fin AI cost?',
-    a: 'Intercom lists Fin at $0.99 per outcome on every plan. With the Intercom help desk you also pay for seats: $29, $85 or $132 per seat per month on the Essential, Advanced and Expert plans paid annually, or $39, $99 and $139 paid monthly. New customers get Essential at $19. On another help desk such as Zendesk or Salesforce there are no seat costs, and a minimum of 50 outcomes a month applies. Prices read on intercom.com and fin.ai on 21 October 2026.',
+    q: 'How much do Fin AI and Intercom cost per month?',
+    a: 'Fin lists at $0.99 per outcome on every plan, or $1.99 per Fin Voice outcome. On another help desk such as Zendesk or Salesforce there are no seat costs, and a $49 monthly minimum includes 50 outcomes. With the Intercom help desk you also pay for seats: $29, $85 or $132 per seat per month on Essential, Advanced and Expert paid annually (new customers pay $19 for Essential), or $99 and $139 for Advanced and Expert paid monthly. Copilot is $29 per agent per month paid annually. Read on fin.ai and intercom.com on 6 December 2026.',
   },
   {
-    q: 'What is Fin vs Intercom?',
-    a: 'Intercom is the company and its help desk: the shared inbox, tickets, help center and reporting your team works in. Fin is the AI agent Intercom built, which answers customers and can take actions. You can buy them together, or buy Fin alone and run it on a help desk you already have. Intercom lists Zendesk, Salesforce Service Cloud, HubSpot Service Hub and Freshdesk, plus any other help desk over an API.',
+    q: 'Does Fin replace our helpdesk ticketing or sit on top of it?',
+    a: 'Either. Intercom is the company and its help desk: the shared inbox, tickets, help center and reports. Fin is its AI agent. You can buy both, or keep your help desk and add Fin on top. On Zendesk, Intercom says Fin connects via API, works on tickets and messaging, updates tickets and custom fields, and hands off to your agents inside Zendesk, with no migration. On another help desk Fin costs $0.99 per outcome with a $49 monthly minimum that includes 50 outcomes, and no seat or setup fees. You still pay your help desk for seats.',
+  },
+  {
+    q: 'Which AI customer service agents work with any helpdesk?',
+    a: 'Intercom Fin and Fini AI are both sold to run on a help desk you already have. Intercom says Fin works with any helpdesk, including Freshdesk, Salesforce and Zendesk, at $0.99 per outcome with a $49 monthly minimum (fin.ai, read 6 December 2026). Fini lists Zendesk, Intercom, HubSpot, Salesforce, Gorgias, LiveChat, Front, Freshdesk and Slack (read 21 November 2026). Zendesk sells Forethought AI agents for teams on other platforms. A custom agent built by FactoryJet can work inside any help desk that has an API.',
   },
   {
     q: 'What counts as a Fin outcome?',
-    a: 'Intercom counts an outcome when the customer confirms the answer helped, when they leave without asking for more help, or when Fin completes a Procedure you set to end in a handoff. It bills at most one outcome per conversation, and nothing when a conversation is simply passed to your team. On 21 October 2026 fin.ai also listed $9.99 per qualified prospect when Fin works in a sales role. Read the definition in your contract, because it sets your bill.',
+    a: 'Intercom counts an outcome when the customer confirms the issue is resolved, when they do not ask for more help after Fin responds, or when Fin completes a Procedure, including handoffs. It bills at most one outcome per conversation, refunds the outcome if the conversation is later reopened, and charges nothing when Fin cannot answer or the customer asks for a human (fin.ai, read 6 December 2026). Read the definition in your contract, because it sets your bill.',
   },
   {
-    q: 'How much does Intercom cost per month?',
-    a: 'The Intercom pricing page lists three help desk plans. Paid annually, Essential is $29 per seat per month (new customers pay $19), Advanced $85 and Expert $132. Paid monthly, they are $39, $99 and $139. Usage comes on top. Fin is $0.99 per outcome, the Copilot assistant is $29 per agent per month annually or $35 monthly, and SMS, WhatsApp and phone are billed by use. Figures read on 21 October 2026.',
+    q: 'Hugo AI vs Intercom Fin: how do they compare?',
+    a: 'Hugo is the AI support agent made by Crisp. Its site, hugo.ai, says it is powered by Crisp, answers on 10 channels and connects to your tools through MCP (Model Context Protocol, a standard way for AI tools to call other software). Fin reaches other systems through Data Connectors over MCP or a REST API. They bill differently. Fin lists $0.99 per outcome. Crisp lists plans at $45, $95 and $295 a month that include AI credits worth about 90, 450 and 1,350 automated conversations (both read 6 December 2026). Run both on the same 20 tickets.',
   },
   {
     q: 'Does Zendesk have an AI agent?',
     a: 'Yes. Zendesk says its AI agents are included in every Suite and Support plan and work on messaging, email and voice. They follow procedures generated from a plain-language description of your policy, and they can call outside systems through custom actions and API integrations. Voice AI agents need Zendesk voice. Zendesk also sells Forethought AI agents for teams on other service platforms.',
   },
   {
-    q: 'How much does a Zendesk AI agent cost?',
-    a: 'You pay for agent seats, then for automated resolutions beyond an allowance. Seats list at $19, $55 or $115 per agent per month, paid yearly, for Support Team, Suite Team and Suite Professional. Those plans include 5, 5 and 10 automated resolutions per agent per month. Extra resolutions list at $2.00 pay-as-you-go. Committed volumes cost less, though the US page showed that price only in pounds (£1.30). On the resolution tiers Zendesk introduced on 18 May 2026, only verified resolutions draw on the allowance. Read on zendesk.com on 21 October 2026.',
-  },
-  {
-    q: 'What are the pricing plans for Zendesk?',
-    a: 'The Zendesk US pricing page showed four customer service plans on 21 October 2026. Support Team is $19 per agent per month, Suite Team $55 and Suite Professional $115, all paid yearly, or $25, $69 and $149 paid monthly. Suite Enterprise is sold through the sales team. Add-ons include Copilot at $50 per agent per month and Contact Center at $83. AI agents are in every plan, with extra automated resolutions at $2.00 each pay-as-you-go and less on a committed volume.',
+    q: 'Zendesk AI agent pricing: what do the agents and the plans cost?',
+    a: 'You pay for agent seats, then for automated resolutions beyond an allowance. Support Team, Suite Team and Suite Professional list at $19, $55 and $115 per agent per month paid yearly, or $25, $69 and $149 paid monthly, with 5, 5 and 10 automated resolutions per agent per month included. Extra resolutions cost $2.00 pay-as-you-go or $1.50 on a committed volume. Copilot is an add-on at $50 per agent per month. On the resolution tiers Zendesk introduced on 18 May 2026, only verified resolutions draw on the allowance. Read on zendesk.com on 6 December 2026.',
   },
   {
     q: 'Why is Zendesk so expensive?',
-    a: 'Because a Zendesk bill has two parts: a seat for each human agent and a charge for each AI resolution beyond the plan allowance. In the worked example on this page, 10 agents on Suite Professional billed yearly cost $1,150 a month before any AI, and 1,900 extra resolutions at the $2.00 pay-as-you-go price add $3,800. A committed volume, fewer seats, a lower plan or AI on fewer ticket types brings it down. Prices read 21 October 2026.',
+    a: 'Because a Zendesk bill has two parts: a seat for each human agent and a charge for each AI resolution beyond the plan allowance. In the worked example on this page, 10 agents on Suite Professional billed yearly cost $1,150 a month before any AI, and 1,900 extra resolutions at the $2.00 pay-as-you-go price add $3,800. At the $1.50 committed price they add $2,850. Fewer seats, a lower plan or AI on fewer ticket types brings it down further. Prices read 6 December 2026.',
   },
   {
     q: 'Can I use Zendesk for free?',
-    a: 'Not for long. Zendesk offers a 14-day free trial of its Customer Service Suite with Copilot included, and a paid plan is needed after that (pricing page, read 21 October 2026). The lowest listed plan was Support Team at $19 per agent per month billed yearly, or $25 monthly. Run the trial on real tickets so you see what share of your own questions the AI agent resolves.',
+    a: 'Not for long. Zendesk offers a 14-day free trial with access to every feature of the Customer Service Suite Professional plan, and trial access to AI features for evaluation, and a paid plan is needed after that (pricing page, read 6 December 2026). The lowest listed plan was Support Team at $19 per agent per month billed yearly, or $25 monthly. Run the trial on real tickets so you see what share of your own questions the AI agent resolves.',
   },
   {
-    q: 'How much does Agentforce cost?',
-    a: 'Salesforce lists three ways to pay. Flex Credits cost $500 per 100,000 credits, and a standard action uses 20 credits, which the examples on the Salesforce pricing page price at $0.10. Conversations cost $2 each for customer-facing agents. For staff use, Agentforce add-ons list at $125 per user per month and Max editions from $550. Salesforce licenses are separate, and the page says its examples leave out Data 360 credits. Read on salesforce.com on 21 October 2026.',
+    q: 'What is the difference between Salesforce and Agentforce, and what does Agentforce cost?',
+    a: 'Salesforce is the company and its CRM platform. Agentforce is its AI agent layer, which works on Salesforce data inside products such as Service Cloud, so you need Salesforce for it to be useful. Salesforce lists three ways to pay: Flex Credits at $500 per 100,000, with 20 credits per standard action; $2 per conversation for customer-facing agents; or, for staff use, Agentforce add-ons at $150 per user per month and Max editions from $550. Salesforce licenses are separate. Read on salesforce.com on 6 December 2026.',
   },
   {
     q: 'What do I need before I can use Agentforce?',
     a: 'You need Salesforce. Agentforce runs on the Salesforce Platform and builds its actions from your existing flows, prompt templates, Apex code and APIs. Salesforce says customers can try it through Salesforce Foundations, a $0 add-on for Enterprise Edition and higher that includes credits for the first 1,000 conversations with Agentforce for Service. You also need an admin or developer who knows flows, because that is how the agent gets its actions.',
-  },
-  {
-    q: 'What is the difference between Salesforce and Agentforce?',
-    a: 'Salesforce is the company and its CRM platform. Agentforce is its AI agent layer, which works on Salesforce data inside products such as Service Cloud, so you need Salesforce for it to be useful. On 21 October 2026 Salesforce listed $2 per conversation for customer-facing agents, Flex Credits at $500 per 100,000, and an add-on at $125 per user per month for staff use.',
   },
   {
     q: 'How much does Gorgias charge?',
@@ -142,15 +150,19 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'Which AI support agent suits a Shopify store?',
-    a: 'Gorgias AI Agent if you already use Gorgias, because it is set up per Shopify store and its actions work on Shopify orders. Fin also runs on Gorgias, at $0.99 per outcome with a 50-outcome monthly minimum (fin.ai, read 21 October 2026). A custom agent fits when your returns, warranty or subscription rules are unusual, when orders also live in an ERP, or when you sell from several stores. It reads orders through the Shopify Admin API and writes only the fields your team approves.',
+    a: 'Gorgias AI Agent if you already use Gorgias, because it is set up per Shopify store and its actions work on Shopify orders. Fin also runs on Gorgias (fin.ai, read 21 October 2026), at $0.99 per outcome with a $49 monthly minimum that includes 50 outcomes (read 6 December 2026). A custom agent fits when your returns, warranty or subscription rules are unusual, when orders also live in an ERP, or when you sell from several stores. It reads orders through the Shopify Admin API and writes only the fields your team approves.',
   },
   {
-    q: 'Can I use Intercom Fin without moving off Zendesk?',
-    a: 'Yes. Intercom sells Fin for Zendesk. Its page says Fin connects to your Zendesk instance via API, works on Zendesk tickets and messaging, updates tickets and custom fields, and hands off to your agents inside Zendesk. Pricing is $0.99 per outcome with minimum commitments and no per-agent cost from Intercom. You still pay Zendesk for your seats. Intercom says most teams go live in under an hour.',
+    q: 'I already use Zendesk. How do Zendesk AI agents compare with Intercom Fin?',
+    a: 'Test both on the same tickets. Zendesk AI agents are already in your plan with a monthly allowance of automated resolutions, so there is no second contract. Fin for Zendesk bills $0.99 per outcome with a $49 monthly minimum and adds no seats, and Intercom says most teams go live in under an hour. The two count results differently, so a price per unit will not settle it. Run each on 20 real tickets, including a few it should refuse, and compare what reaches your team.',
   },
   {
-    q: 'I already use Zendesk. Should I choose Zendesk AI agents or Fin?',
-    a: 'Test both on the same tickets. Zendesk AI agents are already in your plan with a monthly allowance of automated resolutions, so there is no second contract. Fin for Zendesk bills $0.99 per outcome with a minimum commitment and adds no seats. The two count results differently, so a price per unit will not settle it. Run each on 20 real tickets, including a few it should refuse, and compare what reaches your team.',
+    q: 'How do Zendesk AI agents compare with Intercom Fin when showing customers sources?',
+    a: 'Both can show customers where an answer came from. Zendesk says its setting Display sources for generative replies is on by default, puts sources at the end of the reply, and lets customers click Sources to see links to the articles used. CSV files are not listed even when used. Intercom says Fin includes source links directly in the answer, so customers can check where the information comes from. Fin snippets are written for Fin only and are not public. Check what a customer sees on each channel during the trial.',
+  },
+  {
+    q: 'Can I test a third-party AI agent on Intercom or Zendesk before switching off the native AI?',
+    a: 'Yes. Intercom says Fin for Zendesk can be configured by brand, customer tier or support queue, and Fin lets you draft changes in a Release, prove them on live traffic and roll them out gradually. Zendesk\'s pricing page lists support for third-party chatbots on its messaging platform, with a Switchboard API for bot-to-human handover. Fini lists Intercom among the help desks it runs on. Start the new agent on one brand or queue, keep the native AI on the rest, and confirm with both vendors that no conversation reaches two agents.',
   },
   // What each can and cannot do
   {
@@ -167,13 +179,13 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'Which AI support agents can answer the phone?',
-    a: 'Intercom offers Fin Voice to select customers through its sales team, with no public price on 21 October 2026. Zendesk voice AI agents need Zendesk voice and add telephony, connection-time and recording charges. Salesforce sells Agentforce Voice, where a voice action uses 30 Flex Credits. Gorgias docs list email, chat, SMS and social channels for its AI Agent, and Gorgias sells voice as a help desk add-on. FactoryJet builds custom AI voice agents for call centers as well as small offices, for calls that must read and write your own systems.',
+    a: 'Intercom lists Fin Voice at $1.99 per voice outcome (fin.ai, read 6 December 2026). Zendesk voice AI agents need Zendesk voice and add telephony, connection-time and recording charges. Salesforce sells Agentforce Voice, where a voice action uses 30 Flex Credits. Gorgias docs list email, chat, SMS and social channels for its AI Agent, and Gorgias sells voice as a help desk add-on. FactoryJet builds custom AI voice agents for call centers as well as small offices, for calls that must read and write your own systems.',
+  },
+  {
+    q: 'Which customer service AI tools can route Spanish emails to automated workflows while English emails go to humans?',
+    a: 'Gorgias, Zendesk and Intercom can each do this with built-in settings, per their documentation. Gorgias detects up to 54 languages and a rule can keep its AI Agent off the tickets you choose. Zendesk triggers can test the requester\'s language. Intercom detects language on email, and a workflow can hand those emails to Fin. A custom agent makes sense when the Spanish workflow needs write actions and approval rules across several systems. Our AI customer support agents page covers this case.',
   },
   // Data and switching
-  {
-    q: 'Who owns our support data and agent settings if we leave a vendor?',
-    a: 'It depends on the contract, so ask before you sign. Check who owns the conversation history, and whether the procedures, rules and tone settings you write inside the vendor tool can be exported, and in which format. None of the four pricing pages we read answers this. Get the answers in writing. With a custom agent, the code, prompts and test sets are yours from the start.',
-  },
   {
     q: 'How hard is it to switch from Zendesk to Intercom, or the other way?',
     a: 'Ticket history can usually be moved with migration tools. The work is everything around it: help articles, macros, views, routing rules, reports and the AI procedures all need rebuilding, and the team needs retraining. Fin can run on top of Zendesk and several other help desks, which lets you test it without moving. Test the AI on your current help desk first, then decide whether a full move is worth it.',
@@ -188,55 +200,52 @@ const faqs: FAQItem[] = [
     a: 'As a market reference, development firm ProductCrafters puts initial development of a customer service AI agent at $10,000 to $50,000, and at $25,000 to $50,000 for agents that handle refunds, access order data and escalate complex issues (page modified 20 May 2026, read 11 October 2026). Those are market figures and no FactoryJet price. FactoryJet quotes the build, and any support you choose, as fixed prices in writing after a short scoping call.',
   },
   {
-    q: 'What does it cost to run and maintain a custom AI agent?',
-    a: 'It depends on the systems, the channels and the volume in your scope, so we quote it for your case. FactoryJet quotes the build, and any support you choose, as fixed prices in writing after a short scoping call, so you see both numbers before you commit. After launch we can keep managing the servers, the AI, the APIs and the maintenance, so your team does not have to.',
+    q: 'How does FactoryJet price a custom support agent, and what does it cost to run?',
+    a: 'We do not publish a price list, and nothing on this page is a FactoryJet price. What an agent costs to run depends on the systems, the channels and the volume in your scope, so we quote it for your case. FactoryJet quotes the build, and any support you choose, as fixed prices in writing after a short scoping call, so you see both numbers before you commit. After launch we can keep managing the servers, the AI, the APIs and the maintenance, so your team does not have to.',
   },
   {
     q: 'How long does a custom support agent take to build?',
     a: 'Longer than switching on a rented one. As a guide, a pilot on one narrow workflow usually takes two to four weeks, and a production agent with permissions, logging and monitoring usually takes six to twelve weeks. The vendors in this guide say their agents can be set up in minutes or under an hour, though writing procedures and connecting systems takes longer. Build only when the rented route cannot do the job.',
   },
   {
-    q: 'How do we test an AI support agent before customers see it?',
-    a: 'Run it in shadow mode. The agent drafts replies on real, live tickets, and a person reviews each draft before anything is sent. You switch on automatic sending one ticket type at a time, only after drafts have been approved without edits often enough. The same test works for a rented agent and a custom one, and it shows you the handoff rate before a customer ever sees a reply.',
+    q: 'What\'s the best way to get an AI agent answering our support emails and tickets?',
+    a: 'Start with the agent that belongs to your help desk and run it in shadow mode. The agent drafts replies on real, live tickets, and a person reviews each draft before anything is sent. You switch on automatic sending one ticket type at a time, only after drafts have been approved without edits often enough. The same test works for a rented agent and a custom one, and it shows you the handoff rate before a customer ever sees a reply.',
   },
   {
-    q: 'Who owns a custom-built support agent?',
-    a: 'You do. With FactoryJet the client owns what we build. That differs from a rented agent, where your procedures and settings live inside the vendor product. Ownership matters most when you expect to change help desk or add channels later. We design, build, implement and support the agent, and we stay on after launch.',
+    q: 'Who owns a custom-built support agent, and our data if we leave a vendor?',
+    a: 'With FactoryJet you own the custom agent: the code, prompts and test sets are yours from the start. With a rented agent it depends on the contract. Ask who owns the conversation history, and whether the procedures, rules and tone settings you write inside the vendor tool can be exported, and in which format. None of the four pricing pages we read answers this, so get it in writing. Ownership matters most when you expect to change help desk or add channels later.',
   },
   {
     q: 'Can we see a custom agent working before we sign?',
     a: 'Yes. FactoryJet can show working software on your own data before a contract. For a support agent that means a sample of your real tickets and policies, so you can read the answers and see which conversations it hands to a person. The rented agents offer trials too. Intercom and Zendesk each list a 14-day free trial, and Gorgias offers a free trial.',
   },
-  {
-    q: 'How does FactoryJet price a custom support agent?',
-    a: 'We do not publish a price list, and nothing on this page is a FactoryJet price. FactoryJet quotes the build, and any support you choose, as fixed prices in writing after a short scoping call. After launch we can keep managing the servers, the AI, the APIs and the maintenance. We work remotely with US clients and schedule calls in US business hours.',
-  },
 ];
-
 export const post: BlogPost = {
   id: '757',
   slug: 'intercom-fin-vs-zendesk-ai-vs-custom-ai-agent-2026',
   title: 'Intercom Fin vs Zendesk AI vs a Custom AI Agent: What Each Can and Cannot Do (2027)',
   excerpt:
-    'Intercom Fin, Zendesk AI agents, Salesforce Agentforce and Gorgias AI Agent compared with a custom-built support agent: the help desk each runs on, the channels it answers, the systems it can act on, what each vendor bills for, a worked example at list prices, and when renting or building is the right call. Vendor pages read 11 October 2026, every price re-read 21 October 2026.',
+    'Intercom Fin, Zendesk AI agents, Salesforce Agentforce and Gorgias AI Agent compared with a custom-built support agent: the help desk each runs on, the channels it answers, the systems it can act on, what each vendor bills for, a worked example at list prices, and when renting or building is the right call. Vendor pages read 11 October 2026; Intercom, Zendesk and Salesforce prices re-read 6 December 2026.',
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 11, 2026',
-  dateModified: 'Nov 21, 2026',
+  dateModified: 'Dec 6, 2026',
   readTime: '27 min read',
   imageUrl: '/images/blog/intercom-fin-vs-zendesk-ai-vs-custom-ai-agent-2026/hero.webp',
   imageAlt:
     'A woman in a navy sweater and a man in a gray shirt stand at a wooden table looking down at five blank cards in a row, four gray and one orange, as she touches the orange card.',
   meta: {
-    title: 'Intercom Fin vs Zendesk AI vs Custom AI Agent (2027)',
+    title: 'Intercom Fin vs Zendesk AI vs Custom Agent 2027 | FactoryJet',
     description:
-      'Fin, Zendesk AI agents, Agentforce and Gorgias compared with a custom build: list prices read 21 Oct 2026, a worked example and a decision table.',
+      'Intercom Fin vs Zendesk AI agents vs a custom AI agent: list prices re-read 6 Dec 2026, a feature comparison, sources, testing, and when to rent or build.',
   },
+  quickAnswer:
+    'Intercom Fin sits on top of the help desk you have at $0.99 per outcome, with a $49 monthly minimum on another help desk. Zendesk AI agents come inside Zendesk plans, then cost $2.00 per extra resolution, or $1.50 committed. Rent when your tickets are common and your systems have an API. Build when the work leaves the help desk.',
   keyTakeaways: [
     'Rent when your tickets are common ones and the systems behind them have a modern API. Build when the work crosses systems the vendor builders cannot reach, needs approval rules across systems, or happens outside the help desk.',
-    'Intercom Fin lists at $0.99 per outcome and runs on Intercom, Zendesk, Salesforce Service Cloud, HubSpot Service Hub and Freshdesk. On another help desk a minimum of 50 outcomes a month applies (intercom.com and fin.ai, read 21 October 2026).',
-    'Zendesk AI agents are in every Suite and Support plan. Extra automated resolutions list at $2.00 pay-as-you-go, less on a committed volume. Since 18 May 2026 Zendesk sorts results into three tiers, and only verified resolutions draw on the allowance.',
-    'Salesforce Agentforce lists at $500 per 100,000 Flex Credits, with 20 credits per standard action, or $2 per conversation. It builds its actions from flows, Apex and APIs you already have in Salesforce.',
+    'Intercom Fin lists at $0.99 per outcome and runs on Intercom, Zendesk, Salesforce Service Cloud, HubSpot Service Hub and Freshdesk. On another help desk a $49 monthly minimum applies, which includes 50 outcomes (fin.ai, read 6 December 2026).',
+    'Zendesk AI agents are in every Suite and Support plan. Extra automated resolutions list at $2.00 pay-as-you-go, or $1.50 on a committed volume (zendesk.com, read 6 December 2026). Since 18 May 2026 Zendesk sorts results into three tiers, and only verified resolutions draw on the allowance.',
+    'Salesforce Agentforce lists at $500 per 100,000 Flex Credits, with 20 credits per standard action, or $2 per conversation (read 6 December 2026). It builds its actions from flows, Apex and APIs you already have in Salesforce.',
     'Gorgias AI Agent lists at $0.85 to $1.00 per automated interaction and is set up per connected Shopify store. Its order actions need the Basic plan or higher.',
     'The four billing units are four different things. At list prices, 10 agents and 2,000 AI conversations a month come to $2,100 to $4,950 a month across the five vendors, if every conversation is billed. Read what each vendor counts before you compare.',
     'Fini AI bills $0.89 per resolved ticket on its Growth plan, falling to $0.49 on Enterprise, with no per-seat fees, and runs on Zendesk, Intercom, HubSpot, Salesforce, Gorgias, Front, Freshdesk and other help desks (usefini.com, read 21 November 2026).',
@@ -263,7 +272,8 @@ export const post: BlogPost = {
           <strong>We build custom agents, so weigh this page with that in mind.</strong> Every statement about Intercom,
           Zendesk, Salesforce and Gorgias comes from that company&apos;s own pricing, product or help page, opened and
           read on 11 October 2026 and linked where it appears. We re-read every pricing page on 21 October 2026, and
-          every price here is the 21 October figure. The dollar figures are those vendors&apos; published list
+          re-read the Intercom, Fin, Zendesk and Salesforce pricing pages again on 6 December 2026, so their prices
+          here are the 6 December figures. The Gorgias prices are the 21 October figures. The dollar figures are those vendors&apos; published list
           prices, plus one market range for a build from a named firm. None of them is a FactoryJet price. Vendors
           change prices and plan names often, so check the linked page before you budget. Nobody paid to be listed.
           Fini AI was added on 21 November 2026 after Fini linked to this guide from its own site, and its entry was
@@ -320,7 +330,7 @@ export const post: BlogPost = {
                 or any other over an API
               </td>
               <td className="p-3 border border-gray-200">
-                $0.99 per outcome. On another help desk, a minimum of 50 outcomes a month
+                $0.99 per outcome. On another help desk, a $49 monthly minimum that includes 50 outcomes
               </td>
               <td className="p-3 border border-gray-200">You want to keep your help desk and add an agent on top</td>
             </tr>
@@ -330,7 +340,7 @@ export const post: BlogPost = {
               </td>
               <td className="p-3 border border-gray-200">Zendesk Suite and Support plans</td>
               <td className="p-3 border border-gray-200">
-                Automated resolutions: an allowance in the plan, then $2.00 pay-as-you-go, or less on a committed volume
+                Automated resolutions: an allowance in the plan, then $2.00 pay-as-you-go, or $1.50 on a committed volume
               </td>
               <td className="p-3 border border-gray-200">Your team already works in Zendesk</td>
             </tr>
@@ -407,8 +417,9 @@ export const post: BlogPost = {
               </td>
               <td className="p-3 border border-gray-200">Outcome, $0.99</td>
               <td className="p-3 border border-gray-200">
-                Intercom seats at $29, $85 or $132 per seat per month paid annually ($39, $99 or $139 monthly; new
-                customers pay $19 for Essential). Or no seats and a 50-outcome monthly minimum on another help desk
+                Intercom seats at $29, $85 or $132 per seat per month paid annually ($99 or $139 monthly for Advanced
+                and Expert; new customers pay $19 for Essential). Or no seats and a $49 monthly minimum, including 50
+                outcomes, on another help desk
               </td>
               <td className="p-3 border border-gray-200">
                 The customer confirms the answer helped or leaves without asking for more, or Fin completes a Procedure
@@ -421,8 +432,7 @@ export const post: BlogPost = {
               </td>
               <td className="p-3 border border-gray-200">
                 Automated resolution. 5, 5 and 10 per agent per month are included on Support Team, Suite Team and Suite
-                Professional, then $2.00 pay-as-you-go. The committed price showed only in pounds (£1.30) on the US
-                page on 21 October 2026
+                Professional, then $2.00 pay-as-you-go, or $1.50 each on a committed volume (read 6 December 2026)
               </td>
               <td className="p-3 border border-gray-200">
                 Agent seats at $19, $55 or $115 per agent per month, paid yearly
@@ -546,8 +556,9 @@ export const post: BlogPost = {
       <h2 id="worked-example">A worked example: 10 agents and 2,000 AI conversations a month, at list prices</h2>
       <p>
         Here is one support team priced six ways. It has 10 human agents, and 2,000 conversations a month are handled by
-        the AI. Prices are the list prices we read on each vendor&apos;s pricing page on 21 October 2026, with annual
-        billing where it is offered. The sum assumes every one of those 2,000 conversations is billable, so it is the
+        the AI. Prices are the list prices on each vendor&apos;s pricing page, with annual billing where it is offered:
+        Intercom, Zendesk and Salesforce re-read on 6 December 2026, Gorgias read on 21 October 2026 and Fini on 21
+        November 2026. The sum assumes every one of those 2,000 conversations is billable, so it is the
         ceiling for each vendor.
       </p>
       <div className="overflow-x-auto my-6">
@@ -601,9 +612,9 @@ export const post: BlogPost = {
           conversation pricing bills each conversation.
         </li>
         <li>
-          <strong>Committed volume.</strong> Zendesk sells committed resolutions below the $2.00 pay-as-you-go price,
-          but its US page showed that price only in pounds (£1.30) on 21 October 2026, so we left it out of the dollar
-          sums. Ask for it in dollars.
+          <strong>Committed volume.</strong> Zendesk lists committed resolutions at $1.50, against $2.00
+          pay-as-you-go (read 6 December 2026). At $1.50 the 1,900 extra resolutions come to $2,850, and the Zendesk
+          row falls from $4,950 to $4,000 a month.
         </li>
         <li>
           <strong>Seats you already pay for.</strong> A team already on Zendesk pays the $1,150 in seats whichever
@@ -624,7 +635,7 @@ export const post: BlogPost = {
         writing from FactoryJet after scoping.
       </p>
 
-      <h2 id="channels-systems">Which channels each agent answers, and which systems it can act on</h2>
+      <h2 id="channels-systems">Fin vs Zendesk AI feature comparison: channels and the systems each can act on</h2>
       <p>
         All four rented agents can now take actions, and none of them is limited to quoting help articles. So the old
         split between a chatbot and an agent no longer separates them from a custom build. Two narrower questions do:
@@ -740,6 +751,14 @@ export const post: BlogPost = {
         Zendesk, <a href={SRC.finZendesk} target="_blank" rel="noopener noreferrer">Intercom says</a> Fin connects
         through the API, updates tickets and custom fields, and hands off to your agents inside Zendesk.
       </p>
+      <h3 id="fin-on-top">Does Fin replace our helpdesk ticketing or sit on top of it?</h3>
+      <p>
+        It sits on top if you want it to. The Intercom help desk (shared inbox, tickets, help center and reports) is
+        one product and the Intercom Fin AI agent is another. On a help desk you keep, the{' '}
+        <a href={SRC.finPricing} target="_blank" rel="noopener noreferrer">Fin pricing page</a> lists $0.99 per
+        outcome, a $49 monthly minimum that includes 50 outcomes, no seat costs and no setup or integration fees (read
+        6 December 2026). Your tickets stay where they are, and you keep paying your help desk for seats.
+      </p>
       <p>
         For multi-step work Fin uses{' '}
         <a href={SRC.finProcedures} target="_blank" rel="noopener noreferrer">Procedures</a>. Your support team writes
@@ -751,13 +770,14 @@ export const post: BlogPost = {
         the systems Fin must act on have an API or an MCP server (a standard way for AI tools to call other software).
       </td></tr><tr><th scope="row"><strong>Where it stops.</strong></th><td> Every connector goes through an API or MCP. The Fin integrations FAQ says,
         &quot;If your tool has an API, you can connect it to Fin.&quot; A system with no API needs one built in front of
-        it first. On a help desk other than Intercom, a minimum of 50 outcomes a month applies.
+        it first. On a help desk other than Intercom, a $49 monthly minimum applies, which includes 50 outcomes.
       </td></tr></tbody></table>
       <p>
         Confirm phone pricing in writing. On 11 October 2026 the Intercom pricing page listed Fin Voice at $1.99 per
-        voice outcome. When we re-read it on 21 October that figure was gone, and the{' '}
-        <a href={SRC.finPricing} target="_blank" rel="noopener noreferrer">Fin pricing page</a> said Fin Voice is
-        offered to select customers working with the sales team, on tailored pricing.
+        voice outcome. On 21 October that figure was gone, and Fin Voice was offered to select customers through the
+        sales team. On 6 December 2026 the{' '}
+        <a href={SRC.finPricing} target="_blank" rel="noopener noreferrer">Fin pricing page</a> listed $1.99 per
+        voice outcome again. The price has changed twice in two months.
       </p>
 
       <h2 id="zendesk-ai-agents">Zendesk AI agents: included in the plan, billed on verified resolutions</h2>
@@ -814,7 +834,7 @@ export const post: BlogPost = {
       <p>
         There are three ways to pay. Flex Credits cost $500 per 100,000, at 20 credits per standard action.
         Conversations cost $2 each for customer-facing agents. Per-user licenses cover staff-facing use, with add-ons
-        at $125 per user per month and Agentforce Max editions from $550. The Salesforce licenses underneath are
+        at $150 per user per month and Agentforce Max editions from $550 (read 6 December 2026). The Salesforce licenses underneath are
         separate. Service Cloud editions listed at $25 to $550 per user per month when we read the page.
       </p>
       <p>
@@ -872,7 +892,7 @@ export const post: BlogPost = {
         Fin is the second option on the same help desk.{' '}
         <a href={SRC.finPricing} target="_blank" rel="noopener noreferrer">fin.ai lists Gorgias</a> among the help
         desks Fin works with, alongside Salesforce, HubSpot, Freshworks, Dixa, Front, Zoho and Sprinklr. A store can
-        keep Gorgias and trial Fin at $0.99 per outcome, with a 50-outcome monthly minimum. Run both on the same tickets
+        keep Gorgias and trial Fin at $0.99 per outcome, with a $49 monthly minimum that includes 50 outcomes. Run both on the same tickets
         before paying for two.
       </p>
       <p>
@@ -1116,12 +1136,58 @@ export const post: BlogPost = {
       <p>
         Both sell a help desk by the seat and an AI agent billed on results. Zendesk seats list at $19, $55 and $115 per
         agent per month paid yearly, and Intercom seats at $29, $85 and $132 per seat per month paid annually (both
-        read 21 October 2026). Zendesk includes an allowance of automated resolutions in the plan and bills $2.00
-        pay-as-you-go beyond it, less on a committed volume. Intercom bills $0.99 per outcome from the first one. In
+        read 6 December 2026). Zendesk includes an allowance of automated resolutions in the plan and bills $2.00
+        pay-as-you-go beyond it, or $1.50 on a committed volume. Intercom bills $0.99 per outcome from the first one. In
         the worked example above, Intercom Advanced with Fin came to $2,830 a month and Zendesk Suite Professional to
         $4,950. The two count a result differently, as the section on billing units
         shows, so the unit prices do not settle the choice. Run both on the same tickets.
       </p>
+
+      <h3 id="showing-sources">How do Zendesk AI agents compare with Intercom Fin when showing customers sources?</h3>
+      <p>
+        Both show customers where an answer came from, in different places. In Zendesk, the setting{' '}
+        <a href={SRC.zendeskSources} target="_blank" rel="noopener noreferrer">Display sources for generative replies</a>{' '}
+        is on by default. Sources appear at the end of the reply, and customers click Sources to see links to the
+        articles used. CSV files are not listed, even when the agent used them. Intercom says{' '}
+        <a href={SRC.finInlineSources} target="_blank" rel="noopener noreferrer">Fin puts source links inside the
+        answer</a>, so customers can check where the information comes from without scrolling. Fin snippets, which
+        you write for Fin, are not public. In the trial, open a reply on every channel you use and look at what the
+        customer sees.
+      </p>
+      <p>The table puts the four questions buyers ask most about the two agents side by side.</p>
+      <div style={{ overflowX: 'auto', maxWidth: '100%' }} className="my-6">
+        <table className="w-full border-collapse text-sm" style={{ display: 'table', minWidth: '560px' }}>
+          <thead>
+            <tr className="bg-gray-800 text-white">
+              <th className="p-3 text-left border border-gray-700">Question</th>
+              <th className="p-3 text-left border border-gray-700">Intercom Fin</th>
+              <th className="p-3 text-left border border-gray-700">Zendesk AI agents</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr className="bg-white">
+              <td className="p-3 border border-gray-200 font-semibold">Replace the help desk or sit on top?</td>
+              <td className="p-3 border border-gray-200">Either. Runs on Intercom or on Zendesk, Salesforce, Freshdesk and others</td>
+              <td className="p-3 border border-gray-200">Inside Zendesk plans. Forethought AI agents for other platforms</td>
+            </tr>
+            <tr className="bg-gray-50">
+              <td className="p-3 border border-gray-200 font-semibold">List price (read 6 December 2026)</td>
+              <td className="p-3 border border-gray-200">$0.99 per outcome; $49 monthly minimum with 50 outcomes on another help desk</td>
+              <td className="p-3 border border-gray-200">5 to 10 resolutions per agent a month included, then $2.00 each, or $1.50 committed</td>
+            </tr>
+            <tr className="bg-white">
+              <td className="p-3 border border-gray-200 font-semibold">Shows customers its sources?</td>
+              <td className="p-3 border border-gray-200">Yes, as links inside the answer</td>
+              <td className="p-3 border border-gray-200">Yes, under Sources at the end of the reply, on by default</td>
+            </tr>
+            <tr className="bg-gray-50">
+              <td className="p-3 border border-gray-200 font-semibold">Test before customers see it?</td>
+              <td className="p-3 border border-gray-200">14-day trial; draft Releases proved on live traffic and rolled out gradually</td>
+              <td className="p-3 border border-gray-200">14-day trial of Suite Professional, with trial access to AI features</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
       <h3 id="gorgias-vs-zendesk">Gorgias vs Zendesk</h3>
       <p>
@@ -1198,6 +1264,16 @@ export const post: BlogPost = {
           Whatever sits in the &quot;neither&quot; column, or fails step 5, is the list to bring to a builder.
         </li>
       </ol>
+      <h3 id="test-third-party-agent">Can I test a third-party AI agent on Intercom or Zendesk before switching off the native AI?</h3>
+      <p>
+        Yes, and you should. Intercom says Fin for Zendesk can be set up by brand, customer tier or support queue, and
+        its <a href={SRC.finTesting} target="_blank" rel="noopener noreferrer">testing page</a> describes drafting a
+        change in a Release, proving it on live traffic and rolling it out gradually. Zendesk&apos;s pricing page lists
+        support for third-party chatbots on its messaging platform, with a Switchboard API for handing a conversation
+        from a bot to a person. Fini lists Intercom among the help desks it runs on. Start the new agent on one brand
+        or queue, keep the native AI on the rest, and confirm with both vendors that no conversation reaches two
+        agents.
+      </p>
       <p>
         Our <a href="/blog/ai-agent-build-vs-buy-2026">build versus buy guide</a> lists the four failure cases worth
         adding to that test. For how a support agent connects to a help desk under the hood, read the{' '}
@@ -1233,23 +1309,25 @@ export const post: BlogPost = {
       </p>
       <p>
         We can show working software on your own data before a contract. FactoryJet quotes the build, and any support you choose, as fixed prices in writing after a short scoping call. After launch we can keep managing the servers, the
-        AI, the APIs and the maintenance, so your team does not have to. We work remotely with US clients and schedule
-        calls in US business hours.
+        AI, the APIs and the maintenance, so your team does not have to.
       </p>
       <p>
         To see the work, read about our{' '}
-        <a href="/services/ai-customer-support-agents">AI customer support agents</a>,{' '}
+        <a href="/services/ai-customer-support-agents">AI customer service agent development</a>,{' '}
         <a href="/services/shopify-ai-agents">Shopify AI agents</a> and{' '}
         <a href="/services/ai-agent-development">AI agent development</a>. For phone work, see{' '}
-        <a href="/services/ai-receptionist">our AI receptionist and phone answering service</a>. For a UK business, see{' '}
-        <a href="/uk/ai-customer-service">renting or building AI customer service in the UK</a>.
+        <a href="/services/ai-receptionist">our AI receptionist and phone answering service</a>. For the full build
+        process step by step, read{' '}
+        <a href="/blog/how-to-build-an-ai-agent-2026">how to build an AI agent</a>.
       </p>
 
       <h2 id="sources">Sources</h2>
       <p className="text-sm text-gray-600">
         All pages opened and read on 11 October 2026. The five pricing pages (Intercom, Fin, Zendesk, Agentforce,
-        Gorgias), Service Cloud pricing and ProductCrafters were re-read on 21 October 2026, and every price on this
-        page is the 21 October figure. Vendors change prices and plan names often, so check the source before you
+        Gorgias), Service Cloud pricing and ProductCrafters were re-read on 21 October 2026. The Intercom, Fin,
+        Zendesk and Agentforce pricing pages were re-read on 6 December 2026, and their prices here are the 6 December
+        figures. On 6 December we also read Intercom&apos;s and Zendesk&apos;s help articles on answer sources, the
+        Fin testing page, and hugo.ai with Crisp&apos;s pricing page. Vendors change prices and plan names often, so check the source before you
         budget.
       </p>
       <ul className="list-disc pl-6 space-y-1 text-sm mb-8">
