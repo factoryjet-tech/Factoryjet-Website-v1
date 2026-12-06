@@ -10,7 +10,7 @@ export const post: BlogPost = {
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'September 17, 2026',
-  dateModified: 'Nov 18, 2026',
+  dateModified: 'December 6, 2026',
   readTime: '17 min read',
   imageUrl: '/images/ai-support/support-ops-ticket-dashboard.jpg',
   imageAlt:
@@ -18,11 +18,13 @@ export const post: BlogPost = {
   meta: {
     title: 'Best AI Agents for Ecommerce in 2027, Compared | FactoryJet',
     description:
-      'Gorgias, Fin, Zendesk, Rep AI, Alhena, Algolia, Shopify Sidekick and Polar compared by job, with pricing from vendor sites, plus when a custom AI agent wins.',
+      'Best AI agents for ecommerce in 2027 by job: Gorgias, Fin, Zendesk, Klaviyo, Rep AI, Alhena, Algolia, Sidekick and Polar, with vendor prices and when to build',
   },
+  quickAnswer:
+    'The best AI agents for ecommerce depend on the job. Customer service: Gorgias AI Agent for Shopify brands, or Fin at $0.99 per outcome. Shopping help: Rep AI or Alhena. Search: Algolia. Store admin: Shopify Sidekick, included with Shopify plans. Analytics: Polar Analytics. Build a custom agent when answers depend on your ERP, 3PL or B2B pricing.',
   keyTakeaways: [
-    'Pick the agent by job, not by brand. Support: Gorgias AI Agent for Shopify brands or Fin across helpdesks. Shopping help: Rep AI or Alhena. Search: Algolia. Store admin: Shopify Sidekick, which is included with Shopify plans. Store data and reporting: Polar Analytics.',
-    'Vendors bill different units, so compare a month, not a rate card. Fin charges $0.99 per outcome, Gorgias $0.90 to $1.00 per automated interaction, Alhena counts AI conversations and Rep AI counts store visitors (vendor pages checked September 17, 2026).',
+    'Pick the agent by job, not by brand. Support: Gorgias AI Agent for Shopify brands or Fin across helpdesks. Shopping help: Rep AI or Alhena. Marketing: Klaviyo, whose pricing page lists Composer, an AI marketing agent. Search: Algolia. Store admin: Shopify Sidekick, which is included with Shopify plans. Store data and reporting: Polar Analytics.',
+    'Vendors bill different units, so compare a month, not a rate card. Fin charges $0.99 per outcome, Gorgias $0.90 to $1.00 per automated interaction, Zendesk $2.00 per extra automated resolution on pay-as-you-go, Alhena counts AI conversations and Rep AI counts website sessions (vendor pricing pages rechecked December 6, 2026).',
     'Read what counts as billable. A Fin outcome includes a handoff through a Procedure you set up, and every Gorgias automated interaction also counts as a helpdesk ticket.',
     "Shopify Sidekick works for the merchant, not the shopper. Shopify's own help center says it can't talk to your customers or handle support conversations.",
     'In our hypothetical month of 6,000 conversations with 3,000 resolved by AI, Fin fees come to $2,970. Fees rise directly with volume, so price your busiest month.',
@@ -31,7 +33,7 @@ export const post: BlogPost = {
   faqs: [
     {
       q: 'Which AI agents are best for ecommerce?',
-      a: 'It depends on the job. For customer support, Gorgias AI Agent suits Shopify brands, Fin suits brands working across many channels or helpdesks, and Zendesk AI agents suit teams already on Zendesk. For shopping help, Rep AI and Alhena guide shoppers to products. For on-site search, Algolia. For store admin work, Shopify Sidekick is included with Shopify plans. A custom agent wins when answers depend on your ERP, 3PL or B2B pricing.',
+      a: 'It depends on the job. For customer support, Gorgias AI Agent suits Shopify brands, Fin suits brands working across many channels or helpdesks, and Zendesk AI agents suit teams already on Zendesk. For shopping help, Rep AI and Alhena guide shoppers to products. For marketing, Klaviyo lists Composer. For on-site search, Algolia. For store admin work, Shopify Sidekick is included with Shopify plans. A custom agent wins when answers depend on your ERP, 3PL or B2B pricing.',
     },
     {
       q: 'Which AI agents are best for ecommerce support?',
@@ -47,15 +49,15 @@ export const post: BlogPost = {
     },
     {
       q: 'Does Shopify have an AI agent?',
-      a: "Yes, for merchants. Sidekick is Shopify's AI assistant inside the admin. It can analyze data, manage orders, edit products, create content and build custom apps, and it shows changes for your approval first. It does not serve shoppers: Shopify's help center says Sidekick can't talk to your customers or handle support conversations. For a customer-facing agent on Shopify, use an app like Gorgias, Fin or Rep AI, or build one.",
+      a: "Yes, for merchants. Sidekick is Shopify's AI assistant inside the admin. Shopify's help center says it can summarize store data, edit orders, create content, build Shopify Flow workflows and generate custom apps, and it shows changes for your review first. It does not serve shoppers: Shopify's help center says Sidekick can't talk to your customers or handle support conversations. For a customer-facing agent on Shopify, use an app like Gorgias, Fin or Rep AI, or build one.",
     },
     {
       q: 'Is Sidekick in Shopify free?',
-      a: "Yes. Shopify says Sidekick is included with your Shopify plan, and that features and usage limits vary by plan. Sidekick is part of Shopify Magic, Shopify's set of AI features, which its help center says are free regardless of your plan. Do not confuse it with Sidekick AI, a separate third-party app in the Shopify App Store that charges from $99.99 a month.",
+      a: "Yes. Shopify's Sidekick page says Sidekick is included with your Shopify plan, and that features and usage limits vary by plan. Shopify's help center adds that many of its AI features are available at no additional cost, but availability can vary by plan, device and language. So there is no separate Sidekick fee, but a smaller plan may get fewer features or a lower usage limit.",
     },
     {
       q: "Why don't I have access to Sidekick on Shopify?",
-      a: "Check three things. First, permissions: Shopify says each staff member can use Sidekick based on their admin permissions. Second, where you are working: Shopify's setup guide says Sidekick isn't available when you use the Shopify admin in a mobile browser, so try the desktop admin or the Shopify app. Third, your plan, because Shopify says features and usage limits vary by plan. If none of these explains it, contact Shopify support.",
+      a: "Check two things. First, where you are working: Shopify's help center says you can chat with Sidekick from any page of the admin on desktop or in the Shopify app, so switch to one of those if you are elsewhere. Second, your plan, because Shopify says features and usage limits vary by plan, and availability can also vary by device and language. If neither explains it, check your staff account's access with the store owner, then contact Shopify support.",
     },
     {
       q: 'Does ChatGPT integrate with Shopify?',
@@ -67,7 +69,7 @@ export const post: BlogPost = {
     },
     {
       q: 'How much does Gorgias cost per month?',
-      a: "Gorgias's helpdesk costs $10 a month on Starter with 50 tickets. Basic, Pro and Advanced cost $50, $300 and $750 a month billed annually, with 300, 2,000 and 5,000 tickets, and more if billed monthly. AI Agent is extra: $0.90 per automated interaction on annual plans or $1.00 on monthly plans, and $1.50 each past your plan's allowance. We checked these prices on September 17, 2026.",
+      a: "Gorgias's helpdesk costs $10 a month on Starter with 50 tickets. Basic, Pro and Advanced cost $50, $300 and $750 a month billed annually, with 300, 2,000 and 5,000 tickets, and more if billed monthly. AI Agent is extra: $0.90 per automated interaction on annual plans or $1.00 on monthly plans, and $1.50 each past your plan's allowance. We rechecked these prices on December 6, 2026.",
     },
     {
       q: 'Is Gorgias similar to Zendesk?',
@@ -75,7 +77,7 @@ export const post: BlogPost = {
     },
     {
       q: "Who are Gorgias's competitors?",
-      a: 'Gorgias itself publishes comparison pages against Zendesk, Kustomer, Gladly, Intercom, Richpanel, Re:amaze, Zowie, Ada, Siena and Yuma. For ecommerce AI agents, the closest alternatives are Fin, which can even run on top of Gorgias, and Zendesk AI agents. Rep AI and Alhena overlap on pre-sale shopping chat, but both also integrate with Gorgias, so they can run alongside it rather than replace it.',
+      a: 'Gorgias itself publishes comparison pages against Zendesk, Kustomer, Gladly, Intercom, Richpanel, Re:amaze, Zowie, Ada, Siena and Yuma. For ecommerce AI agents, the closest alternatives are Fin, which can run on a helpdesk you already use, and Zendesk AI agents. Rep AI and Alhena overlap on pre-sale shopping chat, but both also integrate with Gorgias, so they can run alongside it rather than replace it.',
     },
     {
       q: 'How does Intercom Fin work?',
@@ -87,7 +89,7 @@ export const post: BlogPost = {
     },
     {
       q: 'How much does Intercom cost per month?',
-      a: 'The Intercom helpdesk costs $29, $85 or $132 per seat a month billed annually for its Essential, Advanced and Expert plans. Fin, the AI agent, costs $0.99 per outcome on top, and channels like SMS and WhatsApp are billed by usage. If you run Fin on another helpdesk instead, there are no seat fees, but a minimum monthly commitment applies, such as 50 outcomes.',
+      a: 'The Intercom helpdesk costs $29, $85 or $132 per seat a month billed annually for its Essential, Advanced and Expert plans, and on December 6, 2026 Essential showed at $19 for new customers. Fin, the AI agent, costs $0.99 per outcome on top, and channels like SMS and WhatsApp are billed by usage. On another helpdesk there are no seat fees, but a $49 monthly minimum applies, which includes 50 outcomes.',
     },
     {
       q: 'Does Zendesk have an AI agent?',
@@ -95,11 +97,11 @@ export const post: BlogPost = {
     },
     {
       q: 'How much does a Zendesk AI agent cost?',
-      a: "Zendesk bills AI agents per automated resolution. Each plan includes a monthly dollar allowance for resolutions, from $2 per agent seat on Suite Team up to $10 on Suite Enterprise, and you can buy more or allow overage. Zendesk's help center does not list per-resolution rates, so ask sales for them. Seats cost $19 per agent a month for Support Team or $55 for Suite Team, billed annually.",
+      a: "Zendesk bills AI agents per automated resolution. Each plan includes a monthly dollar allowance for resolutions, from $2 per agent seat on Suite Team up to $10 on Suite Enterprise. Past that, Zendesk's pricing page lists pay-as-you-go resolutions at $2.00 each, with committed volumes priced separately. Seats cost $19 per agent a month for Support Team or $55 for Suite Team, billed annually.",
     },
     {
       q: 'What is Rep AI?',
-      a: 'Rep AI is an AI shopping assistant and support chatbot for online stores, with an app in the Shopify App Store. Its listing says it spots shoppers who hesitate, opens a chat to recommend products and guide them to checkout, and handles order status, returns and cancellations before handing off to live chat. It prices by store visitors, with paid Shopify plans starting at $104 a month.',
+      a: 'Rep AI is an AI shopping assistant and support chatbot for online stores, with an app in the Shopify App Store. Its listing says it spots shoppers who hesitate, opens a chat to recommend products and guide them to checkout, and handles order status, returns and cancellations before handing off to live chat. It prices by monthly website sessions, and its pricing page lists Support at $15, Sales at $29 and Concierge at $37 a month billed annually, each for up to 3,000 sessions.',
     },
     {
       q: 'What are AI shopping assistants?',
@@ -107,7 +109,7 @@ export const post: BlogPost = {
     },
     {
       q: 'Is there a free AI shopping assistant for my store?',
-      a: "There are free tiers, with tight limits. Alhena's free plan covers 25 AI conversations a month. Rep AI's free Pay-as-you-Grow plan covers 100 store visitors a month. Klaviyo gives 50 free Customer Agent conversations as a one-time trial. Shopify Sidekick is included with Shopify plans, but it helps merchants, not shoppers. Free tiers are useful for testing, but most stores outgrow them quickly.",
+      a: "There are free tiers, with tight limits. Alhena's free plan covers 25 AI conversations a month. Rep AI's Shopify listing shows a Pay-as-you-Grow plan that is free to install and bills $12 per 1,000 sessions. Klaviyo's Free plan includes 10 Customer Agent resolutions a month. Shopify Sidekick is included with Shopify plans, but it helps merchants, not shoppers. Free tiers are useful for testing, but most stores outgrow them quickly.",
     },
     {
       q: 'Is Algolia free to use?',
@@ -127,7 +129,7 @@ export const post: BlogPost = {
     },
     {
       q: 'How much does an AI agent for customer service cost?',
-      a: "Off-the-shelf support agents charge per result. Fin costs $0.99 per outcome, and Gorgias charges $0.90 to $1.00 per automated interaction plus its helpdesk plan. Zendesk bills per automated resolution but does not publish its rates. For a custom agent, FactoryJet quotes the build, and any support you choose, as fixed prices in writing after a short scoping call.",
+      a: "Off-the-shelf support agents charge per result. Fin costs $0.99 per outcome, and Gorgias charges $0.90 to $1.00 per automated interaction plus its helpdesk plan. Zendesk lists pay-as-you-go automated resolutions at $2.00 each beyond a plan allowance. For a custom agent, FactoryJet quotes the build, and any support you choose, as fixed prices in writing after a short scoping call.",
     },
     {
       q: 'Can I build my own AI agent?',
@@ -157,21 +159,87 @@ export const post: BlogPost = {
       q: 'Is Intercom Fin good for ecommerce?',
       a: "It is a strong option if you support shoppers on many channels or already use a helpdesk Fin connects to. Its Shopify app resolves order questions using real-time store data, and the price is simple at $0.99 per outcome. Keep three things in mind: outcomes include Procedure handoffs, Fin is not ecommerce-only the way Gorgias is, and fees rise directly with volume, so price your busiest month.",
     },
+    {
+      q: 'Which AI tools can run ecommerce operations like inventory, orders and customer messages automatically?',
+      a: "Commerceflo, our own product in early access, is built to cover all three: its Inventory, Pricing and Customer agents make changes after you approve them or under rules you set, across a store, marketplaces and point of sale. On Shopify alone, Sidekick edits orders and builds Shopify Flow workflows in the admin, while Gorgias AI Agent or Fin answers customer messages. When those jobs depend on an ERP or 3PL, a custom agent joins them up.",
+    },
+    {
+      q: 'Which agency can build an AI customer service agent that works with Shopify and Zendesk?',
+      a: 'FactoryJet builds them. Our custom agents read each Zendesk ticket with its history, look up the order through the Shopify Admin GraphQL API and write the reply back into the same ticket. Most builds take 3 to 5 weeks and start in shadow mode, with your team approving every draft, and you own the code. Our AI customer support agents page explains how the build works.',
+    },
+    {
+      q: 'Which vendors provide agentic AI to automate RMA approvals and refunds on Shopify Plus?',
+      a: "An RMA (return merchandise authorization) is the approval to send an item back. Gorgias AI Agent can refund, cancel and start returns on Shopify from its Basic plan up, Klaviyo's Customer Agent handles returns and exchanges, and Fin acts through data connectors you set up. When approval depends on serial numbers, condition grading or partial refunds by product line, a custom agent enforces those rules as hard limits. Our Shopify Plus returns and refunds guide compares the apps.",
+    },
   ],
   content: (
     <>
       <p className="text-sm text-gray-500 mb-6">
-        By Bhavesh Barot | Vendor pricing and docs checked on September 17, 2026 | 17 min read
+        By Bhavesh Barot | Vendor docs checked September 17, 2026 | Prices rechecked December 6, 2026 | 17 min read
       </p>
 
-      <div className="bg-[#FFF3EE] border-l-4 border-[#F05A28] p-5 rounded-r-xl mb-8">
-        <p className="font-semibold text-gray-900 mb-2">Quick Answer</p>
-        <p className="text-gray-700">
-          Pick by job. Support: Gorgias AI Agent for Shopify brands, or Fin on Intercom or another
-          helpdesk. Shopping help: Rep AI or Alhena. On-site search: Algolia. Store admin: Shopify
-          Sidekick. Store data and reporting: Polar Analytics. Build a custom agent when answers depend on your ERP, OMS or 3PL, or on B2B
-          pricing, or when per-resolution fees cost more than running your own.
+      <div className="bg-white border border-[#E5DFD7] rounded-xl p-5 sm:p-6 mb-8">
+        <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-2">
+          // Pick by job
         </p>
+        <h2 className="text-2xl font-bold mt-0 mb-3">AI Agents for Ecommerce Platforms, Sorted by Job</h2>
+        <p className="text-gray-700 mb-4">
+          Every AI agent e commerce brands buy today does one job best, so start with the job.
+          These seven rows cover the ten products in this guide. Commerceflo also runs retail point
+          of sale, for brands that want AI agents for retail stores and online channels in one
+          system.
+        </p>
+        <div>
+          <div className="grid grid-cols-1 sm:grid-cols-[minmax(0,190px)_minmax(0,1fr)_auto] gap-1 sm:gap-4 py-3 border-t border-[#E5DFD7]">
+            <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#B23E13] m-0">Customer service</p>
+            <p className="text-gray-900 m-0">Gorgias AI Agent, Fin, Zendesk AI agents, Klaviyo Customer Agent</p>
+            <p className="font-mono text-[11px] text-gray-500 m-0">Section 2</p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-[minmax(0,190px)_minmax(0,1fr)_auto] gap-1 sm:gap-4 py-3 border-t border-[#E5DFD7]">
+            <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#B23E13] m-0">Shopping help and cross-selling</p>
+            <p className="text-gray-900 m-0">Rep AI, Alhena AI</p>
+            <p className="font-mono text-[11px] text-gray-500 m-0">Section 3</p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-[minmax(0,190px)_minmax(0,1fr)_auto] gap-1 sm:gap-4 py-3 border-t border-[#E5DFD7]">
+            <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#B23E13] m-0">Marketing</p>
+            <p className="text-gray-900 m-0">Klaviyo Composer, an AI marketing agent on Klaviyo&apos;s pricing page</p>
+            <p className="font-mono text-[11px] text-gray-500 m-0">Section 2</p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-[minmax(0,190px)_minmax(0,1fr)_auto] gap-1 sm:gap-4 py-3 border-t border-[#E5DFD7]">
+            <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#B23E13] m-0">Search and agent building</p>
+            <p className="text-gray-900 m-0">Algolia and its Agent Studio</p>
+            <p className="font-mono text-[11px] text-gray-500 m-0">Section 4</p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-[minmax(0,190px)_minmax(0,1fr)_auto] gap-1 sm:gap-4 py-3 border-t border-[#E5DFD7]">
+            <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#B23E13] m-0">Content generation</p>
+            <p className="text-gray-900 m-0">Shopify Sidekick: product descriptions and images</p>
+            <p className="font-mono text-[11px] text-gray-500 m-0">Section 5</p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-[minmax(0,190px)_minmax(0,1fr)_auto] gap-1 sm:gap-4 py-3 border-t border-[#E5DFD7]">
+            <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#B23E13] m-0">Automation and store admin</p>
+            <p className="text-gray-900 m-0">Shopify Sidekick and Shopify Flow; Commerceflo across channels</p>
+            <p className="font-mono text-[11px] text-gray-500 m-0">Sections 1 and 5</p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-[minmax(0,190px)_minmax(0,1fr)_auto] gap-1 sm:gap-4 py-3 border-t border-[#E5DFD7]">
+            <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#B23E13] m-0">Analytics</p>
+            <p className="text-gray-900 m-0">Polar Analytics, in Claude, ChatGPT, Slack or Teams</p>
+            <p className="font-mono text-[11px] text-gray-500 m-0">Section 5</p>
+          </div>
+        </div>
+        <div className="border-t-2 border-[#F05A28] mt-1 pt-4">
+          <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-gray-500 mb-1">
+            Custom build partner (a service, not a product)
+          </p>
+          <p className="text-gray-900 m-0">
+            FactoryJet builds custom AI agents for ecommerce stores on Shopify, WooCommerce,
+            BigCommerce and Adobe Commerce, for jobs that depend on your ERP, 3PL or B2B pricing.
+            See 
+            <a href="/services/ecommerce-ai-agents" className="text-[#B23E13] hover:underline">
+              ecommerce AI agent development
+            </a>
+            .
+          </p>
+        </div>
       </div>
 
       <p className="text-lg leading-relaxed mb-6">
@@ -182,7 +250,8 @@ export const post: BlogPost = {
       </p>
       <p className="mb-4">
         This guide sorts them by job: customer support, shopping help, on-site search and back
-        office work. We checked each vendor&apos;s own pricing page and docs on September 17, 2026.
+        office work. We checked each vendor&apos;s own pricing page and docs on September 17, 2026,
+        and rechecked every price on December 6, 2026.
         New to the terms? Read{' '}
         <a href="/blog/what-is-agentic-commerce" className="text-[#B23E13] hover:underline">
           what agentic commerce is
@@ -191,7 +260,7 @@ export const post: BlogPost = {
         <a href="/blog/ai-chatbots-vs-ai-agents-business" className="text-[#B23E13] hover:underline">
           how AI chatbots and AI agents differ
         </a>
-        . For AI that is not an agent, like copywriting tools, see{' '}
+        . For generative AI ecommerce tools that are not agents, like copywriting apps, see{' '}
         <a href="/blog/best-ai-for-ecommerce-2026" className="text-[#B23E13] hover:underline">
           the best AI for ecommerce
         </a>
@@ -208,7 +277,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-8 mb-4">Best AI Agents for Ecommerce at a Glance</h2>
       <p className="mb-4">
-        Pricing is each vendor&apos;s published model on September 17, 2026, with sources in the
+        Pricing is each vendor&apos;s published model on December 6, 2026, with sources in the
         sections below. Setup effort is our reading of each vendor&apos;s setup docs.
       </p>
       <div className="overflow-x-auto mb-8">
@@ -254,7 +323,7 @@ export const post: BlogPost = {
               <td className="border p-3">Fin (Intercom Fin)</td>
               <td className="border p-3">Support across channels</td>
               <td className="border p-3">
-                Intercom helpdesk or others like Salesforce, HubSpot and Gorgias. Shopify app.
+                Intercom helpdesk or others such as Freshdesk, Salesforce and Zendesk. Shopify app.
               </td>
               <td className="border p-3">$0.99 per outcome, plus seats or a monthly minimum</td>
               <td className="border p-3">Low. Vendor says under an hour.</td>
@@ -267,16 +336,16 @@ export const post: BlogPost = {
                 Zendesk plans. Shopify integration. API integrations for AI actions.
               </td>
               <td className="border p-3">
-                Per automated resolution from a plan allowance. Rates not published.
+                Per automated resolution: a plan allowance, then $2.00 each pay-as-you-go.
               </td>
               <td className="border p-3">Medium. Actions need integrations.</td>
               <td className="border p-3">Teams already on Zendesk</td>
             </tr>
             <tr className="bg-gray-50">
               <td className="border p-3">Klaviyo Customer Agent</td>
-              <td className="border p-3">Support and recommendations</td>
-              <td className="border p-3">Klaviyo. Order tracking needs Shopify.</td>
-              <td className="border p-3">Per resolved AI conversation. First 50 free.</td>
+              <td className="border p-3">Support and recommendations. Composer for marketing.</td>
+              <td className="border p-3">Klaviyo, using your Shopify store data</td>
+              <td className="border p-3">Per AI resolution. Free plan includes 10 a month.</td>
               <td className="border p-3">Medium. Content and skills to set up.</td>
               <td className="border p-3">Brands whose customer data lives in Klaviyo</td>
             </tr>
@@ -284,7 +353,7 @@ export const post: BlogPost = {
               <td className="border p-3">Rep AI</td>
               <td className="border p-3">Proactive shopping assistant and support</td>
               <td className="border p-3">Shopify, WooCommerce, Salesforce Commerce Cloud</td>
-              <td className="border p-3">Per store visitor. Shopify plans from $104 a month.</td>
+              <td className="border p-3">Per website session. From $15 a month billed annually for 3,000 sessions.</td>
               <td className="border p-3">Low. Vendor says live in minutes.</td>
               <td className="border p-3">Stores with hesitant shoppers</td>
             </tr>
@@ -395,11 +464,13 @@ export const post: BlogPost = {
         </li>
       </ul>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">2. Customer Support Agents</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">2. Best AI Customer Service Tools for Ecommerce</h2>
       <p className="mb-8">
-        Support is where most stores start, because the questions repeat: where is my order (often
-        shortened to WISMO), can I return this, can I change my address. These four tools answer
-        those questions and, on the right plan, act on them.
+        AI for ecommerce customer service is where most stores start, because the questions repeat:
+        where is my order (often shortened to WISMO), can I return this, can I change my address.
+        These four tools answer those questions and, on the right plan, act on them. If you want the
+        best AI helpdesk software for ecommerce in one bill, Gorgias and Zendesk are helpdesks with
+        the agent built in. Fin can run on its own Intercom helpdesk or on yours.
       </p>
 
       <h3 className="text-xl font-bold mt-6 mb-3">Gorgias AI Agent: Best for Shopify-First Brands</h3>
@@ -488,7 +559,7 @@ export const post: BlogPost = {
       <ul className="list-disc pl-6 mb-6 space-y-2">
         <li>
           <strong>Works with:</strong> the Intercom helpdesk or your current one. Fin&apos;s pricing
-          page names Salesforce, HubSpot, Freshworks, Dixa, Front, Zoho, Sprinklr and Gorgias.
+          page says it works with any helpdesk, including Freshdesk, Salesforce and Zendesk.
         </li>
         <li>
           <strong>Pricing:</strong>{' '}
@@ -500,8 +571,8 @@ export const post: BlogPost = {
           >
             $0.99 per outcome
           </a>
-          , with a 14-day free trial. On another helpdesk there are no seat fees but a 50-outcome
-          monthly minimum. On the Intercom helpdesk,{' '}
+          , with a 14-day free trial. On another helpdesk there are no seat fees but a $49 monthly
+          minimum, which includes 50 outcomes. On the Intercom helpdesk,{' '}
           <a
             href="https://www.intercom.com/pricing"
             target="_blank"
@@ -510,7 +581,7 @@ export const post: BlogPost = {
           >
             seats cost $29, $85 or $132
           </a>{' '}
-          a month billed annually.
+          a month billed annually, with Essential shown at $19 for new customers on December 6, 2026.
         </li>
         <li>
           <strong>Best for:</strong> brands that support shoppers on many channels, or want AI on a
@@ -584,8 +655,8 @@ export const post: BlogPost = {
           >
             dollar allowance
           </a>{' '}
-          of $2 to $10 per agent seat a month, by plan. Zendesk does not publish per-resolution
-          rates.
+          of $2 to $10 per agent seat a month, by plan. Past the allowance, the pricing page lists
+          pay-as-you-go resolutions at $2.00 each.
         </li>
         <li>
           <strong>Best for:</strong> teams already on Zendesk that would rather add AI than switch
@@ -603,7 +674,7 @@ export const post: BlogPost = {
           </a>{' '}
           on May 18, 2026, and says assisted escalations and contained resolutions do not count
           against your allowance. It also retires AI agents Essential and its legacy bot builder on
-          December 10, 2026. Ask sales for your real rate before you commit.
+          December 10, 2026. Ask sales about committed-volume rates before you commit.
         </li>
       </ul>
 
@@ -625,11 +696,15 @@ export const post: BlogPost = {
         hands off to a person. Klaviyo says customer data is never used to train large language
         models.
       </p>
+      <p className="mb-4">
+        For the best AI agents for ecommerce marketing, start here if your email and SMS already run
+        in Klaviyo. Its pricing page lists Composer as &ldquo;An AI marketing agent that creates
+        campaigns and audits flows from a prompt.&rdquo;
+      </p>
       <ul className="list-disc pl-6 mb-8 space-y-2">
         <li>
-          <strong>Works with:</strong> Klaviyo accounts. Order tracking turns on when Shopify is
-          connected, and returns, subscription and loyalty skills need connected tools such as
-          Loop, Recharge or Yotpo.
+          <strong>Works with:</strong> Klaviyo accounts. Klaviyo&apos;s setup guide says it takes in
+          information from your Shopify store, and you can add custom skills and tools.
         </li>
         <li>
           <strong>Pricing:</strong> Klaviyo&apos;s{' '}
@@ -641,21 +716,25 @@ export const post: BlogPost = {
           >
             pricing page
           </a>{' '}
-          bills it by conversations resolved without a person, with the first 50 free as a
-          one-time trial.
+          bills it by AI resolutions, meaning conversations resolved without a person. The Free
+          plan includes 10 resolutions a month.
         </li>
         <li>
           <strong>Best for:</strong> brands already running email and SMS in Klaviyo.
         </li>
         <li>
-          <strong>Watch out for:</strong> custom skills and custom tools are still in open beta.
+          <strong>Watch out for:</strong> the pricing page shows no per-resolution rate. Its
+          build-your-own section lists Customer Agent at $700 a month without saying how many
+          resolutions that covers, so ask before you sign.
         </li>
       </ul>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">3. Shopping Assistants and Product Discovery</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">
+        3. Shopping Assistants: Best AI Agents for Cross-Selling Products
+      </h2>
       <p className="mb-8">
-        Shopping assistants work before the sale. They answer product questions, recommend items and
-        guide hesitant shoppers to checkout. These two price very differently.
+        An AI agent for shopping works before the sale. They answer product questions, recommend items and
+        guide hesitant shoppers to checkout. These two price in different ways.
       </p>
 
       <h3 className="text-xl font-bold mt-6 mb-3">Rep AI: Best for Proactive Selling on Shopify</h3>
@@ -671,8 +750,8 @@ export const post: BlogPost = {
         </a>{' '}
         describes a proactive assistant. It spots shoppers who hesitate, opens a chat to recommend
         products and guide them to checkout, and handles order status, returns and cancellations
-        before handing off to live chat. It connects with Gorgias, Zendesk, Klaviyo, Attentive,
-        Postscript and Tapcart.
+        before handing off to live chat. The listing names integrations with Gorgias, Klaviyo,
+        Kustomer, Richpanel, Tapcart and Zendesk.
       </p>
       <ul className="list-disc pl-6 mb-6 space-y-2">
         <li>
@@ -688,9 +767,19 @@ export const post: BlogPost = {
           and Salesforce Commerce Cloud integrations listed on its site.
         </li>
         <li>
-          <strong>Pricing:</strong> by store visitors. The free Pay-as-you-Grow plan covers 100
-          visitors a month. Starter is $104 a month for up to 10,000 visitors, Basic $209 for 25,000
-          and Standard $368 for 50,000, plus $12 per extra 1,000 visitors, with a 14-day trial.
+          <strong>Pricing:</strong> by monthly website sessions.{' '}
+          <a
+            href="https://www.hellorep.ai/pricing"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#B23E13] hover:underline"
+          >
+            Rep AI&apos;s pricing page
+          </a>{' '}
+          lists Support at $15, Sales at $29 and Concierge (sales and support) at $37 a month billed
+          annually, or $19, $39 and $46 billed monthly, each for up to 3,000 sessions, with a
+          14-day free trial. Its Shopify listing adds a Pay-as-you-Grow plan that is free to install
+          and bills $12 per 1,000 sessions.
         </li>
         <li>
           <strong>Best for:</strong> Shopify stores with steady traffic, where saving sales matters
@@ -698,7 +787,7 @@ export const post: BlogPost = {
         </li>
         <li>
           <strong>Watch out for:</strong> the bill follows traffic, so a burst of paid visitors can
-          raise it even if few of them chat. Model it on visitors, not tickets.
+          raise it even if few of them chat. Model it on sessions, not tickets.
         </li>
       </ul>
 
@@ -723,7 +812,8 @@ export const post: BlogPost = {
       <ul className="list-disc pl-6 mb-6 space-y-2">
         <li>
           <strong>Works with:</strong> Shopify, WooCommerce and Salesforce Commerce Cloud, and
-          helpdesks including Zendesk, Gorgias, Intercom and Gladly.
+          helpdesks its Shopify listing names, including Zendesk, Gorgias, Gladly, Kustomer,
+          Freshdesk and Salesforce.
         </li>
         <li>
           <strong>Pricing:</strong> by AI conversation.{' '}
@@ -783,7 +873,9 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-8 mb-4">4. On-Site Search and Discovery: Algolia</h2>
       <p className="mb-4">
-        Algolia is search infrastructure, not a chat widget. It indexes your catalog and returns
+        Algolia is search infrastructure, not a chat widget. For a team comparing the best agentic
+        AI platforms for ecommerce to build its own shopping agent on, it is the developer option in
+        this guide. It indexes your catalog and returns
         results as shoppers type, with AI ranking on its Grow Plus plan. Its{' '}
         <a
           href="https://www.algolia.com/products/ai/agent-studio"
@@ -836,7 +928,9 @@ export const post: BlogPost = {
         </li>
       </ul>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">5. Merchant Back Office Agents</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">
+        5. Back Office: AI Agents for Ecommerce Automation and Analytics
+      </h2>
       <p className="mb-8">These agents work for you and your staff, not your shoppers.</p>
 
       <h3 className="text-xl font-bold mt-6 mb-3">
@@ -852,22 +946,25 @@ export const post: BlogPost = {
         >
           help center
         </a>{' '}
-        says it can analyze data, manage orders, edit products, create content and generate custom
-        apps, and that it presents changes for your review first. It is part of{' '}
+        says it can forecast, compare or summarize store data, edit orders, create content such as
+        product descriptions and images, build Shopify Flow workflows that do repeated work, and
+        generate custom apps. It presents changes for your review first. That makes it the first of
+        the AI agents for ecommerce content generation to try on Shopify. Shopify&apos;s{' '}
         <a
           href="https://help.shopify.com/en/manual/ai-powered-tools/shopify-magic"
           target="_blank"
           rel="noopener noreferrer"
           className="text-[#B23E13] hover:underline"
         >
-          Shopify Magic
-        </a>
-        , the AI features Shopify says are free regardless of plan.
+          AI features page
+        </a>{' '}
+        says many of its AI features cost nothing extra, but availability can vary by plan, device
+        and language.
       </p>
       <ul className="list-disc pl-6 mb-6 space-y-2">
         <li>
-          <strong>Works with:</strong> Shopify stores. Staff can use it within their admin
-          permissions.
+          <strong>Works with:</strong> Shopify stores, from any page of the admin on desktop or in
+          the Shopify app.
         </li>
         <li>
           <strong>Pricing:</strong>{' '}
@@ -895,12 +992,16 @@ export const post: BlogPost = {
           >
             setup guide
           </a>{' '}
-          says Sidekick can&apos;t talk to your customers or handle support conversations, and
-          isn&apos;t available in the admin on a mobile browser.
+          says Sidekick can&apos;t talk to your customers or handle customer support conversations
+          on your behalf.
         </li>
       </ul>
 
       <h3 className="text-xl font-bold mt-6 mb-3">Polar Analytics: Best for Store Data and Reporting</h3>
+      <p className="mb-4">
+        Of the best AI agents for ecommerce analytics we checked, Polar is the one built only for
+        store data.
+      </p>
       <p className="mb-4">
         <a
           href="https://www.polaranalytics.com/"
@@ -999,8 +1100,8 @@ export const post: BlogPost = {
             </tr>
             <tr className="bg-white">
               <td className="border p-3">Zendesk AI agents</td>
-              <td className="border p-3">Per automated resolution</td>
-              <td className="border p-3">Not published</td>
+              <td className="border p-3">$2.00 per automated resolution (pay-as-you-go)</td>
+              <td className="border p-3">3,000 &times; $2.00 = $6,000, less your plan&apos;s dollar allowance</td>
               <td className="border p-3">Agent seats</td>
             </tr>
             <tr className="bg-gray-50">
@@ -1011,9 +1112,9 @@ export const post: BlogPost = {
             </tr>
             <tr className="bg-white">
               <td className="border p-3">Rep AI</td>
-              <td className="border p-3">Per store visitor</td>
+              <td className="border p-3">Per website session</td>
               <td className="border p-3">Depends on traffic, not tickets</td>
-              <td className="border p-3">$12 per extra 1,000 visitors</td>
+              <td className="border p-3">Sessions past your plan</td>
             </tr>
           </tbody>
         </table>
@@ -1047,7 +1148,7 @@ export const post: BlogPost = {
       </div>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">
-        Build vs Buy: When a Custom Ecommerce AI Agent Wins
+        Building Custom AI Agents for Ecommerce: When Build Beats Buy
       </h2>
 
       <h3 className="text-xl font-bold mt-6 mb-3">An Off-the-Shelf Agent Is Enough When</h3>
@@ -1070,8 +1171,8 @@ export const post: BlogPost = {
       <h3 className="text-xl font-bold mt-6 mb-3">The Middle Path: Rent the Agent, Build the Actions</h3>
       <p className="mb-6">
         Many gaps close without replacing the vendor. Gorgias supports custom actions that call
-        other apps, Fin uses data connectors to update external systems, and Klaviyo has custom
-        tools in open beta. If one missing action is the only problem, a small integration costs
+        other apps, Fin uses data connectors to update external systems, and Klaviyo lets you
+        create custom skills and tools. If one missing action is the only problem, a small integration costs
         less than a new agent. Our{' '}
         <a href="/services/ai-automation" className="text-[#B23E13] hover:underline">
           AI workflow automation
@@ -1131,8 +1232,8 @@ export const post: BlogPost = {
           long you keep them and whether processing stays in the US.
         </li>
         <li>
-          <strong>Per-resolution fees outgrow the build.</strong> When a year of fees costs more
-          than the build plus a year of upkeep, owning is cheaper.
+          <strong>Per-resolution fees grow with every conversation.</strong> A custom agent is
+          quoted as a fixed build price, with support quoted in writing after scoping.
         </li>
       </ul>
       <p className="mb-8">
@@ -1144,7 +1245,11 @@ export const post: BlogPost = {
         <a href="/services/ai-customer-support-agents" className="text-[#B23E13] hover:underline">
           AI customer support agents
         </a>
-        . If you only need a chatbot that answers without acting on your systems,{' '}
+        . For agents built only for Shopify, see our{' '}
+        <a href="/services/shopify-ai-agents" className="text-[#B23E13] hover:underline">
+          Shopify AI agent development
+        </a>{' '}
+        page. If you only need a chatbot that answers without acting on your systems,{' '}
         <a href="/services/ai-chatbot-development" className="text-[#B23E13] hover:underline">
           AI chatbot development
         </a>{' '}
@@ -1209,7 +1314,7 @@ export const post: BlogPost = {
         </li>
         <li>
           <strong>Trial it on real conversations.</strong> Gorgias offers 7 days, Fin and Rep AI 14
-          days, and Klaviyo 50 free conversations. Measure resolution rate, escalation rate,
+          days, and Klaviyo&apos;s Free plan 10 resolutions a month. Measure resolution rate, escalation rate,
           customer satisfaction and cost per resolved conversation.
         </li>
         <li>
@@ -1229,7 +1334,9 @@ export const post: BlogPost = {
           agentic storefronts
         </a>{' '}
         share eligible products with ChatGPT, Google AI Mode and Gemini, Microsoft Copilot and Meta
-        by default. That is a separate project, covered on our{' '}
+        by default. That is how Shopify agentic commerce works today, and the agentic commerce
+        optimization work behind it (clean product data, prices, stock and policies) is a separate
+        project, covered on our{' '}
         <a href="/agentic-commerce" className="text-[#B23E13] hover:underline">
           agentic commerce
         </a>{' '}
@@ -1277,7 +1384,8 @@ export const post: BlogPost = {
       <p className="text-sm text-gray-500 italic">
         Checked on September 17, 2026 against vendor pages from Gorgias, Fin and Intercom, Zendesk,
         Klaviyo, Rep AI, Alhena and Algolia, and Shopify&apos;s help center and developer docs,
-        all linked above. Prices change often, so confirm on each
+        all linked above. Every price, and the Sidekick, Klaviyo, Fin, Rep AI and Alhena details,
+        were rechecked on December 6, 2026. Prices change often, so confirm on each
         vendor&apos;s site before you buy. Commerceflo details come from factoryjet.com/commerceflo and
         commerceflo.ai. Polar Analytics was checked against polaranalytics.com on November 18, 2026.
         One product here, Polar Analytics, links to this guide, and we added it after that link
