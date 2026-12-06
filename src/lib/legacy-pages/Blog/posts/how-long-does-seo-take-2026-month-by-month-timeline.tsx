@@ -22,10 +22,20 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
     (Matt G. Southern, 4 Oct 2026). Internal Google analysis, not official documentation.
     https://www.seroundtable.com/google-search-crawling-indexing-serving-timelines-42225.html
     https://www.searchenginejournal.com/google-crawling-indexing-recovery-timing-ranges/591829/
-  - Ahrefs, How long does it take to rank in Google (15 May 2025): 1.74% of 1M random URLs (Sep 2023) reached
-    the top 10 within a year; 6.11% of 2M non-empty English URLs (Oct 2023); 40.82% of top-10 pages got there
-    within 1 month; 72.9% of top-10 pages are 3+ years old; average #1 page is 5 years old.
+  - Ahrefs, "How Long Does It Take to Rank in Google? And How Old Are Top Ranking Pages?" by Patrick Stox,
+    15 May 2025 (re-fetched 6 Dec 2026): "We took 1M random URLs seen by our crawler in September 2023";
+    "Only 1.74% of them did ... That's way down from 5.7% in 2017."; "2M random URLs created in October 2023
+    ... and only non-empty English content, 6.11% of them made it to the top 10 within 1 year."; "40.82% of
+    pages that ranked in the top 10 did so within 1 month."; "94% of the pages never actually ranked for high
+    volume keywords at all."; "After ~6 months, you may want to look at updating your content if you're still
+    not in the top 10."; from 1.3M random US keywords: "72.9% of pages in the Top 10 are more than 3 years old
+    vs 59% in 2017."; "13.7% of the pages seen in the top 10 were under 1 year old"; "On average, the #1
+    ranking page in Google is 5 years old. Back in 2017, this was just 2 years old." The study contains no
+    "3-6 months" figure and no "95%" figure.
     https://ahrefs.com/blog/how-long-does-it-take-to-rank/
+  - Ahrefs, "96.55% of Content Gets No Traffic From Google" by Tim Soulo, 1 Dec 2023 (fetched 6 Dec 2026):
+    "96.55% of all pages in our index get zero traffic from Google". Sample: Content Explorer, ~14 billion pages.
+    https://ahrefs.com/blog/search-traffic-study/
   - Orbit Media, How long does SEO take (modified 31 Oct 2024): 2–3 months for low-competition keywords,
     4–12 months for significant success, 2–3 years for high-competition keywords.
     https://www.orbitmedia.com/blog/how-long-does-seo-take/
@@ -45,6 +55,7 @@ const SRC = {
   illyesSer: 'https://www.seroundtable.com/google-search-crawling-indexing-serving-timelines-42225.html',
   illyesSej: 'https://www.searchenginejournal.com/google-crawling-indexing-recovery-timing-ranges/591829/',
   ahrefs: 'https://ahrefs.com/blog/how-long-does-it-take-to-rank/',
+  ahrefsTraffic: 'https://ahrefs.com/blog/search-traffic-study/',
   orbit: 'https://www.orbitmedia.com/blog/how-long-does-seo-take/',
   sel: 'https://searchengineland.com/guide/how-long-does-seo-take-to-work',
 };
@@ -58,7 +69,7 @@ const faqs = [
   },
   {
     q: 'How long does SEO take to work for a new website?',
-    a: 'Expect the slow end of every range. A new site has no links and no ranking history, so it starts with long-tail, low-competition terms and works up. Ahrefs found that only 1.74% of 1 million random new URLs reached the top 10 within a year, and the average page ranking first is 5 years old. Plan for 6 to 12 months before a new site earns steady organic traffic, and longer in crowded markets.',
+    a: 'Expect the slow end of every range. A new site has no links and no ranking history, so it starts with long-tail, low-competition terms and works up. Ahrefs found that only 1.74% of 1 million random URLs its crawler saw in September 2023 reached the top 10 within a year, and the average page ranking first is 5 years old. Plan for 6 to 12 months before a new site earns steady organic traffic, and longer in crowded markets.',
   },
   {
     q: 'Why does SEO take so long?',
@@ -74,7 +85,7 @@ const faqs = [
   },
   {
     q: 'How long does it take to rank on Google?',
-    a: 'Most pages never reach the top 10. In Ahrefs’ 2025 study, 1.74% of 1 million random URLs and 6.11% of 2 million non-empty English pages made the top 10 within a year. The pages that did get there often moved quickly: 40.82% of them reached the top 10 within one month. If a page has not moved after several months, it usually needs more depth or more links, not more patience.',
+    a: 'Most pages never reach the top 10. In Ahrefs’ study published 15 May 2025, 1.74% of 1 million random URLs (seen in September 2023) and 6.11% of 2 million non-empty English pages (created in October 2023) made the top 10 within a year. The pages that did get there often moved quickly: 40.82% of them reached the top 10 within one month. Ahrefs suggests updating a page that is still outside the top 10 after about 6 months.',
   },
   {
     q: 'How long do title tag changes take to show in Google?',
@@ -97,8 +108,8 @@ const faqs = [
     a: 'Month one is setup and diagnosis: a technical crawl of the site, Search Console and analytics checks, keyword research mapped to specific pages, and a competitor gap review. Quick fixes such as title rewrites can show within days. Rankings for new content rarely appear in month one.',
   },
   {
-    q: 'What should I expect in months 3 to 6 of SEO?',
-    a: 'This is when most sites see the first measurable results. Search Engine Land and most of the top-ranking guides put measurable results at 3 to 6 months. Look for impressions rising in Search Console, long-tail queries moving onto page two and page one, and the first organic leads.',
+    q: 'How long does it take to see SEO results?',
+    a: 'Most sites see the first measurable SEO results between months 3 and 6. Search Engine Land and most of the top-ranking guides put measurable results at 3 to 6 months. Look for impressions rising in Search Console, long-tail queries moving onto page two and page one, and the first organic leads.',
   },
   {
     q: 'How long does a website migration take to settle in Google?',
@@ -129,6 +140,10 @@ const faqs = [
     a: 'It does not add a separate clock. Google says there are no additional requirements to appear in AI Overviews or AI Mode: a page must be indexed and eligible to show with a snippet. So the AI Overview timeline is the indexing and ranking timeline. When we checked six versions of this question on Google US on 16 Nov 2026, all six showed an AI Overview above the organic results.',
   },
   {
+    q: 'Does Ahrefs say SEO takes 3 to 6 months?',
+    a: 'No. Ahrefs’ study “How Long Does It Take to Rank in Google?” (Patrick Stox, 15 May 2025) gives no 3 to 6 month figure. It found that 1.74% of 1 million random URLs reached the top 10 within a year, that 40.82% of top-10 pages got there within one month, and it suggests updating content still outside the top 10 after about 6 months. The 3 to 6 month range comes from guides such as Search Engine Land’s. The near-95% figure people recall is a separate Ahrefs study: 96.55% of pages get no traffic from Google (December 2023).',
+  },
+  {
     q: 'How long does it take to show up in Google AI Overviews?',
     a: 'As long as it takes to be indexed and ranked well enough to be chosen, because Google uses the same eligibility rules as normal search. Google’s AI features troubleshooting page says crawling can take anywhere from several days to several months. Clear, direct answers near the top of a page make it easier to quote once it is eligible.',
   },
@@ -137,7 +152,7 @@ const faqs = [
     a: 'Check Search Console monthly. Rising impressions, a growing count of indexed pages, and more queries sitting in positions 11 to 20 all mean Google is surfacing you more often. Clicks usually follow those signals. If impressions are flat after three months of steady work, something is blocking progress and is worth diagnosing.',
   },
   {
-    q: 'How long should I give an SEO agency before judging results?',
+    q: 'How long should you give an SEO company for results?',
     a: 'Judge the leading indicators at month three and the business results between months 6 and 12. Orbit Media puts significant success at 4 to 12 months. An agency that cannot show rising impressions, fixed technical issues and new pages indexed by month three has a problem that more time will not solve.',
   },
   {
@@ -208,11 +223,21 @@ const googleRows: Array<[string, string, string]> = [
   ['Core update recovery', '3–6 months', '6 months to 1 year (next core update)'],
 ];
 
+const ahrefsRows: Array<[string, string, string]> = [
+  ['Random URLs that reached the top 10 within a year', '1.74% (1M URLs, Sep 2023)', '5.7%'],
+  ['Non-empty English URLs that reached the top 10 within a year', '6.11% (2M URLs, Oct 2023)', 'Not given'],
+  ['Top-10 pages that got there within 1 month', '40.82%', 'Not given'],
+  ['Pages that never ranked for high-volume keywords', '94%', 'Not given'],
+  ['Top-10 pages more than 3 years old', '72.9%', '59%'],
+  ['Top-10 pages under 1 year old', '13.7%', '22%'],
+  ['Average age of the #1 result', '5 years', '2 years'],
+];
+
 const situationRows: Array<[string, string, React.ReactNode]> = [
   [
     'Brand-new website',
     'The slow end of every range: 6–12 months for steady traffic, longer in crowded markets',
-    <a key="1" href={SRC.ahrefs} {...ext}>Ahrefs: 1.74% of new URLs reach the top 10 in a year</a>,
+    <a key="1" href={SRC.ahrefs} {...ext}>Ahrefs: 1.74% of random URLs reach the top 10 in a year</a>,
   ],
   [
     'Established site, no SEO so far',
@@ -255,18 +280,20 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Jun 7, 2026',
-  dateModified: 'Nov 16, 2026',
+  dateModified: 'Dec 6, 2026',
   readTime: '12 min read',
   imageUrl: '/blog-images/how-long-does-seo-take-2026-month-by-month-timeline.webp',
   meta: {
-    title: 'How Long Does SEO Take? Month-by-Month Timeline (2027)',
+    title: 'How Long Does SEO Take? 2027 SEO Timeline | FactoryJet',
     description:
-      'SEO takes 3–6 months for measurable results and 6–12+ months for competitive terms. A month-by-month table, Google’s own timings and Ahrefs 2025 data.',
+      'How long does SEO take? Usually 3 to 6 months for measurable results and 6 to 12+ for competitive terms. Month-by-month table, Google timings, Ahrefs data.',
   },
+  quickAnswer:
+    'SEO usually takes 3 to 6 months to show measurable results and 6 to 12 months or more to win competitive keywords. Low-competition keywords can rank in 2 to 3 months; high-competition terms can take 2 to 3 years (Orbit Media). New sites start slowest: Ahrefs found 1.74% of random URLs reached the top 10 within a year.',
   keyTakeaways: [
     'SEO takes 3–6 months for measurable results and 6–12 months or more for competitive keywords. Low-competition terms can rank in 2–3 months; high-competition terms can take 2–3 years (Orbit Media).',
     'Google’s internal timings, shared by Gary Illyes in October 2026: about 20 hours to discover a new URL, about 30 days to recrawl one, 1–2 days for title changes, 3–6 months to recover from a core update.',
-    'Most pages never reach the top 10: 1.74% of 1 million random new URLs did within a year in Ahrefs’ 2025 study. Of the pages that did, 40.82% got there within a month.',
+    'Most pages never reach the top 10: 1.74% of 1 million random URLs (first seen in September 2023) did within a year in Ahrefs’ study of 15 May 2025. Of the pages that did, 40.82% got there within a month.',
     'Old pages dominate: 72.9% of top-10 results are over 3 years old and the average number one page is 5 years old (Ahrefs).',
     'AI Overviews add no separate clock. Google says a page only needs to be indexed and eligible for a snippet, so the AI Overview timeline is the normal SEO timeline.',
     'The five things that move your timeline: site age, authority, competition, content volume and technical health.',
@@ -328,6 +355,7 @@ export const post: BlogPost = {
       </div>
 
       {/* ── INTRO ───────────────────────────────────────────────────────── */}
+      <h2>How long does it take for SEO to work?</h2>
       <p>
         "How long does SEO take?" gets answered with "it depends" more than any other question in
         marketing. It does depend, but not on mystery. SEO is a chain of Google processes, each
@@ -377,7 +405,7 @@ export const post: BlogPost = {
       </p>
 
       {/* ── GOOGLE TIMINGS ──────────────────────────────────────────────── */}
-      <h2>How long Google itself takes: the timings it shared in 2027</h2>
+      <h2>How long Google itself takes: the timings it shared in October 2026</h2>
       <p>
         On 2 October 2026, at Search Central Live Deep Dive Europe in Barcelona, Google’s Gary
         Illyes showed typical and slowest times for the steps between publishing a page and seeing
@@ -436,6 +464,57 @@ export const post: BlogPost = {
         months.
       </p>
 
+      {/* ── AHREFS STUDY ─────────────────────────────────────────────────── */}
+      <h2>What Ahrefs’ study says about how long it takes to rank on Google</h2>
+      <p>
+        Ahrefs’ study is the one most often quoted on SEO timelines, and it is often misquoted. The
+        current version is{' '}
+        <a href={SRC.ahrefs} {...ext}>
+          “How Long Does It Take to Rank in Google? And How Old Are Top Ranking Pages?”
+        </a>{' '}
+        by Patrick Stox, published 15 May 2025. It updates an earlier 2017 study, and its samples were
+        collected in September and October 2023. These are its figures, checked against the study on 6 December 2026:
+      </p>
+      <div style={tableWrap}>
+        <table style={table}>
+          <thead>
+            <tr style={headRow}>
+              <th style={thCell}>Finding</th>
+              <th style={thCell}>2025 study</th>
+              <th style={thCell}>2017 study</th>
+            </tr>
+          </thead>
+          <tbody>
+            {ahrefsRows.map(([finding, now, then], i) => (
+              <tr key={finding} style={{ background: i % 2 === 0 ? '#fff' : '#FAFAF7' }}>
+                <td style={{ ...td, fontWeight: 600 }}>{finding}</td>
+                <td style={td}>{now}</td>
+                <td style={td}>{then}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p style={note}>
+        Source: Ahrefs, Patrick Stox, 15 May 2025, re-read on 6 December 2026. The ranking samples
+        were 1 million random URLs seen in September 2023 and 2 million non-empty English URLs
+        created in October 2023; the age figures come from 1.3 million random US keywords.
+      </p>
+      <p>Two things the study does not say, though both get attributed to it:</p>
+      <ul>
+        <li>
+          <strong>“3 to 6 months.”</strong> The study gives no such range. Its only time advice is
+          to update a page that is still outside the top 10 after about 6 months. The 3 to 6 month
+          figure comes from guides such as <a href={SRC.sel} {...ext}>Search Engine Land’s</a>.
+        </li>
+        <li>
+          <strong>“95% of pages.”</strong> No 95% figure appears in the ranking study. The closest
+          numbers are 94% of pages that never ranked for high-volume keywords, and a separate
+          Ahrefs study from 1 December 2023 that found{' '}
+          <a href={SRC.ahrefsTraffic} {...ext}>96.55% of pages get no traffic from Google</a>.
+        </li>
+      </ul>
+
       {/* ── MONTH BY MONTH NARRATIVE ────────────────────────────────────── */}
       <h2>What happens in each phase</h2>
 
@@ -492,7 +571,7 @@ export const post: BlogPost = {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-[#B23E13] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#9A3510] transition-colors shadow-sm"
           >
-            Book a 30-minute SEO review →
+            Book a 30-minute SEO review
           </a>
           <a
             href="/services/technical-seo"
@@ -503,7 +582,7 @@ export const post: BlogPost = {
         </div>
       </div>
 
-      <h3>Months 3–6: measurable results</h3>
+      <h3>Months 3–6: when most sites see SEO results</h3>
       <p>
         This is the window where most guides, including{' '}
         <a href={SRC.sel} {...ext}>Search Engine Land’s</a>, put measurable SEO results. Long-tail
@@ -546,7 +625,7 @@ export const post: BlogPost = {
         <li>
           <strong>Site age and history.</strong> A new domain has no links and no record with
           Google. Ahrefs found only{' '}
-          <a href={SRC.ahrefs} {...ext}>1.74% of 1 million random new URLs</a> reached the top 10
+          <a href={SRC.ahrefs} {...ext}>1.74% of 1 million random URLs</a> reached the top 10
           within a year. Expect the slow end of every range on a new site.
         </li>
         <li>
@@ -564,7 +643,7 @@ export const post: BlogPost = {
         <li>
           <strong>Content volume and quality.</strong> Ahrefs’ two samples tell the story: 1.74%
           of all random URLs reached the top 10 within a year, against 6.11% of non-empty English
-          pages. Leaving out empty and non-English pages more than triples the share, which tells you how much of the web never had a chance. A connected group of pages on one topic
+          pages. The second sample, limited to non-empty English pages created in October 2023, shows more than three times the share, which tells you how much of the web never had a chance. A connected group of pages on one topic
           also beats the same number of scattered posts.
         </li>
         <li>
@@ -690,7 +769,7 @@ export const post: BlogPost = {
           specific split by competition among the top results.
         </li>
         <li>
-          <a href={SRC.ahrefs} {...ext}>Ahrefs</a>: the only large dataset, updated in May 2025.
+          <a href={SRC.ahrefs} {...ext}>Ahrefs</a>: the only large dataset, published 15 May 2025.
           Many pages still quote its 2017 figure of 5.7%; the current number is 1.74%.
         </li>
         <li>
@@ -712,7 +791,8 @@ export const post: BlogPost = {
         market price ranges. If an SEO program has run for six months and the four signals above
         are flat, an outside read from{' '}
         <a href="/services/seo-consulting">SEO consulting</a> is worth more than another rank
-        report.
+        report. Small businesses that want this timeline run for them can see our{' '}
+        <a href="/services/small-business-seo">small business SEO</a> service.
       </p>
 
       {/* ── CTA ─────────────────────────────────────────────────────────── */}
