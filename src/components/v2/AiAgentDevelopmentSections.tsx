@@ -651,7 +651,7 @@ export default function AiAgentDevelopmentSections() {
                 </div>
                 <div className="fact">
                   <div className="sec">§04</div>
-                  <p>The three vendor categories are platforms (you build it yourself with LangGraph, CrewAI, or AutoGen), enterprise consultancies (wider transformation programs run by large teams), and specialist agentic AI development companies (custom-built, production-focused, faster than a consultancy, more accountable than a platform). If you are not sure an agent is the right first project, our <a href="/services/ai-consulting" style={{ color: 'var(--accent-text)', textDecoration: 'underline', textUnderlineOffset: 3 }}>AI consulting services</a> start with a readiness assessment and tell you.</p>
+                  <p>The three vendor categories are platforms (you build it yourself with LangGraph, CrewAI, or AutoGen; our guide on <a href="/blog/how-to-build-an-ai-agent-2026" style={{ color: 'var(--accent-text)', textDecoration: 'underline', textUnderlineOffset: 3 }}>how to build an AI agent</a> walks through the steps), enterprise consultancies (wider transformation programs run by large teams), and specialist agentic AI development companies (custom-built, production-focused, faster than a consultancy, more accountable than a platform). If you are not sure an agent is the right first project, our <a href="/services/ai-consulting" style={{ color: 'var(--accent-text)', textDecoration: 'underline', textUnderlineOffset: 3 }}>AI consulting services</a> start with a readiness assessment and tell you.</p>
                 </div>
                 <div className="fact">
                   <div className="sec">§05</div>
@@ -974,6 +974,7 @@ export default function AiAgentDevelopmentSections() {
             <div className="refs">
               <a href="/blog/what-is-an-ai-agent-cost-2026">AI agent development cost in 2027: build, run or rent</a>
               <a href="/blog/ai-agent-build-vs-buy-2026">Build or buy an AI agent? An honest decision guide</a>
+              <a href="/blog/how-to-build-an-ai-agent-2026">How to build an AI agent: 9 steps from first job to launch</a>
               <a href="/blog/enterprise-ai-agents-mid-sized-companies-buy-or-build-2026">Enterprise AI agents for mid-sized companies: what to buy, what to build</a>
               <a href="/blog/ai-customer-support-agent-architecture-guide">AI customer support agent architecture: Zendesk, Intercom and Gorgias</a>
               <a href="/blog/ai-agents-erp-netsuite-odoo-sap-business-one-2026">AI agents inside NetSuite, Odoo and SAP Business One</a>

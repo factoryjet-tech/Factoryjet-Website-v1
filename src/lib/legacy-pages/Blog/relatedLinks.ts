@@ -1126,13 +1126,23 @@ function buildGraph(all: BlogPost[], limit: number): Map<string, BlogPost[]> {
  * blog so every post is reachable through in-content links.
  */
 export function getRelatedPosts(post: BlogPost, all: BlogPost[], limit = 3): BlogPost[] {
-  // Broad words such as "companies" otherwise recommend unrelated city lists.
-  if (post.slug === 'best-ai-agent-development-companies-2026') {
-    const slugs = [
+  // Hand-picked lists where the topic graph goes wrong. Broad words such as "companies"
+  // otherwise recommend unrelated city lists, and the US "how to build an AI agent" guide
+  // otherwise recommends its UK twin, which a US page must not link to.
+  const pinned: Record<string, string[]> = {
+    'best-ai-agent-development-companies-2026': [
       'best-ai-agent-development-companies-small-business',
       'ai-agent-build-vs-buy-2026',
       'how-to-hire-an-ai-agent-developer-2026',
-    ];
+    ],
+    'how-to-build-an-ai-agent-2026': [
+      'ai-agent-build-vs-buy-2026',
+      'what-is-an-ai-agent-cost-2026',
+      'how-long-to-implement-an-ai-agent-2026',
+    ],
+  };
+  const slugs = pinned[post.slug];
+  if (slugs) {
     const bySlug = new Map(all.map((candidate) => [candidate.slug, candidate]));
     return slugs.flatMap((slug) => {
       const candidate = bySlug.get(slug);

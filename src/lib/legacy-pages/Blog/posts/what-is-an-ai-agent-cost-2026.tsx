@@ -742,7 +742,9 @@ export const post: BlogPost = {
         companies</a> covers what to buy and what to build, and{' '}
         <a href="/blog/ai-proof-of-concept-to-production-2026">AI proof of concept to production</a> covers how to scope
         the first paid step. For the calendar side of the budget, see{' '}
-        <a href="/blog/how-long-to-implement-an-ai-agent-2026">how long an AI agent takes to implement</a>.
+        <a href="/blog/how-long-to-implement-an-ai-agent-2026">how long an AI agent takes to implement</a>. For the
+        build itself, our guide on <a href="/blog/how-to-build-an-ai-agent-2026">how to build an AI agent</a> walks
+        through nine steps, from picking the first job to launch.
       </p>
 
       <h2 id="sources">Sources</h2>

@@ -97,6 +97,7 @@ import { post as bestOmnichannelCommerceSolutionShopifyPlus2026Post } from './po
 import { post as howToHireAnAiAgentDeveloper2026Post } from './posts/how-to-hire-an-ai-agent-developer-2026';
 import { post as aiAgentsRealEstateConstructionBuyersGuide2026Post } from './posts/ai-agents-real-estate-construction-buyers-guide-2026';
 import { post as aiAgentBuildVsBuy2026Post } from './posts/ai-agent-build-vs-buy-2026';
+import { post as howToBuildAnAiAgent2026Post } from './posts/how-to-build-an-ai-agent-2026';
 import { post as howToBuildAnAiAgentUk2026Post } from './posts/how-to-build-an-ai-agent-uk-2026';
 import { post as digitalMarketingForSmallBusinessIndiaPost } from './posts/digital-marketing-for-small-business-india';
 import { post as whatIsAgenticCommercePost } from './posts/what-is-agentic-commerce';
@@ -323,6 +324,7 @@ export const POSTS: BlogPost[] = [
   howToHireAnAiAgentDeveloper2026Post,
   aiAgentsRealEstateConstructionBuyersGuide2026Post,
   aiAgentBuildVsBuy2026Post,
+  howToBuildAnAiAgent2026Post,
   howToBuildAnAiAgentUk2026Post,
   // --- WEB DESIGN & STRATEGY ---
 {

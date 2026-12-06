@@ -231,7 +231,9 @@ export const post: BlogPost = {
         <a href="/blog/n8n-vs-zapier-vs-make-ai-workflow-automation-2026" className="text-[#B23E13] underline hover:text-[#F05A28]">n8n vs Zapier vs Make comparison</a>{' '}
         covers it in depth). LangGraph is a LangChain AI agent framework for coding, so an engineering team has to own the application (see{' '}
         <a href="/comparisons/n8n-vs-langchain-vs-crewai-enterprise" className="text-[#B23E13] underline hover:text-[#F05A28]">n8n vs LangChain vs CrewAI</a>
-        ). Each row links to the vendor&apos;s own page, which we read on October 5, 2026. We have not benchmarked the tools against each other, so the last column is a test to run on your own workflow.
+        ). Each row links to the vendor&apos;s own page, which we read on October 5, 2026. We have not benchmarked the tools against each other, so the last column is a test to run on your own workflow. Once you have picked a route, our guide on{' '}
+        <a href="/blog/how-to-build-an-ai-agent-2026" className="text-[#B23E13] underline hover:text-[#F05A28]">how to build an AI agent</a>{' '}
+        walks through the nine build steps, from choosing the first job to launch.
       </p>
       <div className="overflow-x-auto mb-8">
         <table className="w-full text-sm border-collapse">
