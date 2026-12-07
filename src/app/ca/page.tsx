@@ -1,15 +1,15 @@
 import type { Metadata } from 'next';
-import { Fragment } from 'react';
 import HeroInlineForm from '@/components/HeroInlineForm';
 import SiteHeader from '@/components/v2/SiteHeader';
 import SiteFooter from '@/components/v2/SiteFooter';
 import ModalCTAButton from '@/components/v2/ModalCTAButton';
 import AuFaq from '@/app/au/components/AuFaq';
-import { BuyBuildVisual } from '@/app/au/ai-consulting/ConsultingVisuals';
+import CanadaServices from './CanadaServices';
 import '@/components/v2/AiAgentDevelopmentSections.css';
 import '@/app/au/au-page.css';
 import '@/app/au/ai-consulting/page.css';
 import '@/app/ca/ca-page.css';
+import './ca-home.css';
 import { caHubAlternates } from '@/data/hreflangMap';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
@@ -33,11 +33,6 @@ const DESCRIPTION =
   'Shopify, WooCommerce and WordPress builds, AI agents and AI consulting for Canadian businesses. Fixed price per phase, you own the code, senior delivery team.';
 const H1 = 'Shopify and AI development in Canada';
 
-const crumbs = [
-  { name: 'FactoryJet', url: 'https://factoryjet.com' },
-  { name: 'Canada', url: CANONICAL },
-];
-
 /* ─── External sources (fetch-verified 2026-12-06) ─────────────────── */
 // CRA GST/HST rate calculator page (modified 2025-04-01): GST 5%; HST 15% NL, NB, PEI; 14% NS from 1 Apr 2025;
 // 13% ON; provincial tax on top of GST in QC 9.975%, BC 7%, MB 7%, SK 6%; AB, NT, NU, YT GST only.
@@ -60,25 +55,25 @@ const SRC_OPC_PROVINCIAL = 'https://www.priv.gc.ca/en/privacy-topics/privacy-law
 const SRC_STATCAN = 'https://www150.statcan.gc.ca/n1/daily-quotidien/260527/dq260527a-eng.htm';
 
 /* Service tiles. href is the Canada page where one exists, otherwise the North American page. */
-const SERVICES: { group: string; items: { href: string; t: string; d: string }[] }[] = [
+const SERVICES: { group: string; items: { href: string; t: string }[] }[] = [
   { group: 'Commerce', items: [
-    { href: '/services/shopify-development', t: 'Shopify development', d: 'New Shopify stores, theme builds and custom apps, set up for Canadian taxes, CAD and US dollar pricing, and French where you sell into Quebec.' },
-    { href: '/services/shopify-plus-agency', t: 'Shopify Plus', d: 'For brands that have outgrown standard Shopify: B2B price lists, checkout extensions, several storefronts and ERP links.' },
-    { href: '/services/shopify-migration-agency', t: 'Shopify migration', d: 'Moving from WooCommerce, Magento or BigCommerce to Shopify with products, customers, orders and URLs kept, so search traffic survives.' },
-    { href: '/services/woocommerce-development', t: 'WooCommerce development', d: 'WooCommerce stores built and fixed for speed, with payments, shipping rates and tax set up for Canada.' },
-    { href: '/services/ecommerce-development', t: 'Ecommerce development', d: 'Custom ecommerce builds when an off-the-shelf theme will not do: complex catalogues, trade portals and integrations.' },
-    { href: '/b2b-ecommerce', t: 'B2B ecommerce', d: 'Online ordering for distributors and manufacturers: customer-specific pricing, reorder lists and orders that land in your ERP.' },
+    { href: '/services/shopify-development', t: 'Shopify development' },
+    { href: '/services/shopify-plus-agency', t: 'Shopify Plus' },
+    { href: '/services/shopify-migration-agency', t: 'Shopify migration' },
+    { href: '/services/woocommerce-development', t: 'WooCommerce development' },
+    { href: '/services/ecommerce-development', t: 'Ecommerce development' },
+    { href: '/b2b-ecommerce', t: 'B2B ecommerce' },
   ] },
   { group: 'AI', items: [
-    { href: '/ca/ai-consulting', t: 'AI consulting in Canada', d: 'Find the two or three places AI pays off, check your data against PIPEDA and Quebec Law 25, then decide buy or build.' },
-    { href: '/services/ai-agent-development', t: 'AI agent development', d: 'Custom AI agents that read orders, chase invoices and update your systems, built for you and owned by you.' },
-    { href: '/services/ai-automation', t: 'AI automation', d: 'Repeated workflows between the tools you already use, automated with an approval step where a person must check.' },
-    { href: '/services/ai-receptionist', t: 'AI receptionist', d: 'An AI voice agent that answers calls, books appointments and passes the hard ones to a person.' },
-    { href: '/services/ai-chatbot-development', t: 'AI chatbot development', d: 'A chatbot that answers from your own content and hands over to staff when it should.' },
+    { href: '/ca/ai-consulting', t: 'AI consulting in Canada' },
+    { href: '/services/ai-agent-development', t: 'AI agent development' },
+    { href: '/services/ai-automation', t: 'AI automation' },
+    { href: '/services/ai-receptionist', t: 'AI receptionist' },
+    { href: '/services/ai-chatbot-development', t: 'AI chatbot development' },
   ] },
   { group: 'Web and search', items: [
-    { href: '/services/wordpress-development', t: 'WordPress development', d: 'Fast WordPress sites and WooCommerce stores, built so your team can edit them without calling a developer.' },
-    { href: '/services/ai-seo', t: 'AI SEO', d: 'Getting your business named in ChatGPT, Perplexity and Google AI answers, not only in the blue links.' },
+    { href: '/services/wordpress-development', t: 'WordPress development' },
+    { href: '/services/ai-seo', t: 'AI SEO' },
   ] },
 ];
 
@@ -172,12 +167,6 @@ const jsonLd = {
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['[data-speakable="true"]'] },
       about: { '@id': 'https://factoryjet.com/#organization' },
       publisher: { '@id': 'https://factoryjet.com/#organization' },
-      breadcrumb: { '@id': `${CANONICAL}#breadcrumb` },
-    },
-    {
-      '@type': 'BreadcrumbList',
-      '@id': `${CANONICAL}#breadcrumb`,
-      itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.url })),
     },
     {
       '@type': 'ItemList',
@@ -228,24 +217,14 @@ export default function CanadaHubPage() {
 
       <SiteHeader logoHref="/ca" />
       <div className="aiAgentPage auPage auConsultVisual caPage caHub">
-      <nav className="crumbs" aria-label="Breadcrumb">
-        <div className="wrap">
-          {crumbs.map((item, index) => (
-            <Fragment key={item.url}>
-              {index > 0 && ' / '}
-              {index === crumbs.length - 1 ? <b aria-current="page">{item.name}</b> : <a href={item.url}>{item.name}</a>}
-            </Fragment>
-          ))}
-        </div>
-      </nav>
       <main id="ca-content">
 
         {/* ═══ HERO ═══ */}
         <section className="hero" id="hero">
           <div className="wrap hero-grid">
             <div className="hero-copy">
-              <div className="eyebrow">FactoryJet Canada</div>
-              <h1>{H1}</h1>
+              <div className="eyebrow">Commerce. AI. Built around your business.</div>
+              <h1><span>Shopify and AI</span> <span>development in Canada</span></h1>
               <p className="lead">
                 FactoryJet designs, builds and supports Shopify and WooCommerce stores, WordPress sites and custom AI agents
                 for Canadian businesses. One senior team takes a project from the first call to a live system, quotes each
@@ -259,7 +238,6 @@ export default function CanadaHubPage() {
                 <span>CANADA · WHAT WE BUILD</span>
                 <span className="sys"><span>COMMERCE</span><span>AI</span><span>WEB</span></span>
               </div>
-              <div className="consult-hero-art" aria-hidden="true"><BuyBuildVisual /></div>
               <div className="specpanel-body">
                 <div className="specrow run"><span className="idx">Shopify, Shopify Plus, WooCommerce</span><span className="title">Stores that sell in CAD and USD</span><span className="tag">Commerce</span></div>
                 <div className="specrow run"><span className="idx">consulting, agents, receptionists</span><span className="title">AI built on your own data</span><span className="tag">AI</span></div>
@@ -328,37 +306,7 @@ export default function CanadaHubPage() {
           </div>
         </section>
 
-        {/* ═══ SERVICES DIRECTORY ═══ */}
-        <section className="section platforms" id="services">
-          <div className="wrap">
-            <div className="section-head plat-head">
-              <div>
-                <div className="eyebrow">Services for Canada</div>
-                <h2>Commerce, AI and web. One team.</h2>
-              </div>
-              <p>
-                Pick the line closest to your project. Every page explains what we build, how a project runs and what to ask
-                any agency before you hire one.
-              </p>
-            </div>
-            {SERVICES.map((g) => (
-              <div key={g.group} className="ca-group">
-                <h3 className="ca-group-label">{g.group}</h3>
-                <ul className="agentdir-grid">
-                  {g.items.map((s) => (
-                    <li key={s.href}>
-                      <a href={s.href}>
-                        <span className="agentdir-t">{s.t}</span>
-                        <span className="agentdir-l">{s.d}</span>
-                        <span className="agentdir-go" aria-hidden="true">↗</span>
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </section>
+        <CanadaServices groups={SERVICES} />
 
         {/* ═══ SELLING ONLINE IN CANADA ═══ */}
         <section className="section facts" id="selling-in-canada">
