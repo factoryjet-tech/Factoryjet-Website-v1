@@ -15,8 +15,6 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 /*
  * /ca, the Canada hub. Built 2026-12-06, Canada wave 1.
- * Research: pipeline/research/CA-MARKET-RESEARCH-2026-12-06.md (21,285 keywords, 45 locations,
- * 179 SERPs, 88 AI assistant answers). The demand figures on this page come from that run.
  * Targets: "ai development company canada", "ecommerce agency canada", "shopify developer canada",
  * "wordpress developer canada", plus the brand.
  * Links: only to pages that exist today. Canada pages are added to SERVICES as each ships (and to
@@ -28,11 +26,12 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
  */
 
 const CANONICAL = 'https://factoryjet.com/ca';
-const UPDATED = '2026-12-06';
+const PUBLISHED = '2026-12-06';
+const UPDATED = '2026-12-07';
 const TITLE = 'Shopify, Ecommerce & AI Development Canada | FactoryJet';
 const DESCRIPTION =
   'Shopify, WooCommerce and WordPress builds, AI agents and AI consulting for Canadian businesses. Fixed price per phase, you own the code, senior delivery team.';
-const H1 = 'Shopify, Ecommerce and AI Development for Canadian Businesses';
+const H1 = 'Shopify and AI development in Canada';
 
 const crumbs = [
   { name: 'FactoryJet', url: 'https://factoryjet.com' },
@@ -83,23 +82,6 @@ const SERVICES: { group: string; items: { href: string; t: string; d: string }[]
   ] },
 ];
 
-/* Canadian demand from our 6 Dec 2026 research (Google Ads via DataForSEO, searches a month). */
-const CITY_DEMAND: { city: string; v: number }[] = [
-  { city: 'Toronto', v: 5730 }, { city: 'Montreal', v: 2320 }, { city: 'Calgary', v: 1500 },
-  { city: 'Vancouver', v: 1280 }, { city: 'Edmonton', v: 990 }, { city: 'Ottawa', v: 970 },
-  { city: 'Mississauga', v: 650 }, { city: 'Brampton', v: 500 },
-];
-const TERM_DEMAND: { kw: string; v: string; w: string; kd: string }[] = [
-  { kw: 'ai automation', v: '1,600', w: '100%', kd: 'Up over the last six months' },
-  { kw: 'ai consulting / consultant', v: '1,000', w: '63%', kd: 'Up about a fifth over six months' },
-  { kw: 'ai receptionist', v: '1,000', w: '63%', kd: 'Highest cost per click in the set' },
-  { kw: 'shopify developer', v: '480', w: '30%', kd: 'Plus 480 for shopify development' },
-  { kw: 'ai development', v: '480', w: '30%', kd: 'Mostly companies, some students' },
-  { kw: 'wordpress developer', v: '390', w: '24%', kd: 'Plus 260 for near me' },
-  { kw: 'ecommerce agency', v: '260', w: '16%', kd: 'Same again for ecommerce website design' },
-  { kw: 'woocommerce agency / developer', v: '10 to 20', w: '2%', kd: 'Each, across all of Canada' },
-];
-
 /* ─── FAQ source of truth (drives UI + FAQPage schema) ─────────────── */
 const FAQ_CATEGORIES = [
   { key: 'working', label: 'Working with us' },
@@ -143,7 +125,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     answer: 'For courier shipments into Canada from the US or Mexico, the Canada Border Services Agency says goods up to C$40 are duty and tax free, goods above C$40 and up to C$150 are duty free but taxed, and duties and taxes apply above C$150. Postal shipments follow different rules, and surtaxes apply to some US goods, so check current CBSA guidance for your products.',
     links: [{ href: SRC_CBSA, label: 'CBSA, CUSMA low-value shipments' }] },
   { category: 'commerce', question: 'Shopify or WooCommerce for a Canadian business?',
-    answer: 'Shopify suits most growing brands: hosting, security and checkout are handled for you, and it handles Canadian tax and two currencies well. WooCommerce suits businesses that want full control of a WordPress site, run a lot of content, or need unusual product rules. Searches in Canada for Shopify developers outnumber WooCommerce developers many times over, which also means a bigger pool of people to support a Shopify store later.' },
+    answer: 'Shopify suits most growing brands: hosting, security and checkout are handled for you, and it handles Canadian tax and two currencies well. WooCommerce suits businesses that want full control of a WordPress site, run a lot of content, or need unusual product rules.' },
   { category: 'commerce', question: 'Can you connect our store to our ERP or accounting software?',
     answer: 'Yes. We connect Shopify and WooCommerce to systems such as QuickBooks, Xero, NetSuite and Odoo, so orders, stock, customers and invoices move without retyping. For distributors and manufacturers that usually comes with B2B pricing and reorder tools on the store side. We agree which system owns each piece of data before we build anything.',
     links: [{ href: '/b2b-ecommerce', label: 'B2B ecommerce' }] },
@@ -162,7 +144,7 @@ const FAQ_ITEMS: { category: string; question: string; answer: string; links?: {
     answer: 'Yes. Common examples are an agent that answers order-status questions from live Shopify data, one that drafts product descriptions in English and French for a person to approve, and one that turns emailed trade orders into draft orders. Each one runs in your own accounts, logs what it did, and asks a person before anything a customer will see.',
     links: [{ href: '/services/shopify-ai-agents', label: 'Shopify AI agents' }] },
   { category: 'ai', question: 'Do you build AI receptionists for Canadian businesses?',
-    answer: 'Yes. An AI receptionist answers calls in a natural voice, books appointments, answers common questions and passes anything unusual to a person. In our Canadian research, ai receptionist was searched about 1,000 times a month, and advertisers paid more per click for it than for any other AI term in our Google Ads data. That tells you how many businesses are losing calls.',
+    answer: 'Yes. An AI receptionist answers calls in a natural voice, books appointments, answers common questions and passes anything unusual to a person.',
     links: [{ href: '/services/ai-receptionist', label: 'AI receptionist' }] },
 
   // ── Cost and contracts ──
@@ -185,7 +167,7 @@ const jsonLd = {
       headline: H1,
       description: DESCRIPTION,
       inLanguage: 'en-CA',
-      datePublished: UPDATED,
+      datePublished: PUBLISHED,
       dateModified: UPDATED,
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['[data-speakable="true"]'] },
       about: { '@id': 'https://factoryjet.com/#organization' },
@@ -238,7 +220,6 @@ export const metadata: Metadata = {
 };
 
 const extLink = { target: '_blank', rel: 'noopener noreferrer nofollow' } as const;
-const maxCity = CITY_DEMAND[0].v;
 
 export default function CanadaHubPage() {
   return (
@@ -246,7 +227,7 @@ export default function CanadaHubPage() {
       <script id="ld-ca-hub" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <SiteHeader logoHref="/ca" />
-      <div className="aiAgentPage auPage auConsultVisual caPage">
+      <div className="aiAgentPage auPage auConsultVisual caPage caHub">
       <nav className="crumbs" aria-label="Breadcrumb">
         <div className="wrap">
           {crumbs.map((item, index) => (
@@ -289,34 +270,17 @@ export default function CanadaHubPage() {
           </div>
         </section>
 
-        {/* ═══ LEDGER: what Canadians search (our own measurement) ═══ */}
-        <div className="ledger">
-          <div className="wrap">
-            {[
-              { v: '1,600', t: 'searches a month in Canada for “ai automation”, more than any ecommerce agency term we measured' },
-              { v: '480', t: 'a month for “shopify developer”, and 480 more for “shopify development”' },
-              { v: '48%', t: 'of the Canadian demand we measured comes from Ontario' },
-              { v: '32%', t: 'of the city-level demand comes from Toronto alone' },
-            ].map((r) => (
-              <div className="ledgercell" key={r.t}>
-                <div className="k">DataForSEO, Dec 2026</div>
-                <div className="v"><strong className="ledger-number">{r.v}</strong>{r.t}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-
         <div className="wrap byline">
           <div className="av" aria-hidden="true">FJ</div>
           <div className="who"><b>FactoryJet Canada practice</b><br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
-          <div className="upd">Last updated<br />6 December 2026</div>
+          <div className="upd">Last updated<br />7 December 2026</div>
         </div>
 
         {/* ═══ ANSWER FIRST ═══ */}
         <section className="section facts" id="facts">
           <div className="wrap">
             <div className="section-head">
-              <h2 data-speakable="true">What does FactoryJet do for Canadian businesses?</h2>
+              <h2 data-speakable="true">What we build for Canadian businesses</h2>
             </div>
             <div className="factswrap">
               <div className="factlist">
@@ -370,7 +334,7 @@ export default function CanadaHubPage() {
             <div className="section-head plat-head">
               <div>
                 <div className="eyebrow">Services for Canada</div>
-                <h2>Shopify, AI and WordPress developers in one team</h2>
+                <h2>Commerce, AI and web. One team.</h2>
               </div>
               <p>
                 Pick the line closest to your project. Every page explains what we build, how a project runs and what to ask
@@ -401,7 +365,7 @@ export default function CanadaHubPage() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Selling online in Canada</div>
-              <h2>Four things a Canadian store has to get right that a US template does not</h2>
+              <h2>Built for selling in Canada</h2>
             </div>
             <div className="factswrap">
               <div className="factlist">
@@ -477,7 +441,7 @@ export default function CanadaHubPage() {
             <div className="section-head head-split">
               <div className="eyebrow">Know what you are buying</div>
               <div>
-                <h2>Ecommerce agency, freelancer, large consultancy or a team that builds commerce and AI?</h2>
+                <h2>Choose the right delivery team</h2>
                 <p className="lead">
                   Search for an ecommerce agency or an AI development company in Canada and the results mix very different
                   kinds of business. Each suits someone.
@@ -504,56 +468,13 @@ export default function CanadaHubPage() {
           </div>
         </section>
 
-        {/* ═══ WHERE CANADIANS SEARCH ═══ */}
-        <section className="section platforms" id="demand">
-          <div className="wrap">
-            <div className="section-head plat-head">
-              <div>
-                <div className="eyebrow">Our own research</div>
-                <h2>What Canadian businesses search for, and where</h2>
-              </div>
-              <p>
-                In December 2026 we measured monthly Google searches for 68 service terms across Canada, all ten provinces
-                and 34 cities. AI terms now out-search ecommerce agency terms, and Toronto leads every city by a wide margin.
-              </p>
-            </div>
-            <div className="au-split">
-              <div className="demand">
-                <div className="demand-head"><span>Canada · Searches a month by term</span><b>DataForSEO</b></div>
-                <ul>
-                  {TERM_DEMAND.map((r) => (
-                    <li key={r.kw} className="demand-row">
-                      <div className="demand-top"><span className="demand-kw">{r.kw}</span><span className="demand-v">{r.v}<small> searches</small></span></div>
-                      <div className="demand-bar"><i style={{ width: r.w }} /></div>
-                      <div className="demand-kd">{r.kd}</div>
-                    </li>
-                  ))}
-                </ul>
-                <p className="demand-src">Source: Google Ads data via DataForSEO, Canada, December 2026</p>
-              </div>
-              <div className="demand">
-                <div className="demand-head"><span>Searches a month by city · 52 of the 68 terms</span><b>DataForSEO</b></div>
-                <ul>
-                  {CITY_DEMAND.map((r) => (
-                    <li key={r.city} className="demand-row">
-                      <div className="demand-top"><span className="demand-kw">{r.city}</span><span className="demand-v">{r.v.toLocaleString('en-CA')}<small> searches</small></span></div>
-                      <div className="demand-bar"><i style={{ width: `${Math.round((100 * r.v) / maxCity)}%` }} /></div>
-                    </li>
-                  ))}
-                </ul>
-                <p className="demand-src">Searched inside each city. Values under 20 a month left out, since Google rounds rare terms up to 10.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* ═══ CITIES ═══ */}
         <section className="section platforms" id="cities">
           <div className="wrap">
             <div className="section-head plat-head">
               <div>
                 <div className="eyebrow">Across Canada</div>
-                <h2>Working with businesses in Toronto, Vancouver, Montreal, Calgary and Ottawa</h2>
+                <h2>Working across Canada</h2>
               </div>
               <p>
                 Store builds and AI projects do not need anyone in your office every day. What changes by city is the mix of
@@ -562,8 +483,8 @@ export default function CanadaHubPage() {
             </div>
             <div className="ca-split">
             <div className="platlist" role="list">
-              <div className="plat plat-2col" role="listitem"><span className="capid">01</span><div className="plat-name"><h3>Toronto and the GTA</h3></div><p className="plat-build">The biggest market by far in our data. Distributors and manufacturers around the GTA want orders and quotes to flow into their ERP; DTC brands want Shopify stores that sell into the US as easily as into Ontario. See <a href="/ca/ai-consulting#toronto">AI consulting in Toronto</a>.</p></div>
-              <div className="plat plat-2col" role="listitem"><span className="capid">02</span><div className="plat-name"><h3>Montreal and Quebec</h3></div><p className="plat-build">Second in our data. Stores selling to Quebec customers need French as well as English, and AI systems that make automated decisions about people carry a specific duty under Law 25. We build bilingual Shopify and WordPress sites.</p></div>
+              <div className="plat plat-2col" role="listitem"><span className="capid">01</span><div className="plat-name"><h3>Toronto and the GTA</h3></div><p className="plat-build">Distributors and manufacturers around the GTA want orders and quotes to flow into their ERP; DTC brands want Shopify stores that sell into the US as easily as into Ontario. See <a href="/ca/ai-consulting#toronto">AI consulting in Toronto</a>.</p></div>
+              <div className="plat plat-2col" role="listitem"><span className="capid">02</span><div className="plat-name"><h3>Montreal and Quebec</h3></div><p className="plat-build">Stores selling to Quebec customers need French as well as English, and AI systems that make automated decisions about people carry a specific duty under Law 25. We build bilingual Shopify and WordPress sites.</p></div>
               <div className="plat plat-2col" role="listitem"><span className="capid">03</span><div className="plat-name"><h3>Vancouver and British Columbia</h3></div><p className="plat-build">Strong DTC and outdoor brands with a large US customer base. British Columbia has its own private-sector privacy law, which we check before any AI project touches customer data.</p></div>
               <div className="plat plat-2col" role="listitem"><span className="capid">04</span><div className="plat-name"><h3>Calgary and Edmonton</h3></div><p className="plat-build">Energy services, construction suppliers and trades businesses, where quoting, field paperwork and after-hours calls are the usual first AI projects. Alberta also has its own privacy law.</p></div>
               <div className="plat plat-2col" role="listitem"><span className="capid">05</span><div className="plat-name"><h3>Ottawa</h3></div><p className="plat-build">Technology and professional services firms, many selling to government, where documents, proposals and approvals are the work AI can help with first.</p></div>
@@ -576,7 +497,7 @@ export default function CanadaHubPage() {
         <AuFaq
           categories={FAQ_CATEGORIES}
           items={FAQ_ITEMS}
-          heading="Questions Canadian businesses ask before hiring us"
+          heading="Before you hire us"
           askLabel="Still have a question? Ask our team →"
           askNote="Replies within one business day."
           region="us"
