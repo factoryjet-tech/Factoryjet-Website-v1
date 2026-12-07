@@ -546,8 +546,8 @@ export default function AiConsultingCAPage() {
               <div className="eyebrow">The job, step by step</div>
               <h2>Eight jobs your AI consultant handles</h2>
               <p className="lead">
-                &ldquo;What is an AI consultant?&rdquo; shows up again and again in what Canadians ask Google about AI
-                consulting. Here is the honest answer, in the order the work usually happens.
+                An AI consultant assesses your workflows, data and risks before recommending what to buy or build.
+                Here is how that work runs.
               </p>
             </div>
             <div className="capgrid">
