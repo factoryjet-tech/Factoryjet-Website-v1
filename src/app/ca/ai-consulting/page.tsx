@@ -28,7 +28,8 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
  */
 
 const CANONICAL = 'https://factoryjet.com/ca/ai-consulting';
-const UPDATED = '2026-12-06';
+const PUBLISHED = '2026-12-06';
+const UPDATED = '2026-12-07';
 const TITLE = 'AI Consulting Canada | Toronto, Vancouver, Montreal | FactoryJet';
 const DESCRIPTION =
   'AI consultants for Canadian businesses: we find where AI pays off, check your data against PIPEDA and Quebec Law 25, then build what we recommend.';
@@ -308,7 +309,7 @@ const jsonLd = {
       headline: H1,
       description: DESCRIPTION,
       inLanguage: 'en-CA',
-      datePublished: UPDATED,
+      datePublished: PUBLISHED,
       dateModified: UPDATED,
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['[data-speakable="true"]'] },
       author: { '@id': 'https://factoryjet.com/#organization' },
@@ -491,7 +492,7 @@ export default function AiConsultingCAPage() {
         <div className="wrap byline">
           <div className="av" aria-hidden="true">FJ</div>
           <div className="who"><b>FactoryJet Canada practice</b><br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
-          <div className="upd">Last updated<br />6 December 2026</div>
+          <div className="upd">Last updated<br />7 December 2026</div>
         </div>
 
         {/* ═══ ANSWER-FIRST DEFINITION (GEO) ═══ */}

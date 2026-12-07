@@ -26,7 +26,8 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
  */
 
 const CANONICAL = 'https://factoryjet.com/ca';
-const UPDATED = '2026-12-06';
+const PUBLISHED = '2026-12-06';
+const UPDATED = '2026-12-07';
 const TITLE = 'Shopify, Ecommerce & AI Development Canada | FactoryJet';
 const DESCRIPTION =
   'Shopify, WooCommerce and WordPress builds, AI agents and AI consulting for Canadian businesses. Fixed price per phase, you own the code, senior delivery team.';
@@ -166,7 +167,7 @@ const jsonLd = {
       headline: H1,
       description: DESCRIPTION,
       inLanguage: 'en-CA',
-      datePublished: UPDATED,
+      datePublished: PUBLISHED,
       dateModified: UPDATED,
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['[data-speakable="true"]'] },
       about: { '@id': 'https://factoryjet.com/#organization' },
@@ -272,7 +273,7 @@ export default function CanadaHubPage() {
         <div className="wrap byline">
           <div className="av" aria-hidden="true">FJ</div>
           <div className="who"><b>FactoryJet Canada practice</b><br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
-          <div className="upd">Last updated<br />6 December 2026</div>
+          <div className="upd">Last updated<br />7 December 2026</div>
         </div>
 
         {/* ═══ ANSWER FIRST ═══ */}
