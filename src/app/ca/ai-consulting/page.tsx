@@ -32,7 +32,7 @@ const UPDATED = '2026-12-06';
 const TITLE = 'AI Consulting Canada | Toronto, Vancouver, Montreal | FactoryJet';
 const DESCRIPTION =
   'AI consultants for Canadian businesses: we find where AI pays off, check your data against PIPEDA and Quebec Law 25, then build what we recommend.';
-const H1 = 'AI Consulting in Canada: Find Where AI Pays Off, Then Build It';
+const H1 = 'AI consulting in Canada: from plan to production';
 
 /* ONE array drives the visible trail AND the BreadcrumbList JSON-LD. */
 const crumbs = [
@@ -380,18 +380,6 @@ const H1_EMPHASIS = H1.slice(H1_SPLIT + 2);
 const STEP_ICON = { width: 24, height: 24, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 1.5, strokeLinecap: 'round', strokeLinejoin: 'round' } as const;
 const CAP_ICON = { width: 24, height: 24, viewBox: '0 0 24 24', fill: 'none', stroke: '#C94A1A', strokeWidth: 1.6, strokeLinecap: 'round', strokeLinejoin: 'round', 'aria-hidden': true } as const;
 
-/* Canadian monthly demand, Google Ads via DataForSEO, 6 Dec 2026 (research file above). */
-const DEMAND: { kw: string; v: string; w: string; kd: string }[] = [
-  { kw: 'ai consulting / consultant / consultancy', v: '1,000', w: '100%', kd: 'The head term, all of Canada' },
-  { kw: 'ai consulting in Ontario', v: '480', w: '48%', kd: 'Almost half of Canadian demand' },
-  { kw: 'ai consulting in Toronto', v: '170', w: '17%', kd: 'Searched inside the city' },
-  { kw: 'ai consulting firm / company', v: '170', w: '17%', kd: 'Comparing providers' },
-  { kw: 'ai consulting services', v: '140', w: '14%', kd: 'Buyer intent' },
-  { kw: 'ai implementation', v: '140', w: '14%', kd: 'Wants delivery, not slides' },
-  { kw: 'ai consulting in Vancouver / Montreal', v: '90 each', w: '9%', kd: 'Searched inside each city' },
-  { kw: 'ai strategy consulting', v: '70', w: '7%', kd: 'Leadership searches' },
-];
-
 export default function AiConsultingCAPage() {
   return (
     <>
@@ -510,7 +498,7 @@ export default function AiConsultingCAPage() {
         <section className="section facts" id="facts">
           <div className="wrap">
             <div className="section-head">
-              <h2 data-speakable="true">What does an AI consultant do for a Canadian business?</h2>
+              <h2 data-speakable="true">What AI consulting covers</h2>
             </div>
             <div className="factswrap">
               <div className="factlist">
@@ -556,7 +544,7 @@ export default function AiConsultingCAPage() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">The job, step by step</div>
-              <h2>What an AI consultant actually does: eight jobs in plain English</h2>
+              <h2>Eight jobs your AI consultant handles</h2>
               <p className="lead">
                 &ldquo;What is an AI consultant?&rdquo; shows up again and again in what Canadians ask Google about AI
                 consulting. Here is the honest answer, in the order the work usually happens.
@@ -581,7 +569,7 @@ export default function AiConsultingCAPage() {
             <div className="section-head head-split">
               <div className="eyebrow">Know what you are buying</div>
               <div>
-                <h2>Big Four, independent consultant, software vendor or an AI consulting firm that builds?</h2>
+                <h2>Choose your AI consulting partner</h2>
                 <p className="lead">
                   Search for an AI consultant in Canada and the results mix four very different businesses. Each is right
                   for someone. The trick is knowing which one you are talking to before the proposal arrives.
@@ -624,7 +612,7 @@ export default function AiConsultingCAPage() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Check yourself first</div>
-              <h2>AI readiness checklist: five areas, fifteen questions</h2>
+              <h2>Is your business ready for AI?</h2>
               <p>
                 Open each area and tick off what is already true for your business. Three or more gaps in one area is
                 normal. It tells you where an AI readiness assessment should start.
@@ -653,7 +641,7 @@ export default function AiConsultingCAPage() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">How an engagement runs</div>
-              <h2>AI implementation consulting in six stages, from first call to a working system</h2>
+              <h2>From first call to working AI</h2>
               <p className="lead">
                 Open a stage to see what happens and what you get at the end of it. You can stop after any stage and keep
                 everything we have produced.
@@ -693,7 +681,7 @@ export default function AiConsultingCAPage() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">The decision most consultants skip</div>
-              <h2>Buy or build: an off-the-shelf AI tool or a custom AI agent?</h2>
+              <h2>Buy an AI tool or build your own?</h2>
             </div>
             <div className="factswrap">
               <div className="factlist">
@@ -745,7 +733,7 @@ export default function AiConsultingCAPage() {
           </div>
           <div className="definition-copy">
             <div className="eyebrow">After the advice</div>
-            <h2>Where an AI strategy usually leads next</h2>
+            <h2>Put your AI strategy to work</h2>
             <p>
               AI strategy consulting is only worth paying for if something ships at the end. These are the places our
               plans most often land, each handled by the same team that wrote the plan.
@@ -769,7 +757,7 @@ export default function AiConsultingCAPage() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">AI governance, in plain English</div>
-              <h2>PIPEDA, provincial privacy laws and responsible AI shape the plan before the engineering does</h2>
+              <h2>Plan for privacy from the start</h2>
             </div>
             <div className="factswrap">
               <div className="factlist">
@@ -830,7 +818,7 @@ export default function AiConsultingCAPage() {
             <div className="section-head plat-head">
               <div>
                 <div className="eyebrow">Who we work with</div>
-                <h2>AI consulting for small businesses and mid-sized firms across Canada</h2>
+                <h2>AI consulting for your business</h2>
               </div>
               <p>
                 Our AI consulting works best where a repeated, paper-heavy or inbox-heavy process eats up skilled
@@ -854,7 +842,7 @@ export default function AiConsultingCAPage() {
             <div className="section-head plat-head">
               <div>
                 <div className="eyebrow">Scope, not packages</div>
-                <h2>Four ways to work with our AI consultants. Which one fits you?</h2>
+                <h2>Four ways to work together</h2>
               </div>
               <p>
                 Every engagement is quoted for your scope, with a fixed price per stage, before work starts. Open each shape
@@ -901,11 +889,10 @@ export default function AiConsultingCAPage() {
             <div className="section-head plat-head" id="toronto">
               <div>
                 <div className="eyebrow">Toronto and the GTA</div>
-                <h2>AI consultant in Toronto: operations first, with privacy checked at the start</h2>
+                <h2>AI consulting in Toronto</h2>
               </div>
               <p>
-                Ontario accounts for almost half of the searches for AI consulting in Canada, and Toronto alone for about
-                one in six. GTA businesses we talk to are often manufacturers, distributors, professional firms and
+                GTA businesses we talk to are often manufacturers, distributors, professional firms and
                 ecommerce brands, where the first use cases are order entry, document reading and customer service
                 queues. Many of them sell into the US as well, so we plan for both sets of customers from day one.
               </p>
@@ -913,7 +900,7 @@ export default function AiConsultingCAPage() {
             <div className="section-head plat-head" id="vancouver-montreal" style={{ marginTop: 56 }}>
               <div>
                 <div className="eyebrow">Vancouver, Montreal, Calgary and Ottawa</div>
-                <h2>AI consulting in Vancouver and Montreal: the same team, your province’s rules</h2>
+                <h2>Vancouver and Montreal AI consulting</h2>
               </div>
               <p>
                 British Columbia and Quebec have their own private-sector privacy laws, and Alberta does too. A Montreal
@@ -925,9 +912,8 @@ export default function AiConsultingCAPage() {
             <div className="au-split">
               <div>
                 <p>
-                  Plenty of people search for an AI consultant in Toronto or type &ldquo;AI consulting near me&rdquo;,
-                  expecting to need someone down the road. For this kind of work you do not. What matters is who turns up
-                  to the workshop and who is still there after launch.
+                  Your AI consultant should understand your operations and stay involved through delivery. Ask who runs
+                  the workshop, who builds the system and who supports it after launch.
                 </p>
                 <p>
                   We run engagements remotely, with video workshops, shared process maps and written reports, scheduled
@@ -945,19 +931,6 @@ export default function AiConsultingCAPage() {
                   <li><a href="/services/ai-consulting">AI consulting in the US</a></li>
                 </ul>
               </div>
-              <div className="demand">
-                <div className="demand-head"><span>Canada · Monthly Search Demand</span><b>DataForSEO</b></div>
-                <ul>
-                  {DEMAND.map((r) => (
-                    <li key={r.kw} className="demand-row">
-                      <div className="demand-top"><span className="demand-kw">{r.kw}</span><span className="demand-v">{r.v}<small> searches</small></span></div>
-                      <div className="demand-bar"><i style={{ width: r.w }} /></div>
-                      <div className="demand-kd">{r.kd}</div>
-                    </li>
-                  ))}
-                </ul>
-                <p className="demand-src">Source: Google Ads data via DataForSEO, Canada and city locations, December 2026</p>
-              </div>
             </div>
           </div>
         </section>
@@ -968,12 +941,11 @@ export default function AiConsultingCAPage() {
             <div className="section-head plat-head">
               <div>
                 <div className="eyebrow">The honest comparison</div>
-                <h2>Canadian AI consulting firms worth knowing</h2>
+                <h2>Compare Canadian AI consulting firms</h2>
               </div>
               <p>
-                We are one option, not the only one. These AI consulting companies show up when Canadians search for an
-                AI consultancy or ask AI assistants for a recommendation. Each note is based on what the company says on
-                its own website. Talk to a few and pick the fit.
+                These Canadian firms offer different types of AI consulting. Each note is based on the services the
+                company describes on its own website. Compare their scope and delivery approach before choosing a team.
               </p>
             </div>
             <div className="platlist" role="list">
@@ -986,7 +958,7 @@ export default function AiConsultingCAPage() {
               ))}
             </div>
             <p className="sub-note">
-              Firms named from live Canadian search results and AI assistant answers for AI consulting questions, December 2026. Each other company’s own website was checked on 6 December 2026 for a Canadian office and the services named. Listing is not endorsement.
+              Each other company’s own website was checked on 6 December 2026 for a Canadian office and the services named. Listing is not endorsement.
             </p>
           </div>
         </section>
@@ -996,7 +968,7 @@ export default function AiConsultingCAPage() {
           <div className="wrap">
             <div className="section-head">
               <div className="eyebrow">Before you sign anything</div>
-              <h2>Six questions to ask any AI consulting firm</h2>
+              <h2>Six questions to ask your consultant</h2>
               <p className="lead">
                 Use these with every AI consulting firm on your shortlist, including us. A good AI consultant will enjoy
                 answering them. A weak one will change the subject.
@@ -1020,7 +992,7 @@ export default function AiConsultingCAPage() {
         <AuFaq
           categories={FAQ_CATEGORIES}
           items={FAQ_ITEMS}
-          heading="AI consulting questions Canadian business owners actually ask"
+          heading="AI consulting questions"
           askLabel="Still have a question? Ask our team →"
           askNote="Replies within one business day."
           region="us"
@@ -1031,7 +1003,7 @@ export default function AiConsultingCAPage() {
           <div className="wrap">
             <div>
               <div className="eyebrow">Ready when you are</div>
-              <h2>Find out where AI will actually pay off in your business</h2>
+              <h2>Find where AI pays off for you</h2>
               <p>
                 Send your name and work email. A solutions lead replies within one business day to book a short call about
                 your business, the use cases worth looking at, and whether an AI readiness assessment is the right first step.

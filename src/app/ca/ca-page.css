@@ -142,14 +142,8 @@ html body .aiAgentPage.auPage.auConsultVisual.caPage .specpanel-body .specrow .t
 /* ── Comparison table: sticky label column and a swipe hint on phones ────────── */
 .caPage .ca-swipe { display: none; }
 
-/* ── Research cards: equal height, footnote below the data ───────────────────── */
-.aiAgentPage.auPage.caPage #demand .au-split { align-items: stretch; }
-.aiAgentPage.auPage.caPage #demand .demand { display: flex; flex-direction: column; border-radius: 14px; box-shadow: var(--ca-shadow); }
-.aiAgentPage.auPage.caPage .demand-src { margin-top: auto; font-size: 12px; color: var(--ca-meta); }
-.aiAgentPage.auPage.caPage .demand-kd { font-size: 12px; }
-
 /* ── Readability floor: nothing under 12px ────────────────────────────────────── */
-html body .aiAgentPage.auPage.auConsultVisual.caPage :is(.qid, .tag, .vtag, .capid, .sec, .faq-nav-count, .eyebrow, .specpanel-bar, .specpanel-bar span, .specpanel-foot, .idx, .k, .upd, .t, .factlabel, .trigrows .t, li .t, .demand-head, .demand-head *, .demand-v small, .faq-category, .faqsrc, .plat-flag) { font-size: 12px; }
+html body .aiAgentPage.auPage.auConsultVisual.caPage :is(.qid, .tag, .vtag, .capid, .sec, .faq-nav-count, .eyebrow, .specpanel-bar, .specpanel-bar span, .specpanel-foot, .idx, .k, .upd, .t, .factlabel, .trigrows .t, li .t, .faq-category, .faqsrc, .plat-flag) { font-size: 12px; }
 .aiAgentPage.auPage.caPage .section-head { margin-bottom: 36px; }
 
 /* ── Even section rhythm ─────────────────────────────────────────────────────── */
@@ -163,16 +157,6 @@ html body .aiAgentPage.auPage.auConsultVisual.caPage :is(.qid, .tag, .vtag, .cap
 .caPage .factlist { container-type: inline-size; }
 @container (max-width: 520px) {
   .aiAgentPage.auPage.caPage .fact { grid-template-columns: minmax(0,1fr); row-gap: 6px; }
-}
-
-/* ── Soft reveal on scroll (CSS only, off for reduced motion) ─────────────────── */
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .caPage :is(.section-head, .fact, .agentdir-grid > li, .ca-photo, .plat) {
-      animation: ca-rise linear both; animation-timeline: view(); animation-range: entry 0% entry 40%;
-    }
-    @keyframes ca-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
-  }
 }
 
 /* ── Tablet ───────────────────────────────────────────────────────────────────── */
@@ -206,4 +190,37 @@ html body .aiAgentPage.auPage.auConsultVisual.caPage :is(.qid, .tag, .vtag, .cap
   .aiAgentPage.auPage.caPage .faq-catnav > * { flex: none; }
   .aiAgentPage.auPage.caPage .btn-primary { white-space: normal; text-align: center; }
   .aiAgentPage.auPage.caPage #services .agentdir-grid > li:first-child .agentdir-t { font-size: 18px; }
+}
+
+/* Canada headings need room for a complete thought, independent of AU layouts. */
+.aiAgentPage.auPage.auConsultVisual.caPage .section-head.plat-head {
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 24px 48px;
+  align-items: start;
+}
+.aiAgentPage.auPage.auConsultVisual.caPage .section-head.plat-head > p { padding-top: 40px; }
+.aiAgentPage.auPage.auConsultVisual.caPage .section-head h2 { max-width: none; }
+.aiAgentPage.auPage.auConsultVisual.caPage .hero h1 { font-size: clamp(36px, 3.4vw, 48px); max-width: none; }
+.aiAgentPage.auPage.auConsultVisual.caPage .section-head.head-split { max-width: none; }
+.aiAgentPage.auPage.auConsultVisual.caPage #locations .au-split { grid-template-columns: minmax(0, 1fr); }
+.aiAgentPage.auPage.auConsultVisual.caPage .byline .who { min-width: 0; }
+
+/* Hub labels name services rather than numbered steps. Give each label its own row. */
+html body .aiAgentPage.auPage.auConsultVisual.caHub .specpanel-body .specrow {
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px 16px;
+}
+html body .aiAgentPage.auPage.auConsultVisual.caHub .specrow .idx { grid-column: 1; grid-row: 1; }
+html body .aiAgentPage.auPage.auConsultVisual.caHub .specrow .title { grid-column: 1; grid-row: 2; }
+html body .aiAgentPage.auPage.auConsultVisual.caHub .specpanel-body .specrow .tag { grid-column: 2; }
+
+@media (max-width: 1100px) {
+  .aiAgentPage.auPage.auConsultVisual.caPage .section-head.plat-head { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .aiAgentPage.auPage.auConsultVisual.caPage .section-head.plat-head > p { padding-top: 0; }
+}
+@media (max-width: 640px) {
+  .aiAgentPage.auPage.auConsultVisual.caPage h2 { font-size: clamp(25px, 6.6vw, 30px); line-height: 1.16; }
+  .aiAgentPage.auPage.auConsultVisual.caPage .hero h1 { font-size: clamp(28px, 7.4vw, 34px); }
+  .aiAgentPage.auPage.auConsultVisual.caPage .byline { align-items: start; flex-wrap: wrap; gap: 12px; }
+  .aiAgentPage.auPage.auConsultVisual.caPage .byline .upd { margin-left: 48px; text-align: left; }
 }
