@@ -1,0 +1,120 @@
+/* Canada homepage: editorial service chapters, isolated from /ca/ai-consulting. */
+.aiAgentPage.auPage.auConsultVisual.caHub .hero { padding-block: 48px 40px; }
+.aiAgentPage.auPage.auConsultVisual.caHub .hero-grid { grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+.aiAgentPage.auPage.auConsultVisual.caHub .hero-copy { padding-top: 0; }
+.aiAgentPage.auPage.auConsultVisual.caHub .hero h1 { font-size: clamp(38px, 4.6vw, 62px); line-height: 1.06; letter-spacing: -.03em; margin-block: 22px 26px; text-wrap: initial; }
+.caHub .hero h1 > span { display: block; }
+.aiAgentPage.auPage.auConsultVisual.caHub .hero .lead { font-size: 16px; line-height: 1.7; max-width: 66ch; }
+.aiAgentPage.auPage.auConsultVisual.caHub .hero .specpanel { box-shadow: none; border-radius: 10px; }
+.aiAgentPage.auPage.auConsultVisual.caHub .hero .specpanel-bar { gap: 8px; padding: 18px; }
+.aiAgentPage.auPage.auConsultVisual.caHub .hero .sys { display: none; }
+.aiAgentPage.auPage.auConsultVisual.caHub .hero .specpanel-body { padding-inline: 18px; }
+.aiAgentPage.auPage.auConsultVisual.caHub .hero .specrow { padding-inline: 0; padding-block: 18px; }
+.aiAgentPage.auPage.auConsultVisual.caHub .hero .specrow .title { font-size: 17px; line-height: 1.4; }
+.aiAgentPage.auPage.auConsultVisual.caHub .hero .specrow .tag { display: none; }
+.aiAgentPage.auPage.auConsultVisual.caHub .hero .specpanel-foot { font-size: 12px; line-height: 1.6; }
+
+.aiAgentPage.auPage.auConsultVisual.caHub .ca-services { padding-bottom: 28px; }
+.aiAgentPage.auPage.auConsultVisual.caHub .ca-services .section-head { margin-bottom: 48px; }
+.caHub .ca-service-chapter { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; align-items: center; padding-block: 48px; border-top: 1px solid var(--line); }
+.caHub .ca-service-chapter:last-child { border-bottom: 1px solid var(--line); }
+.caHub .ca-service-copy { min-width: 0; }
+.caHub .ca-service-kicker { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-bottom: 24px; color: var(--accent-text); font: 12px/1.5 var(--mono); }
+.caHub .ca-service-kicker > span:last-child { color: var(--muted); }
+.aiAgentPage.auPage.auConsultVisual.caHub .ca-service-copy h3 { margin: 0 0 20px; font-size: clamp(28px, 2.7vw, 36px); line-height: 1.16; letter-spacing: -.03em; text-wrap: initial; }
+.aiAgentPage.auPage.auConsultVisual.caHub .ca-service-copy > p { margin: 0; max-width: 49ch; color: var(--body); font-size: 16px; line-height: 1.75; }
+.caHub .ca-service-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; list-style: none; padding: 0; margin: 28px 0 0; }
+.caHub .ca-service-links li { border-top: 1px solid var(--line); min-width: 0; }
+.caHub .ca-service-links a { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; padding-block: 13px; font-size: 13px; font-weight: 600; line-height: 1.5; transition: color 180ms ease; }
+.caHub .ca-service-links svg { flex: none; color: var(--accent-text); transition: transform 180ms ease; }
+.caHub .ca-service-chapter figure { position: relative; min-width: 0; margin: 0; padding: 36px 28px 18px; overflow: hidden; border-radius: 12px; }
+.caHub .ca-service-chapter figcaption { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; margin-top: 30px; color: var(--muted); font: 12px/1.6 var(--mono); }
+.caHub .ca-service-chapter figcaption > span { color: var(--ink); }
+.caHub .ca-commerce-art { background: #F2EEE7; }
+.caHub .ca-store-window { overflow: hidden; border: 1px solid #D8D1C7; border-radius: 7px; box-shadow: 0 18px 32px -18px #4A3C2D55; transform: rotate(-2deg); }
+.caHub .ca-window-bar { display: flex; align-items: center; justify-content: space-between; gap: 14px; height: 30px; padding-inline: 12px; background: #fff; color: var(--muted); font: 10px/1 var(--mono); }
+.caHub .ca-window-dots { display: flex; gap: 4px; }
+.caHub .ca-window-dots i { width: 4px; height: 4px; border-radius: 50%; background: #B9ADA1; }
+.caHub .ca-store-window > img { width: 100%; height: auto; }
+.caHub .ca-store-detail { position: relative; display: flex; align-items: center; gap: 12px; width: max-content; max-width: 100%; padding: 16px 20px; margin: -24px 0 0 auto; border: 1px solid #D8D1C7; background: white; box-shadow: 0 8px 20px -14px #4A3C2D88; }
+.caHub .ca-detail-symbol { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: #F6E8DF; color: var(--accent-text); }
+.caHub .ca-store-detail b, .caHub .ca-search-note b { display: block; font-size: 13px; font-weight: 600; }
+.caHub .ca-store-detail div > span, .caHub .ca-search-note div > span { display: block; margin-top: 3px; color: var(--muted); font-size: 11px; }
+
+.caHub .ca-ai { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 72px; }
+.caHub .ca-ai-art { background: #F8EAE2; }
+.caHub .ca-workflow { width: min(100%, 350px); margin: 0 auto; }
+.caHub .ca-workflow-top { display: flex; align-items: center; gap: 8px; color: #70412B; font: 12px/1.6 var(--mono); margin-bottom: 24px; }
+.caHub .ca-small-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent-text); }
+.caHub .ca-workflow-input { display: flex; align-items: center; gap: 14px; padding: 16px; border: 1px solid #D7BFAF; background: #FFFAF7; }
+.caHub .ca-workflow-input > svg { color: var(--accent-text); flex: none; }
+.caHub .ca-workflow-input b, .caHub .ca-agent-core b { display: block; font-size: 13px; font-weight: 600; }
+.caHub .ca-workflow-input div > span, .caHub .ca-agent-core div > span { display: block; margin-top: 3px; font-size: 11px; color: var(--muted); }
+.caHub .ca-step-mark { margin-left: auto; font: 11px/1 var(--mono); color: var(--muted); }
+.caHub .ca-workflow-line { width: 1px; height: 24px; background: #C66A42; margin: 0 auto; }
+.caHub .ca-agent-core { position: relative; display: flex; align-items: center; gap: 14px; background: #B23E13; color: #fff; padding: 20px 18px; border-radius: 7px; box-shadow: 0 10px 20px -14px #7B280F88; }
+.caHub .ca-agent-core div > span { color: #FFF1EB; line-height: 1.5; }
+.caHub .ca-agent-mark { display: grid; place-items: center; width: 38px; height: 38px; flex: none; border: 1px solid #D8987D; border-radius: 6px; font: 600 15px/1 var(--display); }
+.caHub .ca-approval { border: 1px solid #D7BFAF; background: white; padding: 16px; }
+.caHub .ca-approval-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; font-size: 13px; font-weight: 600; }
+.caHub .ca-approval-heading > span:last-child { color: #8A3D1D; background: #FAEEE6; padding: 3px 7px; font: 10px/1.4 var(--mono); }
+.caHub .ca-approval-row { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #EFE7E0; padding-block: 9px; color: var(--body); font-size: 12px; }
+.caHub .ca-approval-row > svg { color: #586848; }
+.caHub .ca-approval-action { display: flex; align-items: center; gap: 8px; padding-top: 12px; border-top: 1px solid #EFE7E0; }
+.caHub .ca-person { display: grid; place-items: center; width: 27px; height: 27px; border-radius: 50%; background: #F2E5DA; font-size: 10px; }
+.caHub .ca-approval-action b { font-size: 11px; font-weight: 500; }
+
+.caHub .ca-web-art { background: #EDEEE8; }
+.caHub .ca-publish-window { width: 87%; border: 1px solid #CFD1C5; border-radius: 7px; background: white; box-shadow: 0 18px 32px -18px #383F2B55; }
+.caHub .ca-publish-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; border-bottom: 1px solid #E5E6E0; padding: 12px; font-size: 11px; }
+.caHub .ca-publish-toolbar > span { display: flex; align-items: center; gap: 6px; }
+.caHub .ca-wordpress-mark { display: grid; place-items: center; width: 20px; height: 20px; border: 1px solid #494D40; border-radius: 50%; font: 800 13px/1 var(--display); }
+.caHub .ca-published { color: #4C613B; }
+.caHub .ca-publish-canvas { position: relative; padding: 26px 26px 0; }
+.caHub .ca-edit-label { font: 800 clamp(24px, 2.7vw, 36px)/1.1 var(--display); letter-spacing: -.03em; color: var(--ink); }
+.caHub .ca-edit-line { height: 4px; background: #D9DBD1; width: 65%; margin-top: 16px; }
+.caHub .ca-edit-line-short { width: 45%; margin-top: 7px; }
+.caHub .ca-edit-image { margin-top: 18px; overflow: hidden; max-height: 200px; }
+.caHub .ca-edit-image > img { width: 100%; height: auto; }
+.caHub .ca-edit-cursor { position: absolute; top: 60px; right: -18px; display: flex; align-items: center; gap: 7px; background: #B23E13; color: #fff; padding: 7px 10px; border-radius: 3px; font-size: 11px; transform: rotate(-4deg); }
+.caHub .ca-search-note { position: relative; display: flex; align-items: center; gap: 12px; margin: -10px 0 0 auto; padding: 18px; width: max-content; max-width: 100%; background: #fff; border: 1px solid #CFD1C5; box-shadow: 0 10px 20px -16px #383F2B66; }
+.caHub .ca-search-note > svg { color: var(--accent-text); }
+
+@media (hover: hover) and (pointer: fine) {
+  .caHub .ca-service-links a:hover { color: var(--accent-text); }
+  .caHub .ca-service-links a:hover svg { transform: translate(2px, -2px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .caHub .ca-service-links a, .caHub .ca-service-links svg { transition: none; }
+}
+@media (max-width: 1100px) {
+  .aiAgentPage.auPage.auConsultVisual.caHub .hero-grid { grid-template-columns: 1fr; }
+  .aiAgentPage.auPage.auConsultVisual.caHub .hero .specpanel { display: none; }
+  .aiAgentPage.auPage.auConsultVisual.caHub .hero h1 { font-size: clamp(44px, 6vw, 62px); }
+  .caHub .ca-service-chapter, .caHub .ca-ai { gap: 36px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .caHub .ca-service-links { grid-template-columns: 1fr; }
+  .caHub .ca-service-kicker > span:last-child { display: none; }
+  .caHub .ca-service-chapter figure { padding: 28px 20px 18px; }
+}
+@media (max-width: 900px) {
+  .caHub .ca-service-chapter, .caHub .ca-ai { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .caHub .ca-ai-art { grid-row: 2; }
+  .caHub .ca-service-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .aiAgentPage.auPage.auConsultVisual.caHub .hero { padding-block: 28px 24px; }
+  .aiAgentPage.auPage.auConsultVisual.caHub .hero h1 { font-size: clamp(36px, 7.4vw, 48px); margin-block: 18px 20px; text-wrap: balance; }
+  .caHub .hero h1 > span { display: inline; }
+  .aiAgentPage.auPage.auConsultVisual.caHub .hero .eyebrow { display: flex; font-size: 10px; letter-spacing: .02em; }
+  .aiAgentPage.auPage.auConsultVisual.caHub .ca-services .section-head { margin-bottom: 32px; }
+  .caHub .ca-service-chapter, .caHub .ca-ai { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-block: 32px; }
+  .caHub .ca-ai-art { grid-row: 2; }
+  .caHub .ca-service-kicker { margin-bottom: 16px; }
+  .aiAgentPage.auPage.auConsultVisual.caHub .ca-service-copy h3 { font-size: clamp(26px, 7.2vw, 30px); }
+  .caHub .ca-service-links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 20px; margin-top: 20px; }
+  .caHub .ca-service-links a { min-height: 56px; font-size: 13px; }
+  .caHub .ca-service-chapter figure { padding-inline: 20px; }
+  .caHub .ca-service-chapter figcaption { font-size: 12px; }
+  .caHub .ca-store-detail { padding: 12px; }
+  .caHub .ca-store-detail b, .caHub .ca-search-note b { font-size: 12px; }
+}
