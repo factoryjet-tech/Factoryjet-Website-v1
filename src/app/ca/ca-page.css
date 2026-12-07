@@ -222,5 +222,6 @@ html body .aiAgentPage.auPage.auConsultVisual.caHub .specpanel-body .specrow .ta
   .aiAgentPage.auPage.auConsultVisual.caPage h2 { font-size: clamp(25px, 6.6vw, 30px); line-height: 1.16; }
   .aiAgentPage.auPage.auConsultVisual.caPage .hero h1 { font-size: clamp(28px, 7.4vw, 34px); }
   .aiAgentPage.auPage.auConsultVisual.caPage .byline { align-items: start; flex-wrap: wrap; gap: 12px; }
+  .aiAgentPage.auPage.auConsultVisual.caPage .byline .who { flex: 1 1 calc(100% - 48px); }
   .aiAgentPage.auPage.auConsultVisual.caPage .byline .upd { margin-left: 48px; text-align: left; }
 }
