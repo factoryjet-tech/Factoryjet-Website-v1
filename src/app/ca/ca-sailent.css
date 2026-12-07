@@ -286,6 +286,9 @@
   .aiAgentPage.caSailent .ca-cta-bottom h2 { font-size: 38px; margin-bottom: 28px; }
   .aiAgentPage.caSailent .ca-cta-bottom p { font-size: 14px; }
 }
+@media (max-width: 479px) {
+  .aiAgentPage.caSailent .ca-principle-grid { grid-template-columns: 1fr; }
+}
 @media (max-width: 374px) {
   .aiAgentPage.caSailent .hero h1 { font-size: 34px; }
   .aiAgentPage.caSailent .ca-cta-bottom h2 { font-size: 32px; }
