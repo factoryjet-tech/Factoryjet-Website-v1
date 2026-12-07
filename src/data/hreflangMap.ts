@@ -36,6 +36,7 @@ export const homeAlternates = {
   'en-AE': 'https://factoryjet.com/uae',
   'en-GB': 'https://factoryjet.com/uk',
   'en-AU': 'https://factoryjet.com/au',
+  'en-CA': 'https://factoryjet.com/ca',
   'x-default': 'https://factoryjet.com',
 } as const
 
@@ -51,6 +52,7 @@ export const usHubAlternates = {
   'en-AE': 'https://factoryjet.com/uae',
   'en-GB': 'https://factoryjet.com/uk',
   'en-AU': 'https://factoryjet.com/au',
+  'en-CA': 'https://factoryjet.com/ca',
   'x-default': 'https://factoryjet.com',
 } as const
 
@@ -65,6 +67,22 @@ export const auHubAlternates = {
   'en-AE': 'https://factoryjet.com/uae',
   'en-GB': 'https://factoryjet.com/uk',
   'en-AU': 'https://factoryjet.com/au',
+  'en-CA': 'https://factoryjet.com/ca',
+  'x-default': 'https://factoryjet.com',
+} as const
+
+/**
+ * /ca (Canada market hub). Added 2026-12-06 with the Canada launch
+ * (pipeline/research/CA-MARKET-RESEARCH-2026-12-06.md). Same members as
+ * homeAlternates; en-CA was added to homeAlternates, usHubAlternates,
+ * auHubAlternates and /uk metadata.ts in the same change so every member returns it.
+ */
+export const caHubAlternates = {
+  'en-US': 'https://factoryjet.com',
+  'en-AE': 'https://factoryjet.com/uae',
+  'en-GB': 'https://factoryjet.com/uk',
+  'en-AU': 'https://factoryjet.com/au',
+  'en-CA': 'https://factoryjet.com/ca',
   'x-default': 'https://factoryjet.com',
 } as const
 
@@ -563,6 +581,7 @@ export const aiConsultingAlternates = {
   'en-US': 'https://factoryjet.com/services/ai-consulting',
   'en-GB': 'https://factoryjet.com/uk/ai-consulting',
   'en-AU': 'https://factoryjet.com/au/ai-consulting',
+  'en-CA': 'https://factoryjet.com/ca/ai-consulting',
   'x-default': 'https://factoryjet.com/services/ai-consulting',
 } as const
 

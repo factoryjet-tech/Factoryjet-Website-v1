@@ -82,6 +82,8 @@ export interface SiteFooterProps {
   /** Client strip at the top of the US/UK/AU footer. Default: true. Ignored by
    *  the India and UAE footer. */
   showClients?: boolean;
+  /** Label of the contact link in the brand block. Default: 'Talk to the founder'. */
+  contactLabel?: string;
   className?: string;
 }
 
@@ -206,6 +208,7 @@ export default function SiteFooter({
   variant = 'light',
   showRecognition = true,
   showClients = true,
+  contactLabel = 'Talk to the founder',
   className = '',
 }: SiteFooterProps) {
   // Explicit linkColumns prop takes precedence; fall back to locale-based defaults
@@ -250,7 +253,7 @@ export default function SiteFooter({
     : resolvedColumns === AU_FOOTER_COLUMNS ? AU_FOOTER_FEATURED_COLUMNS
     : undefined;
   if (compact !== undefined) {
-    return <UsSiteFooter logoText={logoText} tagline={tagline} copyright={copyright}
+    return <UsSiteFooter contactLabel={contactLabel} logoText={logoText} tagline={tagline} copyright={copyright}
       bottomLinks={bottomLinks} regions={regions} currentRegion={currentRegion}
       isDark={isDark} showRecognition={showRecognition} className={className}
       {...(compact && { columns: resolvedColumns, featured: compact })}
@@ -273,7 +276,7 @@ export default function SiteFooter({
               href="/contact"
               className="group mt-5 inline-flex items-center gap-2 font-fj-body text-[15px] font-semibold text-[#B23E13] transition-colors hover:text-[#F05A28]"
             >
-              Talk to the founder
+              {contactLabel}
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-0.5">
                 <path d="M3 7h8M7.5 3.5 11 7l-3.5 3.5" />
               </svg>

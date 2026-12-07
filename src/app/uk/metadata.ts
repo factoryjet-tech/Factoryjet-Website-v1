@@ -30,6 +30,7 @@ export const ukMetadata: Metadata = {
       "en-US": "https://factoryjet.com",
       "en-AE": "https://factoryjet.com/uae",
       "en-AU": "https://factoryjet.com/au",
+      "en-CA": "https://factoryjet.com/ca",
       "x-default": "https://factoryjet.com",
     },
   },

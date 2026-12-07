@@ -62,7 +62,7 @@ def growth(trend):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--market", required=True)
     mk = ap.parse_args().market
-    D = os.path.join(HERE, "data", f"market-{mk}-2026-09-24")
+    D = os.path.join(HERE, "data", f"market-{mk}-" + {"ca": "2026-12-06"}.get(mk, "2026-09-24"))
     K = json.load(open(os.path.join(D, "keywords.json")))["rows"]
     S = json.load(open(os.path.join(D, "serps.json")))
     A = json.load(open(os.path.join(D, "authority.json")))

@@ -28,9 +28,12 @@ export interface AuFaqProps {
   askLabel?: string;
   /** Small note under the ask button. */
   askNote?: string;
+  /** Lead region for the ask button. Default 'au'. /ca pages pass 'us' (2026-12-06:
+   *  the lead backend has no Canada region; Canadian leads are told apart by page). */
+  region?: 'au' | 'us';
 }
 
-export default function AuFaq({ categories, items, heading, intro, askLabel, askNote }: AuFaqProps) {
+export default function AuFaq({ categories, items, heading, intro, askLabel, askNote, region = 'au' }: AuFaqProps) {
   // Q01.. numbering follows the rendered order (category by category), so ids are stable per page.
   let n = 0;
   return (
@@ -51,7 +54,7 @@ export default function AuFaq({ categories, items, heading, intro, askLabel, ask
             </nav>
             {askLabel ? (
               <div className="faq-ask">
-                <ModalCTAButton label={askLabel} region="au" modalVariant="default" btnVariant="secondary-light" className="btn btn-ghost" />
+                <ModalCTAButton label={askLabel} region={region} modalVariant="default" btnVariant="secondary-light" className="btn btn-ghost" />
                 {askNote ? <p>{askNote}</p> : null}
               </div>
             ) : null}

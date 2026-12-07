@@ -26,6 +26,8 @@ interface UsSiteFooterProps {
   /** Client strip above the footer body. Default: true. Pages that render
    *  LogoBar hide it automatically through CSS (ClientLogoStrip.css). */
   showClients?: boolean;
+  /** Label of the contact link beside the wordmark. Default: 'Talk to the founder'. */
+  contactLabel?: string;
 }
 
 /** Static, progressively disclosed navigation. All original links and labels
@@ -33,7 +35,7 @@ interface UsSiteFooterProps {
 export default function UsSiteFooter({ logoText, tagline, copyright, bottomLinks,
   regions, currentRegion, isDark, showRecognition, className,
   columns = US_FOOTER_COLUMNS, featured = US_FOOTER_FEATURED_COLUMNS,
-  recognitionHeading = 'Recognized on', showClients = true }: UsSiteFooterProps) {
+  recognitionHeading = 'Recognized on', showClients = true, contactLabel = 'Talk to the founder' }: UsSiteFooterProps) {
   return (
     <footer className={`us-footer ${isDark ? 'us-footer--dark' : ''} ${className}`.trim()}>
       {showClients && <ClientLogoStrip />}
@@ -44,7 +46,7 @@ export default function UsSiteFooter({ logoText, tagline, copyright, bottomLinks
             <p className="us-footer__tagline">{tagline}</p>
           </div>
           <Link href="/contact" className="us-footer__contact">
-            Talk to the founder
+            {contactLabel}
             <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
               <path d="M3 9h12M9 3l6 6-6 6" />
             </svg>
