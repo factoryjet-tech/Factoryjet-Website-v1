@@ -6,13 +6,11 @@ import ModalCTAButton from '@/components/v2/ModalCTAButton';
 import AuFaq from '@/app/au/components/AuFaq';
 import CanadaServices from './CanadaServices';
 import '@/components/v2/AiAgentDevelopmentSections.css';
-import '@/app/au/au-page.css';
-import '@/app/au/ai-consulting/page.css';
-import '@/app/ca/ca-page.css';
-import './ca-home.css';
+import './ca-sailent.css';
+import CanadaHeroArt from './CanadaHeroArt';
 import { caHubAlternates } from '@/data/hreflangMap';
 import CanadaProof from './CanadaProof';
-import './ca-proof.css';
+
 
 /*
  * /ca, the Canada hub. Built 2026-12-06, Canada wave 1.
@@ -216,199 +214,70 @@ export default function CanadaHubPage() {
     <>
       <script id="ld-ca-hub" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-      <SiteHeader logoHref="/ca" />
-      <div className="aiAgentPage auPage auConsultVisual caPage caHub">
+      <SiteHeader logoHref="/ca" className="ca-sailent-header" />
+      <div className="aiAgentPage caSailent">
       <main id="ca-content">
-
-        {/* ═══ HERO ═══ */}
         <section className="hero" id="hero">
           <div className="wrap hero-grid">
+            <div className="ca-hero-art"><CanadaHeroArt /><span className="ca-art-caption">Commerce / AI / Web</span></div>
             <div className="hero-copy">
-              <div className="eyebrow">Commerce. AI. Built around your business.</div>
+              <div className="eyebrow">Built around your business</div>
               <h1><span>Shopify and AI</span> <span>development in Canada</span></h1>
-              <p className="lead">
-                FactoryJet designs, builds and supports Shopify and WooCommerce stores, WordPress sites and custom AI agents
-                for Canadian businesses. One senior team takes a project from the first call to a live system, quotes each
-                phase as a fixed price, and hands you the code from day one.
-              </p>
+              <p className="lead">Stores that sell. Systems that do the work. We build Shopify and WooCommerce stores, WordPress websites and custom AI agents for Canadian businesses.</p>
               <HeroInlineForm region="us" source="ca_hub_hero" submitLabel="Get a project estimate" trustText="A solutions lead replies within one business day with next steps and, after a short call, a fixed price in writing." />
             </div>
-            <div className="specpanel" aria-label="What we build for Canadian businesses">
-              <div className="specpanel-bar">
-                <span className="statusdot"></span>
-                <span>CANADA · WHAT WE BUILD</span>
-                <span className="sys"><span>COMMERCE</span><span>AI</span><span>WEB</span></span>
-              </div>
-              <div className="specpanel-body">
-                <div className="specrow run"><span className="idx">Shopify, Shopify Plus, WooCommerce</span><span className="title">Stores that sell in CAD and USD</span><span className="tag">Commerce</span></div>
-                <div className="specrow run"><span className="idx">consulting, agents, receptionists</span><span className="title">AI built on your own data</span><span className="tag">AI</span></div>
-                <div className="specrow hold"><span className="idx">WordPress, AI SEO</span><span className="title">Sites your team can edit</span><span className="tag">Web</span></div>
-              </div>
-              <div className="specpanel-foot">RULE · Working software on your own data before you sign. Reply within one business day.</div>
-            </div>
           </div>
+          <div className="wrap ca-hero-foot"><span className="ca-barcode" aria-hidden="true" /><span>Ecommerce engineering &amp; custom AI</span><a href="#work">Explore our work <span aria-hidden="true">↓</span></a><span>Your code. From day one.</span></div>
         </section>
 
         <CanadaProof />
 
-        {/* ═══ ANSWER FIRST ═══ */}
-        <section className="section facts" id="facts">
+        <section className="section ca-about" id="facts" aria-labelledby="ca-about-title">
           <div className="wrap">
-            <div className="section-head">
-              <h2 data-speakable="true">What we build for Canadian businesses</h2>
-            </div>
-            <div className="factswrap">
-              <div className="factlist">
-                <div className="fact">
-                  <div className="sec">§01</div>
-                  <p data-speakable="true">
-                    <span className="stat">FactoryJet is an ecommerce and AI development company that works with businesses across Canada.</span>{' '}
-                    We build Shopify, Shopify Plus and WooCommerce stores, WordPress sites and custom AI agents, then support
-                    them after launch if you want us to. Each phase is scoped and quoted as a fixed price, the code is yours
-                    from day one, and you see working software on your own data before you sign.
-                  </p>
-                </div>
-                <div className="fact">
-                  <div className="sec">§02</div>
-                  <p>
-                    Most of our Canadian conversations fall into two groups. Retail and DTC brands want a faster store that
-                    handles two currencies, provincial sales tax and US shipping. Manufacturers and distributors want orders,
-                    quotes and invoices to stop being retyped between email, the website and the ERP. We do both, and often
-                    both for the same company.
-                  </p>
-                </div>
-                <div className="fact">
-                  <div className="sec">§03</div>
-                  <p>
-                    We work remotely with Canadian clients and schedule calls in your business hours, from Halifax to
-                    Vancouver. Every engagement has a named delivery lead, and the engineers who scope your project are the
-                    ones who build it.
-                  </p>
-                </div>
-              </div>
-              <div className="ca-aside">
-              <figure className="ca-photo"><img src="/images/ca/hub/store-review-1280.webp" srcSet="/images/ca/hub/store-review-640.webp 640w, /images/ca/hub/store-review-1280.webp 1280w" sizes="(max-width: 900px) 100vw, 480px" width={1280} height={853} loading="lazy" decoding="async" alt="Two people at a desk review an online store layout on a large monitor, one pointing at a product while the other takes notes" /></figure>
-              <div className="au-panel">
-                <div className="eyebrow">How every project is run</div>
-                <ul className="trigrows">
-                  <li><span className="m">You own the code and the repository</span><span className="t">Day one</span></li>
-                  <li><span className="m">AI and hosting in your own accounts, at cost</span><span className="t">No markup</span></li>
-                  <li><span className="m">Each phase scoped, priced and signed on its own</span><span className="t">Fixed</span></li>
-                  <li><span className="m">Defects fixed inside the build price for an agreed cover period</span><span className="t">Included</span></li>
-                  <li><span className="m">Support after launch, each change quoted first</span><span className="t">Optional</span></li>
-                </ul>
-              </div>
-              </div>
-            </div>
+            <div className="ca-editorial-head"><div className="eyebrow">01 / The team behind it</div><h2 id="ca-about-title" data-speakable="true">Planned together.<br />Built to work.</h2><span className="ca-year">Est. 2014</span></div>
+            <div className="ca-about-body"><figure><img src="/images/ca/hub/store-review-1280.webp" srcSet="/images/ca/hub/store-review-640.webp 640w, /images/ca/hub/store-review-1280.webp 1280w" sizes="(max-width: 767px) 100vw, 45vw" width={1280} height={853} loading="lazy" decoding="async" alt="Two people review an online store layout at a desk" /><figcaption>Commerce and engineering, planned together.</figcaption></figure><div><p className="ca-statement" data-speakable="true">FactoryJet builds ecommerce and AI systems for businesses across Canada. One senior team connects what your customers see to how your business runs.</p><p>Retail brands need stores that handle two currencies, provincial tax and US shipping. Distributors need orders, quotes and invoices to move between their website and ERP without retyping.</p><p>The engineers who scope your project build it. You get a named delivery lead, calls in your business hours and working software on your own data before you sign.</p><a className="ca-text-link" href="#services">Meet your next build <span aria-hidden="true">↗</span></a></div></div>
           </div>
         </section>
 
         <CanadaServices groups={SERVICES} />
 
+        <section className="section ca-process" id="process" aria-labelledby="ca-process-title">
+          <div className="wrap"><div className="ca-section-top"><div><div className="eyebrow">03 / How we work</div><h2 id="ca-process-title">A clear path<br />to live.</h2></div><p>Each phase is scoped, priced and signed on its own. See what you’re buying before the next phase begins.</p></div>
+            <ol className="ca-process-grid">
+              <li><span>01 / Understand</span><div className="ca-process-symbol" aria-hidden="true">↗</div><h3>Start with the work.</h3><p>We review your store, systems and the jobs your team repeats. Agree what needs to change.</p></li>
+              <li><span>02 / Prove</span><div className="ca-process-symbol" aria-hidden="true">◎</div><h3>See it working.</h3><p>Working software on your own data before you sign. A clear scope and fixed price in writing.</p></li>
+              <li><span>03 / Build</span><div className="ca-process-symbol" aria-hidden="true">⊞</div><h3>Build with the team.</h3><p>Direct access to the engineers. Review the work as it takes shape in your own repository.</p></li>
+              <li><span>04 / Launch</span><div className="ca-process-symbol" aria-hidden="true">↗</div><h3>Put it to work.</h3><p>Test the customer journey and connected systems. Launch, hand over and support when you need us.</p></li>
+            </ol>
+          </div>
+        </section>
+
         {/* ═══ SELLING ONLINE IN CANADA ═══ */}
-        <section className="section facts" id="selling-in-canada">
+        <section className="section ca-market" id="selling-in-canada">
           <div className="wrap">
             <div className="section-head">
-              <div className="eyebrow">Selling online in Canada</div>
-              <h2>Built for selling in Canada</h2>
+              <div className="eyebrow">04 / Made for this market</div>
+              <h2>Canada, considered.</h2>
             </div>
-            <div className="factswrap">
-              <div className="factlist">
-                <div className="fact"><div className="sec">§01</div><p>
-                  <b>Sales tax changes by province.</b> The Canada Revenue Agency lists GST at 5%, HST at 13% in Ontario,
-                  14% in Nova Scotia and 15% in New Brunswick, Newfoundland and Labrador and Prince Edward Island, and
-                  separate provincial tax on top of GST in Quebec, British Columbia, Manitoba and Saskatchewan. We set your
-                  store to charge the right tax for where each order ships, and check it with test orders to several
-                  provinces before launch.
-                </p></div>
-                <div className="fact"><div className="sec">§02</div><p>
-                  <b>Quebec customers need French.</b> The Office québécois de la langue française says commercial
-                  publications must be in French under section 52 of the Charter of the French Language, and that this
-                  includes websites. If you sell to Quebec, we build the store in English and French from the start, with
-                  French product data, checkout text and emails, rather than bolting a translation app on later.
-                </p></div>
-                <div className="fact"><div className="sec">§03</div><p>
-                  <b>Two currencies, one store.</b> Shopify Payments pays Canadian stores out in Canadian dollars on every
-                  plan and accepts Visa, Mastercard, American Express and Discover online, with Interac debit at Shopify
-                  POS. Most Canadian brands also sell to the US, so we set prices in CAD and USD, show duties honestly and
-                  keep the US checkout as quick as the Canadian one.
-                </p></div>
-                <div className="fact"><div className="sec">§04</div><div>
-                  <p>
-                    <b>Cross-border shipping has thresholds.</b> For courier shipments into Canada from the US or Mexico, the
-                    Canada Border Services Agency says goods up to C$40 are duty and tax free, goods above C$40 and up to
-                    C$150 are duty free but taxed, and duties and taxes apply above C$150. If you buy stock or ship returns
-                    across the border, those lines affect your margins and your returns policy.
-                  </p>
-                  <p className="au-note">
-                    Sources: <a href={SRC_CRA} {...extLink}>Canada Revenue Agency, GST/HST rates</a>;{' '}
-                    <a href={SRC_OQLF} {...extLink}>OQLF, May 2025</a>;{' '}
-                    <a href={SRC_SHOPIFY_PAYOUTS} {...extLink}>Shopify, Canadian payouts</a>;{' '}
-                    <a href={SRC_SHOPIFY_METHODS} {...extLink}>Shopify, Canadian payment methods</a>;{' '}
-                    <a href={SRC_CBSA} {...extLink}>CBSA, CUSMA low-value shipments</a>.
-                  </p>
-                </div></div>
-              </div>
-              <div className="ca-aside">
-              <figure className="ca-photo"><img src="/images/ca/hub/packing-1280.webp" srcSet="/images/ca/hub/packing-640.webp 640w, /images/ca/hub/packing-1280.webp 1280w" sizes="(max-width: 900px) 100vw, 480px" width={1280} height={853} loading="lazy" decoding="async" alt="A store owner in an apron packs an order into a plain kraft box in a brick-walled packing room, with snow on the window sill" /></figure>
-              <div className="au-panel">
-                <div className="eyebrow">Our Canadian launch checklist</div>
-                <ul className="trigrows">
-                  <li><span className="m">GST, HST and provincial tax tested per province</span><span className="t">Tax</span></li>
-                  <li><span className="m">French store, checkout and emails for Quebec</span><span className="t">Language</span></li>
-                  <li><span className="m">CAD and USD prices, duties shown at checkout</span><span className="t">Currency</span></li>
-                  <li><span className="m">Canada Post and courier rates, US returns flow</span><span className="t">Shipping</span></li>
-                  <li><span className="m">Orders, stock and invoices flowing to your ERP or accounting</span><span className="t">Systems</span></li>
-                </ul>
-              </div>
+            <div className="ca-market-grid">
+              <figure><img src="/images/ca/hub/packing-1280.webp" srcSet="/images/ca/hub/packing-640.webp 640w, /images/ca/hub/packing-1280.webp 1280w" sizes="(max-width: 767px) 100vw, 40vw" width={1280} height={853} loading="lazy" decoding="async" alt="A store owner packs an order into a kraft box" /><figcaption>From checkout to the parcel at your customer’s door.</figcaption></figure>
+              <div className="ca-market-details">
+                <details open><summary><span>01</span>Tax by province<span aria-hidden="true">+</span></summary><p>The Canada Revenue Agency lists GST at 5%, HST at 13% in Ontario, 14% in Nova Scotia and 15% in New Brunswick, Newfoundland and Labrador and Prince Edward Island. Quebec, British Columbia, Manitoba and Saskatchewan have provincial tax on top of GST. We test orders to several provinces before launch and check the setup with your accountant.</p><a href={SRC_CRA} {...extLink}>Canada Revenue Agency, GST/HST rates ↗</a></details>
+                <details><summary><span>02</span>English and French<span aria-hidden="true">+</span></summary><p>The Office québécois de la langue française says commercial publications must be in French under section 52 of the Charter of the French Language, including websites. For Quebec customers, plan French product data, checkout text and emails from the start. Confirm your business’s obligations with Quebec counsel.</p><a href={SRC_OQLF} {...extLink}>OQLF, May 2025 ↗</a></details>
+                <details><summary><span>03</span>CAD and USD<span aria-hidden="true">+</span></summary><p>Shopify Payments pays Canadian stores out in CAD on every plan. Visa, Mastercard, American Express and Discover are accepted online, with Interac debit at Shopify POS. We configure CAD and USD pricing and make duties clear at checkout.</p><a href={SRC_SHOPIFY_PAYOUTS} {...extLink}>Shopify, Canadian payouts ↗</a><a href={SRC_SHOPIFY_METHODS} {...extLink}>Canadian payment methods ↗</a></details>
+                <details><summary><span>04</span>Cross-border shipping<span aria-hidden="true">+</span></summary><p>For courier shipments into Canada from the US or Mexico, CBSA says goods up to C$40 are duty and tax free, above C$40 to C$150 are duty free but taxed, and above C$150 duties and taxes apply. Postal shipments follow different rules. Check current guidance for your products and returns flow.</p><a href={SRC_CBSA} {...extLink}>CBSA, CUSMA low-value shipments ↗</a></details>
               </div>
             </div>
           </div>
         </section>
 
-        <section className="ca-band" aria-label="Next step">
-          <div className="wrap ca-band-grid">
-            <div>
-              <p className="eyebrow">Next step</p>
-              <p className="ca-band-h">{'Planning a new store, a migration or your first AI agent?'}</p>
-              <p className="ca-band-sub">{'Tell us what you sell and what slows your team down. A solutions lead replies within one business day with an honest view of what to build first, and what to leave alone.'}</p>
-            </div>
-            <div className="ca-band-act">
-              <a className="btn btn-primary" href="/contact">Get a project estimate</a>
-              <p className="ca-band-note">A solutions lead replies within one business day.</p>
-            </div>
-          </div>
-        </section>
-
-        {/* ═══ COMPARISON ═══ */}
-        <section className="section comparison" id="compare">
-          <div className="wrap">
-            <div className="section-head head-split">
-              <div className="eyebrow">Know what you are buying</div>
-              <div>
-                <h2>Choose the right delivery team</h2>
-                <p className="lead">
-                  Search for an ecommerce agency or an AI development company in Canada and the results mix very different
-                  kinds of business. Each suits someone.
-                </p>
-              </div>
-            </div>
-            <p className="ca-swipe" aria-hidden="true">Swipe sideways to compare every option</p>
-            <div className="tablewrap" tabIndex={0} role="region" aria-label="Scrollable provider comparison">
-              <table>
-                <thead>
-                  <tr><th>What you get</th><th className="fj">FactoryJet</th><th>Design-led ecommerce agency</th><th>Freelancer</th><th>Large consultancy</th></tr>
-                </thead>
-                <tbody>
-                  <tr><th scope="row">Best fit</th><td className="fj">Growing brands, distributors, manufacturers</td><td>Brands that need a new look first</td><td>Small fixes and simple stores</td><td>Enterprise programs</td></tr>
-                  <tr><th scope="row">Shopify and WooCommerce builds</th><td className="fj">Yes</td><td>Yes</td><td>Yes</td><td>Through partners</td></tr>
-                  <tr><th scope="row">ERP and accounting integrations</th><td className="fj">Yes, same team</td><td>Sometimes, via apps</td><td>Rarely</td><td>Yes</td></tr>
-                  <tr><th scope="row">Custom AI agents</th><td className="fj">Yes, same team</td><td>Rarely</td><td>Rarely</td><td>Yes, separate practice</td></tr>
-                  <tr><th scope="row">Who owns the code</th><td className="fj">You, from day one</td><td>Varies by contract</td><td>Varies</td><td>Varies</td></tr>
-                  <tr><th scope="row">How it is priced</th><td className="fj">Fixed price per phase</td><td>Project fee or retainer</td><td>Hourly</td><td>Time and materials</td></tr>
-                  <tr><th scope="row">After launch</th><td className="fj">Optional support, each change quoted</td><td>Monthly retainer</td><td>When available</td><td>Managed service contract</td></tr>
-                </tbody>
-              </table>
+        <section className="section ca-principles" id="compare" aria-labelledby="ca-principles-title">
+          <div className="wrap"><div className="ca-section-top"><div><div className="eyebrow">05 / The FactoryJet way</div><h2 id="ca-principles-title">Your business.<br />Your terms.</h2></div><p>The store and the systems belong to you. Here’s how that shows up in every engagement.</p></div>
+            <div className="ca-principle-grid">
+              <article><span>01 / Ownership</span><h3>Your code.<br />Day one.</h3><p>You own the code and repository from the start. Nothing is held back if you move the work in-house.</p></article>
+              <article><span>02 / Scope</span><h3>A fixed price.<br />Each phase.</h3><p>Each phase is scoped, priced and signed on its own. You can stop after any phase.</p></article>
+              <article><span>03 / Accounts</span><h3>Your accounts.<br />At cost.</h3><p>AI services and hosting can run in your own accounts, with no markup from us.</p></article>
+              <article><span>04 / After launch</span><h3>Support.<br />When needed.</h3><p>Defects are covered for the period agreed before work starts. Later changes are optional and quoted first.</p></article>
             </div>
           </div>
         </section>
@@ -418,8 +287,8 @@ export default function CanadaHubPage() {
           <div className="wrap">
             <div className="section-head plat-head">
               <div>
-                <div className="eyebrow">Across Canada</div>
-                <h2>Working across Canada</h2>
+                <div className="eyebrow">06 / Across Canada</div>
+                <h2>In your<br />business hours.</h2>
               </div>
               <p>
                 Store builds and AI projects do not need anyone in your office every day. What changes by city is the mix of
@@ -434,7 +303,7 @@ export default function CanadaHubPage() {
               <div className="plat plat-2col" role="listitem"><span className="capid">04</span><div className="plat-name"><h3>Calgary and Edmonton</h3></div><p className="plat-build">Energy services, construction suppliers and trades businesses, where quoting, field paperwork and after-hours calls are the usual first AI projects. Alberta also has its own privacy law.</p></div>
               <div className="plat plat-2col" role="listitem"><span className="capid">05</span><div className="plat-name"><h3>Ottawa</h3></div><p className="plat-build">Technology and professional services firms, many selling to government, where documents, proposals and approvals are the work AI can help with first.</p></div>
             </div>
-            <figure className="ca-photo"><img src="/images/ca/hub/client-call-1280.webp" srcSet="/images/ca/hub/client-call-640.webp 640w, /images/ca/hub/client-call-1280.webp 1280w" sizes="(max-width: 900px) 100vw, 480px" width={1280} height={853} loading="lazy" decoding="async" alt="A business owner gestures while talking on a video call at a home office desk, with snow-covered pine trees outside the window" /></figure>
+
             </div>
           </div>
         </section>
@@ -448,26 +317,15 @@ export default function CanadaHubPage() {
           region="us"
         />
 
-        <section className="finalcta" id="finalcta">
-          <div className="wrap">
-            <div>
-              <div className="eyebrow">Ready when you are</div>
-              <h2>Tell us what you want to build</h2>
-              <p>
-                Send your name and work email. A solutions lead replies within one business day to book a short call about
-                your store, your systems and what is slowing your team down. No spam, no obligation.
-              </p>
-            </div>
-            <div className="ctas">
-              <ModalCTAButton label="Get a project estimate" region="us" modalVariant="default" btnVariant="secondary-light" className="btn btn-primary" />
-              <a className="btn btn-ghost" href="/ca/ai-consulting">See AI consulting in Canada</a>
-            </div>
+        <section className="finalcta" id="finalcta" aria-labelledby="ca-cta-title">
+          <div className="wrap"><div className="ca-cta-marquee" aria-hidden="true">LET’S BUILD.</div><div className="ca-cta-meta"><span>Commerce / AI / Web</span><span>Built around your business</span></div>
+            <div className="ca-cta-bottom"><h2 id="ca-cta-title">Your next build<br />starts with a call.</h2><div><p>Tell us about your store, your systems and what is slowing your team down. A solutions lead replies within one business day.</p><ModalCTAButton label="Get a project estimate" region="us" modalVariant="default" btnVariant="secondary-light" className="btn btn-primary" /><a className="ca-text-link" href="/ca/ai-consulting">Explore AI consulting in Canada ↗</a></div></div>
           </div>
         </section>
 
       </main>
       </div>
-      <SiteFooter contactLabel="Talk to our team" />
+      <SiteFooter contactLabel="Talk to our team" showClients={false} className="ca-sailent-footer" />
     </>
   );
 }

@@ -491,7 +491,7 @@ export default function AiConsultingCAPage() {
 
         <div className="wrap byline">
           <div className="av" aria-hidden="true">FJ</div>
-          <div className="who"><b>FactoryJet Canada practice</b><br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
+          <div className="who"><b>FactoryJet Canada practice</b><br /><span>500+ businesses served since 2014<ClutchRatingLink showReviewCount={false} /></span></div>
           <div className="upd">Last updated<br />7 December 2026</div>
         </div>
 
