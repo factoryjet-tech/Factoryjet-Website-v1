@@ -17,6 +17,23 @@ import type { BlogPost } from '../data.types';
  * 34%, 37%) that the cited SBA report does not contain, plus ROI figures (80%+, 16%, 25-35%, 20%,
  * 93%, 62%, median of 5 tools) with no source on the page. Those are gone. Do not re-add a number
  * without adding the source that states it.
+ *
+ * 2026-12-07 re-check (batch 16). All sources above fetched again that day. Corrections:
+ *   - JPMorgan Chase Institute (published Apr 14 2026, 4.6 million firms with Chase Business
+ *     Banking accounts): 17.7% is a cumulative "adopter" share, firms that had EVER paid for an AI
+ *     service by the end of 2025. Copy now says "had paid", not "were paying in December 2025".
+ *     Also used: employer 26.1% vs nonemployer 15.3% (Dec 2025); 2025 cohort hit 10% in six months
+ *     vs 77 months for 2019; marketing AI paid by 2.72% and generative AI by 12.03% of firms (2025).
+ *   - Census: question wording broadened in November 2025 to AI use "in any business function";
+ *     national rate 19.8%, Information 39.7%, Finance and Insurance 33.9%, Retail about 14%, 37% at
+ *     250+ employees (as of May 3 2026).
+ *   - SBA barrier figures come from the Census AI supplement asked Dec 2023 to Feb 2024.
+ *   - Added: U.S. Chamber of Commerce Empowering Small Business 2025 (Teneo, 3,870 firms under 250
+ *     staff, June 6 to 26 2025): 58% use AI, 40% in 2024, 23% in 2023; 44% gen AI chatbot, 20% AI
+ *     coding, 16% image tools. 2026 edition (3,732 firms, July 23 to Aug 6 2026): 66%; 41% chatbot,
+ *     27% predictive, 26% coding, 24% agentic, 22% image.
+ *   - Federal Reserve: BTOS surveys 1.2 million businesses, about 20,000 responses per survey;
+ *     adoption grew 68% in the year to September 2025.
  */
 
 const LINK = 'text-[#B23E13] underline hover:text-[#8F3210]';
@@ -24,44 +41,66 @@ const LINK = 'text-[#B23E13] underline hover:text-[#8F3210]';
 export const post: BlogPost = {
   id: '219',
   slug: 'ai-adoption-us-small-businesses-2026',
-  title: 'US Small Business AI Adoption Statistics 2026: 17.7% Pay for AI',
+  title: 'US Small Business AI Adoption Statistics (2025 Data): 17.7% Have Paid for AI',
   excerpt:
-    'Short answer: 17.7% of US small businesses were paying for AI tools in December 2025, up from 5.2% in January 2023 (JPMorgan Chase Institute, based on real payments). The US Census Bureau puts AI use at 17% to 20% of businesses. Surveys that count any use at all go higher: Thryv found 55% in 2025.',
+    'Short answer: 17.7% of US small businesses had paid for an AI service by the end of 2025, up from 5.2% in January 2023 (JPMorgan Chase Institute, based on real payments). The US Census Bureau puts AI use at 17% to 20% of businesses. Owner surveys that count any use go higher: the U.S. Chamber of Commerce found 58% in 2025.',
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Jun 8, 2026',
-  dateModified: 'Nov 24, 2026',
+  dateModified: 'Dec 7, 2026',
   readTime: '9 min read',
   imageUrl: '/blog-images/ai-adoption-us-small-businesses-2026.webp',
   meta: {
-    title: 'US Small Business AI Adoption Statistics 2026: 17.7% Pay for AI',
+    title: 'Small Business AI Adoption Statistics 2025 (US) | FactoryJet',
     description:
-      'Small business AI adoption statistics 2026: 17.7% paid for AI by Dec 2025, up from 5.2% in 2023 (JPMorgan Chase). Census: 17-20% use AI. Every stat sourced.',
+      'Small business AI adoption statistics: 17.7% of US small firms had paid for AI by end of 2025 (JPMorgan Chase). Census, SBA and US Chamber surveys compared.',
   },
+  quickAnswer:
+    "17.7% of US small businesses had paid for an AI service by the end of 2025, up from 5.2% in January 2023 (JPMorgan Chase Institute payment data). The Census Bureau's survey puts AI use at 17% to 20% of US businesses. Owner surveys that count any use run higher: the U.S. Chamber of Commerce found 58% in 2025.",
   keyTakeaways: [
-    '17.7% of US small businesses paid for AI services in December 2025, up from 5.2% in January 2023 and 1.7% in January 2019 (JPMorgan Chase Institute, based on actual payments).',
-    'The US Census Bureau found 17% to 20% of US businesses used AI between December 2025 and May 2026. It was 32% for firms with 100 to 249 employees and under 20% for firms with four or fewer.',
+    '17.7% of US small businesses had paid for an AI service by the end of 2025, up from 5.2% in January 2023 and 1.7% in January 2019 (JPMorgan Chase Institute, based on actual payments by 4.6 million small businesses).',
+    'The US Census Bureau found 17% to 20% of US businesses used AI between December 2025 and May 2026 (19.8% as of May 3, 2026). It was 32% for firms with 100 to 249 employees and under 20% for firms with four or fewer.',
     'The Federal Reserve estimates about 18% of US firms had adopted AI by the end of 2025.',
-    'Surveys that count any use run higher: Thryv found 55% of small businesses used AI in 2025, up from 39% in 2024, and 68% among firms with 10 to 100 employees.',
-    'The top reason small firms skip AI is that it does not seem to fit: nearly 82% of businesses with fewer than five employees gave that reason for not planning to use it (SBA Office of Advocacy, 2025).',
+    'Owner surveys that count any use run higher: the U.S. Chamber of Commerce found 58% of small businesses used AI in its June 2025 survey and 66% in 2026, and Thryv found 55% in May 2025, up from 39% in 2024.',
+    'The top reason small firms skip AI is that it does not seem to fit: nearly 82% of businesses with fewer than five employees gave that reason for not planning to use it (SBA Office of Advocacy, reading Census questions asked from December 2023 to February 2024).',
     'Small firms are catching up. On the SBA measure, small business AI use rose from 6.3% to 8.8% in six months of 2025 while large-firm growth slowed.',
   ],
   faqs: [
     {
       q: 'What percentage of US small businesses use AI in 2027?',
-      a: 'It depends on what you count. 17.7% of US small businesses were paying for AI services in December 2025, per JPMorgan Chase Institute payment data. The US Census Bureau found 17% to 20% of businesses used AI from December 2025 to May 2026, and the Federal Reserve puts it at about 18% of firms at the end of 2025. Surveys that count any use, even once, go higher: Thryv found 55% in 2025.',
+      a: 'It depends on what you count. 17.7% of US small businesses had paid for an AI service by the end of 2025, per JPMorgan Chase Institute payment data. The US Census Bureau found 17% to 20% of businesses used AI from December 2025 to May 2026, and the Federal Reserve puts it at about 18% of firms at the end of 2025. Owner surveys that count any use go higher: the U.S. Chamber of Commerce found 66% in its 2026 survey.',
+    },
+    {
+      q: 'What percentage of businesses are currently using AI?',
+      a: "About one in five US businesses of any size. In the Census Bureau's Business Trends and Outlook Survey, 19.8% of businesses said they used AI in the two weeks up to May 3, 2026, and 20% to 23% expected to within six months. Use ran higher in the Information sector (39.7%) and in Finance and Insurance (33.9%), and lower in Retail Trade (about 14%).",
+    },
+    {
+      q: 'What is the small business AI adoption rate for 2024 and 2025?',
+      a: 'Every source shows a rise from 2024 to 2025. The U.S. Chamber of Commerce survey went from 40% of small businesses using AI in 2024 to 58% in 2025. Thryv went from 39% to 55%. On payment data, the share of small businesses that had ever paid for AI reached 17.7% by the end of 2025 (JPMorgan Chase Institute). The Federal Reserve found Census-measured adoption grew 68% in the year to September 2025.',
     },
     {
       q: 'What is the small business AI adoption rate trend?',
-      a: 'It is climbing fast. JPMorgan Chase Institute data shows the share of small businesses paying for AI went from 1.7% in January 2019 to 5.2% in January 2023, then to 17.7% by December 2025. Most of that jump came after 2023. Thryv\'s survey shows the same direction: self-reported use rose from 39% in 2024 to 55% in 2025.',
+      a: 'It is climbing fast. JPMorgan Chase Institute data shows the share of small businesses that had paid for AI went from 1.7% in January 2019 to 5.2% in January 2023, then to 17.7% by the end of 2025. Most of that jump came after 2023. New businesses move fastest: firms that opened in 2025 reached 10% adoption within six months, while firms that opened in 2019 took 77 months.',
     },
     {
       q: 'Why do AI adoption statistics for small businesses disagree so much?',
-      a: 'They measure different things. JPMorgan Chase counts businesses that actually paid for an AI service. The Census Bureau asks whether a business used AI to produce goods or services. Surveys like Thryv\'s ask owners whether they use AI at all, which includes trying a free chatbot once. Paid use is the best sign that AI is part of how a business runs day to day.',
+      a: 'They measure different things. JPMorgan Chase counts businesses that actually paid for an AI service, so free tools are left out. The Census Bureau asks whether a business used AI in any business function in the last two weeks (before November 2025 it asked only about producing goods or services). Owner surveys like the U.S. Chamber of Commerce and Thryv ask whether owners use AI at all, which includes trying a free chatbot once. Paid use is the best sign that AI is part of how a business runs.',
+    },
+    {
+      q: 'What did the U.S. Chamber of Commerce small business AI adoption 2025 report find?',
+      a: 'The U.S. Chamber of Commerce report "Empowering Small Business" for 2025, run with Teneo Research, surveyed 3,870 US small businesses with fewer than 250 employees from June 6 to 26, 2025. It found 58% used AI, up from 40% in 2024 and 23% in 2023. The most used type was a generative AI chatbot (44%), then AI coding tools (20%) and image creation tools (16%). The 2026 edition, collected July 23 to August 6, 2026, put the figure at 66%.',
+    },
+    {
+      q: 'Is there an SBA small business AI adoption survey for 2025?',
+      a: 'Not a separate survey. The SBA Office of Advocacy published "AI in Business: Small Firms Closing In" on September 24, 2025, using Census Business Trends and Outlook Survey data from September 2023 to August 2025. It found small businesses (under 250 employees) at 8.8% AI use, up from 6.3% six months earlier, against 11.1% for large firms. Its question counted AI used to produce goods or services, which is one reason its figures sit below other sources.',
+    },
+    {
+      q: 'What does the JPMorgan Chase Institute report on AI use by small businesses show?',
+      a: '"Understanding the use of AI among small businesses", published April 14, 2026, tracked payments to more than 500 AI tools by 4.6 million small businesses with Chase business bank accounts from 2019 to 2025. 17.7% had paid for AI by the end of 2025. Employer firms were ahead: 26.1% against 15.3% of businesses with no employees in December 2025. Free tools are not counted, so the report says it may understate real use.',
     },
     {
       q: 'What are the biggest barriers to AI adoption for small businesses?',
-      a: 'Relevance, by a wide margin. The SBA Office of Advocacy found nearly 82% of businesses with fewer than five employees said AI was not applicable to their business when asked why they were not planning to use it. The next reasons were far behind: lack of knowledge about AI (6.7%) and privacy concerns (6.3%). As businesses get bigger, more complex concerns such as cost and security move up.',
+      a: 'Relevance, by a wide margin. The SBA Office of Advocacy, reading Census questions asked from December 2023 to February 2024, found nearly 82% of businesses with fewer than five employees said AI was not applicable to their business when asked why they were not planning to use it. The next reasons were far behind: lack of knowledge about AI (6.7%) and privacy concerns (6.3%). As businesses get bigger, more complex concerns such as cost and security move up.',
     },
     {
       q: 'Are small businesses catching up to large companies in AI adoption?',
@@ -69,19 +108,31 @@ export const post: BlogPost = {
     },
     {
       q: 'Does company size change AI adoption?',
-      a: 'Yes. In the Census Bureau data, 32% of firms with 100 to 249 employees used AI as of May 2026, while fewer than 20% of firms with four or fewer employees did. The SBA also found a U shape: the very smallest businesses, under five employees, used AI more than other small businesses.',
+      a: 'Yes. In the Census Bureau data, 37% of firms with 250 or more employees used AI, and 32% of firms with 100 to 249 employees did in the period ending May 3, 2026, while fewer than 20% of firms with four or fewer employees did. JPMorgan Chase payment data shows a split by staff too: 26.1% of employer firms had paid for AI by December 2025, against 15.3% of businesses with no employees. Older SBA data showed a U shape, with firms under five employees ahead of other small businesses.',
+    },
+    {
+      q: 'Which industries have the highest AI adoption?',
+      a: 'Knowledge work leads. As of May 3, 2026, the Census Bureau measured AI use at 39.7% in the Information sector and 33.9% in Finance and Insurance, against a national rate of 19.8%. Retail Trade was lower, at about 14%. The JPMorgan Chase Institute payment data points the same way: information, professional services and educational services led small business adoption, while labor-intensive industries lagged.',
     },
     {
       q: 'How are small businesses actually using AI?',
       a: 'In Thryv\'s 2025 survey of 540 small business decision makers, the top uses were data analysis (62%), content generation (55%) and customer engagement tools like chatbots (46%). 63% said they use AI daily and 58% said it saves them more than 20 hours a month. Treat these as self-reported numbers from owners who already use AI.',
     },
     {
+      q: 'How many small businesses use AI agents?',
+      a: "About one in four, by owners' own account. The U.S. Chamber of Commerce 2026 survey of 3,732 small businesses found 24% used an agentic AI tool, meaning software that carries out a task with several steps on its own. That sits behind generative AI chatbots (41%), predictive AI tools (27%) and AI coding tools (26%), and ahead of image creation tools (22%).",
+    },
+    {
+      q: 'How many small businesses use AI marketing tools?',
+      a: "It depends on whether you count paid tools. In JPMorgan Chase Institute payment data, about 3% of small businesses paid for a marketing AI service in 2025, while 12% paid for generative AI tools, which many use for marketing copy. In Thryv's May 2025 owner survey, 55% of AI users said they used it for content generation, second only to data analysis (62%).",
+    },
+    {
       q: 'What is the most credible source for small business AI adoption data?',
-      a: 'The US Census Bureau Business Trends and Outlook Survey and the JPMorgan Chase Institute. Census asks a large sample every two weeks with a strict definition. JPMorgan Chase looks at real payments to AI providers, so it is not based on what owners remember. The Federal Reserve\'s April 2026 note is a good summary of both. Thryv and other surveys are useful for direction, not for the exact level.',
+      a: "The US Census Bureau Business Trends and Outlook Survey and the JPMorgan Chase Institute. Census samples 1.2 million businesses on a rolling basis and got about 20,000 responses per survey in late 2025. JPMorgan Chase looks at real payments to AI providers, so it does not rely on what owners remember. The Federal Reserve's April 2026 note calls the Census survey the best source for the share of US businesses using AI. Owner surveys are useful for direction, not for the exact level.",
     },
     {
       q: 'Is it too late for a small business to start using AI?',
-      a: 'No. On the payment data, about 82% of US small businesses were still not paying for any AI service at the end of 2025. The businesses that pull ahead are not the ones with the fanciest tools. They picked one or two jobs that eat the most hours every week, like answering the same customer questions or following up on leads, and put AI on those first.',
+      a: 'No. On the payment data, about 82% of US small businesses had never paid for an AI service by the end of 2025. The businesses that pull ahead pick one or two jobs that eat the most hours every week, like answering the same customer questions or following up on leads, and put AI on those first.',
     },
     {
       q: "What's the difference between AI chatbots and AI agents for small businesses?",
@@ -97,11 +148,11 @@ export const post: BlogPost = {
     },
     {
       q: 'How much does it cost to add AI to a small business?',
-      a: 'Off-the-shelf AI tools are monthly subscriptions, and many have free tiers. A custom AI agent connected to your own store, CRM or inbox is a one-time build plus running costs that depend on how much it is used. Our AI agent cost guide breaks down what drives that number, and we give a written scope before any build starts.',
+      a: 'Off-the-shelf AI tools are sold as monthly subscriptions, and many have free tiers. A custom AI agent connected to your own store, CRM or inbox is a build project. FactoryJet quotes the build and ongoing support as fixed prices in writing after scoping, and keeps managing the servers, AI models, APIs and maintenance after launch. Our AI agent cost guide covers market ranges for the build itself.',
     },
     {
       q: 'Is there a government source for AI adoption data?',
-      a: 'Yes. The US Census Bureau\'s Business Trends and Outlook Survey (BTOS) tracks AI use every two weeks. The Federal Reserve published "Monitoring AI Adoption in the US Economy" in April 2026. The SBA Office of Advocacy published "AI in Business: Small Firms Closing In" in September 2025. All three are free to read.',
+      a: 'Yes. The US Census Bureau\'s Business Trends and Outlook Survey (BTOS) tracks AI use every two weeks and got about 20,000 responses per survey in late 2025. The Federal Reserve published "Monitoring AI Adoption in the US Economy" in April 2026. The SBA Office of Advocacy published "AI in Business: Small Firms Closing In" in September 2025. All three are free to read.',
     },
     {
       q: 'How do I get started with AI for my website or online store?',
@@ -111,17 +162,18 @@ export const post: BlogPost = {
   content: (
     <>
       <p className="text-sm text-gray-500 mb-6">
-        Updated November 24, 2026. Every statistic below names its source. Figures were last re-checked against those sources on September 28, 2026.
+        Updated December 7, 2026. Every statistic below names its source and the year its data was collected. Figures were last re-checked against those sources on December 7, 2026.
       </p>
 
       <div className="bg-amber-50 border border-amber-200 p-5 rounded-lg mb-8">
         <p className="font-semibold text-amber-900 mb-1">The short answer</p>
         <p className="text-amber-900">
-          <strong>17.7% of US small businesses were paying for AI tools in December 2025</strong>, up
-          from 5.2% in January 2023 (JPMorgan Chase Institute). The US Census Bureau puts AI use at
-          17% to 20% of US businesses, and the Federal Reserve says about 18%. The 55% figure you may
-          have seen comes from a survey that counts any use at all. So roughly four out of five
-          small businesses have not made AI part of how they run yet.
+          <strong>17.7% of US small businesses had paid for an AI service by the end of 2025</strong>,
+          up from 5.2% in January 2023 (JPMorgan Chase Institute). The US Census Bureau puts AI use at
+          17% to 20% of US businesses, and the Federal Reserve says about 18%. The 55% and 58% figures
+          you may have seen come from owner surveys (Thryv and the U.S. Chamber of Commerce) that
+          count any use at all. So roughly four out of five small businesses have not made AI part
+          of how they run yet.
         </p>
       </div>
 
@@ -141,10 +193,12 @@ export const post: BlogPost = {
         </p>
       </div>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">Small Business AI Adoption Statistics, 2026</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">
+        Small Business AI Adoption Rate: 2024 and 2025 Statistics
+      </h2>
       <p className="mb-4">
-        The key numbers in one place. Each row names the publisher and the period it covers. The
-        sections below explain why they differ.
+        The key numbers in one place. Each row names the publisher and the period the data was
+        collected. The sections below explain why they differ.
       </p>
       <div className="overflow-x-auto mb-6">
         <table className="min-w-full border-collapse border border-gray-300 text-sm">
@@ -157,9 +211,9 @@ export const post: BlogPost = {
           </thead>
           <tbody>
             <tr className="bg-white">
-              <td className="p-3 border">Small businesses paying for AI</td>
+              <td className="p-3 border">Small businesses that had paid for AI</td>
               <td className="p-3 border font-semibold">17.7%</td>
-              <td className="p-3 border">JPMorgan Chase Institute, Dec 2025</td>
+              <td className="p-3 border">JPMorgan Chase Institute, end of 2025</td>
             </tr>
             <tr className="bg-gray-50">
               <td className="p-3 border">Same measure, three years earlier</td>
@@ -168,7 +222,7 @@ export const post: BlogPost = {
             </tr>
             <tr className="bg-white">
               <td className="p-3 border">US businesses using AI</td>
-              <td className="p-3 border font-semibold">17% to 20%</td>
+              <td className="p-3 border font-semibold">17% to 20% (19.8% on May 3, 2026)</td>
               <td className="p-3 border">US Census Bureau BTOS, Dec 14 2025 to May 3 2026</td>
             </tr>
             <tr className="bg-gray-50">
@@ -199,7 +253,17 @@ export const post: BlogPost = {
             <tr className="bg-white">
               <td className="p-3 border">Owners who say they use AI at all</td>
               <td className="p-3 border font-semibold">55% (39% in 2024)</td>
-              <td className="p-3 border">Thryv survey of 540 owners, 2025</td>
+              <td className="p-3 border">Thryv survey of 540 owners, May 2025</td>
+            </tr>
+            <tr className="bg-gray-50">
+              <td className="p-3 border">Small businesses using AI (owner survey)</td>
+              <td className="p-3 border font-semibold">58% (40% in 2024, 23% in 2023)</td>
+              <td className="p-3 border">U.S. Chamber of Commerce, 3,870 firms, June 2025</td>
+            </tr>
+            <tr className="bg-white">
+              <td className="p-3 border">Same survey, next edition</td>
+              <td className="p-3 border font-semibold">66%</td>
+              <td className="p-3 border">U.S. Chamber of Commerce, 3,732 firms, July to Aug 2026</td>
             </tr>
             <tr className="bg-gray-50">
               <td className="p-3 border">AI users saving more than 20 hours a month</td>
@@ -213,7 +277,7 @@ export const post: BlogPost = {
         Sources are linked in the list at the bottom of this page.
       </p>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">Why You See Both 55% and 17.7%</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">Why You See 17.7%, 55% and 58%</h2>
       <p className="mb-4">
         You have probably seen the headline &ldquo;55% of small businesses now use AI.&rdquo; That
         number is real, but it measures something different from what most people assume.
@@ -243,6 +307,45 @@ export const post: BlogPost = {
         in this whole data set.
       </p>
 
+      <figure
+        className="not-prose my-8 rounded-2xl border border-[#E5DFD7] bg-white p-5 md:p-6"
+        aria-labelledby="ai-adoption-scale-title"
+      >
+        <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#B23E13] mb-1">
+          Same question, five measures
+        </p>
+        <p id="ai-adoption-scale-title" className="text-lg font-bold text-slate-900 mb-4">
+          AI use among US businesses, by how each source counts it
+        </p>
+        <ul className="space-y-4">
+          {[
+            { label: 'Had paid for an AI service', source: 'JPMorgan Chase Institute, end of 2025', value: 17.7 },
+            { label: 'Firms that had adopted AI', source: 'Federal Reserve, from Census data, end of 2025', value: 18 },
+            { label: 'Used AI in the last two weeks', source: 'US Census Bureau BTOS, May 3, 2026', value: 19.8 },
+            { label: 'Owners who say they use AI', source: 'Thryv, May 2025', value: 55 },
+            { label: 'Owners who say they use AI', source: 'U.S. Chamber of Commerce, June 2025', value: 58 },
+          ].map((row) => (
+            <li key={row.source}>
+              <div className="flex flex-wrap items-baseline justify-between gap-x-3">
+                <span className="text-sm font-semibold text-slate-900">{row.label}</span>
+                <span className="font-mono text-sm font-bold text-slate-900">{row.value}%</span>
+              </div>
+              <div className="mt-1.5 h-2 w-full rounded-full bg-[#F1ECE6]" aria-hidden="true">
+                <div
+                  className="h-2 rounded-full bg-[#F05A28]"
+                  style={{ width: `${row.value}%` }}
+                />
+              </div>
+              <p className="mt-1 text-xs text-slate-600">{row.source}</p>
+            </li>
+          ))}
+        </ul>
+        <figcaption className="mt-4 border-t border-[#E5DFD7] pt-3 text-xs text-slate-600">
+          The first three count paid or measured use and land near 18%. The last two ask owners
+          whether they use AI at all, which includes trying a free chatbot.
+        </figcaption>
+      </figure>
+
       <h2 className="text-2xl font-bold mt-8 mb-4">
         Government Data Shows 17% to 20% of US Businesses Use AI
       </h2>
@@ -263,8 +366,62 @@ export const post: BlogPost = {
       </ul>
       <p className="mb-4">
         The Federal Reserve&apos;s April 2026 note lands in the same place: about 18% of firms had
-        adopted AI by the end of 2025. When the government data and the payment data agree this
-        closely, you can trust the level.
+        adopted AI by the end of 2025. JPMorgan Chase makes the same check in its own report: its
+        17.7% sits next to a Census reading of 17.8% for the same period. When the government data
+        and the payment data agree this closely, you can trust the level.
+      </p>
+      <p className="mb-4">
+        One change to know about: in November 2025 the Census Bureau widened its question from AI
+        used &ldquo;in producing goods or services&rdquo; to AI used &ldquo;in any business
+        function.&rdquo; Figures from before and after that date are not a like-for-like series.
+      </p>
+
+      <h2 className="text-2xl font-bold mt-8 mb-4">
+        Official 2025 Small Business AI Adoption Surveys in the United States
+      </h2>
+      <p className="mb-4">
+        Six reports carry most of the numbers quoted about US small businesses and AI. Here is who
+        ran each one, when the data was collected and what it found.
+      </p>
+      <h3 className="text-xl font-bold mt-6 mb-3">US Census Bureau: Business Trends and Outlook Survey</h3>
+      <p className="mb-4">
+        The government&apos;s own measure. The survey samples 1.2 million businesses on a rolling
+        basis and got about 20,000 responses per survey in late 2025, according to the Federal
+        Reserve. From December 14, 2025 to May 3, 2026, 17% to 20% of US businesses said they used
+        AI, and 37% of firms with 250 or more employees did.
+      </p>
+      <h3 className="text-xl font-bold mt-6 mb-3">SBA Office of Advocacy: AI in Business, Small Firms Closing In</h3>
+      <p className="mb-4">
+        The SBA small business AI adoption report most people mean is this one, published September
+        24, 2025. It is an analysis of Census survey data from September 2023 to August 2025, not a
+        separate SBA survey. It found 8.8% of small businesses (under 250 employees) using AI to
+        produce goods or services, against 11.1% of large firms.
+      </p>
+      <h3 className="text-xl font-bold mt-6 mb-3">
+        U.S. Chamber of Commerce: Empowering Small Business 2025 Report
+      </h3>
+      <p className="mb-4">
+        The U.S. Chamber of Commerce and Teneo Research surveyed 3,870 small businesses with fewer
+        than 250 employees online from June 6 to 26, 2025. 58% said they used AI, up from 40% in
+        2024 and 23% in 2023. The 2026 edition, collected July 23 to August 6, 2026 from 3,732
+        businesses, put it at 66%. These are owners reporting any use, so they run well above the
+        Census figure.
+      </p>
+      <h3 className="text-xl font-bold mt-6 mb-3">
+        JPMorgan Chase Institute: Understanding AI Use by Small Businesses
+      </h3>
+      <p className="mb-4">
+        Published April 14, 2026, this report tracks payments to more than 500 AI tools by 4.6
+        million small businesses with Chase business bank accounts from 2019 to 2025. It is the
+        source of the 17.7% figure. Free tools are not counted, so the report itself says it may
+        understate real use.
+      </p>
+      <h3 className="text-xl font-bold mt-6 mb-3">Federal Reserve and Thryv</h3>
+      <p className="mb-4">
+        The Federal Reserve&apos;s FEDS Note of April 3, 2026 compares three surveys and puts US firm
+        adoption at about 18% at the end of 2025. Thryv, a small business software company,
+        surveyed 540 owners of firms with 1 to 100 employees from May 4 to 14, 2025 and found 55%
+        using AI.
       </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">What Each Source Actually Measures</h2>
@@ -290,7 +447,7 @@ export const post: BlogPost = {
             </tr>
             <tr className="bg-white">
               <td className="p-3 border font-semibold">Federal Reserve</td>
-              <td className="p-3 border">Firms that have adopted AI, summary of several data sets</td>
+              <td className="p-3 border">Firms that have adopted AI, from Census survey data</td>
               <td className="p-3 border">About 18% (end of 2025)</td>
             </tr>
             <tr className="bg-gray-50">
@@ -302,6 +459,11 @@ export const post: BlogPost = {
               <td className="p-3 border font-semibold">Thryv survey</td>
               <td className="p-3 border">Owners who say they use AI at all</td>
               <td className="p-3 border">55% (2025), up from 39% (2024)</td>
+            </tr>
+            <tr className="bg-gray-50">
+              <td className="p-3 border font-semibold">U.S. Chamber of Commerce</td>
+              <td className="p-3 border">Small business owners who say they use AI</td>
+              <td className="p-3 border">58% (June 2025), 66% (2026)</td>
             </tr>
           </tbody>
         </table>
@@ -343,10 +505,12 @@ export const post: BlogPost = {
         </div>
       </div>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">Why Most Small Firms Still Skip AI</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">
+        Small Business AI Adoption Challenges: Why Most Small Firms Still Skip AI
+      </h2>
       <p className="mb-4">
-        The biggest reason is not cost or fear. It is fit. When the SBA Office of Advocacy looked at
-        why businesses were not planning to use AI,{' '}
+        The biggest reason is fit. When the SBA Office of Advocacy looked at Census answers from
+        December 2023 to February 2024 on why businesses were not planning to use AI,{' '}
         <strong>
           nearly 82% of businesses with fewer than five employees said AI was not applicable to
           their business
@@ -355,7 +519,10 @@ export const post: BlogPost = {
         (6.3%). As businesses get bigger, fewer say &ldquo;not applicable&rdquo; and more complex
         concerns, like cost and security, move up.
       </p>
-      <p className="mb-4">This is not resistance. It is a failure of relevance.</p>
+      <p className="mb-4">
+        The SBA offered one reading: AI companies may design their products for larger businesses,
+        so small firms feel AI is not relevant to them.
+      </p>
       <p className="mb-4">
         The AI tools that get the most press, like chat assistants, image generators and code
         assistants, are built for office workers and software teams. A plumber in{' '}
@@ -381,8 +548,21 @@ export const post: BlogPost = {
         </a>{' '}
         we deliver, so the AI part works on day one.
       </p>
+      <p className="mb-4">
+        If you want a small business AI consultant to help pick that first job, our{' '}
+        <a href="/services/ai-consulting" className={LINK}>
+          AI consulting service
+        </a>{' '}
+        starts there. If you would rather see the steps yourself, our guide on{' '}
+        <a href="/blog/how-to-build-an-ai-agent-2026" className={LINK}>
+          how to build an AI agent
+        </a>{' '}
+        walks through them in order.
+      </p>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">How Small Businesses That Use AI Actually Use It</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">
+        Top Use Cases: How Small Businesses That Use AI Actually Use It
+      </h2>
       <p className="mb-4">
         Thryv&apos;s 2025 survey asked owners who use AI what they use it for. These are
         self-reported, so read them as direction, not precise measurement:
@@ -408,6 +588,13 @@ export const post: BlogPost = {
         Twenty hours a month is half a work week. That is the real prize, and it comes from putting
         AI on repeat work, not from trying a new tool every week.
       </p>
+      <p className="mb-4">
+        The U.S. Chamber of Commerce asked which kinds of AI tools small businesses use. In June
+        2025 the answers were generative AI chatbots (44%), AI coding tools (20%) and image creation
+        tools (16%). By the 2026 survey the list had grown: chatbots 41%, predictive AI tools 27%,
+        AI coding tools 26%, agentic AI tools that carry out tasks with several steps 24%, and image
+        tools 22%.
+      </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">
         Small Firms Are Catching Up. The Window Is Still Open.
@@ -420,9 +607,9 @@ export const post: BlogPost = {
       </p>
       <p className="mb-4">
         The businesses that will look back on 2026 as a turning point are the ones that moved from
-        &ldquo;we tried it a few times&rdquo; to &ldquo;AI handles this job for us.&rdquo; That is
-        not about buying the most advanced tools. It is about picking the three or four tasks your
-        team does by hand every week and putting AI on those.
+        &ldquo;we tried it a few times&rdquo; to &ldquo;AI handles this job for us.&rdquo; That
+        comes from picking the three or four tasks your team does by hand every week and putting AI
+        on those.
       </p>
       <p className="mb-4">
         If you run an online store: AI answers to customer and order questions, AI-written product
@@ -441,8 +628,8 @@ export const post: BlogPost = {
         in about a minute.
       </p>
       <p className="mb-4">
-        The 17.7% who are already there are not smarter than the other 82.3%. They just started
-        earlier.
+        The 17.7% who are already there started earlier than the other 82.3%, and the JPMorgan
+        Chase data shows each new year of firms adopting faster than the last.
       </p>
 
       <div className="not-prose my-10 rounded-2xl border border-[#E5DFD7] bg-white p-6 md:p-8">
@@ -499,7 +686,7 @@ export const post: BlogPost = {
             target="_blank"
             rel="noopener noreferrer"
           >
-            JPMorgan Chase Institute, Understanding AI Use Among Small Businesses
+            JPMorgan Chase Institute, Understanding the Use of AI Among Small Businesses (April 2026)
           </a>
         </li>
         <li>
@@ -540,6 +727,26 @@ export const post: BlogPost = {
             rel="noopener noreferrer"
           >
             OECD, AI Adoption by Small and Medium-Sized Enterprises (December 2025), further reading
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://www.uschamber.com/assets/documents/Empowering-Small-Business-Report-2025.pdf"
+            className={LINK}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            U.S. Chamber of Commerce, Empowering Small Business: The Impact of Technology on U.S. Small Business (2025)
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://www.uschamber.com/technology/2026-empowering-small-business-report"
+            className={LINK}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            U.S. Chamber of Commerce, 2026 Empowering Small Business Report
           </a>
         </li>
       </ul>

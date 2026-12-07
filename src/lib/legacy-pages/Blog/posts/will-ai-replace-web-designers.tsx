@@ -8,18 +8,18 @@ import type { BlogPost, FAQItem } from '../data.types';
 const faqs: FAQItem[] = [
   {
     q: 'Will AI replace web designers?',
-    a: "No, and we say that as an agency that uses AI every single day. AI has already replaced a set of tasks inside web design: first drafts, layout variations, copy scaffolding, image generation, and code scaffolding. It has not replaced the judgement calls that make a website work for one specific business. Nielsen Norman Group tested the current generation of AI design tools in May 2025 and found the broad ones, including Figma First Draft, produced generic layouts with poor information and visual hierarchy, and concluded designers are not in danger of being replaced. What is genuinely at risk is the narrow role where someone else does the thinking and a person converts a brief into pixels.",
+    a: "No, and we say that as an agency that uses AI every single day. AI has already replaced a set of tasks inside web design: first drafts, layout variations, copy scaffolding, image generation, and code scaffolding. It has not replaced the judgement calls that make a website work for one specific business. Nielsen Norman Group tested the current generation of AI design tools in May 2025 and found the broad ones, including Figma First Draft, produced generic layouts with poor information and visual hierarchy, and concluded design professionals are not yet in danger of being replaced by AI. What is at risk is the narrow role where someone else does the thinking and a person converts a brief into pixels.",
   },
   {
     q: 'Will AI replace web developers?',
     a: "Same answer, different shape. AI writes usable code quickly and it is now standard in professional workflows: 84% of developers in the Stack Overflow 2025 survey said they use or plan to use AI tools. But in that same survey 46% said they distrust the accuracy of AI output, and the single biggest frustration, cited by 66% of users, was AI solutions that are almost right but not quite. Almost right is the dangerous kind of wrong, and somebody has to know enough to spot it.",
   },
   {
-    q: 'Is web design a dying career because of AI?',
-    a: "No, but it is a changing one. The part of the job that involves producing pixels to a written brief is shrinking fast. The part that involves deciding what a business should say, what to cut, how to structure a page so it converts, and how to make it accessible and fast is becoming more valuable. If your entire skill is operating Figma, you are exposed. If your skill is judgement about businesses, you are in a stronger position than you were three years ago.",
+    q: 'Is web design going to be replaced by AI?',
+    a: "No, but it is changing. The part of the job that involves producing pixels to a written brief is shrinking fast. The part that involves deciding what a business should say, what to cut, how to structure a page so it converts, and how to make it accessible and fast is becoming more valuable. If your entire skill is operating Figma, you are exposed. If your skill is judgement about businesses, you are in a stronger position than you were three years ago.",
   },
   {
-    q: 'What can AI actually do well in web design right now?',
+    q: 'What is AI for web design good at right now?',
     a: "Five things, honestly. First drafts, so you start from something instead of a blank canvas. Layout variations, so you can see ten arrangements of the same content in the time it used to take to build one. Copy scaffolding, so you edit rather than write from zero. Image generation for abstract, textural, and background work. And code scaffolding: boilerplate components, config files, repetitive markup. All five are real time savers. All five produce starting points, not finished work.",
   },
   {
@@ -28,11 +28,11 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'Can AI build an entire website by itself?',
-    a: "It can produce something that looks like an entire website in an afternoon. Whether that thing works is a separate question. It will almost always have a hero, three feature cards, a testimonial row, and a footer, because that is the shape of most of its training data. It will rarely include the one section your actual buyers need, because it has never met your buyers. Treat it as a very good first draft and a very poor final answer.",
+    a: "It can produce something that looks like an entire website in an afternoon. Whether that thing works is a separate question. It will almost always have a hero, three feature cards, a testimonial row, and a footer, because that is the shape of most of its training data. It will rarely include the one section your actual buyers need, because it has never met your buyers. Treat it as a good first draft and a poor final answer.",
   },
   {
-    q: 'Are AI website builders good enough for a small business?',
-    a: "As a placeholder while you get moving, yes. As the site that has to win against established competitors in Google and in AI answers, usually not. The trap is subtle: an AI builder makes the site look finished, which quietly removes the urgency to fix the parts that actually generate inquiries. Those parts are your offer, your proof, your page structure, your speed, and your accessibility, and none of them are visual.",
+    q: 'Is AI website design good enough for a small business?',
+    a: "As a placeholder while you get moving, yes, and builders such as Wix and Framer now generate a site from a written prompt. As the site that has to win against established competitors in Google and in AI answers, usually not. The trap is subtle: an AI builder makes the site look finished, which quietly removes the urgency to fix the parts that actually generate inquiries. Those parts are your offer, your proof, your page structure, your speed, and your accessibility, and none of them are visual.",
   },
   {
     q: 'What drives the scope of a small business website project?',
@@ -43,8 +43,8 @@ const faqs: FAQItem[] = [
     a: "There is no single official list, and anyone who tells you there is has just picked their favorite version. The most widely used set is Content, Context, Clarity, Consistency, Credibility, Compatibility, and Conversion. In plain words: say something worth reading, say it in the right place for where the visitor is, say it so it is instantly understood, look and behave the same everywhere, prove you are real, work on every device and browser, and give people an obvious next step. Other versions swap in Customer, Community, or Convenience. The letters matter less than the check they force you to run.",
   },
   {
-    q: 'Should I use an AI website builder or hire a designer?',
-    a: "Ask what you are optimizing for. If you need something on the internet this week so you can point people at it, use the builder and get on with selling. If the website is how buyers decide whether to trust you, get a human involved, because trust is built from specifics and AI defaults to generalities. There is a sensible middle path that we use ourselves: let AI produce drafts and options quickly, then have a human make every decision that matters.",
+    q: 'AI website builder vs hiring an agency: which should a small business choose?',
+    a: "Ask what you are optimizing for. If you need something on the internet this week so you can point people at it, use a builder such as Wix or Framer and get on with selling. If the website is how buyers decide whether to trust you, hire people, because trust is built from specifics and AI defaults to generalities. The middle path is the one we use ourselves at FactoryJet, a web design agency: AI produces drafts and options quickly, and a person makes every decision that matters, at a fixed price per phase agreed in writing.",
   },
   {
     q: 'Can AI write my website copy?',
@@ -60,7 +60,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'Is AI-generated web design accessible?',
-    a: "Usually not, and this is the failure with the clearest receipts. WebAIM tested the top one million home pages in 2026 and found 95.9% had detected WCAG 2 failures, averaging 56.1 errors per page. Low contrast text appeared on 83.9% of pages, missing image alt text on 53.1%, and unlabeled form inputs on 51%. AI trained on that web reproduces that web. It will cheerfully generate light gray text on a white background and an icon button with no label, because that is what most pages already do.",
+    a: "Usually not, and this is the failure with the clearest receipts. WebAIM tested the top one million home pages in 2026 and found 95.9% had detected WCAG 2 failures, averaging 56.1 errors per page. Low contrast text appeared on 83.9% of pages, missing image alt text on 53.1%, and unlabeled form inputs on 51%. AI trained on that web reproduces that web. It will cheerfully generate light gray text on a white background and an icon button with no label, because so many pages already do.",
   },
   {
     q: 'Can AI make my website convert better?',
@@ -80,7 +80,7 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'Can AI generate images for my website?',
-    a: "For abstract, textural, and background work, yes, and it is genuinely useful there. For people, no. AI-generated humans still read as fake to visitors and are actively harmful on a page whose entire job is to prove you are a real business with real staff. Use real photographs of your actual team and your actual work. It is the fastest credibility upgrade available to most small business websites, and it takes an afternoon.",
+    a: "For abstract, textural, and background work, yes, and it is useful there. For people, no. AI-generated humans still read as fake to visitors and are actively harmful on a page whose entire job is to prove you are a real business with real staff. Use real photographs of your actual team and your actual work. It is the fastest credibility upgrade available to most small business websites, and it takes an afternoon.",
   },
   {
     q: 'Is it obvious when a website was designed by AI?',
@@ -88,11 +88,11 @@ const faqs: FAQItem[] = [
   },
   {
     q: 'What is vibe coding, and can I build my business site that way?',
-    a: "Vibe coding means describing what you want in plain language, letting a model write the code, and accepting the result without reading much of it. It is a legitimate way to prototype and a risky way to run a business website. The failure mode is not that the site breaks loudly. It is that it breaks quietly: a contact form that silently drops submissions, a checkout that fails on one browser, a page that Google cannot render properly. Nobody tells you. The inquiries just stop.",
+    a: "Vibe coding means describing what you want in plain language, letting a model write the code, and accepting the result without reading much of it. It is a legitimate way to prototype and a risky way to run a business website. When a vibe-coded site fails, it usually fails without an error message: a contact form that silently drops submissions, a checkout that fails on one browser, a page that Google cannot render properly. Nobody tells you. The inquiries just stop.",
   },
   {
     q: 'Do I still need a designer if I use Figma AI or Framer AI?',
-    a: "Yes, and Nielsen Norman Group's May 2025 testing explains why. The narrow AI features that do one small job well, such as renaming layers, suggesting colors, and rewriting a line, were genuinely useful. The broad ones that try to generate a whole design produced generic output with poor hierarchy, and the wireframe and prototype generators failed because they could not balance all the competing requirements of a real design. The tools are good assistants and poor decision makers, and design is mostly decisions.",
+    a: "Yes, and Nielsen Norman Group's May 2025 testing explains why. The narrow AI features that do one small job well, such as renaming layers, suggesting colors, and rewriting a line, were useful. The broad ones that try to generate a whole design produced generic output with poor hierarchy, and the wireframe and prototype generators still did not meet expectations, because most of the tools lack the sophistication to balance all the requirements of a design. The tools are good assistants and poor decision makers, and design is mostly decisions.",
   },
   {
     q: 'Will AI replace UX designers?',
@@ -103,20 +103,32 @@ const faqs: FAQItem[] = [
     a: "In rough order: template customization, design-to-HTML conversion work, basic landing page assembly, stock asset sourcing, and first-pass copywriting. What these all have in common is that the input is a fully specified brief and the output is judged purely on whether it matches that brief. Wherever somebody else has already done the thinking, a model can do the doing. The defense is to move upstream into the thinking.",
   },
   {
-    q: 'What does an AI-native web design agency actually do differently?',
+    q: 'What does an AI web design company do differently?',
     a: "It uses AI where AI is strong, puts humans where AI is weak, does it deliberately, and tells you which is which. In practice that means models generate options and boilerplate, and people decide the structure, write the parts that carry the argument, check accessibility and performance against real thresholds, and delete roughly half of everything that was generated. If an agency claims AI does all of it, they are selling. If they claim they never touch it, they are slower than they need to be, and that shows up in your timeline.",
   },
   {
     q: 'How long until AI can fully replace a web designer?',
-    a: "Nobody knows, and anyone giving you a date is guessing. What the evidence currently supports: as of the most recent independent testing, general design generation still produces generic layouts with weak hierarchy, and developer trust in AI output is falling rather than rising. Positive sentiment among developers dropped from over 70% in 2023 and 2024 to 60% in 2025 even as usage climbed to 84%. A tool becoming ubiquitous and a tool becoming trusted are not the same event.",
+    a: "Nobody knows, and anyone giving you a date is guessing. The main official forecast points the other way: the US Bureau of Labor Statistics projects employment of web developers and digital designers to grow 5% from 2025 to 2035, while noting that AI may soften that growth. Independent testing still finds general design generation produces generic layouts, and positive sentiment among developers fell from over 70% in 2023 and 2024 to 60% in 2025 even as usage reached 84% (Stack Overflow).",
   },
   {
     q: 'Should I learn web design in 2027?',
-    a: "Yes, if you learn the durable half of it. Learn typography, visual hierarchy, accessibility, how a business actually makes money, and how to interview a customer without leading them. Treat the specific tools as disposable, because they are. The people genuinely struggling right now are the ones whose entire value was speed of production, and speed of production is the one thing machines became very good at.",
+    a: "Yes, if you learn the durable half of it. Learn typography, visual hierarchy, accessibility, how a business actually makes money, and how to interview a customer without leading them. Treat the specific tools as disposable, because they are. The people struggling right now are the ones whose entire value was speed of production, and speed of production is the one thing machines got good at.",
   },
   {
     q: 'Does Google penalize AI-generated content?',
     a: "Google's stated position is that it rewards helpful content regardless of how it was produced, and acts against content created mainly to manipulate rankings. In practice the distinction that matters is not human versus machine. It is whether the page contains anything first-hand: your data, your photographs, your process, your opinion, your mistakes. Pages with none of that struggle to rank whether a person or a model wrote them.",
+  },
+  {
+    q: 'Are professional web designers using AI tools?',
+    a: "Yes, for production work. Nielsen Norman Group tested the AI features built into the tools designers already use, such as Figma, in May 2025 and found the narrow ones, like renaming layers and rewriting a line, saved real time. On the code side, 84% of developers in the Stack Overflow 2025 survey use or plan to use AI tools. We use AI every day for drafts, layout options and boilerplate, and a person still makes the structure, copy and accessibility calls.",
+  },
+  {
+    q: 'What is the best AI for web design?',
+    a: "It depends on the job, so pick by task. For a quick site from a prompt, builders such as Wix and Framer generate a starting site from a written description. For work inside a design file, Nielsen Norman Group found narrow features, like layer renaming and color suggestions, more useful than whole-page generators such as Figma's First Draft, which produced generic layouts with poor hierarchy. No tool on the market replaces the decisions about what your site should say.",
+  },
+  {
+    q: 'Are developers doing more design work because of AI?',
+    a: "No survey we found measures it directly, but the official outlook expects tasks to spread across roles. The US Bureau of Labor Statistics says AI and better web tools may let some workers in other occupations do basic web development tasks. The same shift runs the other way: AI page generators let a developer produce a passable layout without a designer. Passable is the catch, because the hierarchy, accessibility and conversion problems described above still need someone who knows design to find and fix them.",
   },
 ];
 
@@ -129,22 +141,26 @@ export const post: BlogPost = {
   category: 'Web Design & Strategy',
   author: 'Bhavesh Barot',
   date: 'Jul 26, 2026',
-  readTime: '13 min read',
+  dateModified: 'Dec 7, 2026',
+  readTime: '15 min read',
   imageUrl: '/blog-images/will-ai-replace-web-designers.webp',
   imageAlt:
     'A web design and development team working together at desks in a bright studio, reviewing code and layouts on screen',
   meta: {
-    title: 'Will AI Replace Web Designers? An Honest 2027 Answer',
+    title: 'Will AI Replace Web Designers? AI Web Design 2027 | FactoryJet',
     description:
-      'An AI-native agency answers honestly: what AI does well in web design, the six things it fails at, and what the job becomes, with 28 buyer questions answered.',
+      'Will AI replace web designers? No. What AI web design tools do well, six things they fail at, AI website builder vs agency, and the BLS jobs forecast to 2035.',
   },
+  quickAnswer:
+    'No. AI web design tools replace tasks, not web designers. They draft layouts, copy and code fast, but fail at business judgement, accessibility and knowing what to cut. The US Bureau of Labor Statistics projects web developer and digital designer jobs to grow 5% from 2025 to 2035, while noting AI may soften that growth.',
   keyTakeaways: [
     'No. AI is replacing tasks inside web design, not web designers. The role that disappears is the one where somebody else does the thinking and a person produces the pixels.',
-    'What AI genuinely does well now: first drafts, layout variations, copy scaffolding, image generation for abstract work, and code scaffolding. All five are starting points, not finished work.',
+    'What AI does well now: first drafts, layout variations, copy scaffolding, image generation for abstract work, and code scaffolding. All five are starting points, not finished work.',
     'What it reliably fails at: judgement about a specific business, brand distinctiveness, conversion decisions, accessibility, editing its own output, and knowing what to remove.',
     'The accessibility evidence is blunt. WebAIM found 95.9% of the top one million home pages had detected WCAG 2 failures in 2026, averaging 56.1 errors per page. AI trained on that web reproduces that web.',
     'Developer trust is going the wrong way. 84% use or plan to use AI tools, but 46% distrust the accuracy of the output, and 66% name "almost right, but not quite" as their biggest frustration (Stack Overflow, 2025).',
-    'Nielsen Norman Group tested the tools in May 2025: narrow features worked, broad design generation produced generic layouts with poor hierarchy, and designers are not in danger of being replaced.',
+    'Nielsen Norman Group tested the tools in May 2025: narrow features worked, broad design generation produced generic layouts with poor hierarchy, and design professionals are not yet in danger of being replaced.',
+    'The official US forecast still shows growth: the Bureau of Labor Statistics projects web developer and digital designer jobs to grow 5% from 2025 to 2035, and says AI may soften that growth.',
   ],
   faqs,
   content: (
@@ -160,10 +176,10 @@ export const post: BlogPost = {
               url: 'https://factoryjet.com/blog/will-ai-replace-web-designers',
               name: 'Will AI Replace Web Designers? An Honest 2027 Answer',
               description:
-                'An AI-native agency answers honestly: what AI genuinely does well in web design, the six things it reliably fails at, and what the job turns into.',
+                'Will AI replace web designers? No. What AI web design tools do well, six things they fail at, AI website builder vs agency, and the BLS jobs forecast to 2035.',
               inLanguage: 'en-US',
               datePublished: '2026-07-26',
-              dateModified: '2026-07-26',
+              dateModified: '2026-12-07',
               author: { '@type': 'Person', name: 'Bhavesh Barot' },
               publisher: {
                 '@type': 'Organization',
@@ -191,12 +207,7 @@ export const post: BlogPost = {
                 name: 'FactoryJet',
                 url: 'https://factoryjet.com',
               },
-              areaServed: [
-                { '@type': 'Country', name: 'United States' },
-                { '@type': 'Country', name: 'United Kingdom' },
-                { '@type': 'Country', name: 'United Arab Emirates' },
-                { '@type': 'Country', name: 'India' },
-              ],
+              areaServed: { '@type': 'Country', name: 'United States' },
               url: 'https://factoryjet.com/services/web-design',
             },
             {
@@ -237,7 +248,7 @@ export const post: BlogPost = {
       <div className="answer-first bg-amber-50 border border-amber-200 p-5 rounded-2xl mb-8">
         <p className="font-semibold text-amber-900 mb-1">The short answer</p>
         <p className="text-amber-900">
-          No. AI is replacing tasks inside web design, not web designers. It is genuinely good at
+          No. AI is replacing tasks inside web design, not web designers. It is good at
           first drafts, layout variations, copy scaffolding, image generation, and code scaffolding.
           It is reliably bad at judgement about a specific business, brand distinctiveness,
           conversion decisions, accessibility, editing its own output, and knowing what to remove.
@@ -255,14 +266,14 @@ export const post: BlogPost = {
         two beliefs is where a lot of bad websites are currently being made.
       </p>
       <p className="mb-4 text-gray-800">
-        This is not a defensive piece. Plenty of web design work has already been automated and is
-        not coming back. It is also not a hype piece, because we have watched enough generated
-        homepages fall over in the same six places to know exactly where the edges are. What follows
-        is what we actually see, with sources you can check.
+        Plenty of web design work has already been automated and is not coming back. We have also
+        watched enough generated homepages fall over in the same six places to know where the edges
+        are. What follows is what we see on projects, with sources you can check, plus the one
+        official US jobs forecast, for anyone searching &quot;is AI replacing web designers&quot;.
       </p>
 
       <h2 id="what-ai-does-well" className="text-2xl font-bold mt-8 mb-4 text-gray-900">
-        What AI genuinely does well in web design right now
+        What AI web design tools do well right now
       </h2>
       <p className="mb-4 text-gray-800">
         Start with the honest credit, because the people insisting nothing has changed are the ones
@@ -288,13 +299,13 @@ export const post: BlogPost = {
         </li>
         <li>
           <strong>Image generation, for the right subjects.</strong> Abstract backgrounds, textures,
-          pattern work, and illustrative graphics are genuinely good now. People are not. We will
+          pattern work, and illustrative graphics are good now. People are not. We will
           come back to that.
         </li>
         <li>
           <strong>Code scaffolding.</strong> Boilerplate components, config, repetitive markup,
-          responsive variants, and the tedious plumbing between them. 84% of developers now use or
-          plan to use AI tools, and the ones who refuse are simply slower at the parts of the job
+          responsive variants, and the tedious plumbing between them. 84% of developers in the Stack
+          Overflow 2025 survey use or plan to use AI tools, and the ones who refuse are simply slower at the parts of the job
           nobody was ever proud of.
         </li>
       </ol>
@@ -307,8 +318,7 @@ export const post: BlogPost = {
         The six things AI reliably fails at
       </h2>
       <p className="mb-4 text-gray-800">
-        These are not edge cases we cherry-picked. They are the failures we see on almost every
-        generated site that lands on our desk for a rescue.
+        These six show up on almost every generated site that lands on our desk for a rescue.
       </p>
       <ol className="list-decimal pl-6 mb-6 space-y-3 text-gray-800">
         <li>
@@ -414,6 +424,91 @@ export const post: BlogPost = {
         </table>
       </div>
 
+      <h2 id="builder-vs-agency" className="text-2xl font-bold mt-8 mb-4 text-gray-900">
+        AI website builder vs hiring an agency or a developer
+      </h2>
+      <p className="mb-4 text-gray-800">
+        Search for &quot;website design AI&quot; and you meet builders you run yourself. Wix says you can
+        &quot;create a website with AI by describing what you want&quot;, and Framer says its AI
+        &quot;turns a prompt into a real site, then refines it with you on the canvas&quot;. An AI web designer in that sense is software that hands you
+        a first draft; a human designer or agency is a team that decides what the draft should say.
+      </p>
+      <h3 className="text-xl font-bold mt-6 mb-3 text-gray-900">
+        How does an AI-native AI website builder compare to hiring a developer for small businesses?
+      </h3>
+      <p className="mb-4 text-gray-800">
+        The card below sets the two side by side, using only the points made elsewhere in this post.
+        The builder wins on speed to a first draft. People win on every decision that comes after it.
+      </p>
+      <figure
+        className="my-6 rounded-2xl border border-[#E5E5E0] bg-white p-5"
+        style={{ maxWidth: '100%' }}
+      >
+        <figcaption
+          className="mb-4 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#B23E13]"
+          style={{ fontFamily: 'var(--font-geist-mono), ui-monospace, monospace' }}
+        >
+          Small business AI website design: builder or people
+        </figcaption>
+        <div style={{ overflowX: 'auto', maxWidth: '100%' }}>
+          <table
+            className="border-collapse text-sm text-gray-800"
+            style={{ display: 'table', width: '100%', minWidth: '480px' }}
+          >
+            <thead>
+              <tr className="border-b border-[#E5E5E0] text-left">
+                <th className="py-2 pr-3 font-semibold text-gray-900">Question</th>
+                <th className="py-2 pr-3 font-semibold text-gray-900">AI builder (Wix, Framer)</th>
+                <th className="py-2 font-semibold text-gray-900">Agency or developer</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-[#E5E5E0]">
+                <td className="py-2 pr-3 font-medium">Who does the work</td>
+                <td className="py-2 pr-3">You, from a written prompt</td>
+                <td className="py-2">A team, from interviews with you</td>
+              </tr>
+              <tr className="border-b border-[#E5E5E0]">
+                <td className="py-2 pr-3 font-medium">First draft</td>
+                <td className="py-2 pr-3">Minutes</td>
+                <td className="py-2">Faster than before, because the team drafts with AI too</td>
+              </tr>
+              <tr className="border-b border-[#E5E5E0]">
+                <td className="py-2 pr-3 font-medium">Page structure</td>
+                <td className="py-2 pr-3">The most common pattern in its training data</td>
+                <td className="py-2">Built around how your buyers decide</td>
+              </tr>
+              <tr className="border-b border-[#E5E5E0]">
+                <td className="py-2 pr-3 font-medium">Accessibility</td>
+                <td className="py-2 pr-3">Reproduces the web&apos;s common errors</td>
+                <td className="py-2">Contrast, labels and keyboard paths tested by a person</td>
+              </tr>
+              <tr>
+                <td className="py-2 pr-3 font-medium">Best for</td>
+                <td className="py-2 pr-3">A placeholder site this week</td>
+                <td className="py-2">The site buyers use to decide whether to trust you</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </figure>
+      <p className="mb-4 text-gray-800">
+        If you want the agency route, FactoryJet is an AI web design company that builds sites for
+        you: we use AI for drafts and boilerplate, people make the decisions, and every phase has a
+        fixed price in writing before work starts. Our{' '}
+        <a href="/services/small-business-website-design" className="text-orange-600 underline">
+          small business website design
+        </a>{' '}
+        service shows how a project runs. To compare agencies, our list of the{' '}
+        <a
+          href="/blog/best-web-design-agency-us-small-business-2026"
+          className="text-orange-600 underline"
+        >
+          best web design agencies for US small businesses
+        </a>{' '}
+        puts FactoryJet next to five other firms, each checked on its own site.
+      </p>
+
       <h2 id="accessibility-receipts" className="text-2xl font-bold mt-8 mb-4 text-gray-900">
         The accessibility failure, with receipts
       </h2>
@@ -428,12 +523,12 @@ export const post: BlogPost = {
       </p>
       <p className="mb-4 text-gray-800">
         Now think about what a model learns from that corpus. It learns that light gray text on
-        white is normal, because on most pages it is. It learns that an icon button does not need a
-        label, because usually there is not one. It is not being careless. It is faithfully
-        reproducing the average of a web that is overwhelmingly inaccessible.
+        white is normal, because on most pages it is. It learns that an icon button can go without a
+        label, because 30.6% of the home pages WebAIM tested had at least one empty button. The
+        model is faithfully reproducing the average of a web that is overwhelmingly inaccessible.
       </p>
       <p className="mb-4 text-gray-800">
-        This matters commercially, not just ethically. Contrast failures and unlabeled inputs are
+        This matters commercially as well as ethically. Contrast failures and unlabeled inputs are
         exactly the things that make a form hard to complete on a phone in daylight, and a form
         nobody completes is a lead you never hear about. It is also the category of defect that
         turns into a legal letter. Fixing it is unglamorous, checkable work, which is precisely why
@@ -493,11 +588,47 @@ export const post: BlogPost = {
         </div>
       </div>
 
+      <h2 id="forecasts" className="text-2xl font-bold mt-8 mb-4 text-gray-900">
+        Are web designers going to be replaced by AI? What the forecasts say
+      </h2>
+      <p className="mb-4 text-gray-800">
+        Most answers to the question &quot;will web design be replaced by AI&quot; come from people
+        selling either AI tools or design services, us included. The one official US forecast comes from the
+        Bureau of Labor Statistics (BLS), the federal agency that publishes job projections. Its
+        Occupational Outlook Handbook, last updated 30 November 2026, says employment of web
+        developers and digital designers is{' '}
+        <a
+          href="https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm"
+          className="text-orange-600 underline"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          projected to grow 5 percent from 2025 to 2035
+        </a>
+        , faster than the average for all occupations, with about 13,600 openings a year.
+      </p>
+      <p className="mb-4 text-gray-800">
+        The same page names AI as the risk to that number. BLS says better web development tools
+        and wider use of AI &quot;may soften the employment growth of these workers&quot;, and may
+        let some workers in other occupations do basic web development tasks. BLS still projects
+        growth and gives no percentage for the AI effect. Neither do we.
+      </p>
+      <h3 className="text-xl font-bold mt-6 mb-3 text-gray-900">
+        Will AI take over web development?
+      </h3>
+      <p className="mb-4 text-gray-800">
+        The BLS projection covers developers and designers together, so the answer matches: growth
+        forecast, with AI taking over basic tasks at the edges. The design-side evidence agrees.
+        Nielsen Norman Group concluded in May 2025 that design professionals are not yet in danger
+        of being replaced by AI. Note the word &quot;yet&quot;: it is a reading of today&apos;s
+        tools, and we will update this post when a named source says otherwise.
+      </p>
+
       <h2 id="what-the-job-becomes" className="text-2xl font-bold mt-8 mb-4 text-gray-900">
         What the job actually turns into
       </h2>
       <p className="mb-4 text-gray-800">
-        The useful framing is not replacement, it is reallocation. Production hours fall. Review
+        The useful framing is reallocation. Production hours fall. Review
         hours rise. Anyone who assumed the first number falling meant the total falling is about to
         have an uncomfortable quarter.
       </p>
@@ -510,20 +641,20 @@ export const post: BlogPost = {
         sentiment fell from over 70% in 2023 and 2024 to 60% in 2025 while usage went up.
       </p>
       <p className="mb-4 text-gray-800">
-        Read that carefully, because it is the whole story in miniature. Usage rising and trust
-        falling is not a contradiction. It is what happens when a tool becomes excellent at
-        producing something that is 90% right. The last 10% is where all the difficulty concentrates,
+        Read that carefully, because it is the whole story in miniature. Usage rising while trust
+        falls is what happens when a tool becomes excellent at producing something that is almost
+        right. The last stretch is where all the difficulty concentrates,
         and the only person who can find it is someone who could have done the whole thing
         themselves.
       </p>
       <p className="mb-4 text-gray-800">
         Nielsen Norman Group reached the same conclusion from the design side. In their May 2025
         testing, narrow AI features that do one small job (renaming layers, suggesting colors,
-        rewriting a line) were genuinely useful. The broad ones were not: Figma&apos;s First Draft
+        rewriting a line) were useful. The broad ones were not. Figma&apos;s First Draft
         produced generic designs with poor information and visual hierarchy, and wireframe and
-        prototype generators failed because they lacked the sophistication to balance all the
-        requirements of a real design. Their conclusion was blunt: design professionals are not in
-        danger of being replaced.
+        prototype generators still did not meet expectations, because most of the tools lack the
+        sophistication to balance all the requirements of a design. Their conclusion was blunt:
+        design professionals are not yet in danger of being replaced by AI.
       </p>
 
       <h2 id="seven-cs" className="text-2xl font-bold mt-8 mb-4 text-gray-900">
@@ -586,8 +717,8 @@ export const post: BlogPost = {
         </table>
       </div>
       <p className="mb-4 text-gray-800">
-        Three yes, two partly, three no, and the three no&apos;s are the ones that decide whether the
-        site earns you anything.
+        One yes, one mostly, two partly and three no, and the three no&apos;s are the ones that decide
+        whether the site earns you anything.
       </p>
 
       <h2 id="scope-factors" className="text-2xl font-bold mt-8 mb-4 text-gray-900">
@@ -595,7 +726,7 @@ export const post: BlogPost = {
       </h2>
       <p className="mb-4 text-gray-800">
         People searching this question usually want a number, and a number given without knowing
-        anything about the business is a guess dressed as advice. What is genuinely useful is
+        anything about the business is a guess dressed as advice. What is useful is
         knowing which factors make one project bigger than another, because those are the levers you
         control. There are five.
       </p>
@@ -703,8 +834,8 @@ export const post: BlogPost = {
         earns you anything.
       </p>
       <p className="mb-4 text-gray-800">
-        So no, AI is not replacing web designers. It is replacing the pretense that producing a
-        layout was ever the hard part.
+        So AI is not replacing web designers. It has ended the pretense that producing a layout was
+        ever the hard part.
       </p>
 
       <h2 id="sources" className="text-2xl font-bold mt-8 mb-4 text-gray-900">
@@ -748,8 +879,41 @@ export const post: BlogPost = {
             (May 9, 2025)
           </a>
           : narrow AI features useful; Figma First Draft produced generic designs with poor
-          hierarchy; wireframe and prototype generation broadly failed; designers not in danger of
-          being replaced.
+          hierarchy; wireframe and prototype generators still did not meet expectations; design
+          professionals not yet in danger of being replaced by AI.
+        </li>
+        <li>
+          <a
+            href="https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm"
+            className="text-orange-600 underline"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            US Bureau of Labor Statistics, Occupational Outlook Handbook, &quot;Web Developers and
+            Digital Designers&quot; (last modified November 30, 2026)
+          </a>
+          : employment projected to grow 5 percent from 2025 to 2035, about 13,600 openings a year;
+          AI for web development may soften that growth. Forecast, read 7 December 2026.
+        </li>
+        <li>
+          <a
+            href="https://www.wix.com/ai-website-builder"
+            className="text-orange-600 underline"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Wix AI website builder
+          </a>{' '}
+          and{' '}
+          <a
+            href="https://www.framer.com/ai/"
+            className="text-orange-600 underline"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Framer AI
+          </a>
+          : product pages read 7 December 2026, quoted in the builder section above.
         </li>
       </ul>
 

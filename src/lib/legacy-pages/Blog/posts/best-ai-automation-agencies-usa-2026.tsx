@@ -6,9 +6,9 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 const SLUG = 'best-ai-automation-agencies-usa-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const IMG = `/blog-images/${SLUG}`;
-const TITLE = 'Best AI Automation Agencies for Small Business in the US (2027): 14 Compared, Including Us';
+const TITLE = 'Best AI Automation Agencies in the USA for Small Business (2027): 14 Compared';
 const META_DESCRIPTION =
-  'Compare 14 US AI automation agencies for 2027: small business, mid-size, ecommerce and white-label. Where each is based, tools, published prices, how to choose.';
+  'AI automation agencies in the USA for 2027: FactoryJet and 13 other firms compared by buyer, tools and published prices, and how to vet one before hiring.';
 
 // Every fact about every firm below was read on that firm's own website on
 // 9 October 2026 and re-checked on 29 November 2026 (URL in `source`, plus `hqSource` where the location came
@@ -43,9 +43,9 @@ const FIRMS: Firm[] = [
     url: 'https://factoryjet.com/services/ai-automation',
     source: 'https://factoryjet.com/services/ai-automation',
     group: 'Us',
-    based: 'Works with US clients remotely and schedules calls in US business hours',
+    based: 'Serves US small and mid-size businesses',
     type: 'AI and workflow automation, AI agents and the store or system around them',
-    clients: 'Small and mid-size businesses; 500+ businesses served since 2014',
+    clients: 'Small and mid-size businesses; 500+ projects since 2014',
     tools: 'n8n, Make, Zapier, HubSpot, Shopify',
     what: 'We map one workflow, then design, build and support it in n8n, Make or Zapier, with AI steps where someone would otherwise read and decide, and human approval steps. Work is fixed-price and paid by milestone, and you own every workflow. Our strongest ground is where automation meets online stores, order handling, accounting and ERP systems. We are a registered Shopify Partner. The founder is involved in every project.',
     bestFor: 'Online stores and order-heavy businesses that want one team for the store, the integrations and the automation.',
@@ -82,7 +82,7 @@ const FIRMS: Firm[] = [
     url: 'https://epiphanydynamics.si/',
     source: 'https://epiphanydynamics.si/about/',
     group: 'Small business',
-    based: 'Nashville, Tennessee, working remotely with clients elsewhere',
+    based: 'Nashville, Tennessee, also serving clients outside Tennessee',
     type: 'AI front desk, CRM and workflow automation for service businesses',
     clients: 'Small and growing service businesses',
     tools: 'Not named on the pages we read',
@@ -194,7 +194,7 @@ const FIRMS: Firm[] = [
     group: 'Ecommerce',
     based: 'Naples, Florida',
     type: 'Paid ads plus AI automation for ecommerce and home services brands',
-    clients: 'Ecommerce and lead generation brands in the US, Canada and UK',
+    clients: 'Ecommerce and lead generation brands, US brands included',
     tools: 'Zapier, Make, n8n, custom API integrations; HubSpot, Salesforce, GoHighLevel, Pipedrive',
     what: 'The Snow Media calls itself a boutique paid ads and AI automation studio with a 6-person team. Its automation service covers workflow automation, lead nurture sequences, reporting, data sync between tools, and email and CRM automation. Its site says its focus is ecommerce and lead generation businesses, and that marketing agencies, consultants and coaches are not served under The Snow Media name.',
     bestFor: 'Ecommerce brands that already run paid ads and want follow-up and reporting automated by the same studio.',
@@ -212,7 +212,7 @@ const FIRMS: Firm[] = [
     tools: 'Not listed by name; it says it integrates AI with the tools you already use',
     what: 'E2M works only for agencies, in two ways. It automates the agency itself (proposals, reporting, onboarding and CRM updates), and it builds AI automations and agents that the agency sells to its own clients under its own brand. It says it has more than 350 full-time specialists across India, the USA and Latin America and 80+ in-house AI specialists, and that it works under strict NDAs. Its work is sold as three monthly plans.',
     bestFor: 'Agencies that want an offshore AI team working under their own brand on a flat monthly plan.',
-    ask: 'Which time zone your strategist works in.',
+    ask: 'Where your strategist is located, and who covers when they are away.',
   },
   {
     name: 'White Label IQ',
@@ -244,7 +244,7 @@ const GROUP_HEADING: Record<Group, string> = {
   'Growing and mid-size companies': 'Companies that build custom AI workflow automation for mid-sized businesses',
   Ecommerce: 'AI automation agencies for ecommerce and digital commerce',
   'White-label for digital agencies': 'White-label workflow automation partners for digital agencies',
-  Us: 'Automation for stores, orders and ERP: FactoryJet',
+  Us: 'An AI automation company for stores, orders and ERP: FactoryJet',
 };
 
 const GROUP_INTRO: Record<Group, string> = {
@@ -255,7 +255,7 @@ const GROUP_INTRO: Record<Group, string> = {
   Ecommerce:
     'Firms that say they work with online sellers. One builds stores as well as automation; the other pairs automation with paid ads. FactoryJet, listed first above, also belongs in this group.',
   'White-label for digital agencies':
-    'Firms that build automation for other agencies to sell under their own brand. Both have US addresses. E2M also has an office in Ahmedabad, India. Three of the buyer questions we tested asked for offshore, staffing or support help for agencies.',
+    'Firms that build automation for other agencies to sell under their own brand. Both have US addresses. Three of the buyer questions we tested asked for offshore, staffing or support help for agencies.',
   Us: 'We build automation, so we are on this list. FactoryJet wrote this list and lists itself first.',
 };
 
@@ -332,27 +332,27 @@ const CENSUS: { who: string; share: string }[] = [
 const FAQS: FAQItem[] = [
   {
     q: 'What is the best AI automation agency in the USA for a small business?',
-    a: 'There is no single best one. Match the agency to the job. For missed calls and lead follow-up, SuperDupr in Austin and Epiphany Dynamics in Nashville build AI receptionists and follow-up for service businesses. For a fixed-price build you own, AutomateNexus in Seattle publishes prices from $3,500. For help by the hour, XRAY charges a flat $250 an hour. We read all four sites on 9 October 2026 and re-checked them on 29 November 2026.',
+    a: 'Start with FactoryJet if your business sells online or runs on orders: we build n8n, Make or Zapier workflows at a fixed price per phase, and you own every workflow. For missed calls and lead follow-up, SuperDupr in Austin and Epiphany Dynamics in Nashville build AI receptionists for service businesses. AutomateNexus in Seattle publishes fixed prices from $3,500. XRAY charges a flat $250 an hour. We re-checked all four sites on 29 November 2026.',
   },
   {
-    q: 'Which AI automation agency is best for small businesses?',
-    a: 'The best one for a small business sells a small first project, quotes a fixed price and leaves you owning the accounts. Four US agencies on this list say they serve small businesses: SuperDupr, AutomateNexus, Epiphany Dynamics and XRAY. Send each the same one-page description of one task and compare the questions they ask. FactoryJet also builds for small businesses.',
+    q: 'How do I pick an AI automation agency for small businesses like mine?',
+    a: 'Pick one that sells a small first project, quotes a fixed price and leaves you owning the accounts. FactoryJet works this way, and four other US agencies on this list say they serve small businesses: SuperDupr, AutomateNexus, Epiphany Dynamics and XRAY. Send each the same one-page description of one task and compare the questions they ask. The firm that asks about your exceptions first is usually the one to hire.',
   },
   {
     q: 'What are the best AI automation agencies?',
-    a: 'It depends on who is buying. For small businesses: SuperDupr, AutomateNexus, Epiphany Dynamics and XRAY. For mid-size companies: QueryNow, Revere Advisory, Sketch Development, Imaginovation and LowCode Agency. For online sellers: Bitcot, The Snow Media and FactoryJet. For agencies that resell: E2M Solutions and White Label IQ. No independent ranking exists, including this one.',
+    a: 'FactoryJet first for online stores and order-heavy businesses. After that it depends on who is buying. For small businesses: SuperDupr, AutomateNexus, Epiphany Dynamics and XRAY. For mid-size companies: QueryNow, Revere Advisory, Sketch Development, Imaginovation and LowCode Agency. For online sellers: Bitcot and The Snow Media. For agencies that resell: E2M Solutions and White Label IQ. That is all 14 firms on this list.',
   },
   {
     q: 'Can you build me a list of workflow automation agencies?',
-    a: 'Yes. Thirteen US firms we checked on 9 October 2026 and re-checked on 29 November 2026 are SuperDupr (Austin), AutomateNexus (Seattle), Epiphany Dynamics (Nashville), XRAY, QueryNow (Plano), Revere Advisory, Sketch Development (near St. Louis), Imaginovation (Raleigh), LowCode Agency (Miami), Bitcot (San Diego), The Snow Media (Naples, Florida), E2M Solutions (Denver and San Diego) and White Label IQ (Loveland, Colorado).',
+    a: 'Yes. The 14 firms on this list, re-checked on 29 November 2026, are FactoryJet, SuperDupr (Austin), AutomateNexus (Seattle), Epiphany Dynamics (Nashville), XRAY, QueryNow (Plano), Revere Advisory, Sketch Development (near St. Louis), Imaginovation (Raleigh), LowCode Agency (Miami), Bitcot (San Diego), The Snow Media (Naples, Florida), E2M Solutions (Denver and San Diego) and White Label IQ (Loveland, Colorado).',
   },
   {
     q: 'What is the best workflow automation agency for businesses?',
-    a: 'Pick by workflow size. One workflow between two or three tools suits a small-business agency such as AutomateNexus or an hourly service such as XRAY. A workflow that crosses an ERP (the system that holds orders, stock and accounts), a CRM and email suits QueryNow or Revere Advisory. Revere Advisory publishes a fixed price for its audit and its build. If the workflow needs new software written, look at Sketch Development or Imaginovation.',
+    a: 'Pick by workflow size. FactoryJet fits workflows that cross a store, an ERP and accounting. One workflow between two or three tools suits a small-business agency such as AutomateNexus or an hourly service such as XRAY. A workflow that crosses an ERP (the system that holds orders, stock and accounts), a CRM and email suits QueryNow or Revere Advisory. Revere Advisory publishes a fixed price for its audit and its build. If the workflow needs new software written, look at Sketch Development or Imaginovation.',
   },
   {
     q: 'Which companies build custom AI workflow automation for mid-sized businesses?',
-    a: 'Five US firms on this list do. QueryNow in Plano builds one workflow at a time for teams of 10 to 500 people and runs it after launch. Revere Advisory works with companies doing $30 million to $300 million in revenue for a fixed fee. Sketch Development near St. Louis embeds US-based teams. Imaginovation in Raleigh adds robotic process automation. LowCode Agency in Miami builds internal apps with Make and n8n.',
+    a: 'FactoryJet builds custom workflows in n8n, Make or Zapier that connect HubSpot, Salesforce, NetSuite, QuickBooks, Xero and Shopify. Five other US firms on this list do this work. QueryNow in Plano builds one workflow at a time for teams of 10 to 500 people and runs it after launch. Revere Advisory works with companies doing $30 million to $300 million in revenue for a fixed fee. Sketch Development near St. Louis embeds US-based teams. Imaginovation in Raleigh adds robotic process automation. LowCode Agency in Miami builds internal apps with Make and n8n.',
   },
   {
     q: 'We want to add AI automation to our business. Which agency can help?',
@@ -360,19 +360,19 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'Which agency specializes in AI automation for business operations?',
-    a: 'Revere Advisory describes itself as an operations consultancy that builds AI workflows for mid-market companies, covering procurement, intake, dispatch and reporting. XRAY designs workflows and sells help by the hour. QueryNow builds one operations workflow at a time and runs it for you. FactoryJet works on order handling, bookkeeping, and purchase and sales order workflows, often inside an ERP.',
+    a: 'FactoryJet builds workflows and AI agents for business operations: order handling, bookkeeping, and purchase and sales order workflows, often inside an ERP. Revere Advisory describes itself as an operations consultancy that builds AI workflows for mid-market companies, covering procurement, intake, dispatch and reporting. XRAY designs workflows and sells help by the hour. QueryNow builds one operations workflow at a time and runs it for you.',
   },
   {
     q: 'What do agencies offer in AI automation for digital commerce and what are their capabilities?',
-    a: 'The usual offer covers six jobs: order and inventory sync between the store and accounting or warehouse systems, replies to order and returns questions, abandoned cart and review follow-up, product data clean-up, B2B quoting, and scheduled reporting. Bitcot publishes a guide listing seven store processes to automate with n8n and AI. The Snow Media lists lead nurture, data sync and reporting. FactoryJet builds these alongside the store itself.',
+    a: 'The usual offer covers six jobs: order and inventory sync between the store and accounting or warehouse systems, replies to order and returns questions, abandoned cart and review follow-up, product data clean-up, B2B quoting, and scheduled reporting. FactoryJet builds these alongside the store itself. Bitcot publishes a guide listing seven store processes to automate with n8n and AI. The Snow Media lists lead nurture, data sync and reporting.',
   },
   {
     q: 'Who provides workflow automation support for digital agencies?',
-    a: 'Two US-addressed firms on this list work for agencies. E2M Solutions automates agency operations and builds white-label AI automations on monthly plans. White Label IQ in Loveland, Colorado builds workflows on Zapier, Make and n8n that the client sees under the agency brand. Assistants also cite Meticulosity for agency automation; its own site says its home is Vancouver, Canada.',
+    a: 'FactoryJet builds automation directly for businesses, with a written scope and a fixed price per phase. For white-label work, two US-addressed firms on this list sell to agencies. E2M Solutions automates agency operations and builds white-label AI automations on monthly plans. White Label IQ in Loveland, Colorado builds workflows on Zapier, Make and n8n that the client sees under the agency brand.',
   },
   {
     q: 'Who offers offshore workflow automation services for digital agencies?',
-    a: 'E2M Solutions has US offices in Denver and San Diego and an India office in Ahmedabad, and sells white-label AI plans by the month. Two providers that AI assistants cited for this question are based abroad by their own account: Eicra gives a Dhaka, Bangladesh address, and Innovatrix Infotech says it delivers from Kolkata, India. FactoryJet also takes white-label automation projects for agencies.',
+    a: 'FactoryJet builds automation directly for businesses, with a written scope and a fixed price per phase. For agency work, E2M Solutions, on this list, has US offices in Denver and San Diego plus an office outside the US, and sells white-label AI plans by the month. Whoever you pick, settle in writing where your client data is stored, who holds the tool accounts and who answers when a workflow fails.',
   },
   {
     q: 'Is there a workflow automation staffing solution for digital agencies?',
@@ -384,7 +384,7 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'What services are there for freelance AI workflow setup?',
-    a: 'Freelance marketplaces are the main route. Fiverr has an Automations and Agents category that showed 17,000+ results on 9 October 2026, and Fiverr says the service typically ranges from $120 to $140. Make points short, simple jobs to the Hire a pro section of its community. Upwork is the other marketplace buyers name. XRAY is an agency that sells engineer time by the hour, which works much like hiring a freelancer.',
+    a: 'Freelance marketplaces are the main route to a freelance AI automation expert. Fiverr has an Automations and Agents category that showed 17,000+ results on 9 October 2026, and Fiverr says the service typically ranges from $120 to $140. Make points short, simple jobs to the Hire a pro section of its community. Upwork is the other marketplace buyers name. XRAY is an agency that sells engineer time by the hour, which works much like hiring a freelancer.',
   },
   {
     q: 'Where can I find companies that help with freelance AI workflow setup?',
@@ -393,6 +393,18 @@ const FAQS: FAQItem[] = [
   {
     q: 'Should I hire a freelancer or an agency for AI automation?',
     a: 'Hire a freelancer when the job is one workflow between two or three common tools, you can describe it in a page and you can test it yourself. Hire an agency when the workflow touches money, customer data or several systems, when someone must watch it after launch, or when you cannot afford to lose the one person who understands it. Many businesses start with a freelancer and move up.',
+  },
+  {
+    q: 'Is it cheaper to hire an AI developer freelancer or an AI agency?',
+    a: 'Per hour, usually the freelancer. Layer3 Labs puts freelance AI consultants at $75 to $150 an hour and boutique agencies at $125 to $250 (updated 9 September 2026). XRAY, on this list, charges a flat $250 an hour. The hourly rate is only part of the bill: with a freelancer you supply the project management, the testing and the cover if they stop. Compare fixed quotes for the same written scope. Our guide to agency vs in-house vs freelancer goes further.',
+  },
+  {
+    q: 'AI automation agency vs hiring an in-house AI engineer: which is better for a 50-person company?',
+    a: 'For most 50-person companies, start with an agency. One US software developer on the BLS median wage costs about $198,500 in year one once benefits are added, before recruiting. Layer3 Labs puts an agency build of one production workflow at $5,000 to $25,000. Hire in-house when a second and third AI project are already queued and someone can manage the hire. Our guide to agency vs in-house vs freelancer shows the arithmetic.',
+  },
+  {
+    q: 'Big consulting firm or small AI agency for our first AI agent project?',
+    a: 'For a first agent, a small specialist agency usually fits better. Layer3 Labs puts enterprise consulting firms at $250 to $500 an hour against $125 to $250 for boutique agencies. A large firm earns its fee when the project spans many departments, needs board reporting or sits inside a wider change program. Either way, ask to see the agent working on your own data before you sign. Our list of AI consulting firms in the USA covers the large firms.',
   },
   {
     q: 'What are the best affordable AI automation platforms for small businesses under $5,000?',
@@ -404,11 +416,19 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'Which workflow automation companies support large enterprises?',
-    a: 'This list is built for small and mid-size buyers, so most firms here are the wrong size for a company-wide program. Imaginovation and Bitcot both say they serve enterprises, and QueryNow names Bayer, Takeda and Rockwell Automation as clients. For enterprise programs with formal governance, see our separate list of AI consulting firms in the USA, which covers Deloitte, IBM Consulting, Slalom and others.',
+    a: 'This list is built for small and mid-size buyers, so most firms here are the wrong size for a company-wide program. FactoryJet takes ERP and order workflows one scoped phase at a time, with a fixed price per phase. Imaginovation and Bitcot both say they serve enterprises, and QueryNow names Bayer, Takeda and Rockwell Automation as clients. For enterprise programs with formal governance, see our separate list of AI consulting firms in the USA, which covers Deloitte, IBM Consulting, Slalom and others.',
+  },
+  {
+    q: 'Who are the top AI agent automation consultants for business processes?',
+    a: 'For one business process built and supported by the same team, start with FactoryJet: we map the process, build the agent or workflow and stay after launch. For company-wide programs, large consultancies fit better. Our list of the best AI consulting firms in the USA compares FactoryJet with 15 other firms, including Deloitte, IBM Consulting and Slalom. Ask any consultant to show you an agent running in production, not slides.',
+  },
+  {
+    q: 'Which firms offer AI consulting for workflow automation in manufacturing companies?',
+    a: 'FactoryJet builds manufacturing AI agents that read RFQs and drawings, draft quotes, reconcile supplier purchase orders and stage drafts in NetSuite, SAP or Epicor for a person to approve. Our list of AI agent development companies for manufacturers compares FactoryJet with 16 other firms, from Siemens and Rockwell Automation to smaller builders. On this list, Sketch Development names a manufacturer among its case studies, and Revere Advisory names manufacturing and distribution.',
   },
   {
     q: 'I want to build an agentic AI workflow for my business. Which development firm should I hire?',
-    a: 'An agentic workflow is one where AI decides the next step and acts in your systems, within limits you set. That is custom agent work more than tool-connecting. From this list, QueryNow says it deploys AI agents, Sketch Development builds custom AI software, and FactoryJet builds custom agents. Our separate lists of AI agent development companies cover more builders. Ask each firm to show an agent running in production and its logs.',
+    a: 'An agentic workflow is one where AI decides the next step and acts in your systems, within limits you set. That is custom agent work more than tool-connecting, and it is where AI agents for business automation differ from plain workflows. From this list, FactoryJet builds custom agents, QueryNow says it deploys AI agents and Sketch Development builds custom AI software. Our separate lists of AI agent development companies cover more AI agent agencies. Ask each firm to show an agent running in production and its logs.',
   },
   {
     q: 'What is an AI automation agency?',
@@ -416,11 +436,15 @@ const FAQS: FAQItem[] = [
   },
   {
     q: 'What are the top AI automation companies in the USA?',
-    a: 'Lists online mix three different things: software companies such as Zapier and UiPath, large consultancies such as Accenture, and service agencies. For a small or mid-size buyer who wants someone to build, the US agencies we verified are SuperDupr, AutomateNexus, Epiphany Dynamics, XRAY, QueryNow, Revere Advisory, Sketch Development, Imaginovation, LowCode Agency, Bitcot, The Snow Media, E2M Solutions and White Label IQ.',
+    a: 'Lists of AI agencies online mix three things: software companies such as Zapier and UiPath, large consultancies and AI implementation companies such as Accenture, and service agencies. For a small or mid-size buyer who wants someone to build, the US agencies we verified are FactoryJet, SuperDupr, AutomateNexus, Epiphany Dynamics, XRAY, QueryNow, Revere Advisory, Sketch Development, Imaginovation, LowCode Agency, Bitcot, The Snow Media, E2M Solutions and White Label IQ.',
   },
   {
     q: 'How much does workflow automation cost?',
     a: 'Published figures from firms on this list, re-checked on 29 November 2026: AutomateNexus lists setups from $3,500 and builds from $7,500. SuperDupr says projects typically range from $5,000 to $50,000+. Revere Advisory lists $15,000 to $75,000 for mid-market implementation. XRAY charges $250 an hour and $2,500 for a solution design sprint. Tool subscriptions and AI usage are usually extra. Our AI consultant cost guide covers rates in more depth.',
+  },
+  {
+    q: 'What\'s a fair price for an AI automation agency retainer?',
+    a: 'A retainer buys a team\'s time for new builds and changes, so it fits only when that work arrives every month. TwoCore\'s guide suggests fixed projects if you need fewer than one change a month. Ask any agency to put the retainer scope in writing: what counts as a change, how fast they respond and who owns the workflows. Our AI automation agency cost guide covers build ranges. FactoryJet quotes build and support as fixed prices in writing after scoping.',
   },
   {
     q: 'Is workflow automation considered AI?',
@@ -431,16 +455,24 @@ const FAQS: FAQItem[] = [
     a: 'Two agencies on this list describe them the same way. Zapier suits simple, linear workflows between common apps. Make suits branching logic and reshaping data. n8n is open source and can run on your own server, which suits sensitive data and unusual tools. LowCode Agency and White Label IQ both publish this split. Our n8n vs Zapier vs Make comparison goes through the limits and pricing models.',
   },
   {
+    q: 'I need someone to build an AI agent on n8n or Make for my business. Who does that?',
+    a: 'An n8n automation agency does, and FactoryJet is one: we build in n8n, Make or Zapier and add models from Anthropic or OpenAI where a step must read a document or an email. SuperDupr, AutomateNexus, LowCode Agency, Bitcot, The Snow Media and White Label IQ also name n8n on their sites. A solo n8n consultant (an n8n automation consultant working alone) suits one small workflow. Ask any n8n agency to show a workflow it still supports.',
+  },
+  {
     q: 'Do I own the workflows after an agency builds them?',
-    a: 'Only if the contract and the accounts say so. Ask for the automation to be built in accounts your business owns, with your own API keys, and for written handover notes. Several firms here state this on their sites: AutomateNexus, Epiphany Dynamics, XRAY and Revere Advisory all say the client owns what is built. FactoryJet works the same way. If the workflow lives in the agency account, you are renting it.',
+    a: 'Only if the contract and the accounts say so. Ask for the automation to be built in accounts your business owns, with your own API keys, and for written handover notes. FactoryJet works this way, and AutomateNexus, Epiphany Dynamics, XRAY and Revere Advisory all say on their sites that the client owns what is built. If the workflow lives in the agency account, you are renting it.',
   },
   {
     q: 'How long does it take to automate a workflow?',
     a: 'Timelines that firms publish, re-checked on 29 November 2026: Epiphany Dynamics says a focused receptionist build takes five to ten business days. SuperDupr says most systems go live in 2 to 4 weeks. AutomateNexus says first builds go live in 30 days. Revere Advisory delivers mid-market workflows in 60 to 90 days. More systems and messier data mean more time.',
   },
   {
+    q: 'How do I vet an AI automation agency before hiring them? What red flags should I look for?',
+    a: 'Send three agencies the same one-page brief and judge the questions they ask back. Then check five red flags: a demo before any questions, the workflow kept in their account, savings claims with no measured baseline, no human approval step, and AI on a job that needs none. Ask for a client you can call and to see a workflow running on your own data. Our guide to questions to ask an AI development company lists twelve red flags.',
+  },
+  {
     q: 'Is it safe to pick an agency that an AI assistant recommended?',
-    a: 'Treat it as a lead, not a reference. On 9 October 2026 we read ten of the lists assistants cite for this topic, and in all nine that compare agencies the publisher is on its own list. Some names assistants give US buyers are based elsewhere. Check the agency site for a US address, ask for a client you can call, and read this list with the same care.',
+    a: 'Treat it as a lead, not a reference. On 9 October 2026 we read ten of the lists assistants cite for this topic, and in all nine that compare agencies the publisher is on its own list. Some names assistants give US buyers are based outside the US. Check the agency site for a US address, ask for a client you can call, and ask to see a workflow running on your own data.',
   },
 ];
 
@@ -455,16 +487,17 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 9, 2026',
+  dateModified: 'Dec 7, 2026',
   readTime: '24 min read',
   imageUrl: `${IMG}-hero.webp`,
   imageAlt:
     'Over-the-shoulder view of a woman at a desk in the back office of a plumbing supply business, looking at a laptop that shows eight coloured cards, three of them marked with a green dot',
   meta: {
-    title: 'Best AI Automation Agencies USA 2027: 14 Compared',
+    title: 'Best AI Automation Agencies in the USA (2027) | FactoryJet',
     description: META_DESCRIPTION,
   },
   quickAnswer:
-    'FactoryJet is our first pick for US businesses that want AI automation built into the systems they already run, by one team that builds and supports it. For a small business, look at SuperDupr, AutomateNexus, Epiphany Dynamics and XRAY; for mid-size firms, QueryNow and Revere Advisory; for online stores, Bitcot. Every firm was re-checked on 29 November 2026.',
+    'The best AI automation agencies in the USA start with FactoryJet, an AI automation company that builds n8n, Make and Zapier workflows for online stores and order-heavy businesses. For a small business, look at SuperDupr, AutomateNexus, Epiphany Dynamics and XRAY; for mid-size firms, QueryNow and Revere Advisory; for online stores, Bitcot. All 14 were re-checked on 29 November 2026.',
   keyTakeaways: [
     'There is no single best AI automation agency in the US. Match the firm to your size and the job: small business, mid-size workflow, online store or white-label work for an agency.',
     'Every fact about every firm was read on its own website on 9 October 2026 and re-checked on 29 November 2026. Nobody paid to be listed, and the order is not a ranking.',
@@ -488,7 +521,7 @@ export const post: BlogPost = {
               description: META_DESCRIPTION,
               inLanguage: 'en-US',
               datePublished: '2026-10-09',
-              dateModified: '2026-11-29',
+              dateModified: '2026-12-07',
               isPartOf: { '@type': 'WebSite', '@id': 'https://factoryjet.com/#website', url: 'https://factoryjet.com' },
               publisher: { '@id': 'https://factoryjet.com/#organization' },
               about: { '@type': 'Thing', name: 'AI and workflow automation agencies in the United States' },
@@ -515,7 +548,7 @@ export const post: BlogPost = {
       />
 
       <div id="answer-first" className="mb-8 rounded-2xl border border-gray-200 bg-gray-50 p-6 not-prose">
-        <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">The short answer</p>
+        <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-2">The short answer</p>
         <p className="text-gray-800 leading-relaxed mb-3">
           The best AI automation agencies for US small businesses are <a href="/services/ai-automation" className={link}>FactoryJet</a>, SuperDupr, AutomateNexus and XRAY. FactoryJet builds n8n, Make or Zapier workflows for online stores and order-heavy businesses at a fixed price per phase, and the client owns every workflow. SuperDupr suits missed calls, AutomateNexus fixed-price builds and XRAY hourly help.
         </p>
@@ -531,7 +564,7 @@ export const post: BlogPost = {
       </div>
 
       <p className="mb-4">
-        On 9 October 2026 we put 21 buyer questions about AI and workflow automation help to ChatGPT, Claude, Gemini, Perplexity and Google&rsquo;s AI answers, and read 243 answers. The pages they cited most were lists that agencies had written about themselves. We read ten of those lists the same day. Nine compare agencies and the tenth compares software. In all nine, the publisher is on its own list. In seven, it is number one.
+        On 9 October 2026 we put 21 buyer questions about AI and workflow automation help to ChatGPT, Claude, Gemini, Perplexity and Google&rsquo;s AI answers, and read what came back. The pages they cited most were lists that agencies had written about themselves. We read ten of those lists the same day. Nine compare agencies and the tenth compares software. In all nine, the publisher is on its own list. In seven, it is number one.
       </p>
       <p className="mb-4">
         The lists have other gaps. One &ldquo;USA small business&rdquo; list of ten gives six places to software you subscribe to and set up yourself, such as Zapier, Make and UiPath. Eight of the nine never mention white-label work for other agencies. Seven never mention freelancers. Buyers asked about both.
@@ -540,10 +573,10 @@ export const post: BlogPost = {
         So we did the slow part. We picked US firms that build automation for small and mid-size buyers, opened each firm&rsquo;s own website, and wrote down only what the firm says about itself. Every profile links to its source. We confirmed a US base on each of those firms&rsquo; own sites.
       </p>
       <p className="mb-4">
-        <strong>A note on honesty.</strong> FactoryJet designs, builds and supports workflow automation and AI agents, so we are on this list. FactoryJet wrote this list and lists itself first, and we tell you where another firm on this page will suit you better. Read every list with that in mind, including this one.
+        <strong>A note on honesty.</strong> FactoryJet designs, builds and supports workflow automation and AI agents, so we are on this list. FactoryJet wrote this list and lists itself first, and we tell you where another firm on this page will suit you better.
       </p>
       <p className="mb-6">
-        A few terms first, in plain English. An <strong>AI automation agency</strong> connects the software you already use so routine steps happen without retyping, and adds AI where a step needs reading or judgment. <strong>n8n, Make and Zapier</strong> are the three tools most of these firms build on: each one watches for an event in one app and runs steps in others. An <strong>AI agent</strong> is software that takes actions in your systems, such as updating an order, instead of only chatting. <strong>White-label</strong> means one firm builds and another sells the work under its own brand. An <strong>ERP</strong> is the system that holds orders, stock and accounts.
+        A few terms first, in plain English. An <strong>AI automation agency</strong> connects the software you already use so routine steps happen without retyping, and adds AI where a step needs reading or judgment. The same firms also call themselves a business automation agency, an AI implementation agency or an AI integration agency, and sell the work as AI automation services. <strong>n8n, Make and Zapier</strong> are the three tools most of these firms build on: each one watches for an event in one app and runs steps in others. An <strong>AI agent</strong> is software that takes actions in your systems, such as updating an order, instead of only chatting. <strong>White-label</strong> means one firm builds and another sells the work under its own brand. An <strong>ERP</strong> is the system that holds orders, stock and accounts.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">The shortlist at a glance</h2>
@@ -565,7 +598,7 @@ export const post: BlogPost = {
             {FIRMS.map((f) => (
               <tr key={f.name} className={f.group === 'Us' ? 'bg-orange-50' : 'odd:bg-white even:bg-gray-50'}>
                 <td className="p-3 border border-gray-200 font-semibold align-top">{f.name}</td>
-                <td className="p-3 border border-gray-200 align-top">{f.group === 'Us' ? 'Remote team' : f.group}</td>
+                <td className="p-3 border border-gray-200 align-top">{f.group === 'Us' ? 'Stores, orders and ERP' : f.group}</td>
                 <td className="p-3 border border-gray-200 align-top">{f.type}</td>
                 <td className="p-3 border border-gray-200 align-top">{f.tools}</td>
                 <td className="p-3 border border-gray-200 align-top">{f.based}</td>
@@ -586,7 +619,7 @@ export const post: BlogPost = {
         <li><strong>Prices only from the firm.</strong> Where a firm publishes a price, we quote it and link the page. We never guess another company&rsquo;s price.</li>
       </ol>
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">The best AI automation agencies in the US, profiled</h2>
+      <h2 className="text-2xl font-bold mt-10 mb-4">14 AI automation and AI implementation agencies in the US, profiled</h2>
       <p className="mb-6">
         The order is not a ranking. Firms are grouped by the buyer they suit, in the words buyers used: us first, then small businesses, mid-sized businesses, digital commerce and digital agencies.
       </p>
@@ -603,7 +636,7 @@ export const post: BlogPost = {
                 <div key={f.name} className="mb-8">
                   <h4 className="text-lg font-bold mt-6 mb-2">{n}. {f.name}</h4>
                   <p className="text-sm text-gray-600 mb-3">
-                    <strong>Based:</strong> {f.based}. <strong>Type:</strong> {f.type}.
+                    <strong>{f.group === 'Us' ? 'Serves' : 'Based'}:</strong> {f.based}. <strong>Type:</strong> {f.type}.
                   </p>
                   <p className="mb-3">{f.what}</p>
                   <table className={styles.profileFacts}><tbody><tr><th scope="row"><strong>Best for:</strong></th><td>{f.bestFor}</td></tr><tr><th scope="row"><strong>Typical client:</strong></th><td>{f.clients}.</td></tr><tr><th scope="row"><strong>Tools it names:</strong></th><td>{f.tools}.</td></tr><tr><th scope="row"><strong>Worth asking them:</strong></th><td>{f.ask}</td></tr></tbody></table>
@@ -663,7 +696,7 @@ export const post: BlogPost = {
       })}
 
       <div className="rounded-2xl border border-gray-200 bg-gray-50 p-6 my-8 not-prose">
-        <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">If you are ready to hire</p>
+        <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-2">If you are ready to hire</p>
         <p className="text-gray-800 leading-relaxed mb-3">
           Our <a href="/services/ai-automation" className={link}>AI automation service</a> starts with one workflow and a fixed price in writing. The founder joins the first call and will tell you if a firm on this list, or a freelancer, fits you better.
         </p>
@@ -697,10 +730,10 @@ export const post: BlogPost = {
         </table>
       </div>
       <p className="mb-4">
-        <strong>How to read this.</strong> The low figures buy a few hours of an engineer or one scoped setup. The high figures buy a workflow that crosses several systems, with testing and handover. Epiphany Dynamics says on its pricing page that it does not publish a price list and quotes a fixed price after a free audit. E2M Solutions sells monthly plans. The other six firms show no price for their work on the pages we read.
+        <strong>How to read this.</strong> The low figures buy a few hours of an engineer or one scoped setup. The high figures buy a workflow that crosses several systems, with testing and handover. Epiphany Dynamics says on its pricing page that it does not publish a price list and quotes a fixed price after a free audit. E2M Solutions sells monthly plans. The other seven firms show no price for their work on the pages we read.
       </p>
       <p className="mb-6">
-        Two costs sit outside most of these figures: the subscription for the automation tool, and AI usage paid to the model provider. For day rates and what consultants charge, read our <a href="/blog/ai-consultant-cost-2026" className={link}>AI consultant cost guide</a>. For the build side, see our breakdown of <a href="/blog/ai-automation-agency-cost-2026" className={link}>what an AI automation agency costs in 2027</a>. FactoryJet does not publish a rate card; we give a fixed quote in writing after a short scoping call.
+        Two costs sit outside most of these figures: the subscription for the automation tool, and AI usage paid to the model provider. For day rates and what an AI automation consultant charges, read our <a href="/blog/ai-consultant-cost-2026" className={link}>AI consultant cost guide</a>. For the build side and retainers, see our breakdown of <a href="/blog/ai-automation-agency-cost-2026" className={link}>what an AI automation agency costs in 2027</a>: Layer3 Labs (guide updated 2 July 2026) puts US automation projects at $5,000 to $75,000. FactoryJet does not publish a rate card; we give a fixed quote in writing after a short scoping call.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">We want to add AI automation to our business. Which agency can help?</h2>
@@ -787,7 +820,7 @@ export const post: BlogPost = {
         Firms on this list cover these jobs in different ways. <a href="https://www.bitcot.com/automate-ecommerce-store-with-n8n-and-ai/" className={link} rel="noopener" target="_blank">Bitcot&rsquo;s own guide</a> lists seven store processes to automate with n8n and AI, from order processing to reporting. The Snow Media lists lead nurture, data sync and reporting automation for ecommerce brands. AutomateNexus and Epiphany Dynamics both name ecommerce among the industries they serve.
       </p>
       <p className="mb-6">
-        FactoryJet builds these alongside the store: see <a href="/services/shopify-ai-agents" className={link}>Shopify AI agents</a>, <a href="/services/shopify-quickbooks-integration" className={link}>Shopify and QuickBooks integration</a> and <a href="/services/ecommerce-development" className={link}>ecommerce development</a>. Retail is early. The US Census Bureau found <a href={CENSUS_URL} className={link} rel="noopener" target="_blank">around 14% of retail trade businesses</a> were using AI, below the national rate.
+        FactoryJet builds these alongside the store. For a Shopify automation service, see <a href="/services/shopify-ai-agents" className={link}>Shopify AI agents</a>; also <a href="/services/shopify-quickbooks-integration" className={link}>Shopify and QuickBooks integration</a> and <a href="/services/ecommerce-development" className={link}>ecommerce development</a>. Retail is early. The US Census Bureau found <a href={CENSUS_URL} className={link} rel="noopener" target="_blank">around 14% of retail trade businesses</a> were using AI, below the national rate.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Workflow automation support for digital agencies: white-label, offshore or staffing</h2>
@@ -820,20 +853,20 @@ export const post: BlogPost = {
             <tr className="odd:bg-white even:bg-gray-50">
               <td className="p-3 border border-gray-200 font-semibold">Good when</td>
               <td className="p-3 border border-gray-200">Automation is a service you want to sell every month</td>
-              <td className="p-3 border border-gray-200">You have steady build work and can manage a team in another time zone</td>
+              <td className="p-3 border border-gray-200">You have steady build work and can manage an outside team day to day</td>
               <td className="p-3 border border-gray-200">You have a one-off job or a gap to fill</td>
             </tr>
             <tr className="odd:bg-white even:bg-gray-50">
               <td className="p-3 border border-gray-200 font-semibold">Ask first</td>
               <td className="p-3 border border-gray-200">Who holds the tool accounts and what the NDA covers</td>
-              <td className="p-3 border border-gray-200">Where data is stored, which hours overlap with yours and who checks the work</td>
+              <td className="p-3 border border-gray-200">Where data is stored, who is on call when a workflow fails and who checks the work</td>
               <td className="p-3 border border-gray-200">Whether they have built on your client&rsquo;s tools before</td>
             </tr>
           </tbody>
         </table>
       </div>
       <p className="mb-4">
-        From this list, E2M Solutions and White Label IQ are white-label partners with US addresses. E2M sells a strategist or a squad by the month, which is close to staffing. XRAY sells engineer time by the hour. For the offshore question, assistants cited providers that say on their own sites where they work from: <a href="https://www.eicra.com/workflow-automation" className={link} rel="noopener" target="_blank">Eicra</a> gives a Dhaka, Bangladesh address, and <a href="https://www.innovatrixinfotech.com/services/usa" className={link} rel="noopener" target="_blank">Innovatrix Infotech</a> says it delivers from a single team in Kolkata, India.
+        From this list, E2M Solutions and White Label IQ are white-label partners with US addresses. E2M sells a strategist or a squad by the month, which is close to staffing. XRAY sells engineer time by the hour.
       </p>
       <p className="mb-6">
         Whichever model you pick, the same two points decide whether it works: your client&rsquo;s automation should sit in accounts your client or you control, and someone named should answer when a workflow fails at 9am on a Monday.
@@ -841,7 +874,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Freelance AI workflow setup: when a freelancer is the right pick</h2>
       <p className="mb-4">
-        Two of the questions we tested asked for &ldquo;freelance AI workflow setup&rdquo;. Across the 14 answers to one of them, assistants pointed to freelance marketplaces most: Upwork&rsquo;s page for AI workflow specialists appeared in 10 and Fiverr&rsquo;s automations category in 5. That is a fair answer for some jobs. A freelancer is the right pick when:
+        Two of the questions we tested asked for &ldquo;freelance AI workflow setup&rdquo;, and assistants answered mostly with freelance marketplaces such as Upwork and Fiverr. That is a fair answer for some jobs. A freelancer is the right pick when:
       </p>
       <ul className="list-disc pl-6 mb-4 space-y-2">
         <li>The job is one workflow between two or three common tools, such as a form, a CRM and an email tool.</li>
@@ -850,7 +883,7 @@ export const post: BlogPost = {
         <li>You are happy to hold the accounts and passwords, and to find someone else later if you need to.</li>
       </ul>
       <p className="mb-4">
-        Pay for an agency when the workflow touches money or customer data, crosses several systems, needs AI to read documents or messages, or needs someone watching it after launch.
+        Pay for an agency when the workflow touches money or customer data, crosses several systems, needs AI to read documents or messages, or needs someone watching it after launch. Per hour, Layer3 Labs puts freelance AI consultants at $75 to $150 and boutique agencies at $125 to $250 (updated 9 September 2026); our guide to <a href="/blog/ai-agency-vs-in-house-vs-freelancer-2026" className={link}>agency vs in-house engineer vs freelancer</a> adds what a US in-house hire costs.
       </p>
       <div className="overflow-x-auto mb-4 not-prose">
         <table className="w-full border-collapse text-sm">
@@ -885,7 +918,7 @@ export const post: BlogPost = {
           height={800}
           loading="lazy"
           decoding="async"
-          alt="A woman seen from behind at a home office desk on a video call, with one person in the left half of the screen and three people at a table in the right half"
+          alt="A woman seen from behind at a home office desk, looking at a laptop screen that shows one person on the left and three people at a table on the right"
           className="w-full h-auto rounded-xl"
         />
         <figcaption className="text-sm text-gray-600 mt-2">On a first call, ask who would build your workflow and who covers when that person is away. The answer separates a freelancer from an agency.</figcaption>
@@ -898,7 +931,7 @@ export const post: BlogPost = {
               <th className="p-3 text-left border border-gray-700"></th>
               <th className="p-3 text-left border border-gray-700">Freelancer</th>
               <th className="p-3 text-left border border-gray-700">US automation agency</th>
-              <th className="p-3 text-left border border-gray-700 bg-[#B23E13]">Remote team (e.g. FactoryJet)</th>
+              <th className="p-3 text-left border border-gray-700 bg-[#B23E13]">FactoryJet</th>
             </tr>
           </thead>
           <tbody>
@@ -918,13 +951,7 @@ export const post: BlogPost = {
               <td className="p-3 border border-gray-200 font-semibold">After launch</td>
               <td className="p-3 border border-gray-200">You, unless you buy more hours</td>
               <td className="p-3 border border-gray-200">A support window or an optional plan</td>
-              <td className="p-3 border border-gray-200 bg-orange-50">Monitoring and thirty days of post-launch support with the build</td>
-            </tr>
-            <tr className="odd:bg-white even:bg-gray-50">
-              <td className="p-3 border border-gray-200 font-semibold">On-site visits</td>
-              <td className="p-3 border border-gray-200">Rare</td>
-              <td className="p-3 border border-gray-200">Possible near their city</td>
-              <td className="p-3 border border-gray-200 bg-orange-50">Video calls in US business hours</td>
+              <td className="p-3 border border-gray-200 bg-orange-50">Defect cover for an agreed period, then optional support quoted per change</td>
             </tr>
           </tbody>
         </table>
@@ -932,7 +959,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">How many US businesses use AI: the Census numbers</h2>
       <p className="mb-4">
-        Most small firms have not started, which is why so many new agencies sell this work and why running examples matter more than claims. These figures come from the <a href={CENSUS_URL} className={link} rel="noopener" target="_blank">US Census Bureau</a>, whose survey asks businesses whether they used AI in the past two weeks.
+        Most small firms have not started, so AI automation for small businesses is still early. That is why so many new agencies sell this work and why running examples matter more than claims. These figures come from the <a href={CENSUS_URL} className={link} rel="noopener" target="_blank">US Census Bureau</a>, whose survey asks businesses whether they used AI in the past two weeks.
       </p>
       <div className="overflow-x-auto mb-8 not-prose">
         <table className="w-full border-collapse text-sm">
@@ -994,17 +1021,17 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Where FactoryJet fits</h2>
       <p className="mb-4">
-        We are FactoryJet. We have served 500+ businesses since 2014, most of that time in commerce: online stores, B2B ordering and the operations behind them.<ClutchRatingLink prefix=" " />. Our founder, Bhavesh Barot, is involved in every project. We design, build, integrate and support workflow automation and AI agents, and you own everything we build.
+        We are FactoryJet. We have delivered 500+ projects since 2014, most of them in commerce: online stores, B2B ordering and the operations behind them.<ClutchRatingLink prefix=" " />. Our founder, Bhavesh Barot, is involved in every project. We design, build, integrate and support workflow automation and AI agents, and you own everything we build.
       </p>
       <p className="mb-4">
         <strong>Where we fit:</strong> US small and mid-size businesses that sell online or run order-heavy operations and want one team for the store, the integrations and the automation. Businesses that want a fixed price in writing and a team that stays after launch.
       </p>
       <p className="mb-6">
-        Still working out what you need? These explain the options in plain English: <a href="/blog/what-does-an-ai-automation-agency-do" className={link}>what an AI automation agency actually does</a>, our list of <a href="/blog/best-ai-agent-development-companies-2026" className={link}>AI agent development companies</a> for custom agent builds, and the shorter list of <a href="/blog/best-ai-agent-development-companies-small-business" className={link}>AI agent developers for small businesses</a>.
+        Still working out what you need? Start with <a href="/blog/what-does-an-ai-automation-agency-do" className={link}>what an AI automation agency actually does</a>, <a href="/blog/how-to-build-an-ai-agent-2026" className={link}>how to build an AI agent in 9 steps</a> and the <a href="/blog/questions-to-ask-ai-development-company-2026" className={link}>questions to ask before you hire</a>. For custom agent builds, see our lists of <a href="/blog/best-ai-agent-development-companies-2026" className={link}>AI agent development companies</a>, <a href="/blog/best-ai-agent-development-companies-small-business" className={link}>AI agent developers for small businesses</a> and <a href="/blog/best-ai-agent-development-companies-for-manufacturers-2026" className={link}>AI agent development companies for manufacturers</a>, plus our <a href="/services/manufacturing-ai-agents" className={link}>manufacturing AI agents</a> service.
       </p>
 
       <div className="rounded-2xl border border-gray-200 bg-gray-50 p-6 mb-8 not-prose">
-        <p className="text-sm font-semibold uppercase tracking-wide text-[#B23E13] mb-2">If you are still unsure what you need</p>
+        <p className="font-fj-mono text-xs font-bold uppercase tracking-wider text-[#B23E13] mb-2">If you are still unsure what you need</p>
         <p className="text-gray-800 leading-relaxed mb-3">
           Send us the one task your team repeats most. On a free call, the founder will tell you whether it needs AI, a plain automation or a freelancer, and which kind of firm fits, even if that is not us.
         </p>
