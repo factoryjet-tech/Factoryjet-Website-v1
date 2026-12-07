@@ -41,31 +41,19 @@ const PROJECTS = [
 
 export default function CanadaProof() {
   return (
-    <section className="section ca-proof" id="work" aria-labelledby="ca-proof-title">
-      <div className="wrap">
-        <div className="ca-proof-heading">
-          <div><div className="eyebrow">Selected work</div><h2 id="ca-proof-title">Websites worth <br />a closer look.</h2></div>
-          <div className="ca-proof-intro"><p>Stores customers can shop. Websites teams can run. Explore the work, then visit the businesses behind it.</p><p className="ca-proof-rating"><ClutchRatingLink prefix="" /></p></div>
-        </div>
-
+    <section className="ca-proof" id="work" aria-labelledby="ca-proof-title">
+      <div className="ca-proof-strip"><div className="wrap"><p>Real businesses.<br /><b>Work you can explore.</b></p><a className="ca-round-link" href="#ca-proof-title" aria-label="Explore selected work">↗</a><span>Stores, websites<br />and the systems behind them.</span><div className="ca-proof-rating"><span aria-hidden="true">★★★★★</span><ClutchRatingLink prefix="" showReviewCount={false} /></div></div></div>
+      <div className="wrap section">
+        <div className="ca-section-top"><div><div className="eyebrow">Selected FactoryJet work</div><h2 id="ca-proof-title">Take a<br />closer look.</h2></div><p>Visit the stores. Explore the websites. Read what we built and how the pieces connect.</p><span className="ca-year">©26</span></div>
         <div className="ca-proof-projects">
           {PROJECTS.map((project, index) => (
-            <article key={project.image} className={`ca-proof-project ${index === 0 ? 'ca-proof-featured' : ''}`}>
-              <a href={project.caseHref} className="ca-proof-picture" aria-label={`Read the ${project.name} case study`}>
-                <img src={`/images/ca/proof/${project.image}-20261207.webp`} width={1440} height={960} alt={project.alt} loading="lazy" decoding="async" sizes={index === 0 ? '(max-width: 900px) calc(100vw - 40px), 680px' : '(max-width: 900px) calc(100vw - 40px), 440px'} />
-                <span className="ca-proof-picture-link" aria-hidden="true"><ArrowUpRight size={20} /></span>
-              </a>
-              <div className="ca-proof-caption">
-                <div className="ca-proof-project-meta"><span>{project.scope}</span><span>{project.client}</span></div>
-                <h3><a href={project.caseHref}>{project.name}</a></h3>
-                <p>{project.description}</p>
-                <div className="ca-proof-actions"><a href={project.caseHref}>Read the project <ArrowUpRight size={15} aria-hidden="true" /></a><a href={project.site} target="_blank" rel="noopener noreferrer">Visit website <ArrowUpRight size={15} aria-hidden="true" /><span className="sr-only"> (opens in a new tab)</span></a></div>
-              </div>
+            <article key={project.image} className="ca-proof-project">
+              <div className="ca-proof-caption"><span className="ca-project-number">0{index + 1} / Selected work</span><h3><a href={project.caseHref}>{project.name}</a></h3><p>{project.description}</p><dl><div><dt>Business</dt><dd>{project.client}</dd></div><div><dt>Built by FactoryJet</dt><dd>{project.scope}</dd></div></dl><div className="ca-proof-actions"><a className="ca-project-button" href={project.caseHref}>View project <ArrowUpRight size={18} aria-hidden="true" /></a><a href={project.site} target="_blank" rel="noopener noreferrer">Live website <ArrowUpRight size={16} aria-hidden="true" /><span className="sr-only"> (opens in a new tab)</span></a></div></div>
+              <a href={project.caseHref} className="ca-proof-picture" aria-label={`Read the ${project.name} case study`}><img src={`/images/ca/proof/${project.image}-20261207.webp`} width={1440} height={960} alt={project.alt} loading="lazy" decoding="async" sizes="(max-width: 767px) calc(100vw - 48px), 60vw" /><span className="ca-proof-picture-link" aria-hidden="true"><ArrowUpRight size={22} /></span></a>
             </article>
           ))}
         </div>
-
-        <div className="ca-proof-customer-heading"><h3>Selected customers</h3><span>Commerce, websites and business software</span></div>
+        <div className="ca-proof-customer-heading"><h3>In good company.</h3><span>Selected FactoryJet customers</span></div>
         <ul className="ca-proof-customers" aria-label="Selected FactoryJet customers">
           {CUSTOMERS.map(customer => <li key={customer.domain}><a href={customer.href} target="_blank" rel="noopener noreferrer"><span>{customer.name}</span><span className="ca-proof-domain"><span title={customer.domain}>{customer.domain}</span><ArrowUpRight size={13} aria-hidden="true" /></span><span className="sr-only"> (opens in a new tab)</span></a></li>)}
         </ul>

@@ -225,3 +225,10 @@ html body .aiAgentPage.auPage.auConsultVisual.caHub .specpanel-body .specrow .ta
   .aiAgentPage.auPage.auConsultVisual.caPage .byline .who { flex: 1 1 calc(100% - 48px); }
   .aiAgentPage.auPage.auConsultVisual.caPage .byline .upd { margin-left: 48px; text-align: left; }
 }
+
+/* Keep the process title out of the inherited three-item flex row. */
+.aiAgentPage.auPage.auConsultVisual.caPage #how-it-runs .section-head { display: grid; grid-template-columns: minmax(0,7fr) minmax(0,5fr); gap: 20px 48px; align-items: start; }
+.aiAgentPage.auPage.auConsultVisual.caPage #how-it-runs .section-head > .eyebrow { grid-column: 1 / -1; }
+@media (max-width: 900px) {
+  .aiAgentPage.auPage.auConsultVisual.caPage #how-it-runs .section-head { display: block; }
+}
