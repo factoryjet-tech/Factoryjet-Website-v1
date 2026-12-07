@@ -11,7 +11,8 @@ import '@/app/au/ai-consulting/page.css';
 import '@/app/ca/ca-page.css';
 import './ca-home.css';
 import { caHubAlternates } from '@/data/hreflangMap';
-import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
+import CanadaProof from './CanadaProof';
+import './ca-proof.css';
 
 /*
  * /ca, the Canada hub. Built 2026-12-06, Canada wave 1.
@@ -248,11 +249,7 @@ export default function CanadaHubPage() {
           </div>
         </section>
 
-        <div className="wrap byline">
-          <div className="av" aria-hidden="true">FJ</div>
-          <div className="who"><b>FactoryJet Canada practice</b><br /><span>500+ businesses served since 2014<ClutchRatingLink /></span></div>
-          <div className="upd">Last updated<br />7 December 2026</div>
-        </div>
+        <CanadaProof />
 
         {/* ═══ ANSWER FIRST ═══ */}
         <section className="section facts" id="facts">

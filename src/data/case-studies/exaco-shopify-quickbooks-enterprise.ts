@@ -30,10 +30,10 @@ export const exacoShopifyQuickBooksEnterpriseCaseStudy: CaseStudy = {
     'Before Exaco signed, we built a [draft theme](https://factoryjet.com/how-we-work) inside its own Shopify store.\nExaco chose us to build the new Shopify store for its European Garden brand and to connect it to QuickBooks Enterprise.',
   results: 'The store and the QuickBooks link are both live.',
   imageUrl: '',
-  heroImage: { src: '/clients/screens/european-garden.webp', alt: 'European Garden Shopify store home page, built by FactoryJet for Exaco' },
+  heroImage: { src: '/images/ca/proof/european-garden-20261207.webp', alt: 'European Garden Shopify store home page, built by FactoryJet for Exaco' },
   ogImageUrl: '',
   publishedDate: '2026-12-02',
-  modifiedDate: '2026-12-02',
+  modifiedDate: '2026-12-07',
   faqs: [],
   relatedSlugs: ['gpsuk-promotional-products', 'washington-law-group-accident-detection-agent'],
   serviceLinks: [

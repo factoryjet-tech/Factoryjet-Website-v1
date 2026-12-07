@@ -28,11 +28,11 @@ export default function CanadaServices({ groups }: { groups: ServiceGroup[] }) {
           </div>
           <figure className="ca-commerce-art">
             <div className="ca-store-window">
-              <div className="ca-window-bar"><span className="ca-window-dots"><i /><i /><i /></span><span>europeangarden.com</span><Globe2 size={12} /></div>
-              <img src="/clients/screens/european-garden.webp" alt="European Garden storefront built by FactoryJet, showing its garden collection" width={1440} height={900} loading="lazy" decoding="async" />
+              <div className="ca-window-bar"><span className="ca-window-dots"><i /><i /><i /></span><span>mannik.co.uk</span><Globe2 size={12} /></div>
+              <img src="/images/ca/proof/mannik-20261207.webp" alt="Mannik WooCommerce store homepage captured on 7 December 2026, showing its promotional merchandise catalogue" width={1440} height={960} loading="lazy" decoding="async" />
             </div>
-            <div className="ca-store-detail" aria-hidden="true"><span className="ca-detail-symbol"><Check size={19} /></span><div><b>Shopify ↔ QuickBooks</b><span>Store and accounting, connected.</span></div></div>
-            <figcaption>Selected FactoryJet work <span>European Garden · Exaco</span></figcaption>
+            <div className="ca-store-detail" aria-hidden="true"><span className="ca-detail-symbol"><Check size={19} /></span><div><b>WooCommerce storefront</b><span>Promotional merchandise, online.</span></div></div>
+            <figcaption>Selected FactoryJet work <span>Mannik · WooCommerce</span></figcaption>
           </figure>
         </article>
 

@@ -73,7 +73,14 @@ const srcFiles = [
 
 const BANNED_FATAL = [
   { re: /888-000-0000/, msg: 'placeholder phone number 888-000-0000' },
-  { re: /cadenceworks\.com/i, msg: 'internal email cadenceworks.com (use bhavesh@factoryjet.com)' },
+  {
+    re: /cadenceworks\.com/i,
+    msg: 'internal email cadenceworks.com (use bhavesh@factoryjet.com)',
+    // Bhavesh explicitly requested this named customer website on 7 Dec 2026.
+    // The exact public project reference is allowed; contact emails remain blocked.
+    allow: (file, line) => file === 'src/app/ca/CanadaProof.tsx' && line.trim() ===
+      "{ name: 'CadenceWorks', domain: 'cadenceworks.com', href: 'https://www.cadenceworks.com/' },",
+  },
 ];
 const BANNED_POSITIONING = [
   { re: /cheaper than (US|UK)/i, msg: 'geo-cheap framing "cheaper than US/UK"' },
@@ -120,7 +127,7 @@ for (const f of srcFiles) {
   const lines = text.split('\n');
   lines.forEach((line, i) => {
     for (const b of BANNED_FATAL) {
-      if (b.re.test(line)) fatals.push(`${rel(f)}:${i + 1} — ${b.msg}`);
+      if (b.re.test(line) && !b.allow?.(rel(f), line)) fatals.push(`${rel(f)}:${i + 1} — ${b.msg}`);
     }
     for (const b of BANNED_POSITIONING) {
       if (b.re.test(line) && (!isEditorial || SELF_REF_RE.test(line)))
