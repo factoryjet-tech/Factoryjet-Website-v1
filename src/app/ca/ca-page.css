@@ -232,3 +232,6 @@ html body .aiAgentPage.auPage.auConsultVisual.caHub .specpanel-body .specrow .ta
 @media (max-width: 900px) {
   .aiAgentPage.auPage.auConsultVisual.caPage #how-it-runs .section-head { display: block; }
 }
+
+/* Small process numbers need body-text contrast on the orange final stage. */
+.aiAgentPage.auPage.auConsultVisual.caPage #how-it-runs .tnode:last-child .idx { color: var(--ink); }
