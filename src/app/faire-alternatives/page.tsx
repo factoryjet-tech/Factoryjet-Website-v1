@@ -62,7 +62,7 @@ const PAGE_TITLE = 'Faire Alternatives: 9 Options Checked in 2027 | FactoryJet';
 const PAGE_DESC =
   "Faire alternatives for US brands, checked on each platform's own site on 5 Oct 2026. Fees, payment terms, regions, and how your own wholesale portal compares.";
 const PAGE_PUBLISHED = '2026-10-05';
-const PAGE_MODIFIED = '2026-11-26';
+const PAGE_MODIFIED = '2026-12-07';
 /** The day every third-party page below was fetched. Shown next to each fee. */
 const CHECKED_ON = '5 October 2026';
 const CHECKED_SHORT = '5 OCT 2026';
@@ -740,7 +740,7 @@ export default function FaireAlternativesPage() {
               <div className={`${styles.heroCopy} lg:col-span-7`}>
                 <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#F05A28]/30 bg-white px-3 py-1.5">
                   <span className="font-fj-mono text-xs font-bold tracking-wide text-[#B23E13]">
-                    WHOLESALE &middot; CHECKED {CHECKED_SHORT}
+                    FOR BRANDS &middot; WHOLESALE &middot; CHECKED {CHECKED_SHORT}
                   </span>
                 </div>
 
@@ -752,6 +752,17 @@ export default function FaireAlternativesPage() {
                   Wholesale means selling your products in bulk to shops that resell them. Faire does that online and
                   keeps a commission, a share of each order. We opened every alternative&rsquo;s own website on{' '}
                   {CHECKED_ON} to see who still takes brands and what they charge.
+                </p>
+
+                {/* Who this page is for (7 Dec 2026). GSC showed most visitors were shop owners
+                    looking for stock to buy, not brands. Tell them early, point them to the list,
+                    and keep the forms for brands. */}
+                <p className={`${styles.heroAudience} mt-5 max-w-2xl border-l-[3px] border-l-[#F05A28] pl-4 font-fj-body text-base leading-relaxed text-fj-ink`}>
+                  <strong className="font-semibold">Run a shop and want products to stock?</strong> This guide is
+                  written for the brands that sell to you. The marketplaces in{' '}
+                  <a href="#alternatives" className="font-semibold text-[#B23E13] underline underline-offset-2">the list below</a>{' '}
+                  are also where shops buy, so it still helps you compare them. The forms on this page are for
+                  brands that want their own wholesale store.
                 </p>
 
                 <div className={styles.heroForm}>
