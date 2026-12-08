@@ -78,6 +78,8 @@ const nextConfig = {
   // Experimental optimizations
   experimental: {
     cpus: 1,
+    webpackMemoryOptimizations: true,
+    webpackBuildWorker: true,
     // NOTE (2026-07-07): 'firebase', 'firebase/firestore', 'firebase/app' were
     // REMOVED from this list. optimizePackageImports rewrites barrel imports and
     // fragments firebase's side-effectful service registration; under Next 16's
