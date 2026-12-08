@@ -27,7 +27,7 @@ type Props = {
 }
 
 export async function generateStaticParams() {
-  return POSTS.map((post) => ({
+  return POSTS.filter(post => !post.id.startsWith('canada-')).map((post) => ({
     slug: post.slug,
   }))
 }

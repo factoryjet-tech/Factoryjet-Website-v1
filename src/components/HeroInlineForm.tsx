@@ -32,7 +32,7 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 export interface HeroInlineFormProps {
   source?: string;
   /** Region the lead is recorded under (also drives downstream routing). Default 'us'. */
-  region?: 'us' | 'uk' | 'in' | 'au' | 'ae';
+  region?: 'us' | 'uk' | 'in' | 'au' | 'ae' | 'ca';
   /** Submit button label. Default 'Get my free quote'. */
   submitLabel?: string;
   /** Optional DOM id used by sticky conversion controls to return to this form. */
