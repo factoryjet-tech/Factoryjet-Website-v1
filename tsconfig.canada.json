@@ -1,0 +1,26 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "incremental": false
+  },
+  "include": [
+    "next-env.d.ts",
+    "src/components/canada/**/*.tsx",
+    "src/data/canada/**/*.ts",
+    "src/app/ca/ai-automation/page.tsx",
+    "src/app/ca/ai-development/page.tsx",
+    "src/app/ca/ai-receptionist/page.tsx",
+    "src/app/ca/ecommerce-development/page.tsx",
+    "src/app/ca/shopify-development/page.tsx",
+    "src/app/ca/toronto/page.tsx",
+    "src/app/ca/wordpress-development/page.tsx",
+    "src/app/blog/shopify-developer-cost-canada/page.tsx",
+    "src/app/blog/ai-receptionist-cost-canada/page.tsx",
+    "src/app/blog/ecommerce-website-cost-canada/page.tsx",
+    "src/app/blog/ai-development-companies-canada/page.tsx",
+    "src/app/blog/shopify-agencies-toronto/page.tsx"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

@@ -1,3 +1,4 @@
+import { canadaBlogPosts } from '@/data/canada/blog-posts';
 import React from 'react';
 import { post as aiAgentShopifyPlusReturnsRefunds2026Post } from './posts/ai-agent-shopify-plus-returns-refunds-2026';
 import { post as whoAiAssistantsRecommendAiAgentShopifyPlus2026Post } from './posts/who-ai-assistants-recommend-ai-agent-shopify-plus-2026';
@@ -202,6 +203,7 @@ import { post as bestAiAgentCompaniesFinancialServicesPost } from './posts/best-
 import { post as howToSetUpShopifyB2bPost } from './posts/how-to-set-up-shopify-b2b';
 
 export const POSTS: BlogPost[] = [
+  ...canadaBlogPosts,
   // --- UK LISTICLES (2026-11-30): general Shopify agencies and AI development companies, FactoryJet first ---
   bestShopifyAgenciesUk2026Post,
   bestAiDevelopmentCompaniesUk2026Post,

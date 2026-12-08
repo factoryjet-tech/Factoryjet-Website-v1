@@ -52,10 +52,29 @@ test('the Yadav case study links the three product pages with single-hop URLs', 
   assert.match(entry, /clientUrl: 'https:\/\/yadaventranceautomation\.com\/'/);
 });
 
+const labelSource = templateSource.slice(templateSource.indexOf('function clientUrlLabel('), templateSource.indexOf('\n/**', templateSource.indexOf('function clientUrlLabel(')));
+const factsSource = templateSource.slice(templateSource.indexOf('function heroFacts('), templateSource.indexOf('\nfunction FactList('));
+const factsModule = ts.transpileModule(`const CLIENT_ENGAGEMENTS = [];\n${labelSource}\n${factsSource}\nexport { heroFacts };`, {compilerOptions:{module:ts.ModuleKind.ES2022,target:ts.ScriptTarget.ES2022}}).outputText;
+const { heroFacts } = await import(`data:text/javascript;base64,${Buffer.from(factsModule).toString('base64')}`);
+
+test('website facts retain the client URL with and without glance tiles', () => {
+  for (const glanceTiles of [undefined, [{label:'PLATFORM',value:'Shopify'}]]) {
+    const facts = heroFacts({slug:'test',client:'Example',industry:'Synthetic fixture',clientUrl:'https://www.example.com/',glanceTiles});
+    const website = facts.find(f => f.label === 'Website');
+    assert.equal(website?.href, 'https://www.example.com/');
+    assert.equal(website?.value, 'example.com');
+  }
+  assert.equal(heroFacts({slug:'test',client:'Private fixture',industry:'Synthetic',glanceTiles:[{label:'PLATFORM',value:'Shopify'}]}).some(f=>f.label==='Website'),false);
+});
+
 test('the template renders the client site and body links as plain crawlable anchors', () => {
-  assert.match(templateSource, /href=\{cs\.clientUrl\}/);
+  assert.match(templateSource, /href=\{f\.href\}/);
   assert.match(templateSource, /href=\{segment\.href\}/);
-  assert.equal(templateSource.match(/\{renderInline\(p(, true)?\)\}/g)?.length, 4);
+  assert.match(templateSource, /\{renderInline\(p\)\}/);
+  for (const field of ['challenge', 'solution', 'results']) {
+    assert.ok(templateSource.includes(`<Paras body={cs.${field}}`), `${field} must use the linked-paragraph renderer`);
+  }
+  assert.match(templateSource, /renderInline\(s\.body\)/);
   // The file header mentions 'use client' in a comment, so only a real directive line counts.
   assert.doesNotMatch(templateSource, /nofollow|^['"]use client['"]/m);
 });

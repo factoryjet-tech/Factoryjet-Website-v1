@@ -1,0 +1,345 @@
+[
+  {
+    "id": "01-ai-automation",
+    "slug": "/ca/ai-automation",
+    "title": "AI Automation Canada | Workflows & System Integration | FactoryJet",
+    "description": "AI automation for Canadian businesses. Connect business workflows, handle exceptions and keep approvals with your team. Scope a first build with FactoryJet.",
+    "language": "en-CA",
+    "status": "draft_copy_not_published",
+    "priority_keywords": [
+      "ai automation",
+      "ai automation agency",
+      "ai workflow automation",
+      "ai automation services"
+    ],
+    "supporting_queries": [
+      "ai automation consultant",
+      "ai integration services",
+      "ai automation specialist"
+    ],
+    "saved_canada_prompt_ids": [
+      "A2",
+      "A7",
+      "A8"
+    ],
+    "source_research": "website/pipeline/research/data/market-ca-2026-12-06",
+    "research_date": "2026-12-06",
+    "copy_prepared": "2026-12-08",
+    "body_file": "pages/01-ai-automation.md"
+  },
+  {
+    "id": "02-shopify-development",
+    "slug": "/ca/shopify-development",
+    "title": "Shopify Development Canada | Stores, B2B & Integrations | FactoryJet",
+    "description": "Shopify development for Canadian merchants. Plan your storefront, trade ordering and business-system connections with a scope your team can inspect.",
+    "language": "en-CA",
+    "status": "draft_copy_not_published",
+    "priority_keywords": [
+      "shopify development",
+      "shopify developer",
+      "shopify agency",
+      "shopify experts",
+      "shopify plus agency"
+    ],
+    "supporting_queries": [
+      "shopify website design",
+      "shopify migration",
+      "shopify developer toronto"
+    ],
+    "saved_canada_prompt_ids": [
+      "E1",
+      "E2",
+      "E5"
+    ],
+    "source_research": "website/pipeline/research/data/market-ca-2026-12-06",
+    "research_date": "2026-12-06",
+    "copy_prepared": "2026-12-08",
+    "body_file": "pages/02-shopify-development.md"
+  },
+  {
+    "id": "03-ai-receptionist",
+    "slug": "/ca/ai-receptionist",
+    "title": "AI Receptionist Canada | Call Handling & Booking | FactoryJet",
+    "description": "Plan an AI receptionist for your Canadian business. Define call handling, booking, transfers and the situations that require a person.",
+    "language": "en-CA",
+    "status": "draft_copy_not_published",
+    "priority_keywords": [
+      "ai receptionist",
+      "ai phone answering",
+      "ai phone agent",
+      "ai phone receptionist"
+    ],
+    "supporting_queries": [
+      "ai receptionist canada",
+      "ai receptionist for small business",
+      "ai receptionist pricing"
+    ],
+    "saved_canada_prompt_ids": [
+      "A5",
+      "A3"
+    ],
+    "source_research": "website/pipeline/research/data/market-ca-2026-12-06",
+    "research_date": "2026-12-06",
+    "copy_prepared": "2026-12-08",
+    "body_file": "pages/03-ai-receptionist.md"
+  },
+  {
+    "id": "04-ecommerce-development",
+    "slug": "/ca/ecommerce-development",
+    "title": "Ecommerce Development Canada | B2B, Stores & ERP | FactoryJet",
+    "description": "Ecommerce development for Canadian merchants and distributors. Plan catalogue, customer pricing, orders and system connections around your operation.",
+    "language": "en-CA",
+    "status": "draft_copy_not_published",
+    "priority_keywords": [
+      "ecommerce development",
+      "ecommerce agency",
+      "ecommerce website development",
+      "b2b ecommerce"
+    ],
+    "supporting_queries": [
+      "ecommerce website design",
+      "ecommerce development services",
+      "ecommerce consultant"
+    ],
+    "saved_canada_prompt_ids": [
+      "E3",
+      "E4",
+      "E7",
+      "E8"
+    ],
+    "source_research": "website/pipeline/research/data/market-ca-2026-12-06",
+    "research_date": "2026-12-06",
+    "copy_prepared": "2026-12-08",
+    "body_file": "pages/04-ecommerce-development.md"
+  },
+  {
+    "id": "05-ai-development",
+    "slug": "/ca/ai-development",
+    "title": "AI Development Canada | Custom Agents & Applications | FactoryJet",
+    "description": "Custom AI development for Canadian businesses. Define the task, source data, system permissions and acceptance checks before a production build.",
+    "language": "en-CA",
+    "status": "draft_copy_not_published",
+    "priority_keywords": [
+      "ai development",
+      "ai development company",
+      "ai agent development",
+      "custom ai"
+    ],
+    "supporting_queries": [
+      "ai development services",
+      "custom ai agent",
+      "custom ai development"
+    ],
+    "saved_canada_prompt_ids": [
+      "A1",
+      "A3",
+      "A4",
+      "A7",
+      "A8"
+    ],
+    "source_research": "website/pipeline/research/data/market-ca-2026-12-06",
+    "research_date": "2026-12-06",
+    "copy_prepared": "2026-12-08",
+    "body_file": "pages/05-ai-development.md"
+  },
+  {
+    "id": "06-wordpress-development",
+    "slug": "/ca/wordpress-development",
+    "title": "WordPress Development Canada | Business Sites & WooCommerce | FactoryJet",
+    "description": "WordPress development for Canadian businesses. Plan editable pages, enquiry forms, WooCommerce requirements and a maintainable handover.",
+    "language": "en-CA",
+    "status": "draft_copy_not_published",
+    "priority_keywords": [
+      "wordpress developer",
+      "wordpress website design",
+      "wordpress development services",
+      "woocommerce developer"
+    ],
+    "supporting_queries": [
+      "wordpress website design agency",
+      "woocommerce agency",
+      "wordpress developer toronto"
+    ],
+    "saved_canada_prompt_ids": [
+      "W1",
+      "W2",
+      "E6"
+    ],
+    "source_research": "website/pipeline/research/data/market-ca-2026-12-06",
+    "research_date": "2026-12-06",
+    "copy_prepared": "2026-12-08",
+    "body_file": "pages/06-wordpress-development.md"
+  },
+  {
+    "id": "07-toronto",
+    "slug": "/ca/toronto",
+    "title": "Shopify, Ecommerce & AI Development for Toronto | FactoryJet",
+    "description": "Shopify, ecommerce and AI development for Toronto businesses. Compare a defined store build, integration or workflow project with FactoryJet.",
+    "language": "en-CA",
+    "status": "draft_copy_not_published",
+    "priority_keywords": [
+      "shopify developer toronto",
+      "shopify agency toronto",
+      "ecommerce development toronto",
+      "ai consulting toronto"
+    ],
+    "supporting_queries": [
+      "ecommerce website development toronto",
+      "shopify development toronto",
+      "ecommerce website design toronto"
+    ],
+    "saved_canada_prompt_ids": [
+      "A4",
+      "E2",
+      "E3",
+      "A8"
+    ],
+    "source_research": "website/pipeline/research/data/market-ca-2026-12-06",
+    "research_date": "2026-12-06",
+    "copy_prepared": "2026-12-08",
+    "body_file": "pages/07-toronto.md"
+  },
+  {
+    "id": "08-shopify-cost",
+    "slug": "/blog/shopify-developer-cost-canada",
+    "title": "Shopify Developer Cost in Canada | Scope & Published Examples",
+    "description": "Compare public Canadian Shopify build prices, platform charges and quote scope. Dated CAD examples with exclusions, ownership and acceptance questions.",
+    "language": "en-CA",
+    "status": "draft_copy_not_published",
+    "priority_keywords": [
+      "shopify website cost",
+      "shopify development",
+      "shopify developer",
+      "shopify plus cost"
+    ],
+    "supporting_queries": [
+      "shopify website pricing",
+      "shopify website build cost",
+      "how much does a shopify website cost"
+    ],
+    "saved_canada_prompt_ids": [
+      "E4",
+      "E5",
+      "E2"
+    ],
+    "source_research": "website/pipeline/research/data/market-ca-2026-12-06",
+    "research_date": "2026-12-06",
+    "copy_prepared": "2026-12-08",
+    "body_file": "pages/08-shopify-cost.md"
+  },
+  {
+    "id": "09-receptionist-cost",
+    "slug": "/blog/ai-receptionist-cost-canada",
+    "title": "AI Receptionist Cost Canada | Minutes, Plans & Custom Work",
+    "description": "Compare Canadian AI receptionist plans with included minutes, overages and integration scope. Dated CAD examples and reproducible budget arithmetic.",
+    "language": "en-CA",
+    "status": "draft_copy_not_published",
+    "priority_keywords": [
+      "ai receptionist",
+      "ai receptionist pricing",
+      "ai phone answering",
+      "ai phone agent"
+    ],
+    "supporting_queries": [
+      "ai receptionist price",
+      "ai receptionist canada",
+      "ai receptionist for small business"
+    ],
+    "saved_canada_prompt_ids": [
+      "A3",
+      "A5"
+    ],
+    "source_research": "website/pipeline/research/data/market-ca-2026-12-06",
+    "research_date": "2026-12-06",
+    "copy_prepared": "2026-12-08",
+    "body_file": "pages/09-receptionist-cost.md"
+  },
+  {
+    "id": "10-ecommerce-cost",
+    "slug": "/blog/ecommerce-website-cost-canada",
+    "title": "Ecommerce Website Cost Canada | Scope, Build & Running Costs",
+    "description": "Compare public Canadian ecommerce build offers and platform costs. A worked first-year subtotal, clear exclusions and a practical proposal worksheet.",
+    "language": "en-CA",
+    "status": "draft_copy_not_published",
+    "priority_keywords": [
+      "ecommerce website cost",
+      "ecommerce website pricing",
+      "ecommerce website development",
+      "b2b ecommerce"
+    ],
+    "supporting_queries": [
+      "cost of ecommerce website",
+      "shopify website cost",
+      "ecommerce website costs"
+    ],
+    "saved_canada_prompt_ids": [
+      "E4",
+      "E5",
+      "W2"
+    ],
+    "source_research": "website/pipeline/research/data/market-ca-2026-12-06",
+    "research_date": "2026-12-06",
+    "copy_prepared": "2026-12-08",
+    "body_file": "pages/10-ecommerce-cost.md"
+  },
+  {
+    "id": "11-ai-companies",
+    "slug": "/blog/ai-development-companies-canada",
+    "title": "AI Development Companies Serving Canada | Workflow Comparison",
+    "description": "Compare AI development companies serving Canadian businesses by workflow, published proof and scope. FactoryJet publisher disclosure and primary sources included.",
+    "language": "en-CA",
+    "status": "draft_copy_not_published",
+    "priority_keywords": [
+      "ai development companies",
+      "ai development company",
+      "ai agent development",
+      "ai development services"
+    ],
+    "supporting_queries": [
+      "custom ai development",
+      "ai development company toronto",
+      "ai consulting firm"
+    ],
+    "saved_canada_prompt_ids": [
+      "A1",
+      "A2",
+      "A4",
+      "A6",
+      "A7",
+      "A8"
+    ],
+    "source_research": "website/pipeline/research/data/market-ca-2026-12-06",
+    "research_date": "2026-12-06",
+    "copy_prepared": "2026-12-08",
+    "body_file": "pages/11-ai-companies.md"
+  },
+  {
+    "id": "12-shopify-agencies",
+    "slug": "/blog/shopify-agencies-toronto",
+    "title": "Shopify Agencies Serving Toronto | Scope & Integration Fit",
+    "description": "Compare Shopify agencies serving Toronto by storefront, retail, ERP and engineering scope. Current primary sources, publisher disclosure and a buyer worksheet.",
+    "language": "en-CA",
+    "status": "draft_copy_not_published",
+    "priority_keywords": [
+      "shopify agency toronto",
+      "shopify developer toronto",
+      "shopify development",
+      "shopify plus agency"
+    ],
+    "supporting_queries": [
+      "shopify experts toronto",
+      "ecommerce website design toronto",
+      "shopify website design"
+    ],
+    "saved_canada_prompt_ids": [
+      "E1",
+      "E2",
+      "E3",
+      "E5"
+    ],
+    "source_research": "website/pipeline/research/data/market-ca-2026-12-06",
+    "research_date": "2026-12-06",
+    "copy_prepared": "2026-12-08",
+    "body_file": "pages/12-shopify-agencies.md"
+  }
+]
