@@ -31,6 +31,8 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export interface HeroInlineFormProps {
   source?: string;
+  /** Visible field labels for pages using the expanded form layout. */
+  showLabels?: boolean;
   /** Region the lead is recorded under (also drives downstream routing). Default 'us'. */
   region?: 'us' | 'uk' | 'in' | 'au' | 'ae' | 'ca';
   /** Submit button label. Default 'Get my free quote'. */
@@ -52,6 +54,7 @@ export interface HeroInlineFormProps {
 
 const HeroInlineForm: React.FC<HeroInlineFormProps> = ({
   source = 'us_hero_inline',
+  showLabels = false,
   region = 'us',
   submitLabel = 'Get my free quote',
   formId,
@@ -151,6 +154,25 @@ const HeroInlineForm: React.FC<HeroInlineFormProps> = ({
   const inputStyle: React.CSSProperties = { height: 46, border: '1px solid rgba(15,33,56,0.16)' };
   const invalidStyle: React.CSSProperties = { height: 46, border: '1.5px solid #b3261e' };
 
+  const nameField = (
+    <input
+            aria-label="Your name" aria-required={showLabels || undefined} type="text" autoComplete="name" placeholder="Your name"
+            ref={nameRef} aria-invalid={invalid === 'name' || undefined}
+            value={name} onChange={(e) => { setName(e.target.value); clearInvalid('name'); }}
+            className="min-w-0 w-full sm:w-auto sm:flex-1 rounded-xl px-3.5 font-fj-body text-[15px] placeholder:text-[#6E635A] outline-none"
+            style={invalid === 'name' ? invalidStyle : inputStyle}
+          />
+  );
+  const emailField = (
+    <input
+            aria-label="Work email" aria-required={showLabels || undefined} type="email" autoComplete="email" placeholder="Work email"
+            ref={emailRef} aria-invalid={invalid === 'email' || undefined}
+            value={email} onChange={(e) => { setEmail(e.target.value); clearInvalid('email'); }}
+            className="min-w-0 w-full sm:w-auto sm:flex-1 rounded-xl px-3.5 font-fj-body text-[15px] placeholder:text-[#6E635A] outline-none"
+            style={invalid === 'email' ? invalidStyle : inputStyle}
+          />
+  );
+
   return (
     <>
     <form id={formId} onSubmit={handleSubmit} onFocus={onFirstInteraction} noValidate className="mt-6 max-w-[540px]" data-hero-inline-form>
@@ -162,20 +184,8 @@ const HeroInlineForm: React.FC<HeroInlineFormProps> = ({
             the button it fell below the fold on a 390x664 phone. */}
         {error && <p ref={errorRef} className="mb-2.5 font-fj-body text-[13.5px] font-semibold" role="alert" style={{ color: '#b3261e' }}>{error}</p>}
         <div className="flex flex-col gap-2.5 sm:flex-row">
-          <input
-            aria-label="Your name" type="text" autoComplete="name" placeholder="Your name"
-            ref={nameRef} aria-invalid={invalid === 'name' || undefined}
-            value={name} onChange={(e) => { setName(e.target.value); clearInvalid('name'); }}
-            className="min-w-0 w-full sm:w-auto sm:flex-1 rounded-xl px-3.5 font-fj-body text-[15px] placeholder:text-[#6E635A] outline-none"
-            style={invalid === 'name' ? invalidStyle : inputStyle}
-          />
-          <input
-            aria-label="Work email" type="email" autoComplete="email" placeholder="Work email"
-            ref={emailRef} aria-invalid={invalid === 'email' || undefined}
-            value={email} onChange={(e) => { setEmail(e.target.value); clearInvalid('email'); }}
-            className="min-w-0 w-full sm:w-auto sm:flex-1 rounded-xl px-3.5 font-fj-body text-[15px] placeholder:text-[#6E635A] outline-none"
-            style={invalid === 'email' ? invalidStyle : inputStyle}
-          />
+          {showLabels ? <label className="min-w-0 flex-1"><span className="mb-1.5 block font-fj-body text-[13px] font-semibold">Your name (required)</span>{nameField}</label> : nameField}
+          {showLabels ? <label className="min-w-0 flex-1"><span className="mb-1.5 block font-fj-body text-[13px] font-semibold">Work email (required)</span>{emailField}</label> : emailField}
           <button
             type="submit" disabled={isSubmitting}
             className="inline-flex items-center justify-center gap-2 rounded-xl px-5 font-fj-display text-[15px] font-semibold text-white"

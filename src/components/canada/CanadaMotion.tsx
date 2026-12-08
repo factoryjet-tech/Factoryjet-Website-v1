@@ -33,10 +33,12 @@ export default function CanadaMotion({ rootId }: { rootId: string }) {
           root.dataset.motion = 'on';
           const faqCleanups: (() => void)[] = [];
           const animations = new Map<HTMLDetailsElement, Animation>();
+          const targets = new Map<HTMLDetailsElement, boolean>();
           const details = [...root.querySelectorAll<HTMLDetailsElement>('.cd-faq details')];
           const transition = (item: HTMLDetailsElement, opening: boolean) => {
             const answer = item.querySelector<HTMLElement>('.cd-answer-shell');
             if (!answer) return;
+            targets.set(item, opening);
             const wasOpen = item.open;
             const fromHeight = wasOpen ? answer.getBoundingClientRect().height : 0;
             const fromOpacity = wasOpen ? Number(getComputedStyle(answer).opacity) : 0;
@@ -54,6 +56,7 @@ export default function CanadaMotion({ rootId }: { rootId: string }) {
               animation.cancel();
               answer.style.overflow = '';
               animations.delete(item);
+              targets.delete(item);
               ScrollTrigger.refresh();
             }).catch(() => {});
           };
@@ -63,7 +66,7 @@ export default function CanadaMotion({ rootId }: { rootId: string }) {
             item.removeAttribute('name');
             const toggle = (event: Event) => {
               event.preventDefault();
-              const opening = !item.open;
+              const opening = !(targets.get(item) ?? item.open);
               if (opening) details.filter(other => other !== item && other.open).forEach(other => transition(other, false));
               transition(item, opening);
             };
@@ -72,6 +75,7 @@ export default function CanadaMotion({ rootId }: { rootId: string }) {
               summary?.removeEventListener('click', toggle);
               animations.get(item)?.cancel();
               item.querySelector<HTMLElement>('.cd-answer-shell')?.style.removeProperty('overflow');
+              targets.delete(item);
               if (name) item.setAttribute('name', name);
             });
           });

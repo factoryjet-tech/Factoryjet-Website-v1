@@ -19,7 +19,7 @@ function inline(text: string): ReactNode {
   });
 }
 
-function Blocks({ blocks, groupCards = false }: { blocks: CopyBlock[]; groupCards?: boolean }) {
+function Blocks({ blocks, groupCards = false, context = 'Page content' }: { blocks: CopyBlock[]; groupCards?: boolean; context?: string }) {
   if (groupCards && blocks.filter(block => block.kind === 'h3').length > 1) {
     const groups: CopyBlock[][] = [];
     const lead: CopyBlock[] = [];
@@ -28,7 +28,7 @@ function Blocks({ blocks, groupCards = false }: { blocks: CopyBlock[]; groupCard
       else if (groups.length) groups[groups.length - 1].push(block);
       else lead.push(block);
     }
-    return <><Blocks blocks={lead} /><div className="cd-capabilities" data-scroll-stage>{groups.map((group, index) => <article className="cd-capability" key={index} data-stage-item><span className="cd-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span><Blocks blocks={group} /></article>)}</div></>;
+    return <><Blocks blocks={lead} context={context} /><div className="cd-capabilities" data-scroll-stage>{groups.map((group, index) => <article className="cd-capability" key={index} data-stage-item><span className="cd-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span><Blocks blocks={group} context={`${context}: ${group[0].text}`} /></article>)}</div></>;
   }
   return <>{blocks.map((block, index) => {
     if (block.kind === 'h3') return <h3 key={index}>{inline(block.text ?? '')}</h3>;
@@ -37,7 +37,7 @@ function Blocks({ blocks, groupCards = false }: { blocks: CopyBlock[]; groupCard
       const Tag = block.kind;
       return <Tag key={index}>{block.items?.map((item, itemIndex) => <li key={itemIndex}>{inline(item)}</li>)}</Tag>;
     }
-    if (block.kind === 'table') return <div className="cd-table" key={index} tabIndex={0} role="region" aria-label="Comparison table"><table><thead><tr>{block.rows?.[0]?.map((cell, cellIndex) => <th scope="col" key={cellIndex}>{inline(cell)}</th>)}</tr></thead><tbody>{block.rows?.slice(1).map((row, rowIndex) => <tr key={rowIndex}>{row.map((cell, cellIndex) => <td key={cellIndex}>{inline(cell)}</td>)}</tr>)}</tbody></table></div>;
+    if (block.kind === 'table') return <div className="cd-table" key={index} tabIndex={0} role="region" aria-label={`${context}: comparison table ${index + 1}`}><table><thead><tr>{block.rows?.[0]?.map((cell, cellIndex) => <th scope="col" key={cellIndex}>{inline(cell)}</th>)}</tr></thead><tbody>{block.rows?.slice(1).map((row, rowIndex) => <tr key={rowIndex}>{row.map((cell, cellIndex) => <td key={cellIndex}>{inline(cell)}</td>)}</tr>)}</tbody></table></div>;
     return <p key={index}>{inline(block.text ?? '')}</p>;
   })}</>;
 }
@@ -64,8 +64,9 @@ export default function CanadaDevoraPage({ page }: { page: CanadaPage }) {
   ];
   const related = canadaPages.filter(candidate => candidate.id !== page.id && candidate.article === !page.article).slice(0, 4);
   return <>
+    <a className="cd-skip" href={`#${rootId}`}>Skip to main content</a>
     <SiteHeader logoHref="/ca" cta={{ label: 'Talk to us', href: '#project-brief' }} />
-    <main className="cd" id={rootId}>
+    <main className="cd" id={rootId} tabIndex={-1}>
       <CanadaMotion rootId={rootId} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />
       <section className="cd-hero">
@@ -74,8 +75,8 @@ export default function CanadaDevoraPage({ page }: { page: CanadaPage }) {
           <p className="cd-eyebrow" data-hero-rise>FactoryJet / {page.article ? 'A Canadian buyer guide' : 'Services for Canadian businesses'}</p>
           <h1 data-mask-heading>{page.heading}</h1>
           {page.article && <p className="cd-byline" data-hero-rise>By <a href="/author/bhavesh-barot">Bhavesh Barot</a> · {Math.ceil(page.wordCount / 220)} min read</p>}
-          <div className="cd-hero-lead" data-hero-rise><Blocks blocks={page.hero} /></div>
-          {!page.article && <div className="cd-hero-form" data-hero-rise><HeroInlineForm region="ca" source={`ca_devora_hero_${page.id}`} formId={`${rootId}-hero-form`} service={shortName} submitLabel="Discuss my project" trustText="Share the task and the systems involved. No passwords or private records." /></div>}
+          <div className="cd-hero-lead" data-hero-rise><Blocks blocks={page.hero} context={page.heading} /></div>
+          {!page.article && <div className="cd-hero-form" data-hero-rise><HeroInlineForm showLabels region="ca" source={`ca_devora_hero_${page.id}`} formId={`${rootId}-hero-form`} service={shortName} submitLabel="Discuss my project" trustText="Share the task and the systems involved. No passwords or private records." /></div>}
           <a className="cd-scroll-link" href="#page-content">Explore the details <ArrowDown size={17} aria-hidden="true" /></a>
           <figure className="cd-hero-art" data-clip-reveal><img src={visual.src} alt={visual.alt} width={1440} height={960} fetchPriority="high" decoding="async" /><figcaption>{visual.caption}</figcaption></figure>
         </div>
@@ -85,17 +86,17 @@ export default function CanadaDevoraPage({ page }: { page: CanadaPage }) {
         {page.sections.map((section, index) => <section className={`cd-section ${index % 3 === 1 ? 'cd-tint' : ''}`} id={section.id} key={section.id} aria-labelledby={`${rootId}-${section.id}`}>
           <div className="cd-wrap cd-pair">
             <div className="cd-aside"><div className="cd-sticky"><p className="cd-eyebrow">{String(index + 1).padStart(2, '0')} / {page.article ? 'Buying decisions' : 'The work, explained'}</p><h2 id={`${rootId}-${section.id}`} data-mask-heading>{section.title}</h2><a className="cd-text-link" href="#project-brief">Discuss your project <ArrowUpRight size={17} aria-hidden="true" /></a></div></div>
-            <div className="cd-body" data-card-reveal><Blocks blocks={section.blocks} groupCards={!page.article && index === 1} /></div>
+            <div className="cd-body" data-card-reveal><Blocks blocks={section.blocks} groupCards={!page.article && index === 1} context={section.title} /></div>
           </div>
         </section>)}
       </div>
       <section className="cd-section cd-faq-section" id="buyer-questions" aria-labelledby={`${rootId}-faq`}>
         <div className="cd-wrap"><div className="cd-faq-heading"><p className="cd-eyebrow">Clarity before the next step</p><h2 id={`${rootId}-faq`} data-mask-heading>Questions you may be asking.</h2><p>Scope, handover and the decisions that matter to your business.</p></div>
-          <div className="cd-faq">{page.faqs.map((faq, index) => <details key={faq.question} name={`${rootId}-faq`} open={index === 0}><summary><h3>{faq.question}</h3><span aria-hidden="true" className="cd-plus">+</span></summary><div className="cd-answer-shell"><div className="cd-answer"><Blocks blocks={faq.blocks} /></div></div></details>)}</div>
+          <div className="cd-faq">{page.faqs.map((faq, index) => <details key={faq.question} name={`${rootId}-faq`} open={index === 0}><summary><h3>{faq.question}</h3><span aria-hidden="true" className="cd-plus">+</span></summary><div className="cd-answer-shell"><div className="cd-answer"><Blocks blocks={faq.blocks} context={faq.question} /></div></div></details>)}</div>
         </div>
       </section>
       <section className="cd-section cd-related"><div className="cd-wrap"><p className="cd-eyebrow">Related / Keep the context</p><div className="cd-related-list">{related.map(item => <a key={item.id} href={item.slug}><span>{item.title.split(' | ')[0]}</span><ArrowUpRight size={24} aria-hidden="true" /></a>)}</div></div></section>
-      <section className="cd-section cd-tint" id="project-brief" aria-labelledby={`${rootId}-brief`}><div className="cd-wrap cd-closing"><div><p className="cd-eyebrow">Bring us the brief</p><h2 id={`${rootId}-brief`} data-mask-heading>One useful next step.</h2><p>Tell us what needs to work differently, which systems are involved and the decision your team needs to make.</p><a className="cd-text-link" href="/ca">Explore Canada services <ArrowUpRight size={17} aria-hidden="true" /></a></div><div className="cd-form"><HeroInlineForm region="ca" source={`ca_devora_${page.id}`} formId={`${rootId}-final-form`} service={shortName} submitLabel="Discuss my project" trustText="Share your project brief. Keep passwords and private customer records out of this form." /></div></div></section>
+      <section className="cd-section cd-tint" id="project-brief" aria-labelledby={`${rootId}-brief`}><div className="cd-wrap cd-closing"><div><p className="cd-eyebrow">Bring us the brief</p><h2 id={`${rootId}-brief`} data-mask-heading>One useful next step.</h2><p>Tell us what needs to work differently, which systems are involved and the decision your team needs to make.</p><a className="cd-text-link" href="/ca">Explore Canada services <ArrowUpRight size={17} aria-hidden="true" /></a></div><div className="cd-form"><HeroInlineForm showLabels region="ca" source={`ca_devora_${page.id}`} formId={`${rootId}-final-form`} service={shortName} submitLabel="Discuss my project" trustText="Share your project brief. Keep passwords and private customer records out of this form." /></div></div></section>
     </main>
     <UsSiteFooter logoText="FactoryJet" tagline="Ecommerce and AI development for Canadian businesses." copyright="© 2026 FactoryJet" regions={canadaRegions} bottomLinks={canadaLegalLinks} currentRegion="Canada" isDark={false} showRecognition className="" columns={canadaFooterColumns} featured={canadaFooterColumns} contactLabel="Talk to us" showClients={false} recognitionHeading="Recognised on" />
   </>;

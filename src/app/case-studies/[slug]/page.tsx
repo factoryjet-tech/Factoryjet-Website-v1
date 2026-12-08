@@ -203,15 +203,11 @@ function heroFacts(cs: CaseStudy): Fact[] {
       .split(' ')
       .map((w, i) => ACRONYMS[w.toUpperCase()] ?? (i === 0 ? w.charAt(0).toUpperCase() + w.slice(1).toLowerCase() : w.toLowerCase()))
       .join(' ')
-  if (cs.glanceTiles?.length) {
-    const facts: Fact[] = cs.glanceTiles.slice(0, 6).map((t) => ({ label: sentence(t.label), value: t.value, note: t.note }))
-    if (engagement && !facts.some((f) => f.label === 'Status')) facts.push({ label: 'Status', value: engagement.status })
-    return facts
-  }
-  const facts: Fact[] = [{ label: 'Client', value: cs.client, note: cs.location }]
-  facts.push({ label: 'Industry', value: cs.industry })
+  const facts: Fact[] = cs.glanceTiles?.length
+    ? cs.glanceTiles.slice(0, 6).map((t) => ({ label: sentence(t.label), value: t.value, note: t.note }))
+    : [{ label: 'Client', value: cs.client, note: cs.location }, { label: 'Industry', value: cs.industry }]
   if (cs.clientUrl) facts.push({ label: 'Website', value: clientUrlLabel(cs.clientUrl), href: cs.clientUrl })
-  if (engagement) facts.push({ label: 'Status', value: engagement.status })
+  if (engagement && !facts.some((f) => f.label === 'Status')) facts.push({ label: 'Status', value: engagement.status })
   return facts
 }
 
