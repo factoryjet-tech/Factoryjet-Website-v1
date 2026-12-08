@@ -1,3 +1,19 @@
+# Release-check update, 8 December 2026
+
+The draft-stage record below is historical. Current evidence is in `/Users/bhaveshbarot/FactoryJet/reports/canada-release-qa-2026-12-08/` and its release report.
+
+The existing Cloudflare `npm run build` passed for application commit `a48c70c`, including full TypeScript validation, 713 static pages and postbuild processing. The local Node 1536MiB/2.5GiB process-group cap was retained. Webpack worker and memory optimizations are explicit. No TypeScript or test gate was disabled.
+
+All 166 repository tests pass. Corrections add opt-in visible field labels and required-state semantics, keyboard focus/skip navigation, distinct table-region names and link underlines. A rapid-click FAQ regression failed before the target-state fix and passed afterward. The wider test suite also caught a lost client website link in case-study tile layouts; the link and regression coverage are restored.
+
+The twelve new pages contain nineteen form instances. Each completed a browser submission and thank-you flow against the existing live capture endpoint, with exact identity/document matches read back from ERPNext. Two optional follow-up submissions were attached to their original Leads. Preview has no CRM/email secrets: the test harness forwarded its API requests to the existing production capture function. Production credentials were not copied to preview. Analytics requests were blocked only in the QA browser so these tests did not send advertising conversions. Test records are retained, including one earlier capture whose optional follow-up was interrupted by a test-selector error.
+
+The source-derived UI passed 96 width checks from 320px to 1440px, all twelve no-JavaScript content checks and all twelve initial reduced-motion checks. Preference switching, keyboard controls, form-error focus and horizontal table scrolling were checked. The Event Timing observer was validated with a separate 100ms control; that control is excluded from actual interface measurements. Automated accessibility and Lighthouse evidence files retain their exact tested origin/version. Settled optional-dialog scans pass on phone and desktop.
+
+The final report records the remote performance/accessibility results and publication decision. Preview URLs remain noindex. Field Core Web Vitals require post-publication traffic; pre-release lab results are not field certification. The branch is not merged or published to factoryjet.com.
+
+---
+
 # Canada implementation checks
 
 8 December 2026. Source checkout: `/Users/bhaveshbarot/.codex/worktrees/canada-devora-20261208/website`, branch `codex/canada-devora-20261208`, based on `origin/NextJS` at `1029e13`. No deployment or indexing submission was made.
