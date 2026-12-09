@@ -40,6 +40,7 @@ import { useContactModal, type ModalRegion } from '../context/ContactModalContex
 import { markLeadSubmitted, submitLead, isWebsiteLike, LEAD_INTENT_OPTIONS, type LeadIntent } from '../utils/submitLead';
 import { keepTrappedLead, keepVendorLead, VENDOR_CONFIRMATION } from '../utils/trappedLead';
 import { useTurnstile } from './lead/useTurnstile';
+import FoundViaSelect from './lead/FoundViaSelect';
 import { containDialogFocus } from '../utils/dialogFocus';
 import {
   trackModalOpen,
@@ -148,6 +149,8 @@ const ContactFormModal: React.FC = () => {
   const [error, setError] = useState<string | null>(null);
   // Honeypot — real users never fill this; bots often do.
   const [honeypot, setHoneypot] = useState('');
+  // "How did you find us?" Optional; not part of missingMessage().
+  const [foundVia, setFoundVia] = useState('');
   // Cloudflare Turnstile
   const turnstile = useTurnstile();
   const panelRef = useRef<HTMLDivElement>(null);
@@ -270,6 +273,7 @@ const ContactFormModal: React.FC = () => {
     intent: formData.intent || undefined,
     website: formData.noWebsite ? undefined : formData.website,
     noWebsite: formData.noWebsite,
+    foundVia,
   });
 
   const handleBack = () => {
@@ -387,6 +391,7 @@ const ContactFormModal: React.FC = () => {
       setHoneypot('');
       turnstile.remove();
       setFormData({ name: '', email: '', phone: '', company: '', service: isSeoFlow ? 'seo' : '', message: '', intent: '', website: '', noWebsite: false });
+      setFoundVia('');
     }, 300);
   };
 
@@ -546,6 +551,10 @@ const ContactFormModal: React.FC = () => {
             className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[#F05A28] focus:ring-2 focus:ring-orange-100 outline-none transition-all text-base resize-none"
           />
         </div>
+        <FoundViaSelect
+          id={`${formId}-found-via`} value={foundVia} onChange={setFoundVia} className="col-span-2"
+          selectClassName="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[#F05A28] focus:ring-2 focus:ring-orange-100 outline-none transition-all text-base bg-white"
+        />
       </div>
 
       {/* Honeypot, visually hidden, off-screen; real users never see/fill it. */}

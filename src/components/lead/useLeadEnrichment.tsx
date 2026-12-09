@@ -85,7 +85,7 @@ export function useLeadEnrichment() {
       finish(ctx);
       return;
     }
-    // found_via is one of the fixed FOUND_VIA options, never free text, so no personal data.
+    // found_via is one of the fixed FOUND_VIA_OPTIONS, never free text, so no personal data.
     pushToDataLayer({ event: 'lead_enrich_submitted', form_name: ctx.source, fields_filled: filled.join(','), ...(f.foundVia ? { found_via: f.foundVia } : {}) });
     await enrichLead({
       docId: ctx.docId,

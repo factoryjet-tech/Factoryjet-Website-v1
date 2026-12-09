@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { X, Send, CheckCircle, Loader2 } from 'lucide-react';
 import { trackModalOpen, trackModalClose, trackFormSubmit, trackFormSuccess, trackFormError } from '../utils/gtm';
 import { markLeadSubmitted, submitLead } from '../utils/submitLead';
+import FoundViaSelect from '@/components/lead/FoundViaSelect';
 
 interface PlanSelectionModalProps {
   isOpen: boolean;
@@ -34,6 +35,7 @@ const PlanSelectionModal: React.FC<PlanSelectionModalProps> = ({
     email: '',
     company: '',
   });
+  const [foundVia, setFoundVia] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -71,6 +73,7 @@ const PlanSelectionModal: React.FC<PlanSelectionModalProps> = ({
         message: `Plan selected: ${selectedPlan} (${planPrice}), ${city}`,
         region: 'in',
         source: 'plan_selection_modal',
+        foundVia,
         collection: 'location_leads',
       });
 
@@ -101,6 +104,7 @@ const PlanSelectionModal: React.FC<PlanSelectionModalProps> = ({
       setIsSuccess(false);
       setError(null);
       setFormData({ name: '', phone: '', email: '', company: '' });
+      setFoundVia('');
     }, 300);
   };
 
@@ -228,6 +232,12 @@ const PlanSelectionModal: React.FC<PlanSelectionModalProps> = ({
                       className="w-full px-4 py-2.5 border border-slate-300 rounded-lg focus:ring-2 focus:ring-[#F05A28]/30 focus:border-[#F05A28] outline-none transition-all"
                     />
                   </div>
+
+                  <FoundViaSelect
+                    id="plan-selection-found-via" value={foundVia} onChange={setFoundVia}
+                    labelClassName="block text-sm font-medium text-slate-700 mb-1"
+                    selectClassName="w-full px-4 py-2.5 border border-slate-300 rounded-lg bg-white focus:ring-2 focus:ring-[#F05A28]/30 focus:border-[#F05A28] outline-none transition-all"
+                  />
 
                   {error && (
                     <div className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-lg text-sm">

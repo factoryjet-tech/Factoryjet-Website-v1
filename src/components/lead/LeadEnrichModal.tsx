@@ -15,6 +15,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import './LeadEnrichModal.css';
+import { FOUND_VIA_LABEL, FOUND_VIA_OPTIONS } from '@/utils/foundVia';
 
 export const PROJECT_TYPES = ['New online store', 'Store rebuild or migration', 'B2B or wholesale portal', 'ERP or inventory integration', 'AI agent', 'Other'];
 export const SYSTEMS = ['Shopify', 'WooCommerce', 'BigCommerce', 'Magento', 'QuickBooks', 'NetSuite', 'Odoo', 'Salesforce', 'Faire', 'Amazon', 'Other'];
@@ -23,8 +24,10 @@ export const TIMELINES = ['As soon as possible', 'Within 3 months', '3 to 6 mont
  * tests/notify-lead-enrich.test.mjs checks it against ENRICH_BUDGETS on the server. */
 export const BUDGETS = ['Under $10,000', '$10,000 to $25,000', '$25,000 to $50,000', '$50,000 to $100,000', 'Over $100,000', 'Not sure yet'];
 export const ROLES = ['Founder or owner', 'C-level or VP', 'Director or head of a team', 'Manager', 'Engineer or IT', 'Other'];
-/** "How did you find us?" (founder, 13 Nov 2026). Here, not in step 1, so the hero stays short on a phone. */
-export const FOUND_VIA = ['ChatGPT or another AI assistant', 'Google search', 'LinkedIn', 'Referral', 'Clutch', 'Other'];
+/* "How did you find us?" (founder, 13 Nov 2026). The two-field hero form asks it
+   here, not in step 1, so the hero stays short on a phone. Since 9 Dec 2026 the
+   label and options are the shared ones in src/utils/foundVia.ts, the same the
+   longer forms show in step 1. */
 
 /** Same 5 MB limit as the server (MAX_BRIEF_BYTES). */
 export const MAX_BRIEF_BYTES = 5 * 1024 * 1024;
@@ -212,10 +215,10 @@ export default function LeadEnrichModal({ firstName, onSubmit, onSkip }: LeadEnr
             </select>
           </label>
           <label className="lem-field">
-            <span className="lem-label">How did you find us?</span>
+            <span className="lem-label">{FOUND_VIA_LABEL}</span>
             <select className="lem-input lem-select" value={foundVia} onChange={(e) => setFoundVia(e.target.value)}>
               <option value="">Choose one</option>
-              {FOUND_VIA.map((f) => <option key={f} value={f}>{f}</option>)}
+              {FOUND_VIA_OPTIONS.map((f) => <option key={f} value={f}>{f}</option>)}
             </select>
           </label>
           <label className="lem-field">

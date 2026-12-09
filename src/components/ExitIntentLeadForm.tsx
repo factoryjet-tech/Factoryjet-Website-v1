@@ -16,6 +16,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { X, Gift, ArrowRight, ShieldCheck, Loader2, CheckCircle } from 'lucide-react';
 import { markLeadSubmitted, submitLead } from '@/utils/submitLead';
+import FoundViaSelect from '@/components/lead/FoundViaSelect';
 import { keepTrappedLead } from '@/utils/trappedLead';
 import { SERVICE_CATEGORIES, serviceFromPath } from '@/utils/leadService';
 import {
@@ -56,6 +57,7 @@ const ExitIntentLeadForm: React.FC<ExitIntentLeadFormProps> = ({
   // visitor changes it; otherwise the server records it as guessed from the page.
   const [service, setService] = useState('');
   const [serviceTouched, setServiceTouched] = useState(false);
+  const [foundVia, setFoundVia] = useState('');
   const [honeypot, setHoneypot] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
@@ -113,7 +115,7 @@ const ExitIntentLeadForm: React.FC<ExitIntentLeadFormProps> = ({
       const kept = await keepTrappedLead({
         name, email, phone,
         service: serviceTouched ? service : '',
-        region, source, collection: collectionName, honeypot,
+        region, source, collection: collectionName, honeypot, foundVia,
       });
       setIsSubmitting(false);
       if (kept) setIsSuccess(true);
@@ -128,7 +130,7 @@ const ExitIntentLeadForm: React.FC<ExitIntentLeadFormProps> = ({
       const { docId } = await submitLead({
         name, email, phone,
         service: serviceTouched ? service : '',
-        region, source, collection: collectionName,
+        region, source, collection: collectionName, foundVia,
       });
       trackFormSuccess(source);
       // Hard navigation so /thank-you always loads fresh (conversion lives there).
@@ -217,6 +219,10 @@ const ExitIntentLeadForm: React.FC<ExitIntentLeadFormProps> = ({
                 <option value="">What do you need? (optional)</option>
                 {SERVICE_CATEGORIES.map((c) => <option key={c} value={c}>{c}</option>)}
               </select>
+              <FoundViaSelect
+                id="exit-intent-found-via" value={foundVia} onChange={setFoundVia} hideLabel
+                selectClassName={inputCls} style={inputStyle}
+              />
 
               {/* Honeypot, off-screen, hidden from real users */}
               <div aria-hidden="true" style={{ position: 'absolute', left: '-9999px', height: 0, width: 0, overflow: 'hidden' }}>

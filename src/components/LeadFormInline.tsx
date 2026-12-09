@@ -21,6 +21,7 @@ import { Send, CheckCircle, Loader2 } from 'lucide-react';
 import { markLeadSubmitted, submitLead, isWebsiteLike, LEAD_INTENT_OPTIONS, type LeadIntent } from '@/utils/submitLead';
 import { keepTrappedLead, keepVendorLead, VENDOR_CONFIRMATION } from '@/utils/trappedLead';
 import { useTurnstile } from '@/components/lead/useTurnstile';
+import FoundViaSelect from '@/components/lead/FoundViaSelect';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 import {
   trackFormStart,
@@ -88,6 +89,7 @@ const LeadFormInline: React.FC<LeadFormInlineProps> = ({
   const [company, setCompany] = useState('');
   const [service, setService] = useState('');
   const [message, setMessage] = useState('');
+  const [foundVia, setFoundVia] = useState('');
   const [honeypot, setHoneypot] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
@@ -112,7 +114,7 @@ const LeadFormInline: React.FC<LeadFormInlineProps> = ({
   };
 
   const canSubmit = name.trim() !== '' && EMAIL_RE.test(email);
-  const qualifiers = { intent: intent || undefined, website: noWebsite ? undefined : website, noWebsite };
+  const qualifiers = { intent: intent || undefined, website: noWebsite ? undefined : website, noWebsite, foundVia };
 
   // First missing or bad required field, in screen order, or null.
   const firstProblem = (): { field: Field; message: string; code: string } | null => {
@@ -362,6 +364,9 @@ const LeadFormInline: React.FC<LeadFormInlineProps> = ({
             placeholder="Example: We sell on Shopify and use QuickBooks. We want orders to sync without retyping."
             className={`${inputCls} resize-none`} />
         </div>
+
+        {/* Optional and last (9 Dec 2026): never required, never checked by firstProblem. */}
+        <FoundViaSelect id={`${source}-found-via`} value={foundVia} onChange={setFoundVia} selectClassName={inputCls} />
 
         {/* Honeypot, off-screen, hidden from real users */}
         <div aria-hidden="true" style={{ position: 'absolute', left: '-9999px', height: 0, width: 0, overflow: 'hidden' }}>

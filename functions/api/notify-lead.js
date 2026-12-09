@@ -91,6 +91,9 @@ async function writeLeadToFirestore(env, lead) {
       ...(lead.intent ? { intent: s(lead.intent) } : {}),
       ...(lead.website ? { website: s(lead.website), websiteValid: s(websiteHref(lead.website) ? 'yes' : 'no') } : {}),
       ...(lead.noWebsite ? { noWebsite: s('yes') } : {}),
+      // "How did you find us?" (cleanFoundVia). Written only when a listed
+      // option was picked, so a lead that skipped it is stored exactly as before.
+      ...(lead.foundVia ? { foundVia: s(lead.foundVia) } : {}),
       status:     s('new'),
       capturedBy: s('server'),
       createdAt:  { timestampValue: new Date().toISOString() },
@@ -201,7 +204,7 @@ async function writeLeadToERPNext(env, lead) {
   const leadType = LEAD_TYPES.includes(lead.leadType) ? lead.leadType : leadTypeOf(lead);
   // "Lead type" is the first line on purpose: the note is shared by the new-Lead
   // path and the returning-lead comment, so both open with the label.
-  const noteText = `Lead type: ${leadType}\nService: ${category}${lead.serviceInferred === 'yes' ? ' (guessed from the page, the form had no service picker)' : ''}\n${lead.service ? `Service picked on form: ${serviceLabel(lead.service)}\n` : ''}${qualifierLines(lead)}Came from: ${channelLabel(lead)}\n${lead.aiAssistant ? `AI assistant: yes (${lead.aiAssistant})\n` : ''}${attributionLines(lead)}Form: ${lead.source || 'Website'}\nForm page: ${isSafeSitePath(lead.page) ? `https://factoryjet.com${lead.page}` : (lead.page || 'N/A')}\nWebsite region: ${lead.region ? String(lead.region).toUpperCase() : 'Not specified'}\nVisitor country (from network): ${lead.ipCountry || 'unknown'}\n${lead.turnstileVerdict === 'failed' ? `Bot check: failed (${lead.turnstileDetail || 'no reason given'}). Usually an expired token, not a bot.\n` : ''}Message: ${lead.message || 'N/A'}\nFirebase Doc ID: ${lead.docId || 'N/A'}`;
+  const noteText = `Lead type: ${leadType}\nService: ${category}${lead.serviceInferred === 'yes' ? ' (guessed from the page, the form had no service picker)' : ''}\n${lead.service ? `Service picked on form: ${serviceLabel(lead.service)}\n` : ''}${qualifierLines(lead)}Came from: ${channelLabel(lead)}\n${lead.foundVia ? `Found us via (their answer): ${lead.foundVia}\n` : ''}${lead.aiAssistant ? `AI assistant: yes (${lead.aiAssistant})\n` : ''}${attributionLines(lead)}Form: ${lead.source || 'Website'}\nForm page: ${isSafeSitePath(lead.page) ? `https://factoryjet.com${lead.page}` : (lead.page || 'N/A')}\nWebsite region: ${lead.region ? String(lead.region).toUpperCase() : 'Not specified'}\nVisitor country (from network): ${lead.ipCountry || 'unknown'}\n${lead.turnstileVerdict === 'failed' ? `Bot check: failed (${lead.turnstileDetail || 'no reason given'}). Usually an expired token, not a bot.\n` : ''}Message: ${lead.message || 'N/A'}\nFirebase Doc ID: ${lead.docId || 'N/A'}`;
   // The phone prefix wins because the visitor typed it. The network country is
   // the fallback for the many leads that leave no phone.
   const country = countryFromPhone(lead.phone) || countryFromNetwork(lead.ipCountry);
@@ -353,7 +356,7 @@ async function writeLeadToERPNext(env, lead) {
     try {
       const serviceName = category;
       const todoPayload = {
-        description: escapeHtml(`${returning ? 'Returning lead, new inquiry. ' : ''}Follow up with ${lead.name || 'Website Lead'} (${lead.company || 'Individual'})\nLead type: ${leadType} · Service: ${serviceName} · Page: ${lead.page || '/'}\nCame from: ${channelLabel(lead)}${lead.landingPage ? ` · Landed on: ${lead.landingPage}` : ''}\nPhone: ${lead.phone || 'N/A'} · Email: ${lead.email || 'N/A'}\nInquiry: ${lead.message || 'N/A'}`),
+        description: escapeHtml(`${returning ? 'Returning lead, new inquiry. ' : ''}Follow up with ${lead.name || 'Website Lead'} (${lead.company || 'Individual'})\nLead type: ${leadType} · Service: ${serviceName} · Page: ${lead.page || '/'}\nCame from: ${channelLabel(lead)}${lead.foundVia ? ` · Their answer: ${lead.foundVia}` : ''}${lead.landingPage ? ` · Landed on: ${lead.landingPage}` : ''}\nPhone: ${lead.phone || 'N/A'} · Email: ${lead.email || 'N/A'}\nInquiry: ${lead.message || 'N/A'}`),
         status: 'Open',
         priority: 'High',
         allocated_to: LEAD_OWNER,
@@ -577,6 +580,20 @@ export function cleanQualifierFields(body) {
   return { intent, website, noWebsite };
 }
 
+/*
+ * "How did you find us?" (approved 9 Dec 2026). One optional select on the lead
+ * forms: 21 of 34 form leads in November 2026 had a "Direct or unknown" source,
+ * and the best leads came from ChatGPT or by email with nothing recorded.
+ * The same strings as FOUND_VIA_OPTIONS in src/utils/foundVia.ts
+ * (tests/lead-found-via.test.mjs checks the two lists match). Any other value,
+ * including markup or free text, becomes '': the lead is always kept, only the
+ * answer is dropped. Never required.
+ */
+export const FOUND_VIA_OPTIONS = ['ChatGPT', 'Claude', 'Perplexity', 'Gemini or Google AI', 'Google search', 'LinkedIn', 'YouTube', 'Reddit', 'Referral or word of mouth', 'Email from FactoryJet', 'Other'];
+export function cleanFoundVia(value) {
+  return typeof value === 'string' && FOUND_VIA_OPTIONS.includes(value) ? value : '';
+}
+
 /**
  * Inbox for self-declared vendors ("I offer a product or service"). Set
  * VENDOR_NOTIFY_TO in Cloudflare Pages to change it; a value that is not a
@@ -728,6 +745,7 @@ export function buildHtml({ name, email, phone, company, service, serviceCategor
                 ${message ? row('Message', `<span style="color:#374151;">${escapeHtml(message).replace(/\r?\n/g, '<br>')}</span>`) : ''}
                 ${erpLeadId ? row('CRM Lead', `<a href="https://erp.factoryjet.com/app/lead/${encodeURIComponent(erpLeadId)}" style="color:#F05A28;font-weight:600;text-decoration:none;">${escapeHtml(erpLeadId)} ${erpReturning ? '(returning lead, new inquiry added)' : intent === 'vendor' ? '(vendor, no follow-up task)' : '(Assigned to Bhavesh)'}</a>`) : ''}
                 ${row('Came from', `<strong>${escapeHtml(channelLabel(a))}</strong>${a.aiAssistant ? ' <span style="color:#B23E13;font-size:12px;font-weight:600;">AI assistant</span>' : ''}`)}
+                ${a.foundVia ? row('Found us via', `${escapeHtml(a.foundVia)} <span style="color:#6B7280;font-size:12px;">(their own answer on the form)</span>`) : ''}
                 ${a.landingPage ? row('Landing page', sitePath(a.landingPage, 'color:#6B7280;font-size:12px;')) : ''}
                 ${a.utmCampaign ? row('Campaign', escapeHtml(a.utmCampaign)) : ''}
                 ${page ? row('Form page', sitePath(page, 'color:#6B7280;font-size:12px;')) : ''}
@@ -974,9 +992,13 @@ export const ENRICH_TIMELINES = ['As soon as possible', 'Within 3 months', '3 to
 export const ENRICH_COMPANY_SIZES = ['1-10', '11-50', '51-200', '201-500', '501-1000', '1000+'];
 export const ENRICH_BUDGETS = ['Under $10,000', '$10,000 to $25,000', '$25,000 to $50,000', '$50,000 to $100,000', 'Over $100,000', 'Not sure yet'];
 export const ENRICH_ROLES = ['Founder or owner', 'C-level or VP', 'Director or head of a team', 'Manager', 'Engineer or IT', 'Other'];
-// "How did you find us?" (founder, 13 Nov 2026). Asked in step 2, not step 1,
-// so the hero form stays short on a phone.
-export const ENRICH_FOUND_VIA = ['ChatGPT or another AI assistant', 'Google search', 'LinkedIn', 'Referral', 'Clutch', 'Other'];
+// "How did you find us?" (founder, 13 Nov 2026). The two-field hero form asks
+// it in step 2, not step 1, so it stays short on a phone. Since 9 Dec 2026 the
+// options are the shared FOUND_VIA_OPTIONS the longer forms send in step 1.
+export const ENRICH_FOUND_VIA = FOUND_VIA_OPTIONS;
+// The step-2 options before 9 Dec 2026. Still accepted so a tab opened before
+// the deploy does not lose its answer. Safe to delete after January 2027.
+export const ENRICH_FOUND_VIA_LEGACY = ['ChatGPT or another AI assistant', 'Referral', 'Clutch'];
 export const MAX_BRIEF_BYTES = 5 * 1024 * 1024;
 
 export function cleanEnrichInput(body) {
@@ -993,7 +1015,7 @@ export function cleanEnrichInput(body) {
     companySize: pick(b.companySize, ENRICH_COMPANY_SIZES),
     budget: pick(b.budget, ENRICH_BUDGETS),
     role: pick(b.role, ENRICH_ROLES),
-    foundVia: pick(b.foundVia, ENRICH_FOUND_VIA),
+    foundVia: pick(b.foundVia, ENRICH_FOUND_VIA) || pick(b.foundVia, ENRICH_FOUND_VIA_LEGACY),
   };
 }
 
@@ -1381,6 +1403,9 @@ export async function onRequestPost(context) {
     lastTouchLanding:  pathOnly(body.lastTouchLanding),
     lastTouchCampaign: attr(body.lastTouchCampaign, 120),
     lastTouchAt:       attr(body.lastTouchAt, 40),
+    // The visitor's own answer to "How did you find us?": a listed option or ''.
+    // It rides with the attribution to Firestore, the CRM note and the email.
+    foundVia:          cleanFoundVia(body.foundVia),
   };
 
   const serviceCategory = resolveCategory({

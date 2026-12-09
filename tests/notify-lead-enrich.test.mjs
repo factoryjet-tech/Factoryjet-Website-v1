@@ -260,7 +260,10 @@ test('the modal offers exactly the server lists', async () => {
   assert.deepEqual(listOf('TIMELINES'), ENRICH_TIMELINES);
   assert.deepEqual(listOf('BUDGETS'), ENRICH_BUDGETS);
   assert.deepEqual(listOf('ROLES'), ENRICH_ROLES);
-  assert.deepEqual(listOf('FOUND_VIA'), ENRICH_FOUND_VIA);
+  // Since 9 Dec 2026 the modal takes this list from src/utils/foundVia.ts
+  // (tests/lead-found-via.test.mjs checks that file against the server).
+  assert.match(src, /FOUND_VIA_OPTIONS\.map\(/);
+  assert.ok(ENRICH_FOUND_VIA.includes('ChatGPT') && ENRICH_FOUND_VIA.includes('Other'));
 });
 
 test('company size, budget and role keep only listed values', () => {

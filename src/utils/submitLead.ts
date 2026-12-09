@@ -85,6 +85,10 @@ export interface LeadInput {
   website?: string;
   /** The visitor ticked "No website yet". */
   noWebsite?: boolean;
+  /** "How did you find us?" (9 Dec 2026): one of FOUND_VIA_OPTIONS in
+   *  src/utils/foundVia.ts, or empty. Optional on every form; the server drops
+   *  any value that is not on its own copy of the list. */
+  foundVia?: string;
 }
 
 /** The two answers to "What brings you here?". Must match LEAD_INTENTS in
@@ -108,6 +112,7 @@ function qualifierPayload(input: LeadInput): Record<string, unknown> {
   return {
     ...(input.intent ? { intent: input.intent } : {}),
     ...(input.noWebsite ? { noWebsite: true } : input.website ? { website: input.website.trim() } : {}),
+    ...(input.foundVia ? { foundVia: input.foundVia } : {}),
   };
 }
 
@@ -233,7 +238,7 @@ export async function submitLead(input: LeadInput): Promise<LeadResult> {
 
   // Lets the GA4 conversion (fired here or on /thank-you) carry the service and
   // landing page for this lead id. No personal data.
-  rememberLeadContext(docId, { service: serviceCategory, landingPage: attribution.landingPage || page, aiAssistant: attribution.aiAssistant });
+  rememberLeadContext(docId, { service: serviceCategory, landingPage: attribution.landingPage || page, aiAssistant: attribution.aiAssistant, foundVia: input.foundVia });
 
   return { ok, docId, erpLeadId, enrichToken };
 }

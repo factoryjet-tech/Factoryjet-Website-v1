@@ -18,7 +18,7 @@ export interface EnrichInput {
   timeline: string;
   budget: string;
   role: string;
-  /** "How did you find us?", one of FOUND_VIA in LeadEnrichModal, or ''. */
+  /** "How did you find us?", one of FOUND_VIA_OPTIONS in src/utils/foundVia.ts, or ''. */
   foundVia?: string;
   /** base64 file from the modal, or null */
   brief: { name: string; data: string } | null;

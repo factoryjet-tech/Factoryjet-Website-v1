@@ -128,6 +128,8 @@ test('qualifier input is cleaned: unknown intents dropped, markup stripped, neve
 });
 
 test('step 2 keeps only a listed "How did you find us?" answer', () => {
+  assert.equal(cleanEnrichInput({ foundVia: 'Perplexity' }).foundVia, 'Perplexity');
+  // A tab opened before the 9 Dec 2026 option change still keeps its answer.
   assert.equal(cleanEnrichInput({ foundVia: 'ChatGPT or another AI assistant' }).foundVia, 'ChatGPT or another AI assistant');
   assert.equal(cleanEnrichInput({ foundVia: '<script>' }).foundVia, '');
 });

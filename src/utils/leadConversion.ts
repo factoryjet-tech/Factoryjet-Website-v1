@@ -39,6 +39,8 @@ export interface LeadContext {
   service?: string;
   landingPage?: string;
   aiAssistant?: string;
+  /** "How did you find us?": a fixed option from src/utils/foundVia.ts, never free text. */
+  foundVia?: string;
 }
 
 const CTX_PREFIX = 'fj_lead_ctx_';
@@ -54,6 +56,7 @@ export function rememberLeadContext(lid: string, ctx: LeadContext, storage: Pick
       service: (ctx.service || '').slice(0, 60),
       landingPage: (ctx.landingPage || '').slice(0, 200),
       aiAssistant: (ctx.aiAssistant || '').slice(0, 20),
+      ...(ctx.foundVia ? { foundVia: ctx.foundVia.slice(0, 40) } : {}),
     }));
   } catch {
     /* storage blocked: the conversion still fires, just without these params */
@@ -80,7 +83,7 @@ export function fireLeadConversion({ lid, region, source }: LeadConversion, deps
   } catch {
     /* storage blocked: count it, /thank-you's counted=1 prevents a second count */
   }
-  // service / landing_page / ai_assistant ride along only when submitLead saved
+  // service / landing_page / ai_assistant / found_via ride along only when submitLead saved
   // them for this lid. GTM must map these dataLayer keys onto generate_lead.
   const ctx = readLeadContext(lid, storage);
   push({
@@ -91,6 +94,7 @@ export function fireLeadConversion({ lid, region, source }: LeadConversion, deps
     ...(ctx.service ? { service: ctx.service } : {}),
     ...(ctx.landingPage ? { landing_page: ctx.landingPage } : {}),
     ...(ctx.aiAssistant ? { ai_assistant: ctx.aiAssistant } : {}),
+    ...(ctx.foundVia ? { found_via: ctx.foundVia } : {}),
   });
   try {
     if (storage) storage.setItem(key, '1');

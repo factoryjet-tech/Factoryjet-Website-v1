@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { X, Calendar, Clock, CheckCircle, Loader2, ChevronLeft, ChevronRight } from 'lucide-react';
 import { trackModalOpen, trackModalClose, trackFormSubmit, trackFormSuccess, trackFormError } from '../utils/gtm';
 import { markLeadSubmitted, submitLead } from '../utils/submitLead';
+import FoundViaSelect from '@/components/lead/FoundViaSelect';
 
 interface ScheduleCallModalProps {
   isOpen: boolean;
@@ -50,6 +51,7 @@ const ScheduleCallModal: React.FC<ScheduleCallModalProps> = ({
     selectedDate: '',
     selectedTime: '',
   });
+  const [foundVia, setFoundVia] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -140,6 +142,7 @@ const ScheduleCallModal: React.FC<ScheduleCallModalProps> = ({
         message: `Requested call: ${formData.selectedDate} at ${formData.selectedTime} (${city})`,
         region: 'in',
         source: 'schedule_call_modal',
+        foundVia,
         collection: 'location_leads',
       });
 
@@ -170,6 +173,7 @@ const ScheduleCallModal: React.FC<ScheduleCallModalProps> = ({
       setStep(1);
       setIsSuccess(false);
       setError(null);
+      setFoundVia('');
       setFormData({
         name: '',
         phone: '',
@@ -425,6 +429,12 @@ const ScheduleCallModal: React.FC<ScheduleCallModalProps> = ({
                       className="w-full px-4 py-2.5 border border-slate-300 rounded-lg focus:ring-2 focus:ring-jet-blue focus:border-jet-blue outline-none transition-all"
                     />
                   </div>
+
+                  <FoundViaSelect
+                    id="schedule-call-found-via" value={foundVia} onChange={setFoundVia}
+                    labelClassName="block text-sm font-medium text-slate-700 mb-1"
+                    selectClassName="w-full px-4 py-2.5 border border-slate-300 rounded-lg bg-white focus:ring-2 focus:ring-jet-blue focus:border-jet-blue outline-none transition-all"
+                  />
 
                   {error && (
                     <div className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-lg text-sm">
