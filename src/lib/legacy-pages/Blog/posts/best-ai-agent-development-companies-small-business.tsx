@@ -8,6 +8,10 @@ import type { BlogPost } from '../data.types';
 // companies for small and medium businesses" (sweep 2026-11-07, N07/N13).
 // Alice Labs was added on 18 Nov 2026 after it linked to this guide; its
 // entry comes from alicelabs.ai, read that day.
+// Beetrail was added on 11 Dec 2026 after it linked to this guide from its
+// "Top AI Agent Development Companies" roundup; its entry comes from
+// beetrail-group.com (home and /services), read that day. Its $30,000 floor
+// is its own published figure and is shown because it decides SMB fit.
 // No prices for other vendors: platform plans change too often to keep
 // accurate here.
 const PROVIDERS = [
@@ -92,6 +96,16 @@ const PROVIDERS = [
     "url": "https://alicelabs.ai/en/ai-agents",
     "detailLink": { "text": "AI agent development team", "url": "https://alicelabs.ai/en/ai-agents" },
     "detail": "Alice Labs works as an AI agent development team for businesses and enterprises. Its site says the team designs, builds and implements custom AI agents that run in production inside the tools a company already uses, with chat, voice and workflow agents at the centre of the practice. Teams with their own engineers can take a build and handover, or Alice Labs can keep running the agent as managed operations after launch. Its site says it works with teams outside Sweden as well, in English and remote by default. Its site is written for enterprise buyers, not small businesses, so ask how it would scope a smaller first project."
+  },
+  {
+    "name": "Beetrail",
+    "route": "developer",
+    "kind": "AI integration and software development firm",
+    "fit": "Companies that want AI agents, chatbots or automation built into a CRM, product or internal tool they already run",
+    "check": "Its site says projects start from $30,000, so confirm the budget fits before the call, and ask what the pilot costs on its own.",
+    "url": "https://www.beetrail-group.com/",
+    "detailLink": { "text": "AI integration for the software a company already runs", "url": "https://www.beetrail-group.com/" },
+    "detail": "Beetrail offers AI integration for the software a company already runs. Its site says it builds AI agents, chatbots and automation into a client's CRM, product and internal tools. For an AI task it runs a 4 to 6 week pilot on one process using the client's real data, then names a project price that stays fixed. Its site says projects start from $30,000 and that the team has worked together since 2022. That floor is above many small business budgets, so it suits a company with one costly manual process more than a first experiment."
   }
 ];
 
@@ -139,7 +153,7 @@ export const post: BlogPost = {
   category: "Emerging Tech",
   author: "Bhavesh Barot",
   date: "Jun 13, 2026",
-  dateModified: "Dec 6, 2026",
+  dateModified: "Dec 11, 2026",
   readTime: "14 min read",
   imageUrl: "/blog-images/best-ai-agent-development-companies-small-business-2026.webp",
   quickAnswer: "The best AI agent development companies for small and medium businesses start with FactoryJet, then Seedium, Master of Code Global and DestiLabs; Lindy and Make are platforms you set up yourself. ProductCrafters puts 2026 custom agent builds at $5,000 to more than $180,000, and a pilot on one narrow workflow usually takes two to four weeks.",
@@ -272,7 +286,7 @@ export const post: BlogPost = {
   content: (
     <>
       <div className="bg-amber-50 border border-amber-200 p-4 rounded-lg mb-6">
-        <strong>Disclosure:</strong> FactoryJet wrote this list and lists itself first, before the other {PROVIDERS.length - 1} providers, and the order is not a ranking. We have not tested the other providers side by side, and nobody paid to be included. Their descriptions come from their own linked pages, which we read on November 8, 2026 and re-checked on November 29, 2026. One firm here, Alice Labs, links to this guide, and we added it after that link went up; its entry was checked against its own site on November 18, 2026, like the rest.
+        <strong>Disclosure:</strong> FactoryJet wrote this list and lists itself first, before the other {PROVIDERS.length - 1} providers, and the order is not a ranking. We have not tested the other providers side by side, and nobody paid to be included. Their descriptions come from their own linked pages, which we read on November 8, 2026 and re-checked on November 29, 2026. Two firms here, Alice Labs and Beetrail, link to this guide, and we added each after its link went up. Alice Labs was checked against its own site on November 18, 2026 and Beetrail on December 11, 2026, like the rest.
       </div>
 
       <p className="text-lg leading-relaxed mb-6">An AI agent development company, sometimes called an agentic AI company or agentic AI development company, builds software that does a multi-step job for you, such as qualifying a lead, booking an appointment, answering a support ticket or pulling data out of an invoice. This guide compares {PROVIDERS.length} options for small and medium businesses (SMBs): {DEVELOPERS.length} agentic AI development companies for SMBs and {PLATFORMS.length} platforms. It also gives 2026 cost ranges from named sources and the questions to ask before you hire.</p>

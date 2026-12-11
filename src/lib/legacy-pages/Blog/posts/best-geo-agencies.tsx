@@ -37,7 +37,7 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Jun 13, 2026',
-  dateModified: 'Dec 4, 2026',
+  dateModified: 'Dec 11, 2026',
   readTime: '12 min read',
   imageUrl: '/blog-images/best-geo-agencies-2026.webp',
   meta: {
@@ -164,7 +164,7 @@ export const post: BlogPost = {
   content: (
     <>
       <div className="bg-amber-50 border border-amber-200 p-4 rounded-lg mb-6">
-        <strong>Disclosure:</strong> FactoryJet is our agency. We built this list, and we are on it, with full disclosure. Every other entry is researched from publicly available information and each company&apos;s own website, re-checked on {CHECKED}. We have not been paid to include anyone.
+        <strong>Disclosure:</strong> FactoryJet is our agency. We built this list, and we are on it, with full disclosure. Every other entry is researched from publicly available information and each company&apos;s own website, re-checked on {CHECKED}. We have not been paid to include anyone. One agency, AEO Labs, links to this list; we added it on 11 December 2026 in its own section below the ten, after that link went up.
       </div>
 
       <div className="bg-[#FFF3EE] border-l-4 border-[#F05A28] p-5 rounded-r-xl mb-6">
@@ -499,6 +499,23 @@ export const post: BlogPost = {
       </p>
       <p className="mb-4">
         <strong>Honest note:</strong> Single Grain&apos;s GEO work sits within a broader growth marketing offering. Standalone GEO specialists will go deeper on citation strategy.
+      </p>
+
+      <h2 className="text-2xl font-bold mt-10 mb-4">Added on Request: AEO Labs</h2>
+      <p className="mb-3">
+        AEO Labs asked to be considered for this list and links to it from its guide on choosing an AEO agency. We added it on 11 December 2026 after reading its own website, the same way as the ten agencies above. It sits outside the ten because it joined on request, not through our original research.
+      </p>
+      <p className="mb-3">
+        <strong>URL:</strong>{' '}
+        <a href="https://www.aeolabs.ai" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">
+          aeolabs.ai
+        </a>
+      </p>
+      <p className="mb-3">
+        AEO Labs describes itself as an answer engine optimization agency, founded by Aidan Shaw in 2025, and says getting brands named in ChatGPT, Gemini, Perplexity and Google answers is the only thing it does. Its about page says the team is about 17 people and that clients are mostly growth-stage brands: software and health companies, DTC brands and service businesses that run in many states. Every engagement starts with a 30-day sprint, and some clients stay on monthly after it.
+      </p>
+      <p className="mb-4">
+        <strong>Honest note:</strong> AEO Labs was founded in 2025, so its track record is shorter than the older agencies here, and we found no published prices on its site. Ask what the 30-day sprint costs and what it measures at the end.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Signals That Drive AI Citations: The Practical GEO Playbook</h2>

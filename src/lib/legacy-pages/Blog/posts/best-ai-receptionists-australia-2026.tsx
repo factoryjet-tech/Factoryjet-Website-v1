@@ -18,6 +18,9 @@ const IMG = '/blog-images/best-ai-receptionists-australia-2026';
 //    21 Oct 2026 (URL in `source`), except Tradies Line AI, added on request and read on its own
 //    site on 16 Nov 2026 (home, /pricing, /about, /faq, /invoicing, /integrations/servicem8 and
 //    /integrations/xero). No third-party review site was used for any fact.
+//    ByteVoice was added on request on 11 Dec 2026, after it linked to this page (its /compare
+//    page, sources section). It sits in its own section outside PRODUCTS so the hardcoded "14"
+//    counts stay true. Facts read on bytevoice.com.au (home page, pricing block) on 11 Dec 2026.
 // 4. No scores, no stars, no ranking. The order groups products by buyer type and is NOT a ranking.
 // 5. Prices are each product's own published list prices, copied exactly with their GST wording.
 //    They are NOT FactoryJet prices. FactoryJet's own prices are never published (rule, 30 Sep 2026),
@@ -359,7 +362,7 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 22, 2026',
-  dateModified: 'Nov 18, 2026',
+  dateModified: 'Dec 11, 2026',
   readTime: '18 min read',
   imageUrl: `${IMG}-hero.webp`,
   imageFit: 'contain',
@@ -394,7 +397,7 @@ export const post: BlogPost = {
                 'AI receptionists sold in Australia compared, from A$20 a month + GST: ServiceM8 and Cliniko connections, where call data is kept, and who each suits.',
               inLanguage: 'en-AU',
               datePublished: '2026-10-22',
-              dateModified: '2026-11-18',
+              dateModified: '2026-12-11',
               isPartOf: { '@type': 'WebSite', '@id': 'https://factoryjet.com/#website', url: 'https://factoryjet.com' },
               publisher: { '@id': 'https://factoryjet.com/#organization' },
               about: { '@type': 'Thing', name: 'AI receptionist software in Australia' },
@@ -426,7 +429,7 @@ export const post: BlogPost = {
           The best AI receptionist in Australia is the one that books into the software you already use. For trades on ServiceM8 or Simpro, start with Sophiie, then Johnni, Nexwin and AIssie. For allied health on Cliniko or Nookal, Lyngo and MayaAI. For GP practices on Best Practice, MayaAI and HealthEngine Helen. If your data must stay onshore, AiDial. If you want it set up and run for you, Valory.
         </p>
         <p className="text-gray-800 leading-relaxed">
-          We read each product&rsquo;s own website on 21 October 2026 (Tradies Line AI on 16 November 2026) and copied its list prices exactly. Nobody paid to be listed. One product here, Tradies Line AI, links to this page, and we added it after that link went up; its entry was checked against its own site like the rest. The order is not a ranking. FactoryJet builds custom receptionists. It wrote this list and lists itself first, labelled.
+          We read each product&rsquo;s own website on 21 October 2026 (Tradies Line AI on 16 November 2026) and copied its list prices exactly. Nobody paid to be listed. One product here, Tradies Line AI, links to this page, and we added it after that link went up; its entry was checked against its own site like the rest. ByteVoice also links to this page, and we added it on 11 December 2026 in its own section below the 14. The order is not a ranking. FactoryJet builds custom receptionists. It wrote this list and lists itself first, labelled.
         </p>
       </div>
 
@@ -533,6 +536,29 @@ export const post: BlogPost = {
           )}
         </section>
       ))}
+
+      <h2 className="text-2xl font-bold mt-10 mb-4">Added on request after the check: ByteVoice</h2>
+      <p className="mb-4">
+        ByteVoice asked to be considered after this list was built, and it now links to this page. We read its own website on 11 December 2026 and it meets the same two rules as the 14 products above: you can buy it today, and its site shows an Australian company. It sits here, outside the 14, so the counts and tables on this page still describe the products we read in October and November.
+      </p>
+      <div className="mb-8 border-l-4 border-[#B23E13] pl-4">
+        <h3 className="text-xl font-bold mb-2">
+          <a href="https://bytevoice.com.au/" className="text-[#B23E13] underline" rel="noopener" target="_blank">ByteVoice</a>
+        </h3>
+        <p className="text-sm text-gray-600 mb-3">A product of StrategyByte Pty Ltd, Level 15, 60 Station Street East, Parramatta NSW 2150. Off-the-shelf AI receptionist.</p>
+        <p className="mb-3">
+          ByteVoice calls itself the AI phone receptionist for Australian practices. Its site says the agent answers every call, books or confirms appointments, texts a confirmation and hands urgent callers to your team. The pages we read name dental, GP, allied health, law, accounting and real estate practices, with restaurants and salons listed too.
+        </p>
+        <ul className="list-disc pl-6 mb-3 space-y-1">
+          <li><strong>Best for:</strong> Health and professional practices that want a booking line answered after hours.</li>
+          <li><strong>Published prices (excl. GST):</strong> Starter A$149 a month with 250 minutes, Standard A$550 a month with 1,000 minutes and a free first month, Pro A$999 a month with 2,000 minutes, Enterprise on request. Extra minutes cost A$0.70, A$0.67 and A$0.62 on the three priced plans. Monthly plans cancel any time, and yearly billing saves 20%.</li>
+          <li><strong>Where data sits:</strong> Its site says call recordings, transcripts and caller details are stored in Australia on Standard and above, and that some processing, such as speech recognition, may happen outside Australia depending on the set-up.</li>
+          <li><strong>Worth asking them:</strong> Which practice software it connects to on the plan you are pricing, and where calls are processed on Starter.</li>
+        </ul>
+        <p className="text-sm text-gray-600">
+          Source: <a href="https://bytevoice.com.au/" className="text-[#B23E13] underline" rel="noopener" target="_blank">bytevoice.com.au</a>, read 11 December 2026. These are ByteVoice&rsquo;s own list prices, not FactoryJet prices.
+        </p>
+      </div>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Five more we checked, and why they are not profiled</h2>
       <ul className="list-disc pl-6 mb-6 space-y-2">
@@ -698,7 +724,7 @@ export const post: BlogPost = {
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Where FactoryJet fits</h2>
       <p className="mb-4">
-        We are FactoryJet. We have served 500+ businesses since 2014, most of that time building online stores and the operations behind them.<ClutchRatingLink prefix=" " />. We design, build, integrate and support custom AI receptionists and AI agents, and you own everything we build. Bhavesh, our founder, reads every request.
+        We are FactoryJet. We have served 500+ businesses since 2014, most of that time building online stores and the operations behind them.<ClutchRatingLink prefix=" " />. We design, build, integrate and support custom AI receptionists and AI agents, and you own everything we build. A solutions lead reads every request.
       </p>
       <p className="mb-4">
         How we work: we show working software on your own call types before you sign. Each phase has a fixed price, quoted in writing. Changes are quoted and approved per request, with no monthly minimum. The AI and hosting can run in your own accounts at cost.
