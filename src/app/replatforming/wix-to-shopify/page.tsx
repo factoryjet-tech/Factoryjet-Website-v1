@@ -76,13 +76,13 @@ const FAQ_ITEMS = [
     category: 'wix-move-planning',
     question: 'How do I migrate from Wix to Shopify?',
     answer:
-      'Export the physical products from Wix. Shopify’s Store Migration app accepts that CSV as it is. To use Products > Import instead, convert the file to Shopify’s product CSV format first. Move customers and order history next, by CSV or a migration app. Rebuild blog posts and reviews, because Wix does not export them. Then set up shipping, taxes and payments, place test orders, add a 301 redirect for every old Wix URL and connect your domain. Shopify’s own Wix guide lists 19 steps in roughly that order.',
+      'Export the physical products from Wix. Shopify’s Store Migration app accepts that CSV as it is. To use Products > Import instead, convert the file to Shopify’s product CSV format first. Use the customer CSV to bring over contacts. For historical orders, import the Wix order export through a separate third-party migration app. Rebuild blog posts and reviews, because Wix does not export them. Then set up shipping, taxes and payments, place test orders, add a 301 redirect for every old Wix URL and connect your domain. Shopify’s own Wix guide lists 19 steps in roughly that order.',
   },
   {
     category: 'wix-move-planning',
     question: 'Can you transfer a whole Wix website to Shopify?',
     answer:
-      'Only part of it moves as data. Products, customers and orders come out of Wix as CSV files and go into Shopify. The Wix design does not: Shopify runs its own themes, so the look is rebuilt in a Shopify theme. Wix blog posts have no export, and Shopify’s guide says Wix reviews cannot be exported either. So a Wix transfer means files for the store data, a rebuild for design and content, and redirects for the URLs.',
+      'Only part of it moves as data. The product and customer CSVs work with Shopify’s Store Migration app. Historical orders need a separate migration app. The Wix design does not: Shopify runs its own themes, so the look is rebuilt in a Shopify theme. Wix blog posts have no export, and Shopify’s guide says Wix reviews cannot be exported either. So a Wix transfer means files for the store data, a rebuild for design and content, and redirects for the URLs.',
   },
   {
     category: 'wix-move-planning',
@@ -499,7 +499,7 @@ export default function WixToShopifyPage() {
                 </h1>
 
                 <p className="pp-lead" style={{ color: '#494852', maxWidth: '52ch', margin: '0 0 28px', fontSize: 'clamp(16px, 1.8vw, 18.5px)', lineHeight: 1.6 }}>
-                  To migrate from Wix to Shopify, export products from the Wix Product tab as a CSV (up to 5,000 rows per file), import them in Shopify, then move customers and orders by CSV or app. Wix cannot export blog posts or reviews, so those are rebuilt. Finish by giving every /product-page/ and /post/ URL its own 301 redirect.
+                  Export physical products from Wix in batches of up to 5,000 rows. Shopify’s Store Migration app accepts the product and customer CSVs. To bring over historical orders, use a separate migration app. Wix cannot export blog posts or reviews, so those are rebuilt. Finish by giving every /product-page/ and /post/ URL its own 301 redirect.
                 </p>
 
                 <div className="rv-actions">
@@ -744,7 +744,7 @@ export default function WixToShopifyPage() {
                   <tr>
                     <td className="name" style={{ fontWeight: 700, color: '#141414' }}>Customers</td>
                     <td>WixCustomerDownload.csv</td>
-                    <td style={{ color: '#047857', fontWeight: 600 }}>Upload the original file to Store Migration. For a direct import through Customers, change the headings to match Shopify’s customer template. Check consent after import. Passwords do not transfer.</td>
+                    <td style={{ color: '#047857', fontWeight: 600 }}>Upload the original file to Store Migration. For a direct CSV import, map the first email, phone and address for each contact to Shopify’s columns. Enter the ISO country code for the default address. Check consent after import. Passwords do not transfer.</td>
                     <td><a href={SRC.shopifyWix.url} target="_blank" rel="noopener noreferrer" style={EXT_LINK}>{SRC.shopifyWix.label}</a>; <a href={SRC.shopifyCustomers.url} target="_blank" rel="noopener noreferrer" style={EXT_LINK}>{SRC.shopifyCustomers.label}</a></td>
                   </tr>
                   <tr>
