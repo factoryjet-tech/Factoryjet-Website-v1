@@ -968,7 +968,7 @@ export default function TampaSeoPage() {
             </div>
 
             <p style={{ marginTop: '28px', fontSize: '13.5px', color: '#8E8E9F' }}>
-              Related services: <Link href="/services/ecommerce-development" style={{ color: '#FF5622', textDecoration: 'underline' }}>ecommerce development</Link>, <Link href="/tampa/web-design" style={{ color: '#FF5622', textDecoration: 'underline' }}>Tampa web design</Link>, <Link href="/services/local-seo" style={{ color: '#FF5622', textDecoration: 'underline' }}>Local SEO services</Link>, and <Link href="/services/seo-audit" style={{ color: '#FF5622', textDecoration: 'underline' }}>technical SEO audits</Link>.
+              Related services: <Link href="/tampa/ecommerce-development" style={{ color: '#FF5622', textDecoration: 'underline' }}>Tampa ecommerce development</Link>, <Link href="/tampa/web-design" style={{ color: '#FF5622', textDecoration: 'underline' }}>Tampa web design</Link>, <Link href="/services/local-seo" style={{ color: '#FF5622', textDecoration: 'underline' }}>Local SEO services</Link>, and <Link href="/services/seo-audit" style={{ color: '#FF5622', textDecoration: 'underline' }}>technical SEO audits</Link>.
             </p>
           </div>
         </section>

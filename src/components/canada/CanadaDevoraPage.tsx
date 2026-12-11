@@ -1,3 +1,4 @@
+import { factoryJetAuthor, sectionArticle, SectionByline } from '@/components/SectionArticle';
 import type { Metadata } from 'next';
 import { Fragment, type ReactNode } from 'react';
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
@@ -57,8 +58,21 @@ export default function CanadaDevoraPage({ page }: { page: CanadaPage }) {
   const visual = canadaVisual(page);
   const shortName = page.title.split(' | ')[0];
   const crumbs = [{ name: 'FactoryJet', item: 'https://factoryjet.com' }, { name: 'Canada', item: 'https://factoryjet.com/ca' }, { name: shortName, item: `https://factoryjet.com${page.slug}` }];
+  const pageUrl = `https://factoryjet.com${page.slug}`;
+  const guide = page.sectionArticle && sectionArticle({
+    pageId: `${pageUrl}#webpage`,
+    url: `${pageUrl}#${page.sectionArticle.sectionId}`,
+    headline: page.sectionArticle.headline,
+    author: factoryJetAuthor,
+    datePublished: page.sectionArticle.datePublished,
+  });
   const schema = [
-    { '@context': 'https://schema.org', '@type': page.article ? 'BlogPosting' : 'Service', name: page.heading, ...(page.article ? { headline: page.heading, datePublished: page.datePublished, image: `https://factoryjet.com${visual.src}`, author: { '@type': 'Person', name: 'Bhavesh Barot', url: 'https://factoryjet.com/author/bhavesh-barot' }, publisher: { '@id': 'https://factoryjet.com/#organization' }, inLanguage: 'en-CA' } : { provider: { '@id': 'https://factoryjet.com/#organization' }, areaServed: { '@type': 'Country', name: 'Canada' } }), description: page.description, url: `https://factoryjet.com${page.slug}` },
+    ...(guide ? [
+      { '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${pageUrl}#webpage`, url: pageUrl, name: page.heading,
+        mainEntity: { '@id': `${pageUrl}#service` }, hasPart: { '@id': guide['@id'] } },
+      guide,
+    ] : []),
+    { '@context': 'https://schema.org', '@type': page.article ? 'BlogPosting' : 'Service', name: page.heading, ...(page.article ? { headline: page.heading, datePublished: page.datePublished, image: `https://factoryjet.com${visual.src}`, author: { '@type': 'Person', name: 'Bhavesh Barot', url: 'https://factoryjet.com/author/bhavesh-barot' }, publisher: { '@id': 'https://factoryjet.com/#organization' }, inLanguage: 'en-CA' } : { ...(guide ? { '@id': `${pageUrl}#service` } : {}), provider: { '@id': 'https://factoryjet.com/#organization' }, areaServed: { '@type': 'Country', name: 'Canada' } }), description: page.description, url: `https://factoryjet.com${page.slug}` },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs.map((crumb, index) => ({ '@type': 'ListItem', position: index + 1, ...crumb })) },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: page.faqs.map(faq => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.plainAnswer } })) },
   ];
@@ -85,7 +99,7 @@ export default function CanadaDevoraPage({ page }: { page: CanadaPage }) {
       <div id="page-content">
         {page.sections.map((section, index) => <section className={`cd-section ${index % 3 === 1 ? 'cd-tint' : ''}`} id={section.id} key={section.id} aria-labelledby={`${rootId}-${section.id}`}>
           <div className="cd-wrap cd-pair">
-            <div className="cd-aside"><div className="cd-sticky"><p className="cd-eyebrow">{String(index + 1).padStart(2, '0')} / {page.article ? 'Buying decisions' : 'The work, explained'}</p><h2 id={`${rootId}-${section.id}`} data-mask-heading>{section.title}</h2><a className="cd-text-link" href="#project-brief">Discuss your project <ArrowUpRight size={17} aria-hidden="true" /></a></div></div>
+            <div className="cd-aside"><div className="cd-sticky"><p className="cd-eyebrow">{String(index + 1).padStart(2, '0')} / {page.article ? 'Buying decisions' : 'The work, explained'}</p><h2 id={`${rootId}-${section.id}`} data-mask-heading>{section.title}</h2>{guide && section.id === page.sectionArticle?.sectionId && <SectionByline article={guide} />}<a className="cd-text-link" href="#project-brief">Discuss your project <ArrowUpRight size={17} aria-hidden="true" /></a></div></div>
             <div className="cd-body" data-card-reveal><Blocks blocks={section.blocks} groupCards={!page.article && index === 1} context={section.title} /></div>
           </div>
         </section>)}
