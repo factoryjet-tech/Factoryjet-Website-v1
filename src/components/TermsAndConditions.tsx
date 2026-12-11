@@ -149,7 +149,7 @@ export default function TermsAndConditions() {
       id: 13,
       number: '13',
       title: 'Refund & Cancellation Policy',
-      content: 'All cancellations, refunds, and financial adjustments are governed strictly by our dedicated Cancellation and Refund Policy, incorporated by reference into these Terms.',
+      content: 'We agree refund terms separately with each customer. The refund terms in your signed project agreement govern your project advance. Our Cancellation and Refund Policy explains how to request a refund and how we process it.',
     },
     {
       id: 14,
@@ -191,7 +191,7 @@ export default function TermsAndConditions() {
               Legal Agreement
             </span>
             <span className="text-xs text-gray-500 font-medium">
-              Last Updated: August 31, 2026
+              Last updated December 11, 2026
             </span>
           </div>
           <h1 className="text-3xl md:text-5xl font-display font-bold text-gray-900 tracking-tight mb-4">

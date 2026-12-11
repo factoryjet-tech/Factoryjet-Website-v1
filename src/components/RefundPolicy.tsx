@@ -48,7 +48,7 @@ export default function RefundPolicy() {
         'Annual Maintenance Contracts (AMC), server infrastructure management, and technical support retainers',
         'Software-as-a-Service (SaaS) subscriptions, proprietary software tools, and digital platforms',
       ],
-      note: 'Due to the customized, intellectual-property-intensive, and resource-dedicated nature of professional technology services, resource allocation and infrastructure provisioning commence immediately upon contract execution and advance invoice settlement.',
+      note: 'We sign a separate agreement with each customer. Your signed project agreement sets the refund terms for your project.',
     },
     {
       id: 'cancellation-framework',
@@ -110,9 +110,9 @@ export default function RefundPolicy() {
           content: 'For all bespoke design projects, web development sprints, Shopify/e-commerce store builds, ERP/SaaS implementations, and AI agent engineering:',
           list: [
             'Cancellation requires a mandatory 90 days prior written notice submitted in writing to connect@factoryjet.com.',
-            'The 90-day notice window ensures orderly code documentation, repository handoff, environment decommissioning, and resource reallocation.',
+            'For an advance refund, we check whether design or development had started when we received your written cancellation notice.',
             'The customer is strictly and legally obligated to pay for all design assets, wireframes, architectural blueprints, code modules, database structures, and sprint milestones completed or in progress up to the conclusion of the 90-day notice window.',
-            'All advance payments and milestone disbursements allocated to started or delivered phases are non-refundable under Section 74 of the Indian Contract Act, 1872.',
+            'If design or development has started, your signed project agreement determines how we settle your advance and any milestone payments.',
             'Upon full financial settlement of all pending invoices and accrued expenses, FactoryJet will deliver the completed source code and digital assets up to the approved milestone.',
           ],
         },
@@ -126,15 +126,15 @@ export default function RefundPolicy() {
       list: [
         'All project kickoff deposits and milestone disbursements represent advance commitments for dedicated engineering capacity, software licenses, and cloud staging infrastructure.',
         'Engineering and architectural work begins only upon verified receipt of the stipulated advance payment.',
-        'Advance payments are non-refundable once project kickoff, sprint planning, or UI/UX prototyping has commenced.',
+        'We refund your advance if your signed project agreement provides for a refund and you cancel before we start any design or development work.',
         'For milestone-based contracts, payment approval for any completed milestone constitutes final client acceptance of that milestone deliverable.',
       ],
     },
     {
       id: 'non-refundable-expenses',
       number: '05',
-      title: 'Non-Refundable Third-Party Costs & Disbursements',
-      content: 'In delivering end-to-end technology solutions, FactoryJet frequently procures specialized third-party licenses, cloud services, and digital assets on the client\'s behalf. The following expenses are strictly non-refundable under all circumstances:',
+      title: 'Third-Party Costs',
+      content: 'In delivering end-to-end technology solutions, FactoryJet frequently procures specialized third-party licenses, cloud services, and digital assets on the client\'s behalf. These are costs we pay to vendors on your behalf. Your project agreement determines whether any of them can be deducted from an advance refund.',
       list: [
         'Domain name registrations, transfers, DNS management fees, and premium SSL certificates',
         'Third-party cloud infrastructure and server hosting fees (Cloudflare, AWS, Google Cloud, Vercel, DigitalOcean)',
@@ -149,20 +149,21 @@ export default function RefundPolicy() {
       id: 'refund-eligibility',
       number: '06',
       title: 'Refund Eligibility & Exceptional Circumstances',
-      content: 'Refunds are granted strictly under exceptional circumstances evaluated on a case-by-case basis by FactoryJet management:',
+      content: 'For a project advance, the refund terms in your signed project agreement apply. We also review billing errors and missed start dates as described below.',
       subsections: [
         {
           title: 'Eligible Circumstances',
           list: [
-            'Mutual written agreement for project termination executed before any design, development, or discovery work has commenced. In such instances, payments may be refunded after deducting a 10% administrative and payment gateway processing fee.',
+            'If you cancel before design or development begins, we refund the advance when your signed project agreement provides for it. Send your request to connect@factoryjet.com and identify the project.',
             'Accidental duplicate transaction or verified billing error caused by technical gateway failure.',
             'Inability of FactoryJet to initiate agreed project services within 30 days of the contractual start date due entirely to internal operational constraints.',
           ],
         },
         {
-          title: 'Ineligible Circumstances (No Refunds)',
+          title: 'Other cancellation requests',
+          content: 'The circumstances below do not by themselves qualify for a refund. Any refund due under your signed project agreement still applies.',
           list: [
-            'Client change of mind, internal business restructuring, market pivots, or budget reallocation after project kickoff.',
+            'A change of plan, budget or business priorities after design or development has started.',
             'Delays or failure to launch caused by client inaction, including delayed feedback, failure to provide content/assets, or lack of third-party API credentials.',
             'Subjective dissatisfaction with aesthetic choices where deliverables strictly comply with the approved design system, wireframes, and project brief.',
             'Unrealistic commercial outcome expectations, including third-party search engine algorithm changes, organic traffic variations, or commercial sales volumes.',
@@ -179,8 +180,8 @@ export default function RefundPolicy() {
       list: [
         'Refunds will be processed within 7 to 10 working days from the date of formal written approval.',
         'Refunds will be credited exclusively to the original payment source (bank account, debit/credit card, UPI, or international wire transfer) used during the transaction.',
-        'For international remittances, bank intermediary charges, currency conversion differences, and wire fees will be deducted from the net refundable sum.',
-        'Under Indian Goods and Services Tax (GST) regulations, an official Credit Note will be generated and issued in compliance with Rule 54 of the CGST Rules, 2017, adjusting the corresponding tax liability.',
+        'For international advance payments, your project agreement determines how any bank fees or currency conversion differences affect the refund.',
+        'We issue a GST credit note where applicable.',
       ],
       note: 'Processing timelines of beneficiary banking institutions or card issuers are beyond FactoryJet\'s direct control.',
     },
@@ -212,7 +213,7 @@ export default function RefundPolicy() {
         'Abusive, threatening, defamatory, or unlawful conduct directed at FactoryJet personnel or contractors.',
         'Client requests that require violating applicable laws, data protection regulations, or third-party platform policies.',
       ],
-      note: 'In the event of termination for cause, all accrued fees for completed milestones and logged engineering hours remain immediately payable, and advance deposits are non-refundable.',
+      note: 'In the event of termination for cause, accrued fees for completed milestones and logged engineering hours remain payable. We settle the advance according to the refund terms in your signed project agreement.',
     },
     {
       id: 'ip-rights',
@@ -255,7 +256,7 @@ export default function RefundPolicy() {
       subsections: [
         {
           title: 'Grievance Officer Contact Details',
-          content: `Name: Grievance Redressal Officer
+          content: `Name: Bhavesh Barot
 Company: FactoryJet Private Limited
 CIN: U74999KA2020PTC140850
 Email: connect@factoryjet.com
@@ -290,7 +291,7 @@ Website: https://factoryjet.com`,
               Legal & Commercial Terms
             </span>
             <span className="text-xs text-gray-500 font-medium">
-              Last Updated: August 31, 2026
+              Last updated December 11, 2026
             </span>
           </div>
           <h1 className="text-3xl md:text-5xl font-display font-bold text-gray-900 tracking-tight mb-4">
@@ -353,7 +354,7 @@ Website: https://factoryjet.com`,
                 </h2>
               </div>
               <p className="text-sm text-gray-600 leading-relaxed mb-3">
-                Requires <strong>90 days written notice</strong>. Customer pays for all work, code, and milestones completed or in progress up to the end of the notice period.
+                Requires <strong>90 days written notice</strong>. Your signed project agreement sets the refund terms for your advance. See section 4 for cancellations before design or development starts.
               </p>
               <span className="inline-block text-xs font-semibold text-[#B23E13] bg-[#F05A28]/5 px-2.5 py-1 rounded">
                 90 Days Notice + Work Completed
