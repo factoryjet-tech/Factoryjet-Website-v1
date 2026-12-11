@@ -203,7 +203,7 @@ const jsonLd = {
 export const metadata: Metadata = {
   title: 'SEO Consultant UK: Founder-Led SEO and AI Search | FactoryJet',
   description:
-    'A founder-led SEO consultant for UK businesses. Technical, local and ecommerce SEO plus AI answers. See typical UK SEO costs, then get a free audit and a fixed price.',
+    'Get a founder-led UK SEO audit covering technical issues, local search, ecommerce and AI answers. See typical costs before requesting a fixed price.',
   alternates: { canonical: CANONICAL, languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL } },
   openGraph: {
     title: 'SEO Consultant UK: Founder-Led SEO and AI Search | FactoryJet',

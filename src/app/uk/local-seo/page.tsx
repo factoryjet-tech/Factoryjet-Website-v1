@@ -209,7 +209,7 @@ export const metadata: Metadata = {
   // title length four characters past the 60-character bar.
   title: 'Local SEO Services UK: Google Maps, Reviews, AI | FactoryJet',
   description:
-    'Local SEO services for UK firms with a shop, office or service area. Google Business Profile, citations, reviews and AI answers. See typical UK costs, then get a free audit.',
+    'Local SEO for UK shops, offices and service-area businesses. Compare costs and request a free audit of your Google Business Profile, citations and reviews.',
   alternates: { canonical: CANONICAL, languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL } },
   openGraph: {
     title: 'Local SEO Services UK: Google Maps, Reviews, AI | FactoryJet',

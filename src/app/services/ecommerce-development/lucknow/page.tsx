@@ -500,6 +500,7 @@ export default function LucknowEcommercePage() {
           ]}
           links={[
             { label: 'Ecommerce development in India', href: '/ecommerce-development' },
+            { label: 'Digital marketing for Lucknow businesses', href: '/digital-marketing/lucknow' },
             { label: 'Shopify development company in India', href: '/shopify-development' },
             { label: 'Ecommerce website cost in India', href: '/blog/ecommerce-website-development-cost-india' },
           ]}

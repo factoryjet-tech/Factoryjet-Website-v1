@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { BlogPost, FAQItem } from '../data.types';
+import { blogDateISO } from '../dates';
 import type { RelatedService } from '../relatedLinks';
 import { ReadingProgress } from './ReadingProgress';
 import { StickyCallToAction } from './StickyCallToAction';
@@ -145,8 +146,13 @@ export const BlogPostPage: React.FC<BlogPostPageProps> = ({
             </span>
             <span className="flex items-center text-xs md:text-sm text-gray-500">
               <Calendar className="w-3 h-3 md:w-4 md:h-4 mr-1 md:mr-1.5" />
-              {post.date}
+              <time dateTime={blogDateISO(post.date)}>Published {post.date}</time>
             </span>
+            {post.dateModified && blogDateISO(post.dateModified) !== blogDateISO(post.date) && (
+              <time className="text-xs md:text-sm text-gray-500" dateTime={blogDateISO(post.dateModified)}>
+                Updated {post.dateModified}
+              </time>
+            )}
           </div>
 
           <h1

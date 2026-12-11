@@ -3,7 +3,7 @@
  *
  * Rules enforced:
  *   - Absolute URLs only.
- *   - x-default always points to the India (en-IN) URL (or US if IN doesn't exist).
+ *   - Where x-default is supplied, choose a fallback appropriate to the topic.
  *   - Only pair true equivalents. Never point a topic page at a country homepage
  *     (/uae, /uk): those homepages belong to the homepage cluster and cannot return
  *     the tag, so the pair is non-reciprocal and ignored (Ahrefs flagged 7 pages on
@@ -15,7 +15,8 @@
  *     single-country UAE alternates object, NOT joining the US-owned
  *     `ecommerceAlternates`, as more dedicated UAE service pages ship.
  *   - Pages that exist in only one country omit all other locale keys;
- *     only the existing locale + x-default are included.
+ *     India-only web-design city pages and the India SEO hub/cities intentionally
+ *     have no x-default. They target en-IN without selecting a global fallback.
  *
  * Consume via Next.js Metadata API:
  *     import { homeAlternates } from '@/data/hreflangMap'
@@ -323,7 +324,7 @@ export const digitalMarketingAlternates = {
 
 // ---------------------------------------------------------------------------
 // India-only city pages  (no US / UAE equivalents exist)
-// Per CITY PAGE RULE: only en-IN + x-default.
+// Keep these pages specific to en-IN (geo-segmentation decision, 2026-07-06).
 // ---------------------------------------------------------------------------
 
 export const webDesignCityAlternatesIN = {
@@ -669,7 +670,7 @@ export const ecommerceCityAlternatesIN: Record<string, { 'en-IN': string; 'x-def
 
 // ===========================================================================
 // SEO SERVICE PAGES (India only — no US/UAE equivalents yet)
-// Per CITY PAGE RULE: India-only pages emit only en-IN + x-default.
+// The hub and cities target en-IN only. Sub-service pages below set their own fallback.
 // ===========================================================================
 
 /** /seo hub — India only. */

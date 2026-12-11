@@ -227,12 +227,12 @@ const jsonLd = {
 export const metadata: Metadata = {
   title: 'AI SEO Agency UK: GEO and Answer Engine Optimisation | FactoryJet',
   description:
-    'A UK AI SEO and GEO agency. Answer engine optimisation services that get you named in ChatGPT, Perplexity, Gemini and Google AI Overviews, while keeping your Google rankings.',
+    'UK AI SEO and answer engine optimisation for businesses that want to appear in ChatGPT, Perplexity, Gemini and Google AI Overviews.',
   alternates: { canonical: CANONICAL, languages: aiSeoAlternates },
   openGraph: {
     title: 'AI SEO Agency UK: GEO and Answer Engine Optimisation | FactoryJet',
     description:
-      'A UK AI SEO and GEO agency. Answer engine optimisation services that get you named in ChatGPT, Perplexity, Gemini and Google AI Overviews, while keeping your Google rankings. Free AI visibility check.',
+      'UK AI SEO and answer engine optimisation for businesses that want to appear in ChatGPT, Perplexity, Gemini and Google AI Overviews. Free AI visibility check.',
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_GB',

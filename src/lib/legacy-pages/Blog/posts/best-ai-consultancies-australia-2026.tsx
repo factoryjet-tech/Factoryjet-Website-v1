@@ -454,7 +454,7 @@ export const post: BlogPost = {
   meta: {
     title: 'Best AI Consultancies in Australia 2027 by City | FactoryJet',
     description:
-      'Sixteen AI consultancies in Sydney, Melbourne and Brisbane, plus remote, grouped by the buyer each suits. Each read on its own site on 9 October or 18 November 2026.',
+      'Compare 16 AI consultancies in Australia by buyer fit, including Sydney, Melbourne, Brisbane and remote firms. Sources checked in October and November 2026.',
   },
   keyTakeaways: [
     'There is no single best AI consultancy in Australia. Sort by your city first, then by your size.',
@@ -478,7 +478,7 @@ export const post: BlogPost = {
               url: PAGE_URL,
               name: 'Best AI Consultancies in Australia (2027): Sydney, Melbourne, Brisbane and Remote',
               description:
-                'Sixteen AI consultancies in Sydney, Melbourne and Brisbane, plus remote, grouped by the buyer each suits. Each read on its own site on 9 October or 18 November 2026.',
+                'Compare 16 AI consultancies in Australia by buyer fit, including Sydney, Melbourne, Brisbane and remote firms. Sources checked in October and November 2026.',
               inLanguage: 'en-AU',
               datePublished: '2026-10-09',
               dateModified: '2026-11-18',

@@ -60,7 +60,7 @@ const READ_ON_3 = '30 November 2026';
 const TITLE = 'AI for Ecommerce UK: AI Agents for Online Stores | FactoryJet';
 const H1 = 'AI for Ecommerce: AI Agents for UK Online Stores and Marketplaces';
 const DESCRIPTION =
-  'AI for ecommerce in the UK: agents for delivery and returns questions, Amazon.co.uk and eBay listings, product copy, trade quotes and Xero. Demo on your data first.';
+  'UK ecommerce AI agents answer delivery and returns questions, draft marketplace listings and trade quotes, and work with Xero. See a demo on your data.';
 
 /* Design tokens, copied by value from ../ai-agents/ai-agents.css so inline
    styles stay on-system without CSS custom property references in this file. */

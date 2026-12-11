@@ -168,7 +168,7 @@ const AGENCY_CHECKS: string[] = [
    platform layer: collection architecture, filters, variant URLs, Liquid templates, app weight. */
 const TITLE = 'Shopify SEO Agency UK: Technical Shopify SEO Experts | FactoryJet';
 const DESCRIPTION =
-  'A UK Shopify SEO agency with in-house Liquid developers. We fix duplicate product URLs, filter pages, buried collection text and app weight, then check AI shopping answers.';
+  'UK Shopify SEO with in-house Liquid developers. We fix duplicate product URLs, filter pages and slow apps, and check where your store appears in AI answers.';
 
 export const metadata: Metadata = {
   title: TITLE,

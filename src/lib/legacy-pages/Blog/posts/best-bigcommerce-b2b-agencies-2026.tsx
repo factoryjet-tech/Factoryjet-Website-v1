@@ -5,7 +5,7 @@ const SLUG = 'best-bigcommerce-b2b-agencies-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const TITLE = 'Best BigCommerce B2B Edition Agencies (2027): 11 Compared for Distributors and Manufacturers';
 const META_DESCRIPTION =
-  'Compare 11 agencies that build on BigCommerce B2B Edition for US distributors and manufacturers. Directory tier, named B2B work, ERPs and published prices, re-checked 29 Nov 2026.';
+  'Compare 11 BigCommerce B2B agencies for US distributors and manufacturers. See named ERP projects, partner tiers and which firms publish prices.';
 const READ_DATE = '16 Nov 2026';
 // Firm facts, directory tiers, the 76-firm filter count and BigCommerce prices re-checked on this date.
 const RECHECKED = '29 Nov 2026';

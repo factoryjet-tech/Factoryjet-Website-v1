@@ -29,7 +29,7 @@ const UPDATED = "2026-11-30";
 // shared ./metadata.ts (alternates, robots, OG image) stays untouched.
 const UK_TITLE = "UK Digital Agency: Web, Shopify, AI Agents | FactoryJet";
 const UK_DESCRIPTION =
-  "FactoryJet builds websites, Shopify stores and AI agents for UK firms, and gets them found in Google and AI answers. Fixed price per scope, demo before you sign. Free audit.";
+  "Web design, Shopify stores, AI agents and search optimisation for UK firms. Get a free audit and see a working demo before you agree to a fixed price.";
 
 export function generateMetadata(): Metadata {
   return {

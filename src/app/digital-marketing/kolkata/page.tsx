@@ -1181,8 +1181,8 @@ export default function KolkataDigitalMarketingPage() {
               All of this work is done online, so we serve sweet shops in North Kolkata, wholesalers in
               Burrabazar, leather units near Bantala, IT firms in Sector V and New Town, and clinics in
               South Kolkata and Howrah the same way. If you want to{' '}
-              <a href="/seo" className="font-semibold text-[#B23E13] underline underline-offset-2">
-                get found on Google
+              <a href="/seo/kolkata" className="font-semibold text-[#B23E13] underline underline-offset-2">
+                reach buyers through Google Search in Kolkata
               </a>
               , build a{' '}
               <a href="/web-design" className="font-semibold text-[#B23E13] underline underline-offset-2">

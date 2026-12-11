@@ -56,7 +56,7 @@ const REVIEWED_ISO = '2026-11-24';
 const REVIEWED_DATE = 'November 24, 2026';
 
 export const metadata: Metadata = {
-  title: 'Electrician SEO: SEO for Electricians and Electrical Contractors | FactoryJet',
+  title: 'SEO for Electricians and Electrical Contractors | FactoryJet',
   description:
     'Electrician SEO that answers the license, permit and code questions homeowners search, and wins panel upgrades, EV chargers and commercial work.',
   keywords: [
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',
-    title: 'Electrician SEO: SEO for Electricians and Electrical Contractors | FactoryJet',
+    title: 'SEO for Electricians and Electrical Contractors | FactoryJet',
     description:
       'Search work for US electrical contractors: license and permit content, job-value page architecture, Google Business Profile, reviews and AI answer engines.',
     url: PAGE_URL,
@@ -88,7 +88,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Electrician SEO: SEO for Electricians and Electrical Contractors | FactoryJet',
+    title: 'SEO for Electricians and Electrical Contractors | FactoryJet',
     description:
       'Homeowners search permits, licenses and code before they hire an electrician. We build the pages that answer them and win the bigger jobs.',
     images: ['https://factoryjet.com/images/us/construction-ai-agents/electrical-contractor-cable-pull.webp'],

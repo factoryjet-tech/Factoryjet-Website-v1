@@ -36,7 +36,7 @@ const READ_ON_PRICES = '30 November 2026';
 const TITLE = 'Website Maintenance & Update Services UK | FactoryJet';
 const H1 = 'Website Maintenance Services for UK Online Stores';
 const DESCRIPTION =
-  'Website maintenance and update services for UK stores on WordPress, WooCommerce, Magento and custom code. UK price bands from £15 to £2,000+ a month, every update tested first.';
+  'Compare published UK website maintenance costs from £15 to over £2,000 a month. See how we test WordPress, WooCommerce, Magento and custom store updates.';
 
 /* Design tokens, copied by value from ../ai-agents/ai-agents.css so inline
    styles stay on-system without CSS custom property references in this file. */

@@ -8,7 +8,7 @@ import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 export const metadata: Metadata = {
   title: 'Contact FactoryJet | Ecommerce Development and AI Agents',
   description:
-    'Contact FactoryJet about an online store, an AI agent, a website or AI search. Send the form or book a free 30-minute call. Bhavesh replies within one business day.',
+    'Contact FactoryJet about ecommerce, websites, AI agents or AI search. Send the form or book a free 30-minute call. Bhavesh replies within one business day.',
   authors: [{ name: 'FactoryJet' }],
   robots: {
     index: true,

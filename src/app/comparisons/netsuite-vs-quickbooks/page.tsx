@@ -303,6 +303,18 @@ const WEBPAGE_SCHEMA = {
   ],
 };
 
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  '@id': `${PAGE_URL}#article`,
+  mainEntityOfPage: { '@id': WEBPAGE_SCHEMA['@id'] },
+  headline: 'NetSuite vs QuickBooks: When to Switch and What It Changes (2027)',
+  author: WEBPAGE_SCHEMA.author,
+  publisher: WEBPAGE_SCHEMA.publisher,
+  datePublished: WEBPAGE_SCHEMA.datePublished,
+  dateModified: WEBPAGE_SCHEMA.dateModified,
+};
+
 const BREADCRUMB_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
@@ -726,7 +738,7 @@ export default function NetsuiteVsQuickbooksPage() {
     <>
       <style data-nqb-styles>{platformStyles + COMPARISON_STYLES}</style>
       <script id="ns-qb-faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
-      <script id="ns-qb-webpage-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(WEBPAGE_SCHEMA) }} />
+      <script id="ns-qb-webpage-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([WEBPAGE_SCHEMA, articleSchema]) }} />
       <script id="ns-qb-breadcrumb-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
       <SiteHeader navLinks={[]} prefetchLogo={false} cta={{ label: 'Talk to the Founder', modal: true, region: 'us' }} />

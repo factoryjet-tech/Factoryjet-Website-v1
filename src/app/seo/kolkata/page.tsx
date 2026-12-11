@@ -365,7 +365,9 @@ export default function KolkataSeoPage() {
               <a href="/seo" className="font-semibold text-[#B23E13] underline underline-offset-2">
                 SEO services across India
               </a>{' '}
-              and the other cities we work in.
+              and the other cities we work in.{' '}
+              If you also run Google Ads or social campaigns, see{' '}
+              <a href="/digital-marketing/kolkata" className="font-semibold text-[#B23E13] underline underline-offset-2">digital marketing in Kolkata</a>.
             </p>
           </div>
         </section>

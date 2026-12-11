@@ -500,6 +500,7 @@ export default function KochiEcommercePage() {
           ]}
           links={[
             { label: 'Ecommerce development in India', href: '/ecommerce-development' },
+            { label: 'Ecommerce development for UAE stores', href: '/uae/ecommerce-development' },
             { label: 'Shopify development company in India', href: '/shopify-development' },
             { label: 'Ecommerce website cost in India', href: '/blog/ecommerce-website-development-cost-india' },
           ]}

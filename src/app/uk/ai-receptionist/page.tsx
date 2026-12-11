@@ -12,7 +12,7 @@ const UPDATED = '2026-11-30';
 const TITLE = 'AI Receptionist UK | 24/7 AI Phone Answering | FactoryJet';
 const H1 = 'AI Receptionist UK: 24/7 AI Phone Answering That Books Your Diary and Hands Over When It Matters';
 const DESCRIPTION =
-  'A custom AI receptionist for UK businesses. It answers calls 24/7, books into your diary, keeps your number and passes urgent calls to a person. Hear a real test call first.';
+  'Hear a UK AI receptionist take a test call. It answers your existing number 24/7, books into your diary and passes urgent calls to a person.';
 
 /* Real test call, recorded 30 Nov 2026 on a live FactoryJet voice agent built
    for a fictional clinic. File: public/media/ai-receptionist/ (88 s). The

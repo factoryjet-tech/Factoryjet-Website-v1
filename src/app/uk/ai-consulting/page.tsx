@@ -244,7 +244,7 @@ const jsonLd = {
 export const metadata: Metadata = {
   title: TITLE,
   description:
-    'UK AI consultants for small and mid-sized firms. We run an AI readiness check, pick the 2 or 3 jobs worth doing, then build them. Fixed price per stage, demo first.',
+    'UK AI consultants for small and mid-sized firms. We assess readiness, pick the first jobs to build and show a demo. Each stage has a fixed price.',
   alternates: { canonical: CANONICAL, languages: aiConsultingAlternates },
   openGraph: {
     title: TITLE,

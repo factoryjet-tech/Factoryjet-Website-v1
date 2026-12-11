@@ -1,6 +1,7 @@
 import ComparisonPage, { comparisonMetadata, type ComparisonData } from '@/components/v2/ComparisonPage';
 
 const comparison = {
+  "datePublished": "2026-12-04",
   "firm": "1Digital Agency",
   "title": "FactoryJet vs 1Digital Agency: B2B Project Fit",
   "description": "Compare FactoryJet and 1Digital Agency for B2B ecommerce. Check platform references, accounting scope, ownership and ongoing support before choosing.",

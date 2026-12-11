@@ -511,6 +511,18 @@ const webPageSchema = {
   publisher: { '@id': 'https://factoryjet.com/#organization' },
 };
 
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  datePublished: '2026-05-15',
+  '@id': `${webPageSchema.url}#article`,
+  mainEntityOfPage: { '@id': webPageSchema['@id'] },
+  headline: 'How much does a website cost?',
+  author: webPageSchema.author,
+  publisher: webPageSchema.publisher,
+  dateModified: webPageSchema.dateModified,
+};
+
 const organizationSchema = { '@context': 'https://schema.org', '@type': 'Organization', '@id': 'https://factoryjet.com/#organization', name: 'FactoryJet', url: 'https://factoryjet.com' };
 
 const serviceSchema = {
@@ -563,7 +575,7 @@ const LINK = 'font-semibold text-[#B23E13] underline underline-offset-2';
 export default function WebsiteCostPage() {
   return (
     <>
-      <script id="cost-webpage-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
+      <script id="cost-webpage-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([webPageSchema, articleSchema]) }} />
       <script id="cost-organization-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
       <script id="cost-service-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <script id="cost-faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />

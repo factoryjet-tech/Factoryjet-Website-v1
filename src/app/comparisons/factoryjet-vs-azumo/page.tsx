@@ -1,6 +1,7 @@
 import ComparisonPage, { comparisonMetadata, type ComparisonData } from '@/components/v2/ComparisonPage';
 
 const comparison = {
+  "datePublished": "2026-12-02",
   "firm": "Azumo",
   "path": "/comparisons/factoryjet-vs-azumo",
   "title": "FactoryJet vs Azumo: AI Agent Delivery Scope",

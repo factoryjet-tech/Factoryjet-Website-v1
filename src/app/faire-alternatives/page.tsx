@@ -58,7 +58,7 @@ import { ORG_ID, FOUNDER_ID } from '@/data/organization';
 ───────────────────────────────────────────────────────────────────────────── */
 
 const CANONICAL_URL = 'https://factoryjet.com/faire-alternatives';
-const PAGE_TITLE = 'Faire Alternatives: 9 Options Checked in 2027 | FactoryJet';
+const PAGE_TITLE = 'Faire Alternatives: 9 Options for US Brands | FactoryJet';
 const PAGE_DESC =
   "Faire alternatives for US brands, checked on each platform's own site on 5 Oct 2026. Fees, payment terms, regions, and how your own wholesale portal compares.";
 const PAGE_PUBLISHED = '2026-10-05';
@@ -682,6 +682,18 @@ const webPageSchema = {
   speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '[data-speakable]'] },
 };
 
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  '@id': `${CANONICAL_URL}#article`,
+  mainEntityOfPage: { '@id': webPageSchema['@id'] },
+  headline: 'Faire alternatives for US brands, including the one most lists skip.',
+  author: webPageSchema.author,
+  publisher: webPageSchema.publisher,
+  datePublished: webPageSchema.datePublished,
+  dateModified: webPageSchema.dateModified,
+};
+
 const itemListSchema = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
@@ -723,7 +735,7 @@ function SourceArrow() {
 export default function FaireAlternativesPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([webPageSchema, articleSchema]) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <BreadcrumbSchema items={BREADCRUMB_ITEMS} />

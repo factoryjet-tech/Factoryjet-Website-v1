@@ -391,7 +391,9 @@ export default function SeoChennai() {
                 <a href="/seo/link-building" className="font-medium text-[#B23E13] underline decoration-1 underline-offset-2 hover:no-underline">B2B content</a>{' '}
                 that reaches procurement teams at every stage of their supplier research. For local Chennai businesses, we do the local map rankings and neighbourhood pages that drive real foot traffic. And unlike most{' '}
                 <a href="/seo" className="font-medium text-[#B23E13] underline decoration-1 underline-offset-2 hover:no-underline">SEO companies in India</a>,{' '}
-                we do not lock you in, month to month, everything you build stays yours.
+                we do not lock you in, month to month, everything you build stays yours.{' '}
+              For campaigns that combine paid and organic search, see{' '}
+              <a href="/digital-marketing/chennai" className="font-semibold text-[#B23E13] underline underline-offset-2">digital marketing in Chennai</a>.
               </p>
             </>
           }

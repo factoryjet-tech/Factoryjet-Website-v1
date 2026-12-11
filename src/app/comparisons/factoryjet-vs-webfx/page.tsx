@@ -1,6 +1,7 @@
 import ComparisonPage, { comparisonMetadata, type ComparisonData } from '@/components/v2/ComparisonPage';
 
 const comparison = {
+  "datePublished": "2026-12-04",
   "firm": "WebFX",
   "title": "FactoryJet vs WebFX: Ecommerce SEO Scope and Terms",
   "description": "Review WebFX alternatives for ecommerce SEO. Compare its published program with FactoryJet’s scoped work, measurement method and ownership terms.",

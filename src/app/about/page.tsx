@@ -12,7 +12,7 @@ const CALENDLY = 'https://calendly.com/bhavesh-factoryjet/30min';
 export const metadata: Metadata = {
   title: 'About FactoryJet | Ecommerce and AI Services Company',
   description:
-    'FactoryJet is an ecommerce and AI services company, founded in 2014 and registered as FactoryJet Private Limited. 500+ businesses served. Founder: Bhavesh Barot.',
+    'Bhavesh Barot founded FactoryJet in 2014. Learn how FactoryJet Private Limited builds ecommerce sites and AI systems for businesses.',
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',

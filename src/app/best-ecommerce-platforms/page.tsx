@@ -164,6 +164,18 @@ const webPageSchema = {
   publisher: { '@id': 'https://factoryjet.com/#organization' },
 };
 
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  datePublished: '2026-06-28',
+  '@id': `${webPageSchema.url}#article`,
+  mainEntityOfPage: { '@id': webPageSchema['@id'] },
+  headline: 'The best ecommerce platform is the one that fits you.',
+  author: { '@type': 'Organization', '@id': 'https://factoryjet.com/#organization', name: 'FactoryJet' },
+  publisher: webPageSchema.publisher,
+  dateModified: webPageSchema.dateModified,
+};
+
 const FAQ_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
@@ -376,7 +388,7 @@ export default function BestEcommercePlatformsPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify([webPageSchema, articleSchema]) }}
       />
       <script id="bep-faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script id="bep-service-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(SERVICE_SCHEMA) }} />

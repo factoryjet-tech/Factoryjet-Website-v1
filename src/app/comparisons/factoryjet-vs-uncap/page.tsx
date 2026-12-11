@@ -1,6 +1,7 @@
 import ComparisonPage, { comparisonMetadata, type ComparisonData } from '@/components/v2/ComparisonPage';
 
 const comparison = {
+  "datePublished": "2026-12-02",
   "firm": "Uncap",
   "path": "/comparisons/factoryjet-vs-uncap",
   "title": "FactoryJet vs Uncap: B2B Commerce Scope",

@@ -13,7 +13,7 @@ const UPDATED = '2026-11-30';
 const TITLE = 'AI Customer Service Chatbot UK | Support Agents | FactoryJet';
 const H1 = 'AI Customer Service Chatbot UK: Agents That Answer, Act and Hand Over';
 const DESCRIPTION =
-  'AI customer service chatbots and support agents for UK businesses. They answer chat, email and WhatsApp, act in your helpdesk and order systems, and pass hard cases to your team.';
+  'AI support agents for UK firms handle chat, email and WhatsApp, check orders in your systems and pass difficult cases to your helpdesk team.';
 
 /* Design values, copied from ../ai-agents/ai-agents.css so inline styles stay
    on-system without CSS custom property references in this file. */

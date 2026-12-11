@@ -279,7 +279,7 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Sep 20, 2026',
-  dateModified: 'Oct 21, 2026',
+  dateModified: 'Nov 29, 2026',
   readTime: '29 min read',
   imageUrl: '/blog-images/how-to-hire-an-ai-agent-developer-2026.webp',
   imageAlt:
@@ -317,7 +317,7 @@ export const post: BlogPost = {
                 'What it costs to hire AI agent developers in 2027 in the US, UK and Australia as an employee, a freelancer or a firm, with each figure linked to its source, plus a 10-point vetting checklist, vetting by company size, platform skills, compliance checks and red flags.',
               inLanguage: 'en-US',
               datePublished: '2026-09-20',
-              dateModified: '2026-10-21',
+              dateModified: '2026-11-29',
               author: { '@type': 'Person', name: 'Bhavesh Barot' },
               publisher: {
                 '@type': 'Organization',

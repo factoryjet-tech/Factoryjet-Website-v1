@@ -236,7 +236,8 @@ const FAQ_SCHEMA = {
 
 const ARTICLE_SCHEMA = {
   '@context': 'https://schema.org',
-  '@type': 'TechArticle',
+  '@type': ['Article', 'TechArticle'],
+  datePublished: '2026-08-22',
   headline: 'Shopify Plus vs Magento 2 (Adobe Commerce): Cost, Support and Fit',
   description: PAGE_DESCRIPTION,
   dateModified: PAGE_MODIFIED,

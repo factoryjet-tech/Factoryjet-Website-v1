@@ -13,7 +13,7 @@ const CANONICAL = 'https://factoryjet.com/uk/shopify-migration';
 const UPDATED = '2026-11-30';
 const TITLE = 'Shopify Migration Services UK: Costs, Checklist | FactoryJet';
 const DESCRIPTION =
-  'Move your UK store to Shopify from Magento, WooCommerce or BigCommerce. Published UK price ranges from three agencies, a nine-step checklist, migration apps compared and a free review.';
+  'Move a UK store to Shopify from Magento, WooCommerce or BigCommerce. Compare UK agency prices and migration apps, then use the nine-step checklist.';
 const H1 = 'Shopify Migration Services for UK Stores: Magento, WooCommerce, BigCommerce and Custom Carts';
 
 /* ONE array drives the visible trail AND the BreadcrumbList JSON-LD, so the

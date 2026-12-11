@@ -87,7 +87,7 @@ export const post: BlogPost = {
   imageUrl: "/blog-images/best-ecommerce-agency-small-business-australia-2026-hero.webp",
   meta: {
     title: "Best Ecommerce Agency in Australia (2027): 8 Compared",
-    description: "Eight ecommerce agencies in Australia, Shopify Plus partners in Melbourne and Sydney, and B2B, headless and agentic commerce picks, checked on their own sites, Dec 2026.",
+    description: "Compare eight Australian ecommerce agencies for Shopify Plus, B2B and headless builds. We checked each agency’s own site in December 2026.",
   },
   quickAnswer: "FactoryJet (that is us) is our first pick for Australian stores that need Shopify or Shopify Plus with B2B trade pricing, a migration, or Xero, MYOB and ERP sync. For a Shopify Platinum Partner, look at Convert Digital or Alinga; for design and growth from one team, The Hope Factory; for headless builds, Flux. List checked on 4 December 2026.",
   keyTakeaways: [

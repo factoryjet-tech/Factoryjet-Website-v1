@@ -16,7 +16,7 @@ export const post: BlogPost = {
   imageUrl: "/blog-images/sell-ai-automation-services-uk-agency-playbook-2026-hero.webp",
   meta: {
     title: "How to Sell AI Automation Services in 2027: UK Agency Playbook",
-    description: "12+ years of agency experience in one playbook. Learn ROI-first positioning, vertical use cases, and pricing strategies that UK SMBs trust when buying AI automation.",
+    description: "A UK agency guide to selling AI automation. Scope a first workflow, explain the return to an SME buyer and choose a pricing model for the work.",
   },
   keyTakeaways: [
     "Position AI automation as a business-outcome investment, not a technology purchase, lead with cost savings, time recovery, and revenue impact in the first 90 days.",

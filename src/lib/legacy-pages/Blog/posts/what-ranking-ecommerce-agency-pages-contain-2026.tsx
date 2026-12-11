@@ -5,7 +5,7 @@ const SLUG = 'what-ranking-ecommerce-agency-pages-contain-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const TITLE = 'What Ranking Ecommerce Agency Pages Contain: 156 Pages Across 36 US Searches (2027 Study)';
 const META_DESCRIPTION =
-  'We read 156 pages that rank in the US Google top 10 for 36 ecommerce agency searches, and 360 AI assistant answers. 64% of ranking pages have zero links of their own. Full data and method.';
+  'We read 156 pages for 36 US ecommerce agency searches. In a separate set of 262 agency and publisher results, 167 had no domains linking to the ranking page.';
 const COLLECTED = '16 November 2026';
 
 // Every number on this page was recomputed on 17 Nov 2026 from the raw data collected on

@@ -221,7 +221,7 @@ export const post: BlogPost = {
   imageAlt:
     'A bearded man in a rust jumper sits at a pale table and rests one hand on the middle of three closed folders, one grey, one orange and one dark blue, with a white mug beside him',
   meta: {
-    title: 'Best Shopify Agency UK: 10 Shopify Agencies Compared (2027) | FactoryJet',
+    title: '10 UK Shopify Agencies Compared for 2027 | FactoryJet',
     description:
       'Compare 10 Shopify agencies in the UK: who each suits, what each says on its own site, who prints prices, and a checklist for choosing one.',
   },

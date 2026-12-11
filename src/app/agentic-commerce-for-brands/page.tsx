@@ -219,7 +219,8 @@ const FAQ_SCHEMA = {
 
 const ARTICLE_SCHEMA = {
   '@context': 'https://schema.org',
-  '@type': 'TechArticle',
+  '@type': ['Article', 'TechArticle'],
+  datePublished: '2026-08-22',
   headline: 'Agentic Commerce for Brands: What to Do Now',
   description:
     'What a brand owner should fix first so AI shopping agents can find and buy your products: product data, agent checkout, tokenized payments, and AI visibility.',

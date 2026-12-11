@@ -9,6 +9,7 @@ import { UK_FOOTER_COLUMNS } from '@/data/ukFooterColumns';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema'
 import { BlogPostPage } from '@/pages/Blog/components/BlogPostPage'
 import { POSTS } from '@/pages/Blog/posts'
+import { blogDateISO } from '@/pages/Blog/dates'
 import { getRelatedPosts, getRelatedServices } from '@/pages/Blog/relatedLinks'
 import { getAuthorByName } from '@/data/authors'
 
@@ -115,8 +116,8 @@ function generateArticleJsonLd(post: typeof POSTS[0], slug: string) {
     headline: post.title,
     description: post.excerpt,
     image: post.imageUrl?.startsWith('http') ? post.imageUrl : `https://factoryjet.com${post.imageUrl || '/og-default.png'}`,
-    datePublished: new Date(post.date).toISOString(),
-    dateModified: new Date(post.dateModified ?? post.date).toISOString(),
+    datePublished: blogDateISO(post.date),
+    dateModified: blogDateISO(post.dateModified ?? post.date),
     author: authorSchema,
     publisher: { '@type': 'Organization', '@id': 'https://factoryjet.com/#organization', name: 'FactoryJet', url: 'https://factoryjet.com' },
     mainEntityOfPage: {

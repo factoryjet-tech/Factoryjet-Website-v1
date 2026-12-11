@@ -27,7 +27,7 @@ const ReplatformingScopeEstimator = dynamic(
 const PAGE_MODIFIED = '2026-11-16';
 const PAGE_TITLE = 'Migrate WooCommerce to Shopify Without Losing SEO | FactoryJet';
 const PAGE_DESCRIPTION =
-  'WooCommerce to Shopify migration that protects rankings: a 301 for every /product/ URL, Yoast titles kept, reviews and customers moved. Most moves take 3 to 8 weeks.';
+  'Move from WooCommerce to Shopify with product URL redirects, Yoast titles, reviews and customer records. Most migrations take 3 to 8 weeks.';
 
 /* Official sources. Each was fetched and read on 22 Oct 2026. */
 const SRC = {

@@ -1,6 +1,7 @@
 import ComparisonPage, { comparisonMetadata, type ComparisonData } from '@/components/v2/ComparisonPage';
 
 const comparison = {
+  "datePublished": "2026-12-02",
   "firm": "LeewayHertz",
   "path": "/comparisons/factoryjet-vs-leewayhertz",
   "title": "FactoryJet vs LeewayHertz: AI Agent Scope",

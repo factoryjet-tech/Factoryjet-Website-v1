@@ -360,7 +360,7 @@ const jsonLd = {
 export const metadata: Metadata = {
   title: TITLE,
   description:
-    'UK BigCommerce agency for B2B Edition: ERP sync, search across every SKU, punchout and price lists. Sourced build costs and a UK agency list. See a draft on your data first.',
+    'Compare UK BigCommerce B2B agencies and build costs. See how ERP sync, catalogue search, punchout and customer price lists work with your data.',
   // No x-default: the US/global page /services/bigcommerce-b2b exists and
   // declares no alternates yet, so pointing x-default here would be wrong.
   alternates: { canonical: CANONICAL, languages: twinAlternates['bigcommerce-b2b'] },

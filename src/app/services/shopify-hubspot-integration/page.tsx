@@ -57,7 +57,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 const CANONICAL_URL = 'https://factoryjet.com/services/shopify-hubspot-integration';
 const PAGE_TITLE = 'Shopify HubSpot Integration Services | FactoryJet';
 const PAGE_DESC =
-  'FactoryJet connects Shopify to HubSpot so orders, customers, products, carts and B2B companies sync properly. When HubSpot’s own app is enough, and when you need a custom sync.';
+  'See what HubSpot’s Shopify integration syncs across customers, products and orders, and when your B2B accounts or abandoned checkouts need a custom sync.';
 const PAGE_PUBLISHED = '2026-10-29';
 const PAGE_MODIFIED = '2026-11-16';
 const CHECKED_ON_2 = '31 Oct 2026';

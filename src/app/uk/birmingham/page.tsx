@@ -29,7 +29,7 @@ const PAGE_MODIFIED = '2026-11-30';
 export const metadata: Metadata = {
   title: 'SEO Agency Birmingham | Local & AI SEO Company | FactoryJet',
   description:
-    'Birmingham SEO company for firms that want enquiries. Technical fixes, Google Business Profile, local pages, AI search and web design. Fixed price per scope, free site review.',
+    'SEO and web design for Birmingham businesses. Request a free review of your Google Business Profile, local pages, technical issues and AI search visibility.',
   // UK-only page with no international twin, so both hreflang entries are self-referential.
   // The page shipped with no hreflang at all until 2026-08-25.
   alternates: {

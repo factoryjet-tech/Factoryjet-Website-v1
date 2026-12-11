@@ -26,7 +26,7 @@ const PAGE_MODIFIED = '2026-11-30';
 export const metadata: Metadata = {
   title: 'SEO and Web Design Liverpool | Local & AI SEO | FactoryJet',
   description:
-    'SEO and web design for Liverpool and Merseyside businesses. Technical fixes, Google Business Profile, new pages, AI search and fast sites you own. Free site review.',
+    'SEO and web design for Liverpool and Merseyside firms. Get a free review of your site, Google Business Profile, local pages and AI search visibility.',
   // UK-only page with no international twin, so both entries are self-referential.
   alternates: {
     canonical: CANONICAL,
