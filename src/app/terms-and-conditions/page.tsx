@@ -49,6 +49,7 @@ export const metadata: Metadata = {
 };
 
 const jsonLdWebPage = {
+  dateModified: '2026-12-11',
   '@context': 'https://schema.org',
   '@type': 'WebPage',
   name: 'Terms and Conditions | FactoryJet Private Limited',

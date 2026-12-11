@@ -29,7 +29,7 @@ export default function PrivacyPolicy() {
       id: 3,
       number: '03',
       title: 'Information We Collect',
-      content: 'We collect and process personal data strictly necessary to fulfill business engagements, client onboarding, and service delivery:',
+      content: 'We collect information when you visit our site, contact us or become a client.',
       subsections: [
         {
           subtitle: 'A. Direct Client Information',
@@ -64,6 +64,7 @@ export default function PrivacyPolicy() {
         'Customer Support: Communicating sprint updates, technical deliverables, and SLA notifications',
         'Financial Accounting: Generating statutory GST invoices, processing payments, and issuing credit notes',
         'Platform Optimization: Improving website performance, Core Web Vitals, and user navigation architecture',
+        'Website measurement: Understanding how people use our pages and which ads lead to enquiries',
         'Statutory Compliance: Fulfilling obligations under Indian tax and corporate regulatory statutes',
       ],
       note: 'We do not sell, rent, monetize, or trade your personal data with third-party advertisers or data brokers under any circumstances.',
@@ -72,7 +73,7 @@ export default function PrivacyPolicy() {
       id: 5,
       number: '05',
       title: 'Data Sharing & Third-Party Processors',
-      content: 'We share personal data only with trusted enterprise processors operating under strict confidentiality and data protection agreements:',
+      content: 'We use the following providers to run our website and deliver client services.',
       subsections: [
         {
           subtitle: 'Enterprise Service Providers',
@@ -80,6 +81,8 @@ export default function PrivacyPolicy() {
             'Payment Gateways: Razorpay, Stripe for secure financial settlements',
             'Cloud & Infrastructure: Cloudflare, AWS, Google Cloud for encrypted hosting and CDN delivery',
             'Communication & Collaboration: Google Workspace, Slack for project management and client communications',
+            'Google Analytics measures visits and activity on our website. Google Ads measures which ad clicks lead to enquiries.',
+            'Microsoft Clarity records how visitors interact with pages, including clicks and scrolling, to help us identify problems with the site.',
           ],
         },
         {
@@ -94,7 +97,7 @@ export default function PrivacyPolicy() {
       title: 'Data Security & Technical Safeguards',
       content: 'FactoryJet enforces comprehensive organizational and technical security controls:',
       list: [
-        'End-to-end TLS 1.3 encryption across all website data transmission channels',
+        'Our website uses HTTPS to encrypt traffic between your browser and the site.',
         'Role-based access controls (RBAC) and mandatory two-factor authentication (2FA) for all engineering databases',
         'Continuous vulnerability scanning and automated code security auditing',
         'Strict non-disclosure agreements (NDAs) enforced across all employees and technical contractors',
@@ -128,9 +131,9 @@ export default function PrivacyPolicy() {
       id: 9,
       number: '09',
       title: 'Statutory Grievance Redressal Officer',
-      content: 'In compliance with the Information Technology Act, 2000 and the DPDP Act, 2023, the designated Grievance Officer details are:',
+      content: 'Bhavesh Barot is our appointed Grievance Officer. You can contact him about a privacy concern using the details below.',
       company: {
-        name: 'Grievance Redressal Officer - FactoryJet Private Limited',
+        name: 'FactoryJet Private Limited',
         cin: 'U74999KA2020PTC140850',
         gstin: '29AAECF3218J1ZK',
         hours: 'Monday to Friday, 10:00 AM - 6:00 PM IST',
@@ -155,7 +158,7 @@ export default function PrivacyPolicy() {
               Data Privacy & Security
             </span>
             <span className="text-xs text-gray-500 font-medium">
-              Last Updated: August 31, 2026
+              Last updated December 11, 2026
             </span>
           </div>
           <h1 className="text-3xl md:text-5xl font-display font-bold text-gray-900 tracking-tight mb-4">
