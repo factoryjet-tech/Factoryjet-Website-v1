@@ -1,6 +1,7 @@
 import ComparisonPage, { comparisonMetadata, type ComparisonData } from '@/components/v2/ComparisonPage';
 
 const comparison = {
+  "datePublished": "2026-12-02",
   "firm": "Markovate",
   "path": "/comparisons/factoryjet-vs-markovate",
   "title": "FactoryJet vs Markovate: AI Workflow Fit",

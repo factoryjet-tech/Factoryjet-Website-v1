@@ -9,7 +9,7 @@ export const canadaBlogPosts: BlogPost[] = catalog.filter(page => page.article).
   excerpt: page.description,
   category: /ai|receptionist/.test(page.id) ? 'Emerging Tech' : 'E-Commerce Development',
   author: 'Bhavesh Barot',
-  date: 'Dec 8, 2026',
+  date: new Date(page.datePublished!).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }),
   readTime: `${Math.ceil(page.wordCount / 220)} min read`,
   imageUrl: canadaVisual(page).src,
   imageAlt: canadaVisual(page).alt,

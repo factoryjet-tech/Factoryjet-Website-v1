@@ -13,7 +13,7 @@ const UPDATED = '2026-11-30';
 const TITLE = 'Ecommerce Consultant UK: Consulting & Advisory Services | FactoryJet';
 const H1 = 'Ecommerce Consultant UK: Senior Consulting and Advisory Services, With a Team That Can Build the Fixes';
 const DESCRIPTION =
-  'UK ecommerce consultant and advisory services for online stores, startups and trade sellers. A ranked fix list on platform, speed, marketplaces and SEO, and a team to build it.';
+  'UK ecommerce consulting for online stores and trade sellers. Get a ranked list of fixes for your platform, site speed, marketplaces and SEO.';
 
 /* Design tokens, copied by value from ../ai-agents/ai-agents.css so inline
    styles stay on-system without CSS custom property references in this file. */

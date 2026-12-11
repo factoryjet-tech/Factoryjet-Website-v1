@@ -9,7 +9,7 @@ const READ_ON = '16 November 2026';
 const RECHECKED = '29 November 2026';
 const TITLE = 'Best Shopify Plus B2B Agencies for Distributors and Manufacturers (2027): 12 Compared';
 const META_DESCRIPTION =
-  'Compare 12 agencies that build Shopify Plus B2B wholesale stores: company accounts, customer price lists, net terms and ERP sync. Tiers, ERPs and prices re-checked 29 Nov 2026.';
+  'Compare 12 Shopify Plus B2B agencies by wholesale work, ERP integrations and partner tier. See which firms published prices when we checked on 29 Nov 2026.';
 
 // Every fact about every firm below was read on that firm's own website and,
 // where one exists, its Shopify Partner Directory profile on 16 November 2026,

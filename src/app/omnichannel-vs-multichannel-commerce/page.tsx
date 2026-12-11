@@ -261,7 +261,8 @@ const WEBPAGE_SCHEMA = {
 
 const ARTICLE_SCHEMA = {
   '@context': 'https://schema.org',
-  '@type': 'TechArticle',
+  '@type': ['Article', 'TechArticle'],
+  datePublished: '2026-08-22',
   '@id': `${PAGE_URL}#article`,
   headline: 'Omnichannel vs Multichannel Commerce: Technical Architecture & Differences',
   description:

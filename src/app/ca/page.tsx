@@ -203,6 +203,7 @@ export const metadata: Metadata = {
     siteName: 'FactoryJet',
     locale: 'en_CA',
     type: 'website',
+    images: [{ url: 'https://factoryjet.com/og-default.png', width: 1200, height: 630, alt: 'FactoryJet' }],
   },
   robots: { index: true, follow: true },
 };

@@ -1184,8 +1184,8 @@ export default function NoidaDigitalMarketingPage() {
               Our clients range from Sector 18 retailers and cafes to IT firms in Sector 62 and 63,
               offices in Sector 132, media houses in Film City, and manufacturers and builders in
               Greater Noida and along the Expressway. Whether you need to{' '}
-              <a href="/seo" className="font-semibold text-[#B23E13] underline underline-offset-2">
-                get found on Google
+              <a href="/seo/noida" className="font-semibold text-[#B23E13] underline underline-offset-2">
+                reach buyers through Google Search in Noida
               </a>
               , build a{' '}
               <a href="/web-design" className="font-semibold text-[#B23E13] underline underline-offset-2">

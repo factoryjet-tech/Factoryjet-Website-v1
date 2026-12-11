@@ -49,7 +49,7 @@ export const post: BlogPost = {
   meta: {
     title: 'WooCommerce B2B Store Cost 2027: Build, Plugins & ERP Sync',
     description:
-      'What a custom WooCommerce B2B store costs in 2027: plugin setups, custom builds, ERP sync, B2B plugin prices, hosting and upkeep, with a source for every number.',
+      'Price a WooCommerce B2B store for 2027. Compare plugin and custom builds, ERP sync, hosting and ongoing support, with sources for each figure.',
   },
   keyTakeaways: [
     'A plugin-based WooCommerce B2B store costs about 12,000 to 30,000 EUR (about $13,000 to $33,000) to set up, plus 500 to 2,000 EUR a year in plugins, according to Kolonell (November 2026).',

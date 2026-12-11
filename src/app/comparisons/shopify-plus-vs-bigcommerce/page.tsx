@@ -237,7 +237,8 @@ const FAQ_SCHEMA = {
 
 const ARTICLE_SCHEMA = {
   '@context': 'https://schema.org',
-  '@type': 'TechArticle',
+  '@type': ['Article', 'TechArticle'],
+  datePublished: '2026-08-22',
   headline: 'BigCommerce vs Shopify Plus: Fees, B2B and APIs',
   description: PAGE_DESCRIPTION,
   dateModified: PAGE_MODIFIED,

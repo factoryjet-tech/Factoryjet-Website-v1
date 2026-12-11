@@ -14,7 +14,7 @@ const UPDATED_LABEL = '30 November 2026';
 const TITLE = 'AI Development Company UK | Custom AI and Integration | FactoryJet';
 const H1 = 'AI Development Company UK: Custom AI Built Into the Systems You Already Run';
 const DESCRIPTION =
-  'UK AI development company for SMEs and mid-market firms. Custom AI and AI integration services for Xero, Sage, your ERP and CRM. Demo on your data first. You own the code.';
+  'Custom AI development for UK firms using Xero, Sage, CRM or ERP systems. See a demo on your data before committing. Your team owns the code.';
 
 /* 30 Nov 2026: /uk/ai-integration-services was merged into this page and now
    301s here. Its systems table, four integration scenarios and the FAQs this

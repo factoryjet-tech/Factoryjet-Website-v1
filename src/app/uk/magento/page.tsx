@@ -243,7 +243,7 @@ const jsonLd = {
 export const metadata: Metadata = {
   title: 'Magento Agency UK: Magento Developers & Support | FactoryJet',
   description:
-    'UK Magento agency and Magento 2 developers for support, security patches, upgrades to 2.4.9, Hyvä redesigns and integrations. Written support scope, and you own the code.',
+    'UK Magento 2 developers for security patches, 2.4.9 upgrades, Hyvä redesigns and integrations. Agree support terms in writing and keep ownership of the code.',
   alternates: { canonical: CANONICAL, languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL } },
   openGraph: {
     title: 'Magento Agency UK: Magento Developers & Support | FactoryJet',

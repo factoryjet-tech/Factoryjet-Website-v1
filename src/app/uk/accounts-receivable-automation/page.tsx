@@ -51,7 +51,7 @@ const READ_ON = '29 October 2026';
 const TITLE = 'Accounts Receivable Automation UK: Automated Credit Control';
 const H1 = 'Accounts Receivable Automation UK: Automated Credit Control That Chases on Time and Matches Every Remittance';
 const DESCRIPTION =
-  'Automated credit control for UK firms on Xero, Sage, QuickBooks, Business Central or Odoo. Reminders on your terms, remittance matching and late payment interest.';
+  'Automate UK credit control in Xero, Sage, QuickBooks, Business Central or Odoo. Set reminder timing, match remittances and calculate late payment interest.';
 
 /* Design values, copied from ../ai-agents/ai-agents.css so inline styles stay
    on-system without CSS custom property references in this file. */

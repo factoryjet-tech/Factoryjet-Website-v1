@@ -41,7 +41,7 @@ const H3 = { fontFamily: 'var(--pp-disp)', fontSize: '18px', marginTop: '22px', 
 export const metadata: Metadata = {
   title: 'BigCommerce B2B Edition Agency for Distributors | FactoryJet',
   description:
-    'What BigCommerce B2B Edition does out of the box, where the work is for a distributor with 20,000+ SKUs (ERP price sync, search, PIM, punchout), and how to judge an agency.',
+    'Evaluate BigCommerce B2B Edition for a distributor with 20,000+ SKUs. See what comes built in and how to scope ERP price sync, search and punchout.',
   openGraph: {
     type: 'website',
     siteName: 'FactoryJet',

@@ -1,6 +1,7 @@
 import ComparisonPage, { comparisonMetadata, type ComparisonData } from '@/components/v2/ComparisonPage';
 
 const comparison = {
+  "datePublished": "2026-12-02",
   "firm": "Folio3",
   "path": "/comparisons/factoryjet-vs-folio3",
   "title": "FactoryJet vs Folio3: Commerce and Accounting",

@@ -736,13 +736,13 @@ export default function SmallBusinessSeoServicePage() {
                 <div className="ic ic-g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 21s-6-5.7-6-10a6 6 0 0112 0c0 4.3-6 10-6 10z" /><circle cx="12" cy="11" r="2" /></svg></div>
                 <div className="kk">Get found nearby</div>
                 <h3>Google listing &amp; local</h3>
-                <p>Your Google Business Profile tuned so you appear in local and &ldquo;near me&rdquo; searches.</p>
+                <p><Link href="/services/google-business-profile-optimization" style={LINK_STYLE}>Google Business Profile optimization</Link> covers your listing categories, hours and services for local searches.</p>
               </div>
               <div className="tile">
                 <div className="ic ic-l"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M4 19V5M4 19h16M8 16v-5M12 16V8M16 16v-3" strokeLinecap="round" /></svg></div>
                 <div className="kk">Compounding growth</div>
                 <h3>Content &amp; keywords</h3>
-                <p>Pages and posts that answer buyer questions and pull in steady, free traffic month after month.</p>
+                <p>Our <Link href="/services/seo-copywriting" style={LINK_STYLE}>SEO copywriting</Link> starts with the questions buyers ask before they call.</p>
               </div>
               <div className="tile wide">
                 <div className="ic ic-o"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M3 3v18h18" /><path d="M7 14l4-4 3 3 5-6" strokeLinecap="round" strokeLinejoin="round" /></svg></div>

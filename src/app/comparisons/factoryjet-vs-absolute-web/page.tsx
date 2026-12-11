@@ -1,6 +1,7 @@
 import ComparisonPage, { comparisonMetadata, type ComparisonData } from '@/components/v2/ComparisonPage';
 
 const comparison = {
+  "datePublished": "2026-12-04",
   "firm": "Absolute Web",
   "title": "FactoryJet vs Absolute Web: B2B Commerce Scope",
   "description": "Compare Absolute Web and FactoryJet for B2B ecommerce. Review platform work, ERP integration, ownership and ongoing support against your buying rules.",

@@ -145,7 +145,7 @@
   {
     "id": "06-wordpress-development",
     "slug": "/ca/wordpress-development",
-    "title": "WordPress Development Canada | Business Sites & WooCommerce | FactoryJet",
+    "title": "WordPress and WooCommerce Development in Canada | FactoryJet",
     "description": "WordPress development for Canadian businesses. Plan editable pages, enquiry forms, WooCommerce requirements and a maintainable handover.",
     "language": "en-CA",
     "status": "draft_copy_not_published",
@@ -202,6 +202,7 @@
   {
     "id": "08-shopify-cost",
     "slug": "/blog/shopify-developer-cost-canada",
+    "datePublished": "2026-12-08",
     "title": "Shopify Developer Cost in Canada | Scope & Published Examples",
     "description": "Compare public Canadian Shopify build prices, platform charges and quote scope. Dated CAD examples with exclusions, ownership and acceptance questions.",
     "language": "en-CA",
@@ -230,6 +231,7 @@
   {
     "id": "09-receptionist-cost",
     "slug": "/blog/ai-receptionist-cost-canada",
+    "datePublished": "2026-12-08",
     "title": "AI Receptionist Cost Canada | Minutes, Plans & Custom Work",
     "description": "Compare Canadian AI receptionist plans with included minutes, overages and integration scope. Dated CAD examples and reproducible budget arithmetic.",
     "language": "en-CA",
@@ -257,6 +259,7 @@
   {
     "id": "10-ecommerce-cost",
     "slug": "/blog/ecommerce-website-cost-canada",
+    "datePublished": "2026-12-08",
     "title": "Ecommerce Website Cost Canada | Scope, Build & Running Costs",
     "description": "Compare public Canadian ecommerce build offers and platform costs. A worked first-year subtotal, clear exclusions and a practical proposal worksheet.",
     "language": "en-CA",
@@ -285,8 +288,9 @@
   {
     "id": "11-ai-companies",
     "slug": "/blog/ai-development-companies-canada",
+    "datePublished": "2026-12-08",
     "title": "AI Development Companies Serving Canada | Workflow Comparison",
-    "description": "Compare AI development companies serving Canadian businesses by workflow, published proof and scope. FactoryJet publisher disclosure and primary sources included.",
+    "description": "Compare AI development companies serving Canada by workflow, project scope and published work. Check the primary sources and FactoryJet’s disclosure.",
     "language": "en-CA",
     "status": "draft_copy_not_published",
     "priority_keywords": [
@@ -316,6 +320,7 @@
   {
     "id": "12-shopify-agencies",
     "slug": "/blog/shopify-agencies-toronto",
+    "datePublished": "2026-12-08",
     "title": "Shopify Agencies Serving Toronto | Scope & Integration Fit",
     "description": "Compare Shopify agencies serving Toronto by storefront, retail, ERP and engineering scope. Current primary sources, publisher disclosure and a buyer worksheet.",
     "language": "en-CA",

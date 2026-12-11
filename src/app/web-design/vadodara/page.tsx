@@ -564,7 +564,9 @@ export default function VadodaraWebDesignPage() {
               </p>
               <p>
                 
-                Each Vadodara project includes planning, Figma design, Next.js code, search setup, GA4 and 30 days of fixes. You keep the code, the design files and every login.
+                Each Vadodara project includes planning, Figma design, Next.js code, search setup, GA4 and 30 days of fixes. You keep the code, the design files and every login.{' '}
+                For search work after launch, see our{' '}
+                <a href="/seo/vadodara" className="font-semibold text-[#B23E13] underline underline-offset-2">SEO services for Vadodara manufacturers</a>.
               </p>
             </>
           }

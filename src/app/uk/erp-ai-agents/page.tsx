@@ -47,7 +47,7 @@ const UPDATED_LABEL = '30 November 2026';
 const TITLE = 'AI for ERP UK: Agents in Sage, Xero, NetSuite and Odoo';
 const H1 = 'AI for ERP: UK Agents That Draft Quotes, Orders and Bills';
 const DESCRIPTION =
-  'AI for ERP, built for UK firms. Agents draft quotes, sales orders and supplier bills in Sage, NetSuite, Business Central, Odoo or Xero, and a person approves each one.';
+  'UK ERP agents draft quotes, sales orders and supplier bills in Sage, NetSuite, Business Central, Odoo or Xero. Your team approves each draft.';
 
 /* Wave 3 (30 Nov 2026): this page is the UK ERP hub. The full Making Tax
    Digital, UK GDPR and EU AI Act explanations live in section 7 (anchors

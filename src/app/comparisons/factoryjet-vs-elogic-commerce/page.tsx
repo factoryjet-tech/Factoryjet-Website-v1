@@ -1,6 +1,7 @@
 import ComparisonPage, { comparisonMetadata, type ComparisonData } from '@/components/v2/ComparisonPage';
 
 const comparison = {
+  "datePublished": "2026-12-02",
   "firm": "Elogic Commerce",
   "path": "/comparisons/factoryjet-vs-elogic-commerce",
   "title": "FactoryJet vs Elogic Commerce: B2B Scope",

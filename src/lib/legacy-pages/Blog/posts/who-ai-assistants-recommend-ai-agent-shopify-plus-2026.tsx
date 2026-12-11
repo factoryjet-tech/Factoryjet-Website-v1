@@ -6,7 +6,7 @@ const SLUG = 'who-ai-assistants-recommend-ai-agent-shopify-plus-2026';
 const PAGE_URL = `https://factoryjet.com/blog/${SLUG}`;
 const TITLE = 'Who AI Assistants Recommend for AI Agent Development and Shopify Plus Work (2027 Study)';
 const META_DESCRIPTION =
-  '923 answers from ChatGPT, Claude, Gemini, Perplexity and Google AI, 29 Nov 2026: which firms AI names, how often engines agree, and where cited sources come from.';
+  'Which AI agent and Shopify Plus firms did five assistants recommend? Explore 923 answers from 29 Nov 2026, their sources and where the assistants agreed.';
 const COLLECTED = '29 November 2026';
 
 // Every number on this page comes from pipeline/research/study_ai_recommendations_2026_11_29.py

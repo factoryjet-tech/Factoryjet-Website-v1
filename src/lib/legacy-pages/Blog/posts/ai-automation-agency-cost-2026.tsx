@@ -200,7 +200,7 @@ export const post: BlogPost = {
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Oct 22, 2026',
-  dateModified: 'Nov 29, 2026',
+  dateModified: 'Dec 5, 2026',
   readTime: '14 min read',
   hideExcerptOnPage: true,
   imageUrl: `${IMG}-hero.webp`,

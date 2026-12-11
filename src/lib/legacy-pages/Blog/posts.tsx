@@ -337,6 +337,7 @@ export const POSTS: BlogPost[] = [
   category: 'Web Design & Strategy',
   author: 'Bhavesh Barot',
   date: 'Oct 22, 2024',
+  dateModified: 'Aug 4, 2026',
   readTime: '10 min read',
   imageUrl: '/blog-images/react-vs-wordpress.webp',
   meta: {
@@ -619,11 +620,12 @@ export const POSTS: BlogPost[] = [
   excerpt: "If your website is slow, hard to update, or performs poorly on mobile devices, it is no longer helping your business. This guide helps you audit when a redesign is necessary.",
   meta: {
     title: "2027 Website Redesign Checklist: When to Replace Your Site",
-    description: "Use this 2026 website redesign checklist to tell when a slow, hard-to-update or weak mobile site needs replacing, and what to audit first."
+    description: "Use this website redesign checklist to tell when a slow, hard-to-update or weak mobile site needs replacing, and what to audit first."
   },
   category: 'Web Design & Strategy',
   author: 'Bhavesh Barot',
   date: 'Oct 20, 2024',
+  dateModified: 'Jan 25, 2026',
   readTime: '8 min read',
   imageUrl: '/blog-images/website-redesign-checklist-2026.webp',
   keyTakeaways: [
@@ -759,6 +761,7 @@ export const POSTS: BlogPost[] = [
   category: 'Web Design & Strategy',
   author: 'Bhavesh Barot',
   date: 'Oct 18, 2024',
+  dateModified: 'Jan 25, 2026',
   readTime: '7 min read',
   imageUrl: '/blog-images/b2b-web-design-trust-signals.webp',
   keyTakeaways: [
@@ -891,11 +894,12 @@ export const POSTS: BlogPost[] = [
   excerpt: "Most users never open your site on a laptop. This guide compares mobile-only design and responsive design, explains why mobile-first is no longer optional, and covers the UX patterns that convert in 2027.",
   meta: {
     title: "Mobile-Only vs Responsive Design (2027): Which to Pick?",
-    description: "A plain-English 2026 comparison of mobile-only and responsive design: UX, performance, SEO, and when to pick which for your small business website.",
+    description: "A comparison of mobile-only and responsive design: UX, performance, SEO, and when to pick which for your small business website.",
   },
   category: 'Web Design & Strategy',
   author: 'Bhavesh Barot',
   date: 'Oct 15, 2024',
+  dateModified: 'Dec 11, 2026',
   readTime: '6 min read',
   imageUrl: '/blog-images/mobile-only-design-strategy.webp',
   keyTakeaways: [
@@ -914,21 +918,21 @@ export const POSTS: BlogPost[] = [
     { q: "What is the thumb zone?", a: "The thumb zone is the area of a smartphone screen that can be comfortably reached with one thumb during one-handed use. On a typical large phone, the bottom third of the screen is easily reachable; the top third requires repositioning the hand or using the other hand. Mobile-first design places primary navigation, CTAs, and key interactions in the thumb zone, not in the top corners. Apps like Instagram, Spotify, and Gmail have moved their core navigation to the bottom for exactly this reason." },
     { q: "Why is bottom navigation important in mobile design?", a: "Bottom navigation places the most-used actions within thumb reach without requiring hand repositioning. For websites, this means anchoring CTAs (call buttons, chat widgets, quote buttons) near the bottom of the viewport rather than in the header. Studies show bottom-positioned CTAs on mobile convert measurably higher than header-positioned equivalents because they eliminate the stretch gesture. For apps, bottom tab bars have become the standard navigation pattern precisely because they match natural thumb movement." },
     { q: "Should desktop design be ignored?", a: "No, desktop still matters, especially for B2B, SaaS, and high-consideration purchases. The mobile-first principle means you design the mobile experience before the desktop experience, not instead of it. The constraint of a small screen forces clarity: you must decide what is most important. That clarity almost always improves the desktop version too. Design mobile first, then expand, not the other way around." },
-    { q: "Does Google index mobile versions first?", a: "Yes. Google has used mobile-first indexing as its default since 2019 and rolled it out to all sites by 2021. This means Googlebot primarily crawls and evaluates the mobile version of your website to determine rankings. If your mobile site has less content, slower performance, or different structured data than your desktop site, your rankings reflect the weaker mobile version. Every piece of content, schema markup, and internal linking that exists on desktop must also be present on mobile." },
+    { q: "Does Google index mobile versions first?", a: "Yes. Google announced completion of mobile-first indexing in October 2023. Make the main text, images, structured data and links available to the smartphone crawler." },
     { q: "Is hiding content on mobile bad for SEO?", a: "Content hidden behind tabs, accordions, or CSS display:none on mobile used to be a concern, Google historically gave less weight to hidden content. Google's current guidance is that hidden content is indexed, but it may receive less weight than prominently visible content. For AEO (Answer Engine Optimisation) and AI search citability, hidden content is particularly problematic: AI crawlers like GPTBot and ClaudeBot parse HTML but may not execute JavaScript interactions that reveal hidden content. Keep important content visible in the HTML." },
     { q: "Are hamburger menus still useful on mobile?", a: "Hamburger menus are still widely used but have a usability cost: they hide navigation behind a tap, reducing discoverability. Research consistently shows that visible navigation (bottom tabs, persistent links) outperforms hidden hamburger menus for engagement. Hamburger menus are acceptable for secondary navigation with many items, but primary actions, contact, pricing, services, should be visible without requiring the menu to open." },
     { q: "How important is font size on mobile?", a: "Critical. Google specifically flags text smaller than 12px as a mobile usability issue in Search Console. Apple's Human Interface Guidelines recommend a minimum of 17px for body text; Google's Material Design recommends 16px. Small text on mobile causes users to pinch-zoom, which breaks layout flow and signals a poor mobile experience. In practice, 16–18px body text with 1.5–1.7 line height is the standard for comfortable mobile reading." },
     { q: "What is a good button size for mobile?", a: "Apple's guidelines recommend a minimum tap target of 44×44 points; Google's Material Design recommends 48×48dp. In practical CSS, buttons should be at least 48px tall with sufficient padding. Buttons that are too small cause tap errors, users miss and accidentally activate adjacent elements, which creates frustration and erodes trust. Full-width CTA buttons (100% container width) perform well on mobile because they maximize tap target size and visual prominence." },
     { q: "Should images be different on mobile?", a: "Yes, both in format and in composition. On mobile, images should be served at the appropriate resolution for the device (not a 2000px image scaled down in CSS, which wastes bandwidth). Use responsive image techniques: srcset and sizes attributes, or Next.js Image component, to serve appropriately sized images per breakpoint. Compositionally, images cropped for landscape desktop displays often crop poorly on portrait mobile viewports, art direction (different image crops per breakpoint) significantly improves mobile presentation." },
-    { q: "Is AMP still relevant?", a: "No, AMP (Accelerated Mobile Pages) has been deprecated as a Google ranking signal and its special treatment in search results (the AMP carousel) was removed in 2021. Core Web Vitals (LCP, INP, CLS) have replaced AMP as Google's performance standard. If your site achieves strong Core Web Vitals scores through proper optimization (next-gen images, minimal blocking scripts, server-side rendering), you get the same ranking benefit without the AMP constraints. Build fast natively; don't use AMP." },
+    { q: "Is AMP still relevant?", a: "Google indexes AMP pages under the same standards as other web pages. A responsive site can appear in Search without an AMP version. If you already maintain both, check that visitors can read the same content and complete the same actions on either URL." },
     { q: "Does mobile speed affect conversions?", a: "Yes, dramatically. Google's research shows that as page load time increases from 1 to 3 seconds, mobile bounce rate increases by 32%. At 5 seconds, bounce rate increase is 90%. Portent's research found conversion rates are highest at 1-second load time and drop consistently with each additional second. For mobile specifically, users are often on cellular networks with variable quality: a site that loads in 1.5 seconds on Wi-Fi may take 4 seconds on 4G. Lighthouse Performance scores above 90 are the minimum acceptable standard." },
     { q: "How many form fields should mobile forms have?", a: "As few as possible, ideally 3–5 fields for a lead generation form. Every additional field on mobile reduces completion rate. Expedia famously found that removing one field (company name) from their booking form increased annual revenue by $12 million. On mobile, typing is difficult, autocorrect creates errors, and attention is limited. Ask for the minimum: name, email or phone, and a brief message. Collect additional information after conversion." },
     { q: "Is horizontal scrolling bad on mobile?", a: "Yes, unintentional horizontal scrolling is a critical mobile usability error. It usually means content or an element is wider than the viewport, forcing users to scroll horizontally to see all content. This is typically caused by fixed-width elements, images without max-width:100%, or tables wider than the screen. Google flags horizontal scrolling as a mobile usability issue in Search Console, and it directly harms Core Web Vitals CLS scores. Fix all overflow:hidden violations and test on real devices." },
     { q: "Should phone numbers be clickable on mobile?", a: "Yes, always. Phone numbers on mobile websites should be wrapped in a tel: link so tapping them initiates a call directly. In HTML: <a href='tel:+15551234567'>+1 555 123 4567</a>. This removes friction from the most high-intent action a local business visitor can take. Many WordPress and page builder sites render phone numbers as plain text, making them impossible to tap-to-call. This is one of the highest-impact quick wins for mobile conversion rate optimization." },
     { q: "Does mobile UX affect brand trust?", a: "Yes, significantly. A slow, cramped, or visually broken mobile experience signals to users that a business does not invest in quality. Stanford's Web Credibility Research found that 75% of users judge a company's credibility based on website design. On mobile, where the experience is more intimate and the screen real estate is limited, poor UX is more immediately obvious. First impressions happen within 50 milliseconds: a mobile site that renders poorly in that window loses the user before they read a single word." },
-    { q: "Can mobile design improve SEO?", a: "Yes, mobile design improvements directly affect SEO through multiple mechanisms: Core Web Vitals (LCP, INP, CLS) are ranking signals and are measured on mobile; Google's mobile-first indexing means your mobile content determines rankings; mobile usability issues (small text, clickable elements too close together, viewport not configured) are flagged in Search Console and can suppress rankings; and page speed, which is critical on mobile cellular connections, is a ranking factor. Every point improvement in Lighthouse Performance score on mobile has a measurable SEO impact." },
+    { q: "Can mobile design improve SEO?", a: "A mobile redesign can make text and links easier to discover. Test whether Google’s smartphone crawler can access each important section. Use field data to assess performance and Search Console to track search visibility." },
     { q: "Is responsive design enough?", a: "Responsive design (adapting one codebase to all screen sizes via CSS media queries) is the correct technical approach, but it is not enough on its own. Responsive design handles layout reflow, it does not guarantee a good mobile experience. A responsive site designed desktop-first typically still has navigation requiring two-handed use, CTAs in hard-to-reach positions, images cropped for landscape viewports, and content hierarchy built for large screens. The combination of responsive implementation with mobile-first design thinking is the 2026 standard." },
-    { q: "What is mobile-first indexing?", a: "Mobile-first indexing is Google's default crawling and ranking methodology, active since 2019. Googlebot's primary crawler is a mobile smartphone user agent, it renders and evaluates the mobile version of your page to determine content, structured data, and quality. If your desktop and mobile versions differ (different content, different structured data, different internal links), your rankings reflect the mobile version. Pages with strong desktop experiences but weak mobile experiences rank based on the weaker mobile version. This is why mobile-first design is not optional, it is directly tied to search visibility." },
+    { q: "What is mobile-first indexing?", a: "Google uses the version of a page its smartphone crawler can access for indexing. If a desktop page lists every service and its mobile version omits half of them, Google may miss those services." },
     { q: "Should popups be avoided on mobile?", a: "Intrusive interstitials (popups that cover the main content) on mobile are a direct Google ranking penalty risk. In 2017, Google introduced a specific signal penalizing pages where content is not immediately accessible due to popups. Small banners, cookie consent notices, and age verification dialogs are exempt, but full-screen popups that appear immediately on page load can result in ranking suppression. Beyond rankings, popups on mobile have significantly lower engagement rates than on desktop because they are harder to dismiss and more disruptive to the reading flow." },
     { q: "Is one-handed usage common on mobile?", a: "Yes, studies show approximately 49% of smartphone users hold their phone with one hand and operate it with one thumb exclusively. Another 36% cradle the phone in one hand and tap with the index finger of the other. Only 15% use both thumbs. This means the majority of mobile users have limited reach to the top of the screen during typical use. The implications for design are direct: navigation, primary CTAs, and key interactive elements should be positioned in the lower half of the screen." },
     { q: "Do mobile users scan more than desktop users?", a: "Yes. Nielsen Norman Group's eye-tracking research shows mobile reading patterns are more fragmented than desktop, users scan in an F-pattern or spot pattern, fixating on headings and the first words of paragraphs. On mobile, the narrower viewport means users see fewer words per line and scroll more frequently. Content for mobile should: use short paragraphs (2–3 sentences), front-load key information in the first sentence of each paragraph, use subheadings every 150–200 words, and avoid dense blocks of text." },
@@ -945,7 +949,7 @@ export const POSTS: BlogPost[] = [
       </p>
 
       <p>
-        Mobile is not a smaller version of your website. It is the main version. Everything else is secondary.
+        Compare your service pages on a phone and a desktop. Can a visitor reach the same prices, specifications and contact details on either? Google completed <a href="https://developers.google.com/search/blog/2023/10/mobile-first-is-here">its move to mobile-first indexing</a> in October 2023.
       </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">Why Mobile Behavior Is Different</h2>
@@ -1037,6 +1041,7 @@ export const POSTS: BlogPost[] = [
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Oct 12, 2024',
+  dateModified: 'Jan 25, 2026',
   readTime: '15 min read',
   imageUrl: '/blog-images/shopify-vs-woocommerce-india-comparison.webp',
   keyTakeaways: [
@@ -1200,6 +1205,7 @@ export const POSTS: BlogPost[] = [
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Oct 10, 2024',
+  dateModified: 'Jan 25, 2026',
   readTime: '8 min read',
   imageUrl: '/blog-images/reduce-cart-abandonment-ui-ux.webp',
   keyTakeaways: [
@@ -1369,6 +1375,7 @@ export const POSTS: BlogPost[] = [
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Oct 08, 2024',
+  dateModified: 'Jan 25, 2026',
   readTime: '10 min read',
   imageUrl: '/blog-images/scaling-ecommerce-infrastructure.webp',
   keyTakeaways: [
@@ -1536,6 +1543,7 @@ export const POSTS: BlogPost[] = [
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Oct 05, 2024',
+  dateModified: 'Jan 25, 2026',
   readTime: '7 min read',
   imageUrl: '/blog-images/quick-commerce-app-design-trends.webp',
   meta: {
@@ -1723,11 +1731,12 @@ export const POSTS: BlogPost[] = [
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Oct 03, 2024',
+  dateModified: 'Dec 11, 2026',
   readTime: '9 min read',
   imageUrl: '/blog-images/best-payment-gateway-india-2026.webp',
   keyTakeaways: [
     "Razorpay performs well for Indian cards and net banking.",
-    "Stripe is suitable for international and export focused businesses.",
+    "New Stripe accounts in India require an invitation.",
     "PhonePe works well for UPI heavy payment flows.",
     "Routing payments across multiple gateways improves success rates.",
     "Payment reliability directly affects revenue and customer trust."
@@ -1739,7 +1748,7 @@ export const POSTS: BlogPost[] = [
     { q: "What is MDR?", a: "The fee charged by gateways for processing each transaction." },
     { q: "Is UPI free for merchants?", a: "Most UPI transactions have zero or very low charges." },
     { q: "Which gateway works best for Indian cards?", a: "Razorpay generally performs well with Indian card networks." },
-    { q: "Is Stripe available in India?", a: "Yes, but it is mainly used for international payments." },
+    { q: "Is Stripe available in India?", a: "New accounts for Indian businesses are available by invitation. Stripe says it prioritizes businesses expanding internationally. Confirm approval before planning your integration." },
     { q: "Can PhonePe be used as a gateway?", a: "Yes. PhonePe offers merchant payment solutions for UPI." },
     { q: "Do I need more than one gateway?", a: "Yes. A backup gateway reduces failed payments." },
     { q: "What is a payment aggregator?", a: "A service that allows merchants to accept multiple payment methods through one integration." },
@@ -1808,7 +1817,7 @@ export const POSTS: BlogPost[] = [
       </p>
 
       <p>
-        Businesses selling outside India often combine Stripe with a domestic gateway.
+        If you are opening a new account, check <a href="https://support.stripe.com/questions/stripe-accounts-are-invite-only-in-india">Stripe’s India onboarding policy</a> first. Active accounts remain supported.
       </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">PhonePe and the UPI Focus</h2>
@@ -1890,6 +1899,7 @@ export const POSTS: BlogPost[] = [
   category: 'Maintenance & Security',
   author: 'Bhavesh Barot',
   date: 'Oct 01, 2024',
+  dateModified: 'Jan 25, 2026',
   readTime: '11 min read',
   imageUrl: '/blog-images/wordpress-security-audit-guide.webp',
   meta: {
@@ -2088,6 +2098,7 @@ export const POSTS: BlogPost[] = [
   category: 'Maintenance & Security',
   author: 'Bhavesh Barot',
   date: 'Sep 25, 2024',
+  dateModified: 'Dec 11, 2026',
   readTime: '9 min read',
   imageUrl: '/blog-images/core-web-vitals-optimization-service.webp',
   meta: {
@@ -2099,15 +2110,15 @@ export const POSTS: BlogPost[] = [
     "Interaction to Next Paint measures real world responsiveness, not just first clicks.",
     "Cumulative Layout Shift tracks how stable your page feels while loading.",
     "Strong Core Web Vitals improve SEO, conversions, and user trust together.",
-    "Mobile performance matters more than desktop for rankings."
+    "Measure the 75th percentile separately for phones and desktops."
   ],
   faqs: [
     { q: "What are Core Web Vitals?", a: "They are Google metrics that measure real user experience related to loading, interaction, and visual stability." },
     { q: "Why did Google replace FID with INP?", a: "FID measured only the first interaction, while INP measures responsiveness across the entire session." },
-    { q: "What is a good INP score?", a: "An INP under 200 milliseconds is considered good." },
-    { q: "Does Core Web Vitals affect SEO?", a: "Yes, they are a ranking factor and a tie breaker between similar pages." },
+    { q: "What is a good INP score?", a: "An INP of 200 milliseconds or less at the 75th percentile meets the good threshold. Check mobile and desktop separately." },
+    { q: "Does Core Web Vitals affect SEO?", a: "Google uses Core Web Vitals in its ranking systems. Passing the thresholds does not guarantee a particular search position." },
     { q: "Do Core Web Vitals affect conversions?", a: "Yes, faster and more stable pages convert better." },
-    { q: "Is mobile performance more important than desktop?", a: "Yes, Google evaluates performance using mobile first indexing." },
+    { q: "Is mobile performance more important than desktop?", a: "Measure both. Google’s Core Web Vitals thresholds apply separately to mobile and desktop visits." },
     { q: "How do I measure Core Web Vitals?", a: "Use Google PageSpeed Insights, Search Console, and Chrome DevTools." },
     { q: "What is LCP?", a: "It measures how long it takes for the main visible content to load." },
     { q: "What causes poor LCP?", a: "Slow servers, large images, render blocking resources, and poor caching." },
@@ -2136,7 +2147,7 @@ export const POSTS: BlogPost[] = [
       </p>
 
       <p>
-        In 2027, Core Web Vitals matter more than ever because the web has become heavier, more interactive, and more dependent on JavaScript. Users expect instant feedback. When a page loads slowly or ignores taps, frustration builds quickly.
+        Google assesses the 75th percentile of real visits. A page passes when LCP is at most 2.5 seconds, INP is at most 200 milliseconds and CLS is at most 0.1. Check phone and desktop visits separately using the <a href="https://web.dev/articles/vitals">published Core Web Vitals thresholds</a>.
       </p>
 
       <p>
@@ -2300,6 +2311,7 @@ export const POSTS: BlogPost[] = [
   category: 'Maintenance & Security',
   author: 'Bhavesh Barot',
   date: 'Sep 22, 2024',
+  dateModified: 'Jan 25, 2026',
   readTime: '7 min read',
   imageUrl: '/blog-images/cost-of-website-downtime-calculator.webp',
   meta: {
@@ -2485,6 +2497,7 @@ export const POSTS: BlogPost[] = [
   category: 'Maintenance & Security',
   author: 'Bhavesh Barot',
   date: 'Sep 20, 2024',
+  dateModified: 'Jan 25, 2026',
   readTime: '8 min read',
   imageUrl: '/blog-images/wordpress-speed-optimization-plugin-audit.webp',
   meta: {
@@ -2742,6 +2755,7 @@ export const POSTS: BlogPost[] = [
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Sep 18, 2024',
+  dateModified: 'Jan 25, 2026',
   readTime: '10 min read',
   imageUrl: '/blog-images/aio-artificial-intelligence-optimization-guide.webp',
   meta: {
@@ -2913,6 +2927,7 @@ export const POSTS: BlogPost[] = [
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Sep 15, 2024',
+  dateModified: 'Jan 25, 2026',
   readTime: '12 min read',
   imageUrl: '/blog-images/headless-commerce-pros-cons.webp',
   keyTakeaways: [
@@ -3167,6 +3182,7 @@ export const POSTS: BlogPost[] = [
   category: 'Emerging Tech',
   author: 'Bhavesh Barot',
   date: 'Sep 12, 2024',
+  dateModified: 'Jan 25, 2026',
   readTime: '8 min read',
   imageUrl: '/blog-images/local-seo-multi-location-business.webp',
   keyTakeaways: [
@@ -3344,6 +3360,7 @@ export const POSTS: BlogPost[] = [
   category: 'E-Commerce Development',
   author: 'Bhavesh Barot',
   date: 'Sep 10, 2024',
+  dateModified: 'Jan 25, 2026',
   readTime: '7 min read',
   imageUrl: '/blog-images/color-psychology-web-design-india.webp',
   meta: {
@@ -3612,6 +3629,7 @@ export const POSTS: BlogPost[] = [
   category: 'Web Design & Strategy',
   author: 'Bhavesh Barot',
   date: 'Sep 08, 2024',
+  dateModified: 'Jan 25, 2026',
   readTime: '9 min read',
   imageUrl: '/blog-images/mvp-development-strategy-startups.webp',
   meta: {

@@ -13,7 +13,7 @@ const UPDATED = '2026-11-30';
 const TITLE = 'WhatsApp AI Chatbot UK | WhatsApp Business API | FactoryJet';
 const H1 = 'WhatsApp AI Chatbot for UK Businesses, Built on the WhatsApp Business API';
 const DESCRIPTION =
-  'Custom WhatsApp AI chatbots for UK businesses, built on the WhatsApp Business API. Meta’s UK message rates, opt-in, templates, the 24-hour window and how we build.';
+  'Build a WhatsApp AI chatbot for your UK business. See how Meta message rates, customer opt-in, templates and the 24-hour reply window affect the design.';
 
 /* Colours and fonts, copied by value from ../ai-agents/ai-agents.css so inline
    styles stay on-system without CSS custom property references in this file. */

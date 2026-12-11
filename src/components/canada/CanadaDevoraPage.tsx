@@ -58,7 +58,7 @@ export default function CanadaDevoraPage({ page }: { page: CanadaPage }) {
   const shortName = page.title.split(' | ')[0];
   const crumbs = [{ name: 'FactoryJet', item: 'https://factoryjet.com' }, { name: 'Canada', item: 'https://factoryjet.com/ca' }, { name: shortName, item: `https://factoryjet.com${page.slug}` }];
   const schema = [
-    { '@context': 'https://schema.org', '@type': page.article ? 'BlogPosting' : 'Service', name: page.heading, ...(page.article ? { headline: page.heading, author: { '@type': 'Person', name: 'Bhavesh Barot', url: 'https://factoryjet.com/author/bhavesh-barot' }, publisher: { '@id': 'https://factoryjet.com/#organization' }, inLanguage: 'en-CA' } : { provider: { '@id': 'https://factoryjet.com/#organization' }, areaServed: { '@type': 'Country', name: 'Canada' } }), description: page.description, url: `https://factoryjet.com${page.slug}` },
+    { '@context': 'https://schema.org', '@type': page.article ? 'BlogPosting' : 'Service', name: page.heading, ...(page.article ? { headline: page.heading, datePublished: page.datePublished, image: `https://factoryjet.com${visual.src}`, author: { '@type': 'Person', name: 'Bhavesh Barot', url: 'https://factoryjet.com/author/bhavesh-barot' }, publisher: { '@id': 'https://factoryjet.com/#organization' }, inLanguage: 'en-CA' } : { provider: { '@id': 'https://factoryjet.com/#organization' }, areaServed: { '@type': 'Country', name: 'Canada' } }), description: page.description, url: `https://factoryjet.com${page.slug}` },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs.map((crumb, index) => ({ '@type': 'ListItem', position: index + 1, ...crumb })) },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: page.faqs.map(faq => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.plainAnswer } })) },
   ];
@@ -74,7 +74,7 @@ export default function CanadaDevoraPage({ page }: { page: CanadaPage }) {
           <nav className="cd-crumbs" aria-label="Breadcrumb"><a href="/ca">Canada</a><span aria-hidden="true">/</span><span>{shortName}</span></nav>
           <p className="cd-eyebrow" data-hero-rise>FactoryJet / {page.article ? 'A Canadian buyer guide' : 'Services for Canadian businesses'}</p>
           <h1 data-mask-heading>{page.heading}</h1>
-          {page.article && <p className="cd-byline" data-hero-rise>By <a href="/author/bhavesh-barot">Bhavesh Barot</a> · {Math.ceil(page.wordCount / 220)} min read</p>}
+          {page.article && <p className="cd-byline" data-hero-rise>By <a href="/author/bhavesh-barot">Bhavesh Barot</a> · <time dateTime={page.datePublished}>{new Date(page.datePublished!).toLocaleDateString('en-CA', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}</time> · {Math.ceil(page.wordCount / 220)} min read</p>}
           <div className="cd-hero-lead" data-hero-rise><Blocks blocks={page.hero} context={page.heading} /></div>
           {!page.article && <div className="cd-hero-form" data-hero-rise><HeroInlineForm showLabels region="ca" source={`ca_devora_hero_${page.id}`} formId={`${rootId}-hero-form`} service={shortName} submitLabel="Discuss my project" trustText="Share the task and the systems involved. No passwords or private records." /></div>}
           <a className="cd-scroll-link" href="#page-content">Explore the details <ArrowDown size={17} aria-hidden="true" /></a>

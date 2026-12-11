@@ -1,6 +1,7 @@
 import ComparisonPage, { comparisonMetadata, type ComparisonData } from '@/components/v2/ComparisonPage';
 
 const comparison = {
+  "datePublished": "2026-12-04",
   "firm": "Master of Code Global",
   "title": "FactoryJet vs Master of Code Global: AI Agent Fit",
   "description": "Compare Master of Code Global and FactoryJet for custom AI agents. Inspect workflow evidence, pilot scope, human review and code ownership.",

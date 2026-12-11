@@ -35,7 +35,7 @@ const READ_ON = '29 October 2026';
 const TITLE = 'Shopify & Shopify Plus Support and Maintenance UK | FactoryJet';
 const H1 = 'Shopify and Shopify Plus Support and Maintenance UK for Established Stores';
 const DESCRIPTION =
-  'Shopify and Shopify Plus support and maintenance for UK stores: theme and app upkeep, the 2027 script-tag deadline, Xero, Sage and Linnworks links. Each change quoted first. No monthly minimum.';
+  'UK Shopify maintenance covers themes, apps and Xero, Sage or Linnworks links. See what changes when Shopify retires storefront script tags on 1 March 2027.';
 
 /* Design tokens, copied by value from ../ai-agents/ai-agents.css so inline
    styles stay on-system without CSS custom property references in this file. */

@@ -66,7 +66,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 const CANONICAL_URL = 'https://factoryjet.com/services/international-seo';
 const PAGE_TITLE = 'International SEO Services & Consultant | FactoryJet';
 const PAGE_DESC =
-  'International SEO for businesses selling in more than one country: site structure, hreflang, market-by-market keyword research, localised pages and AI search in each market. Audit first.';
+  'International SEO for businesses selling across borders. Audit country targeting and hreflang, then plan local keywords, content and AI search by market.';
 const PAGE_PUBLISHED = '2026-11-24';
 const PAGE_MODIFIED = '2026-11-24';
 const CHECKED_ON = '24 Nov 2026';

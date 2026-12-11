@@ -175,12 +175,12 @@ const FAQ_ITEMS: { cat: FaqCat; question: string; answer: string }[] = [
 export const metadata: Metadata = {
   title: 'Ecommerce SEO Agency UK: SEO Services for Online Stores | FactoryJet',
   description:
-    'SEO services for ecommerce stores in the UK on Shopify, WooCommerce, Magento and BigCommerce: category pages, product pages, Google Shopping and AI answers. Free audit.',
+    'UK ecommerce SEO for Shopify, WooCommerce, Magento and BigCommerce. Request a free audit of category and product pages, Google Shopping and AI visibility.',
   alternates: { canonical: CANONICAL, languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL } },
   openGraph: {
     title: 'Ecommerce SEO Agency UK: SEO Services for Online Stores | FactoryJet',
     description:
-      'SEO services for ecommerce stores in the UK on Shopify, WooCommerce, Magento and BigCommerce: category pages, product pages, Google Shopping and AI answers. Free audit.',
+      'UK ecommerce SEO for Shopify, WooCommerce, Magento and BigCommerce. Request a free audit of category and product pages, Google Shopping and AI visibility.',
     url: CANONICAL,
     siteName: 'FactoryJet',
     locale: 'en_GB',

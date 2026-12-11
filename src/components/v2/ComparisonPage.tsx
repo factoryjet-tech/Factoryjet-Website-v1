@@ -6,6 +6,8 @@ import FAQ, { type FAQItem } from './FAQ';
 
 export interface ComparisonData {
   firm: string;
+  datePublished: string;
+  dateModified?: string;
   path: string;
   title: string;
   description: string;
@@ -31,7 +33,13 @@ export function comparisonMetadata(data: ComparisonData): Metadata {
     title: { absolute: data.title },
     description: data.description,
     alternates: { canonical: url },
-    openGraph: { title: data.title, description: data.description, url, type: 'website' },
+    openGraph: {
+      title: data.title,
+      description: data.description,
+      url,
+      type: 'website',
+      images: [{ url: 'https://factoryjet.com/og-default.png', width: 1200, height: 630, alt: 'FactoryJet' }],
+    },
     twitter: { card: 'summary', title: data.title, description: data.description },
   };
 }
@@ -42,7 +50,18 @@ export default function ComparisonPage({ data }: { data: ComparisonData }) {
     '@context': 'https://schema.org',
     '@graph': [
       { '@type': 'WebPage', '@id': url, url, name: data.headline, description: data.description,
-        dateModified: data.comparedOn?.iso ?? '2026-12-02', author: { '@type': 'Organization', name: 'FactoryJet' } },
+        mainEntity: { '@id': `${url}#article` } },
+      {
+        '@type': 'Article',
+        '@id': `${url}#article`,
+        mainEntityOfPage: { '@id': url },
+        headline: data.headline,
+        datePublished: data.datePublished,
+        dateModified: data.dateModified ?? data.datePublished,
+        description: data.description,
+        author: { '@type': 'Organization', '@id': 'https://factoryjet.com/#organization', name: 'FactoryJet' },
+        publisher: { '@id': 'https://factoryjet.com/#organization' },
+      },
       { '@type': 'FAQPage', mainEntity: data.faqs.map(({ question, answer }) => ({
         '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer },
       })) },
@@ -108,7 +127,7 @@ export default function ComparisonPage({ data }: { data: ComparisonData }) {
             <nav className="cmp-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / FactoryJet vs {data.firm}</nav>
             <div className="cmp-hero-grid">
               <div>
-                <span className="cmp-eyebrow">Supplier comparison · December 2026</span>
+                <span className="cmp-eyebrow">Supplier comparison · Published <time dateTime={data.datePublished}>{new Date(data.datePublished).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}</time></span>
                 <h1 id="comparison-title">{data.headline}</h1>
                 <p className="cmp-lead">{data.buyer}</p>
                 <HeroInlineForm region="us" source={`comparison_${data.path.split('-vs-')[1]}_hero`} service={data.service} submitLabel="Discuss my project" trustText={data.formTrustText ?? 'Send the systems and workflow you need to connect. Each phase is scoped and priced before work starts.'} />

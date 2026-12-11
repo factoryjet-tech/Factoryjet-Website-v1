@@ -1258,7 +1258,7 @@ export const CITY_DEPTH: Record<string, CityDepth> = {
     },
     copy: {
       metaTitle: 'Web Design Plymouth, Devon & Cornwall | FactoryJet',
-      metaDescription: 'Website design, development and online stores for Plymouth, Devon and east Cornwall firms. Fixed price per agreed scope, you own the code, UK cost ranges explained.',
+      metaDescription: 'Web design and online stores for firms in Plymouth, Devon and east Cornwall. Compare UK build costs, agree a fixed price and own the code.',
       h1: 'Web design and online stores for Plymouth businesses',
       catchmentTitle: 'Web design across Devon and east Cornwall',
       faqTitle: 'Plymouth web design questions',

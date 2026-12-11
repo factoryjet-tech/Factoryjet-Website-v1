@@ -40,5 +40,11 @@ for meta in json.loads((SOURCE/'manifest.json').read_text()):
  if wc<2500 or len(faqs)<15:raise SystemExit(f"{meta['id']} fails: {wc} words, {len(faqs)} FAQs")
  pages.append({**meta,'heading':h1.removeprefix('# ').strip(),'hero':blocks(hero),'sections':sections,'faqs':faqs,'wordCount':wc,'article':meta['slug'].startswith('/blog/')})
 (ROOT/'src/data/canada/pages.json').write_text(json.dumps(pages,ensure_ascii=False,separators=(',',':'))+'\n')
-(ROOT/'src/data/canada/catalog.json').write_text(json.dumps([{k:p[k] for k in ['id','slug','title','description','heading','article','wordCount']} for p in pages],ensure_ascii=False,separators=(',',':'))+'\n')
+catalog = []
+for page in pages:
+ entry = {key:page[key] for key in ('id','slug','title','description','heading','article','wordCount')}
+ if page['article']:
+  entry['datePublished'] = page['datePublished']
+ catalog.append(entry)
+(ROOT/'src/data/canada/catalog.json').write_text(json.dumps(catalog,ensure_ascii=False,separators=(',',':'))+'\n')
 print(f'Built {len(pages)} Canada pages; {sum(p["wordCount"] for p in pages)} words; {sum(len(p["faqs"]) for p in pages)} FAQs')

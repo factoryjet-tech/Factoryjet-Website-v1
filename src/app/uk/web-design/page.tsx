@@ -189,7 +189,7 @@ const jsonLd = {
 export const metadata: Metadata = {
   title: 'Website Design UK: Web Design Agency | FactoryJet',
   description:
-    'Website design UK businesses can measure, on Next.js, WordPress, Webflow or Shopify. Sourced UK cost ranges, fixed price per scope, working demo before you sign.',
+    'Compare UK website design costs for Next.js, WordPress, Webflow and Shopify. FactoryJet quotes a fixed price and shows you a working demo before you sign.',
   // Emits the same cluster the India and US web-design pages emit, so the
   // en-GB reciprocal actually resolves. Previously canonical-only.
   alternates: { canonical: CANONICAL, languages: webDesignAlternates },

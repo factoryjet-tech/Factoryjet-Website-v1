@@ -235,7 +235,7 @@ const jsonLd = {
 export const metadata: Metadata = {
   title: 'Web Design London | Website Design Company | FactoryJet',
   description:
-    'Web design in London on Next.js, WordPress, Webflow or Shopify. Sourced London cost ranges, WordPress to Next.js moves, fixed price per scope, demo before you sign.',
+    'Compare London web design costs for Next.js, WordPress, Webflow and Shopify, including WordPress migrations. See a working demo before you sign.',
   alternates: {
     canonical: CANONICAL,
     languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL },

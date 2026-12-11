@@ -51,7 +51,7 @@ import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 const CANONICAL_URL = 'https://factoryjet.com/services/seo-copywriting';
 const PAGE_TITLE = 'SEO Copywriting Services for Websites and Stores | FactoryJet';
 const PAGE_DESC =
-  'SEO copywriting for service businesses and online stores: service, location, product and category pages, blog posts and FAQs, researched from search data and reviewed by a person.';
+  'SEO copywriting for service and location pages, product listings, categories and blogs. We research what buyers search for and review each page.';
 const PAGE_PUBLISHED = '2026-11-24';
 const PAGE_MODIFIED = '2026-11-24';
 const CHECKED_ON = '24 Nov 2026';

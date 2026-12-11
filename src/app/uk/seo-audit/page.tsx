@@ -226,7 +226,7 @@ const jsonLd = {
 export const metadata: Metadata = {
   title: 'SEO Audit Services UK: Free, Human-Reviewed Audit | FactoryJet',
   description:
-    'SEO audit services for UK sites, read by a senior person: technical, content, links and AI answers. UK audits usually cost £1,000 to £5,000. Ours is free, with a 90-day plan.',
+    'A senior reviewer checks your UK site for technical issues, content gaps, links and AI search visibility. The free SEO audit includes a 90-day plan.',
   alternates: { canonical: CANONICAL, languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL } },
   openGraph: {
     title: 'SEO Audit Services UK: Free, Human-Reviewed Audit | FactoryJet',

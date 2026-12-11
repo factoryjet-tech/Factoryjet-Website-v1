@@ -239,7 +239,7 @@ const jsonLd = {
 export const metadata: Metadata = {
   title: TITLE,
   description:
-    'UK AI agency that builds AI agents and chatbots into your CRM, helpdesk, phone and email. Demo on your own data before you sign. Fixed price per phase. You own the code.',
+    'UK AI agents and chatbots for your CRM, helpdesk, phone and email. See a demo on your data, agree a fixed price for each phase and own the code.',
   alternates: { canonical: CANONICAL, languages: { 'en-GB': CANONICAL, 'x-default': CANONICAL } },
   openGraph: {
     title: TITLE,

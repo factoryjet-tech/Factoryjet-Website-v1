@@ -48,7 +48,7 @@ const PROVIDERS_READ_ON = '30 November 2026';
 const TITLE = 'Shopify EDI Integration UK: EANCOM, Tradacoms, Providers | FactoryJet';
 const H1 = 'Shopify EDI Integration for UK Suppliers';
 const DESCRIPTION =
-  'Shopify EDI integration for UK suppliers: EANCOM orders from retailers into Shopify, despatch advice and VAT invoices back, linked to Xero, Sage or your ERP, with six EDI providers compared.';
+  'Connect UK retailers’ EANCOM orders to Shopify, send despatch advice and VAT invoices, and sync Xero, Sage or your ERP. Compare six EDI providers.';
 
 /* Design values, copied from ../ai-agents/ai-agents.css so inline styles stay
    on-system without CSS custom property references in this file. */

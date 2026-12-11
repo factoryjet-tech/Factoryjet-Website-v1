@@ -18,7 +18,7 @@ const LINK = { color: 'var(--pp-orange-dark)', fontWeight: 600, textDecoration: 
 
 const PAGE_TITLE = 'Faire Wholesale B2B Agency: Fees and ERP Sync | FactoryJet';
 const PAGE_DESCRIPTION =
-  'For North American brands, Faire lists 15% plus $10 on opening marketplace orders, 15% on reorders and 0% on qualified Faire Direct orders. Processing fees apply.';
+  'For North American brands, Faire lists 15% plus $10 for opening marketplace orders, 15% for reorders and 0% for qualified Direct orders. Processing fees apply.';
 
 // Freshness signal. Bump only when the page content actually changes.
 const PAGE_MODIFIED = '2026-11-26';

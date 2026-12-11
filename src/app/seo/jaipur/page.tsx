@@ -365,7 +365,9 @@ export default function JaipurSeoPage() {
               <a href="/seo" className="font-semibold text-[#B23E13] underline underline-offset-2">
                 what our SEO company in India covers
               </a>{' '}
-              and how the work is structured.
+              and how the work is structured.{' '}
+              For search and paid campaigns together, see{' '}
+              <a href="/digital-marketing/jaipur" className="font-semibold text-[#B23E13] underline underline-offset-2">digital marketing in Jaipur</a>.
             </p>
           </div>
         </section>
