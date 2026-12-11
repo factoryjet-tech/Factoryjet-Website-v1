@@ -298,8 +298,8 @@ const WEBPAGE_SCHEMA = {
   },
   publisher: { '@type': 'Organization', '@id': 'https://factoryjet.com/#organization', name: 'FactoryJet', url: 'https://factoryjet.com' },
   about: [
-    { '@type': 'SoftwareApplication', name: 'Oracle NetSuite', applicationCategory: 'BusinessApplication' },
-    { '@type': 'SoftwareApplication', name: 'QuickBooks', applicationCategory: 'BusinessApplication' },
+    { '@type': 'Thing', name: 'Oracle NetSuite' },
+    { '@type': 'Thing', name: 'QuickBooks' },
   ],
 };
 

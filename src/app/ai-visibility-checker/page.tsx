@@ -113,25 +113,19 @@ const webPageSchema = {
   about: { '@id': `${URL}#app` },
 };
 
+// Typed CreativeWork (the parent of SoftwareApplication): Google's software app rule needs a rating
+// or review, and the checker has none to state.
 const appSchema = {
   '@context': 'https://schema.org',
-  '@type': 'SoftwareApplication',
+  '@type': 'CreativeWork',
   '@id': `${URL}#app`,
   name: 'FactoryJet AI Visibility Checker',
-  applicationCategory: 'BusinessApplication',
-  operatingSystem: 'Web',
   url: URL,
   description:
     'A free tool that checks whether ChatGPT, Perplexity, and Google AI Overviews recommend your business, scores your AI visibility, and lists the fixes.',
   dateModified: PAGE_MODIFIED,
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   provider: { '@type': 'Organization', '@id': 'https://factoryjet.com/#organization', name: 'FactoryJet' },
-  featureList: [
-    'Checks ChatGPT, Perplexity, and Google AI Overviews',
-    'AI visibility score out of 100',
-    'Competitor share of voice in AI answers',
-    'Prioritized, plain-English fixes',
-  ],
 };
 
 const faqSchema = {

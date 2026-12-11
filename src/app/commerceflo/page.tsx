@@ -140,30 +140,21 @@ const FAQ_SCHEMA = {
 const ORG_SCHEMA = { '@context': 'https://schema.org', '@type': 'Organization', '@id': 'https://factoryjet.com/#organization', name: 'FactoryJet', url: 'https://factoryjet.com' };
 
 // The product entity. No offers block: nothing is priced publicly, so any price (even "0") would be false.
+// Typed CreativeWork (the parent of SoftwareApplication), because Google's software app rule needs
+// offers plus a rating or review, and Commerceflo has no public price, rating or review to state.
 const SOFTWAREAPP_SCHEMA = {
   '@context': 'https://schema.org',
-  '@type': 'SoftwareApplication',
+  '@type': 'CreativeWork',
   '@id': 'https://factoryjet.com/commerceflo#software',
   name: 'Commerceflo',
   alternateName: ['Commerceflo by FactoryJet', 'Commerceflo.ai'],
   url: CF_HOME,
   sameAs: [CF_HOME],
-  applicationCategory: 'BusinessApplication',
-  applicationSubCategory: 'AI commerce operator',
-  operatingSystem: 'Web',
   description:
     'Commerceflo by FactoryJet is an AI commerce operator in early access. It runs DTC, B2B, marketplace and retail POS selling on one data model, and eight named AI agents propose changes with their reasoning and act after a person approves or under an auto-approve threshold.',
   creator: { '@id': 'https://factoryjet.com/#organization' },
   publisher: { '@id': 'https://factoryjet.com/#organization' },
   mainEntityOfPage: { '@id': `${PAGE_URL}#webpage` },
-  featureList: [
-    'DTC storefront, B2B portal, marketplace and retail POS selling on one data model',
-    'Eight named agents: Inventory, Pricing, Content, Customer, Growth, Fulfillment, Financial and Compliance',
-    'Propose, approve, execute loop with optional auto-approve thresholds',
-    'API-first, headless and event-driven architecture',
-    'B2B features including customer-specific pricing, quote-to-order and Net 30, 60 or 90 terms',
-    'AI features powered in part by the Anthropic Claude API',
-  ],
 };
 
 const SERVICE_SCHEMA = {

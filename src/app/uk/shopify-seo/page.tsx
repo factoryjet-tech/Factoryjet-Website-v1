@@ -212,7 +212,7 @@ const jsonLd = {
       inLanguage: 'en-GB',
       datePublished: '2026-08-01',
       dateModified: UPDATED,
-      isPartOf: { '@id': 'https://factoryjet.com/#organization' },
+      isPartOf: { '@id': 'https://factoryjet.com/#website' },
       breadcrumb: { '@id': `${CANONICAL}#breadcrumb` },
     },
     {

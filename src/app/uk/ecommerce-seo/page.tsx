@@ -207,7 +207,7 @@ const jsonLd = {
       url: CANONICAL,
       name: 'Ecommerce SEO Agency UK',
       inLanguage: 'en-GB',
-      isPartOf: { '@id': 'https://factoryjet.com/#organization' },
+      isPartOf: { '@id': 'https://factoryjet.com/#website' },
       about: { '@id': `${CANONICAL}#service` },
       /* Freshness is weighted by Perplexity and Google AI Overviews, and this page carries
          ONS figures that are re-published monthly. Keep this in step with UPDATED. */

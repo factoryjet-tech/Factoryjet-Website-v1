@@ -199,7 +199,7 @@ const jsonLd = {
       name: 'SEO Audit Services UK',
       inLanguage: 'en-GB',
       dateModified: UPDATED,
-      isPartOf: { '@id': 'https://factoryjet.com/#organization' },
+      isPartOf: { '@id': 'https://factoryjet.com/#website' },
     },
     {
       '@type': 'ItemList',

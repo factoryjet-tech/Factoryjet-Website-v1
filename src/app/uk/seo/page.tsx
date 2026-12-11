@@ -192,7 +192,7 @@ const jsonLd = {
       name: 'SEO Consultant UK',
       inLanguage: 'en-GB',
       dateModified: UPDATED,
-      isPartOf: { '@id': 'https://factoryjet.com/#organization' },
+      isPartOf: { '@id': 'https://factoryjet.com/#website' },
       about: { '@id': `${CANONICAL}#service` },
       breadcrumb: { '@id': `${CANONICAL}#breadcrumb` },
     },

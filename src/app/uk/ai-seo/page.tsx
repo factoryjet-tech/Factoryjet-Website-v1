@@ -174,7 +174,7 @@ const jsonLd = {
         'A UK AI SEO and GEO agency page: answer engine optimisation services, generative engine optimisation, what GEO and AI SEO cost in the UK, and how to get named in ChatGPT, Gemini, Perplexity, Copilot and Google AI Overviews.',
       inLanguage: 'en-GB',
       dateModified: UPDATED,
-      isPartOf: { '@id': 'https://factoryjet.com/#organization' },
+      isPartOf: { '@id': 'https://factoryjet.com/#website' },
       author: { '@id': 'https://factoryjet.com/#bhavesh-barot' },
       publisher: { '@id': 'https://factoryjet.com/#organization' },
       primaryImageOfPage: { '@type': 'ImageObject', url: 'https://factoryjet.com/images/uk/ai-seo-og.webp' },

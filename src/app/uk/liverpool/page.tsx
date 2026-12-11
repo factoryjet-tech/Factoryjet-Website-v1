@@ -122,7 +122,7 @@ const jsonLd = {
       name: 'SEO and Web Design Liverpool | Local & AI SEO | FactoryJet',
       inLanguage: 'en-GB',
       dateModified: PAGE_MODIFIED,
-      isPartOf: { '@id': 'https://factoryjet.com/#organization' },
+      isPartOf: { '@id': 'https://factoryjet.com/#website' },
       about: { '@id': `${CANONICAL}#service` },
       author: {
         '@type': 'Person',
