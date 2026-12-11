@@ -38,6 +38,12 @@ for meta in json.loads((SOURCE/'manifest.json').read_text()):
   else:sections.append({'id':f'section-{i}','title':title.strip(),'blocks':blocks(body)})
  wc=len(re.findall(r"[^\W_]+(?:[’'-][^\W_]+)*",plain(md),re.UNICODE))
  if wc<2500 or len(faqs)<15:raise SystemExit(f"{meta['id']} fails: {wc} words, {len(faqs)} FAQs")
+ if 'sectionArticle' in meta:
+  guide = meta['sectionArticle']
+  matches = [section['id'] for section in sections if section['title'] == guide['headline']]
+  if len(matches) != 1:
+   raise ValueError(f"{meta['id']}: expected one section headed {guide['headline']!r}")
+  guide['sectionId'] = matches[0]
  pages.append({**meta,'heading':h1.removeprefix('# ').strip(),'hero':blocks(hero),'sections':sections,'faqs':faqs,'wordCount':wc,'article':meta['slug'].startswith('/blog/')})
 (ROOT/'src/data/canada/pages.json').write_text(json.dumps(pages,ensure_ascii=False,separators=(',',':'))+'\n')
 catalog = []

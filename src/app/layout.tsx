@@ -9,7 +9,6 @@ import { Inter, Plus_Jakarta_Sans, Geist_Mono } from 'next/font/google'
 // --font-geist-mono variable, so no call-site changes.
 import '../index.css'
 import { ContactModalProvider } from '../context/ContactModalContext'
-import Script from 'next/script'
 import ScrollToTop from '../components/ScrollToTop'
 import MobileStickyCTA from '../components/MobileStickyCTA'
 import PauseOffscreenLoops from '../components/PauseOffscreenLoops'
@@ -137,22 +136,6 @@ export default function RootLayout({
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://www.google-analytics.com" />
 
-        {/* dataLayer stub, defines window.dataLayer + window.gtag BEFORE hydration
-            so any dataLayer push (e.g. /thank-you's `lead_converted` event) queues
-            safely before the GTM container finishes loading. It only DEFINES the
-            queue; it does NOT load gtm.js/gtag.js or send any pings, so it is
-            harmless on *.pages.dev previews. The actual container LOADING +
-            host-gating lives in <ProductionAnalytics />. GTM (GTM-PKWD8SHF) is the
-            single source of truth for every conversion + GA4 event. */}
-        <Script
-          id="gtag-stub"
-          strategy="beforeInteractive"
-          dangerouslySetInnerHTML={{
-            __html:
-              'window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=window.gtag||gtag;',
-          }}
-        />
-
         {/* Structured Data - Organization Schema */}
         <script
           id="organization-schema"
@@ -201,6 +184,14 @@ export default function RootLayout({
           <MobileStickyCTA />
           <PauseOffscreenLoops />
         </ContactModalProvider>
+        {/* A classic script waits for pending stylesheets. Place the queue after
+            page content so a slow stylesheet cannot hold the HTML parser in head. */}
+        <script
+          id="gtag-stub"
+          dangerouslySetInnerHTML={{
+            __html: 'window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){window.dataLayer.push(arguments);};',
+          }}
+        />
       </body>
     </html>
   )

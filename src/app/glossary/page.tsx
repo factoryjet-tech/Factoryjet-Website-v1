@@ -1,3 +1,4 @@
+import { factoryJetAuthor, sectionArticle, SectionByline } from '@/components/SectionArticle';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import SiteHeader from '@/components/v2/SiteHeader';
@@ -168,7 +169,18 @@ const BREADCRUMB = {
   ],
 };
 
+const SEARCH_CATEGORY = CATEGORIES.find(category => category.key === 'ai-search')!;
+const SEARCH_GUIDE = sectionArticle({
+  pageId: CANONICAL,
+  url: `${CANONICAL}#${SEARCH_CATEGORY.key}`,
+  headline: SEARCH_CATEGORY.title,
+  author: factoryJetAuthor,
+  datePublished: '2026-07-07',
+  dateModified: PAGE_MODIFIED,
+});
+
 const WEBPAGE = {
+  hasPart: { '@id': SEARCH_GUIDE['@id'] },
   '@context': 'https://schema.org',
   '@type': 'WebPage',
   '@id': CANONICAL,
@@ -185,7 +197,7 @@ const WEBPAGE = {
 export default function GlossaryPage() {
   return (
     <>
-      <JsonLd id="glossary-schema" data={[DEFINED_TERM_SET, BREADCRUMB, WEBPAGE]} />
+      <JsonLd id="glossary-schema" data={[DEFINED_TERM_SET, BREADCRUMB, WEBPAGE, SEARCH_GUIDE]} />
 
       <SiteHeader locale="us" />
 
@@ -235,6 +247,7 @@ export default function GlossaryPage() {
                 <p className="mt-3 font-fj-body text-[16px] leading-[1.6] text-fj-neutral-600">
                   {cat.blurb}
                 </p>
+                {cat === SEARCH_CATEGORY && <SectionByline article={SEARCH_GUIDE} />}
               </header>
 
               <dl className="mt-10 grid grid-cols-1 gap-x-12 gap-y-10 md:grid-cols-2">

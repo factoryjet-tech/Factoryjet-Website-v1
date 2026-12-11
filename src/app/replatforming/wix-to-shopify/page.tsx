@@ -1,3 +1,4 @@
+import { founderAuthor, sectionArticle, SectionByline } from '@/components/SectionArticle';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -11,6 +12,7 @@ import CommerceRoiCalculator from '@/components/v2/CommerceRoiCalculator';
 import '@/components/v2/PlatformPage.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
+const PAGE_URL = 'https://factoryjet.com/replatforming/wix-to-shopify';
 const PAGE_MODIFIED = '2026-10-22';
 
 const PAGE_TITLE = 'Migrate from Wix to Shopify: Exports & 301s | FactoryJet';
@@ -374,6 +376,7 @@ const FAQ_SCHEMA = {
 };
 
 const SERVICE_SCHEMA = {
+  '@id': `${PAGE_URL}#service`,
   '@context': 'https://schema.org',
   '@type': 'Service',
   name: 'Wix to Shopify Migration',
@@ -397,7 +400,18 @@ const SERVICE_SCHEMA = {
   },
 };
 
+const EXPORT_GUIDE = sectionArticle({
+  pageId: `${PAGE_URL}#webpage`,
+  url: `${PAGE_URL}#wix-export-table`,
+  headline: 'What Wix Exports, and Where It Lands in Shopify',
+  author: founderAuthor,
+  datePublished: '2026-10-22',
+});
+
 const WEBPAGE_SCHEMA = {
+  '@id': `${PAGE_URL}#webpage`,
+  hasPart: { '@id': EXPORT_GUIDE['@id'] },
+  mainEntity: { '@id': `${PAGE_URL}#service` },
   '@context': 'https://schema.org',
   '@type': 'WebPage',
   name: PAGE_TITLE,
@@ -457,7 +471,7 @@ export default function WixToShopifyPage() {
     <>
       <script id="wix-faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
       <script id="wix-service-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(SERVICE_SCHEMA) }} />
-      <script id="wix-webpage-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(WEBPAGE_SCHEMA) }} />
+      <script id="wix-webpage-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([WEBPAGE_SCHEMA, EXPORT_GUIDE]) }} />
       <script id="wix-org-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ORG_SCHEMA) }} />
       <script id="wix-breadcrumb-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_SCHEMA) }} />
 
@@ -689,8 +703,9 @@ export default function WixToShopifyPage() {
                 <span>Sourced From Wix and Shopify Help</span>
               </div>
               <h2 style={{ fontSize: 'clamp(28px, 4vw, 44px)', fontWeight: 800, color: '#141414', letterSpacing: '-0.025em', margin: 0 }}>
-                What Wix Exports, and Where It Lands in Shopify
+                {EXPORT_GUIDE.headline}
               </h2>
+              <SectionByline article={EXPORT_GUIDE} />
               <p className="pp-lead" style={{ marginTop: '12px', color: '#494852' }}>
                 Each row comes from the official Wix or Shopify help page linked beside it. We read every page on 22 October 2026.
               </p>

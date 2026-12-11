@@ -1,3 +1,4 @@
+import { founderAuthor, sectionArticle, SectionByline } from '@/components/SectionArticle';
 import type { Metadata } from 'next';
 import type { CSSProperties, ReactNode } from 'react';
 import Image from 'next/image';
@@ -684,7 +685,17 @@ const SERVICE_SCHEMA = {
   areaServed: { '@type': 'Country', name: 'United States' },
 };
 
+const RUNBOOK_ARTICLE = sectionArticle({
+  pageId: `${PAGE_URL}#webpage`,
+  url: `${PAGE_URL}#migration-runbook`,
+  headline: 'The Magento to Shopify Plus migration runbook, in 11 phases',
+  author: founderAuthor,
+  datePublished: '2026-09-18',
+  dateModified: '2026-10-22',
+});
+
 const WEBPAGE_SCHEMA = {
+  hasPart: { '@id': RUNBOOK_ARTICLE['@id'] },
   '@context': 'https://schema.org',
   '@type': 'WebPage',
   '@id': `${PAGE_URL}#webpage`,
@@ -815,7 +826,7 @@ export default function MagentoToShopifyPage() {
     <>
       <JsonLd id="magento-faq-schema" data={FAQ_SCHEMA} />
       <JsonLd id="magento-service-schema" data={SERVICE_SCHEMA} />
-      <JsonLd id="magento-webpage-schema" data={WEBPAGE_SCHEMA} />
+      <JsonLd id="magento-webpage-schema" data={[WEBPAGE_SCHEMA, RUNBOOK_ARTICLE]} />
       <JsonLd id="magento-breadcrumb-schema" data={BREADCRUMB_SCHEMA} />
 
       <SiteHeader cta={{ label: 'Talk to the Founder', modal: true, region: 'us' }} />
@@ -1247,7 +1258,8 @@ export default function MagentoToShopifyPage() {
             <div className="rv-about-grid" style={{ alignItems: 'start' }}>
               <div style={{ position: 'sticky', top: '100px' }}>
                 <Badge>Runbook</Badge>
-                <h2 style={H2_STYLE}>The Magento to Shopify Plus migration runbook, in 11 phases</h2>
+                <h2 style={H2_STYLE}>{RUNBOOK_ARTICLE.headline}</h2>
+                <SectionByline article={RUNBOOK_ARTICLE} />
                 <p style={BODY_STYLE}>
                   This is the order we work in, and each phase ends with a written exit check before the next one starts. It follows Shopify&apos;s published migration guidance, Adobe&apos;s documentation and Google&apos;s site move rules, with sources listed below the phases.
                 </p>

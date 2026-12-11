@@ -936,6 +936,11 @@ export default function MiamiWebDesignPage() {
             <p style={{ fontSize: 'clamp(16px, 1.8vw, 19px)', color: '#A0A0B0', lineHeight: 1.6, margin: '0 auto 36px', maxWidth: '60ch' }}>
               Tell us about your brand goals. We will provide a full fixed-price proposal, clear timeline, and interactive Figma preview.
             </p>
+            <p style={{ color: '#C4C4D0', margin: '0 auto 24px', maxWidth: '60ch' }}>
+              If you already have a site, our{' '}
+              <Link href="/miami/seo" style={{ color: '#FF8C66', textDecoration: 'underline' }}>Miami local SEO service</Link>{' '}
+              covers Google Maps and the pages customers use to find you.
+            </p>
 
             <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', flexWrap: 'wrap' }}>
               <ModalCTAButton label="Get Your Fixed-Price Quote" region="us" btnVariant="primary-light" />

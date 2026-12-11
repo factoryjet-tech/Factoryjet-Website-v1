@@ -60,6 +60,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     openGraph: {
       type: 'article',
+      publishedTime: blogDateISO(post.date),
+      modifiedTime: blogDateISO(post.dateModified ?? post.date),
       siteName: 'FactoryJet',
       title: post.meta?.title || post.title,
       description: post.meta?.description || post.excerpt,
