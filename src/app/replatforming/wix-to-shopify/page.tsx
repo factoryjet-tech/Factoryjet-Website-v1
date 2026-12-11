@@ -13,7 +13,7 @@ import '@/components/v2/PlatformPage.css';
 import ClutchRatingLink from '@/components/v2/ClutchRatingLink';
 
 const PAGE_URL = 'https://factoryjet.com/replatforming/wix-to-shopify';
-const PAGE_MODIFIED = '2026-10-22';
+const PAGE_MODIFIED = '2026-12-11';
 
 const PAGE_TITLE = 'Migrate from Wix to Shopify: Exports & 301s | FactoryJet';
 const PAGE_DESC =
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
 /* Official sources, all opened and read on 22 Oct 2026. */
 const SRC = {
   shopifyWix: { label: 'Shopify Help: Migrate from Wix', url: 'https://help.shopify.com/en/manual/migrating-to-shopify/migrating-from-wix' },
-  wixProducts: { label: 'Wix Help: Exporting products', url: 'https://support.wix.com/en/article/wix-stores-exporting-products' },
+  wixProducts: { label: 'Wix Help: Exporting products', url: 'https://support.wix.com/en/article/wix-stores-exporting-your-product-list' },
   wixOrders: { label: 'Wix Help: Exporting orders', url: 'https://support.wix.com/en/article/wix-stores-exporting-orders' },
   wixBlog: { label: 'Wix Help: Blog export request', url: 'https://support.wix.com/en/article/wix-blog-request-exporting-blog-posts-to-other-platforms' },
   wixBlogUrls: { label: 'Wix Help: Blog post URLs', url: 'https://support.wix.com/en/article/wix-blog-about-blog-post-web-addresses-urls' },
@@ -76,19 +76,19 @@ const FAQ_ITEMS = [
     category: 'wix-move-planning',
     question: 'How do I migrate from Wix to Shopify?',
     answer:
-      'Export your products from the Wix Product tab as a CSV, then import them in Shopify under Products > Import. Move customers and order history next, by CSV or a migration app. Rebuild blog posts and reviews, because Wix does not export them. Then set up shipping, taxes and payments, place test orders, add a 301 redirect for every old Wix URL and connect your domain. Shopify’s own Wix guide lists 19 steps in roughly that order.',
+      'Export the physical products from Wix. Shopify’s Store Migration app accepts that CSV as it is. To use Products > Import instead, convert the file to Shopify’s product CSV format first. Use the customer CSV to bring over contacts. For historical orders, import the Wix order export through a separate third-party migration app. Rebuild blog posts and reviews, because Wix does not export them. Then set up shipping, taxes and payments, place test orders, add a 301 redirect for every old Wix URL and connect your domain. Shopify’s own Wix guide lists 19 steps in roughly that order.',
   },
   {
     category: 'wix-move-planning',
     question: 'Can you transfer a whole Wix website to Shopify?',
     answer:
-      'Only part of it moves as data. Products, customers and orders come out of Wix as CSV files and go into Shopify. The Wix design does not: Shopify runs its own themes, so the look is rebuilt in a Shopify theme. Wix blog posts have no export, and Shopify’s guide says Wix reviews cannot be exported either. So a Wix transfer means files for the store data, a rebuild for design and content, and redirects for the URLs.',
+      'Only part of it moves as data. The product and customer CSVs work with Shopify’s Store Migration app. Historical orders need a separate migration app. The Wix design does not: Shopify runs its own themes, so the look is rebuilt in a Shopify theme. Wix blog posts have no export, and Shopify’s guide says Wix reviews cannot be exported either. So a Wix transfer means files for the store data, a rebuild for design and content, and redirects for the URLs.',
   },
   {
     category: 'wix-move-planning',
     question: 'Is there a free way to move a Wix store to Shopify?',
     answer:
-      'Yes, if you do the work yourself. The Wix product, customer and order exports and the Shopify CSV importer are built into both admins. Shopify’s free Store Migration app lists Wix as a source and moves product and customer data, though Shopify’s Wix guide says it is in early access and open only to some stores on desktop. The real cost is your time: re-mapping CSV columns, rebuilding posts by hand and writing the redirect list.',
+      'Shopify’s free Store Migration app accepts the exported Wix product and customer files. Check the import report before publishing the draft products. Allow time to move blog posts and set up redirects. Importing historical orders requires a separate app.',
   },
   {
     category: 'wix-move-planning',
@@ -124,7 +124,7 @@ const FAQ_ITEMS = [
     category: 'wix-store-data',
     question: 'Can I move Wix customer accounts and passwords?',
     answer:
-      'Customer records move; passwords do not. Shopify says you cannot migrate customer passwords from another store by CSV, so each customer sets a new one from an account invite. The Wix file, WixCustomerDownload.csv, also cannot be imported without editing, and Shopify offers no column mapping for customer CSVs. We rebuild the file to Shopify’s headings and keep the email marketing consent column intact.',
+      'Customer records can move through Shopify’s Store Migration app using the Wix CSV as exported. For a direct import through Customers, first convert the file to Shopify’s customer template. Check email marketing consent after the import. Wix passwords do not transfer.',
   },
   {
     category: 'wix-store-data',
@@ -234,9 +234,9 @@ const PAIN_POINTS = [
   },
   {
     num: '02',
-    title: 'The Customer File Needs Rebuilding Before Import',
-    problem: 'WixCustomerDownload.csv will not import into Shopify unedited, Shopify has no column mapping for customer files, and passwords never transfer.',
-    solution: 'We rewrite the file to Shopify headings, keep marketing consent per customer, and plan the account invite email with you.',
+    title: 'Customer Accounts and Marketing Consent',
+    problem: 'The direct customer CSV importer expects Shopify’s column names. Neither import route transfers a Wix password.',
+    solution: 'We use the original Wix file with Store Migration or convert it for a direct import. We check marketing consent and how returning customers will sign in.',
   },
   {
     num: '03',
@@ -290,8 +290,8 @@ const MIGRATION_STEPS = [
   },
   {
     n: '05',
-    t: 'Rebuild the customer file and import it',
-    d: 'WixCustomerDownload.csv is rewritten to Shopify headings with consent kept. Passwords do not transfer, so the invite email is drafted now.',
+    t: 'Import customers and check consent',
+    d: 'Use the original customer file with Store Migration or match Shopify’s template for a direct import. Check consent and test how a returning customer signs in.',
     icon: '👥',
   },
   {
@@ -406,6 +406,7 @@ const EXPORT_GUIDE = sectionArticle({
   headline: 'What Wix Exports, and Where It Lands in Shopify',
   author: founderAuthor,
   datePublished: '2026-10-22',
+  dateModified: PAGE_MODIFIED,
 });
 
 const WEBPAGE_SCHEMA = {
@@ -456,7 +457,7 @@ const EVALUATION_CRITERIA = [
   },
   {
     label: 'Customer file',
-    factoryjet: 'WixCustomerDownload.csv rewritten to Shopify headings with consent kept, plus a planned account invite.',
+    factoryjet: 'Customer records checked against the Wix export for consent, with a sign-in test before launch.',
     traditional: 'Raw file uploaded, rows rejected, and customers left to find out at checkout that their login is gone.',
   },
   {
@@ -498,7 +499,7 @@ export default function WixToShopifyPage() {
                 </h1>
 
                 <p className="pp-lead" style={{ color: '#494852', maxWidth: '52ch', margin: '0 0 28px', fontSize: 'clamp(16px, 1.8vw, 18.5px)', lineHeight: 1.6 }}>
-                  To migrate from Wix to Shopify, export products from the Wix Product tab as a CSV (up to 5,000 rows per file), import them in Shopify, then move customers and orders by CSV or app. Wix cannot export blog posts or reviews, so those are rebuilt. Finish by giving every /product-page/ and /post/ URL its own 301 redirect.
+                  Export physical products from Wix in batches of up to 5,000 rows. Shopify’s Store Migration app accepts the product and customer CSVs. To bring over historical orders, use a separate migration app. Wix cannot export blog posts or reviews, so those are rebuilt. Finish by giving every /product-page/ and /post/ URL its own 301 redirect.
                 </p>
 
                 <div className="rv-actions">
@@ -514,7 +515,7 @@ export default function WixToShopifyPage() {
                 </div>
 
                 <p style={{ fontSize: '13px', color: '#6E6E80', margin: '20px 0 0' }}>
-                  Updated 22 October 2026 · Bhavesh Barot, Founder
+                  Updated <time dateTime={PAGE_MODIFIED}>{new Date(PAGE_MODIFIED).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</time> · Bhavesh Barot, Founder
                 </p>
               </div>
 
@@ -707,7 +708,7 @@ export default function WixToShopifyPage() {
               </h2>
               <SectionByline article={EXPORT_GUIDE} />
               <p className="pp-lead" style={{ marginTop: '12px', color: '#494852' }}>
-                Each row comes from the official Wix or Shopify help page linked beside it. We read every page on 22 October 2026.
+                We checked the table on 22 October 2026 and rechecked the product and customer import instructions on 11 December 2026.
               </p>
             </div>
 
@@ -718,26 +719,32 @@ export default function WixToShopifyPage() {
                     <th style={{ color: '#141414', fontWeight: 700 }}>Data</th>
                     <th style={{ color: '#141414', fontWeight: 700 }}>What Wix gives you</th>
                     <th style={{ color: '#141414', fontWeight: 700 }}>Where it goes in Shopify</th>
-                    <th style={{ color: '#141414', fontWeight: 700 }}>Source (checked 22 Oct 2026)</th>
+                    <th style={{ color: '#141414', fontWeight: 700 }}>Source</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
                     <td className="name" style={{ fontWeight: 700, color: '#141414' }}>Products</td>
                     <td>CSV from the Product tab, up to 5,000 rows per file. Digital products cannot be exported.</td>
-                    <td style={{ color: '#047857', fontWeight: 600 }}>Products &gt; Import. A product CSV cannot exceed 15 MB.</td>
+                    <td style={{ color: '#047857', fontWeight: 600 }}>The Store Migration app takes the original Wix CSV and creates draft products. For a direct import through Products, first convert the file to Shopify’s format.</td>
                     <td><a href={SRC.wixProducts.url} target="_blank" rel="noopener noreferrer" style={EXT_LINK}>{SRC.wixProducts.label}</a>; <a href={SRC.shopifyProducts.url} target="_blank" rel="noopener noreferrer" style={EXT_LINK}>{SRC.shopifyProducts.label}</a></td>
+                  </tr>
+                  <tr>
+                    <td className="name" style={{ fontWeight: 700, color: '#141414' }}>Product photos</td>
+                    <td>Wix can put several image URLs in one cell, separated by semicolons.</td>
+                    <td style={{ color: '#047857', fontWeight: 600 }}>For a manual Shopify CSV import, use one image URL per row and repeat the product handle. Keep the Wix store open until Shopify has downloaded the images.</td>
+                    <td><a href={SRC.shopifyWix.url} target="_blank" rel="noopener noreferrer" style={EXT_LINK}>{SRC.shopifyWix.label}</a></td>
                   </tr>
                   <tr>
                     <td className="name" style={{ fontWeight: 700, color: '#141414' }}>Product options</td>
                     <td>Wix option sets per product</td>
-                    <td style={{ color: '#047857', fontWeight: 600 }}>Products with more than 3 options will not have their options imported. Prices by location are not supported.</td>
+                    <td style={{ color: '#047857', fontWeight: 600 }}>With four or more options, Store Migration creates one product without its options or variants. Check the draft before publishing.</td>
                     <td><a href={SRC.shopifyWix.url} target="_blank" rel="noopener noreferrer" style={EXT_LINK}>{SRC.shopifyWix.label}</a></td>
                   </tr>
                   <tr>
                     <td className="name" style={{ fontWeight: 700, color: '#141414' }}>Customers</td>
                     <td>WixCustomerDownload.csv</td>
-                    <td style={{ color: '#047857', fontWeight: 600 }}>Must be edited before import; no column mapping. Passwords cannot be migrated. File limit 15 MB.</td>
+                    <td style={{ color: '#047857', fontWeight: 600 }}>Upload the original file to Store Migration. For a direct CSV import, map the first email, phone and address for each contact to Shopify’s columns. Enter the ISO country code for the default address. Check consent after import. Passwords do not transfer.</td>
                     <td><a href={SRC.shopifyWix.url} target="_blank" rel="noopener noreferrer" style={EXT_LINK}>{SRC.shopifyWix.label}</a>; <a href={SRC.shopifyCustomers.url} target="_blank" rel="noopener noreferrer" style={EXT_LINK}>{SRC.shopifyCustomers.label}</a></td>
                   </tr>
                   <tr>
@@ -773,7 +780,7 @@ export default function WixToShopifyPage() {
                   <tr>
                     <td className="name" style={{ fontWeight: 700, color: '#141414' }}>Migration app</td>
                     <td>Wix is listed as a source in Shopify’s Store Migration app.</td>
-                    <td style={{ color: '#047857', fontWeight: 600 }}>Free app by Shopify; moves product and customer data. The older Store Importer app is no longer available.</td>
+                    <td style={{ color: '#047857', fontWeight: 600 }}>Imports product and customer CSVs. Compare the counts and warnings in the import report with your Wix export before publishing.</td>
                     <td><a href={SRC.storeMigrationApp.url} target="_blank" rel="noopener noreferrer" style={EXT_LINK}>{SRC.storeMigrationApp.label}</a></td>
                   </tr>
                   <tr>
