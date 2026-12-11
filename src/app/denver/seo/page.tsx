@@ -12,7 +12,7 @@ import SeoCityLinksUS from '@/components/v2/SeoCityLinksUS';
 import { US_FOOTER_COLUMNS } from '@/data/usFooterColumns';
 import '@/components/v2/PlatformPage.css';
 
-const PAGE_MODIFIED = '2026-10-22';
+const PAGE_MODIFIED = '2026-12-11';
 const CANONICAL = 'https://factoryjet.com/denver/seo';
 
 export const metadata: Metadata = {
@@ -484,19 +484,19 @@ export default function DenverSeoPage() {
                 {/* Answer-First Brief */}
                 <div style={{ background: '#F6F6F9', borderLeft: '3px solid #FF5622', padding: '14px 18px', borderRadius: '0 12px 12px 0', marginBottom: '28px', maxWidth: '52ch' }}>
                   <p style={{ fontSize: '13.5px', color: '#141414', lineHeight: 1.55, margin: 0, fontWeight: 500 }}>
-                    <strong style={{ color: '#FF5622' }}>Where we start:</strong> We check how customers find your business, which services matter most, and where your website or business listings lose them. Then we prioritize profile updates, website fixes, and content around those opportunities, so the work follows how your customers choose a provider.
+                    <strong style={{ color: '#FF5622' }}>Where we start:</strong> Choose a service and a neighborhood where you want more calls. We check the map results and the websites that appear for that search, then give you a dated list of fixes for your Business Profile and service pages.
                   </p>
                 </div>
 
                 <div className="rv-actions">
                   <ModalCTAButton label="Get my free Denver SEO audit" region="us" btnVariant="primary-dark" modalVariant="seo" />
-                  <a href="#den-seo-districts" className="rv-btn-secondary">
+                  <a href="#denver-search-check" className="rv-btn-secondary">
                     <div className="rv-video-circle">
                       <svg width="14" height="16" viewBox="0 0 14 16" fill="#141414">
                         <path d="M13 7.13397C13.6667 7.51887 13.6667 8.48113 13 8.86603L2.5 14.9282C1.83333 15.3131 1 14.832 1 14.0622L1 1.93782C1 1.16802 1.83333 0.686897 2.5 1.0718L13 7.13397Z" />
                       </svg>
                     </div>
-                    <span>Explore Denver Corridors</span>
+                    <span>See our Denver search check</span>
                   </a>
                 </div>
               </div>
@@ -736,7 +736,7 @@ export default function DenverSeoPage() {
         </section>
 
         {/* ── 06. PAIN POINTS & FACTORYJET DIFFERENCE ── */}
-        <section className="pp-sec" style={{ backgroundColor: '#F6F6F9', borderTop: '1px solid #E6E6EC', borderBottom: '1px solid #E6E6EC' }}>
+        <section id="denver-search-check" className="pp-sec" style={{ backgroundColor: '#F6F6F9', borderTop: '1px solid #E6E6EC', borderBottom: '1px solid #E6E6EC' }}>
           <div className="pp-wrap">
             <div style={{ textAlign: 'center', maxWidth: '720px', margin: '0 auto 48px' }}>
               <div className="rv-badge" style={{ marginBottom: '14px' }}>
@@ -749,7 +749,13 @@ export default function DenverSeoPage() {
                 What Page One Looks Like for Local SEO in Denver
               </h2>
               <p className="pp-lead" style={{ marginTop: '12px', color: '#494852' }}>
-                We ran "local seo denver" from a Denver location. Four things stood out:
+                On October 21 we checked “local seo denver” from Denver. The four findings below describe that local search.
+              </p>
+              <p className="pp-lead" style={{ marginTop: '12px', color: '#494852' }}>
+                For the broader query “seo denver,” Ahrefs’ December 4 US snapshot put{' '}
+                <a href="https://www.builtincolorado.com/articles/seo-agencies-denver-colorado" className="underline underline-offset-2">Built In Colorado’s agency comparison</a>{' '}
+                second and <a href="https://clutch.co/seo-firms/denver" className="underline underline-offset-2">Clutch’s directory</a> sixth.
+                We include directories and comparison pages in your audit when they appear for the services you sell.
               </p>
             </div>
 
